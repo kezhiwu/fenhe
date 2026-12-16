@@ -1,0 +1,135 @@
+# diplo: causes for war
+35ff991b	Vengeance
+f0c49849	Reclaiming lost lands
+12d4a30f	Aiding an ally
+39866b31	Claim on their land
+cc5af129	Upholding the Son of Heaven against the disloyal
+fda8c18e	Punishing a usurper
+a5e9c671	Punishing rebels
+5f6b88be	Invalid target
+5b2ffc3e	Already at war
+69c85831	You are a vassal of {0} and cannot declare war on your own (declare independence in Decisions)
+14330d12	Is your vassal
+6b307d68	Fellow vassals of the same lord
+e54130a9	An ally; dissolve the alliance first
+82b12558	{0} seasons left on the truce
+0cf8b199	{0} is a hostage with {1}; war is impossible
+387c02f0	the hostage
+f93aa54a	Not enough Legitimacy to march without just cause
+872a5f51	{0} betrays its in-laws: Legitimacy −10
+44ff7785	{0} goes to war while holding a hostage and loses the realm's trust: Legitimacy −10
+2121bb73	{0} declares war on {1}{2}
+d9f919e9	 (without just cause, Legitimacy −
+bcf630ff	{0} honors its pact and joins the war against {1}
+e52c0a9d	Court and rebels cannot share the same sky
+e9ce7ddb	Willing to lay down arms
+85f366ce	Believes it has the upper hand; refuses peace
+ccad7394	Still wants to fight
+23461621	{0} and {1} make peace
+9b1552e4	A vassal cannot make alliances of its own
+ce77e683	Willing to ally
+c5d69a65	Not enough Favor (need {0}, have {1})
+2f7892aa	{0} and {1} form an alliance
+90f27ccc	{0} and {1} break their alliance
+c3fa7c6a	Conditions not met
+bcdf74c7	They are allied with our enemy
+3389e1ca	The ally will not march (willingness {0}, needs 45)
+8d31297e	At {1}'s request, {0} marches against {2}
+f6555ce7	March
+# loyalty factors
+5f83e7f6	Base
+5e4793ac	Personal inclination
+de37b4ca	Lord's legitimacy
+168b92e4	Statecraft, ideals, missions
+2cbc68d0	War weariness
+650bd1bd	Promoted
+33209f50	Sworn brother
+d03d5316	Adopted son
+c115c362	In-law
+5b2d4660	Entrusted with an orphan heir
+0ea5e34c	At odds with {0}
+3a85e8c7	Proud (passed over for office)
+39b2a76e	A suspicious lord
+34d783d6	A benevolent lord
+742e5dc0	Rank
+ba336393	Father and son
+f1916d4c	Brothers
+07ee5c4f	Recently rewarded
+5a6d9a2d	Holds high office
+82d541ec	{0} answers {1}'s summons
+# schemes
+36edbfd9	Raid the Granaries
+417cc5cd	Burn 30% of an enemy's grain stores and cut the supply lines behind its armies for two seasons
+24058e98	Rumors
+4650d600	Enemy commandery Support −25
+371cfead	Enemy officer's Loyalty −25; below 20, they may defect to us
+1a95bc6b	Incite Defection
+16f44a46	An enemy commandery with Support below 30 changes banners and joins us (its garrison withdraws)
+70668aff	Only against enemies at war with us
+dc32819c	Invalid target
+84a59f75	A loyal and upright soul; there is no driving a wedge
+8074014e	Only commanderies of enemies at war with us can be incited
+e08d01b7	That commandery's Support is not below 30
+73d72b4d	Must border our lands
+b28e2ad8	The raid succeeds: {0} loses {1} Grain
+9837a065	, and {0}'s supply line is cut for two seasons
+c12e3f17	The raid fails
+57de04a6	Rumors spread: {0} Support −25
+a2544377	The rumors fail to take hold
+9b3d60d0	Discord sown with {0}; Loyalty falls to {1}
+9905752d	, and {0} comes over to us
+9aa39947	The attempt to turn {0} fails
+fe02b609	{0} changes banners and joins us
+ea362567	The attempt to win over {0} fails
+61d6ba77	{0} leaves {1} for {2}{3}
+c251bc73	, taking {0} battalions along
+# modifiers
+e4e6169d	Building speed
+6c6facff	Population limit per commandery
+a9743091	Population growth
+c87eaac8	Support
+4d0055b1	Support outside our homeland
+f2f6b3e3	Grain per farmland level
+c9824635	Grain per military farm level
+e30ee9fe	Grain from river valley plots
+bb639ae1	Coin from mines, fisheries and salt
+8c81ce5e	Coin per market level
+0699b5e5	Tribal output
+d1b6739d	Iron/season
+4ad07970	Horses/season
+d8304f11	Grain lost hauling abroad
+d81c8691	Attack strength
+8b09bbbb	Defense strength
+3da6913d	Infantry strength
+1caab9cf	Cavalry strength
+687dde5d	Archer strength
+c07446c6	Siege progress
+fe662679	Weakens enemy walls
+f76b7dec	Flanking bonus
+8c3c7143	River-crossing combat
+b7ad128c	Morale recovery/season
+4fb1b244	Recruit morale
+36dae7ed	Cost of raising troops
+997067c8	Troop quota
+b3593e94	City garrison
+6ff177f1	Grain and Coin per commandery taken
+b6ff7df5	War weariness growth
+e9bf7949	Prestige/season
+707ffa8e	Legitimacy/season
+d6bc3507	Officer loyalty
+dd0b7909	Cost of summoning to office
+af7ab4ab	Diplomatic favor
+0494116e	Scheme odds
+ae9bf7bb	Scout range
+b8fb45bf	Ideal cost
+188d38f2	Trade routes
+2eb27b67	Trade route income
+96237aa4	Statecraft "{0}"
+d3460ba8	Ideal "{0}"
+217185c3	Pairing "{0}"
+1b18f84a	Edict "{0}"{1}
+03b5099a	 ({0}% in force)
+7a6f9dd1	Relic "{0}"{1}
+afb2a320	 (restored)
+bd19234b	Wonder "{0}"
+21fea271	Goods "{0}"

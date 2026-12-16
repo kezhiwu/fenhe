@@ -1,0 +1,180 @@
+// 地理：投影、陆地判断、河流、地形取样、郡与郡的相邻关系。只依赖数据，不碰 DOM。
+import { Delaunay } from 'd3-delaunay';
+import NE from '../data/ne.json';
+import { ADJ_ADD, ADJ_REMOVE, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES } from '../data/world';
+import { SITES } from '../data/sites';
+import { FAR_WILDS } from '../data/xian';
+import type { Terrain } from './types';
+
+export type Pt = [number, number];
+export const LON0 = 85.5, LON1 = 131.5, LAT0 = 15.5, LAT1 = 46.5;
+export const K = 40;
+export const CX = Math.cos((31 * Math.PI) / 180);
+export const WORLD_W = (LON1 - LON0) * K * CX;
+export const WORLD_H = (LAT1 - LAT0) * K;
+export const P = (lon: number, lat: number): Pt => [(lon - LON0) * K * CX, (LAT1 - lat) * K];
+
+const ne = NE as unknown as { land: Pt[][]; rivers: { name: string; w: number; pts: Pt[] }[]; lakes: { name: string; pts: Pt[] }[] };
+export const LAND: Pt[][] = ne.land;
+export const NE_LAKES = ne.lakes;
+
+function inRing(lon: number, lat: number, ring: Pt[]): boolean {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if (yi > lat !== yj > lat && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+export function onLand(lon: number, lat: number): boolean {
+  if (!LAND.some((r) => inRing(lon, lat, r))) return false;
+  if (NE_LAKES.some((l) => inRing(lon, lat, l.pts))) return false;
+  return true;
+}
+
+// 河流：Natural Earth 的“河”是今天的河道，东段（东经 113.6 以东）换成汉代故道
+export interface River { name: string; w: number; pts: Pt[]; label?: Pt }
+function clipWest(pts: Pt[], lonMax: number): Pt[][] {
+  const out: Pt[][] = [];
+  let cur: Pt[] = [];
+  for (const p of pts) {
+    if (p[0] < lonMax) cur.push(p);
+    else if (cur.length) { out.push(cur); cur = []; }
+  }
+  if (cur.length > 1) out.push(cur);
+  return out.filter((s) => s.length > 1);
+}
+export const RIVERS: River[] = [
+  ...ne.rivers.flatMap((r) => (r.name === '河' ? clipWest(r.pts, 113.62).map((pts) => ({ name: r.name, w: r.w, pts })) : [r])),
+  ...EXTRA_RIVERS.map((r) => ({ ...r })),
+];
+
+// —— 距离工具（以“度”为单位，经度按纬度余弦压缩）——
+function segDist(p: Pt, a: Pt, b: Pt): number {
+  const ax = a[0] * CX, ay = a[1], bx = b[0] * CX, by = b[1], px = p[0] * CX, py = p[1];
+  const dx = bx - ax, dy = by - ay;
+  const L = dx * dx + dy * dy || 1e-9;
+  const t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / L));
+  return Math.hypot(px - (ax + dx * t), py - (ay + dy * t));
+}
+function lineDist(p: Pt, pts: Pt[]): number {
+  let d = Infinity;
+  for (let i = 0; i < pts.length - 1; i++) d = Math.min(d, segDist(p, pts[i], pts[i + 1]));
+  return d;
+}
+function segCross(a: Pt, b: Pt, c: Pt, d: Pt): boolean {
+  const o = (p: Pt, q: Pt, r: Pt) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]);
+  return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0;
+}
+export function hash(k: string) {
+  let h = 2166136261;
+  for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); }
+  h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
+
+// —— 地形取样 ——
+export const RING_R = 0.3; // 度
+export const HEX_DIRS: Pt[] = [0, 60, 120, 180, 240, 300].map((a) => [Math.cos((a * Math.PI) / 180), Math.sin((a * Math.PI) / 180)]);
+export function tilePos(lon: number, lat: number, i: number): Pt {
+  if (i === 0) return [lon, lat];
+  const [dx, dy] = HEX_DIRS[i - 1];
+  return [lon + (dx * RING_R) / CX, lat + dy * RING_R];
+}
+const BIG_RIVERS = RIVERS.filter((r) => r.w >= 1.0);
+export function terrainAt(lon: number, lat: number, key: string): Terrain {
+  if (!onLand(lon, lat)) return 'coast';
+  const r = hash(key);
+  const p: Pt = [lon, lat];
+  for (const l of OLD_LAKES) {
+    const dx = (lon - l.lon) / (l.rx * 1.35), dy = (lat - l.lat) / (l.ry * 1.35);
+    if (dx * dx + dy * dy < 1) return 'marsh';
+  }
+  let dm = Infinity;
+  for (const m of MOUNTAINS) dm = Math.min(dm, lineDist(p, m.pts));
+  if (dm < 0.2) return r < 0.25 ? 'forest' : 'mountain';
+  let dr = Infinity;
+  for (const rv of BIG_RIVERS) dr = Math.min(dr, lineDist(p, rv.pts));
+  if (lon < 101.6 && lat > 38.3) return dr < 0.15 ? 'river' : r < 0.6 ? 'desert' : 'steppe';
+  // 东北林海：夫余、挹娄、高句丽
+  if (lon > 123.3 && lat > 41.2) return dr < 0.15 ? 'river' : r < 0.45 ? 'forest' : r < 0.7 ? 'hills' : 'plain';
+  // 漠南以北的戈壁
+  if (lat > 43.3 && lon > 99 && lon < 117.5) return r < 0.5 ? 'desert' : 'steppe';
+  // 青藏高原东缘：羌地
+  if (lon < 99.8 && lat > 29.5 && lat < 36.5) return r < 0.5 ? 'mountain' : 'hills';
+  if (lat > 40.4 || (lon < 104.8 && lat > 35.3) || (lon < 110.6 && lat > 37.9)) return dr < 0.15 ? 'river' : dm < 0.5 ? 'hills' : 'steppe';
+  if (dm < 0.48) return r < 0.2 ? 'forest' : 'hills';
+  if (dr < 0.16) return 'river';
+  if (lat < 29.5 && lon < 106.5 && lon > 98) return r < 0.4 ? 'forest' : r < 0.75 ? 'hills' : 'plain';
+  if (lat < 30.5) return r < 0.4 ? 'forest' : r < 0.55 ? 'hills' : r < 0.62 ? 'marsh' : 'plain';
+  return r < 0.1 ? 'forest' : r < 0.17 ? 'hills' : 'plain';
+}
+
+// —— 相邻关系 ——
+export interface Edge { a: string; b: string; cross?: string }
+export interface MapGraph {
+  adj: Map<string, string[]>;
+  cross: Map<string, string | undefined>; // 键 'a|b'
+  edges: Edge[];
+}
+let GRAPH: MapGraph | null = null;
+export const ekey = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);
+const CROSS_RIVERS = RIVERS.filter((r) => r.name === '河' || r.name === '江' || r.name === '淮水' || r.name === '汉水');
+export function graph(): MapGraph {
+  if (GRAPH) return GRAPH;
+  const sites: { id: string | null; lon: number; lat: number }[] = [
+    ...SITES.map((c) => ({ id: c.id as string | null, lon: c.lon, lat: c.lat })),
+    ...FAR_WILDS.map((w) => ({ id: null, lon: w[1], lat: w[2] })),
+  ];
+  const del = Delaunay.from(sites.map((s) => P(s.lon, s.lat)));
+  const adj = new Map<string, string[]>(SITES.map((c) => [c.id, []]));
+  const cross = new Map<string, string | undefined>();
+  const edges: Edge[] = [];
+  const seen = new Set<string>();
+  const { halfedges, triangles } = del;
+  for (let e = 0; e < triangles.length; e++) {
+    const i = triangles[e], j = triangles[e % 3 === 2 ? e - 2 : e + 1];
+    const A = sites[i], B = sites[j];
+    if (!A.id || !B.id) continue;
+    const k = ekey(A.id, B.id);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    void halfedges;
+    const [ax, ay] = P(A.lon, A.lat), [bx, by] = P(B.lon, B.lat);
+    if (Math.hypot(ax - bx, ay - by) > 175) continue;
+    let land = 0;
+    for (let s = 1; s < 10; s++) {
+      const t = s / 10;
+      if (onLand(A.lon + (B.lon - A.lon) * t, A.lat + (B.lat - A.lat) * t)) land++;
+    }
+    if (land < 7) continue;
+    let cr: string | undefined;
+    for (const r of CROSS_RIVERS) {
+      for (let q = 0; q < r.pts.length - 1 && !cr; q++) if (segCross([A.lon, A.lat], [B.lon, B.lat], r.pts[q], r.pts[q + 1])) cr = r.name;
+      if (cr === '河' || cr === '江') break;
+    }
+    adj.get(A.id)!.push(B.id);
+    adj.get(B.id)!.push(A.id);
+    cross.set(k, cr);
+    edges.push({ a: A.id, b: B.id, cross: cr });
+  }
+  const drop = new Set(ADJ_REMOVE.map(([a, b]) => ekey(a, b)));
+  for (const k of drop) {
+    if (!cross.has(k)) continue;
+    const [a, b] = k.split('|');
+    adj.set(a, adj.get(a)!.filter((x) => x !== b));
+    adj.set(b, adj.get(b)!.filter((x) => x !== a));
+    cross.delete(k);
+  }
+  const kept = edges.filter((e) => !drop.has(ekey(e.a, e.b)));
+  for (const [a, b, cr] of ADJ_ADD) {
+    const k = ekey(a, b);
+    if (!cross.has(k)) { adj.get(a)!.push(b); adj.get(b)!.push(a); kept.push({ a, b, cross: cr }); }
+    else { const e = kept.find((x) => ekey(x.a, x.b) === k); if (e && cr) e.cross = cr; }
+    cross.set(k, cr ?? cross.get(k));
+  }
+  GRAPH = { adj, cross, edges: kept };
+  return GRAPH;
+}
+export const neighbors = (id: string) => graph().adj.get(id) ?? [];
+export const crossing = (a: string, b: string) => graph().cross.get(ekey(a, b));

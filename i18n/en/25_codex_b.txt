@@ -1,0 +1,70 @@
+2d9ec670	Group several armies into a field host, up to six hosts; then set an enemy commandery as its target from that commandery's details. Each season's end, the host marches by itself: first taking the border towns on the way to the target, attacking when strong enough, gathering at the border when not, and halting to forage when supply can't keep up. Give an army orders by hand and it leaves the host.
+1f7ff96c	Stance
+0c98864b	Press hard: attack when roughly even; fast advance, heavy losses. Steady advance: attack only with a 30% edge. Hold fast: march to the border and hold, never attacking.
+fb428bf5	Scouts
+e89fdd79	On the map you see only the troops of your own house, your allies, your overlord and your vassals. Others' troops are spotted only when they enter your lands or stand in a neighboring commandery, and their numbers are only a rough guess. The Stratagem and Mounted Archery ideals let you see farther.
+c4f7cdfa	One scheme a season, resolved at season's end. Raid the Granaries: burn 30% of the enemy's grain and cut their supply lines for two seasons. Rumors: enemy commandery Support −25. Sowing Discord: enemy officer's Loyalty −25; below 20, they may come over. Incite Defection: an enemy commandery with Support below 30 changes banners. The [[odds|odds]] depend on the mastermind's Wit.
+28a9c121	You need a [[cb|just cause]], or lose 120 Legitimacy. A Han subject cannot declare war on other houses by itself. War with [[kin|in-laws]] means betraying them, at a further cost to Legitimacy.
+0b6ebc8f	Just Cause
+ad24d156	A reason for war: they hold your homeland, you uphold the Son of Heaven against the disloyal, you seek [[revenge|vengeance]] in a blood feud, they are rebels, and so on. With a just cause, war costs no Legitimacy.
+20b93de2	While at war, tap their seal to draft a treaty: ceded land, indemnity, vassalage, hostages, breaking with allies. Each term is weighed in [[warscore|war score]]; you cannot ask for more than you have won, and they must be willing. The side that is losing, has fought long, or is [[exhaustion|war-weary]] gives more.
+14571403	Built up by taking cities and winning battles. Used to weigh treaty terms in peace talks.
+aaee1b39	Rises the longer a war goes on, hurting Support and output and making peace more welcome. Fades slowly once the fighting ends.
+bbf29023	Builds up from conquering land and forcing others to cede land or submit, fading a little each season. With high threat, others will not ally with you; at 40, neighbors ally against you; at 60, they form a league and attack while you are at war elsewhere.
+08c10742	Only with high enough Favor will they ally. Allies can be asked to march, and each may forage in the other's lands. Breaking an alliance costs Prestige and Favor.
+087b6f60	No new war for eight seasons after making peace.
+1418bffa	From −100 to 100. Gifts, marriage, trade and common enemies raise it; war, broken alliances and too much threat lower it.
+4274277c	Send 600,000 cash: their Favor +15.
+ba27c8f4	A marriage between two houses: spend 1,000,000 cash; Favor +30, held for the long term, and alliance comes easier. War on in-laws means betraying them: Legitimacy −100.
+f07c7d56	A treaty may demand a son or brother as hostage, held for six years. While the hostage is held, the house that gave him cannot declare war on the house that holds him.
+d010bf1a	A minor house that cannot win may be urged to submit: it pays fifteen percent of its revenue each season and goes to war with its overlord. With enough Favor, it may be [[annex|annexed]].
+2c59ca1b	Fold a vassal into your own house, for 300 Prestige.
+18b03873	Ask Them to March
+bc52a121	Ask an ally to go to war with an enemy; their Favor −10. An unwilling ally will make excuses.
+d69a94b5	More than three hundred historical figures enter service, grow old and die in their historical years, and may also fall in battle. Long-press a name for a summary; tap for details.
+362e0dc5	Command, Valor, Wit, Politics
+2dbb5349	Four abilities, each out of 20. Command: leading armies. Valor: duels and charges. Wit: strategists and schemes. Politics: administrators and chief clerks. See [[rating|How Abilities Are Rated]].
+64548381	How Abilities Are Rated
+6e318f74	Rated by one rule: those with a biography in the Records of the Three Kingdoms may reach 20; those only glimpsed in the histories, 18; pure creations of the Romance, 17. To reach 19 or 20, one must also be a star of the Romance (by its star ratings).
+9c7f71a0	From 0 to 100, drifting each season toward a target. The target depends on Legitimacy, rank, favors, the officer's group, temperament, and grudges; long-press Loyalty for the details. Below 20, officers defect or leave.
+b14e8ed3	Traits
+18a122fc	Valiant, Naval, Stalwart, Military Farms, Benevolent, Suspicious… They shape war, output and loyalty. Long-press a trait to see its effect.
+4ffe06c7	Posts
+fdcf8711	Lord, general, administrator, strategist, chief clerk. Those without a post are marked "[[idle|Unemployed]]."
+d14d2475	In your service but without a post. Can be made a general or administrator, or appointed strategist or chief clerk.
+256f06d9	Depends on Wit: attack strength +(Wit−10)%, and better odds for schemes.
+3f1631c8	Depends on Politics: Coin +Politics%.
+d76217aa	A great feast for your officers, civil and military: 200,000 cash, plus 40,000 for each guest. Everyone's Loyalty +8, once every eight seasons.
+f8c3bb8a	A gift of 500,000 cash: this officer's Loyalty +15, fading slowly.
+54d9d043	Raise them in office and rank for 120 Prestige: Loyalty +25 at once, and +15 for the long term. Each officer can be ennobled only once.
+712e11ef	For 250 Prestige, swear brotherhood with an officer whose Loyalty is 70 or more, up to three. Lasting Loyalty +40, and they can never be turned.
+7a25bad2	Spend 600,000 cash to marry them to a woman of your clan: lasting Loyalty +15. Requires Loyalty of 40 or more.
+4067c51b	For 150 Prestige, adopt an officer under 25 with Loyalty of 55 or more: lasting Loyalty +20, and they may be named [[heir|heir]].
+2b9780a3	Entrust the heir to a senior minister, who will guide them and stay loyal when they take the throne.
+0e26056d	Spend 500,000 cash to urge an officer under 35 to study: WIT +1, and CMD or POL +1. Once every eight seasons.
+599da1ec	Drive an officer from your service to live as a commoner. Legitimacy −30.
+96918553	Legitimacy −80; everyone's Loyalty −5.
+4eb33a37	Spend Prestige and Coin to call a notable out of retirement. Notables mostly live in retreat near their homes.
+6ab43a60	Enemy officers may be captured in sieges or field battles. You may [[persuade|urge them to submit]], release them, or behead them.
+b7ed1013	Spend 100 Prestige to urge a captive to submit; the [[odds|odds]] depend on their loyalty, their bond with their old lord, and your Legitimacy.
+dd783c7c	Send a captive home: Prestige +30, and their lord's Favor +15.
+cf88712c	Legitimacy −30, Prestige +20. If they are the enemy lord's blood kin or sworn brother, a [[revenge|blood feud]] begins.
+3527b731	Who succeeds when the lord dies. Name a son, brother or adopted son in Decisions; otherwise it goes by seniority. With no one to succeed, the generals choose, and Legitimacy −250. Sons of five or older can inherit, with senior ministers as regents.
+1c4fa1bc	When the lord's blood kin or sworn brother dies at another house's hands: war on them costs no Legitimacy, and the army of vengeance attacks at +10%. When the lord dies, the feud ends.
+fb781d5f	Holding 12, 24 or 36 commanderies, with enough Prestige and Legitimacy, you may rise to duke, king and emperor. Each rank: Coin and Manpower +5%, Support +2, officers' Loyalty +3. Becoming emperor proclaims a new era; doing so while another house holds the Han emperor brings the whole realm against you.
+e154aea4	Whoever holds the commandery where the Han emperor dwells holds the Son of Heaven: Legitimacy and Prestige grow a little each season, wars may be fought "Upholding the Son of Heaven against the disloyal," and you may accept his abdication when you take the throne.
+b0817cc6	Realm Names
+5514a207	Warlords are called by their lord's name plus "Host," as in Cao Cao's Host or Liu Bei's Host, and the name changes when the lord does. The court, rebel armies and tribes go by their names in the histories. After rising in rank, a house takes a dynastic name: Cao Wei, Shu Han, Sun Wu and the rest as in history; other houses take the name of their capital or a great commandery.
+3eb94bc4	Each turn is one season, four to a year. Every house gives its orders at once, and all is resolved together at season's end.
+550e3280	Events
+078af9bb	Famous scenes from the histories and the Romance, shaped by who is where, who still lives, and who is at war with whom; if a person is gone or a land has changed hands, the event does not happen or takes another form. Each option lists its consequences.
+07045fa8	Victory and Defeat
+0e8535ca	When your house and its vassals hold 85% of the commanderies (not counting beyond the Wall), the realm is united. If another house does it first, you lose; so too if your house is destroyed. In the winter of 280, houses are ranked by commanderies held.
+775869ff	Zhongping 1
+995f8d24	184, the Yellow Turban Rebellion: the realm still belongs to Han, and you are a Han subject, following the court against the Yellow Turbans and keeping what you take. Then Zhang Jue dies, Liang Province rebels, inspectors give way to governors, Dong Zhuo enters the capital, and in 190 the east rises and the realm divides.
+be1ad264	Chuping 1
+cae61d75	190, the coalition against Dong Zhuo: the eastern lords swear their oath at Suanzao, and Dong Zhuo drags the Son of Heaven west to Chang'an.
+d71af6cd	Jian'an 5
+00f4b99d	200, the Battle of Guandu: Yuan Shao holds the four northern provinces, Cao Cao holds the Emperor at Xu, and the two titans meet at Guandu.
+ed258be2	Map Modes
+ecfd8637	Switch at top right: Realms, Development, Population, Support, Diplomacy, Supply, Trade.

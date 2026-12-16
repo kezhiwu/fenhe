@@ -1,0 +1,140 @@
+4aa199d6	{0} takes the imperial throne and names the dynasty {1}
+da44b433	Liu Bei Comes to Us
+2ebf5bc5	Beaten in Runan, Liu Bei sends Sun Qian to Jing Province to ask for help. Liu Biao, long familiar with his name, rides out of the city to greet him and treats him as an honored guest. Cai Mao and Kuai Yue counsel in private: Liu Bei is a hero of the age and must not be kept here long.
+0cc79292	Lend him Xinye, and let him hold off Cao Cao in the north
+8a103c45	Xinye goes to Liu Bei, in alliance with us
+f937e58d	Liu Bei guards our northern gate
+ea421a75	Cai Mao Loyalty −10
+a4097f31	Decline politely
+1e9b42d4	Liu Bei Favor −30
+45b463f4	South to Liu Biao
+cda915e9	Runan cannot be held, and Cao Cao is about to march in person. Liu Biao sends envoys to welcome you and offers to lend you the county of Xinye to garrison, holding off Cao Cao in the north.
+b11b20b2	Go south to Liu Biao and garrison Xinye
+1437dcff	Gain the town of Xinye, in alliance with Liu Biao
+075d20e7	All armies move to Xinye; Grain +80, 1.5 battalions newly raised
+7345b73f	Cai Mao and others under Liu Biao grow wary
+39794d57	Stay and hold out alone
+d30d334d	Liu Bei goes south to Liu Biao and garrisons Xinye
+9788389a	Xu Shu Takes His Leave
+72e58165	Cao Cao has taken Xu Shu's mother and writes to summon him. Pointing to his heart, Xu Shu says: "I hoped to build a king's enterprise with you, General, and what I had to offer was this little heart. Now my old mother is captive, and my heart is in turmoil. I would be of no use if I stayed. Here we part." Before he goes, he recommends Zhuge Liang of Nanyang.
+d4884789	See him off with tears
+a077aece	Xu Shu goes north
+4276345e	He recommends the Sleeping Dragon: the three visits cost half as much
+5d9aa7bc	Force Xu Shu to stay
+036914f1	Xu Shu stays, Loyalty −35
+dbb58a77	Legitimacy −3
+2ce6d204	The Northern Campaign Against the Wuhuan
+0e6e681c	The last of the Yuan have fled north to the Wuhuan, and Tadun raids our borders again and again. {0}
+c678fd77	Guo Jia says: "The tribes trust in the distance and will not be on guard. Strike suddenly while they are unprepared, and we can break them at a stroke. In war, speed is everything."
+075311c8	Most of the generals think so long a campaign will wear out the army, and would rather hold fast.
+0b7932b4	Go out through the Lulong Pass and fall on Liucheng
+60bcd761	Grain −150
+d5823df0	Odds 7 in 10: the Wuhuan are crushed and their lands are ours, Horses +20, Tadun slain
+87c32beb	If it fails, the main body loses 2 battalions, morale −20
+7dd4eaba	Guo Jia goes with the army and may fall ill and die in the strange land
+62c0171d	The north is bitter cold; put off the campaign
+e9c71e62	The Wuhuan remain a threat: Support −5 in the commanderies of You and Ji
+c877530f	is cut down by Zhang Liao at White Wolf Mountain
+e6057698	Cao Cao climbs White Wolf Mountain, crushes the Wuhuan, and slays Tadun
+d260da72	The northern campaign against the Wuhuan fails
+5c880a6a	falls ill on the Wuhuan campaign, unused to the land, and dies
+3912a3b1	Hua Tuo
+1f33a016	Cao Cao suffers from head-wind: whenever it strikes, his mind reels and his eyes swim. Hua Tuo's needles bring instant relief. But Hua Tuo, long away from home, wants to go back; pleading his wife's illness, he leaves and does not return. Cao Cao writes again and again, and orders the county to send him, but Hua Tuo, proud of his art, will not stir.
+91b79963	Throw him in prison and have him questioned to the end
+4833b6a8	Hua Tuo dies in prison
+f75bde5f	Cao Cao's lifespan is unchanged
+1d0230a4	Keep him with rich gifts, to tend only the head-wind
+eb34bb8d	Cao Cao may live two or three years longer
+eeb3fc53	Liu Biao Dies
+15ba1188	Liu Biao falls gravely ill and dies of an abscess on his back. Cai Mao and Zhang Yun want to raise the second son, Liu Cong, and the eldest, Liu Qi, is sent away as Administrator of Jiangxia. {0}
+89bf39f5	{0} is at the gates of Xiangyang, and Kuai Yue, Fu Xun and others urge Liu Cong to surrender the province.
+c0830e6a	Raise the second son, Liu Cong
+21ede914	Liu Cong succeeds, backed by Cai Mao and Kuai Yue's faction
+1c65a9d1	Liu Qi holds Jiangxia: 5 in 10 that he breaks away and joins Liu Bei
+1ace652f	Raise the eldest son, Liu Qi
+5b77ac5d	Liu Qi succeeds, as is right and proper: Legitimacy +5
+202bba2f	Cai Mao and Kuai Yue Loyalty −25
+bbe4c869	Liu Cong surrenders the province
+ce62b662	All of Jing Province except Jiangxia goes to {0}
+cbae625f	The Jing Province navy and most officials and officers go over too
+341ab6f7	You keep only Jiangxia, under Liu Qi
+94bdc0d8	died of illness
+2e27dcd8	Liu Cong surrenders Jing Province to {0}
+64bb7d5e	Liu Cong Surrenders the Province
+44835b60	Liu Biao has just died, and Liu Cong, heeding Cai Mao and Kuai Yue, surrenders Jing Province to you. The Jing Province navy and most officials and officers come over; only the eldest son, Liu Qi, falls back to hold Jiangxia.
+0e06f35d	The commanderies of Jing Province become yours
+b7c680ed	The Jing Province navy joins ours
+37ee6c6a	Liu Qi holds Jiangxia and joins forces with Liu Bei
+c3c1871e	Changban Slope
+93937c5a	Liu Cong has surrendered, and {0} gives chase with five thousand picked horsemen, covering more than three hundred li in a day and a night, catching up at Changban near Dangyang. More than a hundred thousand people of Jing Province have fled south with Liu Bei, with thousands of carts of baggage, covering barely a dozen li a day.
+36783d90	You cannot abandon the people; cross south with them
+29ae6d26	Legitimacy +10, Prestige +10
+4e8c8ba5	The main body loses 40%
+b3adb987	Zhao Yun rides alone to save his lord's son: Loyalty +15
+c8f23a9a	Zhang Fei holds the river and breaks the bridge; the pursuers dare not come near
+e2fc7650	Abandon the counties of northern Jing and fall back to Jiangxia
+379cc782	Leave the people behind and ride hard for Jiangling
+cdd0a6e7	The main body is preserved
+e27834a1	Legitimacy −8
+cc26438b	Liu Bei is beaten at Changban and flees south to Jiangxia
+f86d4bfb	The Sun–Liu Alliance
+fbaa5f25	{0} {1} Zhang Zhao and others urge Sun Quan to surrender. {2}{3} argue hard for resistance, and {4} crosses the river to persuade him too.
+5571bf36	writes to Sun Quan: "I have trained a navy of eight hundred thousand, and look forward to hunting with you, General, in the land of Wu."
+f58554d7	marches south with a great army and stands on the Han and the Yangtze.
+be4f8713	the generals
+cd1208ba	 and Zhou Yu
+8e38fb8c	Liu Bei's envoy
+afec161a	Ally with Liu against the north
+7594ac78	Alliance with Liu Bei
+dce199d6	War with {0}
+628499e8	Send envoys to surrender
+fb15503f	Favor +40 with {0}; if at war, make peace
+a857bce3	Prestige −15, Legitimacy −10
+8ef81c99	Debating the Scholars
+f47dcbc0	The northern host has come south, and Jing Province is lost. Zhuge Liang asks: "The matter is urgent. Let me go and ask General Sun for help." And he goes with Lu Su to Chaisang. (Romance: he out-argues the scholars of Wu and goads Zhou Yu into war.)
+a42157e4	Send {0} across the river
+1fd7df20	About {0} in 10 that Sun Quan agrees and an alliance is formed
+27a2b9f1	9
+7db1eeb5	7
+6035b462	We need no one's help
+cd19635d	Sun Quan wavers and does not agree to the alliance
+3d921915	Sun and Liu ally against {0}
+7501eb7b	{0} has {1} battalions at {2}, their warships chained bow to stern. {3}
+7769e59e	Huang Gai says: "They are many and we are few; we cannot hold out long. But look how Cao's warships are chained bow to stern. Fire can break them."
+2535c14c	The generals ask to use fire.
+280a838c	Have Huang Gai feign surrender, and attack with fire
+4e4f333e	Attack with fire
+e55841b3	About {0} in 10 to succeed: that enemy army loses 60% and all its spirit
+2142fb62	8
+3d72c724	6
+55b5369e	If it fails, Huang Gai is killed
+848175d7	Hold Jiangdong
+16d3ce38	The great army sails east down the Yangtze and meets the Sun–Liu allies at Red Cliffs. The northern soldiers are not used to fighting on water and many fall sick. Someone proposes chaining the warships together with iron rings, so that men and horses can walk on them as on dry land. {0}
+d6843d46	(Guo Jia is no longer here.)
+f839ecd8	Chain the warships together
+797e642a	Fighting across rivers +20% (8 seasons)
+7e6e4b90	Wu has veteran river fighters; a fire attack is very likely: this army would lose 60%
+601ad5a4	No one in Wu seems able to use fire
+c310ab3a	Camp apart and advance slowly
+d066211b	Sickness: this army loses 15%
+157bc555	Lead the army back north
+0e7d83b3	The army withdraws to the rear
+23da9956	Fresh Defeat at Red Cliffs
+d5f59dc9	One great fire at Red Cliffs, and {0} is routed and retreats north
+dc92de43	Disaster at Red Cliffs
+a1e83c83	The southeast wind is blowing hard. Huang Gai leads ten warships packed with dry brushwood and straw, soaked in oil, pretending to come over in surrender. Two li from the northern fleet, every ship is set alight at once; with fierce fire and a fierce wind they fly like arrows from the string into the northern line, burning the warships to nothing, and the blaze spreads to the camps on shore.
+78db24c2	This army loses 60% and withdraws to the rear
+8cf6bab6	Prestige −20
+f6a3c035	is found out in a false surrender and dies fighting
+1c13665e	The Fire Attack Fails
+1d590b65	The Chained Fleet
+73ba3472	The Huarong Road
+772054da	(Romance) Fleeing by the Huarong road, Cao Cao and his exhausted men run straight into Guan Yu and five hundred blades barring the way. Cao Cao bows from the saddle and pleads: "General, do you remember when you passed five gates and slew six generals?" Guan Yu is a man to whom loyalty weighs as heavy as a mountain…
+7b8d544f	Capture and kill Cao Cao
+c9e42864	Odds 4 in 10: Cao Cao is captured and killed (his heir succeeds, and the Cao swear a blood feud against you)
+6fe7dc6d	Guan Yu Loyalty −10
+aa85db6f	For old kindness's sake, let Cao Cao go
+a6de91c1	Favor +30 with the Cao
+1991bba1	Guan Yu Loyalty +10, Prestige +5
+0bfff253	is killed by Guan Yu on the Huarong road
+0cc60b36	Cao Cao escapes by the Huarong road

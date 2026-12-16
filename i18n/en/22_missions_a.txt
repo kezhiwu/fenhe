@@ -1,0 +1,160 @@
+d051e2b5	Hold {0} commanderies
+337780af	Hold {0}
+4247b7bb	Hold {1} of {0}
+2c65477c	All of {0} under one rule
+684ca617	Hold an entire province (at least 3 commanderies)
+1412fd52	Have an ally
+c7f4848d	Have {0} allies
+b303c5e4	Serve a lord as vassal, or ally with one
+dbe1d2a3	Have {0} vassals
+17a9ad3d	Rise to King
+d5177a8e	Take the imperial throne
+bbfbe660	The Son of Heaven is in your hands
+b1a0c261	{0} officers in your service
+1c60c394	{0} in your service
+2a102b33	{1} of {0} in your service
+26bceb18	{0} lives and serves no one else
+215cc26d	Win {0} battles in all
+39c70604	Field {0} battalions
+8cfe6382	Grain stores of {0}
+27d5a7aa	Hold {0} {1}
+30f4d7cf	 or 
+e98f7bb3	Build {0} {1}
+c4f2ae6c	Average Support of {0} across commanderies
+1763267a	{0} destroyed or submitted
+1047d729	{0} is still lord
+bc0f1186	Not at war
+6405e692	, and 
+ec7f383e	, or 
+f9f64a2e	Encourage Farming and Sericulture
+792debc0	Send envoys through the counties to urge the people to the plow.
+023c1c8b	Ready the Army
+f64f45e3	Drill the soldiers, repair the weapons.
+bda229fc	Summon the Worthy
+1040d07c	Build a terrace for the talented, and leave a seat waiting.
+8e968a89	Build Waterworks
+9acb30bc	Cut canals and bring the water, turning salt flats into good fields.
+83e863fe	A Place to Stand
+d64ca725	Only with a base of one's own can one think of advancing.
+dda6bb1c	A Base of Our Own
+eb26dae4	Found Schools
+cda20067	Establish teaching posts in every commandery, with masters of the classics to teach.
+b47a0944	High Walls, Deep Granaries
+04476178	Only when the granaries are full can one plan far ahead.
+4a4995ef	High Walls, Deep Granaries
+e3a710ef	The Kingly Way
+9a21676d	Win men by virtue, so they submit gladly from the heart. Excludes "The Way of Force."
+efac4b0e	The Way of Force
+8c53633b	Use strength under the cloak of benevolence: whoever has the strongest troops and horses becomes Son of Heaven. Excludes "The Kingly Way."
+e85c45a8	A Hundred Thousand Under Arms
+a35fb7c5	With picked troops and ample grain, one may go anywhere under Heaven.
+2b302b49	The Way of Keeping Armies
+45e22207	A Realm of One's Own
+889b82da	Spanning provinces and linking commanderies, a power in the land.
+c9117374	Befriend the Far, Strike the Near
+df82f5ba	Make friends far away to master enemies close at hand.
+5d904038	Lord of a Province
+0d14d14b	A whole province, firmly in hand.
+98fd2909	Found a Duchy
+f55686a4	Found a state with its altars, open a ducal office with a full court.
+8e52d4f9	Founding the State
+5a17e8a3	Where the Son of Heaven is, there legitimacy lies.
+e8d7dfb3	The Son of Heaven at Our Side
+0e953e0f	The Lords Come to Court
+19086ed8	The lords bring tribute and call themselves our subjects.
+e52508cb	One Third of the Realm
+8dcdffa2	Hold a third of the realm, enough to contend for the rest.
+bca3ed50	One of Three
+77f8c39b	Face South as King
+8f5bf6e7	Receive the Nine Bestowments and take the title of king.
+5b04e50b	The Kingly Enterprise
+c5793d6d	Receive the Mandate of Heaven
+5dca6eb9	Accept the abdication, ascend the altar, proclaim a new reign.
+3a87fb25	The Mandate
+7fb93316	All Within the Seas as One
+9234bfc2	The four seas one family, and all under Heaven give their hearts.
+89f1b25f	The Oath of the Peach Garden
+4e9d5b4e	"We do not ask to be born in the same year, month and day; we ask only to die in the same year, month and day."
+bbeb2ded	The Peach Garden Bond
+369af164	Volunteers Against the Rebels
+a615a434	Lead the village volunteers to war, and let merit slowly build.
+dc4f38e1	The Volunteers of Zhuo
+36d6a7f3	Benevolence Known Across the Seas
+974a6154	Generous and kind; the people's hearts turn to you.
+8fb6e7dc	A Name for Benevolence
+56f1abbd	Under Another's Roof
+44a5e17f	Lean on a strong patron, hide your light, and wait for the moment. Excludes "A House of One's Own."
+87f5f3b8	Hiding One's Light
+13266bcb	Take Xu Province
+d0b0968b	Gravely ill, Tao Qian offers Xu Province three times.
+f4ff8825	The Mi Family Fortune
+8ecbace5	Hearing of the Sleeping Dragon, go three times before meeting him.
+4a6f863a	The Longzhong Plan
+a7a763d7	"Take and hold Jing and Yi, guard their mountain barriers…"
+1224e6bc	The Longzhong Strategy
+82546960	Hold Jing Province
+e17ff7a5	Jing Province holds the Han and Mian to the north and reaches the profits of the southern sea: a land made for war.
+8b212a99	The Hosts of Jing and Chu
+7d377d4a	Yi Province is walled by passes, with a thousand li of fertile land: the Land of Abundance.
+b90f8234	The Land of Abundance
+54feaf87	King of Hanzhong
+4ba6bab5	Take Hanzhong and rise to King of Hanzhong.
+5b2722c5	King of Hanzhong
+f22896e3	The Five Tiger Generals
+559c95ff	Guan, Zhang, Zhao, Ma and Huang, the Five Tigers side by side.
+9e2cd4fe	A House of One's Own
+e74fa15d	How can a true man live forever under another? Take land and stand alone. Excludes "Under Another's Roof." (Fantasy path)
+37d1d657	The White-Plumed Guard
+db137b7d	Take You and Ji in the North
+8bef255e	Return home to Zhuo and gather the knights of Yan and Zhao. (Fantasy path)
+cda27441	Knights of Yan and Zhao
+39d00fa8	Chase the Deer Across the Central Plains
+54c65a37	Lead your armies south and contend for the Central Plains. (Fantasy path)
+b7c3da49	Return to the Old Capital
+a5deaadb	Clear the palace and return the court to Luoyang. (Fantasy path)
+a819e7fb	Restore the House of Han
+26db7c97	The work of Emperor Guangwu, seen again in our day. (Fantasy path)
+ff1bedde	Raising Troops at Chenliu
+49c2d7ea	Spend the family fortune and gather a righteous army.
+9ee4f32f	Family Fortune for Soldiers
+b2fd5a07	Bao Xin and others invite Cao Cao to be Governor of Yan Province; he breaks the Qing Province Yellow Turbans and takes their best men.
+a987e444	The Qingzhou Army
+ab4323cf	Tiger and Leopard Cavalry
+b4419d0c	Choose the fiercest men in the realm and put kinsmen in command.
+513f363c	Receive the Son of Heaven at Xu, and hold the Emperor to command the lords. Excludes "Take the Realm by Force."
+efff17d9	A Just Cause for War
+c5ba9544	Military Farms at Xu
+51e13470	Settle people on farms around Xu and harvest a million bushels.
+4caeeb6c	Talent above all: whomever I find, I will use.
+a87ff061	Fight the decisive battle with Yuan Shao at Guandu.
+15db6af9	The Might of Guandu
+37d8cd57	Pacify the North
+8f795888	Sweep away the Yuan and take all of Ji Province.
+859caa67	The Hosts of the North
+1ea5804d	Raise the Bronze Sparrow Terrace at Ye, where men of letters gather.
+1d4bfd4f	The Spirit of Jian'an
+a95a349a	Go out through the Lulong Pass, climb White Wolf Mountain, and slay Tadun.
+4bb1ff7b	Wuhuan Shock Cavalry
+85f92583	The Southern Campaign Against Jing
+5218848e	Liu Cong surrenders the whole province, and its river navy is ours.
+267f100b	The Jing Province Navy
+f7764f2e	Duke and King of Wei
+e1ea639b	Accept enfeoffment as Duke of Wei and the Nine Bestowments.
+399ca670	The State of Wei
+2e76f097	Take the Realm by Force
+b190393f	"Better that I wrong the world than the world wrong me." Leave the Emperor be and take the realm by force of arms. Excludes "Receive the Son of Heaven." (Fantasy path)
+b047a49e	Take Guanzhong in the West
+d696c7c1	First secure Guanzhong, and from the fastness of Xiao and Hangu look down on the realm. (Fantasy path)
+b77009b6	The Iron Cavalry of Xiliang
+78df66a8	Emperor Wu of Wei
+8c20ec32	"If the Mandate rests with me," then I will not stop at being King Wen of Zhou. (Fantasy path)
+509a62fe	The Mandate of Wu of Wei
+4c532905	March on Luoyang against Dong Zhuo, and find the Imperial Seal in a well.
+fa987565	The Seal in Hand
+ad9cb215	Pacify Jiangdong
+b7d2b4a3	Cross the river and fight from place to place, breaking all who stand in the way.
+ca7e0bce	The Sons of Jiangdong
+1ea0b8f3	Subdue the Shanyue
+a9484476	Push deep into the mountains, and take their strongest men as soldiers.
+dacf9036	The Troubleshooters
+53fb492f	Shanyue Elite

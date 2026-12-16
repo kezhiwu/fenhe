@@ -1,0 +1,182 @@
+609f60f1	Guan Yu has marched north against Fancheng, leaving Jiangling thinly held. Lü Meng pleads illness and returns to Jianye, and Lu Xun takes his place, flattering Guan Yu with humble words and rich gifts until he grows careless. Lü Meng hides his best troops in the holds of his ships, dresses the oarsmen in white as merchants, and travels day and night, taking every one of the watch posts Guan Yu set along the river.
+96535933	Cross the river in white and seize Jing Province
+e1fd7ba4	Nanjun, Gong'an and nearby lands become yours; war with Guan Yu's lord
+530fc57f	If Mi Fang and Shi Ren are there, they will most likely open the gates and surrender
+085d7a99	Caught front and back, Guan Yu may flee to Maicheng
+e19799b6	Keep the alliance
+122ee968	Favor +10
+920d5754	Stirrings in Jiangdong
+d45cc70a	Spies report: Lü Meng of Wu has gone back to Jianye pleading illness, and young Lu Xun has replaced him. Lu Xun writes to Guan Yu in the humblest terms. Guan Yu, much relieved, lets down his guard and draws part of Jiangling's garrison north to Fancheng.
+b92067ca	Send troops back to hold Jiangling
+2b2d560a	Guan Yu's force sends 3 battalions back to hold Nanjun
+61d14ea1	Wu will most likely not dare to strike
+7632d41c	Lu Xun is a mere boy; why worry?
+bc44290a	6 in 10 that Wu seizes Jiangling
+ff406de3	When word comes of Guan Yu's death, Zhang Fei weeps day and night until his robes are soaked. Zhang Fei honors gentlemen but has no pity for those beneath him; he often flogs his soldiers and then keeps them close at hand. {0} has often warned him: "Your punishments are too harsh. You flog your soldiers every day and keep them by your side. That is the road to disaster."
+07b9d180	Order Zhang Fei to treat his men kindly
+a56c217d	Still 2 in 10 that Zhang Fei is murdered by his own men
+16573b26	Too eager for revenge to care
+54157833	6 in 10 that Zhang Fei is murdered by his men Zhang Da and Fan Qiang
+9de6f10d	Avenge Guan Yu
+1be6aa8e	is murdered by his men Zhang Da and Fan Qiang
+836c23ea	Burning the Linked Camps
+315cd6cf	The Shu army stretches its linked camps seven hundred li around {0}, palisade after palisade. It is high summer, and the Shu troops have moved their camps into the woods to escape the heat. Lu Xun says: "I have found the way to break them." He orders every soldier to carry a bundle of thatch, and attacks with fire.
+d305fe88	Odds 7 in 10: the Shu army is crushed; this army loses 70%, and its general may be captured
+9662400d	Hold fast and do not come out
+bc760c27	Our great army is camped at {0}; the Wu army has held fast without coming out for seven or eight months. It is high summer, the soldiers suffer in the heat, and the generals ask to move the camps into the woods, against the hills and by the water.
+9d19e676	Camp among the woods against the hills
+c80a088f	With Lu Xun in Wu, 7 in 10 of a fire attack: this army would lose 70%
+aeaf9c7c	Move the camps onto open ground and keep strict watch
+241378d3	This army: morale −15
+edddb6a1	The Wu fire attack fails
+06afb070	Lu Xun burns the linked camps for seven hundred li, and the Shu army is routed
+33d4e5d9	Defeat at Yiling
+9b05ed01	With fire, the Wu army breaks more than forty camps in a row; the Shu army collapses and tens of thousands die. Liu Bei falls back to Ma'an Hill, rings it with guards, flees by night, and only barely reaches Baidicheng.
+00fc6073	This army loses 70%
+6bc0a008	Entrusting the Heir at Baidi
+634edc5a	Gravely ill at Yong'an, Liu Bei summons the Chancellor, Zhuge Liang, to entrust him with what comes after: "Your talents are ten times Cao Pi's; you will surely bring peace to the state and finish the great work. If my son can be helped, help him; if he proves unworthy, you may take the throne yourself." Weeping, Zhuge Liang replies: "I will give all my strength, loyal to the end, until death and only death!" {0}
+26b5b257	He also tells {0}: "When you work with the Chancellor, treat him as you would your father."
+54b39c53	Gravely ill in the palace at Yong'an, Liu Bei summons his ministers to entrust them with what comes after: "Do not do evil because it is small; do not neglect good because it is small. Only worth and virtue win men's hearts."
+259c2b2f	Entrust the heir to Zhuge Liang
+eb258428	Liu Bei dies, and the heir succeeds
+a2d4684a	Zhuge Liang is entrusted with the heir: lasting Loyalty +30, appointed Chief Clerk
+83eb9fde	Entrust the heir to Zhuge Liang and Li Yan
+023b8ef3	Zhuge Liang and Li Yan are both entrusted with the heir: lasting Loyalty +30 each
+aafd2f3c	Entrust the heir to {0}
+4b16a2d8	passes away
+7b050a02	{0} is entrusted with the heir: lasting Loyalty +30
+5b74c36a	There is no one to entrust
+bb6d2ef2	dies of illness at Baidicheng
+7a3fd8f5	The Han Emperor Abdicates
+fdfa930a	Emperor Xian of Han
+aa4098ca	Seeing that all hopes now rest with {0}, the Han emperor gathers his ministers, reports to the ancestral temple, and sends envoys bearing the seal and ribbons to yield the throne. The edict reads: "The Mandate of Heaven now rests upon you; hold fast to the true middle. The heavenly fortune of Han ends here."
+b92a1819	Accept the abdication and take the throne
+049708e3	Rise to emperor; the Han is ended
+c6519d30	Legitimacy +10
+f11a3753	Decline three times and do not accept
+04ef2a89	Legitimacy +5, Prestige +10
+e54a2129	The Ministers Urge the Throne
+a6a67ebf	Rumor says the Han emperor has been murdered, and Liu Bei holds mourning for him, granting him the posthumous title Emperor Xiaomin. The ministers memorialize: "Cao Pi has usurped the throne, murdered his sovereign and destroyed the House of Han… Your Majesty should take the imperial throne and carry on the work of Gaozu and Guangwu, to the great good fortune of the realm."
+ca4afe5b	Take the throne and continue the line of Han
+0870913d	Rise to emperor; the dynasty is named Han
+8d1c01fa	Keep the mourning and do not take the throne
+eacba18a	Seven Times Captured, Seven Times Freed
+c9181d8a	The commanderies of Nanzhong rise one after another, and Meng Huo has long had the respect of Yi and Han alike. Ma Su says: "Nanzhong trusts in its rough country and distance, and has long refused to submit. In war, to attack the heart is best and to attack the walls is worst; to win their hearts is best, to win by arms is worst." (Romance: seven times captured, seven times freed)
+d42d5f3f	Attack the heart: seven times captured, seven times freed
+855eaa3c	Grain −200, Coin −80
+a0840b5a	The Ailao, Gouding and Zuodu peoples submit
+c278aa04	Support +25 in the commanderies of Nanzhong; Meng Huo joins us
+594f0c79	Awe them with force
+0914b2c0	Support −10 in the commanderies of Nanzhong
+d4b02b57	Meng Huo is captured seven times, and Nanzhong is pacified
+95fa5431	The Memorial on Going to War
+935ca725	Zhuge Liang presents his memorial on going to war: "I was a commoner, tilling the fields in Nanyang, seeking only to stay alive in a troubled age, with no wish to be known among the lords. The late emperor did not scorn my low station, but humbled himself to visit me three times in my thatched cottage… Now the south is settled and our arms are sufficient. We must lead the three armies north to pacify the Central Plains, restore the House of Han, and return to the old capital."
+5cc5d882	Grant him the northern campaign
+9b33e9ff	Zhuge Liang takes command of the largest army
+41bb8c50	War with Wei (if not already at war), attack +10% (12 seasons)
+dd4e2e11	Let the people rest and recover
+78dbbeaa	Support +5 in every commandery
+a7c5d18c	Zhuge Liang Loyalty −5
+e6b5dc19	The Northern Campaign
+258ee18e	Zhuge Liang presents his memorial and marches north on the Central Plains
+73c2ce71	Zhuge Liang marches out by Mount Qi, and the three commanderies of Nan'an, Tianshui and Anding rise against Wei and come over to Shu. A great general is needed to lead the vanguard and hold Jieting. The veterans Wei Yan and Wu Yi are both at hand, and everyone says one of them should lead; but Zhuge Liang overrules them all and promotes Ma Su.
+1d138562	Use Ma Su
+1cff2a87	5 in 10: Ma Su ignores Zhuge Liang's orders, leaves the water for the hilltop, and is routed: main body loses 30%
+df99596a	5 in 10: Jieting holds, Prestige +10
+5671e8df	Use a veteran
+5b3fc0a9	Holds steady; nothing happens
+062ff35f	Ma Su loses Jieting
+d8cf5011	The Empty Fort Stratagem
+de8e49a4	(Romance) With Jieting lost, {0} swarms toward Xicheng with a great army. Kongming has no general by his side, only a handful of civil officials, and half his five thousand men have already gone ahead with the grain.
+3ca107ea	the Wei army
+a6acf092	Throw open the gates and play the zither on the wall
+72745e23	Odds 8 in 10: fearing an ambush, the enemy withdraws; nearby enemy armies morale −30, Prestige +15
+84d0963c	If the ruse is seen through: the army with Zhuge Liang loses half
+10116aad	Abandon the city and fall back
+1af0eb3c	The army with Zhuge Liang: morale −15
+a4801ec5	Zhuge Liang turns back the enemy with an empty fort
+99891272	Executing Ma Su with Tears
+6c82f6fc	Back in Hanzhong, Zhuge Liang has Ma Su executed to answer to the army. Jiang Wan says: "To kill a man of such wit and resource while the realm is still unsettled, is it not a pity?" Weeping, Zhuge Liang replies: "Sun Wu could win throughout the world because he enforced the law without fail… If we abandon the law itself, how can we fight the traitors?"
+63b7ea17	Execute him, with tears
+5e7f6643	Ma Su is executed
+c29917a4	Legitimacy +5, the generals' Loyalty +3
+6838b8c3	Spare him for his talent
+f3439535	Ma Su Loyalty +15
+cbd2bd93	The generals' Loyalty −5
+d84d6ef0	is executed for losing Jieting
+d98c8794	A Star Falls at Wuzhang Plains
+d24b9ed1	Zhuge Liang offers battle again and again, but {0} holds fast and will not come out. In the eighth month of the year, Zhuge Liang falls gravely ill and dies in camp, aged {1}. {2}
+f4069c8b	the enemy
+3c7e68ef	(Romance: the Shu army turns its banners and beats its drums as if to strike back, and Sima Yi hastily withdraws, not daring to pursue. The people say: "A dead Zhuge scared off a living Zhongda.")
+1b1de914	Keep the death secret and bring the army home
+98d23c81	Zhuge Liang dies
+3b449bca	The armies withdraw safely; nearby enemy armies morale −15
+c2c2f828	Announce the mourning to the whole army
+bc255018	Legitimacy +5, our armies' morale −10
+2843035f	dies of illness at Wuzhang Plains
+0504ba1f	Wei Yan's Revolt
+00e62468	After Zhuge Liang's death, the Chief Clerk Yang Yi leads the army home. Wei Yan refuses to accept it, races south ahead with his own troops, burns the plank roads, and the two of them accuse each other of rebellion, their urgent memorials arriving one after another in a single day. (Romance: "Who dares kill me?" Ma Dai answers by cutting him down.)
+d2d60ed7	Believe Yang Yi: have Ma Dai cut down Wei Yan
+532cb954	Wei Yan is killed
+750fc74e	Yang Yi Loyalty +10
+db8e3dd8	Believe Wei Yan: strip Yang Yi of rank
+2349a466	Yang Yi is banished
+cb04473c	Wei Yan Loyalty +15
+e9348cb4	is cut down by Ma Dai
+536e38cd	The Incident at Gaoping Tombs
+475e919c	The General-in-Chief, Cao Shuang, has seized power, and the Grand Tutor, Sima Yi, stays home pleading illness. When Cao Shuang and his brothers accompany the Emperor to pay respects at the Gaoping Tombs, Sima Yi closes the city gates, seizes the arsenal, and memorializes for their dismissal. The Minister of Agriculture, Huan Fan, escapes to Cao Shuang's camp and urges him to take the Emperor to Xuchang and summon troops from every quarter. Cao Shuang hesitates: "Even if I lose my office, I'll still be a rich man."
+8815a0b1	Cao Shuang gives up his command
+1f208809	Cao Shuang is executed, and Sima Yi rules
+b425ec63	Legitimacy −10
+1c48054a	The Sima may one day take your place
+bd68d23d	Follow Huan Fan's plan: take the Emperor and move against Sima
+433d2d5e	5 in 10: Sima Yi is defeated
+3aa14d26	5 in 10: it fails anyway; Cao Shuang is executed, Legitimacy −20, and the Sima rule
+658e9e42	is defeated and executed
+9841b1fd	Huan Fan's plan succeeds; Sima Yi is defeated and executed
+505eb6c0	is executed with three generations of his kin
+c3a82f30	At the Gaoping Tombs, Sima Yi destroys Cao Shuang and seizes the court
+701b4fcd	Abdication to Jin
+5d8e5ec6	The deeds of {0} overshadow the realm, and the ministers urge {1} to abdicate. Yao gave the realm to Shun, and Shun to Yu; the Mandate of Heaven never stays with one house forever.
+a731cf18	our sovereign
+91d6b575	{0} becomes the new lord, and the dynasty is renamed Jin
+39dd6a43	Destroy the Sima
+5d4ee18a	5 in 10: the Sima are put to death, Legitimacy +10
+4b721abf	5 in 10: you are murdered instead, and the Sima take the throne all the same
+fd97ae73	is put to death
+3d97f3da	The ruler of Wei destroys the Sima
+01c3e6aa	Abdication of the Old Ruler
+2af4fe2b	Jin
+64a5a96a	{0} abdicates, and {1} takes the throne, naming the dynasty Jin
+788ef888	the old ruler
+7ba5307b	The Struggle of the Two Palaces
+f81ad145	The Crown Prince, Sun He, and the Prince of Lu, Sun Ba, vie for favor, and the whole court splits into two camps. Lu Xun memorializes forcefully on the difference between heir and lesser son, but Sun Quan sends men again and again to rebuke him.
+55e8f189	Depose the Crown Prince and order the Prince of Lu to die
+ee555848	Legitimacy −10, officers' Loyalty −8
+3108090f	5 in 10 that Lu Xun dies in bitter rage
+1a63c336	Stand by the Crown Prince, Sun He
+5eed376a	Sun He is heir, Legitimacy +3
+c6ae8ee0	The three ministers who backed the Prince of Lu: Loyalty −15
+0421a579	dies in bitter rage
+3c23aac9	Crossing at Yinping
+f388fba8	Deng Ai takes the Yinping track through more than seven hundred li of empty wilderness, cutting through mountains and building plank bridges. The peaks are high, the gorges deep, the going perilous, and with the grain nearly gone they are often at the brink. Deng Ai wraps himself in felt and rolls down the cliffs; the soldiers follow one by one, clinging to the trees and hugging the rock.
+39cd8f54	6 in 10: the surprise force takes Fu and bears down on Chengdu; defenders morale −20
+521340d6	4 in 10: trapped in the gorges, the surprise force loses most of its men
+3df8313c	Join the other armies against Jiange
+42e3c564	Deng Ai crosses at Yinping and falls on {0}
+9f720002	Deng Ai's surprise force is trapped in the Yinping gorges
+d54953fb	Wang Jun's Towered Ships
+f5f60c94	Wang Jun builds great ships lashed together, a hundred and twenty paces square, each carrying more than two thousand men. Wooden walls rise on their decks, with watchtowers and gates on every side, and men can ride horses across them. Never has there been such a fleet. ("Wang Jun's towered ships came down from Yi; the royal aura of Jinling dimmed and was gone.")
+3fbc6b57	Send the towered ships down the river
+1a778997	Fighting across rivers +20% (12 seasons)
+78d2f294	Support −20 in the enemy's Jiangdong commanderies
+58720011	Take it slowly
+e08d8060	Lü Meng crosses the river in white and seizes Jiangling
+db067754	flees to Maicheng, is captured and killed
+3cd5534b	dies alongside the father
+744a5ddd	Jing Province Lost Through Carelessness
+9f76e044	Lü Meng of Wu crosses the river in white and seizes Jiangling{0}.
+b6c6cf85	. Caught front and back, Guan Yu flees to Maicheng, is captured by Wu's generals, and dies rather than surrender
+92e61edc	, and Guan Yu's troops lose heart
+8f9c88b1	The Nanjun region passes to Wu
+b38147eb	War with Wu

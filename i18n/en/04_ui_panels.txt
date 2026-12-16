@@ -1,0 +1,175 @@
+f466e376	Commandery seat
+67fa410e	County town
+20abb695	Tribe
+50e7045d	{0}. {1}: {2}. Pay {3} to break ground; while it rises, laborers from every commandery lend a hand ({4}% of their Works). See [[wonder|Wonders]].
+5c8b7250	Once restored
+5fdb922f	Once complete
+a34fdc30	Tap to view this house.
+1df17918	 · beyond the Wall
+1f787024	 · {0} · seat at {1}
+404e01be	 · under {0} · {1}
+1eb329a2	 · capital
+99c3c384	 · formerly of {0}
+6c14bd7f	Close
+d3598f5c	{0}, room for {1}
+87be3f5a	{0} men
+4b676680	Level {0}
+07964d4e	Besieged
+806c64f6	Specialty · {0}
+9c5fa3ee	Price {0}
+0948ec2c	{0}. Holding a source grants: {1}.
+a5ce1ab6	{0} Coin
+5d5cc7ff	 (restoring)
+7c9647b5	Supply
+27696763	This land can feed {0} men
+ee521f1f	Local
+28aff6aa	Carried by supply line
+bd84e5ea	From the granary
+aa48e42b	{0} stages
+980bf200	Can feed
+cbe83783	Advance
+daa0cd98	Set as the target of a [[front|field host]], which pushes on toward it each season.
+27ffb75a	The whole commandery is ours
+ebe66cba	Commandery town
+72807650	Tribe
+831d5ebe	 · {0} level {1}
+c7040dd6	Unimproved
+4f7fe106	Worked
+5708fbb1	Untended
+86cbdde5	 · defender +{0}%
+db4e81cb	Works {0}{1}
+f666866f	, Coin {0}
+bb827b37	Three projects already queued
+1a3a1d75	 level {0}
+ec345d1e	Time
+8b8b00ed	Works per season {0}
+e21b3dc7	This city
+03997bc7	Laborers from all commanderies
+d8858431	{0} seasons
+4f857498	Hurry
+49533a3a	Pay {0} to finish at once
+4d0b4688	Cancel
+40975714	Withdraw the project
+e70cf9d4	The Coin paid to begin is refunded; Works already spent are not.
+3799cb9c	Withdraw
+666e3f7b	Relief
+5455aadd	→ Support +
+810768df	Settle people
+a91763cb	→ Population +
+cc38bc77	Raise troops
+5ef1e9ba	Muster here
+6e6ef28c	Open the Military page, raise troops by [[template|formation]], and assemble them in this commandery.
+40cf28b6	The city is besieged; no muster possible
+ee33681f	{0} men can be raised this season
+119a928c	Administrator
+c69057a3	{0}, holding it concurrently (POL {1})
+6ef00f39	Vacant
+6a3cd730	Appoint at {0}
+5989d6a8	{0} POL {1}
+e49ec73e	Output {0}% · Support {1}
+dc9bcdb0	Masterless land · garrison of {0}
+3da00b28	Masterless land
+ea4cf73a	Send troops to take it; no declaration of war is needed.
+b9d68bc2	Administrator {0} (POL {1})
+695b0b5c	Our scouts have not reached it; the garrison is unknown
+d0e89cc9	Support and output in detail
+02d4dff8	Support · {0}
+28b3249d	Support and the Administrator
+8a0eeb11	Feeding the people
+6e389982	Growth
+c1c51a97	Ours
+c95bd56a	Truce {0} seasons
+bebe6bdd	Favor {0}
+7a56c6a9	Attack
+59446786	Move
+0dd6485a	 (lord)
+b218a814	Stationed
+26df2f2f	CMD {0} · VAL {1}
+6b977010	This land feeds {0} men; {1} are stationed
+8213e6ae	Orders:
+ef6c8da9	Hold fast instead
+fb136a3b	Keep out of hosts
+e026a1cd	+ New field host
+76bca6c0	, first take
+5fc18c13	 (last season: {0})
+6adc5345	No target yet
+e716c60d	Attack {0}
+563db81e	Our strength
+a3f45cc0	Defenders' strength
+27a12025	Move to {0}
+2cb8d248	Masterless · 
+8c704236	We far outnumber them
+238334c3	Advantage ours
+1d5580f9	Evenly matched
+e4da31ce	The enemy is stronger
+a69ce2a7	General
+72077749	None
+b1258661	{0} CMD {1} VAL {2}
+ba8f4f68	Merge
+c467bcb0	Absorb {0} armies here
+a833f85b	Fold our other armies in this commandery into this one.
+9befc95f	Split
+251966e5	Split off half
+ccabca8d	Too few troops
+9ec669da	Split off half the troops as a new army.
+3477f8bb	Dismiss
+0a8733bc	Manpower +{0}
+3ca269be	Disband this army; half the soldiers return to [[manpower|Manpower]].
+7a3bf42a	Refill
+fa52589d	Refill to "{0}"
+b720fa02	Draw {0} men from across the realm
+a7c16b67	{0} {1} men
+f3a265de	{0}Defensive strength here about {1}
+43147e94	Enemy · 
+ef20a953	 · capital
+32a6a101	)
+84f33a16	 · minor house
+c7a431e6	This house has fallen
+37e311f7	Scouts estimate {0}
+8eeff8b8	Statecraft acquired
+2f9578ae	{0}
+46d519b0	War weariness {0}
+d9f1e6d2	Threat
+26cbeb31	The Son of Heaven is here
+d0867b9a	Vassal of
+0327f382	Vassals: {0}
+571461b7	Heir: {0}
+8352e0ea	{0} (age {1})
+ed680f15	Sworn to avenge blood: {0}
+f2bdc852	 seasons
+0c4c3b0e	Peace
+c69119b7	War score {0}
+1cbd1eb5	Strength ours/theirs {0}%
+15043d66	Balance of strength
+376f81a4	Our military strength as a share of theirs, weighing battalions, morale and commanderies.
+686b703f	at
+dabc3369	as hostage (
+ee43c65f	 seasons)
+11eb52e3	Declare war
+ec0ba449	Just cause: {0}
+601960f4	No just cause
+2ba97dd4	Cause for war: {0}
+138fd307	Fold the treaty
+4d195159	Sue for peace
+c9b567e1	Prestige suffers; their Favor −40.
+9ca0e7da	Send gifts
+191d6279	Urge them to submit
+1dc724d0	Annex
+4c5f0c2a	Independence
+67898307	Rise and stand alone
+fd483b78	Go to war with your overlord and throw off vassalage.
+e0855f79	Ask them to attack {0}
+bb8f6868	Their enemies: {0}
+521b3c90	Worth {0} war score
+954ed434	{0} as hostage
+f2641b3b	Treaty
+adaeb122	The number beside each term is its weight in [[warscore|war score]]. When "Will to make peace" is positive, the other side is still willing to give up that much more.
+5b101959	Will to make peace {0}
+db652360	Demand from {0}
+a3f51681	We cede
+dd40f638	White peace: each keeps what it holds
+c194be13	Draft one at their bottom line
+5574864d	Propose treaty
+afb80736	Propose white peace
+601950a7	+400 Manpower each season per level; this commandery can raise 1 more battalion a season; new recruits' morale +10
+21897591	 · drawn from the {0} nearest places, mustering at {1}

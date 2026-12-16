@@ -1,0 +1,155 @@
+2f177094	The natural fortress of Chenggao, eastern gate of Luoyang
+5ed99d4b	Here Cao Cao built ramparts to hold off Yuan Shao
+f26d6469	Southern Xiongnu clans live among the Han
+3a236c35	The Pu crossing
+580e11b7	Eastern gate of Guanzhong
+4ec0e2e2	Southern gate of Guanzhong, leading to Nanyang
+180ea69e	Site of Dong Zhuo's Mei Stronghold; the Wuzhang Plains lie to the south
+cbe7d6c0	Commands the Chencang road
+3dbf0f35	Ancestral home of the Xun, Guo, Zhong and Chen clans
+6ee31312	Where Liu Bei and Liu Pi gathered their followers
+512b5a24	Ancestral home of the Cao and Xiahou clans
+f591655f	Suanzao County, by the Yanjin crossing
+f91f212e	The White Horse Ford, where Yan Liang besieged Liu Yan
+c008bc37	A crossing on the north bank of the Yellow River, where Yuan troops camp
+d875bcf8	Court of the Southern Xiongnu chanyu
+c51b3ca2	Mount Baideng lies to the east
+02e7b7f1	Ancestral seat of the Mi clan
+95b9605c	A pass through the Yan Mountains
+12aeea2f	The old Baitan road to Liucheng
+ed1a7bc2	Where Gongsun Du rose
+d5216f8e	The Liaodong Dependency, held by Supuyan of the Wuhuan
+23a2481e	Wasteland south of Tunyou
+a7e2d184	Northern gate of Guanzhong
+6a65d0eb	Song Jian styles himself King Who Pacifies Han
+1aba327d	Mouth of the Long Mountains road
+7c2a0422	The Qishan fort, which every road out of Longyou must pass
+fa83940b	A garrison town on the shore of Lake Juyan
+ae30fea3	West through the Yang and Yumen passes lie the Western Regions
+e1a4a451	Mount Dingjun lies to the south
+696da827	Held by the powerful Shen clan
+44e71c29	The Baishui Pass lies to the north
+7b5e25b8	The sword-gate of Jiange
+e2f01387	Home of the Cong people
+133c4f81	Rich in salt and iron
+c44b243d	Home of the great families of Nanzhong
+9f875679	Liu Biao's northern border, where Liu Bei once camped
+0c016d9d	Changban lies to the north
+e2a112fa	Eastern mouth of the Three Gorges
+cdd8f416	South bank of the Yangtze, facing Wulin
+46ffdf26	The Wuxi Man roam here
+d187cda2	Mouth of the You River
+4aa16842	Newly built by Liu Fu, Inspector of Yang Province
+3b9112d1	Where Lake Chao flows into the Yangtze
+55fc6cf4	Later renamed Jianye
+9dd09821	At the foot of Beigu Hill
+253ef0ba	Guards where Pengli meets the Yangtze
+636e1a7e	Zhao Tuo's old seat
+67339e15	Zhang Jue's stronghold, where Huangfu Song broke Zhang Liang
+e2ec7157	Held by Zhang Bao, later broken by Huangfu Song
+3b2e5db5	For his service against the Yellow Turbans, Liu Bei was made Commandant of Anxi
+7db4de6c	Where Gongsun Zan built his towers and shut himself in
+03bc0fde	Liu Bei once served as Magistrate of Gaotang
+a4b04542	Seat of Yan Province, where Xun Yu and Cheng Yu held off Lü Bu
+e0fe4d0c	Here Huangfu Song captured Bu Ji
+2d4999ea	Here Huangfu Song broke Bo Cai with fire
+9842c8d8	Where Peng Tuo of the Runan Yellow Turbans rose
+1b028d81	Pei County, where Liu Bei made camp
+6583155c	Yuan Shu's camp, from which Sun Jian marched north against Dong Zhuo
+b4236733	Liu Biao rode alone into Yicheng and lured in the clan bandits
+883ba2aa	Here Sun Ce crossed the Yangtze
+eed54dea	Southern Xiongnu clans scattered across these lands
+044adeb1	On the shore of Erhai, home of the Kunming peoples
+7a20478c	Joseon
+c020db20	One of the four Han commanderies, nominally under Gongsun Du
+1c6530f8	Lufu
+7bab4e0e	Cut off from the Central Plains, the commanderies of Hexi are held by local strongmen
+e51d09ce	Dunhuang
+cc04b517	Gateway to the Western Regions
+4f358433	Yinping
+a200a760	Yinping Road
+43966e10	The Guanghan Dependency, home of Di tribes, with a path to Jiangyou
+f0a687fd	Rinan
+9c4fa996	Xijuan
+42714f66	Its southern march of Xianglin has been seized by Ou Lian as Linyi
+ccc22559	Liucheng
+3aa76df0	Seat at Yangle; Tadun of the Wuhuan holds Liucheng
+7951c89c	Eastern Xianbei
+c4b13139	The tribes of Suli and Mijia
+02156096	Central Xianbei
+2c691c56	Kebineng's tribe grows stronger
+5e3dd079	Western Xianbei
+b1c4d385	The tribes of Budugen
+02e2a08b	Hexi Xianbei
+82265f5d	An ancient kingdom of the northeast, allied to Han
+902bf7e1	Bogo and Yiimo, father and son, rule in turn
+85db7b6f	Shaodang Qiang
+ae74c170	Yak Qiang
+2473cea4	Fa Qiang
+606121b7	Beihe Qiang
+b6b0b8a1	By the Western Sea
+9724c0db	Canlang Qiang
+e2e920c3	Di of Wudu
+f2483a21	The Yang clan have long been kings of the Di
+c83059ed	Zuodu Yi
+c70c2042	Gouding
+bf71e489	Shamoke's people
+6f9d6c86	Clan bands in the hills of Danyang and Poyang
+8dfc9366	Minyue and Shanyue
+7d4faa5e	The Yue
+fc1495cf	Wuhu Man
+d72771ba	Linjun Man
+85e64376	Yiwu
+db97890a	Where Han posted a Yihe commandant to farm
+f27a205a	Pulei
+48b35175	A nomad kingdom on Lake Pulei
+170386c9	Nearer Jushi
+5258b8a7	Jiaohe; the Wuji Colonel holds the Gaochang fort nearby
+624e1610	Karashahr
+052eac61	A walled kingdom near the lakeshore
+35b36a6a	Loulan
+1f769a7d	Where the Chief Clerk of the Western Regions farms
+211af9d4	Shanshan
+d390e46f	Great kingdom of the southern road
+5f48623b	Qiemo
+8ab0c566	A small kingdom of the southern road
+92e7fc1f	Mount Danhan
+50f41ee7	The Xianbei royal court founded by Tanshihuai
+295528b8	North of the Gobi
+d2dfa9dd	Old Xiongnu lands, taken by the Xianbei after the northern chanyu fled west
+4930dea1	The Henan Lands
+670c9f97	Pastures of the Ordos loop, shared by Xiongnu, Qiang and Hu
+dbaa05d6	Shanggu Wuhuan
+f70467f7	Nanlou's people
+860b47c5	Youbeiping Wuhuan
+45e5422a	Wuyan's people
+269f2233	Liaoxi Wuhuan
+6e6342ca	The people of Qiuliju and Tadun
+2459e490	Liaodong Dependency Wuhuan
+00b7b0c2	Supuyan's people
+fc911a04	Yilou
+34835720	Heirs of the Sushen, fine archers with arrows of hu-wood and stone tips
+4404cf95	Eastern Okjeo
+fc0d80b2	Subjects of Goguryeo
+04cf19e3	Yemaek
+fb244026	Kunming Yi
+e7c03af6	A great people of the southwest who move with their herds
+9bbbfbae	Sou
+d34bb3b9	A great people between Yuexi and Yizhou
+5e3657c0	Yelang
+80932b57	The old kingdom of Zangke
+0c0edbac	Pu
+7541a0c8	The Hundred Pu south of Zangke
+76843c0c	Huangzhong Auxiliaries
+abf18f28	Remnant Yuezhi, who once guarded the frontier for Han
+2c3fc038	Kuaiji Shanyue
+61a4500e	Clan bands in the hills of Kuaiji and Linhai
+17c24f2a	West of the Pamirs
+0cbbb612	The Three Han
+abc0c559	Linyi
+ec774e51	Wusun
+14d69b7d	Dingling
+6707fa92	Qiang Lands
+887e1a30	Shan Kingdom
+f77be57f	Wuji
+26e42145	West of the Fa Qiang

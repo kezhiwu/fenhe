@@ -1,0 +1,326 @@
+// 底部页签：郡县、人物、军务、方略、理念、任务书、外交、计策、决议
+import { countyOut, ledger, qName, total, trade } from '../engine/econ';
+import { CourtSheet } from './Court';
+import { TradeSheet } from './Trade';
+import { friendly, roughBatt } from '../engine/fog';
+import { IdeaSheet, MissionSheet, MusterSheet, TechSheet } from './Systems';
+import { loyaltyTarget, recruitChar, recruitCost, reward, schemeChance, schemeValid, SCHEMES, setAdvisor, title } from '../engine/diplo';
+import { RULES } from '../engine/rules';
+import type { GameState, SchemeId } from '../engine/types';
+import { ageOf, allied, armiesOf, atWar, char, countiesOf, county, facName, postOf, rand, rel, scoreOf, size } from '../engine/util';
+import { annex, annexReqs, breakFree, heirCandidates, makeVassal, RANK_NAME, rankUp, rankUpReqs, seats, stateName, vassalAcceptance } from '../engine/life';
+import { borders } from '../engine/diplo';
+import { TRAITS } from '../data/people';
+import { behead, COURT, feast, feastCost, persuade, persuadeChance, release, whyFeast } from '../engine/court';
+import { Act, RelBar, Seal, signed, Y } from './common';
+import { dq, hz, men, odds, q, sgn } from '../engine/units';
+import { tip } from './tip';
+import { Face } from './Face';
+import { artFallback, portraitOf } from './portrait';
+import { I, RES_COLOR, RES_ICON, RES_NAME } from './icons';
+import type { ActFn } from './Panels';
+import { STAT_ABBR } from '../i18n/tr';
+
+export type SheetId = 'realm' | 'trade' | 'court' | 'chars' | 'army' | 'tech' | 'idea' | 'mission' | 'diplo' | 'scheme' | 'decide';
+export const SHEETS: { id: SheetId; icon: string; name: string; g: string }[] = [
+  { id: 'realm', icon: 'county', name: '郡县', g: 'county' },
+  { id: 'trade', icon: 'trade', name: '工商', g: 'goods' },
+  { id: 'court', icon: 'hall', name: '朝堂', g: 'estates' },
+  { id: 'chars', icon: 'person', name: '人物', g: 'char' },
+  { id: 'army', icon: 'barracks', name: '军务', g: 'template' },
+  { id: 'tech', icon: 'sci', name: '方略', g: 'tech' },
+  { id: 'idea', icon: 'policy', name: '理念', g: 'idea' },
+  { id: 'mission', icon: 'mission', name: '任务', g: 'mission' },
+  { id: 'diplo', icon: 'ally', name: '外交', g: 'opinion' },
+  { id: 'scheme', icon: 'scheme', name: '计策', g: 'scheme' },
+  { id: 'decide', icon: 'prestige', name: '决议', g: 'rank' },
+];
+
+export const SHEET_NAME = Object.fromEntries(SHEETS.map((x) => [x.id, x.name])) as Record<SheetId, string>;
+
+/** 四个分组：政 军 人 略，点开是带页签的面板 */
+export const GROUPS: { id: string; ch: string; name: string; tabs: SheetId[] }[] = [
+  { id: 'zheng', ch: '政', name: '内政', tabs: ['realm', 'trade', 'court', 'decide'] },
+  { id: 'jun', ch: '军', name: '军事', tabs: ['army', 'scheme'] },
+  { id: 'ren', ch: '人', name: '人物', tabs: ['chars', 'diplo'] },
+  { id: 'lue', ch: '略', name: '方略', tabs: ['tech', 'idea', 'mission'] },
+];
+export const groupOf = (id: SheetId) => GROUPS.find((g) => g.tabs.includes(id))!;
+
+export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy }: { id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void }) {
+  return (
+    <div class="sheet-back" onClick={onClose}>
+      <div class="sheet" onClick={(e) => e.stopPropagation()}>
+        <div class="sheet-tabs">
+          <span class="sheet-grp">{groupOf(id).ch}</span>
+          {groupOf(id).tabs.map((sid) => { const s = SHEETS.find((x) => x.id === sid)!; return <button key={s.id} data-tut={'sheet-' + s.id} class={s.id === id ? 'on' : ''} onClick={() => onSheet(s.id)} {...tip(s.g)}>{s.name}</button>; })}
+          <span class="sheet-sub" />
+          <button class="x" onClick={onClose} aria-label="关闭"><I n="close" /></button>
+        </div>
+        <div class="sheet-body">
+          {id === 'realm' && <Realm st={st} act={act} onCounty={onCounty} />}
+          {id === 'trade' && <TradeSheet st={st} act={act} onCounty={onCounty} />}
+          {id === 'court' && <CourtSheet st={st} act={act} onChar={onChar} />}
+          {id === 'chars' && <Chars st={st} act={act} onChar={onChar} />}
+          {id === 'army' && <MusterSheet st={st} act={act} onArmy={onArmy} />}
+          {id === 'tech' && <TechSheet st={st} act={act} />}
+          {id === 'idea' && <IdeaSheet st={st} act={act} />}
+          {id === 'mission' && <MissionSheet st={st} act={act} />}
+          {id === 'diplo' && <Diplo st={st} onFac={onFac} />}
+          {id === 'scheme' && <Scheme st={st} act={act} />}
+          {id === 'decide' && <Decide st={st} act={act} onFac={onFac} onCounty={onCounty} onChar={onChar} />}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const YQ = { grain: 'grain', coin: 'coin', manpower: 'manpower', sci: 'sci' } as const;
+function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCounty: (id: string) => void }) {
+  const me = st.player;
+  const F = st.facs[me];
+  const { rep } = ledger(st, me);
+  const cs = countiesOf(st, me).sort((a, b) => b.pop - a.pop);
+  return (
+    <div>
+      <div class="ledgers">
+        {(['grain', 'coin', 'manpower', 'sci'] as const).map((k) => {
+          const rows = rep[k].map((l) => ({ ...l, s: dq(YQ[k], l.v) })).filter((l) => l.s !== '±0');
+          return (
+            <div key={k} class="lg">
+              <div class="lg-h" style={{ color: RES_COLOR[k] }} {...tip(k)}><I n={RES_ICON[k]} s={14} />{RES_NAME[k]} <b>{q(YQ[k], F[k])}</b><span class={total(rep[k]) < 0 ? 'bad' : 'good'}>{dq(YQ[k], total(rep[k]))}/季</span></div>
+              {rows.map((l, i) => <div key={i} class="lg-r"><span>{l.label}</span><span class={l.v < 0 ? 'bad' : ''}>{l.s}</span></div>)}
+            </div>
+          );
+        })}
+      </div>
+      <div class="acts2">
+        <Act icon="trade" label="粜" cost={<><I n="grain" s={10} />{q('grain', RULES.sellGrain)} → <I n="coin" s={10} />{q('coin', RULES.sellCoin)}</>} why={F.grain < RULES.sellGrain ? '存粮不足' : null} tip="trade_grain" onClick={() => act((s) => { trade(s, me, 'sell'); })} />
+        <Act icon="trade" label="籴" cost={<><I n="coin" s={10} />{q('coin', RULES.buyCoin)} → <I n="grain" s={10} />{q('grain', RULES.sellGrain)}</>} why={F.coin < RULES.buyCoin ? '钱不足' : null} tip="trade_grain" onClick={() => act((s) => { trade(s, me, 'buy'); })} />
+        <Act icon="auto" label={st.auto ? '自动营建：开' : '自动营建：关'} on={!!st.auto} tip="auto" onClick={() => act((s) => { s.auto = !s.auto; })} />
+      </div>
+      <table class="tbl">
+        <thead><tr><td>郡</td><td {...tip('pop')}><I n="pop" s={11} /></td><td {...tip('order')}><I n="order" s={11} /></td><td {...tip({ h: '余粮', b: '人口吃饱后每季剩下的粮，见[[grain|粮]]。' })}><I n="grain" s={11} /></td><td {...tip('prod')}><I n="prod" s={11} /></td><td {...tip('coin')}><I n="coin" s={11} /></td><td {...tip('sci')}><I n="sci" s={11} /></td><td {...tip('governor')}>太守</td><td {...tip('build')}>营建</td></tr></thead>
+        <tbody>
+          {cs.map((c) => {
+            const o = countyOut(st, c);
+            return (
+              <tr key={c.id}>
+                <td class="cname" onClick={() => onCounty(c.id)}>{c.name}</td>
+                <td>{q('pop', c.pop)}</td>
+                <td><span class={c.order < 35 ? 'bad' : ''}>{Math.round(c.order)}</span></td>
+                <td class={o.surplus < 0 ? 'bad' : ''}>{dq('grain', o.surplus)}</td>
+                <td>{q('prod', o.P)}</td><td>{q('coin', o.C)}</td><td>{q('sci', o.S)}</td>
+                <td>{char(st, c.governor)?.name ?? <span class="muted">空缺</span>}</td>
+                <td>{c.queue.length ? `${qName(c.queue[0].target, c)} ${Math.round((c.queue[0].done / c.queue[0].cost) * 100)}%` : <span class="bad">闲置</span>}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/** 人物的职务：没有职务写“赋闲” */
+export function postName(st: GameState, id: string) {
+  const ch = char(st, id);
+  if (ch?.status === 'captive') return `羁押于${facName(st, ch.captor ?? 'none')}`;
+  if (ch?.status === 'free') return ch.loc ? `隐居${county(st, ch.loc).name}` : '隐居乡里';
+  const p = postOf(st, id);
+  if (p.kind === 'ruler') return '主公';
+  if (p.kind === 'general') { const a = st.armies.find((x) => x.id === p.ref); return a ? `主将 · ${county(st, a.loc).name}` : '主将'; }
+  if (p.kind === 'governor') return `${county(st, p.ref!).name}太守`;
+  if (p.kind === 'advisor') return '军师';
+  if (p.kind === 'steward') return '长史';
+  return '赋闲';
+}
+
+function Chars({ st, act, onChar }: { st: GameState; act: ActFn; onChar: (id: string) => void }) {
+  const me = st.player;
+  const F = st.facs[me];
+  const mine = st.chars.filter((c) => c.fac === me && c.status === 'active').sort((a, b) => b.lead + b.wit + b.pol - a.lead - a.wit - a.pol);
+  const free = st.chars.filter((c) => c.status === 'free');
+  const caps = st.chars.filter((c) => c.status === 'captive' && c.captor === me);
+  const k = recruitCost(st, me);
+  const adv = char(st, F.advisor), stw = char(st, F.steward);
+  const pool = mine.filter((c) => c.id !== F.ruler);
+  const fw = whyFeast(st, me);
+  return (
+    <div>
+      <div class="ch-bar">
+        <button class="ch-feast" disabled={!!fw} onClick={() => act((s) => feast(s, me))} {...tip({ g: 'feast', s: `花钱 ${q('coin', feastCost(st, me), true)}，众人忠诚 +${COURT.feast.loy}`, why: fw ? [fw] : undefined })}><I n="gift" s={14} /><b>宴饮群臣</b><small><I n="coin" s={10} />{q('coin', feastCost(st, me))}</small></button>
+        <label class="ch-post" {...tip({ g: 'advisor', s: adv ? `现任 ${adv.name}：进攻 +${Math.max(0, adv.wit - 10)}%` : '空缺' })}><span>军师</span><select value={F.advisor ?? ''} onChange={(e) => act((s) => setAdvisor(s, me, 'advisor', (e.target as HTMLSelectElement).value || undefined))}><option value="">空缺</option>{pool.map((c) => <option key={c.id} value={c.id}>{c.name} 谋{c.wit}</option>)}</select></label>
+        <label class="ch-post" {...tip({ g: 'steward', s: stw ? `现任 ${stw.name}：钱 +${stw.pol}%` : '空缺' })}><span>长史</span><select value={F.steward ?? ''} onChange={(e) => act((s) => setAdvisor(s, me, 'steward', (e.target as HTMLSelectElement).value || undefined))}><option value="">空缺</option>{pool.map((c) => <option key={c.id} value={c.id}>{c.name} 政{c.pol}</option>)}</select></label>
+        <span class="ch-n">麾下<b>{mine.length}</b>人</span>
+      </div>
+      <div class="ccards">
+        {mine.map((c) => {
+          const lt = loyaltyTarget(st, c.id);
+          const ruler = F.ruler === c.id;
+          const bonds = [c.sworn && c.sworn === F.ruler ? '义' : '', c.adopted && c.adopted === F.ruler ? '子' : '', c.inlaw && c.inlaw === F.ruler ? '姻' : '', c.regent && c.regent === F.ruler ? '托' : '', F.heir === c.id ? '储' : ''].filter(Boolean);
+          const BOND: Record<string, string> = { 义: 'sworn', 子: 'adopt', 姻: 'marry', 托: 'regent', 储: 'heir' };
+          const best = Math.max(c.lead, c.war, c.wit, c.pol);
+          const wR = F.coin < RULES.rewardCoin ? '钱不足' : null;
+          const wT = c.titled ? '已封过' : F.prestige < RULES.titlePrestige ? '名望不足' : null;
+          return (
+            <div key={c.id} class={'ccard' + (ruler ? ' ruler' : '') + (!ruler && c.loyalty < 30 ? ' shaky' : '')} data-tut={'char-' + c.id} onClick={() => onChar(c.id)}>
+              <img class="cc-img" src={portraitOf(st, c)} onError={artFallback(st, c)} alt="" draggable={false} />
+              <div class="cc-body">
+                <div class="cc-top"><b class="cc-nm">{c.name}</b><small>{ageOf(st, c)}</small>{bonds.map((b) => <i key={b} class="cc-bond" {...tip(BOND[b])}>{b}</i>)}</div>
+                <div class="cc-post" {...tip('post')}>{postName(st, c.id)}</div>
+                <div class="cc-st" {...tip('stats')}>{([[STAT_ABBR[0], c.lead], [STAT_ABBR[1], c.war], [STAT_ABBR[2], c.wit], [STAT_ABBR[3], c.pol]] as const).map(([k, v]) => <span key={k} class={v === best && v >= 15 ? 'hi' : ''}><i>{k}</i>{v}</span>)}</div>
+                {ruler ? <div class="cc-loy" {...tip('heir')}>{F.heir && char(st, F.heir) ? <><i>储</i>{char(st, F.heir)!.name}</> : <span class="muted">尚未立储</span>}</div>
+                  : <div class="cc-loy" {...tip({ h: '忠诚', s: `${Math.round(c.loyalty)}，趋向 ${Math.min(100, Math.round(lt.v))}`, rows: lt.parts.filter((p) => p.v).map((p) => [p.label, sgn(p.v), p.v < 0 ? 'bad' : 'good']), g: 'loyalty' })}><i>忠</i><span class="cc-bar"><b style={{ width: `${Math.max(0, Math.min(100, c.loyalty))}%` }} /><em style={{ left: `${Math.max(0, Math.min(100, lt.v))}%` }} /></span>{Math.round(c.loyalty)}</div>}
+                <div class="cc-tr">{c.traits.slice(0, 2).map((t) => <span key={t} class="trait" {...tip({ h: t, b: TRAITS[t]?.note ?? '', g: 'traits' })}>{t}</span>)}</div>
+              </div>
+              {!ruler && <div class="cc-acts" onClick={(e) => e.stopPropagation()}>
+                <button disabled={!!wR} onClick={() => act((s) => { reward(s, c.id); })} {...tip({ g: 'reward', s: `钱 ${q('coin', RULES.rewardCoin, true)}，忠诚 +${RULES.rewardLoyalty}`, why: wR ? [wR] : undefined })}>赏</button>
+                <button disabled={!!wT} class={c.titled ? 'done' : ''} onClick={() => act((s) => { title(s, c.id); })} {...tip({ g: 'title', s: `名望 ${q('prestige', RULES.titlePrestige)}，忠诚 +${RULES.titleLoyalty}，长期 +15`, why: wT ? [wT] : undefined })}>封</button>
+              </div>}
+            </div>
+          );
+        })}
+      </div>
+      {free.length > 0 && <>
+        <div class="sub-h" {...tip({ g: 'recruit', s: `每人名望 ${q('prestige', k.prestige)}、钱 ${q('coin', k.coin, true)}` })}>在野名士</div>
+        <div class="chips">
+          {free.map((c) => { const w = F.prestige < k.prestige ? '名望不足' : F.coin < k.coin ? '钱不足' : null; return <span key={c.id} class="chip"><a onClick={() => onChar(c.id)}><Face st={st} ch={c} s={16} />{c.name}</a><small>统{c.lead} 武{c.war} 谋{c.wit} 政{c.pol}</small><button class="mini brush" disabled={!!w} onClick={() => act((s) => { recruitChar(s, me, c.id); })} {...tip({ g: 'recruit', s: `名望 ${q('prestige', k.prestige)}、钱 ${q('coin', k.coin, true)}`, why: w ? [w] : undefined })}>征辟</button></span>; })}
+        </div>
+      </>}
+      {caps.length > 0 && <>
+        <div class="sub-h" {...tip('captive')}>俘虏</div>
+        <div class="chips">{caps.map((c) => { const p = persuadeChance(st, me, c.id); const w = F.prestige < COURT.persuade.prestige ? '名望不足' : null; return <span key={c.id} class="chip"><a onClick={() => onChar(c.id)}><Face st={st} ch={c} s={16} />{c.name}</a><small>{facName(st, c.fac)} · 劝降{odds(p)}</small>
+          <button class="mini brush" disabled={!!w} onClick={() => act((s) => { persuade(s, me, c.id); })} {...tip({ g: 'persuade', s: `名望 ${q('prestige', COURT.persuade.prestige)}，${odds(p)}`, why: w ? [w] : undefined })}>劝降</button>
+          <button class="mini brush" onClick={() => act((s) => release(s, me, c.id))} {...tip('release')}>放</button>
+          <button class="mini brush" onClick={() => act((s) => behead(s, me, c.id))} {...tip('behead')}>斩</button></span>; })}</div>
+      </>}
+    </div>
+  );
+}
+
+function Diplo({ st, onFac }: { st: GameState; onFac: (f: string) => void }) {
+  const me = st.player;
+  const fs = Object.values(st.facs).filter((f) => f.id !== me && f.alive).sort((a, b) => countiesOf(st, b.id).length - countiesOf(st, a.id).length);
+  return (
+    <table class="tbl">
+      <thead><tr><td>势力</td><td {...tip('county')}><I n="county" s={11} /></td><td {...tip({ h: '兵力', b: '盟友、附庸的兵力看得清；别家只有[[fog|斥候]]估计。' })}><I n="shield" s={11} /></td><td>关系</td><td {...tip('opinion')}>好感</td><td {...tip('warscore')}>战争分</td><td>其战事</td></tr></thead>
+      <tbody>
+        {fs.map((f) => {
+          const r = rel(st, me, f.id);
+          const wars = Object.keys(st.facs).filter((o) => o !== f.id && atWar(st, f.id, o));
+          const n = armiesOf(st, f.id).reduce((s, a) => s + size(a), 0);
+          return (
+            <tr key={f.id} onClick={() => onFac(f.id)} class="clickrow">
+              <td class="nowrap"><Seal st={st} f={f.id} s={15} /> <b>{f.name}</b></td>
+              <td>{countiesOf(st, f.id).length}</td>
+              <td>{friendly(st, me, f.id) ? men(n) : <span class="muted">{roughBatt(n)}</span>}</td>
+              <td class="nowrap">{r.war ? <span class="bad"><I n="war" s={12} />交战</span> : allied(st, me, f.id) ? <span class="good"><I n="ally" s={12} />同盟</span> : r.truce > 0 ? <span {...tip('truce')}><I n="truce" s={12} />停战{hz(r.truce)}季</span> : <span class="muted">和平</span>}</td>
+              <td class="nowrap"><RelBar v={r.opinion} /> {Math.round(r.opinion)}</td>
+              <td>{r.war ? sgn(scoreOf(st, me, f.id)) : ''}</td>
+              <td class="nowrap">{wars.map((w) => facName(st, w)).join('、')}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  );
+}
+
+function Scheme({ st, act }: { st: GameState; act: ActFn }) {
+  const me = st.player;
+  const F = st.facs[me];
+  const enemies = Object.keys(st.facs).filter((f) => atWar(st, me, f) && st.facs[f].alive);
+  const targets = (id: SchemeId): { id: string; label: string }[] => {
+    if (id === 'jieliang') return enemies.map((f) => ({ id: f, label: `${facName(st, f)}（存粮 ${q('grain', st.facs[f].grain)}）` }));
+    if (id === 'lijian') return st.chars.filter((c) => c.status === 'active' && enemies.includes(c.fac) && st.facs[c.fac].ruler !== c.id).sort((a, b) => a.loyalty - b.loyalty).slice(0, 12).map((c) => ({ id: c.id, label: `${c.name}（${facName(st, c.fac)}，忠诚 ${Math.round(c.loyalty)}）` }));
+    return st.counties.filter((c) => c.owner !== me && c.owner !== 'none' && enemies.includes(c.owner)).sort((a, b) => a.order - b.order).slice(0, 14).map((c) => ({ id: c.id, label: `${c.name}（民心 ${Math.round(c.order)}）` }));
+  };
+  const adv = char(st, F.advisor) ?? char(st, F.ruler);
+  return (
+    <div>
+      <div class="cur"><I n="scheme" s={15} />{F.scheme ? <>本季施计：<b class="brush">{SCHEMES[F.scheme.id].name}</b> → {st.facs[F.scheme.target]?.name ?? char(st, F.scheme.target)?.name ?? county(st, F.scheme.target)?.name}，{odds(schemeChance(st, me, F.scheme.id, F.scheme.target))} <button class="mini ghost" onClick={() => act((s) => { s.facs[me].scheme = null; })}>作罢</button></> : '本季尚未施计'}<span class="info" {...tip('advisor')}>主谋 {adv?.name}（谋 {adv?.wit}）</span></div>
+      {!enemies.length && <div class="info">眼下无敌可图。</div>}
+      <div class="schemes">
+        {(Object.keys(SCHEMES) as SchemeId[]).map((id) => {
+          const d = SCHEMES[id];
+          const ts = targets(id);
+          return (
+            <div key={id} class="scard">
+              <b {...tip({ h: d.name, b: d.desc, g: 'scheme' })}>{d.name}</b><span>{d.desc}</span>
+              <span class="muted">{d.cost.coin ? <><I n="coin" s={10} />{q('coin', d.cost.coin)}</> : null}{d.cost.prestige ? <><I n="prestige" s={10} />{q('prestige', d.cost.prestige)}</> : null}</span>
+              <div class="stgts">
+                {ts.length ? ts.map((t) => {
+                  const why = schemeValid(st, me, id, t.id);
+                  const p = schemeChance(st, me, id, t.id);
+                  return <button key={t.id} class="mini" disabled={!!why} onClick={() => act((s) => { s.facs[me].scheme = { id, target: t.id }; })} {...tip({ h: d.name, s: odds(p), why: why ? [why] : undefined, g: 'odds' })}>{t.label} · {odds(p)}</button>;
+                }) : <span class="muted">无可图之处</span>}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+// —— 决议：爵位、储君、天子、附庸、迁都 ——
+function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; act: ActFn; onFac: (f: string) => void; onCounty: (id: string) => void; onChar: (id: string) => void }) {
+  const me = st.player;
+  const F = st.facs[me];
+  const ruler = char(st, F.ruler);
+  const rq = rankUpReqs(st, me);
+  const kin = ruler ? heirCandidates(st, me, ruler.id) : [];
+  const sons = st.chars.filter((c) => c.status === 'active' && c.fac === me && ruler && (c.father === ruler.id || c.adopted === ruler.id || (ruler.father && c.father === ruler.father)) && c.id !== ruler.id);
+  const kids = ruler ? st.chars.filter((c) => c.status === 'unborn' && c.father === ruler.id) : [];
+  const subs = Object.values(st.facs).filter((o) => o.alive && o.overlord === me);
+  const cands = Object.values(st.facs).filter((o) => o.alive && o.id !== me && !o.overlord && borders(st, me, o.id)).map((o) => ({ o, a: vassalAcceptance(st, me, o.id) }));
+  const emp = st.flags.emperor;
+  const mySeats = countiesOf(st, me).filter((c) => c.kind === 'seat' && c.id !== F.capital).sort((a, b) => b.pop - a.pop);
+  const RANK_FX = ['', '钱、兵源 +5%，民心 +2，部下忠诚 +3', '钱、兵源再 +5%，民心 +2，忠诚 +3', '再进一级，并改元'];
+  return (
+    <div class="decide">
+      <div class="dcard">
+        <b {...tip('rank')}><I n="prestige" s={14} />爵位 · {F.rank ? `${F.title ?? stateName(st, me)}${RANK_NAME[F.rank]}` : RANK_NAME[0]}</b>
+        {rq ? <>
+          <span>进位为{stateName(st, me)}{RANK_NAME[rq.to]}：{RANK_FX[rq.to]}</span>
+          {rq.reqs.map((r, i) => <span key={i} class={r.ok ? 'good' : 'bad'}>{r.ok ? '✓' : '✗'} {r.label}</span>)}
+          <button class="btn brush" data-sfx="triumph" disabled={!rq.reqs.every((r) => r.ok)} onClick={() => act((s) => rankUp(s, me))} {...tip({ g: 'rank', s: `名望 −${q('prestige', rq.cost)}` })}>进位</button>
+        </> : <span class="muted">{F.overlord ? `依附于${facName(st, F.overlord)}，不得进位` : '已登大位'}</span>}
+      </div>
+      <div class="dcard">
+        <b {...tip('heir')}><I n="person" s={14} />储君</b>
+        <span>主公{ruler?.name}，年{ruler ? hz(ageOf(st, ruler)) : '?'}{ruler && ageOf(st, ruler) >= 55 ? '，春秋已高' : ''}</span>
+        <span>嗣位者：{kin[0] ? `${kin[0].name}（${ageOf(st, kin[0])} 岁${F.heir === kin[0].id ? '，已册立' : '，按长幼'}）` : <span class="bad">无人，主公身后由众将推举</span>}</span>
+        <div class="chips">{sons.map((c) => <button key={c.id} class={'chip btnchip' + (F.heir === c.id ? ' on' : '')} onClick={() => act((s) => { s.facs[me].heir = c.id; })} {...tip({ h: `立${c.name}为储`, g: 'heir' })}><I n="person" s={11} />立{c.name}<small>{ageOf(st, c)}岁 统{c.lead} 政{c.pol}</small></button>)}</div>
+        {!sons.length && <span class="muted" {...tip('heir')}>尚无出仕的子弟兄弟</span>}
+        {kids.length > 0 && <span>膝下：{kids.map((c) => <a key={c.id} onClick={() => onChar(c.id)}>{c.name}（{Math.max(0, ageOf(st, c))} 岁）</a>)}</span>}
+      </div>
+      {F.revenge && st.facs[F.revenge]?.alive && (
+        <div class="dcard">
+          <b {...tip('revenge')}><I n="war" s={14} />血仇</b>
+          <span>主公誓报<a onClick={() => onFac(F.revenge!)}>{facName(st, F.revenge)}</a>之仇。</span>
+        </div>
+      )}
+      <div class="dcard">
+        <b {...tip('emperor')}><I n="legit" s={14} />天子</b>
+        <span>{emp === 'gone' ? '汉祚已绝。' : emp ? `汉帝在${emp === me ? '我' : facName(st, emp)}手中（${county(st, String(st.flags.emperorAt ?? 'yingchuan')).name}）。` : '汉帝下落不明。'}</span>
+        {emp && emp !== 'gone' && emp !== me && <button class="mini" onClick={() => onCounty(String(st.flags.emperorAt ?? 'yingchuan'))}>看{county(st, String(st.flags.emperorAt ?? 'yingchuan')).name}</button>}
+      </div>
+      <div class="dcard">
+        <b {...tip('vassal')}><I n="county" s={14} />附庸</b>
+        {F.overlord && <><span>依附于{facName(st, F.overlord)}。</span><button class="mini" onClick={() => act((s) => breakFree(s, me))} {...tip({ h: '举兵自立', b: '与宗主开战，摆脱附庸身份。' })}>举兵自立</button></>}
+        {subs.map((o) => { const why = annexReqs(st, me, o.id); return <span key={o.id}><a onClick={() => onFac(o.id)}>{o.name}</a>（{seats(st, o.id)} 郡）<button class="mini brush" disabled={!!why} onClick={() => act((s) => annex(s, me, o.id))} {...tip({ g: 'annex', why: why ? [why] : undefined })}>吞并</button></span>; })}
+        {!F.overlord && <div class="chips">{cands.map(({ o, a }) => <button key={o.id} class="chip btnchip" disabled={!a.ok} onClick={() => act((s) => makeVassal(s, me, o.id))} {...tip({ h: `劝${o.name}归附`, why: a.ok ? undefined : [a.why], ok: a.ok ? [a.why] : undefined, g: 'vassal' })}><Seal st={st} f={o.id} s={11} />劝{o.name}归附<small>{a.ok ? '愿意' : '不肯'}</small></button>)}</div>}
+        {!F.overlord && !cands.length && <span class="muted">四邻无独立小势力。</span>}
+      </div>
+      <div class="dcard">
+        <b {...tip('move_capital')}><I n="home" s={14} />迁都</b>
+        <span>治所：{county(st, F.capital).name}</span>
+        <div class="chips">{mySeats.slice(0, 10).map((c) => <button key={c.id} class="chip btnchip" disabled={F.prestige < 20} onClick={() => act((s) => { const G = s.facs[me]; G.prestige -= 20; G.capital = c.id; const cc = county(s, c.id); cc.blds.walls = Math.min(3, (cc.blds.walls ?? 0) + 1); s.log.unshift({ turn: s.turn, text: `${G.name}迁治所于${cc.name}` }); })} {...tip({ h: `迁都${c.name}`, s: `名望 −${q('prestige', 20)}`, why: F.prestige < 20 ? ['名望不足'] : undefined, g: 'move_capital' })}>{c.name}<small>{q('pop', c.pop)}口</small></button>)}</div>
+      </div>
+    </div>
+  );
+}
+
+export { Y };

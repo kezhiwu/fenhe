@@ -1,0 +1,99 @@
+547e98fc	Zhang Jue has bewitched the masses with the Way of Great Peace, and thirty-six divisions have risen on a single day. The Yellow Turbans of You Province fall upon Zhuo, and its Administrator, Liu Yan, posts a call for volunteers. You are a descendant of Prince Jing of Zhongshan who has made a living weaving mats and selling sandals. You have sworn brotherhood with Guan Yu and Zhang Fei, and with money from the horse traders Zhang Shiping and Su Shuang you have gathered a few hundred village men under Guan Yu. Follow Commandant Zou Jing against the rebels, and the court will see you rewarded.
+ad434a95	The court has made you Cavalry Commandant and sends you with horsemen to Yingchuan, to join Huangfu Song and Zhu Jun against Bo Cai. The Yellow Turbans press Changshe hard; win here, and a commandery post may follow. Not one soldier yet is truly your own. What you must do now is win merit, win land, and win men.
+a8677636	As Assistant of Xiapi you follow Zhu Jun, General of the Gentlemen of the Household of the Right, against the Yellow Turbans, with a thousand young men from home and crack troops of the Huai and Si. Cheng Pu, Huang Gai and Han Dang ride at your side. Zhang Mancheng holds Wan with tens of thousands: the hour to be first over the wall has come.
+b9e52d16	Long stationed in Liang Province, you are feared by Qiang and Hu alike. Now Administrator of Hedong, you command hardened troops of Xiliang. The court relies on Huangfu Song and Lu Zhi against the rebels; should they fail, it may yet turn to you. The House of Han is in decline, and Hedong lies only a few days from Luoyang.
+c9b17772	You come from Liaoxi and studied under Lu Zhi. Now Chief Clerk of the Liaodong Dependency, you often lead a few dozen riders beyond the Wall against the nomads. With the Wuhuan and Xianbei at hand and the Yellow Turbans rising again in You Province, this is the moment to make your name by arms.
+9aeda027	The Blue Heaven is dead; the Yellow Heaven shall rise. In the year jiazi, great fortune comes to all under Heaven. Thirty-six divisions have risen on one day; Ji Province, Yingchuan, Nanyang, Runan, Dongjun and You Province have all answered. The Han court sends Huangfu Song, Zhu Jun and Lu Zhi against you. Hold Guangzong and Xiaquyang, take commanderies on every side, and carry the Way of Great Peace across the realm.
+8542fcbe	You spent your family fortune to raise troops at Jiwu in Chenliu. With Wei Zi's backing, and Xiahou Dun and Cao Ren come to join you, you have five thousand men camped at Suanzao. The lords feast every day and none will march west. Dong Zhuo has burned Luoyang and dragged the Son of Heaven west: one battle could settle the realm, if only you had more men.
+de11bd16	You are Magistrate of Gaotang, sharing bed and board with Guan Yu and Zhang Fei. The lords east of the passes have risen against Dong Zhuo, but your troops are few and your land is narrow. Gongsun Zan to the north studied beside you; perhaps you can lean on him.
+3026e501	Administrator of Changsha, you marched north as soon as the east rose. On the way you killed Wang Rui, Inspector of Jing Province, and Zhang Zi, Administrator of Nanyang, and joined Yuan Shu at Luyang. Hua Xiong and Lü Bu bar the road, and Luoyang lies just beyond.
+aa7ad7ae	The eastern lords have named you leader of the coalition. Yet as Administrator of Bohai you hold one commandery, while Han Fu, Governor of Ji Province, sits on the whole province. The glory of the cause is yours; the spoils are someone else's.
+5126ea8c	You have deposed and raised emperors and put ministers to death, and the lords of the east rise against you together. Luoyang is beset on every side. Better to take the Son of Heaven west to Chang'an, trust the strength of Guanzhong, and watch the east tear itself apart.
+ea7c1001	Yuan Shao has raised every soldier of Ji, Qing, You and Bing, a hundred thousand by his own count, and camps at Liyang, ready to cross the river south. Our troops are few and our grain is short; we hold the line at Guandu. The lords all have their own designs: Liu Biao waits to see who wins, Sun Ce eyes us from Jiangdong, the generals of Guanzhong sway with the wind, and Liu Bei has risen again in Runan. Hold the line of the Yellow River, build up the military farms, and then look north.
+1ed91e69	Gongsun Zan is destroyed, and the four provinces north of the river are ours. Cao Cao holds the Emperor at Xu with fewer than thirty thousand men. Now is the time to cross the river, march straight on Xu, and receive the Son of Heaven. But our advisers cannot agree, Xu You is greedy, and our sons quarrel over the succession: beware of disaster from within our own walls.
+5b406bba	Defeated at Xu Province, your wife and children taken by Cao Cao, Guan Yu held for now in Cao's camp: you shelter in Runan with only Zhang Fei, Zhao Yun, Jian Yong and Sun Qian beside you and a few thousand men. To the north Yuan Shao and Cao Cao are locked together; to the south Liu Biao is of your own clan. First find a place to stand, then seek out men of talent.
+4591bd4b	The six commanderies of Jiangdong are newly won. Cao Cao and Yuan Shao are locked at Guandu, and Xu lies empty. You might take Jiangxia to the west and avenge your father, or strike north at Xu and receive the Emperor. But Xu Gong's retainers still lurk in the shadows.
+3849c1a3	Jing Province has a hundred thousand in arms and a thousand li of fertile land, with Cao Cao to the north and Sun Ce to the east. Yuan Shao sends envoys begging for help; Cao Cao, too, makes friendly overtures. Sit safe on the Han and Yangtze, or march north amid the chaos?
+5ef5afb4	Yi Province is the Land of Abundance, walled in by mountains on every side. To the north, Zhang Lu holds Hanzhong with his Five Pecks of Rice and is your sworn enemy; within, the Easterners' army and the local great families are at odds.
+79b261ca	Spring, Zhongping 1
+b31fa82e	Spring, Chuping 1
+38f43501	Spring, Jian'an 5
+c0825347	The realm is in chaos; {0} holds {1} commanderies. {2} First find your footing, then reach for all under Heaven.
+79cc871c	Begin
+8f72b327	Tap anywhere for details; switch map modes at bottom left
+2a8d5257	Tap an army to give orders: hold, move, or attack a neighboring place
+13cc2da2	In "Decisions" you can rise to duke or king, take vassals and name an heir
+cb63c62e	Understood
+fdf5392a	Sun Ce Is Struck Down
+19cac476	Hunting at Dantu, Sun Ce was wounded by retainers of Xu Gong and soon died, only twenty-six years old. On his deathbed he gave his seals to his brother Sun Quan and charged Zhang Zhao and Zhou Yu to guide him: "To lead the men of Jiangdong into battle and contend with the world for mastery, you are not my equal. To raise the worthy and employ the able, to make every man give his all and keep Jiangdong safe, I am not yours."
+ee9dde22	Jiangdong Changes Hands
+3c179c98	Sun Ce is dead; Sun Quan succeeds him
+5895811a	Prestige of the Sun house −10
+cd42a56d	Assassinated
+4a94832d	Sun Ce is assassinated; Sun Quan succeeds him
+5194e6fa	Liu Bei Rises in Runan
+e8747455	Liu Bei joins Liu Pi and the Yellow Turban remnants in Runan, answering Yuan Shao from afar. County after county goes over, and the land south of Xu trembles.
+b4f46310	Send Cao Ren against him
+99285902	Coin −40
+f44f1edb	Runan Support +10
+e65a8982	Cao Ren's troops: morale −10
+a4cd50af	No time to look south
+6a2d2e2c	Runan Support −30
+f6dd7a4f	4 in 10 that the Runan seat goes over to Liu Bei
+4f3d4945	Liu Bei and Liu Pi hold Runan
+c92a5880	Tian Feng Remonstrates
+fdd416f4	Tian Feng remonstrates: "Lord Cao is a master of war whose moves no one can foresee. Few as his men are, he must not be taken lightly. Better to wear him down: send picked horsemen to harry his borders and give him no rest. We tire ourselves not at all while he wears himself out; within two years, we need only wait for him to fall."
+7277b0e2	Adopt the long game
+00f7b301	Yuan defense strength +10% for 8 seasons
+399601a9	Cao war weariness +12
+10d614fb	Imprison him for disheartening the troops
+71325487	Tian Feng is jailed and can no longer serve
+216243bf	Prestige +5
+351c6125	Yuan attack strength +10% for 4 seasons
+f7f28ab7	The long game
+7b44a918	Swift assault
+03d1d31a	Hanging Up the Seal, Sealing Away the Gold
+43eadc66	{0}Guan Yu seals away every gift he has received, leaves a letter of farewell, and sets out to find Liu Bei. Those around Cao Cao want to give chase, but Cao Cao says: "Each serves his own lord. Let him go."
+fb14a0bc	Through ten thousand men, Guan Yu struck down Yan Liang and came back with his head. 
+d3dffd04	Each serves his own lord; let him go
+2a1853d0	Guan Yu departs to join Liu Bei
+c0115fea	Legitimacy +8, Prestige +5
+e901b4bc	Shower him with favor and keep him
+05498db1	Prestige −5
+0007a030	Guan Yu stays, but his Loyalty falls to 25 and he may leave at any time
+a7afcea8	Guan Yu hangs up his seal, seals away the gold, and goes south through the passes
+9afea088	Xu You's Family Breaks the Law
+0153d967	Xu You's family has broken the law, and Shen Pei has thrown his wife and children into prison. Xu You seethes; his plan to divide our forces and strike at Xu was also rejected, and at night he often complains. Those close to him report in secret: Xu You may be of two minds.
+d3e4b120	Pardon his family and comfort him generously
+11e42ca5	Coin −60
+799e5855	Xu You's Loyalty +30; he stays in the Yuan camp
+38be5ee3	Deal with them by law, to uphold discipline
+b6b6babe	Legitimacy +3
+8e4d2505	Xu You will most likely flee to Cao Cao and betray where the grain at Wuchao is kept
+7263bfd8	Xu You Flees by Night
+51440a83	Xu You comes to Cao's camp by night, and Cao Cao rushes out to greet him without even putting on his shoes. Clapping his hands, he laughs: "Ziyuan has come, and my great cause is won!" Xu You says: "The Yuan army's ten thousand supply carts are at Gushi and Wuchao, and poorly guarded. Strike with light troops and burn the grain, and within three days the Yuan army will fall apart."
+4c1b0c3b	Lead five thousand foot and horse yourself to strike Wuchao by night
+20957194	Odds 8 in 10 (lower if the Yuan are ready); decided at season's end
+8f014eba	If it succeeds: Yuan grain falls to 40%, morale −30 across their army, their main body halved and the rest losing 15%
+72c655cf	If it fails: main body loses 2 battalions, morale −15
+4cde5660	Fear a trap and stay put
+06ea77ea	Xu You stays on as adviser; the chance at Wuchao is lost
+1fcec880	Wuchao in Danger?
+ab7c7abd	Xu You has gone over to Cao Cao. Ju Shou advises: "Send Jiang Qi with a separate force to guard the approaches to Wuchao, against a surprise attack by Cao." Wuchao holds more than ten thousand carts of grain, guarded only by Chunyu Qiong's ten thousand men.
+e4eaafaa	Send Jiang Qi to reinforce Wuchao
+ccb5e9ca	Our largest army gives up 3 battalions
+78232493	Cao's odds of a surprise attack drop sharply
+547dc1a8	Chunyu Qiong is enough to hold it
+52ce92a3	Do not divide our forces
+378d8aa1	Fire at Wuchao
+25bb02f8	The Battle of Wuchao
+1c1ec1f3	Cao Cao himself leads five thousand foot and horse, all flying Yuan banners, gags in the men's mouths and the horses' muzzles bound, taking the back roads by night, each man carrying a bundle of firewood. At Wuchao they ring the camp and set it ablaze, and the camp falls into chaos. Chunyu Qiong is slain; the grain and supplies are burned to the last cart.
+43b2a233	Cao's army strikes Wuchao by night, but Chunyu Qiong is ready and holds his camp fast. At dawn Yuan reinforcements arrive in force; Cao's men suffer heavy losses and withdraw.
+3a1fec92	Heaven is on our side
+f871aea3	Gather the survivors
+496065b9	All is lost
+307421ba	Chunyu Qiong wins merit
+108d3df4	Yuan grain falls to 40%
+28b8c644	Yuan main body halved, the rest losing 15%, morale −30 across the army
+f2d77eae	Cao Cao's Prestige +15
+f57f21d2	Cao main body loses 2 battalions, morale −15

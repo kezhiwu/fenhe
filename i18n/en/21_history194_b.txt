@@ -1,0 +1,118 @@
+0528a2db	The Death of Zhang Ji
+268d9df9	is struck by a stray arrow and dies
+cc4555c6	Zhang Ji is killed by a stray arrow; his nephew Zhang Xiu takes over his men and holds Wancheng
+1a589936	Zhang Xiu Holds Wan
+0820ede0	Zhang Ji leads his troops out of Guanzhong into Jing Province and is killed by a stray arrow while attacking Rang. His nephew Zhang Xiu takes over his men, holds Wancheng, and allies with Liu Biao, with Jia Xu as his strategist.
+e8654890	Wancheng
+20a47191	You march south against Zhang Xiu; when your army reaches the Yu River, he surrenders with all his men. Zhang Ji's widow, Lady Zou, is a great beauty, as those around you are quick to mention; you also bribe Zhang Xiu's fierce officer Hu Che'er with gold, and Zhang Xiu, hearing of it, grows suspicious and afraid. {0}
+77d8d38a	Jia Xu serves under Zhang Xiu.
+0830b9d0	Take Zhang Ji's widow, Lady Zou (Romance)
+b30aff16	7 in 10: Zhang Xiu attacks by night; Dian Wei dies holding the camp gate, Cao Ang gives his father his horse and is killed, the main body loses 30%, Prestige −10
+ea59e8e7	3 in 10: Zhang Xiu truly submits and becomes your vassal
+cf85f3c9	Keep strict discipline and treat Zhang Xiu generously
+18a64eb6	Odds 6 in 10: Zhang Xiu submits and becomes your vassal
+170af760	4 in 10: Jia Xu talks Zhang Xiu into rebelling again; the main body loses 20%
+21c5dd32	Zhang Xiu surrenders to {0}
+0c4d3d0e	Zhang Xiu Surrenders
+969f6392	{0} marches south, and Zhang Xiu surrenders with all his men.
+43b0067f	dies fighting at the camp gate
+13eb7490	gives his father his horse and dies at Wancheng
+a8f35ef8	Zhang Xiu rebels again and strikes Cao's camp at Wancheng by night
+5b87fd17	Disaster at Wancheng
+f2ca2f7d	Cao Cao marches south against Zhang Xiu, who surrenders and then rebels again, striking Cao's camp by night on Jia Xu's plan. Dian Wei holds the camp gate to the death; Cao Cao's eldest son, Cao Ang, gives his father his horse and dies fighting, and Cao Cao alone escapes.
+16bb8ccf	Proclaiming the Throne
+c8804949	{0}you also believe the prophecy "He who replaces Han shall be the high one by the road" speaks of you, and wish to proclaim yourself emperor. Your registrar Yan Xiang remonstrates: "The house of Zhou, from Houji to King Wen, gathered virtue for generations and held two-thirds of the realm, yet still served Shang. Your house is illustrious, but not so great as Zhou; and the Han, though in decline, is no tyrant like Zhou Xin of Shang."
+4167b6be	Holding the Imperial Seal, 
+950cddb8	Take the throne and name the dynasty Zhong
+1e6a52d2	Proclaiming the throne: Legitimacy −30, Favor −30 with every house in the realm
+7b6690a8	Any house may attack you as "Punishing a usurper"
+38d8b7ac	Your allies will most likely break with you
+5fde0ed4	Heed Yan Xiang's remonstrance
+6611f0dc	Zhong
+6b0a198b	{0} breaks with Yuan Shu
+5d2d6e1c	Yuan Shu usurps the throne at Shouchun and names his dynasty Zhong
+ce182335	Yuan Shu Proclaims Himself Emperor
+c6b07d02	Believing the prophecy "He who replaces Han shall be the high one by the road" speaks of him, and holding the Imperial Seal besides, Yuan Shu proclaims himself emperor at Shouchun, names his dynasty Zhong, appoints a full court, and sacrifices to Heaven and Earth. His extravagance grows: hundreds in his harem wear fine silks while his soldiers freeze and starve, nine homes in ten stand empty between the Yangtze and the Huai, and men even eat one another. Sun Ce breaks with him.
+ba7d41ff	May declare war on Yuan Shu as "Punishing a usurper"
+5dfd523e	The Death of Yuan Shu
+9750c099	coughs blood and dies
+a16882b1	Abandoned by all, Yuan Shu coughs blood and dies
+5b132075	After proclaiming himself emperor, Yuan Shu grows ever more extravagant while his followers drift away. He tries to go north to join Yuan Tan, but Liu Bei and Zhu Ling block the road and he must turn back toward Shouchun. At Jiangting, sitting on a broken bed, he asks the kitchen for a bowl of honey water, and there is not even honey. He sighs: "Has Yuan Shu come to this?" and dies coughing up more than a dou of blood. {0}
+a97744bd	His troops and lands all pass to {0}.
+5e0a7da3	The Siege of Xiapi
+abbc5f9a	Lü Bu {0}joins with Yuan Shu and harries the borders again and again. You march east in person; Lü Bu loses battle after battle and falls back to {1}, whose walls are strong and will not fall. Your soldiers are worn out, and you think of withdrawing. Xun You and Guo Jia advise: "Lü Bu is brave but has no plans. He has lost three battles and his spirit is spent…" So you break the banks of the Si and Yi and flood the city.
+9459d6b1	attacks Liu Bei at Xiaopei again, 
+4e7f6256	Break the Si and Yi and flood the city
+c4c6090e	War with Lü Bu (if not already at war)
+5b265c4d	Odds 8 in 10: Hou Cheng, Song Xian and Wei Xu bind Chen Gong and open the gates; Lü Bu is captured and all his lands become yours
+fce4cca6	If it fails, main body morale −20
+45ea6053	The soldiers are exhausted; withdraw
+48af1059	Cao Cao besieges Xiapi without success
+073ff58c	Cao Cao floods Xiapi; Lü Bu's officers bind Chen Gong and surrender, and Lü Bu is captured
+150094f3	The Flooding of Xiapi
+9b7effc8	Cao Cao breaks the Si and Yi and floods Xiapi. After more than a month, Lü Bu's officers Hou Cheng, Song Xian and Wei Xu bind Chen Gong and lead their men out in surrender. Lü Bu climbs the White Gate Tower, sees how tight the siege has grown, and gives himself up.
+a5830fd8	The White Gate Tower
+12e6e8b7	Defeated and captured, Lü Bu is bound and brought beneath the White Gate Tower. "The ropes are too tight," he says. "Loosen them a little." And then: "The only man you ever feared was I, Lü Bu, and now I submit. There is nothing left in the realm to worry you. You command the foot and let me command the horse, and the realm is as good as won." {0}
+da723177	Liu Bei, standing by, speaks up: "Have you forgotten what he did to Ding Yuan and Dong Zhuo?" Lü Bu glares at him: "That big-eared rogue is the least trustworthy of all!"
+b5bb8bfa	Have Lü Bu strangled
+59fa9f75	Lü Bu dies
+6329e66a	Chen Gong and Gao Shun refuse to surrender and meet death calmly
+b0d4582e	Zhang Liao can be won over
+bd643b9d	Untie him and give him the cavalry
+c1eaa34d	Lü Bu submits: very low loyalty, and ambitious
+2fc5cdcd	Prestige −5, Legitimacy −5
+3929f90f	Zhang Liao submits with him
+da659f57	{0} unties Lü Bu and makes him a cavalry general
+bc8d28d2	Will not surrender, and meets death calmly
+a66e0955	Strangled at the White Gate Tower
+f61d5e55	Lü Bu, Chen Gong and Gao Shun die at the White Gate Tower
+69cd4d3c	Defeated and captured, Lü Bu is bound and brought beneath the White Gate Tower, where he begs to surrender and offers to command the cavalry for {0}. In the end he is strangled; Chen Gong and Gao Shun refuse to surrender and die. Zhang Liao submits.
+0ac31c18	Gongsun Zan has built Yijing with a thousand watchtowers and three million bushels of grain, believing that "by the art of war, a hundred towers cannot be taken." His son Gongsun Xu sends to Zhang Yan of the Black Mountains for help, but the messenger falls into your hands. You surround the fortress and dig tunnels beneath the towers, propping them with timber; when the digging is half done you set the props alight, and the towers collapse one after another as you close in on the center.
+782b4c3b	Tunnel in and storm Yijing
+922f2a4b	Gongsun Zan burns himself to death, and all his lands become yours
+531f7c48	Surround it, but do not attack
+364eba4f	sets himself alight at Yijing
+feb79262	Yuan Shao breaks Yijing, and Gongsun Zan burns himself to death
+f58754c9	The Battle of Yijing
+f51c5197	Yuan Shao besieges Yijing and tunnels beneath the towers, which fall one after another. Knowing defeat is certain, Gongsun Zan kills his sisters, wife and children, then sets fire to himself. All of You Province passes to Yuan Shao.
+f27ea912	Zhang Xiu Submits to Cao
+6ce79772	On Jia Xu's plan, Zhang Xiu surrenders to Cao with all his men
+7d96b567	Yuan Shao sends envoys to recruit Zhang Xiu. Before them all, Jia Xu tells the envoy: "Go back and tell Yuan Shao: if he cannot tolerate his own brother, how will he tolerate the heroes of the realm?" Then he urges Zhang Xiu to join Cao: "Yuan is strong and Cao is weak. With our few troops, Yuan would hardly notice us; Lord Cao, being short of men, will be overjoyed to have us. And Lord Cao aims at the whole realm; he is sure to set aside private grudges to show his generosity to all within the four seas." Zhang Xiu agrees and surrenders to Cao with his men.
+83e4230e	Zhang Xiu's lands and troops join {0}
+dbc0b40d	Marching South on Xu
+3c6b1879	{0}you hold all north of the river with hundreds of thousands of troops, and you pick a hundred thousand of the best and ten thousand warhorses to march south on Xu. Ju Shou remonstrates: "We have only just finished Gongsun Zan; years of war have worn the people out… First send word of our victory to the Son of Heaven and let the people rest and farm. If Cao Cao blocks our envoys, denounce him for cutting the court off; then advance to Liyang and work on the lands south of the river little by little. Within three years, the great matter will be settled." But Guo Tu and Shen Pei say: "With your divine martial gifts and the mighty troops of the north, punishing Cao Cao is as easy as turning over your hand." Chen Lin has already written the proclamation against Cao.
+ba301d78	With Gongsun Zan destroyed, 
+5bf1d42c	Raise every army and march south for the decisive battle
+1ae018cb	War with Cao Cao
+eaa8c4ab	Cao Cao entrenches at Guandu: defense +15% (8 seasons)
+031f88ee	Follow Ju Shou's long game (fantasy)
+6a98c820	No war for now
+2c8bd7de	Farming and rest for the people: Grain +15% (12 seasons)
+a789796f	Ju Shou Loyalty +10
+c0a28377	Farming and rest for the people
+93ec309a	Entrenched at Guandu
+8006ab6e	Yuan Shao issues his proclamation against Cao and marches south
+a2fff6f4	Yuan Shao Marches South
+7a9af428	Yuan Shao picks a hundred thousand of his best troops and ten thousand warhorses to attack Xu, and Chen Lin writes a proclamation listing Cao Cao's crimes. Cao Cao advances to Liyang and sends troops to hold Guandu, facing Yuan Shao.
+59a5b198	{0} entrenches at Guandu: defense +15% (8 seasons)
+80397d26	Heroes Discussed Over Warm Wine
+e3d3bfd6	{0}One day Cao Cao invites you to drink plum wine with him and talk of the heroes of the age. You name Yuan Shu, Yuan Shao, Liu Biao, Sun Ce, Liu Zhang, and Cao Cao laughs each one away. Then he points at you, and at himself: "The only heroes in the realm today are you and I, Cao Cao. The likes of Yuan Shao are not worth mentioning." At this, the chopsticks slip from your hand to the floor. Just then the heavens open, and thunder crashes…
+e3433b9c	A dependent of Cao Cao, you are growing vegetables in the back garden, hiding your edge.
+0a79eee3	You have gone to Xu to pay court to the Son of Heaven, and Cao Cao receives you with lavish courtesy.
+3a96934b	"The sage said that at sudden thunder and fierce wind one's face should change. He had good reason."
+ed97f01f	Hide behind the thunder: Cao Cao suspects you no more
+6651a1fa	Accept the praise calmly
+6a4bff8f	Cao Cao begins to fear you: Favor −20
+97a34d2f	Cao Cao and Liu Bei discuss heroes over plum wine
+9efd4117	You invite Liu Bei to drink plum wine and talk of the heroes of the age, and you say: "The only heroes in the realm today are you and I." At this, Liu Bei's chopsticks fall to the floor; just then thunder crashes, and he calmly bends to pick them up, saying: "What power there is in a single clap of thunder."
+38edd9e9	The Edict in the Girdle
+b3329b3b	Dong Cheng, General of Chariots and Cavalry, says he has received a secret edict the Son of Heaven hid in a girdle, ordering Cao Cao's death. He plots with Chong Ji, Colonel of the Changshui, General Wu Zilan, Wang Zifu and others, and invites you to join the great enterprise.
+a9ba9356	Accept the edict and move against the traitor
+fecb8604	War with Cao Cao: Legitimacy +10
+55c5f326	If you are Cao Cao's vassal, you break free here
+7f152787	Dong Cheng and the others will most likely be found out and killed
+6a35b0cc	It cannot be done; decline politely
+06d7facb	is executed when the plot leaks, and three generations of kin with him
+a1210b1e	Dong Cheng plots Cao Cao's death with the Edict in the Girdle, and Liu Bei rises to answer
+54cc9bdd	Dong Cheng, General of Chariots and Cavalry, says he has received a secret edict the Son of Heaven hid in a girdle, and plots Cao Cao's death with Chong Ji, Wu Zilan, Wang Zifu and {0}. {1}{2} rises against Cao.
+415e1e58	The plot comes to light, and Dong Cheng and the others are executed with three generations of their kin. 

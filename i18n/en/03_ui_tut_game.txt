@@ -1,0 +1,126 @@
+# Tutorial
+fee7ae09	You are Liu Bei of Zhuo, a scion of Prince Jing of Zhongshan. The Yellow Turbans have risen; you have just sworn brotherhood with Guan Yu and Zhang Fei in the peach garden, and lead a few hundred village volunteers to join Commandant Zou Jing. A dozen short steps follow: take stock, meet your people, march and storm a city, clear new land. Tap "Skip tutorial" at any time.
+83d9c88e	Your Holdings
+bbe085bf	The top bar is your treasury: Grain, Coin, Manpower and Prestige, with the change per season in small type. Tap Grain to see the ledger. From now on, any word, number or icon can be long-pressed (hovered, on a computer) to explain itself.
+eb54f0a8	You hold no land yet; your troops live on grain and pay from the court. Win a commandery and you may levy your own taxes. Tap an empty spot to fold the ledger away.
+1061fc6e	Tap "People" at bottom left to see who serves under you.
+c439467c	Tap Guan Yu to open his card.
+ef95cb2b	How abilities are set
+91b27981	Command, Valor, Wit and Politics are each scored out of 20. Those with a biography in the Records of the Three Kingdoms may reach 20; those only glimpsed in the histories, 18; inventions of the Romance, 17. A 19 or 20 also takes star billing in the Romance. Guan Yu's Valor of 20 rests on both: an official biography and five stars in the novel. Close the card and the roster to continue.
+104fda22	Select Your Army
+9b71e67c	The banner in Zhuo on the map is your army, led by Guan Yu. Tap it to select it.
+5d74d88d	Attack Guangyang
+048152ed	Guangyang to the east is held by the Yellow Turban Cheng Yuanzhi. With an army selected, places it can reach glow green and places it can attack glow red; only when the panel says "Advantage ours" is victory likely. Tap Guangyang to order the attack.
+36d97dcf	Orders are given. Tap "Next Season" at bottom right: every house moves at once, and battles resolve at season's end.
+9ca5135f	Battle Report
+2c2e3672	The report lists each side's troops, strength and losses. While the attacker has the upper hand, the siege builds; when it fills, the city falls. Walls shelter the defenders, so one season may not be enough. Tap "Understood" when done.
+9311db37	Take Your First Ground
+ff83995f	Keep attacking until you take your first piece of land (rest a season if morale runs low). The court's Zou Jing is also in Zhuo and will march with you. If the siege drags on, you may skip this step.
+a417640e	Your Domain
+38bf7c5f	Tap the place you have taken to open its commandery panel.
+1009f1ad	Clearing Land
+806cd8d1	Each place has one city and six plots. Below the panel lies Construction: clear farmland and pastures, raise walls and barracks. Tap an item to queue it; local Works build it season by season, or you may pay Coin to hurry it.
+50187ded	The Way of the World
+ae1d653a	From here history unfolds: this autumn Zhang Jue dies of illness; in winter Liang Province rises in revolt; next spring the court hands out rewards, and you become Commandant of Anxi, where "Flogging the Inspector" awaits your judgment. In the spring of 190, Dong Zhuo seizes the court, the eastern lords take up arms, the realm breaks apart, and you must stand on your own. Until then, win renown, gather talent, and build your holdings.
+b3b23d1a	Understood
+f77d0876	Tutorial Complete
+f4a04c96	The four blocks at bottom left, Realm, War, People and Plans, hold every page; the alert icons at top left show what needs attention; long-press anything you don't understand, and the Annals are in the menu. May you achieve the great enterprise!
+2857a370	Begin
+b20bc998	Tutorial: first settle the event before you
+a7778917	Tutorial {0}/{1}: {2} (tap to open)
+3eb4f886	Skip tutorial
+5d581564	Fold
+d1a23ac6	Skip this step
+# Game: map modes, alerts, top bar
+f3447891	Realms
+eb3774e3	Development
+0294cd89	Diplomacy
+79a28d68	Supply
+04405015	{0} · {1} per season
+deae46d3	Pending events
+7a356435	Grain for only {0} seasons
+9321d0b7	Stores {0}, {1} per season. Give less [[relief|relief]], cut garrisons, or [[trade_grain|buy grain]].
+c8d2f5f5	No statecraft chosen
+cdad6cd3	Learning is piling up; choose a [[tech|statecraft]] to study.
+dc9af7ac	{0} commanderies with nothing to build
+12d1ad8c	{0} ideal slots empty
+a0bd2aeb	Place a school of [[idea|ideals]] in the empty slot.
+944f01a0	No mission underway
+1a404482	Choose one to pursue from the [[mission|Book of Missions]].
+a9ca61f9	{0} armies without a general
+6a5c6acf	{0} thinking of leaving
+9d23d79b	Below 20 [[loyalty|Loyalty]], officers desert to the enemy. Reward them, promote them, or hold a feast.
+06b66744	Loyalty 
+4088e576	{0} under siege
+75727f81	Siege {0}%
+93a8c2de	May rise to {0}
+3ef71be7	See [[rank|Rank]].
+5f0c1468	Our lord is {0} and has named no heir
+67da5a4f	If our lord dies without an heir, the generals will choose one, and Legitimacy will suffer badly. See [[heir|Heir]].
+20e0d234	Favor 
+ca01643d	See [[estates|Great Clans]].
+a31a428d	Unrest in {0} commanderies
+c9dd3733	Support 
+a61b3f38	Below 30 [[order|Support]], output falls sharply and rivals may incite defection.
+f51d08ea	Your realm. Tap for the full picture; for where the name comes from, see [[names|Realm Names]].
+d4efec2a	Each turn is one [[season|season]]. Tap to open the Annals and browse every entry.
+2d2208e3	The End
+43cf2279	{0} CE · Season {1}
+70824562	Menu
+59a684ee	Fold
+f0931ada	Overview
+fda12f6f	Field Hosts
+1a0db8dc	Awaiting orders
+403a2a9c	Armies
+b4283309	No general
+497ea005	Battles
+3047182d	Recent
+4e251c09	Settle "{0}" before the next season.
+47e9db42	Next Season
+fc3c1a0a	Every house moves at once; battles, building and accounts resolve at season's end. See [[season|season]].
+20391328	Over
+efa8347e	{0} pending
+844b48f8	Into {0} · {1}
+d90dc0cd	ABCDE
+e3266b61	{0} · {1} · {2} {3} · {4} seasons in all
+b214f928	Back to the main menu
+b19e30fa	{0} · {1} · {2} {3} · Season {4}
+ea646d12	Back to the campaign
+265d72a5	Annals
+db1cbbe5	Main menu
+cad5bc09	Saved automatically
+f9e1958b	Abandon this campaign
+# Map legend
+f8a11bbb	Battle line
+caba373c	Border
+f465a8be	Undeveloped
+2b0a95b9	Many improvements and buildings
+01d3d694	Sparse
+19a0064e	Populous
+3947ffbb	Low support
+0f7bad0a	High support
+c9d4f939	At war
+e099cf3a	Allied
+165a8bb4	Truce
+c4fb03ce	Well fed (can sustain many battalions)
+48c0c555	Garrison short of grain
+3d7fb988	Supply line raided
+c02eca8a	Our trade routes
+067c5ac2	Wonder
+# Season report
+56727637	{0} {1} · Battle Report
+de3ef967	This season {0}
+d10e24ca	Taken
+b01c5188	Lost
+dd8ac3cc	men · strength
+36b31c71	Attacker
+ae9a7fc4	Troops
+63a0e9b5	Strength
+269f8d74	Flanking
+e157978b	See [[power|Strength]] and [[flank|Flanking]].
+02b83ec7	vs
+37c18413	Defender
+8dcd0ba2	Losses {0} vs {1}{2}
+66bd4cb2	The Fighting
+9c8c064a	Our armies saw no battle this season.
+74a726d2	Fighting broke out in {0} other places.

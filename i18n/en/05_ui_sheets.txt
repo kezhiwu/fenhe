@@ -1,0 +1,148 @@
+58d18719	Commanderies
+d600f0f7	Commerce
+ecf82ed1	Court
+b755b683	People
+58d7e2a6	Military
+d87b7051	Statecraft
+2e129747	Ideals
+3172b317	Missions
+7df18e1e	Schemes
+38453d59	Decisions
+53c0a62f	Realm
+4f96964c	Plans
+a7eb4ba2	{0}/season
+ad2e8889	Sell grain
+49bc2415	Not enough grain in store
+90e9f10d	Buy grain
+7871bcf5	Auto-build: on
+49185139	Auto-build: off
+90ed2ea2	Surplus grain
+5c8ac587	Grain left each season after the people are fed; see [[grain|Grain]].
+829ce207	Building
+54c4405a	Idle
+7e601fd1	Held captive by {0}
+609cddc9	Living in retreat at {0}
+d71a8fa7	Living in retreat back home
+99b5f662	General · {0}
+876a65a8	Administrator of {0}
+8f49e6ef	Strategist
+3167d80c	Chief Clerk
+103c939e	Unemployed
+94a1f7f8	Costs {0}; everyone's Loyalty +{1}
+77f80312	Feast the Court
+b36cd9ec	Now {0}: attack +{1}%
+3b0e109d	{0} WIT {1}
+2ed93474	Now {0}: Coin +{1}%
+5cda5bb8	Retainers
+47ca8d6b	Sworn
+01df1a8d	Kin
+91694e08	Regent
+d581c3f9	No heir named
+4797396d	Loyal
+098a3def	Coin {0}, Loyalty +{1}
+5dfd0b62	Prestige {0}, Loyalty +{1}, lasting +15
+4495dbd4	Notables out of office
+05b16b9f	Each costs Prestige {0}, Coin {1}
+b59b126e	Prestige {0}, Coin {1}
+364e4bc9	Captives
+f229e2fc	{0} · persuasion {1}
+da0aa4e4	Prestige {0}, {1}
+6967b59e	Free
+3d6e9f95	Execute
+ae5d4b51	The forces of allies and vassals are plain to see; of others, only [[fog|scout]] estimates.
+daf4f2dc	Relations
+fdfa9b33	War score
+c9db7be0	Their wars
+cea9cd63	{0} (stores {1})
+c3941b11	{0} ({1}, Loyalty {2})
+1cfddd6c	{0} (Support {1})
+1ec9fba0	Scheme this season:
+1e25ed1f	Call off
+3f74bc53	No scheme laid this season
+e8e9c5e7	Mastermind {0} (WIT {1})
+36a94928	There is no foe to scheme against just now.
+9a54b45b	Nowhere to strike
+80952257	Coin and Manpower +5%, Support +2, officers' Loyalty +3
+26d3f3d7	Coin and Manpower another +5%, Support +2, Loyalty +3
+4e7e4052	One step higher, and a new reign title
+09a1cfa0	Rank ·
+16ea4b87	Rise to {1} of {0}: {2}
+4eba8384	Rise in rank
+ff5c4bea	Prestige −{0}
+e0dd34f5	A vassal of {0} may not rise in rank
+883c47d2	The throne is already ascended
+eebf82f9	Heir
+1180039d	Our lord {0}, aged {1}{2}
+f090918b	, advanced in years
+a484ea89	Successor: {0}
+34437e13	{0} (age {1}{2})
+543d6699	, formally named
+ce37af97	, by seniority
+047c8165	No one; the generals will choose after our lord is gone
+f8fd8f4a	Name
+4cded2fb	Name {0} heir
+7b2479cb	Age {0} CMD {1} POL {2}
+3eb3d991	No sons or brothers in service yet
+e6f38742	Children: {0}
+4ae43c12	Our lord has sworn to avenge
+5769e0b6	.
+22e69989	The Son of Heaven
+c9226a88	The Han line is ended.
+ebbcd694	The Han emperor is in the hands of {0} ({1}).
+34f201bc	us
+92c89af0	The Han emperor's whereabouts are unknown.
+05828199	View {0}
+4899b8d6	Vassals
+72b2f32b	A vassal of {0}.
+20f3792a	 commanderies)
+62ac8b21	Urge
+d8062881	Urge {0} to submit
+5c366af8	Willing
+dc9b0bbf	Refuses
+5f26d76d	No independent minor houses nearby.
+b44a85fa	Move the Capital
+80b79fce	Capital: {0}
+0b96abc4	Move capital to {0}
+00217f9d	{0} souls
+74439f07	Cede land
+3404a10d	Indemnity
+b36bfb3c	Submit as vassal
+137900c9	Break alliance
+24a3426e	{0} cedes {1}
+dee3379b	{0} pays {1} Coin
+0626121f	{0} submits to {1}
+2f652134	{0} sends {1} as hostage
+219e08c9	a son
+b1377733	{0} breaks with its allies
+bf253627	At most {0} places can be ceded at once
+916dbc17	Not enough won in the field (war score {0}, asking {1})
+a9c1210b	Willing to lay down arms on these terms
+9b33d1b6	Still wants to fight (would have you give about {0} more)
+4d2a168f	Asking too much (short by {0})
+78a18556	Treaty: {0}
+2b44c5fa	{0} has served the term as hostage and returns home
+# fronts
+662e6023	Besieging
+ff0e940c	Gathering strength
+4060890f	Supply can't keep up; halting to forage
+3e5cfee1	Holding the border
+ca1096dd	Too few troops; awaiting reinforcements
+66da3778	Press hard
+0fb68463	Assault when roughly even; fast advance, heavy losses
+232f3a5a	Steady advance
+83ca3d08	Assault only with a 30% edge; slow and sure
+bdb32119	Hold fast
+e0b2d570	Hold the border before the target; no attacks
+520b46a5	East
+f0428054	Northeast
+48c14622	North
+a305aa94	Northwest
+2f64b5a6	West
+acd11bc6	Southwest
+e6ac67fb	South
+99e430d0	Southeast
+6b2fbce7	 Host
+e9384bb5	Army {0}
+7b90d3fe	@skip
+5eadeb32	{0} has taken {1} and holds there
+62307403	Opens at {0} Statecraft

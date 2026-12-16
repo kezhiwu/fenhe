@@ -1,0 +1,208 @@
+0901a01e	River valley
+47087ed9	Hills
+18d6c15a	Mountains
+6684f9b0	Forest
+ecc12944	Marsh
+fcc9e32a	Lakes and sea
+40344445	Steppe
+cdbdaa98	Desert
+9c386973	Farmland
+f5798ef5	Clearing and irrigation to feed more people
+1899c5b3	Pasture
+b10b380d	Breeds horses, needed for cavalry
+5f5b76e0	Mines and forges
+d084f2d7	Yields Iron and Works; needed for bows and crossbows
+3ac7620b	Timber yard
+04363fc1	Felling timber speeds building
+fde7fbf0	Fisheries and salt
+baf9bb0f	Fishing grounds and salt works; yields Coin
+4f026438	Market town
+b5ee8013	Merchants gather; yields Coin
+4e7dc0ef	Military farm
+aa7c5c82	Soldiers who farm; yields Grain and Manpower
+05c6f347	Walls
+8e1cf725	Per level: defender strength +12%, garrison +1 battalion (county towns at most level 2)
+b9dc897f	Barracks
+018e762b	Per level: Manpower +0.4/season, +1 battalion may be raised here each season, recruit morale +10
+cc95b273	Market
+53ab6ca8	Per level: Coin +4
+73a3f055	Granary
+b8b0ed94	Per level: Grain +2, population limit +2
+4914035f	Academy
+f7bdbc17	Per level: Learning +2, Support +3
+4166d87d	Government office
+78a5de28	Support +10; the administrator's bonus is raised by half
+5274e916	Foot
+20ad788b	Infantry, balanced in attack and defense
+c058471d	Horse
+57962c34	Strongest charge on plains and steppe; weaker in mountains, forest and marsh
+a0ec11cd	Bow
+fb5abf2a	Archers and crossbowmen, strongest on the walls
+# statecraft branches & techs
+7d20fd01	Agriculture
+e20842de	Warcraft
+f8aa2276	Governance
+42af9d22	Alternating Fields
+fe83e31f	Hold 2 farmlands
+d1fbf4ab	Hold 5 farmlands
+54a6e5da	Unlocks military farms
+21118ef4	Reservoirs and Irrigation
+7e1d4d5e	Farmland can be cleared in river valleys
+6f46a3b0	Household Levy
+82f63fbd	Total Population reaches 60
+431af398	Ever-Normal Granaries
+7939803f	Build 3 granaries
+845871df	State Salt and Iron
+3f84c5ab	Hold 3 mines
+779a268f	Square-Pallet Chain Pump
+0be5e78b	Hold 12 farmlands
+f94de47c	Grain Transport by Water
+612dd143	Hold 4 fisheries or market towns
+ac757f12	Restore the Wuzhu Coin
+a67c5463	Coin reaches 1500
+f2cd5f96	Civilian Farms
+20a00b57	Hold 6 military farms
+220329bc	Land Allotment
+24198840	Total Population reaches 300
+59e51f47	Assessed Fields
+70c86e88	Drill
+f5e2271b	Win a battle
+1adfb0da	Strong Crossbows
+13be14aa	Field 6 battalions of archers
+0054ccc5	Mounted Archery
+99ec9bb2	Hold 2 pastures
+d40589e9	Siege Engines
+e0ff38a3	Take a walled city
+6ca2a14c	The Direct and the Surprising
+7021087b	Flank successfully in a battle
+fbf4c5f2	Thunderbolt Carts
+76e15530	Take 10 cities in all
+5cf93f23	Sleeved Tube Armor
+ab8a0673	Iron reaches 60
+73b741f0	Repeating Crossbows
+9d7d4694	Field 15 battalions of archers
+ed43ae22	The Eight Formations
+4ba02090	Win 20 battles in all
+fc492245	Bright Light Armor
+828ace31	Iron reaches 150
+d35b649e	Armored Cavalry
+41731ae7	Field 20 battalions of cavalry
+799043d1	Martial Instruction
+b0a70ab4	Recommendation
+620dc3e6	Appoint 2 administrators
+029fe913	Unlocks academies
+eebbeb03	Statutes
+0bd15338	Build a government office
+c1541545	Relay Posts
+6c37f93c	Take 3 cities in all
+4f84ef62	Education
+835f652e	Build 2 academies
+415a6e1d	Open a Ducal Office
+ba274c84	Rise to Duke
+5ce3e958	Codified Ordinances
+c2c8c31c	Average Support across commanderies reaches 60
+ba772144	Rites
+f7f273cd	Prestige reaches 100
+95eb02b2	Nine Ranks
+78c8d9b7	Have 20 officers in service
+3e847522	Imperial Academy
+c9f45479	Build 6 academies
+2765cd0d	New Code
+86e972bc	Hold 25 commanderies
+2e892157	Pure Conversation
+7a085e74	Learn 20 ideals
+542db797	The Taishi Code
+# ideal schools and ideals
+03de01a5	Farming and War
+7063fcc3	Tillage and war are the root; soldiers spring from the fields
+331dacc1	Diligent Tilling
+1fad826a	Encourage Farming
+edd3342a	Household Registers
+2650285e	Plow and Spear
+05a8b5fc	Merchants
+2e6c8481	Open the markets and steady the prices
+6c9344e8	Border Markets
+63bbb376	Free Trade
+92557ecb	Salt and Iron
+1b9ea77e	Price Stabilization
+4bcd44a6	Equitable Transport
+6b418d69	Works
+3e730a9c	Raise city walls, build waterworks
+cc2ea03f	Office of Works
+43de66ce	Reservoirs
+f462a30b	City Walls
+00835bb7	Granaries
+35cacc25	Roads
+48430efc	Conciliation
+c940c69c	Loose rein on the four barbarians: border markets and marriage ties
+832e59b6	Loose Rein
+9d8f35ba	Marriage Ties
+4c3586ef	Border Trade
+67cb6e21	Pacify the Frontier
+7b2aa623	Hu and Han as One Family
+81e171d2	The Art of War
+98fd401c	Strike where they are unprepared; appear where you are not expected
+10176a0b	Surprise Attack
+89dcf89d	Inspection of Troops
+96c57dbf	Generalship
+7e93f244	Siege Gear
+550a5d09	Rich Rewards
+7cdf550e	Defense
+53a6a0f7	Deep moats, high walls; rested troops await the weary
+262a37e2	Deep Moats
+e1e563e6	High Ramparts
+fee14c7b	Strong Walls
+66a41847	Frontier Garrisons
+6500ba1d	Riding and shooting like flight, coming and going like the wind
+7ae832e1	Horse Administration
+dcfc80f4	Shock Cavalry
+0137a889	Light Horse
+da45fb67	Hu Cavalry
+09d7eebe	River Fleets
+80b5587e	Towered ships and war junks; the rivers are our moat
+52c09e77	Towered Ships
+144cb9e6	Barge Hauling
+1e3454f9	War Junks
+8b2ccf58	River Stockades
+f39c41e1	Stratagem
+46ae49ee	Spies and ambushes; strike at their plans and their alliances
+ebeda550	Spies
+fea3b49e	Double Agents
+3ca87196	Ambush
+5e3c1dd8	Sowing Discord
+1aeb3f07	Rites and Teaching
+12c5c5ea	Honor ritual and music; govern with benevolence
+c2ec3710	Filial and Incorrupt
+9f1470d5	Ritual and Music
+8a0b7a03	Moral Instruction
+b0965901	The Teaching of Names
+892c4665	Benevolent Rule
+c4e3019f	Employing Talent
+69c56efd	Talent above all; trust from the heart
+e99af15e	Seeking the Worthy
+6d761b98	Kindness and Trust
+946cb7bd	Merit Reviews
+281d18cc	Beyond Convention
+f88ba565	Heart to Heart
+6ec64145	Alliances
+dab9ef28	Vertical and horizontal leagues; befriend the far, strike the near
+586d8217	Envoys
+a2c20401	Vertical League
+12d20ca5	Tributaries
+786e661d	Persuaders
+fa168f5a	Befriend the Distant
+cd0bf688	Economy
+b28ddc80	Military
+# pairings
+10c045c3	Farm and Hold
+16711813	Waterworks Make the State
+d88547a9	Trade with All Nations
+21551414	Waterways in Every Direction
+edd71010	Iron Horse Through the Line
+9065d323	The Direct Begets the Surprising
+665269a9	Walls of Metal, Moats of Fire
+3c25ec84	Virtue and Talent Together
+67063f06	Use Barbarians Against Barbarians
+58d95828	The King's Grace Reaches Far
+e5809b4a	Leagues Vertical and Horizontal
+2369c90f	The Yangtze, Heaven's Moat

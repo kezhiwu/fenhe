@@ -1,0 +1,171 @@
+9b2ea8e2	Devoted
+7f77471f	Content
+961c44eb	Discontent
+ba1acc9c	Resentful
+9f87499e	Scholar-Gentry
+84ac1cd8	Great houses of classical learning, with protégés and former clerks across the realm. They care about status, appointments and academies.
+988335e1	Recommend the Worthy
+d8ae0182	Learning +4 seasons' worth; any notable out of office in our lands comes forward to serve
+067a9a84	A Storm of Criticism
+b6f58455	Notables flood the court with memorials and students of the Academy gather in crowds, denouncing us as a lord without benevolence or righteousness.
+9d27520c	Two officers of the gentry hang up their caps and leave; Learning −30%, Legitimacy −5
+8cc85c97	Court the Notables
+bde9839a	Local Magnates
+b6ac9e69	Great local families whose fields stretch to the horizon, with clansmen and retainers by the score. They care about land and levies, and hold the purse strings of Grain, Coin and Manpower.
+c3924fd4	Urge Contributions
+a756fd6c	Coin and Grain, each worth 3 seasons of revenue
+75b4849e	Clan Bandits in Their Strongholds
+dd5e5551	The great families bar their gates, gather kin and retainers in their fortified manors, and refuse to pay rent or tax.
+6debc60f	The commandery with the lowest Support walls itself up and breaks away
+9fd00249	Ease Rents and Levies
+2a053edf	Military Families
+31a92b6a	Warriors who have led troops for generations. They care about war and the military system, and sway morale and recruitment.
+c6f50dcd	Call Up Retainers
+8f6e8437	The generals hand over their private soldiers: a body of foot forms at the capital at once (no Manpower spent)
+82838c7e	The Generals Press the Throne
+482ce2a4	Claiming rewards and punishments are unjust, the generals sit on their troops and grumble openly.
+ad782ca2	The least loyal general marches off with his troops; morale −15 across the army
+fb54e1a1	Reward the Three Armies
+47923a37	Kin and Consorts
+e609799d	The lord's blood relations, in-laws and clansmen. They care about titles and the succession, and bear on legitimacy and the people's hearts.
+e16e3f4f	Kinsmen in Council
+0e08c6a3	Trouble Within the Walls
+590c49db	Imperial kin and consort families form cliques and fight for power; rumors fill the palace.
+26cd8901	Legitimacy −10, Prestige −15, kinsmen's Loyalty −20
+5a5af9a7	Reward the Kinsmen
+3c3755ff	Daoist Sects
+32bb5e9a	The Way of Great Peace, the Five Pecks of Rice, and shrine-keepers and adepts everywhere. Strongest in famine and chaos; they bear on Support and Manpower.
+a994b4eb	Prayers for Peace
+e19d6a58	Sorcerers Mislead the Masses
+3793d8fa	Libationers and adepts gather crowds and call themselves gods; the starving flock to them.
+f1919c38	The commandery with the lowest Support rises and breaks away; Support −15 in neighboring commanderies, Manpower −20%
+1eaa964d	Hold Rites and Give Out Gruel
+013471c9	Land
+4f8ab80c	Appointments
+4e442dba	Revenue
+9629b8f8	Military
+6953cc90	Open Claims
+2acdc96f	The old Han way: people claim land freely, and the magnates' land-grabbing goes unchecked
+122cb6f6	Military Farm System
+5e43ca28	Settle refugees on state land; the state lends oxen and seed and takes a share of the harvest
+8097109d	Land Survey
+3282c2a8	Verify fields and households, and uncover the tenants the magnates hide
+c889391c	Filial and Incorrupt Nominations
+b09076bd	Each commandery nominates candidates yearly by population; sons of great houses find it easy
+d8ca02b7	Talent Above All
+489d69e4	Regardless of birth or conduct, anyone with the art of ruling or war is employed
+40972cd7	Each province appoints an Impartial Judge to rank men in nine grades by family and merit for office
+07859f1c	The Old Han System
+aa10a0ee	Land tax of one-thirtieth, plus poll taxes and labor-exemption fees
+ffc591e7	Light Taxes, Light Labor
+5c9719ac	Reduce taxes and corvée and let the people rest
+c62b9d42	Salt and iron become state monopolies, taking the profit from great merchants
+a37fe0b3	The Household Levy System
+8eba17b2	Land tax of four sheng per mu; each household gives two bolts of silk and two jin of floss, and nothing more may be imposed
+0eebba1f	Recruited Soldiers
+bef9bf42	Recruit when war comes, disband when it ends
+957b2742	Hereditary Soldiers
+996b0df5	Soldier families serve generation after generation under separate registers
+fb94a995	Private Retainers
+e5a4228d	Generals and great families may keep their own retainers and command them by inheritance
+ac6d4553	Exalt Confucian Learning
+b94adc15	Establish Erudites of the Five Classics and select officials by their learning
+af89e9d0	Tolerate the Sects
+5525f566	Allow charity lodges and libationers to govern, using the sects to settle refugees
+427e58c7	Ban Illicit Cults
+54d98493	Tear down shrines and forbid officials and commoners to worship spirits
+d044abec	Xiahou
+4ca0f4af	Cao
+ff08bf72	Zhuge
+cfaeb612	Sima
+77e69982	Gongsun
+39a8c5bc	Taishi
+079722dd	Chunyu
+c8d730fb	Huangfu
+7487d281	Guanqiu
+a325ce44	Xianyu
+42316377	Beigong
+6555d461	Chenggong
+5efd206a	Dongfang
+4b21d6d1	Ouyang
+5736ec5d	Shangguan
+f0c2c9bf	Linghu
+09e1c75c	Yuchi
+a3650bcd	Huchu
+f1766276	Kebi
+b35f68d9	The lord's own background
+bb367d76	{0} in office
+04645a41	No one at court
+53f975f0	A great house with ever greater demands
+6ac9ad08	Grown too strong to control
+fd0a5d8d	Status
+232566a3	Serving the Son of Heaven
+b6e5abaa	Heavy military service
+ed7c31e4	A time for arms
+e5a609f6	Horses put out to pasture
+a145dc02	The succession is settled
+a2cda40a	The succession is unsettled
+95096fd9	Titles granted
+f2cfa91d	Famine
+f2612e74	Restrained
+3d36670e	No such group
+9312674d	Can reward again in {0} seasons
+b136c642	Favor can go no higher
+e2ad0991	{0}: {1} Favor +{2}
+c4d7625e	Can ask again in {0} seasons
+1d1a884a	Not enough Favor (need {0} or more)
+b4da93eb	Learning +{0}{1}
+17b155d2	, and {0} answers the summons
+55b35a80	Coin +{0}, Grain +{1}
+6820f22e	{0} raises {1} battalions of foot at once
+0d41a30a	Legitimacy +8, Prestige +10
+6c32c536	Support +8 in every commandery
+ac8bc6c3	{0}: {1}; {2} Favor −{3}
+9bf2393c	Restrained ({0} seasons left)
+866bb26f	Not enough Legitimacy ({0})
+b8b3e4cd	Restrain {0}: Influence −40% ({1} seasons), Favor −{2}
+0dcfc222	{0}: concessions made; {1} Favor +40
+d1c3ee31	{0} hang up their caps and leave
+b2901ec0	Notables hold back from service
+14c9671e	The great families of {0} wall themselves up
+101f1019	The great families refuse rent; 30% of revenue never arrives
+15555c3d	{0} takes his troops over to {1}
+7c7a5293	{0} and his troops scatter
+96bb9476	Morale −15 across the army
+7e34eabc	Legitimacy −10, Prestige −15; the kinsmen grow estranged
+04488c12	Believers rise in {0}
+f0e06c83	Manpower −20%
+4726c551	No such edict
+618ab91c	In force
+895738fe	Available after {0}
+f9c298a5	A new policy has just begun; better not change it for {0} seasons
+6a31637f	Edict enacted: "{0}"
+7ae18126	Grain −{0}
+9a37566a	Coin −{0}
+9b6b7097	{0} ({1} Favor {2}, Influence {3}%)
+724c8dc4	{0}, with soothing words
+8e3d28d4	{0} Favor +40
+19b1988c	Ignore it
+6b453b9c	{0} Favor +20 (some of their anger vented)
+050a965a	Military Farms Approved
+6d31fa7b	Year after year of war; the starving lie dead in the fields and every army is short of grain. Zao Zhi, Supervisor of the Plumed Guard, and Cavalry Commandant Han Hao propose: settle the refugees on farmland, the state supplying oxen and seed and taking a share of the harvest to feed the troops.
+05cc7804	Agreed: appoint Farming Officials
+11bf3968	Enact the "Military Farm System" (free; full effect in 4 seasons): Grain +12%, military farms +1 Grain per level
+b01b7a0a	Magnates' Favor −10; Military Families and Daoist Sects +5
+487ee453	The realm is unsettled; no time for this
+6a38e96c	Carry on as before
+fafa1494	The Edict on Seeking Talent
+d1ae5902	"If only the scrupulously honest may serve, how did Duke Huan of Qi ever become hegemon? … Help me find the talent buried in low places. Talent above all: whoever I find, I will use."
+b66989a4	Order the provinces: talent above all
+de57364f	Enact "Talent Above All" (free): summoning costs −30%, Learning +5%
+6889aaa0	Prestige +10
+1a20488c	Scholar-Gentry Favor −15, Military Families +8, Local Magnates +5
+1af44b17	Keep the old nomination system
+969f585b	Scholar-Gentry Favor +5
+1f2750c5	Nine Ranks
+07238846	Chen Qun, Master of Writing, proposes: appoint Impartial Judges in every province to sort men into nine grades by family and merit, and let the Ministry of Personnel appoint by those grades. The great houses all applaud.
+3ecd6f3b	Approved: establish the Nine Ranks
+9f61d5f3	Enact "Nine Ranks" (free): Support +3, Legitimacy +0.15/season
+fe3b0a1c	Scholar-Gentry Favor +25, Influence ×1.4; Magnates −8, Military Families −5
+9dbcd6ed	It would open the door to aristocratic cliques; refuse
+90477d52	Scholar-Gentry Favor −10

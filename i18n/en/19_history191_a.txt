@@ -1,0 +1,123 @@
+9b33cf37	Slaying Hua Xiong While the Wine Is Warm
+0b68442b	Dong Zhuo sends his fierce general Hua Xiong out through the pass to issue a challenge, and he cuts down several of the coalition's officers one after another. The lords go pale. Yuan Shao sighs: "If only my great generals Yan Liang and Wen Chou were here!" Guan Yu, a mounted archer under Liu Bei, asks to fight, and Cao Cao pours him a cup of hot wine. Guan Yu says: "Set the wine down. I'll be right back." He takes up his blade, leaps into the saddle, and before long hurls Hua Xiong's head down before the tent. The wine is still warm. (Romance; in the histories, Hua Xiong was slain by Sun Jian.)
+f4db6e5f	Send Guan Yu out
+e4c6507d	Hua Xiong is slain
+caae68c8	Prestige +10, Guan Yu Loyalty +10
+9007e382	Morale −10 in all Dong Zhuo's armies
+26061b0f	Favor +10 with the eastern lords
+bfec94ee	Do not compete with the lords for glory
+07f6afff	The Battle of Yangren
+2c1163a9	You march into Yangren, and Dong Zhuo sends Hu Zhen with five thousand foot and horse against you, with Lü Bu leading the cavalry. Hu Zhen and Lü Bu are at odds; panic breaks out in their camp by night and the soldiers scatter. You strike while it lasts, rout the enemy, and slay their commander, Hua Xiong.
+6818340b	Press on with the victory
+7eb0257a	Guan Yu slays Hua Xiong while the wine is warm
+ed7e541d	Sun Jian breaks Hu Zhen at Yangren and slays Hua Xiong
+8104f3d6	Hua Xiong cuts down officer after officer of the coalition. Guan Yu, under Liu Bei, asks to fight, strides out with his blade, and returns in moments with Hua Xiong slain. The wine Cao Cao poured is still warm.
+ef1ed049	Sun Jian marches into Yangren, and Dong Zhuo sends Hu Zhen and Lü Bu against him. Hu Zhen and Lü Bu are at odds; panic breaks out in their camp by night, and Sun Jian seizes the moment to break them and slay their commander, Hua Xiong.
+52c82338	Three Heroes Fight Lü Bu
+5a29c1c8	Lü Bu rides out of Hulao Pass at the head of his iron cavalry, a purple-gold crown on his head, the sky-piercing halberd in his hand, Red Hare beneath him, and none of the eight lords of the coalition can stand against him. Zhang Fei rides out with his eighteen-foot serpent spear and fights fifty bouts without a victor; Guan Yu joins with his Green Dragon Crescent Blade for thirty bouts more; you draw your paired swords and join the fray. The three of you ring Lü Bu like the figures on a spinning lantern. At last Lü Bu can hold no longer, wheels his horse, and retreats up into the pass.
+4fbf0c86	The three brothers ride out together
+78454dc8	Guan Yu and Zhang Fei Loyalty +5
+749b1553	Lü Bu's troops: morale −15
+b1894ff8	Avoid his sharp edge
+97599300	Liu Bei, Guan Yu and Zhang Fei fight Lü Bu beneath Hulao Pass
+4ed39f17	Lü Bu rides out of Hulao Pass to give challenge, and none of the lords can stand against him. Liu Bei, Guan Yu and Zhang Fei ring him round and fight until he can hold no longer and falls back into the pass.
+acc8a421	Burn Luoyang, Move to Chang'an
+38b81011	The east has risen and Luoyang is beset on every side. You propose moving the capital to Chang'an; when the Minister over the Masses, Yang Biao, and the Grand Commandant, Huang Wan, object, both are dismissed. Millions of Luoyang's people are driven west into Guanzhong, soldiers at their backs, trampling one another as they go. Palaces, offices and homes are burned to the ground, and for two hundred li around the land is scorched black. Lü Bu is sent to open the tombs of past emperors and gather their treasures.
+9079bade	Take the Son of Heaven west to Chang'an
+f8b4a370	The capital and the Son of Heaven move to Jingzhao (Chang'an)
+981b68ee	Coin +300 (from the tombs)
+16138771	Henan population −40%, Support −30
+4af99560	Hold Luoyang to the death
+e1c478ab	A decisive battle with the eastern lords at Luoyang
+c111df4e	Dong Zhuo burns Luoyang and drags the Son of Heaven west to Chang'an
+ac5891a8	Dong Zhuo drags the Son of Heaven west to Chang'an, driving millions of Luoyang's people through the passes and burning every palace and office until two hundred li lie scorched; and he sends Lü Bu to open the imperial tombs.
+f2649d2f	The Son of Heaven moves to Chang'an
+c9f82983	The Imperial Seal
+be585e44	You march into Luoyang. Dong Zhuo has burned the palaces and dug up the imperial tombs, and for two hundred li the land is scorched. You sweep the ancestral temple and offer ox, sheep and pig in sacrifice. From the Zhenguan well south of the city, your soldiers draw up a seal: four inches square, five dragons coiled on top, engraved "Having received the Mandate of Heaven, may the reign be long and prosperous." It is the Imperial Seal of State.
+5a0cb1a3	Hide the seal
+0661d983	Prestige +15, Legitimacy −3
+7cbd79b7	Later, the seal can be pledged to Yuan Shu for troops
+73346e48	Yuan Shu Favor −10
+fc9a5cb6	Present it to Yuan Shu
+1d9b3e26	Yuan Shu Favor +30
+34785205	With the seal in hand, Yuan Shu begins to dream of the throne
+b6377205	Sun Jian presents the Imperial Seal to Yuan Shu
+aac810d4	Sun Jian finds the Imperial Seal in the Zhenguan well at Luoyang
+012824ec	Sun Jian marches into Luoyang and sweeps the ancestral temple. His soldiers draw the Imperial Seal from the Zhenguan well, engraved "Having received the Mandate of Heaven, may the reign be long and prosperous." Sun Jian hides it away.
+577e3af2	Mount Xian
+1d0c3826	Yuan Shu sends you against Jing Province. Liu Biao sends Huang Zu to meet you between Fancheng and Deng; you break him, cross the Han River, and surround Xiangyang. Huang Zu slips out by night to gather troops and is on his way back when you give chase, riding alone up Mount Xian. Among the bamboo, ambushers rise up all at once…
+9973dadf	Ride alone after Huang Zu
+34b6764a	Sun Jian is ambushed and killed; his eldest son Sun Ce succeeds him
+9f4b6aaa	A blood feud between the Sun and Liu Biao (wars of vengeance cost no Legitimacy)
+acce33dd	Do not chase a cornered foe (fantasy)
+b30721dd	Sun Jian is spared, and his life is lengthened
+0ee754e0	Peace with Liu Biao (truce for 8 seasons)
+83b7ffdd	Yuan Shu blames you for lingering: Prestige −10
+98d2fc3a	is ambushed and killed at Mount Xian
+58650956	The Death of Sun Jian
+ceef3ada	Campaigning against Jing Province, Sun Jian crosses the Han River and surrounds Xiangyang. Pressing after Huang Zu, he rides alone up Mount Xian and is shot down by Huang Zu's men lying in wait among the bamboo, at the age of thirty-seven. His eldest son, Sun Ce, is only seventeen.
+2bd715a5	Jieqiao
+af49ae3b	Gongsun Zan's cousin Gongsun Yue died in the feud between the Yuan and the Sun, and Gongsun Zan blames you. He marches south and camps twenty li below Jieqiao: thirty thousand foot in a square formation, his White Horse Followers, more than ten thousand riders, on either wing, their banners and armor dazzling heaven and earth. You order Qu Yi to lead the van with eight hundred picked men, and a thousand strong crossbows to support them on either side.
+62434c23	Send Qu Yi in first
+1ebd2faf	War with Gongsun Zan (if not already at war)
+5e9c78df	Gongsun Zan's largest army loses 30%, morale −30
+cc906574	Qu Yi grows proud of his deeds: Loyalty −5
+46794b0f	Strengthen the walls, clear the fields, and refuse battle
+99fd4b8d	Gongsun Zan Favor +10
+cf002ffa	Qu Yi leads the charge and routs Gongsun Zan at Jieqiao
+28efb9ec	The Battle of Jieqiao
+8685b235	Gongsun Zan comes south with his White Horse Followers on either wing. Yuan Shao orders Qu Yi's eight hundred to crouch motionless beneath their shields until the enemy horse is within a few dozen paces; then they spring up as one, the strong crossbows loose together, and every bolt brings a man down. Gongsun Zan is utterly defeated.
+de82e3e1	The Interlocking Stratagem
+3ba09ada	Seeing you grow more violent by the day, Minister Wang Yun secretly courts Lü Bu. Diaochan, a singing girl of Wang Yun's house, is first promised to Lü Bu and then presented to you. At Fengyi Pavilion, Lü Bu finds Diaochan in tears, and anger shows on his face. Li Ru counsels you: "When someone at King Zhuang of Chu's feast took liberties with his favorite, the king not only let it pass, he had every guest tear off his cap-strings to hide the culprit… Give Diaochan to Lü Bu. He will be so grateful he will repay you with his life."
+f9ac8694	Diaochan belongs to no one else
+63f9f5d2	8 in 10: Wang Yun and Lü Bu conspire to kill Dong Zhuo at the North Side Gate
+6f44dab4	After Dong Zhuo's death, Li Jue and Guo Si take over the Xiliang army, storm Chang'an and kill Wang Yun
+98a7c567	Lü Bu, Zhang Liao and Gao Shun flee east
+c7ad6a70	Take Li Ru's advice and give Diaochan to Lü Bu (fantasy)
+27ea0377	Requires Li Ru in your service
+8012f3db	Lü Bu is grateful: Loyalty +25, and can no longer be turned
+be15b1a6	Wang Yun's schemes run dry; he stays home, pleading illness
+b89d529a	Dong Zhuo's life is lengthened
+8a8e522a	given to Lü Bu as a concubine
+5b83dd2e	Dong Zhuo gives Diaochan to Lü Bu
+e3beab4b	Killed when the plot came to light
+f431acfe	Wang Yun is killed when his plot comes to light
+3a73adcc	Wang Yun's Plot Exposed
+73334682	Minister Wang Yun plotted to kill Dong Zhuo; the plot came to light and he was put to death. Lü Bu is uneasy.
+cdb2074d	flees with Lü Bu
+888b558e	is killed by Li Jue
+1cc3d484	Wang Yun and Lü Bu kill Dong Zhuo; Li Jue and Guo Si storm Chang'an
+33a1964f	Wang Yun uses Diaochan to set Dong Zhuo and Lü Bu against each other. As Dong Zhuo enters court, Lü Bu, imperial edict in hand, kills him at the North Side Gate, and soldiers and citizens of Chang'an celebrate together. Soon after, Dong Zhuo's old officers Li Jue and Guo Si, following Jia Xu's plan, gather more than a hundred thousand men, storm Chang'an and kill Wang Yun. Lü Bu escapes east through Wu Pass with a few hundred riders, Zhang Liao and Gao Shun with him.
+4a8586c2	Lü Bu, Zhang Liao and Gao Shun are at large (around Henei) and can be recruited
+4e8c68c9	The Death of Liu Yu
+d5cf430f	The grudge between Liu Yu and you has deepened until he marches on you with a hundred thousand men. Liu Yu knows nothing of war; he even warns his soldiers, "Harm no one else; kill only Gongsun Zan." You gather a few hundred men ready to die, set fires with the wind behind you, and charge straight into his ranks, routing his army and capturing Liu Yu at Juyong.
+2d14aa6a	Behead Liu Yu and take You Province
+a8e8553c	Liu Yu's lands, troops and officers join ours
+d3d05975	Support −20 in the newly won cities, Legitimacy −10
+eecea5b5	Xianyu Fu, Yan Rou and others flee; the Wuhuan and Xianbei bear you a grudge
+17013149	Keep Liu Yu as governor and spare his life (fantasy)
+b8f45750	Make peace and ally with Liu Yu
+28292f63	is beheaded by Gongsun Zan in the marketplace of Ji
+ecc636ab	Gongsun Zan kills Liu Yu and takes all of You Province
+5d84d922	Liu Yu, Governor of You Province, attacks Gongsun Zan, but knowing nothing of war he is defeated, captured at Juyong, and beheaded in the marketplace of Ji. Liu Yu was long beloved for his kindness, and all the north mourns him; Xianyu Fu, Yan Rou and others swear revenge.
+679e43b4	The Murder of Cao Song
+873cf6f2	Your father, Cao Song, retired from office and took refuge in Langya, and you sent Ying Shao, Administrator of Taishan, to fetch him. Tao Qian's officer Zhang Kai, greedy for his wealth, ambushed and killed Cao Song between Hua and Fei; your brother Cao De and more than forty of your household died with him.
+a6dd384e	Raise every soldier and march east: blood for blood
+087da60d	War with Tao Qian (vengeance, no Legitimacy cost)
+2998bf45	Army of vengeance: attack +15% (6 seasons)
+6a4eb514	Much slaughter along the way: Support −20 in Tao Qian's cities, Legitimacy −10
+cd44149b	Punish only the guilty and spare the people
+034c3427	Affairs of state come first; vengeance can wait
+1c3ccdf7	Army of vengeance
+94031907	Cao Song is murdered by Tao Qian's officer, and Cao Cao marches east against Xu Province
+de6af037	Cao Cao Marches on Xu Province
+fc5d87d3	Cao Cao's father, Cao Song, sheltering in Langya, is murdered by Tao Qian's officer Zhang Kai. Cao Cao marches east, takes more than ten cities in a row, and slaughters wherever he passes, until the bodies choke the Si River and it ceases to flow.
+aff507c7	Moving to Shouchun
+26c319af	Nanyang has millions of people, but your extravagance knows no bounds and your taxes crush them. Liu Biao has cut your supply lines; you lead your army into Chenliu and camp at Fengqiu, only to be routed by Cao Cao at Kuangting and chased all the way to Xiangyi and Ningling. Your advisers urge: Shouchun in Jiujiang is the richest land south of the Huai, and Chen Wen, Inspector of Yang Province, has just died. Go and take it.
+8e5c7dee	Abandon Nanyang and move to Shouchun
+f6fe786e	Jiujiang (Shouchun, Hefei, Liyang) becomes yours; the capital moves to Shouchun
+762f04a8	Wancheng is left masterless; Luyang and the other Nanyang cities go to Liu Biao
+d160729f	Hold Nanyang
+20ee0cdb	Yuan Shu is beaten at Kuangting, abandons Nanyang, and moves to Shouchun
+d30cc4bd	Yuan Shu Moves to Shouchun
+a5170a93	Camped at Fengqiu, Yuan Shu is routed by Cao Cao at Kuangting. He abandons Nanyang, flees to Jiujiang, kills Chen Wen, Inspector of Yang Province, and seizes Shouchun. Wancheng is left masterless, and most of Nanyang's cities go to Liu Biao.

@@ -1,0 +1,145 @@
+4aeb4614	The old capital, emptied after Dong Zhuo burned it
+7f1cd451	Cao's foothold north of the Yellow River
+5601e7b1	Home of the salt lakes
+7eae28d2	West of Hangu Pass
+bcd593e0	Where the generals of Guanzhong jostle
+992f1507	Ma Teng garrisons Mei
+0cd1d17b	Seat of the Son of Heaven, where Cao Cao's military farms began
+7f18b2da	Full of the Yuan clan's protégés and former clerks
+19783662	Home of Qiao County, Cao Cao's birthplace
+0fce154b	Guandu lies to its west
+bf9570d3	The White Horse Ford lies to its northwest
+3796c947	Domain of Zang Ba and his fellow generals
+ea8a9b30	Where Lü Bu met his end
+df9096ea	Guarded by Chen Deng
+fd7dc3b8	Seat of Qing Province, where Yuan Tan holds court
+d0077167	Yuan Shao's seat
+87f2c06b	In the Taihang range, where Zhang Yan gathers his followers
+0e3b00a5	Seat of You Province
+9a09d420	Held by Tadun of the Wuhuan
+86daa3a6	Gongsun Du has made himself Marquis of Liaodong
+b2a7c320	Guarded by Gao Gan
+97b5683c	Near the court of the Southern Xiongnu chanyu
+837d4007	Xianbei raiders roam here; Han officials have withdrawn
+97abcda5	Qiang and Hu live side by side
+cae9e432	Han Sui's heartland
+3a5b2d66	Home to Di tribes among the Han
+c863bf26	Ruled by Zhang Lu through the Five Pecks of Rice
+dbe61237	Liu Zhang's seat, the Land of Abundance
+85ed8b38	Held by the Yong, a great family of Nanzhong
+30ce4507	Joined Cao when Zhang Xiu surrendered
+b12f69c7	Liu Biao's seat
+e4940024	Guarded by Huang Zu, blood foe of the Sun clan
+28b86d62	Passed to Cao after Yuan Shu's fall
+3d19596f	Sun Ce's seat
+6e9e16c2	The Shanyue hold the high ground
+728ac4e9	Famed for pearls
+cb532064	Shi Xie's seat
+a9a93fef	Holds the Emperor to command the lords, but troops are few and grain is short
+27b0009f	Four generations of Excellencies, master of four provinces
+9a5f2183	Sits secure in Jing Province, watching the Central Plains
+5cb1bcee	Newly master of Jiangdong and eager to push west
+f9fc865e	Holds the passes behind high walls; weak and indecisive
+9b1a2ef5	The Five Pecks of Rice, where faith and rule are one
+e4f7639e	First among the generals of Guanzhong, nominally loyal to the court
+929cd689	A veteran of Liang Province; Qiang and Hu follow him
+d01eb015	Lord of Liaodong, who crosses the sea to take Donglai
+d028385c	Bandit chief of the Black Mountains and foe of Yuan Shao
+7454383f	The Taishan generals, clients of Cao Cao
+f050a925	The Shi clan of Jiao Province, far from the Central Plains
+6b4dad03	Chanyu Tadun, bound to the Yuan by marriage
+b5aa657b	Of the imperial clan, sheltering in Runan and waiting to rise again
+57ffb7d9	Chanyu Huchuquan, wavering between Yuan and Cao
+70368eaf	Lord
+061e8569	Holds Xu
+2d0ff26e	Surrendered along with Zhang Xiu
+b1c53858	His heart lies with Liu Bei
+608ff0bf	Of the clan
+c935c070	The Mad Tiger
+805de6c8	Keeps Guanzhong in hand
+ceab9704	Newly surrendered
+7419cac2	Administrator of Guangling
+155b5c1d	Guards Wuchao
+0c975196	Upright and unafraid to remonstrate
+c37f59ca	Guards Ye
+0a21c32e	Famed for his prose
+29f7bbe5	Greedy and lawless
+484fbe29	Inspector of Bing Province
+ccefe623	Inspector of You Province
+e9b05477	Eldest son, Inspector of Qing Province
+0aa66fe3	Youngest son
+e0827737	Administrator of Jiangxia
+3d42ec50	The old general of Changsha
+ccbb6d6f	Passed over
+530af1ab	Ma Teng's eldest son
+07f92d86	Chanyu
+5f9fe4e4	A noted scholar
+7c501cce	Skilled with military farms
+f2821cd8	Brave and righteous
+cab9732d	Studying abroad in Jing and Xiang
+4ece5b4b	Of a great Henei family; declines every summons
+56b43519	Yangtze
+# scenarios
+0a566f2f	The Yellow Turban Rebellion
+71fea439	Zhongping 1 (184)
+0d747abd	Zhang Jue has gathered hundreds of thousands through the Way of Great Peace; thirty-six divisions rise on the same day and eight provinces answer. The court names He Jin General-in-Chief and sends Huangfu Song, Zhu Jun and Lu Zhi against them. From the grass roots, Liu Bei of Zhuo, Cavalry Commandant Cao Cao, and Sun Jian of Xiapi each lead men to join the campaign.
+da137be8	The House of Han
+6c1b749e	Where the realm's legitimacy rests, though eunuchs rule and offices are for sale
+bf41e96c	Yellow Turbans
+5c74af4b	The Blue Heaven is dead; the Yellow Heaven shall rise
+f4659990	Volunteers of Zhuo, sworn brothers with Guan and Zhang, marching to war
+e3982bc5	Cavalry Commandant, ordered against the Yingchuan Yellow Turbans
+a89cc93a	Major under Zhu Jun, leading the crack troops of the Huai and Si
+f55c2013	Administrator of Hedong, a Liang Province veteran with the Xiliang army behind him
+c1cc7ed7	Chief Clerk of the Liaodong Dependency, a fine mounted archer
+4fa44066	The followers of Boling and Changshan answer the Yellow Turbans and gather in the Black Mountains
+82c798bc	Southern Xiongnu
+8e7c9e6d	Chanyu Qiangqu, a vassal of Han
+e3a077c7	Wuhuan
+79e2a097	Qiuliju and the chiefs of four tribes
+fa170c61	Since Tanshihuai's death, the tribes drift apart
+274e138d	The Coalition Against Dong Zhuo
+00e13496	Chuping 1 (190)
+249771c5	Dong Zhuo has entered Luoyang, deposed the young emperor, set up Emperor Xian, and seized the court. The provinces east of the passes rise together and make Yuan Shao their leader, camping at Suanzao, Henei and Luyang. Dong Zhuo drags the Son of Heaven west to Chang'an and burns the palaces of Luoyang.
+6369614e	Holds the Emperor and Sili, with the crack cavalry of Xiliang
+2370d7f1	Leader of the eastern coalition, Administrator of Bohai
+264ac874	Acting General of Vigorous Might, who spent his fortune to raise troops at Chenliu
+82cd47fc	Administrator of Changsha, marching north against Dong Zhuo
+5660a915	Magistrate of Gaotang, close as a brother to Guan and Zhang
+401d4292	General of the Rear, master of Nanyang and its million households
+9763e449	His White Horse Followers awe the steppe
+811d7a37	Rode alone into Jing Province and put fifty-five clan bandits to death
+402b8615	Governor of Yi Province, nursing secret ambitions
+9eb25070	Inspector of Xu Province, whose people prosper
+9af537ee	Governor of Ji Province, with a million in arms and grain for ten years
+50897b85	Governor of You Province, gentle in rule; Hu and Han alike love him
+508043ef	Warlord of Liang Province, feared by Qiang and Hu
+6a3edf1a	Rebel commander of Liang Province, holding Jincheng
+f3d4cdeb	Administrator of Liaodong, now styled Marquis of Liaodong
+7000cc7f	Inspector of Yu Province
+5f0f6e12	Inspector of Yan Province
+97a85b2f	Administrator of Chenliu; his brother Zhang Chao holds Guangling
+77135e1d	Administrator of Henei, camped at the Heyang crossing
+76a90016	Administrator of Dongjun, who forged a letter from the Excellencies to rouse the provinces
+2b36e2dc	Administrator of Shanyang
+e03501ef	Chancellor of Jibei
+87a50aa6	Prince of Chen
+425b1f49	Liu Chong, Prince of Chen, with thousands of strong crossbows
+0112baa7	Chancellor of Beihai, founder of schools and patron of Confucian learning
+3b9defaa	Qing Province Yellow Turbans
+ebdfb421	The remnant Yellow Turbans of Qing and Xu rise again
+8d825495	Bandit chief of the Black Mountains, said to lead a million
+446ec1c4	White Wave
+0cbfa6a5	Yellow Turban remnants risen in the White Wave Valley of Xihe
+420dc8e7	King Who Pacifies Han, ruling Fuhan as his own
+5ca42c6a	Administrator of Jiaozhi; the Shi clan have lived in Jiao Province for generations
+2e65b759	Chanyu Yufuluo, rejected by his own people and living in Han lands
+1392815c	The tribes of Qiuliju
+84b0768e	The tribes of Kuitou and Budugen
+62a99b4f	The Battle of Guandu
+4b1f44e4	Jian'an 5 (200)
+d50cd19b	Yuan Shao, master of four provinces, marches south with a hundred thousand in arms. Cao Cao holds the Emperor to command the lords, but with few troops and little grain he digs in at Guandu. Sun Ce has just taken Jiangdong, Liu Biao sits safe in Jing Province, and Liu Bei shelters in Runan.
+62fda41e	The tribes of Budugen and Kebineng
+74684b19	Southern Man
+ad9dd396	Meng Huo, chieftain of Nanzhong, respected by Yi and Han alike
+fba6b02f	King Who Pacifies Han, ruling Fuhan as his own for thirty years
