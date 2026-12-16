@@ -2,7 +2,7 @@
 
 > 这是开发过程中逐版记下的技术笔记，保留原样，方便看每个系统是怎么一步步加上去的。面向读者的介绍见仓库首页 [README](../README.md)。
 
-## 灰盒 v1.5（黄巾之乱 / 群雄讨董 / 官渡之战）
+## 灰盒 v1.5.1（黄巾之乱 / 群雄讨董 / 官渡之战）
 
 （v1.3 及以前暂名《山河棋局》）
 
@@ -29,6 +29,12 @@
 - `src/data/ne.json`：Natural Earth 公有领域海岸线、河流、湖泊（已裁剪简化）
 - `src/engine/`：规则（`rules.ts` 数值、`content.ts` 地形/改良/建筑/方略（科技）/理念/理念组合、`mods.ts` 统一加成（方略、理念、任务 buff 汇总）、`ideas.ts` 理念、`missions.ts` 任务书、`muster.ts` 编制征兵、`fog.ts` 战争迷雾、`econ.ts` 经济、`war.ts` 战斗、`diplo.ts` 外交人物计策、`ai.ts`、`events.ts` 史实事件、`life.ts` 人物生死继承/爵位/天子/附庸、`court.ts` 宫廷互动、`history184.ts` 184–190 年史实事件与天下分裂、`history190.ts` 韩馥让冀州/曹操领兖州、`history191.ts` 190–193 年事件、`history194.ts` 194–200 年事件、`history.ts` 官渡以后约 40 个史实/演义事件、`supply.ts` 粮道补给、`fronts.ts` 方面军、`peace.ts` 议和条款与威胁、`factions.ts` 新起势力与按剧本重排、`people_events.ts` 宫廷随机事件、`evkit.ts` 事件工具、`game.ts` 开局与回合）
 - `src/ui/`：界面（`Tutorial.tsx` 新手教程、`MapView.tsx` 地图、`Panels.tsx` 郡/军团/势力面板、`Sheets.tsx` 页签、`Systems.tsx` 方略/理念/任务书/军务四个页签、`CharCard.tsx` 人物详情、`icons.tsx` 图标、`audio.ts` 合成音频与配乐、`Sound.tsx` 声音设置、`portrait.ts` 程序画像、`Face.tsx` 头像组件；`src/art/portraits/` 放正式立绘）
+
+## v1.5.1：第 4 批立绘（226 人），全部 352 人都有正式立绘
+
+- 用 `python3 scripts/portrait-import.py <原图文件夹>` 导入第 4 批 226 张（1280×1792），清单 `src/ui/artlist.ts` 现为 352 人，程序画像只在图片载入失败时兜底。只有杜预一张没认出脸，按默认位置裁，效果正常
+- 圆头像不再一人一张：灰盒一个版本最多 512 个文件，352 人各两张会超。`portrait-import.py` 把 128×128 头像存到 `art/heads/`（不打包），再调用 `scripts/head-atlas.py` 拼成 `public/portraits/heads-0…3.webp`（每张 10×10 格，按 id 排序），`artlist.ts` 多一个 `HEAD_V` 版本号防旧缓存；`Face.tsx` 用背景图定位显示，图集载入失败时退回程序画像。发布时文件数从 717 降到 369
+- 英文人物卡：结义、义子、姻亲、托孤、储君的小签移到立绘左上角，名字行给右上“赏/封”留位，名字不再被按钮压住
 
 ## v1.5：UI2 新界面与英文版
 

@@ -9,7 +9,7 @@ import { artFallback, portraitOf } from './portrait';
 import { EN } from '../i18n/lang';
 
 export const GAME_NAME = '分合';
-export const VERSION = 'v1.5';
+export const VERSION = 'v1.5.1';
 const W = 844, H = 390;
 
 // —— 山水：几层远近山、雾、江、帆、雁、松，一次算好 ——

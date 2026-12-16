@@ -38,7 +38,7 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 15 Dec | v1.2 | "Continue with C" | Goods, trade routes, wonders |
 | 15 Dec | v1.3 | Missions should cancel when they become impossible; the late game hoards money and prestige | Mission failure conditions, rising army pay, prestige decay |
 | 15 Dec | v1.4 | Name factions as history does; redesign the game's name and title screen first, and let me choose | Game renamed *Fenhe*; ink-wash title; "Liu Bei's Host"-style faction names; label layout on the map |
-| 15–16 Dec | v1.4.1 | Prompts for every portrait so I can generate them; then three portrait packs | 352 prompts; 126 painted portraits in the game |
+| 15–16 Dec | v1.4.1 | Prompts for every portrait so I can generate them; then three portrait packs | 352 prompts; 126 painted portraits in the game (all 352 after the fourth pack) |
 | 16 Dec | UI2 round 1–3 | 13 reference images from me: "don't take them wholesale, design it yourself and show me screenshots before you build" | Three rounds of redesign; approved |
 | 16 Dec | v1.5 + English | "Implement it; add English in settings — fully English, with the spirit of the Chinese, not machine translation; then turn it into a public portfolio" | UI2 shipped, full English mode, this repository |
 
@@ -91,7 +91,7 @@ Each of these was checked by running the computer against itself: for example, a
 
 - *"Name every faction the way history names it. Don't start yet — first redesign the game's name and the title screen, and generate images for me to choose."* The assistant produced four title-screen designs and four names. I chose **A, the ink-wash scroll**, and the name **分合 (*Fenhe*)**, from the opening line of the *Romance*: "The empire, long divided, must unite; long united, must divide."
 - *"Call separatist factions 'lord + host', e.g. Liu Bei's Host. Change the in-game UI to match. In some periods several warlords share a small area and their names overlap on the map, which looks bad — optimise the logic."* Rebel and tribal groups keep their historical names; kingdoms take their historical dynastic titles; the map labels are laid out along each territory's main axis and shrink, move or hide rather than overlap.
-- *"Give me the AI image prompts for every historical figure; I'll have another AI generate them."* → 352 prompts in a spreadsheet, about 56 famous figures described from the sources. I generated the first three packs (126 portraits), and they went into the game as v1.4.1.
+- *"Give me the AI image prompts for every historical figure; I'll have another AI generate them."* → 352 prompts in a spreadsheet, about 56 famous figures described from the sources. I generated the first three packs (126 portraits), and they went into the game as v1.4.1; the fourth pack (226 more, 16 Dec) completed all 352. To stay under the hosting limit on file count, the round heads were then packed into four sprite atlases.
 
 ## Phase 6 — Interface redesign, UI2 (16 Dec)
 
@@ -157,4 +157,4 @@ Then: *"Put together a public GitHub portfolio repository for admissions officer
 
 ## What's next
 
-Portraits for the remaining 226 characters; city, goods and unit icons; event illustrations; giving field hosts to the computer; packaging for iPhone with Capacitor.
+City, goods and unit icons; event illustrations; giving field hosts to the computer; packaging for iPhone with Capacitor.

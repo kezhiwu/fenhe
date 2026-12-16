@@ -426,7 +426,7 @@ a.cn { cursor: pointer; text-decoration: underline dotted; }
 .charcard .portrait-img { width: 76px; height: 106px; }
 .face { flex: none; display: inline-block; border-radius: 50%; border: 1.2px solid var(--ink); background: #E6DAC0; vertical-align: middle; margin-right: 3px; object-fit: cover; }
 .face.click { cursor: pointer; }
-.face.art { object-position: 50% 50%; }
+.face.art { background-origin: border-box; background-repeat: no-repeat; }
 .portrait-img { object-fit: cover; }
 .dead { filter: grayscale(1) contrast(.9); opacity: .85; }
 .charcard .portrait span { width: 54px; height: 54px; font: 26px/50px var(--brush); }
@@ -1006,3 +1006,11 @@ html[lang=en] .est-acts .mini, html[lang=en] .est-2 .mini { font-size: 10px; lin
 html[lang=en] .est-2 { display: grid !important; grid-template-columns: 1fr 1fr; gap: 2px; }
 html[lang=en] .pol-cat { font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); }
 html[lang=en] .cc-prov > svg { margin: 0 2px 0 4px; }
+/* 英文人物卡：名字行给右上角“赏/封”留位，名字过长时省略，不压按钮 */
+html[lang=en] .ccard:not(.ruler) .cc-top { padding-right: 46px; min-width: 0; }
+html[lang=en] .ccard .cc-nm { font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
+html[lang=en] .ccard .cc-top small { flex: none; }
+/* 结义、义子、姻亲、托孤、储君的小签移到立绘左上角，名字行不再挤 */
+html[lang=en] .ccard .cc-bond { position: absolute; left: 9px; top: 9px; font-size: 9px; line-height: 12px; padding: 0 3px; }
+html[lang=en] .ccard .cc-bond:nth-of-type(2) { top: 23px; }
+html[lang=en] .ccard .cc-bond:nth-of-type(3) { top: 37px; }

@@ -55,7 +55,7 @@ You rule one of the warlords of the late Han. Each turn is one season. You manag
 
 - **Three start dates.** 184 (the Yellow Turban Rebellion, you are still a Han official), 190 (the coalition against Dong Zhuo), 200 (the Battle of Guandu). Play on to 280.
 - **One map, 242 places.** 104 commanderies, 76 counties, 12 passes, 6 forts and 44 tribal lands, from Liaodong to Jiaozhi, including the Xiongnu, Xianbei, Wuhuan and Nanman.
-- **352 historical figures** who are born, take office, change sides, die and are succeeded. Abilities follow a written rubric based on the *Records of the Three Kingdoms* and the fame of each person in the *Romance*.
+- **352 historical figures**, each with a painted portrait, who are born, take office, change sides, die and are succeeded. Abilities follow a written rubric based on the *Records of the Three Kingdoms* and the fame of each person in the *Romance*.
 - **History as skeleton, the *Romance* as branches.** About 130 scripted events — Guandu, the Red Cliffs, the Empty Fort — appear as A/B/C decisions whose odds are shown before you choose ("odds eight in ten").
 - **Systems.** Supply lines and field hosts; negotiated peace terms and a threat score; five great clans and fifteen edicts; salt, iron, horses, silk and copper; trade routes; thirteen wonders; 36 technologies over 12 tiers; twelve idea groups; 94 missions.
 
@@ -115,12 +115,11 @@ The whole process — from the concept I began on 20 November to every request, 
 This is a prototype, and it is honest about it:
 
 - Balance is tuned for an enjoyable single-player game, not for historical accuracy. The computer does not yet use field hosts.
-- 126 of the 352 characters have painted portraits; the rest use procedurally drawn ones.
 - The brush-calligraphy fonts load from Google Fonts. Offline, titles fall back to the bundled regular script.
 - Saves live in the browser's local storage.
 - It runs in a browser; it is not yet packaged as an iPhone app.
 
-Next: portraits for the remaining 226 characters; city, goods and unit icons; event illustrations; field hosts for the computer; packaging for iPhone with Capacitor.
+Next: city, goods and unit icons; event illustrations; field hosts for the computer; packaging for iPhone with Capacitor.
 
 ## Tech stack
 
@@ -197,7 +196,7 @@ Translation workflow: `node scripts/i18n-extract.cjs` (re-extract strings after 
 | Path | What |
 |---|---|
 | `src/` | Game source (see [Architecture](#architecture)) |
-| `public/portraits/` | Character portraits (126 painted so far; others are drawn procedurally) |
+| `public/portraits/` | Painted portraits for all 352 characters, and the round heads packed into four atlases (sources in `art/heads/`) |
 | `public/fonts/`, `public/ui/` | Bundled fonts and the title background |
 | `i18n/` | Source strings, romanised names and English translations |
 | `scripts/`, `tests/` | Tooling and tests |
