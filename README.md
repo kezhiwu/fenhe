@@ -16,7 +16,7 @@
 | **Platform** | Web build for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
 | **Status** | Playable prototype v1.5: three scenarios, the full map, Chinese and English |
 | **Scale** | 242 places · 352 characters · ~130 historical events · 4,508 interface and content strings |
-| **Made** | 14–16 December 2026, in seven phases and 18 playable builds |
+| **Timeline** | Concept from 20 November 2026; built 14–16 December 2026, in seven phases and 18 playable builds |
 | **My role** | Game, systems and interface designer and writer; I wrote the requirements and accepted every build |
 | **Code** | TypeScript, Preact and SVG, written with an AI coding assistant from my specifications |
 
@@ -108,7 +108,7 @@ The first complete interface (v1.4, left) put every system on an eleven-button b
 - **AI-assisted coding and gap-checking.** The code was written with an AI coding assistant (Claude, by Anthropic) from my requirements. It also drafted text to my style rules, translated under my terminology decisions, and checked for gaps with tests, simulations and screen-by-screen crawls.
 - **Requirements and acceptance — me.** I broke the game into requirements, reviewed every playable build and screenshot set, and accepted changes or sent them back. Nothing that changed the game's direction was merged before I approved it.
 
-The whole process — every request, option, build and decision across three days — is in the [design log](docs/PROCESS.md) ([中文](docs/PROCESS.zh-CN.md)).
+The whole process — from the concept I began on 20 November to every request, option, build and decision during the build — is in the [design log](docs/PROCESS.md) ([中文](docs/PROCESS.zh-CN.md)).
 
 ## Status and next steps
 

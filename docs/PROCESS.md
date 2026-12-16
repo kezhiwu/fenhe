@@ -1,6 +1,6 @@
 # How *Fenhe* was made — a design log
 
-*Fenhe* (《分合》) was built in three days, 14–16 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records every round of that conversation: what I asked for, what was built, what we found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built from 14 to 16 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records every round of that conversation: what I asked for, what was built, what we found, and what I decided.
 
 Quotes are my own messages, translated from Chinese. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
@@ -25,7 +25,8 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 
 | Date | Version | What I asked for | What came out |
 |---|---|---|---|
-| 14 Dec | Concept | "An EU4-like history game with the interactivity of CK3 and a combat system like HOI4." | Creative outline, four interface styles with image prompts, two balance spreadsheets |
+| 20 Nov – 13 Dec | Concept | Working out the idea on my own, before any code | The brief for the first session |
+| 14 Dec | Outline | "An EU4-like history game with the interactivity of CK3 and a combat system like HOI4." | Creative outline, four interface styles with image prompts, two balance spreadsheets |
 | 14 Dec | v0.1–v0.4 | A playable prototype; then "the map is too sparse", "resources have nothing to spend on", "borrow more from Paradox and Civilization 6", "make the map as big as Total War: Three Kingdoms" | Three-front prototype → 100 commanderies → 202 places, 15 factions, 280 CE end date, characters who live, die and inherit |
 | 14 Dec | v0.5 | A guided tutorial, start from the Yellow Turbans (184), more events and people, abilities from the *Records* and the *Romance*, Xiongnu and Nanman | 3 scenarios, 242 places, 349 people, rating rubric, 15-step tutorial |
 | 14 Dec | v0.6 | Hide enemy troops; one-tap army templates; a tech tree as long as the game; EU4-style ideas; HOI4-style mission trees; connect GitHub | Fog of war, muster templates, 36 techs over 12 tiers, 12 idea groups, ~90 missions |
@@ -43,7 +44,9 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 
 ---
 
-## Phase 1 — Concept (14 Dec)
+## Phase 1 — Concept (20 Nov – 14 Dec)
+
+I started shaping the idea on 20 November: a history strategy game that combines the state management of *Europa Universalis IV*, the character interaction of *Crusader Kings III* and the warfare of *Hearts of Iron IV*. On 14 December I brought it to the assistant.
 
 **My first message:** *"Generate a creative outline first. I want to design a history game like Europa Universalis IV, with the interactivity of Crusader Kings III and a combat system like Hearts of Iron IV."*
 
