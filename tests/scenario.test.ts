@@ -39,7 +39,7 @@ describe('剧本', () => {
     while (st.turn <= turnOf(190, 0) && !st.over) st = endTurn(st, { aiAll: true });
     expect(st.fired).toContain('hj_liebu');
     expect(st.facs.han?.alive).toBeFalsy();
-    expect(st.flags.emperor).toBe('dong');
+    expect(st.flags.emperor).toBe(st.flags.dongStay ? 'liubei' : 'dong'); // 刘备选了勤王，天子就在刘备手里
     for (const f of ['yuan', 'liubiao', 'liuzhang', 'taoqian', 'yuanshu']) expect(st.facs[f]?.alive, f).toBe(true);
     expect(countiesOf(st, 'liuzhang').length).toBeGreaterThan(5);
     for (const f of Object.values(st.facs)) expect(f.overlord === 'han').toBe(false);

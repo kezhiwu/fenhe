@@ -7,7 +7,7 @@ import { TECHS } from './content';
 import { canResearch } from './econ';
 import { DEFAULT_TEMPLATES } from './muster';
 import type { Army, Character, FacId, Faction, GameState } from './types';
-import { char, countiesOf, county, log, rel, yearOf } from './util';
+import { armiesOf, char, countiesOf, county, log, rel, size, yearOf } from './util';
 import { initName } from './names';
 
 /** 新建一家。year：当年，比当年早的方略各家都已具备（前代旧制） */
@@ -126,3 +126,48 @@ export function raiseFrom(st: GameState, sc: Scenario, f: FacId, o: Partial<Rais
   const officers = Object.entries(sc.place).filter(([, v]) => v === f).map(([k]) => k);
   return raise(st, spec, { sites: sitesFor(sc, f), officers, armies: sc.armies, techs: sc.tech?.[f], ...o });
 }
+
+/** 一家散了：指定的几处归 to，其余城池各自为主；愿意追随的人随 to，别人散在旧地；兵马按成数归 to */
+export function breakUp(st: GameState, from: FacId, to: FacId | 'none', o: { sites?: string[]; follow?: string[]; troops?: number; order?: number } = {}) {
+  const F = st.facs[from];
+  if (!F?.alive) return;
+  const give = to === 'none' ? [] : (o.sites ?? []).filter((id) => county(st, id).owner === from);
+  const n = st.armies.filter((a) => a.fac === from).reduce((s, a) => s + size(a), 0) * (o.troops ?? 0);
+  st.armies = st.armies.filter((a) => a.fac !== from);
+  for (const c of countiesOf(st, from)) {
+    const w = give.includes(c.id) ? to : 'none';
+    c.owner = w; c.core = w; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
+    if (o.order !== undefined) c.order = o.order;
+  }
+  F.alive = false; F.overlord = undefined; F.guest = undefined;
+  for (const ch of st.chars) if (ch.fac === from && ch.status === 'active') {
+    if (to !== 'none' && o.follow?.includes(ch.id)) { ch.fac = to; ch.loyalty = Math.max(60, Math.min(ch.loyalty, 75)); }
+    else { ch.fac = 'none'; ch.status = 'free'; ch.loc ??= F.capital; }
+  }
+  for (const ch of st.chars) if (ch.status === 'captive' && ch.captor === from) { if (to !== 'none') ch.captor = to; else { ch.status = 'free'; ch.fac = 'none'; ch.captor = undefined; } }
+  for (const k of Object.keys(st.rels)) if (k.split('|').includes(from)) { st.rels[k].war = false; st.rels[k].ally = false; }
+  for (const x of Object.values(st.facs)) { if (x.overlord === from) x.overlord = undefined; if (x.guest?.host === from) x.guest = undefined; }
+  if (n >= 0.5 && to !== 'none') {
+    const at = give[0] ?? st.facs[to].capital;
+    if (county(st, at).owner === to) spawnArmy(st, to, at, n * 0.7, n * 0.12, n * 0.18, undefined, 60);
+  }
+  if (st.flags.emperor === from && to !== 'none') st.flags.emperor = to;
+}
+/** 一个郡里归某家（或某几家）的地点，郡治在前 */
+export function junOf(st: GameState, jun: string, owners?: FacId[]): string[] {
+  return st.counties.filter((c) => c.jun === jun && (!owners || owners.includes(c.owner))).sort((a, b) => (b.kind === 'seat' ? 1 : 0) - (a.kind === 'seat' ? 1 : 0)).map((c) => c.id);
+}
+/** 讨董之后没有长官的郡：近的在前（论功行赏可选的去处） */
+export function postable(st: GameState, f: FacId): string[] {
+  const at = county(st, armiesOf(st, f).sort((a, b) => size(b) - size(a))[0]?.loc ?? st.facs[f]?.capital);
+  if (!at) return [];
+  const juns = [...new Set(st.counties.filter((c) => c.kind === 'seat' && c.owner === 'none').map((c) => c.jun))];
+  return juns.sort((a, b) => Math.hypot(county(st, a).lon - at.lon, county(st, a).lat - at.lat) - Math.hypot(county(st, b).lon - at.lon, county(st, b).lat - at.lat)).slice(0, 5);
+}
+
+/** 封给这几处地方时的官名：郡城是太守（国相），县城是县令、县尉 */
+export const postName = (st: GameState, ids: string[]) => {
+  const cs = ids.map((id) => county(st, id)), s = cs.find((c) => c.kind === 'seat'), n = (s ?? cs[0]).name;
+  if (s) return /国$/.test(s.junName) ? `${n}国相` : `${n}太守`;
+  return cs.length > 1 ? `${n}县令` : `${n}县尉`;
+};

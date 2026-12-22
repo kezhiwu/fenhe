@@ -40,7 +40,8 @@ function fixGroup(el: Element) {
     if (k.nodeType !== 3) return;
     const t = k as Text;
     const zh = source(t);
-    if (!hasCJK(zh)) { if (orig.has(t) || FWP.test(zh)) put(t, zh, punctOnly(zh)); return; }
+    // 夹在两个链接之间的顿号、逗号：英文里后面要空一格
+    if (!hasCJK(zh)) { if (orig.has(t) || FWP.test(zh)) { const e = punctOnly(zh); put(t, zh, /^[,;]$/.test(e.trim()) && kids[i + 1] ? e.trim() + ' ' : e); } return; }
     let en = tr(zh).trim();
     const prev = kids[i - 1], next = kids[i + 1];
     // 原文首尾有空格的照留；紧挨着别的字时补一个空格（旁边的节点可能还是中文，等会儿也会变成英文）

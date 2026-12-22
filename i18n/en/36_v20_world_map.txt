@@ -1,0 +1,231 @@
+# v2.0 第三步：天下全图
+481dd197	Mahan
+fb4c362c	Fifty-odd states; the King of Chen holds court at Yuezhi
+88e5649d	East of the Sea
+7c2d4067	Jinhan
+f037f3ce	Twelve states, who say their forefathers fled here from the labours of Qin
+714857aa	Byeonhan
+71f9e1e1	Neighbours to the Jinhan; Han, Ye and Wa all come here for iron
+03825aed	Southeast of Linhai across the water; the hill Yi who live here answer to no one
+9d8a0f6a	Made a commandery by Emperor Wu, given up under Emperor Yuan; yields bright pearls and broad cloth
+b5c9e0c6	Kucha
+fa2ae579	Seat at Yan city; skilled in casting iron, the great state of the northern road
+24ab0062	Aksu
+b49f1d61	Wensu, Gumo and Weitou all answer to Kucha
+8d71d9cf	Khotan
+dadbc340	Seat at the Western City; rich in jade, the great state of the southern road
+00f82566	Keriya
+3da3a3af	Also called Jumi; Ronglu, Qule and Pishan answer to Khotan
+9eb02a92	Kashgar
+8c2d76f9	At the mouth of the Pamir road; Ban Chao held it for seventeen years
+3a456404	Yarkand
+49f0fd1d	Once cock of the southern road, now under Kashgar
+d03bc344	Ito
+1f303fe3	Where envoys from the commandery always lodge; a great inspector watches the other states
+0d97be26	Kuna
+5b2dc4d6	South of the Queen's bounds, under a king who does not bow to her
+5f756970	Toma
+80c2dea5	Fifty thousand households and more
+5ca54f42	Yamatai
+c109ebe9	The Queen's own capital, of seventy thousand households
+d70f02df	Once Xianglin county of Rinan
+470e2f8f	Dianchong
+3a64562b	The southern march of Linyi, on the open sea
+bcc908ec	Funan
+ca38595d	In the great bay of the sea; its tall ships trade with every state
+8916e85b	Dunxun
+e72c6051	The fair where east meets west; ten thousand come each day
+b898f556	In 120 it sent conjurors who changed shape and breathed fire, and said they came from west of the sea
+553e1860	Pyu
+d690aeea	Beyond the Yongchang frontier; yields cowries and cotton cloth
+c9dec179	Chigu
+26fc7fb6	Seat of the Great Kunmi of the Wusun, who follow grass and water with their herds
+1a4b456b	Ili
+b21b6913	The northern pastures of the Wusun
+ced4e2d6	Eastern Wusun
+9c08273c	The eastern grazing lands of the Wusun
+ee256a23	Guishan
+fdd4db8c	Seat of the King of Dayuan; home of the horses that sweat blood, of grapes and lucerne
+3bb4683a	Beitian
+e882ed63	Where the King of Kangju passes the winter
+1419ae7b	Sogdia
+444aedc8	Subject to Kangju; shrewd traders, with fine horses, cattle, sheep, grapes and every fruit
+fe3eb2c7	Yancai
+dab9c1ed	By a great marsh without a shore; now called Alanliao, the land of the Alans
+5f02004f	South of the Northern Sea, north of Xiongnu and Xianbei
+b3b94b27	Jiankun
+03c92df7	Northwest of Kangju; thirty thousand bows, following their herds
+29a09978	Lanshi
+4a7d7971	Capital of the Great Yuezhi
+6c021e0a	Gaofu
+61966a71	Southwest of the Yuezhi, at Kabul; keen merchants, and rich within their walls
+6be76b70	Jibin
+67e039c3	Conquered by the Kushan king Kujula; yields pearls, coral and glass
+4934cacd	Sindhu
+1aee2c71	Beside a great river; the land is low, wet and burning hot
+c49ff858	India
+6179c9c3	Saketa
+c6b9f1b7	Seat of the state of Dongli, with several dozen walled cities
+a46e731a	Central India
+c84da2bc	They follow the way of the Buddha and will not kill; it has become their custom
+bd40a22d	Pundra
+dd131a53	Also called the land of the Hanyue king; traders of Shu have come this far
+7be71328	Southern India
+c4408833	Hundreds of cities, each with a king of its own
+7527fe97	Kanchi
+3a01de91	Its ways are like Zhuya's; in Wang Mang's day it sent a live rhinoceros
+5bfc07f6	Merv
+2d1e6c80	The eastern edge of Parthia, called Lesser Anxi
+8f8bdb3b	Parthia
+95c9c16f	Hedu
+6548320b	Where the King of Parthia dwells, twenty-five thousand li from Luoyang
+34983d5e	Alexandria Prophthasia
+62652f80	A hot and grassy plain, with lions and rhinoceros
+0d183937	Ecbatana
+d4850242	Three thousand four hundred li west of the Parthian seat
+4b99dc1b	Ctesiphon
+84b84fae	Three thousand six hundred li west of Ecbatana; cross the river and you may go on
+7db4762d	Tiaozhi
+d6154dcf	On the Western Sea; Gan Ying came this far, meant to cross, and turned back
+9cdb6771	Antioch
+f9ed8979	Take ship from the Parthian shore straight across the sea; with fair winds, two months
+389c6719	Daqin
+556099fd	Alexandria
+7b5af7a6	Set by the sea, where a river flows out from the west and a great sea lies beyond
+cda7bf6c	Zesan
+92321590	Subject to Daqin, its seat in the midst of the sea
+c528b1bb	Lüfen
+25fe5d03	Subject to Daqin; a flying bridge of two hundred and thirty li crosses the sea
+e783d8c0	Capital of Daqin
+8764c141	A hundred li about, with offices and archives; the king visits a new palace each day
+5d250695	Western Daqin
+4c91c5d1	Near where the sun goes down, by the Western Sea
+a733f39f	Northern Daqin
+4c65b323	Deep forests, post-stations on the roads, and folk who work the fields
+2489207b	Northeastern Daqin
+3d665c8a	A great river is the border, and the Hu come raiding over it
+f3a25372	Southern Daqin
+a42c2da1	They sow the five grains and live by silkworms, donkeys and mules
+652a675a	Southwest Shore
+97bff76c	Follow the shore: a pavilion every ten li, a post-house every thirty
+7faff01a	Shifting Sands
+dbf45aab	Great Desert
+4b3f6dc0	The Hairy Men
+f6c88042	Danzhou
+4bdf6f23	Land of the Naked
+b188c5e3	Sea
+55c883b6	Onion Range
+815e19ad	Northern Mountains
+0f6dfdd5	Southern Mountains
+fb9971ff	Hanging Passes
+ce2dd407	King of Chen
+277f02fa	Han Sinji
+35b1cc40	Mahan, Jinhan and Byeonhan, seventy-eight states in all, each with its own headman; the King of Chen holds court at Yuezhi
+e8b97ee4	King of Kucha
+ffa714f6	Kuchean General of the Left
+9bef4877	The great state of the northern road, ruled by the Bai line and skilled in iron; Gumo, Wensu and Weitou answer to it
+dc76a166	King of Khotan
+43438fa5	Khotanese Marquis of State
+4c6319a7	The great state of the southern road, rich in jade; it broke Jumi, and Ronglu, Qule and Pishan answer to it
+266ee914	King of Kashgar
+e05b4414	Kashgari Commandant
+0c512400	At the mouth of the Pamir road, with Yuezhi, Dayuan and Kangju to the west; Yarkand and Zhenzhong answer to it
+dafb9d50	Wa
+750b030a	King of Wa
+73503475	Great Inspector of Wa
+8bf64bfa	Wa fell into years of war among its own; then all agreed to raise a girl as their ruler, and her name was Himiko
+d0bab79a	King of Linyi
+99bd82c4	General of Linyi
+3ecf0905	Once the Han county of Xianglin, until Qu Lian, son of its clerk of merit, killed the magistrate and called himself king
+513a3da3	King of Funan
+4717e69a	General of Funan
+81d8bfd7	South of Rinan, on the great bay of the western sea; tall ships come and go, and tribute is paid in gold, silver, pearls and incense
+a06849e2	King of Shan
+11abdf8b	Lesser Lord of Shan
+15c00099	Beyond the Yongchang frontier; once sent music and conjurors to court, and has a road southwest to Daqin
+19522795	Kunmi of the Wusun
+31a5315a	Wusun Xihou
+dc77b77c	They follow grass and water with their herds and are rich in horses; twice the House of Han sent them a princess
+8620abdf	Dayuan
+76cfb889	King of Dayuan
+0a83735b	Noble of Dayuan
+84202caa	Seventy walled towns and more; horses that sweat blood, a people fond of wine and clever at trade
+9c534591	Kangju
+a809d751	King of Kangju
+0e6531fe	Lesser King of Kangju
+44f71d04	A nation on the move, with eighty or ninety thousand bows; Sogdia and Yancai answer to it
+cecb3714	Dingling Chieftain
+5d17eac8	Dingling Captain
+ddb53392	South of the Northern Sea; they ride in high-wheeled carts after grass and water, and trade in fine furs
+d1d4c11d	Kushan
+b169ec57	King of Kushan
+7c212e3a	Kushan Xihou
+e48f6fbc	Han still calls them by their old name, the Great Yuezhi; they swallowed Puda, Jibin and India, and none are richer
+b8c4a314	King of India
+ab7d4151	Lesser King of India
+56de7ec7	They fight from elephants, follow the way of the Buddha and will not kill; they trade by sea with Daqin and Parthia
+7871a46e	King of Parthia
+3628aefd	General of Parthia
+e3795d89	Thousands of li across, with hundreds of small towns; it would keep for itself the trade in Han silk with Daqin
+cdd3bfbd	King of Daqin
+eca461b7	General of Daqin
+70c2465d	Thousands of li across, with four hundred walled cities; its people are tall and well made, like those of the Middle Kingdom, and so it is called Daqin, Great Qin
+890bab79	Holds court at Yuezhi, with twelve Jinhan states beneath him; his name is not recorded in the histories
+78829304	Of the Bai line; his name is not recorded in the histories
+d5fb8a44	An Guo
+bb754ec9	King of Khotan; in 175 he fell on Jumi, broke it, and killed its king
+40190f56	Shan Xi
+e0fb434e	King of Khotan, who sent fine horses to Wei
+6c7f322e	Hede
+d4ebd8a8	In 168 he shot the King of Kashgar on a hunt and took his throne; thirty thousand men from Liang besieged Zhenzhong for forty days and could not take it
+15c45504	Himiko
+22960e58	Queen of Wa, who serves the spirits and holds the people in awe; grown old unwed, with a younger brother to help her rule
+2a66b817	Nashime
+e1858e47	Grandee of Wa, who crossed the sea to Daifang and was named General of the Household Who Leads to Virtue
+bd5625d5	Iyo
+a17331f7	Kinswoman of Himiko, made queen at thirteen, and the land was at peace
+107a9244	Qu Lian
+74b3470f	Son of Xianglin's clerk of merit, who killed the magistrate and made himself King of Linyi
+6a24ac26	Pan Kuang
+87bed6a0	Heir of Huntian, King of Funan, who took in the small towns by guile and force and died past ninety
+f9846609	Pan Pan
+2dd8241e	Second son of Pan Kuang, who left the affairs of state to his great general Fan Man
+f0a75ee2	Fan Man
+9e13c64a	Great general of Funan, raised to king by the people; he built great ships, sailed the length of the Zhang Sea and struck a dozen states
+29e1b2c1	Fan Zhan
+0b0a20a1	Nephew of Fan Man, who seized the throne, sent envoys to India, and offered musicians and local goods to Wu
+6a2b2640	Fan Xun
+a27732f7	Great general of Funan who became its king; Kang Tai and Zhu Ying of Wu met him
+a2127ee3	Vasudeva
+ca66c457	King of the Great Yuezhi; his envoys came in 229, and Wei named him King of the Great Yuezhi, Friend of Wei
+452ffdc2	In Emperor Huan's day a king of Daqin named Andun sent envoys; this king's name is not recorded in the histories
+5da5d8f2	A realm unto itself
+c0f1c737	Mountains and seas between; no envoy has passed
+f2d1512d	Too far away for any army to reach
+eadc9081	Too far apart to come to each other's aid
+d18b4db9	Too far away for such arts
+868bae86	A foreign land with a foreign tongue
+b01a86a8	patterned cloth, pearls and green jade
+e8d4629e	ivory, kingfisher feathers and aloeswood
+30c0e573	bright pearls, pepper and fire-washed cloth
+bd6689a9	glass, coral and cloth of gold
+dcfb211d	patterned cloth and pearls
+5ec227ad	ivory and aloeswood
+8ffdeaaa	bright pearls and pepper
+38086a2d	glass and coral
+f0a5067e	Several dozen ships of Wa put in by night, plundered the fishing villages, and were hull-down by dawn.
+cedea67c	Men from beyond the frontier came north along the coast by ship, burned the county offices, and carried off several hundred people.
+e29e5ea7	Riders from the west came over the pass, plundered the border market, and went home with laden beasts.
+fbae57d8	Foreign troops crossed the border and sat before the frontier town for days, until they had their ransom.
+17b7d656	Great Ocean
+510024e3	Western Sea
+f79e8c27	Foreign city
+b31e5c05	Sovereign
+365c538e	 · Foreign realm
+714df490	Warlords
+ce0a2e4f	Foreign realms
+29df47f5	No envoy has passed
+c2774621	The realm has 104 commanderies; beneath them lie county towns, passes and forts, with [[tribe|tribes]] beyond the Wall and in Nanzhong, and [[foreign|foreign realms]] farther still. [[governor|Administrators]] are appointed only at the commandery seat and govern the whole commandery. When one house holds every place in a commandery, it is [[whole_jun|united]].
+8a87a0e7	Beyond the wall and up in the hills every people has its own chief: Xiongnu, Wuhuan, Xianbei, Qiang, Di, Wuxi Man, Shanyue, Goguryeo, Buyeo, Samhan, and the states of the Western Regions. They do not covet commanderies; they watch how you treat them. The friendly will [[mart|trade]] and [[borrow|lend troops]], and with enough Prestige they can be talked into submission. The bitter come raiding in autumn and winter, when the horses are fat. Tribal land you have conquered will sooner or later revolt if Support is low and no garrison stands there.
+4f3e9422	East lies Wa; south, Linyi and Funan; past the Western Regions, Wusun, Dayuan, Kangju, Kushan and India; and farthest west, Parthia and Daqin. They have lands of their own and take no interest in the wars of the Han. With no shared border and no envoy between you, there is nothing to be said. The map runs on without end, east or west: cross the Eastern Sea and you come to Daqin. Only Han lands count toward uniting the realm; you need not march so far.
+60fae841	 stages

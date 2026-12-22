@@ -86,7 +86,7 @@ df99596a	5 in 10: Jieting holds, Prestige +10
 5671e8df	Use a veteran
 5b3fc0a9	Holds steady; nothing happens
 062ff35f	Ma Su loses Jieting
-d8cf5011	The Empty Fort Stratagem
+d8cf5011	The Empty Fort
 de8e49a4	(Romance) With Jieting lost, {0} swarms toward Xicheng with a great army. Kongming has no general by his side, only a handful of civil officials, and half his five thousand men have already gone ahead with the grain.
 3ca107ea	the Wei army
 a6acf092	Throw open the gates and play the zither on the wall

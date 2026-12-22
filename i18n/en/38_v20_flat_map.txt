@@ -1,0 +1,84 @@
+84555713	Jiuzhi
+733aad3c	West across the Zhanghai; Funan's great ships once raided it
+d7147d89	Tangming
+2b7298a0	North of Funan, named beside Funan and Linyi among the kings beyond the frontier
+7a8b9cb8	Dunrenyi
+f60e0e19	In 94 its king Moyan, drawn by Han virtue, sent interpreters with rhinoceros and elephant
+a6bc7001	Ershi
+417d1465	Where Dayuan hid its finest horses; Emperor Wu sent Li Guangli to fetch them
+dbe68ae6	Yucheng
+9fd9cba4	Dayuan's eastern edge, where Han envoys were once waylaid and killed
+a1718aa9	Yuni
+2d5b01e6	Seat of one of Kangju's five lesser kings
+e1c8017a	Aojian
+0ce0c9e8	Seat of one of Kangju's five lesser kings, on the lower Oxus
+093f73a5	Yan
+5a9cf2a7	North of Yancai, subject to Kangju; pays its tribute in pelts
+621f29d1	Hude
+4d9a894c	Northwest of the Wusun, northeast of Kangju; ten thousand bows, good horses, sable
+b262b60c	Shuangmi
+b6eca5bc	Seat of one of the five xihou of the Great Yuezhi
+a0f8b64a	Western India
+57766941	Trades west with Daqin, and is full of its rarities
+e3251154	Eastern India
+6ec77f87	Faces the great sea; elephant, rhinoceros, tortoiseshell
+b06d21e8	Lumbini
+c521bc25	The Buddhist sutra says: to the king of this land the Buddha was born
+4f2e3bd4	Yichengbu
+b705f7e7	South of Kanchi; from here the Han interpreters turned for home
+a3976ee8	Northern Parthia
+5e8fb642	Deep hills and many horses, with a sea to the north
+22c5cb53	Southern Parthia
+c5729c65	A thousand li of drifting sand; the towns keep to the water
+6aa970ff	Yuluo
+ddf7593b	Subject to Daqin, past the western border of Parthia and over the river
+c6e47ff8	Qielan
+d82af612	Subject to Daqin, on the road the camel trains take
+793798a2	Xiandu
+10e7e012	Subject to Daqin; Sifu lies six hundred li to the northeast
+528b2d00	Wudan
+ee2dd054	On the great river; a boat will carry you down to Alexandria
+480b45d6	Northwestern Daqin
+cd9f2f15	An island across a strait, mostly fog
+b7a35ba1	Southwestern Daqin
+47b933c8	High hills above the sea; what lies beyond, no one can say
+c7827a0a	Exchange envoys with foreign realms: {0}
+ba469ae6	Exchange envoys with {1} of: {0}
+a68254ca	Open markets with foreign realms: {0}
+1fbda15b	Invest foreign kings: {0}
+414fbbae	Foreign troops on loan are in your ranks
+a6d7c109	The Interpreters' Hall
+9429f132	To deal with foreign lands you first need someone who can follow what they say. Hire interpreters, cut the tallies, and keep a few guest rooms ready south of the wall.
+c2364f68	Interpreters' Hall
+b2644e7e	Boring Through the Void
+b285e476	Zhang Qian was gone thirteen years. A hundred-odd set out with him, and two came back. Someone always has to walk the road first.
+3794501a	The Old Western Road
+5fef5c07	Most of the post-houses have fallen in, but the wells are still there. Follow the old road west and see who still remembers the Han.
+28996412	The West Reopened
+ad8675f5	Sails on the Zhanghai
+f98ce6d7	Out on the north wind, home on the south. Where merchants have always gone, an envoy can go too.
+6090f84f	Zhanghai Sea Lanes
+c7a68c24	Heavenly Horses from the West
+a9fc373d	For a few dozen good horses Emperor Wu went to war with Dayuan twice. There is no need to fight now. Silk will do.
+17a98b83	Heavenly Horses
+7c0f3fce	Sutras on a White Horse
+7dd64e7b	In the Yongping years a white horse carried the sutras into Luoyang. Go west once more, and ask what those books really say.
+50623448	Scriptures from Afar
+6ea9cc3d	Pearls and Kingfisher Plumes
+9193669c	Ivory, pearls, kingfisher plumes, aloeswood: once seen only in the palace. Put them in the marketplace.
+e887110c	Far Goods at Market
+2f22d808	Allied Kings in the Field
+da1c6c1d	In thirty-one years out west Ban Chao never had two thousand Han soldiers at once. He fought most of his wars with troops borrowed from the kingdoms.
+51d742e2	Where Gan Ying Turned Back
+fed9d3da	In 97 Gan Ying stood on the shore at Tiaozhi. The boatmen told him the crossing took three months with a fair wind and two years without, and he went home. This time, keep going. (Fantasy path)
+abaa8127	Daqin, Seen
+e9e756eb	Seals for Many Kings
+0d50ff0b	Cut the gold seals, weave the purple ribbons, write on each whose king he is. Tens of thousands of li away, they still want that square of gold.
+8c78af33	Invested Kings
+c9716147	A Map of the Four Seas
+9bbd5af9	Distances, rivers, produce: all that the envoys brought home, pieced together on one great sheet of silk. The edges are still blank. They are for whoever comes after.
+5f55b6da	Map of the Four Seas
+1bae85f8	Beyond the Passes
+90a05e05	Open a market with {0} or {1}
+94ddf882	Exchange envoys with {0}
+34dfc40a	Requires any one of: {0}

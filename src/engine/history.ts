@@ -1,8 +1,10 @@
 // 史实与演义事件（官渡之后）：按局势改写。条件看的是“谁在哪、谁还活着、谁和谁打仗”，
 // 而不是固定的年份；人物不在、地盘易手，事件就不发生或换一种说法。标“演义”的是《三国演义》的名场面。
 import { borders, canDeclare, declareWar, defect, makeAlliance, makePeace, power, setAdvisor, setGeneral } from './diplo';
-import { active, addMod, alive, type EventDef, facOf, hurtPct, largest, owns, ruledBy, tell } from './evkit';
-import { heirCandidates, kill, seats, stateName } from './life';
+import type { FacSpec } from '../data/scenarios';
+import { active, addMod, alive, anfu, claim, type EventDef, facOf, hurtPct, largest, owns, ruledBy, tell, tellWorld } from './evkit';
+import { junOf, raise, transfer } from './factions';
+import { heirCandidates, kill, makeVassal, seats, stateName } from './life';
 import { crossing, neighbors } from './map';
 import type { Army, FacId, GameState } from './types';
 import { allied, armiesAt, armiesOf, atWar, char, countiesOf, county, facName, log, rand, rel, size, turnOf, yearOf } from './util';
@@ -70,6 +72,23 @@ function crown(st: GameState, f: FacId, name?: string) {
 }
 
 const JING_N = ['nanyang', 'xiangyang', 'nanjun'];
+const HEBEI = ['weijun', 'zhaoguo', 'julu', 'changshan', 'zhongshan', 'bohai', 'hejian', 'qinghe', 'anping'];
+const LIUQI: FacSpec = { id: 'liuqi', name: '刘琦', ruler: 'liuqi', color: '#8E9B6A', capital: 'jiangxia', grain: 180, coin: 90, manpower: 5, iron: 3, horse: 2, prestige: 15, legit: 50, minor: true, note: '刘表长子，据江夏自守' };
+/** 握有河北大半的一家 */
+function hebei(st: GameState): FacId | null {
+  const n = new Map<FacId, number>();
+  for (const j of HEBEI) { const o = county(st, j).owner; if (st.facs[o]?.alive && !st.facs[o].rebel && !st.facs[o].court && o !== 'wuhuan') n.set(o, (n.get(o) ?? 0) + 1); }
+  return [...n].find(([, v]) => v >= 4)?.[0] ?? null;
+}
+/** 益州请来的外援：荆州有立足之地、有名望、有兵。玩家合乎条件就先请玩家，否则请刘备 */
+function rushuGuest(st: GameState): FacId | null {
+  const ok = (f: FacId | null): f is FacId => !!f && f !== 'liuzhang' && alive(st, f) && !st.facs[f].minor && !st.facs[f].overlord && !atWar(st, f, 'liuzhang')
+    && countiesOf(st, f).some((c) => c.zhou === '荆州') && st.facs[f].prestige >= 25 && armiesOf(st, f).reduce((n, a) => n + size(a), 0) >= 6;
+  if (ok(st.player)) return st.player;
+  const lb = facOf(st, 'liubei');
+  return ok(lb) && year(st) >= 209 ? lb : null;
+}
+const rushuBy = (st: GameState): FacId | null => { const f = String(st.flags.rushuBy ?? (st.flags.rushu ? 'liubei' : '')); return alive(st, f) ? f : null; };
 const NANZHONG = ['yizhou', 'yongchang', 'yuexi', 'zangke'];
 
 export const HISTORY: EventDef[] = [
@@ -84,6 +103,7 @@ export const HISTORY: EventDef[] = [
       body: '刘备兵败汝南，派孙乾来荆州求援。刘表素闻其名，亲自出城相迎，待为上宾。蔡瑁、蒯越私下进言：刘备是一代枭雄，不可久留。',
       options: [
         { id: 'take', label: '以新野借之，使北拒曹操', effects: ['新野归刘备，与刘备结盟', '刘备替你守北门', '蔡瑁忠诚 −10'] },
+        { id: 'gift', label: '赠以钱粮，请往别处', effects: ['粮 −60，刘备好感 +10'] },
         { id: 'refuse', label: '婉言谢绝', effects: ['刘备好感 −30'] },
       ],
     } : {
@@ -91,11 +111,13 @@ export const HISTORY: EventDef[] = [
       body: '汝南难守，曹操亲征在即。刘表遣使相迎，愿把新野一县借给你屯兵，在北面抵挡曹操。',
       options: [
         { id: 'take', label: '南投刘表，屯驻新野', effects: ['得新野县城，与刘表结盟', '各军移驻新野，粮 +80，新募 1.5 营', '刘表帐下蔡瑁等人心生忌惮'] },
-        { id: 'refuse', label: '留在原地，独力支撑', effects: ['无事'] },
+        { id: 'xu', label: '只求钱粮，不肯寄人篱下', effects: ['粮 +60，名望 +3'] },
+        { id: 'refuse', label: '留在原地，独力支撑', effects: ['全军士气 +8', '刘表好感 −30'] },
       ],
     },
     apply: (st, f, opt) => {
-      if (opt !== 'take') { rel(st, 'liubei', 'liubiao').opinion -= 30; return; }
+      if (opt === 'gift' || opt === 'xu') { st.facs.liubiao.grain = Math.max(0, st.facs.liubiao.grain - 60); st.facs.liubei.grain += 60; rel(st, 'liubei', 'liubiao').opinion += 10; if (opt === 'xu') st.facs.liubei.prestige += 3; return; }
+      if (opt !== 'take') { rel(st, 'liubei', 'liubiao').opinion -= 30; if (f === 'liubei') for (const a of armiesOf(st, 'liubei')) a.morale = Math.min(100, a.morale + 8); return; }
       cede(st, 'xinye', 'liubei');
       makeAlliance(st, 'liubei', 'liubiao');
       const L = st.facs.liubei;
@@ -131,31 +153,34 @@ export const HISTORY: EventDef[] = [
   // —— 建安十二年：北征乌桓 ——
   {
     id: 'bailang',
-    who: () => 'cao',
-    when: (st) => year(st) >= 205 && alive(st, 'wuhuan') && ruledBy(st, 'caocao') === 'cao' && (borders(st, 'cao', 'wuhuan') || countiesOf(st, 'cao').some((c) => c.zhou === '幽州'))
-      && ['weijun', 'zhaoguo', 'julu', 'changshan', 'zhongshan', 'bohai', 'hejian', 'qinghe', 'anping'].filter((j) => owns(st, 'cao', j)).length >= 4,
-    make: (st) => ({
+    who: (st) => hebei(st),
+    when: (st, f) => year(st) >= 198 && alive(st, 'wuhuan') && !st.facs.wuhuan.overlord && !allied(st, f, 'wuhuan') && (borders(st, f, 'wuhuan') || countiesOf(st, f).some((c) => c.zhou === '幽州')),
+    make: (st, f) => ({
       title: '北征乌桓', portrait: '蹋顿',
-      body: `袁氏余党北逃乌桓，蹋顿屡犯边境。${active(st, 'guojia', 'cao') ? '郭嘉说：“胡人仗着路远，必不设防。趁其无备，突然袭击，可一举破之。兵贵神速。”' : '诸将多以为远征劳师，不如固守。'}`,
+      body: `${st.fired.includes('yuanshao_death') && f !== 'yuan' ? '袁氏余党北逃乌桓，' : ''}蹋顿屡犯边境，幽、冀百姓被掳去十余万户。${active(st, 'guojia', f) ? '郭嘉说：“胡人仗着路远，必不设防。趁其无备，突然袭击，可一举破之。兵贵神速。”' : '诸将多以为远征劳师，不如固守。'}`,
       options: [
-        { id: 'raid', label: '出卢龙塞，奔袭柳城', effects: ['粮 −150', '胜算七成：大破乌桓，其地尽归我，马 +20，斩蹋顿', '失利则主力折损 2 营、士气 −20', active(st, 'guojia', 'cao') ? '郭嘉随军，水土不服，可能病逝' : ''] .filter(Boolean) },
+        { id: 'raid', label: '出卢龙塞，奔袭柳城', effects: ['粮 −150', '胜算七成：斩蹋顿，得其王庭，马 +20；余部归附，为你附庸', '失利则主力折损 2 营、士气 −20', active(st, 'guojia', f) ? '郭嘉随军，水土不服，可能病逝' : ''].filter(Boolean) },
+        { id: 'he', label: '开互市，约为婚姻', effects: ['钱 −120，马 +10', '与乌桓罢兵，好感 +40'] },
         { id: 'wait', label: '北地苦寒，暂且罢兵', effects: ['乌桓仍为边患：幽、冀诸郡民心 −5'] },
       ],
     }),
     apply: (st, f, opt) => {
-      const F = st.facs.cao;
-      if (opt === 'wait') { for (const c of countiesOf(st, 'cao')) if (c.zhou === '幽州' || c.zhou === '冀州') c.order = Math.max(0, c.order - 5); return; }
+      const F = st.facs[f];
+      if (opt === 'wait') { for (const c of countiesOf(st, f)) if (c.zhou === '幽州' || c.zhou === '冀州') c.order = Math.max(0, c.order - 5); return; }
+      if (opt === 'he') { F.coin -= 120; F.horse += 10; if (atWar(st, f, 'wuhuan')) makePeace(st, f, 'wuhuan'); rel(st, f, 'wuhuan').opinion += 40; log(st, `${F.name}与乌桓和亲互市`); return; }
       F.grain -= 150;
-      const p = 0.65 + (active(st, 'zhangliao', 'cao') ? 0.05 : 0) + (active(st, 'guojia', 'cao') ? 0.05 : 0);
+      const p = 0.65 + (active(st, 'zhangliao', f) ? 0.05 : 0) + (active(st, 'guojia', f) ? 0.05 : 0);
       if (rand(st) < p) {
-        for (const c of countiesOf(st, 'wuhuan')) cede(st, c.id, 'cao');
-        const t = char(st, 'tadun'); if (t && t.status !== 'dead') kill(st, t, '于白狼山被张辽所斩', false, 'cao');
+        const court = st.facs.wuhuan.capital;
+        if (owns(st, 'wuhuan', court)) cede(st, court, f);
+        const t = char(st, 'tadun'); if (t && t.status !== 'dead') kill(st, t, active(st, 'zhangliao', f) ? '于白狼山被张辽所斩' : '战死于白狼山', false, f);
+        if (alive(st, 'wuhuan')) makeVassal(st, f, 'wuhuan');
         F.horse += 20; F.prestige += 10;
-        log(st, '曹操登白狼山，大破乌桓，斩蹋顿');
-      } else { const a = largest(st, 'cao'); if (a) { a.inf = Math.max(0, a.inf - 2); a.morale = Math.max(0, a.morale - 20); } log(st, '北征乌桓不利'); }
-      const g = char(st, 'guojia'); if (g && g.status === 'active' && g.fac === 'cao' && rand(st) < 0.6) kill(st, g, '从征乌桓，水土不服，病逝');
+        log(st, `${char(st, F.ruler)?.name}登白狼山，大破乌桓，斩蹋顿`);
+      } else { const a = largest(st, f); if (a) { a.inf = Math.max(0, a.inf - 2); a.morale = Math.max(0, a.morale - 20); } log(st, '北征乌桓不利'); }
+      const g = char(st, 'guojia'); if (g && g.status === 'active' && g.fac === f && rand(st) < 0.6) kill(st, g, '从征乌桓，水土不服，病逝');
     },
-    ai: (st) => (st.facs.cao.grain > 250 ? 'raid' : 'wait'),
+    ai: (st, f) => (st.facs[f].grain > 250 ? 'raid' : 'wait'),
   },
   // —— 华佗 ——
   {
@@ -184,9 +209,9 @@ export const HISTORY: EventDef[] = [
         title: '刘表病逝', portrait: '刘表', data: { T: T ?? '' },
         body: `刘表病重，背上生疮而死。蔡瑁、张允要立次子刘琮，长子刘琦被派去做江夏太守。${T ? `此时${facName(st, T)}兵临襄阳，蒯越、傅巽等劝刘琮举州投降。` : ''}`,
         options: [
-          { id: 'cong', label: '立次子刘琮', effects: ['刘琮继位，蔡瑁、蒯越一派拥戴', '刘琦据江夏：五成可能自立，投靠刘备'] },
+          { id: 'cong', label: '立次子刘琮', effects: ['刘琮继位，蔡瑁、蒯越一派拥戴', '刘琦不服：五成可能据江夏自立'] },
           { id: 'qi', label: '立长子刘琦', effects: ['刘琦继位，名正言顺：大义 +5', '蔡瑁、蒯越忠诚 −25'] },
-          ...(T ? [{ id: 'yield', label: '刘琮举州归降', effects: [`除江夏外，荆州各地尽归${facName(st, T)}`, '荆州水军和文武大多随降', '你只剩江夏，由刘琦继续'] }] : []),
+          ...(T ? [{ id: 'yield', label: '刘琮举州归降', effects: [`襄阳和水军归${facName(st, T)}，蔡瑁、蒯越等随降`, '江陵和荆南诸郡各自观望，成无主之地', '刘琦不降，你以他为主，据江夏再起'] }] : []),
         ],
       };
     },
@@ -196,36 +221,43 @@ export const HISTORY: EventDef[] = [
       const lb = char(st, 'liubiao')!;
       const qi = char(st, 'liuqi'), cong = char(st, 'liucong');
       const ok = (c: typeof qi) => !!c && c.status === 'active' && c.fac === 'liubiao';
-      if (opt === 'qi' && ok(qi)) F.heir = 'liuqi';
+      const surrender = opt === 'yield' && !!T && alive(st, T);
+      if ((opt === 'qi' || surrender) && ok(qi)) F.heir = 'liuqi';
       else if (ok(cong)) F.heir = 'liucong';
-      kill(st, lb, '病逝');
+      kill(st, lb, '病逝', surrender);
       if (opt === 'qi') { loyUp(st, 'caimao', -25); loyUp(st, 'kuaiyue', -25); F.legit += 5; return; }
-      if (opt === 'yield' && T && alive(st, T)) {
-        const keep = new Set(['jiangxia', 'chibi', 'anlu']);
-        for (const c of countiesOf(st, 'liubiao')) if (!keep.has(c.id) && c.jun !== 'jiangxia') cede(st, c.id, T);
-        for (const a of armiesOf(st, 'liubiao')) if (county(st, a.loc).owner === T) { a.fac = T; a.order = { k: 'hold' }; }
-        for (const c of st.chars) if (c.status === 'active' && c.fac === 'liubiao' && c.id !== 'liuqi') { c.fac = T; c.loyalty = 55; }
-        if (atWar(st, T, 'liubiao')) makePeace(st, T, 'liubiao');
+      if (surrender && T) {
+        // 襄阳一郡随刘琮降；江陵与荆南各自观望；刘琦据江夏，另立门户
+        const jx = junOf(st, 'jiangxia', ['liubiao']);
+        const home = jx.length ? jx : countiesOf(st, 'liubiao').filter((c) => c.jun !== 'xiangyang').slice(0, 2).map((c) => c.id);
+        const fleet = armiesOf(st, 'liubiao').filter((a) => ['xiangyang', 'nanjun', 'nanyang'].includes(county(st, a.loc).jun)).reduce((n, a) => n + size(a), 0);
+        for (const c of countiesOf(st, 'liubiao')) if (c.jun !== 'xiangyang' && !home.includes(c.id)) { transfer(st, c.id, 'none'); c.core = 'none'; }
+        for (const a of armiesOf(st, 'liubiao')) if (county(st, a.loc).owner !== 'liubiao' || county(st, a.loc).jun === 'xiangyang') st.armies = st.armies.filter((x) => x !== a);
+        for (const id of ['caimao', 'zhangyun', 'kuaiyue', 'kuailiang', 'liucong', 'wenpin', 'hansong', 'wangcan', 'fuxun', 'caishi']) { const c = char(st, id); if (c && c.status === 'active' && c.fac === 'liubiao') { c.fac = T; c.loyalty = 55; for (const x of st.counties) if (x.governor === id) x.governor = undefined; } }
+        for (const c of countiesOf(st, 'liubiao')) if (c.jun === 'xiangyang') cede(st, c.id, T);
+        const at = county(st, 'xiangyang').owner === T ? 'xiangyang' : st.facs[T].capital;
+        spawn(st, T, at, Math.min(8, Math.max(2, fleet * 0.5)), 0, 1, active(st, 'caimao', T) ? 'caimao' : undefined);
         st.flags.jingSurrender = T;
-        log(st, `刘琮举荆州降${facName(st, T)}`);
-        tell(st, T, '刘琮举州来降', `刘表新丧，刘琮听蔡瑁、蒯越之议，举荆州来降。荆州水军、文武大多归附，只有长子刘琦退保江夏。`, '刘琮', ['荆州各郡县归你', '荆州水军并入本方']);
-        // 剩下的江夏由刘琦主持
+        claim(st, T, ['nanjun', 'jiangling', 'wuling', 'changsha', 'guiyang', 'lingling'].filter((j) => st.counties.some((c) => c.jun === j)));
+        log(st, `刘琮以襄阳降${facName(st, T)}，荆州诸郡各自观望`);
+        tell(st, T, '刘琮举州来降', '刘表新丧，刘琮听蔡瑁、蒯越之议，献出襄阳和水军。可是江陵、长沙、武陵、零陵、桂阳各有守将，嘴上说降，城门却都关着；长子刘琦退保江夏，不肯奉命。', '刘琮', ['得襄阳一郡和荆州水军', '江陵、荆南诸郡无主：你已宣称其地，须自己去取']);
         if (F.alive) {
-          if (ok(qi)) { F.ruler = 'liuqi'; refreshName(st, F); F.heir = undefined; }
           F.capital = countiesOf(st, 'liubiao').find((c) => c.kind === 'seat')?.id ?? countiesOf(st, 'liubiao')[0]?.id ?? F.capital;
+          if (!armiesOf(st, 'liubiao').length) spawn(st, 'liubiao', F.capital, 4, 0, 1, F.ruler);
           rel(st, 'liubiao', T).opinion = -50;
           if (alive(st, 'liubei') && !atWar(st, 'liubei', 'liubiao')) makeAlliance(st, 'liubei', 'liubiao');
         }
+        for (const o of ['liubei', 'sunce']) if (alive(st, o) && o !== T) anfu(st, o, '荆州', 12);
+        if (![T, 'liubiao'].includes(st.player)) tellWorld(st, '荆州分崩', `刘表病死，刘琮以襄阳降${facName(st, T)}，刘琦据江夏不从。江陵的军资堆积如山，荆南四郡没了主人，谁先到，便是谁的。`, '刘琮', [], ['liubei', 'sunce'].includes(st.player) || countiesOf(st, st.player).some((c) => c.zhou === '荆州'));
         return;
       }
-      // 立刘琮：刘琦可能带江夏投刘备
-      if (ok(qi) && alive(st, 'liubei') && rand(st) < 0.5 && !atWar(st, 'liubei', 'liubiao')) {
-        for (const c of sitesIn(st, 'liubiao', ['jiangxia'])) cede(st, c.id, 'liubei');
-        qi!.fac = 'liubei'; qi!.loyalty = 70;
-        log(st, '刘琦据江夏，与刘备合兵');
+      // 立刘琮：刘琦可能据江夏自立
+      if (ok(qi) && rand(st) < 0.5) {
+        const jx = junOf(st, 'jiangxia', ['liubiao']);
+        if (jx.length && raise(st, { ...LIUQI, capital: jx[0] }, { sites: jx, from: ['liubiao'], armies: [['liuqi', 'liuqi', jx[0], 4, 0, 1]], allies: alive(st, 'liubei') ? ['liubei'] : [] })) log(st, '刘琦据江夏自立');
       }
     },
-    ai: (st, f) => {
+    ai: (st) => {
       const T = threatTo(st, 'liubiao');
       return T && rand(st) < 0.65 ? 'yield' : rand(st) < 0.7 ? 'cong' : 'qi';
     },
@@ -234,24 +266,34 @@ export const HISTORY: EventDef[] = [
   {
     id: 'changban',
     who: () => 'liubei',
-    when: (st) => !!st.flags.jingSurrender && alive(st, String(st.flags.jingSurrender)) && ruledBy(st, 'liubei') === 'liubei' && sitesIn(st, 'liubei', JING_N).length > 0,
+    when: (st) => !!st.flags.jingSurrender && alive(st, String(st.flags.jingSurrender)) && st.flags.jingSurrender !== 'liubei' && ruledBy(st, 'liubei') === 'liubei' && sitesIn(st, 'liubei', JING_N).length > 0 && countiesOf(st, 'liubei').length <= 6,
     make: (st) => ({
       title: '长坂坡', portrait: '赵云',
       body: `刘琮投降，${facName(st, String(st.flags.jingSurrender))}以精骑五千急追，一日一夜奔袭三百余里，追到当阳长坂。随刘备南逃的荆州百姓十余万，辎重数千车，一天只能走十几里。`,
       options: [
-        { id: 'people', label: '不忍弃民，携民南渡', effects: ['大义 +10，名望 +10', '主力折损四成', active(st, 'zhaoyun', 'liubei') ? '赵云单骑救主：忠诚 +15' : '', active(st, 'zhangfei', 'liubei') ? '张飞据水断桥，追兵不敢近' : '', '弃荆北诸县，退往江夏'].filter(Boolean) },
-        { id: 'flee', label: '弃民轻骑，疾走江陵', effects: ['主力保全', '大义 −8', '弃荆北诸县，退往江夏'] },
+        { id: 'people', label: '不忍弃民，携民南渡', effects: ['大义 +10，名望 +10', '主力折损四成', active(st, 'zhaoyun', 'liubei') ? '赵云单骑救主：忠诚 +15' : '', active(st, 'zhangfei', 'liubei') ? '张飞据水断桥，追兵不敢近' : '', '弃荆北诸县，退往江夏；此后三年在荆州招抚更易成'].filter(Boolean) },
+        { id: 'flee', label: '弃民轻骑，抢占江陵', effects: [county(st, 'nanjun').owner === 'none' ? '六成把握：先一步入据江陵，得军资粮 +200、铁 +10' : '江陵已有主，只能退往江夏', '大义 −8', '弃荆北诸县'] },
+        { id: 'stand', label: '据守不退，与敌死战（幻想）', effects: ['不弃一城，全军士气 +15，守城 +20%（4 季）', '追兵即刻开战'] },
       ],
     }),
     apply: (st, f, opt) => {
       const T = String(st.flags.jingSurrender);
       const L = st.facs.liubei;
+      if (opt === 'stand') {
+        if (!atWar(st, 'liubei', T)) { const r = rel(st, 'liubei', T); r.war = true; r.ally = false; r.since = st.turn; r.score = 0; }
+        for (const a of armiesOf(st, 'liubei')) a.morale = Math.min(100, a.morale + 15);
+        addMod(st, 'liubei', 'def+', '背水死守', 4);
+        log(st, '刘备不退，据城死守');
+        return;
+      }
       const north = sitesIn(st, 'liubei', JING_N).map((c) => c.id);
+      if (opt === 'flee' && county(st, 'nanjun').owner === 'none' && rand(st) < 0.6) { transfer(st, 'nanjun', 'liubei'); L.grain += 200; L.iron += 10; north.splice(0, north.length, ...north.filter((id) => id !== 'nanjun')); }
       const rest = countiesOf(st, 'liubei').filter((c) => !north.includes(c.id));
       // 无处可去：到盟友刘琦的江夏借一处落脚
       if (!rest.length) {
-        const refuge = countiesOf(st, 'liubiao').find((c) => c.jun === 'jiangxia' && c.kind !== 'seat') ?? countiesOf(st, 'liubiao').find((c) => c.jun === 'jiangxia');
-        if (refuge && allied(st, 'liubei', 'liubiao')) cede(st, refuge.id, 'liubei');
+        const host = ['liubiao', 'liuqi'].find((h) => alive(st, h) && !atWar(st, 'liubei', h));
+        const refuge = st.counties.find((c) => c.jun === 'jiangxia' && c.kind !== 'seat' && (c.owner === host || c.owner === 'none')) ?? st.counties.find((c) => c.jun === 'jiangxia' && (c.owner === host || c.owner === 'none'));
+        if (refuge) cede(st, refuge.id, 'liubei');
       }
       const left = countiesOf(st, 'liubei').filter((c) => !north.includes(c.id));
       for (const id of north) if (left.length) cede(st, id, T);
@@ -260,9 +302,9 @@ export const HISTORY: EventDef[] = [
       if (opt === 'people') {
         hurtPct(largest(st, 'liubei'), 0.4);
         L.legit = Math.min(100, L.legit + 10); L.prestige += 10;
-        loyUp(st, 'zhaoyun', 15);
+        loyUp(st, 'zhaoyun', 15); anfu(st, 'liubei', '荆州', 12);
       } else L.legit = Math.max(0, L.legit - 8);
-      log(st, '刘备败于长坂，南走江夏');
+      log(st, owns(st, 'liubei', 'nanjun') && opt === 'flee' ? '刘备轻骑疾走，先据江陵' : '刘备败于长坂，南走江夏');
     },
     ai: (st) => (rand(st) < 0.5 ? 'people' : 'flee'),
   },
@@ -400,6 +442,7 @@ export const HISTORY: EventDef[] = [
         body: `刘备到京口见孙权，求领荆州。${active(st, 'zhouyu', 'sunce') ? '周瑜上书，请把刘备留在吴地，多建宫室、多送美女珍玩，消磨他的志气。' : ''}${active(st, 'lusu', 'sunce') ? '鲁肃劝孙权借地给他，共同抵御曹操。' : ''}`,
         options: [
           { id: 'lend', label: '借南郡与刘备', effects: ['南郡（江陵）、公安归刘备', '刘备好感 +30，名望 −5', '日后可以索还'] },
+          ...(owns(st, 'sunce', 'gongan') ? [{ id: 'half', label: '只借公安，江陵自守', effects: ['公安归刘备', '刘备好感 +10'] }] : []),
           { id: 'keep', label: '不借', effects: ['刘备好感 −25'] },
         ],
       } : {
@@ -407,11 +450,19 @@ export const HISTORY: EventDef[] = [
         body: '赤壁之后，荆州诸郡多被东吴占去，刘备地少，难以安置军民，想去京口见孙权，求借南郡。',
         options: [
           { id: 'lend', label: '亲往京口求借', effects: [`约${p / 10}成孙权应允：南郡、公安归你`, '日后孙权会来索还'] },
-          { id: 'keep', label: '不必', effects: ['无事'] },
+          { id: 'half', label: '遣鲁肃的旧交代为说合', effects: ['钱 −60', '只求公安一县，多半能成'] },
+          { id: 'keep', label: '寄人篱下，不如自取荆南', effects: ['名望 +5，宣称荆南诸郡'] },
         ],
       };
     },
     apply: (st, f, opt) => {
+      if (opt === 'half') {
+        if (f === 'liubei') { st.facs.liubei.coin -= 60; if (rand(st) > 0.85) { log(st, '孙权不肯借公安'); return; } }
+        if (owns(st, 'sunce', 'gongan')) cede(st, 'gongan', 'liubei');
+        rel(st, 'sunce', 'liubei').opinion += 10; st.flags.lent = st.turn;
+        log(st, '孙权借公安与刘备'); return;
+      }
+      if (opt === 'keep' && f === 'liubei') { st.facs.liubei.prestige += 5; claim(st, 'liubei', ['wuling', 'changsha', 'guiyang', 'lingling']); return; }
       if (opt !== 'lend') { if (f === 'sunce') rel(st, 'sunce', 'liubei').opinion -= 25; return; }
       if (f === 'liubei' && rand(st) > (active(st, 'lusu', 'sunce') ? 0.75 : 0.35)) { log(st, '孙权不肯借荆州'); return; }
       for (const id of ['nanjun', 'gongan', 'dangyang']) if (owns(st, 'sunce', id)) cede(st, id, 'liubei');
@@ -501,76 +552,95 @@ export const HISTORY: EventDef[] = [
   // —— 张松献图、刘备入蜀 ——
   {
     id: 'rushu',
-    who: (st) => (st.player === 'liubei' ? 'liubei' : 'liuzhang'),
-    when: (st) => year(st) >= 209 && alive(st, 'liubei') && alive(st, 'liuzhang') && !atWar(st, 'liubei', 'liuzhang') && owns(st, 'liuzhang', 'jianmeng')
-      && (active(st, 'zhangsong', 'liuzhang') || active(st, 'fazheng', 'liuzhang')) && seats(st, 'liubei') >= 1 && countiesOf(st, 'liubei').some((c) => c.zhou === '荆州'),
-    make: (st, f) => f === 'liuzhang' ? {
-      title: '迎刘备入蜀', portrait: '张松',
-      body: `${alive(st, 'zhanglu') ? '张鲁想夺取益州' : '北方强敌窥伺'}，刘璋害怕。张松、法正劝他迎刘备入川作外援；黄权进谏：“若把刘备当部将对待，他必不满；若以宾客之礼相待，一国容不下两个主人。”从事王累倒吊在州门上死谏。`,
-      options: [
-        { id: 'go', label: '迎刘备入蜀', effects: ['刘备屯葭萌，替你北拒张鲁', '与刘备结盟', '张松、法正可能暗中投向刘备'] },
-        { id: 'no', label: '闭关自守', effects: ['黄权忠诚 +10'] },
-      ],
-    } : {
-      title: '张松献图', portrait: '张松',
-      body: '益州别驾张松来到荆州，献上西川地图，说刘璋懦弱无能，北有张鲁，蜀中百姓盼望明主。法正也劝刘备取蜀。',
-      options: [
-        { id: 'go', label: '应邀入蜀', effects: ['得葭萌，在益州立足；新募 4 营随行', '与刘璋结盟（日后可背盟取蜀）', '张松、法正为内应'] },
-        { id: 'no', label: '同宗之国，不忍取之', effects: ['大义 +5'] },
-      ],
+    who: (st) => { const g = rushuGuest(st); return !g ? null : st.player === g ? g : 'liuzhang'; },
+    when: (st) => year(st) >= 205 && alive(st, 'liuzhang') && owns(st, 'liuzhang', 'jianmeng') && (active(st, 'zhangsong', 'liuzhang') || active(st, 'fazheng', 'liuzhang')),
+    make: (st, f) => {
+      const g = rushuGuest(st)!, gn = facName(st, g), gr = char(st, st.facs[g].ruler)?.name ?? '';
+      const lb = st.facs[g].ruler === 'liubei';
+      return f === 'liuzhang' ? {
+        title: lb ? '迎刘备入蜀' : '张松荐外援', portrait: '张松', data: { g },
+        body: `${alive(st, 'zhanglu') ? '张鲁想夺取益州' : '北方强敌窥伺'}，益州上下不安。张松、法正劝你迎${gr}入川作外援；黄权进谏：“若把他当部将对待，他必不满；若以宾客之礼相待，一国容不下两个主人。”从事王累倒吊在州门上死谏。`,
+        options: [
+          { id: 'go', label: `迎${gr}入蜀`, effects: [`${gn}屯葭萌，替你北拒张鲁`, `与${gn}结盟`, '张松、法正可能暗中投向他'] },
+          { id: 'jie', label: '只借兵粮，不许入关', effects: ['钱 −120，加兵 3 营', '黄权忠诚 +5，张松忠诚 −20'] },
+          { id: 'no', label: '闭关自守，斥退张松', effects: ['黄权忠诚 +10', '张松、法正忠诚 −30'] },
+        ],
+      } : {
+        title: '张松献图', portrait: '张松', data: { g },
+        body: `益州别驾张松来到荆州，席间故意不提来意，临别才展开一幅西川地图：山川险要、府库钱粮，一一注明。“${st.facs.liuzhang.ruler === 'liuzhang' ? '刘季玉虽有益州，暗弱无能' : '益州之主年老昏聩'}，智能之士，思得明君。”法正也在旁相劝。`,
+        options: [
+          { id: 'go', label: '应邀入蜀', effects: ['得葭萌一处落脚；新募 4 营随行', '与益州结盟（日后可背盟取蜀）', '张松、法正为内应'] },
+          { id: 'map', label: '收下地图，厚赠张松', effects: ['钱 −80', '宣称蜀郡、广汉、巴郡，入蜀进攻 +10%（12 季）', '张松忠诚 −30，日后可以策反'] },
+          { id: 'no', label: lb ? '同宗之国，不忍取之' : '无故取人之国，非义也', effects: ['大义 +5，名望 +5'] },
+        ],
+      };
     },
-    apply: (st, f, opt) => {
-      if (opt !== 'go') { if (f === 'liuzhang') loyUp(st, 'huangquan', 10); else st.facs.liubei.legit += 5; return; }
-      cede(st, 'jianmeng', 'liubei');
-      spawn(st, 'liubei', 'jianmeng', 3, 0, 1, active(st, 'pangtong', 'liubei') ? 'pangtong' : undefined);
-      makeAlliance(st, 'liubei', 'liuzhang');
-      if (alive(st, 'zhanglu') && !atWar(st, 'liubei', 'zhanglu')) { const r = rel(st, 'liubei', 'zhanglu'); r.war = true; r.since = st.turn; }
+    apply: (st, f, opt, ev) => {
+      const g = String(ev.data?.g ?? 'liubei'), G = st.facs[g];
+      if (f === 'liuzhang' && opt === 'jie') { st.facs.liuzhang.coin -= 120; spawn(st, 'liuzhang', st.facs.liuzhang.capital, 3); loyUp(st, 'huangquan', 5); loyUp(st, 'zhangsong', -20); return; }
+      if (f === g && opt === 'map') { G.coin -= 80; claim(st, g, ['shujun', 'guanghan', 'bajun']); addMod(st, g, 'att+', '西川地图', 12); loyUp(st, 'zhangsong', -30); return; }
+      if (opt !== 'go') { if (f === 'liuzhang') { loyUp(st, 'huangquan', 10); loyUp(st, 'zhangsong', -30); loyUp(st, 'fazheng', -30); } else { G.legit += 5; G.prestige += 5; } return; }
+      cede(st, 'jianmeng', g);
+      spawn(st, g, 'jianmeng', 3, 0, 1, active(st, 'pangtong', g) && G.ruler !== 'pangtong' ? 'pangtong' : undefined);
+      makeAlliance(st, g, 'liuzhang');
+      if (alive(st, 'zhanglu') && !atWar(st, g, 'zhanglu')) { const r = rel(st, g, 'zhanglu'); r.war = true; r.since = st.turn; }
       loyUp(st, 'zhangsong', -30); loyUp(st, 'fazheng', -30);
-      st.flags.rushu = st.turn;
-      log(st, '刘备应刘璋之邀，率军入蜀，屯葭萌');
+      st.flags.rushu = st.turn; st.flags.rushuBy = g;
+      log(st, `${char(st, G.ruler)?.name}应益州之邀，率军入蜀，屯葭萌`);
     },
-    ai: (st, f) => (f === 'liubei' ? 'go' : rand(st) < 0.65 ? 'go' : 'no'),
+    ai: (st, f) => (f !== 'liuzhang' ? 'go' : rand(st) < 0.65 ? 'go' : 'no'),
   },
   {
     id: 'fan_liuzhang',
-    who: () => 'liubei',
-    when: (st) => !!st.flags.rushu && st.turn >= Number(st.flags.rushu) + 4 && alive(st, 'liuzhang') && allied(st, 'liubei', 'liuzhang') && countiesOf(st, 'liubei').some((c) => c.zhou === '益州'),
-    make: (st) => ({
+    who: (st) => rushuBy(st),
+    when: (st, f) => st.turn >= Number(st.flags.rushu) + 4 && alive(st, 'liuzhang') && allied(st, f, 'liuzhang') && countiesOf(st, f).some((c) => c.zhou === '益州'),
+    make: (st, f) => ({
       title: '葭萌反目', portrait: '刘璋',
-      body: `刘备屯驻葭萌，广施恩德，收买人心。${active(st, 'zhangsong', 'liuzhang') ? '张松的哥哥张肃怕受牵连，向刘璋告发，刘璋杀了张松。' : ''}刘璋下令各关守将，不许再与刘备往来。`,
+      body: `你屯驻葭萌，广施恩德，收买人心。${active(st, 'zhangsong', 'liuzhang') ? '张松的哥哥张肃怕受牵连，告发了他，张松被杀。' : ''}益州下令各关守将，不许再与你往来。`,
       options: [
-        { id: 'take', label: '背盟取蜀', effects: ['与刘璋断盟开战，大义 −5', '法正、孟达等可能来投'] },
-        { id: 'keep', label: '守盟，不取同宗之地', effects: ['大义 +5'] },
+        { id: 'take', label: '背盟取蜀', effects: ['与益州断盟开战，大义 −5', '法正、孟达等可能来投'] },
+        { id: 'keep', label: st.facs[f].ruler === 'liubei' ? '守盟，不取同宗之地' : '守盟，替他守好北门', effects: ['大义 +5，益州好感 +20'] },
+        { id: 'back', label: '还他葭萌，引兵东归', effects: ['交还葭萌，粮 +150、钱 +100（饯行之礼）', '大义 +10，名望 +8'] },
       ],
     }),
     apply: (st, f, opt) => {
-      if (opt !== 'take') { st.facs.liubei.legit += 5; return; }
-      const r = rel(st, 'liubei', 'liuzhang');
+      const F = st.facs[f];
+      if (opt === 'back') {
+        if (owns(st, f, 'jianmeng') && countiesOf(st, f).length > 1) { cede(st, 'jianmeng', 'liuzhang'); for (const a of armiesOf(st, f)) if (county(st, a.loc).owner === 'liuzhang') a.loc = F.capital; }
+        F.grain += 150; F.coin += 100; F.legit = Math.min(100, F.legit + 10); F.prestige += 8; return;
+      }
+      if (opt !== 'take') { F.legit += 5; rel(st, f, 'liuzhang').opinion += 20; return; }
+      const r = rel(st, f, 'liuzhang');
       r.ally = false; r.kin = false; r.war = true; r.since = st.turn; r.score = 0; r.opinion = -50;
-      st.facs.liubei.legit = Math.max(0, st.facs.liubei.legit - 5);
-      log(st, '刘备与刘璋反目，进兵成都');
+      F.legit = Math.max(0, F.legit - 5);
+      log(st, `${F.name}与益州反目，进兵成都`);
     },
     ai: (st) => (rand(st) < 0.75 ? 'take' : 'keep'),
   },
   {
     id: 'luofeng',
-    who: () => 'liubei',
-    when: (st) => !!st.flags.rushu && alive(st, 'liuzhang') && atWar(st, 'liubei', 'liuzhang'),
-    make: (st) => ({
-      title: '取益州', portrait: active(st, 'pangtong', 'liubei') ? '庞统' : '法正',
-      body: `刘备与刘璋反目。${active(st, 'fazheng', 'liuzhang') || active(st, 'zhangsong', 'liuzhang') ? '张松事泄被杀，法正、孟达等人作内应。' : ''}${active(st, 'pangtong', 'liubei') ? '庞统献上中下三策：上策是暗选精兵，昼夜兼程，直袭成都。（演义：庞统改走小路，在落凤坡中伏。）' : ''}`,
+    who: (st) => rushuBy(st),
+    when: (st, f) => alive(st, 'liuzhang') && atWar(st, f, 'liuzhang'),
+    make: (st, f) => ({
+      title: '取益州', portrait: active(st, 'pangtong', f) ? '庞统' : '法正',
+      body: `你与刘璋兵戎相见。${active(st, 'fazheng', 'liuzhang') || active(st, 'zhangsong', 'liuzhang') ? '张松事泄被杀，法正、孟达等人作内应。' : ''}${active(st, 'pangtong', f) ? '庞统献上中下三策：上策是暗选精兵，昼夜兼程，直袭成都；中策是诱杀关头守将，并其兵，再向成都；下策是退还白帝，徐图后举。（演义：庞统改走小路，在落凤坡中伏。）' : ''}`,
       options: [
-        { id: 'fast', label: '用上计，径袭成都', effects: ['进攻 +10%（6 季）', active(st, 'pangtong', 'liubei') ? '庞统有五成可能中流矢身亡' : ''].filter(Boolean) },
-        { id: 'slow', label: '稳扎稳打', effects: ['无事'] },
+        { id: 'fast', label: '上策：径袭成都', effects: ['进攻 +10%（6 季）', active(st, 'pangtong', f) ? '庞统有五成可能中流矢身亡' : ''].filter(Boolean) },
+        { id: 'mid', label: '中策：诱杀守将，并其兵', effects: ['葭萌驻军 +3 营', '大义 −4'] },
+        { id: 'slow', label: '下策：稳扎稳打，安抚沿途', effects: ['三年内在益州招抚更易成', '大义 +3'] },
       ],
     }),
     apply: (st, f, opt) => {
-      for (const id of ['fazheng', 'mengda']) if (active(st, id, 'liuzhang') && rand(st) < 0.7) defect(st, id, 'liubei');
+      const F = st.facs[f];
+      for (const id of ['fazheng', 'mengda']) if (active(st, id, 'liuzhang') && rand(st) < 0.7) defect(st, id, f);
       const zs = char(st, 'zhangsong'); if (zs && zs.status === 'active' && zs.fac === 'liuzhang') kill(st, zs, '通敌事泄被杀');
       if (opt === 'fast') {
-        addMod(st, 'liubei', 'att+', '径袭成都', 6);
-        const p = char(st, 'pangtong'); if (p && p.status === 'active' && p.fac === 'liubei' && rand(st) < 0.5) kill(st, p, '于雒城中流矢身亡', false, 'liuzhang');
-      }
+        addMod(st, f, 'att+', '径袭成都', 6);
+        const p = char(st, 'pangtong'); if (p && p.status === 'active' && p.fac === f && F.ruler !== p.id && rand(st) < 0.5) kill(st, p, '于雒城中流矢身亡', false, 'liuzhang');
+      } else if (opt === 'mid') {
+        const a = armiesOf(st, f).find((x) => county(st, x.loc).zhou === '益州') ?? largest(st, f); if (a) a.inf += 3;
+        F.legit = Math.max(0, F.legit - 4);
+      } else { anfu(st, f, '益州', 12); F.legit = Math.min(100, F.legit + 3); }
     },
     ai: () => 'fast',
   },
@@ -718,29 +788,35 @@ export const HISTORY: EventDef[] = [
     },
     ai: () => 'away',
   },
-  // —— 定军山 ——
+  // —— 定军山 ——（黄忠阵斩敌将：夏侯渊在场就是原版，否则阵前任一敌将）
   {
     id: 'dingjun',
     who: (st) => facOf(st, 'huangzhong'),
-    when: (st, f) => {
-      const a = armyOf(st, 'huangzhong'), b = armyOf(st, 'xiahouyuan');
-      return !!a && !!b && a.fac === f && atWar(st, a.fac, b.fac) && (a.loc === b.loc || neighbors(a.loc).includes(b.loc));
+    when: (st, f) => { const b = dingjunFoe(st, f); return !!b && (b.gen === 'xiahouyuan' || (year(st) >= 207 && rand(st) < 0.25)); },
+    make: (st, f) => {
+      const b = dingjunFoe(st, f)!;
+      const g = char(st, b.gen)!;
+      const xhy = g.id === 'xiahouyuan';
+      return {
+        title: '定军山', portrait: '黄忠', data: { b: b.id, g: g.id },
+        body: xhy
+          ? '夏侯渊与刘备军在山下对峙。法正说：“可以出击了。”黄忠居高临下，擂鼓呐喊杀下山去，鼓声震天，欢呼声响彻山谷。'
+          : `${g.name}引兵屯于${county(st, b.loc).name}，与黄忠隔山对峙。部将请战：“可以出击了。”黄忠居高临下，擂鼓呐喊杀下山去，鼓声震天，欢呼声响彻山谷。`,
+        options: [
+          { id: 'go', label: '令黄忠出击', effects: [xhy ? '胜算七成：阵斩夏侯渊，其军折损两成半、士气 −30' : `胜算七成：阵斩${g.name}，其军折损两成半、士气 −30`, '名望 +15'] },
+          { id: 'no', label: '按兵不动', effects: ['无事'] },
+        ],
+      };
     },
-    make: () => ({
-      title: '定军山', portrait: '黄忠',
-      body: '夏侯渊与刘备军在山下对峙。法正说：“可以出击了。”黄忠居高临下，擂鼓呐喊杀下山去，鼓声震天，欢呼声响彻山谷。',
-      options: [
-        { id: 'go', label: '令黄忠出击', effects: ['胜算七成：阵斩夏侯渊，其军折损两成半、士气 −30', '名望 +15'] },
-        { id: 'no', label: '按兵不动', effects: ['无事'] },
-      ],
-    }),
-    apply: (st, f, opt) => {
+    apply: (st, f, opt, ev) => {
       if (opt !== 'go' || rand(st) > 0.7) return;
-      const b = armyOf(st, 'xiahouyuan');
+      const g = char(st, String(ev.data?.g ?? 'xiahouyuan'));
+      if (!g || g.status !== 'active') return;
+      const b = st.armies.find((x) => x.id === String(ev.data?.b)) ?? armyOf(st, g.id);
       if (b) { hurtPct(b, 0.25); b.morale = Math.max(0, b.morale - 30); }
-      kill(st, char(st, 'xiahouyuan')!, '于定军山被黄忠所斩', false, f);
+      if (g.id === 'xiahouyuan') { kill(st, g, '于定军山被黄忠所斩', false, f); log(st, '黄忠于定军山斩夏侯渊'); }
+      else { kill(st, g, '阵前为黄忠所斩', false, f); log(st, `黄忠居高临下，阵斩${g.name}`); }
       st.facs[f].prestige += 15; loyUp(st, 'huangzhong', 10);
-      log(st, '黄忠于定军山斩夏侯渊');
     },
     ai: () => 'go',
   },
@@ -831,46 +907,57 @@ export const HISTORY: EventDef[] = [
     },
     ai: () => 'ignore',
   },
-  // —— 夷陵：火烧连营 ——
+  // —— 夷陵：火烧连营 ——（陆逊所在一家，迎击深入己境的大军；原版是吴蜀）
   {
     id: 'yiling',
-    who: (st) => (st.player === 'sunce' ? 'sunce' : 'liubei'),
-    when: (st) => season(st) === 1 && alive(st, 'sunce') && alive(st, 'liubei') && atWar(st, 'liubei', 'sunce') && active(st, 'luxun', 'sunce') && !!yilingArmy(st),
+    who: (st) => { const p = yilingPair(st); return p ? (st.player === p.b ? p.b : p.a) : null; },
+    when: (st) => {
+      if (season(st) !== 1) return false;
+      const p = yilingPair(st);
+      if (!p) return false;
+      return (p.a === 'sunce' && p.b === 'liubei') || (year(st) >= 212 && rand(st) < 0.2);
+    },
     make: (st, f) => {
-      const a = yilingArmy(st)!;
-      return f === 'sunce' ? {
-        title: '火烧连营', portrait: '陆逊', data: { a: a.id },
-        body: `蜀军连营七百里，屯在${county(st, a.loc).name}一带，扎栅连营。时值盛夏，蜀军移营到树林中避暑。陆逊说：“我已想出破敌之法。”于是令士卒各拿一把茅草，以火攻之。`,
+      const p = yilingPair(st)!;
+      const at = county(st, p.army.loc).name;
+      const orig = p.a === 'sunce' && p.b === 'liubei';
+      const host = orig ? '蜀军' : facName(st, p.b);
+      const wu = orig ? '吴军' : facName(st, p.a);
+      return f === p.a ? {
+        title: '火烧连营', portrait: '陆逊', data: { a: p.army.id, A: p.a, B: p.b },
+        body: `${host}连营七百里，屯在${at}一带，扎栅连营。时值盛夏，敌军移营到树林中避暑。陆逊说：“我已想出破敌之法。”于是令士卒各拿一把茅草，以火攻之。`,
         options: [
-          { id: 'fire', label: '火烧连营', effects: ['胜算七成：大破蜀军，这支军团折损七成，主将可能被擒', '名望 +20'] },
+          { id: 'fire', label: '火烧连营', effects: ['胜算七成：大破敌军，这支军团折损七成，主将可能被擒', '名望 +20'] },
           { id: 'wait', label: '坚守不出', effects: ['无事'] },
         ],
       } : {
-        title: '夷陵', portrait: '陆逊', data: { a: a.id },
-        body: `大军屯在${county(st, a.loc).name}，吴军坚守不出，已相持七八个月。时值盛夏，将士苦热，诸将请求移营到林中，依山傍水。`,
+        title: '夷陵', portrait: '陆逊', data: { a: p.army.id, A: p.a, B: p.b },
+        body: `大军屯在${at}，${wu}坚守不出，已相持七八个月。时值盛夏，将士苦热，诸将请求移营到林中，依山傍水。`,
         options: [
-          { id: 'fire', label: '依山傍林结营', effects: ['陆逊在吴，七成可能遭火攻：这支军团折损七成'] },
+          { id: 'fire', label: '依山傍林结营', effects: ['陆逊在敌营，七成可能遭火攻：这支军团折损七成'] },
           { id: 'wait', label: '移营平地，严加戒备', effects: ['这支军团士气 −15'] },
         ],
       };
     },
     apply: (st, f, opt, ev) => {
       const a = st.armies.find((x) => x.id === String(ev.data?.a));
-      if (!a) return;
-      if (f === 'liubei' && opt === 'wait') { a.morale = Math.max(0, a.morale - 15); return; }
-      if (f === 'sunce' && opt !== 'fire') return;
-      if (rand(st) > 0.7) { log(st, '吴军火攻未成'); return; }
+      const A = String(ev.data?.A ?? 'sunce'), B = String(ev.data?.B ?? 'liubei');
+      if (!a || !alive(st, A) || !alive(st, B)) return;
+      if (f === B && opt === 'wait') { a.morale = Math.max(0, a.morale - 15); return; }
+      if (f === A && opt !== 'fire') return;
+      if (rand(st) > 0.7) { log(st, '陆逊火攻未成'); return; }
       hurtPct(a, 0.7); a.morale = 5;
+      st.flags.yl_burn = B; st.flags.yl_by = A; st.flags.yl_at = st.turn; // 沙摩柯在不在营里，见 tribe_tales.ts
       const g = char(st, a.gen);
-      if (g && st.facs.liubei.ruler !== g.id && rand(st) < 0.3) capture(st, g.id, 'sunce');
-      const back = near(st, 'liubei', a.loc); if (back) { a.loc = back.id; a.order = { k: 'hold' }; }
-      st.facs.liubei.prestige = Math.max(0, st.facs.liubei.prestige - 20);
-      st.facs.sunce.prestige += 20; loyUp(st, 'luxun', 10);
-      st.flags.yiling = st.turn;
-      log(st, '陆逊火烧连营七百里，蜀军大败');
-      tell(st, 'liubei', '夷陵之败', '吴军用火攻连破四十余营，蜀军土崩瓦解，死者上万。刘备退上马鞍山，布兵环卫，连夜逃走，好不容易才退入白帝城。', '陆逊', ['这支军团折损七成', '名望 −20']);
+      if (g && st.facs[B].ruler !== g.id && rand(st) < 0.3) capture(st, g.id, A);
+      const back = near(st, B, a.loc); if (back) { a.loc = back.id; a.order = { k: 'hold' }; }
+      st.facs[B].prestige = Math.max(0, st.facs[B].prestige - 20);
+      st.facs[A].prestige += 20; loyUp(st, 'luxun', 10);
+      if (B === facOf(st, 'liubei')) st.flags.yiling = st.turn;
+      log(st, `陆逊火烧连营七百里，${facName(st, B)}大败`);
+      tell(st, B, '夷陵之败', `${facName(st, A)}用火攻连破四十余营，我军土崩瓦解，死者上万。残部弃了辎重，连夜退走。`, '陆逊', ['这支军团折损七成', '名望 −20']);
     },
-    ai: (st, f) => 'fire',
+    ai: () => 'fire',
   },
   // —— 白帝托孤 ——
   {
@@ -988,11 +1075,15 @@ export const HISTORY: EventDef[] = [
     },
     ai: () => 'go',
   },
-  // —— 街亭 ——
+  // —— 街亭 ——（北伐时，或诸葛亮领大军与强邻交兵时）
   {
     id: 'jieting',
-    who: (st) => (st.flags.beifa ? String(st.flags.beifa) : null),
-    when: (st, f) => active(st, 'masu', f) && active(st, 'zhugeliang', f) && atWar(st, f, 'cao') && rand(st) < 0.4,
+    who: (st) => (st.flags.beifa ? String(st.flags.beifa) : year(st) >= 212 ? facOf(st, 'zhugeliang') : null),
+    when: (st, f) => {
+      if (!active(st, 'zhugeliang', f) || !masuFor(st, f)) return false;
+      if (st.flags.beifa === f && atWar(st, f, 'cao')) return rand(st) < 0.4;
+      return year(st) >= 215 && !!strongFoe(st, f) && rand(st) < 0.2;
+    },
     make: () => ({
       title: '街亭', portrait: '马谡',
       body: '诸葛亮出祁山，南安、天水、安定三郡叛魏归蜀。需派一员大将督领前锋，守住街亭。当时魏延、吴懿等老将都在，众人都说应让他们当先锋，诸葛亮却力排众议，提拔了马谡。',
@@ -1002,24 +1093,31 @@ export const HISTORY: EventDef[] = [
       ],
     }),
     apply: (st, f, opt) => {
+      const m = masuFor(st, f);
+      if (m && m.fac !== f) { m.fac = f; m.status = 'active'; m.loyalty = Math.max(m.loyalty, 70); }
       if (opt !== 'masu') return;
-      if (rand(st) < 0.5) { hurtPct(largest(st, f), 0.3); st.flags.jieting = 'lost'; log(st, '马谡失街亭'); }
+      if (rand(st) < 0.5) { hurtPct(largest(st, f), 0.3); st.flags.jieting = 'lost'; st.flags.jietingBy = f; log(st, '马谡失街亭'); }
       else { st.facs[f].prestige += 10; loyUp(st, 'masu', 10); }
     },
-    ai: (st) => (rand(st) < 0.5 ? 'masu' : 'old'),
+    ai: (st) => (rand(st) < 0.7 ? 'masu' : 'old'),
   },
   {
     id: 'kongcheng',
-    who: (st) => (st.flags.beifa ? String(st.flags.beifa) : null),
-    when: (st, f) => st.flags.jieting === 'lost' && active(st, 'zhugeliang', f),
-    make: (st) => ({
+    who: (st) => (st.flags.jietingBy ? String(st.flags.jietingBy) : st.flags.beifa ? String(st.flags.beifa) : year(st) >= 208 ? facOf(st, 'zhugeliang') : null),
+    when: (st, f) => active(st, 'zhugeliang', f) && ((st.flags.jieting === 'lost' && (st.flags.jietingBy ?? st.flags.beifa) === f) || (!!kongchengRisk(st, f) && rand(st) < 0.3)),
+    make: (st, f) => {
+      const k = st.flags.jieting === 'lost' ? null : kongchengRisk(st, f);
+      return {
       title: '空城计', portrait: '诸葛亮',
-      body: `（演义）街亭既失，${active(st, 'simayi') ? '司马懿' : '魏军'}引大军望西城蜂拥而来。孔明身边别无大将，只有一班文官，所引五千兵已分一半先运粮草去了。`,
+      body: k
+        ? `（演义）${facName(st, k.foe)}引大军望${county(st, k.loc).name}蜂拥而来。孔明身边别无大将，只有一班文官，城中兵马不过数千。`
+        : `（演义）街亭既失，${active(st, 'simayi') ? '司马懿' : '魏军'}引大军望西城蜂拥而来。孔明身边别无大将，只有一班文官，所引五千兵已分一半先运粮草去了。`,
       options: [
         { id: 'bluff', label: '大开城门，抚琴城楼', effects: ['胜算八成：敌军疑有伏兵而退，邻近敌军士气 −30，名望 +15', '若被识破：诸葛亮所在军团折损一半'] },
         { id: 'flee', label: '弃城退兵', effects: ['诸葛亮所在军团士气 −15'] },
       ],
-    }),
+      };
+    },
     apply: (st, f, opt) => {
       const a = armyOf(st, 'zhugeliang') ?? largest(st, f);
       if (opt === 'flee') { if (a) a.morale = Math.max(0, a.morale - 15); return; }
@@ -1033,7 +1131,7 @@ export const HISTORY: EventDef[] = [
   },
   {
     id: 'zhan_masu',
-    who: (st) => (st.flags.beifa ? String(st.flags.beifa) : null),
+    who: (st) => (st.flags.jietingBy ? String(st.flags.jietingBy) : st.flags.beifa ? String(st.flags.beifa) : null),
     when: (st, f) => st.flags.jieting === 'lost' && active(st, 'masu', f),
     make: () => ({
       title: '挥泪斩马谡', portrait: '马谡',
@@ -1251,9 +1349,46 @@ function northPower(st: GameState): FacId | null {
 function wuAtHefei(st: GameState): Army | undefined {
   return armiesOf(st, 'sunce').filter((a) => size(a) >= 6 && (a.loc === 'hefei' || neighbors('hefei').includes(a.loc))).sort((x, y) => size(y) - size(x))[0];
 }
-function yilingArmy(st: GameState): Army | undefined {
-  return armiesOf(st, 'liubei').filter((a) => size(a) >= 8 && (county(st, a.loc).owner === 'sunce' || ['nanjun', 'wuling', 'jiangxia', 'badong', 'changsha'].includes(county(st, a.loc).jun))
-    && neighbors(a.loc).some((n) => county(st, n).owner === 'sunce')).sort((x, y) => size(y) - size(x))[0];
+/** 黄忠两步之内、正在交兵的敌将军团（夏侯渊优先；不算一家之主） */
+function dingjunFoe(st: GameState, f: FacId): Army | undefined {
+  const a = armyOf(st, 'huangzhong');
+  if (!a || a.fac !== f || size(a) < 4) return undefined;
+  const ring = new Set([a.loc, ...neighbors(a.loc)]);
+  for (const n of [...ring]) for (const m of neighbors(n)) ring.add(m);
+  return st.armies.filter((b) => !!b.gen && ring.has(b.loc) && atWar(st, f, b.fac) && st.facs[b.fac]?.ruler !== b.gen && active(st, b.gen!))
+    .sort((x, y) => (y.gen === 'xiahouyuan' ? 1 : 0) - (x.gen === 'xiahouyuan' ? 1 : 0) || size(y) - size(x))[0];
+}
+/** 陆逊所在一家（甲）与深入甲境或贴着甲境的敌方大军（乙）；刘备军优先 */
+function yilingPair(st: GameState): { a: FacId; b: FacId; army: Army } | null {
+  const A = facOf(st, 'luxun');
+  if (!A || st.facs[A].minor) return null;
+  const lb = facOf(st, 'liubei');
+  const army = st.armies.filter((x) => atWar(st, A, x.fac) && !st.facs[x.fac]?.minor && size(x) >= 8
+    && (county(st, x.loc).owner === A || neighbors(x.loc).some((n) => county(st, n).owner === A)))
+    .sort((x, y) => (y.fac === lb ? 1 : 0) - (x.fac === lb ? 1 : 0) || size(y) - size(x))[0];
+  return army ? { a: A, b: army.fac, army } : null;
+}
+/** 能给诸葛亮当先锋的马谡：同在一家，或尚在野 */
+function masuFor(st: GameState, f: FacId) {
+  const m = char(st, 'masu');
+  if (!m || st.facs[f]?.ruler === 'masu') return null;
+  return (m.status === 'active' && m.fac === f) || m.status === 'free' ? m : null;
+}
+/** 正与本家交战、又接壤的强邻（国力不低于本家六成） */
+function strongFoe(st: GameState, f: FacId): FacId | null {
+  const pf = power(st, f);
+  return Object.keys(st.facs).find((o) => o !== f && st.facs[o].alive && !st.facs[o].minor && atWar(st, f, o) && borders(st, f, o) && power(st, o) >= pf * 0.6) ?? null;
+}
+/** 诸葛亮所在城池（领兵或任太守）旁边，敌军兵力是守军两倍以上 */
+function kongchengRisk(st: GameState, f: FacId): { loc: string; foe: FacId } | null {
+  const a = armyOf(st, 'zhugeliang');
+  const loc = a && a.fac === f ? a.loc : st.counties.find((c) => c.owner === f && c.governor === 'zhugeliang')?.id;
+  if (!loc || county(st, loc).owner !== f) return null;
+  const mine = armiesAt(st, loc).filter((x) => x.fac === f).reduce((n, x) => n + size(x), 0);
+  const foes = st.armies.filter((x) => atWar(st, f, x.fac) && !st.facs[x.fac]?.minor && (x.loc === loc || neighbors(loc).includes(x.loc)));
+  const total = foes.reduce((n, x) => n + size(x), 0);
+  if (!foes.length || total < Math.max(8, mine * 2)) return null;
+  return { loc, foe: foes.sort((x, y) => size(y) - size(x))[0].fac };
 }
 /** 关羽所在军团旁边、在汉水一线的敌方据点（有敌军驻守） */
 function floodTarget(st: GameState, f: FacId): string | null {

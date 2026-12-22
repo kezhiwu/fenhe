@@ -24,7 +24,7 @@ function pats(): Pat[] {
     const hint = parts.slice().sort((a, b) => b.length - a.length)[0];
     PATS.push({ re, parts, en, hint, spec });
   }
-  PATS.sort((a, b) => b.spec - a.spec);
+  PATS.sort((a, b) => b.spec - a.spec || a.parts.length - b.parts.length); // 字面一样长时，空格少的模板更具体
   return PATS;
 }
 
@@ -86,6 +86,9 @@ function arg(a: string): string {
   if (!a || !CJK.test(a)) return a;
   const n = cnNum(a);
   if (n !== null) return String(n);
+  // 中文界面里写进存档的人数：1万2千 → 12,000
+  const w = a.match(/^(?:(\d+)万)?(?:(\d)千)?$/);
+  if (w) return (Number(w[1] ?? 0) * 10000 + Number(w[2] ?? 0) * 1000).toLocaleString('en-US');
   return trCore(a, false);
 }
 
@@ -105,6 +108,8 @@ function midCase(a: string, before: string): string {
   if (!/[a-z0-9,;:(]\s*$/i.test(before) || /[.!?]\s*$/.test(before)) return a;
   return FUNC.test(a) ? a.charAt(0).toLowerCase() + a.slice(1) : a;
 }
+/** 整句开头的插值（the warden…）首字母大写 */
+const headCase = (a: string, en: string, off: number) => (/[.!?”]$/.test(en) && (off === 0 || /[.!?]\s$/.test(en.slice(0, off))) ? a.charAt(0).toUpperCase() + a.slice(1) : a);
 const PUNCT_EN: Record<string, string> = { '。': '.', '！': '!', '？': '?', '；': ';', '，': ',', '、': ',', '：': ':' };
 const OPEN = '（《“「『(', CLOSE = '）》”」』)';
 /** 句末切分点：括号、书名号、引号里面的句号不算 */
@@ -173,7 +178,9 @@ function trRaw(s: string): string | null {
   // 年号、季节
   let m = t.match(/^(建安|兴平|初平|中平)(元|[一二三四五六七八九十]+)年([春夏秋冬])?$/);
   if (m) return `${ERA[m[1]]} ${cnNum(m[2])}${m[3] ? ', ' + SEASON[m[3]] : ''}`;
-  m = t.match(/^公元\s*(\d+)\s*年([春夏秋冬])?$/);
+  m = t.match(/^公元\s*(\d+)\s*年\s*·\s*([春夏秋冬])$/);
+  if (m) return `${m[1]} CE · ${SEASON[m[2]]}`;
+  m = t.match(/^公元\s*(\d+)\s*年?([春夏秋冬])?$/);
   if (m) return `${m[1]} CE${m[2] ? ', ' + SEASON[m[2]] : ''}`;
   if (SEASON[t]) return SEASON[t];
   // 模板
@@ -182,7 +189,7 @@ function trRaw(s: string): string | null {
     if (!p.re.test(t)) continue;
     const args = fill(p.parts, t);
     if (!args) continue;
-    return p.en.replace(/\{(\d+)\}/g, (_x, i, off: number) => midCase(args[+i] ?? '', p.en.slice(0, off))).replace(/ {2,}/g, ' ').trim();
+    return p.en.replace(/\{(\d+)\}/g, (_x, i, off: number) => headCase(midCase(args[+i] ?? '', p.en.slice(0, off)), p.en, off)).replace(/ {2,}/g, ' ').trim();
   }
   // 前缀：✗ ✓ · + 永久：
   m = t.match(/^([✗✓·•+]\s*|永久[：:]\s*)([\s\S]+)$/);
@@ -202,8 +209,17 @@ function trRaw(s: string): string | null {
   // 年份·季节
   m = t.match(/^(\d+)\s*·\s*([春夏秋冬])$/);
   if (m) return `${m[1]} · ${SEASON[m[2]]}`;
+  // 国号 + 爵号：魏公、渤海王、汉帝
+  m = t.match(/^([㐀-鿿]{1,3})([公王帝])$/);
+  if (m) {
+    const z = m[1], c = cat.e[z] ?? (z.length === 1 && cat.c[z] ? cat.c[z].charAt(0).toUpperCase() + cat.c[z].slice(1) : '');
+    if (/^[A-Z]/.test(c)) return `${{ 公: 'Duke', 王: 'King', 帝: 'Emperor' }[m[2]]} of ${c}`;
+  }
   const nm = pinyinName(t);
   if (nm) return nm;
+  // 名目：整句（大事记里的“事由：抉择”，抉择里可能还有逗号）
+  m = t.match(/^([^：]{1,12})：([\s\S]+)$/);
+  if (m) { const a = trCore(m[1], false), b = trCore(m[2], false); if (!CJK.test(a + b)) return `${a}: ${b}`; }
   // 拆句：先按句号分号，再按逗号顿号
   // 先按“ · ”分段（界面上常把几样东西用间隔号串起来）
   for (const [re, j] of [[/\s*·\s*/, ' · '], [/\s*→\s*/, ' → ']] as const) {

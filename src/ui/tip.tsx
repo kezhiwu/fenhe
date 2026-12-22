@@ -126,6 +126,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     // —— 触屏：长按 ——
     const down = (e: PointerEvent) => {
       if (e.pointerType === 'mouse') return;
+      s.swallow = false; // 上一次长按后手指滑开、没触发 click，别把这一次点击吞掉
       const a = anchorOf(e.target);
       clearTimeout(s.pressT);
       if (!a || depthOf(a) > 0) return; // 提示里的词点一下就开，见 click

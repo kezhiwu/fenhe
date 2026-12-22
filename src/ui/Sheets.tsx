@@ -2,6 +2,7 @@
 import { countyOut, ledger, qName, total, trade } from '../engine/econ';
 import { CourtSheet } from './Court';
 import { TradeSheet } from './Trade';
+import { Closings, WorksSheet } from './Late';
 import { friendly, roughBatt } from '../engine/fog';
 import { IdeaSheet, MissionSheet, MusterSheet, TechSheet } from './Systems';
 import { loyaltyTarget, recruitChar, recruitCost, reward, schemeChance, schemeValid, SCHEMES, setAdvisor, title } from '../engine/diplo';
@@ -9,19 +10,26 @@ import { RULES } from '../engine/rules';
 import type { GameState, SchemeId } from '../engine/types';
 import { ageOf, allied, armiesOf, atWar, char, countiesOf, county, facName, postOf, rand, rel, scoreOf, size } from '../engine/util';
 import { annex, annexReqs, breakFree, heirCandidates, makeVassal, RANK_NAME, rankUp, rankUpReqs, seats, stateName, vassalAcceptance } from '../engine/life';
-import { borders } from '../engine/diplo';
+import { apart, borders } from '../engine/diplo';
+import { isFar } from '../data/tribes';
+import { tripTo } from '../engine/foreign';
+import { isTribe } from '../engine/tribe';
 import { TRAITS } from '../data/people';
 import { behead, COURT, feast, feastCost, persuade, persuadeChance, release, whyFeast } from '../engine/court';
 import { Act, RelBar, Seal, signed, Y } from './common';
 import { dq, hz, men, odds, q, sgn } from '../engine/units';
 import { tip } from './tip';
-import { Face } from './Face';
-import { artFallback, portraitOf } from './portrait';
+import { Face, Portrait } from './Face';
 import { I, RES_COLOR, RES_ICON, RES_NAME } from './icons';
 import type { ActFn } from './Panels';
 import { STAT_ABBR } from '../i18n/tr';
+import { Fragment } from 'preact';
+import { useState } from 'preact/hooks';
+import { CODEX } from './codex';
+import { Rich } from './tip';
+import { markGuide, seenGuides } from './Prefs';
 
-export type SheetId = 'realm' | 'trade' | 'court' | 'chars' | 'army' | 'tech' | 'idea' | 'mission' | 'diplo' | 'scheme' | 'decide';
+export type SheetId = 'realm' | 'trade' | 'court' | 'chars' | 'army' | 'tech' | 'idea' | 'mission' | 'diplo' | 'scheme' | 'decide' | 'works';
 export const SHEETS: { id: SheetId; icon: string; name: string; g: string }[] = [
   { id: 'realm', icon: 'county', name: '郡县', g: 'county' },
   { id: 'trade', icon: 'trade', name: '工商', g: 'goods' },
@@ -34,20 +42,55 @@ export const SHEETS: { id: SheetId; icon: string; name: string; g: string }[] = 
   { id: 'diplo', icon: 'ally', name: '外交', g: 'opinion' },
   { id: 'scheme', icon: 'scheme', name: '计策', g: 'scheme' },
   { id: 'decide', icon: 'prestige', name: '决议', g: 'rank' },
+  { id: 'works', icon: 'wonder', name: '大役', g: 'works' },
 ];
 
 export const SHEET_NAME = Object.fromEntries(SHEETS.map((x) => [x.id, x.name])) as Record<SheetId, string>;
 
+/** 每页第一次打开：说明这页管什么（取典籍词条）、先做什么；点“知道了”就不再出现 */
+const GUIDE: Record<SheetId, { g: string[]; todo: string }> = {
+  realm: { g: ['county'], todo: '先看哪些郡标着“闲置”，点郡名去安排营建；嫌麻烦可打开“自动营建”。' },
+  trade: { g: ['goods', 'route'], todo: '商路有空额就开一条；有古迹可修、奇观可建，就动工。' },
+  court: { g: ['estates', 'policy'], todo: '先看哪个集团不满，赏赐安抚；再按需要推行政令。' },
+  works: { g: ['works'], todo: '疆域到十五郡便可动工。府库充裕时挑一件来办，好处永久。' },
+  decide: { g: ['rank'], todo: '条件够了就进位；主公年高，早立储君。' },
+  army: { g: ['template', 'march'], todo: '用编制一次征齐一军；选中军团后点地图远处一城，它就自己一程一程走过去。' },
+  scheme: { g: ['scheme'], todo: '每季可施一计，挑胜算高的下手。' },
+  chars: { g: ['char'], todo: '忠诚偏低的人先赏或封；太守、军师有空缺就派人。' },
+  diplo: { g: ['opinion'], todo: '点势力名打开详情，在那里宣战、结盟、议和。' },
+  tech: { g: ['tech'], todo: '选一项方略来研究，别让学白白攒着。' },
+  idea: { g: ['idea'], todo: '有空槽就放一组理念。' },
+  mission: { g: ['mission'], todo: '选一项任务推行：时日满了、目标达成就有奖励。' },
+};
+function Guide({ id, onHelp, onDone }: { id: SheetId; onHelp: (g: string) => void; onDone: () => void }) {
+  const gd = GUIDE[id];
+  return (
+    <div class="guide">
+      <div class="guide-l"><span class="guide-tag">初见</span></div>
+      <div class="guide-r">
+        {gd.g.map((g) => CODEX[g] && <p key={g}><b>{CODEX[g].t}</b><Rich text={CODEX[g].b} onGo={onHelp} /></p>)}
+        <p class="guide-do"><I n="arrow" s={11} />{gd.todo}</p>
+      </div>
+      <div class="guide-acts">
+        <button class="mini on" onClick={onDone}>知道了</button>
+        <button class="mini ghost" onClick={() => onHelp(gd.g[0])}>典籍</button>
+      </div>
+    </div>
+  );
+}
+
 /** 四个分组：政 军 人 略，点开是带页签的面板 */
 export const GROUPS: { id: string; ch: string; name: string; tabs: SheetId[] }[] = [
-  { id: 'zheng', ch: '政', name: '内政', tabs: ['realm', 'trade', 'court', 'decide'] },
+  { id: 'zheng', ch: '政', name: '内政', tabs: ['realm', 'trade', 'court', 'works', 'decide'] },
   { id: 'jun', ch: '军', name: '军事', tabs: ['army', 'scheme'] },
   { id: 'ren', ch: '人', name: '人物', tabs: ['chars', 'diplo'] },
   { id: 'lue', ch: '略', name: '方略', tabs: ['tech', 'idea', 'mission'] },
 ];
 export const groupOf = (id: SheetId) => GROUPS.find((g) => g.tabs.includes(id))!;
 
-export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy }: { id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void }) {
+export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy, onHelp }: { id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void; onHelp: (g: string) => void }) {
+  const [, bump] = useState(0);
+  const fresh = !st.tutorial && !seenGuides().has(id);
   return (
     <div class="sheet-back" onClick={onClose}>
       <div class="sheet" onClick={(e) => e.stopPropagation()}>
@@ -57,7 +100,8 @@ export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, 
           <span class="sheet-sub" />
           <button class="x" onClick={onClose} aria-label="关闭"><I n="close" /></button>
         </div>
-        <div class="sheet-body">
+        <div class="sheet-body" key={id}>
+          {fresh && <Guide id={id} onHelp={onHelp} onDone={() => { markGuide(id); bump((n) => n + 1); }} />}
           {id === 'realm' && <Realm st={st} act={act} onCounty={onCounty} />}
           {id === 'trade' && <TradeSheet st={st} act={act} onCounty={onCounty} />}
           {id === 'court' && <CourtSheet st={st} act={act} onChar={onChar} />}
@@ -68,6 +112,7 @@ export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, 
           {id === 'mission' && <MissionSheet st={st} act={act} />}
           {id === 'diplo' && <Diplo st={st} onFac={onFac} />}
           {id === 'scheme' && <Scheme st={st} act={act} />}
+          {id === 'works' && <WorksSheet st={st} act={act} />}
           {id === 'decide' && <Decide st={st} act={act} onFac={onFac} onCounty={onCounty} onChar={onChar} />}
         </div>
       </div>
@@ -88,7 +133,7 @@ function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCounty: (id
           const rows = rep[k].map((l) => ({ ...l, s: dq(YQ[k], l.v) })).filter((l) => l.s !== '±0');
           return (
             <div key={k} class="lg">
-              <div class="lg-h" style={{ color: RES_COLOR[k] }} {...tip(k)}><I n={RES_ICON[k]} s={14} />{RES_NAME[k]} <b>{q(YQ[k], F[k])}</b><span class={total(rep[k]) < 0 ? 'bad' : 'good'}>{dq(YQ[k], total(rep[k]))}/季</span></div>
+              <div class="lg-h" style={{ color: RES_COLOR[k] }} {...tip(k)}><I n={RES_ICON[k]} s={14} />{RES_NAME[k]} <b>{q(YQ[k], F[k])}</b><span class={total(rep[k]) < 0 ? 'bad' : 'good'}>{dq(YQ[k], total(rep[k]))}<i class="per">/季</i></span></div>
               {rows.map((l, i) => <div key={i} class="lg-r"><span>{l.label}</span><span class={l.v < 0 ? 'bad' : ''}>{l.s}</span></div>)}
             </div>
           );
@@ -99,20 +144,20 @@ function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCounty: (id
         <Act icon="trade" label="籴" cost={<><I n="coin" s={10} />{q('coin', RULES.buyCoin)} → <I n="grain" s={10} />{q('grain', RULES.sellGrain)}</>} why={F.coin < RULES.buyCoin ? '钱不足' : null} tip="trade_grain" onClick={() => act((s) => { trade(s, me, 'buy'); })} />
         <Act icon="auto" label={st.auto ? '自动营建：开' : '自动营建：关'} on={!!st.auto} tip="auto" onClick={() => act((s) => { s.auto = !s.auto; })} />
       </div>
-      <table class="tbl">
-        <thead><tr><td>郡</td><td {...tip('pop')}><I n="pop" s={11} /></td><td {...tip('order')}><I n="order" s={11} /></td><td {...tip({ h: '余粮', b: '人口吃饱后每季剩下的粮，见[[grain|粮]]。' })}><I n="grain" s={11} /></td><td {...tip('prod')}><I n="prod" s={11} /></td><td {...tip('coin')}><I n="coin" s={11} /></td><td {...tip('sci')}><I n="sci" s={11} /></td><td {...tip('governor')}>太守</td><td {...tip('build')}>营建</td></tr></thead>
+      <table class="tbl tbl2">
+        <thead><tr><td>郡县</td><td {...tip('pop')}><I n="pop" s={11} />人口</td><td {...tip('order')}><I n="order" s={11} />民心</td><td {...tip({ h: '余粮', b: '人口吃饱后每季剩下的粮，见[[grain|粮]]。' })}><I n="grain" s={11} />余粮</td><td {...tip('prod')}><I n="prod" s={11} />工</td><td {...tip('coin')}><I n="coin" s={11} />钱</td><td {...tip('sci')}><I n="sci" s={11} />学</td><td {...tip('governor')}>太守</td><td {...tip('build')}>营建</td></tr></thead>
         <tbody>
           {cs.map((c) => {
             const o = countyOut(st, c);
             return (
-              <tr key={c.id}>
-                <td class="cname" onClick={() => onCounty(c.id)}>{c.name}</td>
+              <tr key={c.id} class="clickrow" onClick={() => onCounty(c.id)}>
+                <td class="cname">{c.name}</td>
                 <td>{q('pop', c.pop)}</td>
                 <td><span class={c.order < 35 ? 'bad' : ''}>{Math.round(c.order)}</span></td>
                 <td class={o.surplus < 0 ? 'bad' : ''}>{dq('grain', o.surplus)}</td>
                 <td>{q('prod', o.P)}</td><td>{q('coin', o.C)}</td><td>{q('sci', o.S)}</td>
                 <td>{char(st, c.governor)?.name ?? <span class="muted">空缺</span>}</td>
-                <td>{c.queue.length ? `${qName(c.queue[0].target, c)} ${Math.round((c.queue[0].done / c.queue[0].cost) * 100)}%` : <span class="bad">闲置</span>}</td>
+                <td>{c.queue.length ? `${qName(c.queue[0].target, c)} ${Math.round((c.queue[0].done / c.queue[0].cost) * 100)}%` : <span class="idle">闲置 · 去安排</span>}</td>
               </tr>
             );
           })}
@@ -133,6 +178,7 @@ export function postName(st: GameState, id: string) {
   if (p.kind === 'governor') return `${county(st, p.ref!).name}太守`;
   if (p.kind === 'advisor') return '军师';
   if (p.kind === 'steward') return '长史';
+  if (p.kind === 'envoy') return `奉使${facName(st, p.ref!)}`;
   return '赋闲';
 }
 
@@ -165,7 +211,7 @@ function Chars({ st, act, onChar }: { st: GameState; act: ActFn; onChar: (id: st
           const wT = c.titled ? '已封过' : F.prestige < RULES.titlePrestige ? '名望不足' : null;
           return (
             <div key={c.id} class={'ccard' + (ruler ? ' ruler' : '') + (!ruler && c.loyalty < 30 ? ' shaky' : '')} data-tut={'char-' + c.id} onClick={() => onChar(c.id)}>
-              <img class="cc-img" src={portraitOf(st, c)} onError={artFallback(st, c)} alt="" draggable={false} />
+              <Portrait st={st} ch={c} cls="cc-img" />
               <div class="cc-body">
                 <div class="cc-top"><b class="cc-nm">{c.name}</b><small>{ageOf(st, c)}</small>{bonds.map((b) => <i key={b} class="cc-bond" {...tip(BOND[b])}>{b}</i>)}</div>
                 <div class="cc-post" {...tip('post')}>{postName(st, c.id)}</div>
@@ -203,24 +249,37 @@ function Diplo({ st, onFac }: { st: GameState; onFac: (f: string) => void }) {
   const me = st.player;
   const fs = Object.values(st.facs).filter((f) => f.id !== me && f.alive).sort((a, b) => countiesOf(st, b.id).length - countiesOf(st, a.id).length);
   return (
-    <table class="tbl">
-      <thead><tr><td>势力</td><td {...tip('county')}><I n="county" s={11} /></td><td {...tip({ h: '兵力', b: '盟友、附庸的兵力看得清；别家只有[[fog|斥候]]估计。' })}><I n="shield" s={11} /></td><td>关系</td><td {...tip('opinion')}>好感</td><td {...tip('warscore')}>战争分</td><td>其战事</td></tr></thead>
+    <table class="tbl tbl2">
+      <thead><tr><td>势力</td><td {...tip('county')}><I n="county" s={11} />郡县</td><td {...tip({ h: '兵力', b: '盟友、附庸的兵力看得清；别家只有[[fog|斥候]]估计。' })}><I n="shield" s={11} />兵力</td><td>关系</td><td {...tip('opinion')}>好感</td><td {...tip('warscore')}>战争分</td><td>其战事</td></tr></thead>
       <tbody>
-        {fs.map((f) => {
+        {([['诸侯', (f) => !isTribe(f)], ['部族', (f) => isTribe(f) && !isFar(f)], ['外国', isFar]] as [string, (f: string) => boolean][]).map(([label, of]) => {
+          const rows = fs.filter((f) => of(f.id));
+          return rows.length ? <Fragment key={label}>
+        <tr class="tgrp"><td colSpan={7} {...tip(label === '外国' ? 'foreign' : label === '部族' ? 'tribe' : 'opinion')}>{label} {rows.length}</td></tr>
+        {rows.map((f) => {
           const r = rel(st, me, f.id);
+          if (isFar(f.id) && apart(st, me, f.id)) return (
+            <tr key={f.id} onClick={() => onFac(f.id)} class="clickrow">
+              <td class="nowrap cname"><Seal st={st} f={f.id} s={16} /> {f.name}</td>
+              <td>{countiesOf(st, f.id).length}</td>
+              <td colSpan={5} class="muted">{tripTo(st, me, f.id) ? `使者在途，${Math.max(1, tripTo(st, me, f.id)!.until - st.turn)} 季后归` : '未通使命'}</td>
+            </tr>
+          );
           const wars = Object.keys(st.facs).filter((o) => o !== f.id && atWar(st, f.id, o));
           const n = armiesOf(st, f.id).reduce((s, a) => s + size(a), 0);
           return (
             <tr key={f.id} onClick={() => onFac(f.id)} class="clickrow">
-              <td class="nowrap"><Seal st={st} f={f.id} s={15} /> <b>{f.name}</b></td>
+              <td class="nowrap cname"><Seal st={st} f={f.id} s={16} /> {f.name}</td>
               <td>{countiesOf(st, f.id).length}</td>
-              <td>{friendly(st, me, f.id) ? men(n) : <span class="muted">{roughBatt(n)}</span>}</td>
+              <td class="nowrap">{friendly(st, me, f.id) ? men(n) : <span class="muted">{roughBatt(n)}</span>}</td>
               <td class="nowrap">{r.war ? <span class="bad"><I n="war" s={12} />交战</span> : allied(st, me, f.id) ? <span class="good"><I n="ally" s={12} />同盟</span> : r.truce > 0 ? <span {...tip('truce')}><I n="truce" s={12} />停战{hz(r.truce)}季</span> : <span class="muted">和平</span>}</td>
               <td class="nowrap"><RelBar v={r.opinion} /> {Math.round(r.opinion)}</td>
               <td>{r.war ? sgn(scoreOf(st, me, f.id)) : ''}</td>
               <td class="nowrap">{wars.map((w) => facName(st, w)).join('、')}</td>
             </tr>
           );
+        })}
+          </Fragment> : null;
         })}
       </tbody>
     </table>
@@ -280,6 +339,7 @@ function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; act: ActF
   const RANK_FX = ['', '钱、兵源 +5%，民心 +2，部下忠诚 +3', '钱、兵源再 +5%，民心 +2，忠诚 +3', '再进一级，并改元'];
   return (
     <div class="decide">
+      <Closings st={st} act={act} />
       <div class="dcard">
         <b {...tip('rank')}><I n="prestige" s={14} />爵位 · {F.rank ? `${F.title ?? stateName(st, me)}${RANK_NAME[F.rank]}` : RANK_NAME[0]}</b>
         {rq ? <>

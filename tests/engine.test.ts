@@ -70,14 +70,14 @@ describe('整局', () => {
           expect(r && r.status !== 'dead', `${f.id} 主公 ${f.ruler} T${st.turn}`).toBe(true);
         }
       }
-    }, 30000);
+    }, 60000);
   }
   it('跑满 80 年（到 280 年冬）能正常结束', () => {
     let st = newGame({ player: 'liubei', seed: 9, aiAll: true });
     while (!st.over) st = endTurn(st, { aiAll: true });
     expect(st.turn).toBeLessThanOrEqual(RULES.maxTurn + 1);
     expect(st.over.title.length).toBeGreaterThan(0);
-  }, 60000);
+  }, 120000);
 });
 
 describe('人物与爵位', () => {

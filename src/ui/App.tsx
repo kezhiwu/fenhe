@@ -1,6 +1,4 @@
 import { useEffect, useState } from 'preact/hooks';
-import { ensureEstates } from '../engine/estates';
-import { ensureTrade } from '../engine/trade';
 import { newGame } from '../engine/game';
 import type { GameState } from '../engine/types';
 import { SCENARIOS } from '../data/scenarios';
@@ -13,58 +11,50 @@ import { I } from './icons';
 import { SoundCtl } from './Sound';
 import { LangCtl } from './LangCtl';
 import { PickScreen, TitleScreen } from './Title';
+import { listSaves, loadCurrent, saveCurrent } from './saves';
+import { SaveBook } from './SaveBook';
+import { PlayCtl, safeInsets } from './Prefs';
 
-const KEY = 'shanhe-greybox-save-v6';
 const W = 844, H = 390;
 
-function load(): GameState | null {
-  try {
-    const s = localStorage.getItem(KEY);
-    if (!s) return null;
-    const st = JSON.parse(s) as GameState;
-    if (st.version !== 6) return null;
-    ensureTrade(st); // v1.1 以前的存档补上特产和古迹
-    for (const F of Object.values(st.facs)) ensureEstates(st, F); // v1.0 以前的存档补上世家豪族
-    return st;
-  } catch { return null; }
-}
-function save(st: GameState | null) {
-  try { st ? localStorage.setItem(KEY, JSON.stringify(st)) : localStorage.removeItem(KEY); } catch { /* 无痕模式等 */ }
-}
-
+/** 舞台按安全区缩放、居中在安全区里 */
 function useStageScale() {
-  const calc = () => Math.min(window.innerWidth / W, window.innerHeight / H);
-  const [scale, setScale] = useState(calc);
+  const calc = () => {
+    const i = safeInsets();
+    const aw = window.innerWidth - i.l - i.r, ah = window.innerHeight - i.t - i.b;
+    return { scale: Math.min(aw / W, ah / H), x: i.l + aw / 2, y: i.t + ah / 2 };
+  };
+  const [box, setBox] = useState(calc);
   const [portrait, setPortrait] = useState(window.innerHeight > window.innerWidth);
   useEffect(() => {
-    const on = () => { setScale(calc()); setPortrait(window.innerHeight > window.innerWidth); };
+    const on = () => { setBox(calc()); setPortrait(window.innerHeight > window.innerWidth); };
     window.addEventListener('resize', on);
     window.addEventListener('orientationchange', on);
     return () => { window.removeEventListener('resize', on); window.removeEventListener('orientationchange', on); };
   }, []);
-  return { scale, portrait };
+  return { ...box, portrait };
 }
 
 export function App() {
   const [st, setSt] = useState<GameState | null>(null);
-  const [saved, setSaved] = useState<GameState | null>(load);
+  const [saved, setSaved] = useState<GameState | null>(loadCurrent);
   const [mode, setMode] = useState<'random' | 'expected'>('random');
   const [dismissRotate, setDismissRotate] = useState(false);
-  const { scale, portrait } = useStageScale();
+  const { scale, x, y, portrait } = useStageScale();
   useEffect(() => { installAudio(); }, []);
   useEffect(() => { if (!st) setMusic('menu'); }, [!!st]);
 
-  const update = (s: GameState) => { setSt(s); save(s); setSaved(s); };
+  const update = (s: GameState) => { setSt(s); saveCurrent(s); setSaved(s); };
   const start = (player: string, scenario: string, tutorial = false) => update(newGame({ player, scenario, mode, tutorial }));
   const quit = () => setSt(null);
 
   return (
     <div class="viewport">
-      <div class="stage" style={{ width: `${W}px`, height: `${H}px`, transform: `translate(-50%, -50%) scale(${scale})` }}>
+      <div class="stage" style={{ width: `${W}px`, height: `${H}px`, left: `${x}px`, top: `${y}px`, transform: `translate(-50%, -50%) scale(${scale})` }}>
         {st ? (
-          <Game st={st} onChange={update} onQuit={quit} onRestart={() => { save(null); setSaved(null); setSt(null); }} />
+          <Game key={st.seed + ':' + st.t0} st={st} onChange={update} onLoad={update} onQuit={quit} onRestart={() => { saveCurrent(null); setSaved(null); setSt(null); }} />
         ) : (
-          <Menu saved={saved} mode={mode} setMode={setMode} onStart={start} onContinue={() => saved && setSt(saved)} />
+          <Menu saved={saved} mode={mode} setMode={setMode} onStart={start} onContinue={() => saved && setSt(saved)} onLoad={update} />
         )}
       </div>
       {portrait && !dismissRotate && (
@@ -80,19 +70,23 @@ export function App() {
   );
 }
 
-function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode: (m: 'random' | 'expected') => void; onStart: (f: string, sc: string, tut?: boolean) => void; onContinue: () => void }) {
+function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode: (m: 'random' | 'expected') => void; onStart: (f: string, sc: string, tut?: boolean) => void; onContinue: () => void; onLoad: (s: GameState) => void }) {
   const [help, setHelp] = useState(false);
+  const [book, setBook] = useState(false);
+  const sv = listSaves();
+  const hasSaves = sv.auto.length > 0 || sv.slots.some(Boolean);
   const [cfg, setCfg] = useState(false);
   const [screen, setScreen] = useState<'title' | 'pick'>('title');
   const tut = SCENARIOS.find((x) => x.tutorial);
   return (
     <div class="menu">
       {screen === 'title' ? (
-        <TitleScreen saved={p.saved} onContinue={p.onContinue} onNew={() => setScreen('pick')} onTutorial={() => tut && p.onStart(tut.tutorial!, tut.id, true)} onBook={() => setHelp(true)} onSettings={() => setCfg(true)} />
+        <TitleScreen saved={p.saved} onContinue={p.onContinue} onLoad={hasSaves ? () => setBook(true) : undefined} onNew={() => setScreen('pick')} onTutorial={() => tut && p.onStart(tut.tutorial!, tut.id, true)} onBook={() => setHelp(true)} onSettings={() => setCfg(true)} />
       ) : (
         <PickScreen onBack={() => setScreen('title')} onStart={(f, sc) => p.onStart(f, sc)} />
       )}
       {help && <Help onClose={() => setHelp(false)} />}
+      {book && <SaveBook onLoad={p.onLoad} onClose={() => setBook(false)} />}
       {cfg && (
         <Modal title="设置" icon="sound" onClose={() => setCfg(false)} cls="small">
           <LangCtl />
@@ -104,6 +98,7 @@ function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode
           </div>
           <p class="info">随机：胜负有几分天意。期望值：按平均结果结算。新开一局起效。</p>
           <SoundCtl />
+          <PlayCtl />
           <p class="info" style={{ marginTop: '8px' }}>海岸线与大河取自 Natural Earth 公开数据；正文字体为文鼎 PL 中楷（Arphic Public License）；英文字体 EB Garamond、Cormorant Garamond（SIL Open Font License）。</p>
         </Modal>
       )}

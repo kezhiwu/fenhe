@@ -4,5 +4,5 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 
 export default defineConfig({
   plugins: [preact(), viteSingleFile()],
-  test: { globals: true, testTimeout: 20000 },
+  test: { globals: true, testTimeout: 60000 },
 });

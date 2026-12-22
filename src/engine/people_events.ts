@@ -5,7 +5,7 @@ import { RULES } from './rules';
 import { alive, type EventDef } from './evkit';
 import { heirCandidates } from './life';
 import type { Character, FacId, GameState } from './types';
-import { ageOf, atWar, char, countiesOf, county, elapsed, facName, hasTrait, log, rand, rel, yearOf } from './util';
+import { ageOf, atWar, char, countiesOf, county, elapsed, facName, hasTrait, log, rand, rel, tale, yearOf } from './util';
 
 const mine = (st: GameState, f: FacId) => st.chars.filter((c) => c.status === 'active' && c.fac === f && st.facs[f].ruler !== c.id);
 const pairKey = (a: string, b: string) => `buhe_${[a, b].sort().join('_')}`;
@@ -30,7 +30,7 @@ export const PEOPLE_EVENTS: EventDef[] = [
     make: (st, f) => {
       const [a, b] = rivalPair(st, f)!;
       return {
-        title: '将相不和', portrait: a.name, data: { a: a.id, b: b.id },
+        title: '将相不和', portrait: a.name, with: b.name, data: { a: a.id, b: b.id },
         body: `${a.name}与${b.name}素来不睦，近日又在堂上争执，各有部曲附和，几至动武。`,
         options: [
           { id: 'mediate', label: '居中调和', effects: ['钱 −50', `两人和解：忠诚各 +5，不再因此不满`] },
@@ -55,7 +55,7 @@ export const PEOPLE_EVENTS: EventDef[] = [
   {
     id: 'qingfeng', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => elapsed(st) > 3 && rand(st) < 0.06 && mine(st, f).some((c) => !c.titled && c.lead + c.war >= 26 && st.armies.some((a) => a.gen === c.id)),
+    when: (st, f) => elapsed(st) > 3 && st.turn - Number(st.flags.qingfeng_last ?? -99) >= 6 && rand(st) < 0.06 && mine(st, f).some((c) => !c.titled && c.lead + c.war >= 26 && st.armies.some((a) => a.gen === c.id)),
     make: (st, f) => {
       const c = mine(st, f).filter((x) => !x.titled && x.lead + x.war >= 26 && st.armies.some((a) => a.gen === x.id)).sort((x, y) => y.lead + y.war - x.lead - x.war)[0];
       const k = Math.max(1, Math.round(RULES.titlePrestige / 2));
@@ -70,7 +70,8 @@ export const PEOPLE_EVENTS: EventDef[] = [
     },
     apply: (st, f, opt, ev) => {
       const c = char(st, String(ev.data!.c))!;
-      if (opt === 'yes') { st.facs[f].prestige -= Number(ev.data!.k); c.titled = true; c.loyalty = Math.min(100, c.loyalty + 15); }
+      st.flags.qingfeng_last = st.turn;
+      if (opt === 'yes') { tale(st, c, '论功拜为将军'); st.facs[f].prestige -= Number(ev.data!.k); c.titled = true; c.loyalty = Math.min(100, c.loyalty + 15); }
       else c.loyalty = Math.max(0, c.loyalty - (hasTrait(c, '骄傲') ? 20 : 12));
     },
   },
@@ -79,9 +80,9 @@ export const PEOPLE_EVENTS: EventDef[] = [
     who: (st) => st.player,
     when: (st, f) => {
       const R0 = char(st, st.facs[f].ruler);
-      if (!R0 || ageOf(st, R0) < 55 || rand(st) > 0.15) return false;
+      if (!R0 || (ageOf(st, R0) < 52 && (ageOf(st, R0) < 38 || R0.dies - yearOf(st.turn) > 3)) || rand(st) > 0.15) return false;
       const h = heirCandidates(st, f, R0.id)[0];
-      return !!h && ageOf(st, h) < 25 && !st.chars.some((c) => c.status === 'active' && c.regent === h.id);
+      return !!h && ageOf(st, h) < 30 && !st.chars.some((c) => c.status === 'active' && c.regent === h.id);
     },
     make: (st, f) => {
       const R0 = char(st, st.facs[f].ruler)!;
@@ -89,7 +90,7 @@ export const PEOPLE_EVENTS: EventDef[] = [
       const cands = mine(st, f).filter((c) => c.id !== h.id && c.loyalty >= 55 && ageOf(st, c) < 65).sort((a, b) => b.wit + b.pol + b.loyalty / 10 - a.wit - a.pol - a.loyalty / 10).slice(0, 2);
       return {
         title: '托孤', portrait: R0.name, data: { h: h.id, c0: cands[0]?.id ?? '', c1: cands[1]?.id ?? '' },
-        body: `${R0.name}年事已高，储君${h.name}年方${ageOf(st, h)}岁。宜早择重臣，托以后事。`,
+        body: ageOf(st, R0) >= 52 ? `${R0.name}年事已高，储君${h.name}年方${ageOf(st, h)}岁。宜早择重臣，托以后事。` : `${R0.name}近来多病，储君${h.name}年方${ageOf(st, h)}岁。宜早择重臣，托以后事。`,
         options: [
           ...cands.map((c, i) => ({ id: 'c' + i, label: `托孤于${c.name}`, effects: [`${c.name}受托孤之重：辅佐${h.name}期间忠诚长期 +30`, '主公身后继位时，他不会离心'] })),
           { id: 'none', label: '吾儿自能担当', effects: ['无事'] },
@@ -101,6 +102,8 @@ export const PEOPLE_EVENTS: EventDef[] = [
       const c = char(st, String(ev.data![opt]));
       if (!c) return;
       c.regent = String(ev.data!.h); c.loyalty = Math.min(100, c.loyalty + 10);
+      const h = char(st, c.regent);
+      tale(st, c, `受托孤之重，辅佐${h?.name ?? '储君'}`);
       log(st, `${c.name}受托孤之重`);
     },
   },
@@ -152,7 +155,7 @@ export const PEOPLE_EVENTS: EventDef[] = [
     // 钱多了要有地方花：宫室、太学、城防
     id: 'gongshi', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => st.facs[f].coin >= 900 + 300 * st.facs[f].rank && rand(st) < 0.15,
+    when: (st, f) => st.facs[f].coin >= 900 + 300 * st.facs[f].rank && st.turn - Number(st.flags.gongshi_last ?? -99) >= 8 && rand(st) < 0.15,
     make: (st, f) => {
       const F = st.facs[f];
       const a = Math.round(F.coin * 0.35), b = Math.round(F.coin * 0.3), c = Math.round(F.coin * 0.3);
@@ -170,6 +173,7 @@ export const PEOPLE_EVENTS: EventDef[] = [
     apply: (st, f, opt, ev) => {
       const F = st.facs[f];
       const v = Number(ev.data![opt] ?? 0);
+      st.flags.gongshi_last = st.turn;
       if (opt === 'a') { F.coin -= v; F.prestige += Math.min(30, Math.round(v / 20)); F.legit = Math.min(100, F.legit + 3); }
       else if (opt === 'b') {
         F.coin -= v; F.sci += Math.round(v / 2);

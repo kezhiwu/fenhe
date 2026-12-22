@@ -1,6 +1,12 @@
 import { layoutRealms, rzOf } from './realm';
 import { armyVisible, visibleSet } from '../engine/fog';
+import { Fragment, type ComponentChildren } from 'preact';
 import { useEffect, useLayoutEffect, useMemo, useRef } from 'preact/hooks';
+import { FAR_MOUNTAINS } from '../data/lands';
+import { FAR_SITE } from '../data/sites';
+import { isFar } from '../data/tribes';
+import { tripAt } from '../engine/foreign';
+import { roadTo } from '../engine/roads';
 import { MOUNTAINS, ZHOU_LABELS } from '../data/world';
 import { countyOut } from '../engine/econ';
 import { demandAt, supplyMap } from '../engine/supply';
@@ -8,7 +14,7 @@ import { routeRaided } from '../engine/trade';
 import { GOODS, WONDER } from '../engine/tradedata';
 import type { Army, GameState } from '../engine/types';
 import { allied, atWar, char, county, rel, size, surnameOf } from '../engine/util';
-import { f1, geo, mix, P, paperTexture, tint, wash, WORLD_H, WORLD_W } from './geo';
+import { chunk, f1, geo, mix, NS, P, paperTexture, steep, SW, tint, wash, WORLD_H, WORLD_W } from './geo';
 import { I, IconPath } from './icons';
 import { EN } from '../i18n/lang';
 import { initial } from '../i18n/tr';
@@ -17,9 +23,9 @@ export type MapMode = 'owner' | 'dev' | 'order' | 'pop' | 'diplo' | 'supply' | '
 type Pt = [number, number];
 export type Sel = { kind: 'county' | 'army' | 'fac'; id: string } | null;
 
-const ZMIN = 0.36, ZMAX = 3.6;
+const ZMIN = 0.27, ZMAX = 3.6;
 const SEASON_TINT = [['#CFE2B4', 0.16], ['#EAD9A0', 0.1], ['#E2B57A', 0.18], ['#C6D3DD', 0.26]] as const;
-const SEAS: [string, number, number][] = [['渤海', 120.0, 38.9], ['东海', 123.2, 33.5], ['南海', 114.5, 20.6]];
+const SEAS: [string, number, number][] = [['渤海', 120.0, 38.9], ['东海', 123.2, 33.5], ['南海', 114.5, 20.2], ['大海', 151, 27], ['北海', 107.4, 53.0], ['西海', 60, 17.5]];
 
 const shortName = (n: string) => n === '河南尹' ? '河南' : n.length > 2 && n.endsWith('郡') ? n.slice(0, -1) : n;
 
@@ -32,11 +38,18 @@ function menShort(ying: number): string {
   return w >= 10 || k === 0 ? `${Math.round(m / 10000)}万` : k === 10 ? `${w + 1}万` : `${w}万${k}`;
 }
 
+/** 一组画在同一圈里的东西：left/right 是它在图上的左右边界。apply() 按视野把它挪到最近的一圈，看不见就藏起来 */
+function Seg(p: { x0: number; x1: number; children: ComponentChildren; class?: string; events?: boolean }) {
+  return <g data-x0={f1(p.x0)} data-x1={f1(p.x1)} class={p.class} pointer-events={p.events ? undefined : 'none'}>{p.children}</g>;
+}
+type SegEl = SVGGElement & { _s?: { x0: number; x1: number; off: number; vis: boolean } };
+
 export function MapView(p: {
   st: GameState;
   mode: MapMode;
   sel: Sel;
   targets: Map<string, 'move' | 'attack'>;
+  path: string[] | null; // 选中军团的远行路线（含起点）
   focus: { id: string; n: number } | null;
   inset: { l: number; r: number };
   onCounty: (id: string) => void;
@@ -55,6 +68,9 @@ export function MapView(p: {
   const g = useRef({ moved: false, sx: 0, sy: 0, vx: 0, vy: 0, d0: 0, z0: 1, wx: 0, wy: 0 });
   const anim = useRef(0);
 
+  const segs = useRef<SegEl[]>([]);
+  const wide = useRef<SVGGElement[]>([]); // 海面、纸纹、上下淡出：跟着视野走的横幅
+  const wideAt = useRef(NaN);
   const apply = () => {
     const v = view.current;
     layer.current?.setAttribute('transform', `translate(${f1(v.x)} ${f1(v.y)}) scale(${v.z.toFixed(4)})`);
@@ -64,20 +80,49 @@ export function MapView(p: {
       s.setAttribute('data-lod', v.z < 0.75 ? 'far' : v.z < 1.5 ? 'mid' : 'near');
       s.setAttribute('data-rz', String(rzOf(v.z)));
     }
+    // 左右循环：天下是一个圈，每一段都放到离视野最近的那一圈
+    const { w } = size2();
+    const L = -v.x / v.z, Rr = (w - v.x) / v.z, c = (L + Rr) / 2;
+    for (const el of segs.current) {
+      const d = (el._s ??= { x0: Number(el.dataset.x0), x1: Number(el.dataset.x1), off: 0, vis: true });
+      const off = Math.round((c - (d.x0 + d.x1) / 2) / WORLD_W) * WORLD_W;
+      const vis = d.x1 + off > L - 4 && d.x0 + off < Rr + 4;
+      if (vis && off !== d.off) { el.setAttribute('transform', `translate(${off.toFixed(1)} 0)`); d.off = off; }
+      if (vis !== d.vis) { el.style.display = vis ? '' : 'none'; d.vis = vis; }
+    }
+    if (!(Math.abs(c - wideAt.current) < WORLD_W / 6)) {
+      wideAt.current = c;
+      for (const el of wide.current) el.setAttribute('x', (c - WORLD_W).toFixed(1));
+    }
   };
+  // 每次重画后重新收集（新出现的段要补上位置）
+  useLayoutEffect(() => {
+    const root = layer.current;
+    if (!root) return;
+    segs.current = [...root.querySelectorAll<SegEl>('g[data-x0]')];
+    for (const el of segs.current) if (el._s) { el._s.x0 = Number(el.dataset.x0); el._s.x1 = Number(el.dataset.x1); }
+    wide.current = [...root.querySelectorAll<SVGGElement>('rect.wide')];
+    wideAt.current = NaN;
+    apply();
+  });
   const size2 = () => ({ w: wrap.current?.offsetWidth ?? 844, h: wrap.current?.offsetHeight ?? 350 });
   const clamp = () => {
     const v = view.current, { w, h } = size2();
-    v.z = Math.max(ZMIN, Math.min(ZMAX, v.z));
-    v.x = Math.min(w * 0.6, Math.max(w * 0.4 - WORLD_W * v.z, v.x));
-    v.y = Math.min(h * 0.6, Math.max(h * 0.4 - WORLD_H * v.z, v.y));
+    v.z = Math.max(zmin(), Math.min(ZMAX, v.z));
+    v.y = Math.min(36, Math.max(h - WORLD_H * v.z, v.y)); // 左右没有边，上下到头为止
+    void w;
   };
+  /** 最远能缩到多小：上下不露白，左右不看见第二个自己 */
+  const zmin = () => { const { w, h } = size2(); return Math.max(ZMIN, h / WORLD_H, w / (WORLD_W * 0.72)); };
   const visCenter = (): Pt => { const { w, h } = size2(); return [(p.inset.l + w - p.inset.r) / 2, h * 0.47]; };
   const animateTo = (wx: number, wy: number, z: number) => {
     cancelAnimationFrame(anim.current);
     const v0 = { ...view.current };
     const [cx, cy] = visCenter();
-    const zt = Math.max(ZMIN, Math.min(ZMAX, z));
+    const zt = Math.max(zmin(), Math.min(ZMAX, z));
+    // 走近的那一边：从倭国回大秦不必横穿中原
+    const c0 = (cx - v0.x) / v0.z;
+    wx += Math.round((c0 - wx) / WORLD_W) * WORLD_W;
     const target = { x: cx - wx * zt, y: cy - wy * zt, z: zt };
     const t0 = performance.now();
     const step = (now: number) => {
@@ -90,7 +135,7 @@ export function MapView(p: {
   };
   const zoomAt = (sx: number, sy: number, factor: number) => {
     const v = view.current;
-    const z = Math.max(ZMIN, Math.min(ZMAX, v.z * factor));
+    const z = Math.max(zmin(), Math.min(ZMAX, v.z * factor));
     const wx = (sx - v.x) / v.z, wy = (sy - v.y) / v.z;
     view.current = { x: sx - wx * z, y: sy - wy * z, z };
     clamp(); apply();
@@ -149,7 +194,7 @@ export function MapView(p: {
     } else if (ptrs.current.size === 2) {
       const [a, b] = [...ptrs.current.values()];
       const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
-      const z = Math.max(ZMIN, Math.min(ZMAX, (Gs.z0 * Math.hypot(a[0] - b[0], a[1] - b[1])) / Gs.d0));
+      const z = Math.max(zmin(), Math.min(ZMAX, (Gs.z0 * Math.hypot(a[0] - b[0], a[1] - b[1])) / Gs.d0));
       view.current = { x: mx - Gs.wx * z, y: my - Gs.wy * z, z };
       clamp(); apply();
     }
@@ -169,7 +214,7 @@ export function MapView(p: {
   // 商路：本方的（粗金线）和别家通到本方的（细线）
   const tradeLines = useMemo(() => {
     if (p.mode !== 'trade') return [];
-    const out: { key: string; d: string; ex: number; ey: number; mine: boolean; raided: boolean }[] = [];
+    const out: { key: string; d: string; x0: number; x1: number; ex: number; ey: number; mine: boolean; raided: boolean }[] = [];
     for (const F of Object.values(st.facs)) {
       if (!F.alive || !F.routes) continue;
       for (const r of F.routes) {
@@ -177,7 +222,7 @@ export function MapView(p: {
         if (!a || !b || (F.id !== me && b.owner !== me)) continue;
         const [x1, y1] = P(a.lon, a.lat), [x2, y2] = P(b.lon, b.lat);
         const mx = (x1 + x2) / 2 - (y2 - y1) * 0.18, my = (y1 + y2) / 2 + (x2 - x1) * 0.18;
-        out.push({ key: F.id + r.from + r.to, d: `M${f1(x1)},${f1(y1)}Q${f1(mx)},${f1(my)} ${f1(x2)},${f1(y2)}`, ex: x2, ey: y2, mine: F.id === me, raided: routeRaided(st, F.id, r) });
+        out.push({ key: F.id + r.from + r.to, d: `M${f1(x1)},${f1(y1)}Q${f1(mx)},${f1(my)} ${f1(x2)},${f1(y2)}`, ex: x2, ey: y2, x0: Math.min(x1, x2, mx), x1: Math.max(x1, x2, mx), mine: F.id === me, raided: routeRaided(st, F.id, r) });
       }
     }
     return out;
@@ -217,12 +262,25 @@ export function MapView(p: {
       }
     }
   };
+  const cellSegs = G.strips;
   const ownerOf = (i: number) => (G.sites[i].kind === 'wild' ? 'wild' : county(st, G.sites[i].id).owner);
   const junOf = (i: number) => (G.sites[i].kind === 'wild' ? '' : county(st, G.sites[i].id).jun);
   const [tc, ta] = SEASON_TINT[(st.turn - 1) % 4];
-  const lbl = (x: number, y: number) => `transform:translate(${f1(x)}px,${f1(y)}px) scale(var(--ls,1))`;
+  const lbl = (x: number, y: number, k = 1) => `transform:translate(${f1(x)}px,${f1(y)}px) scale(${k === 1 ? 'var(--ls,1)' : `calc(var(--ls,1)*${k})`})`;
   const selCounty = p.sel?.kind === 'county' ? p.sel.id : p.sel?.kind === 'army' ? st.armies.find((a) => a.id === p.sel!.id)?.loc : undefined;
   const selFac = p.sel?.kind === 'fac' ? p.sel.id : undefined;
+
+  // 使团走的路：一段一段画，左右循环时各归各的一份天下
+  const roads = useMemo(() => {
+    const legs = (path: string[]) => path.slice(1).map((id, i) => {
+      const [a, b] = [G.sites[G.index.get(path[i])!], G.sites[G.index.get(id)!]];
+      return { x0: Math.min(a.x, b.x) - 3, x1: Math.max(a.x, b.x) + 3, d: `M${f1(a.x)},${f1(a.y)}L${f1(b.x)},${f1(b.y)}` };
+    });
+    const out: { key: string; plan?: boolean; legs: { x0: number; x1: number; d: string }[]; at?: [number, number] }[] = [];
+    for (const x of st.facs[me]?.trips ?? []) { const s = G.sites[G.index.get(tripAt(st, x).id)!]; out.push({ key: x.to, legs: legs(x.path), at: [s.x, s.y] }); }
+    if (selFac && isFar(selFac) && st.facs[selFac]?.alive && !out.some((o) => o.key === selFac)) { const r = roadTo(st, me, st.facs[me].capital, st.facs[selFac].capital); if (r) out.push({ key: selFac, plan: true, legs: legs(r.path) }); }
+    return out;
+  }, [st, selFac]);
 
   // 势力名（P 社式的大字国名）：按地盘形状排布，互相不压字，见 realm.ts
   const realmLabels = useMemo(() => layoutRealms(st), [st]);
@@ -259,9 +317,53 @@ export function MapView(p: {
     const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
     const sx = x1 + (dx / L) * 5, sy = y1 + (dy / L) * 5, ex = x2 - (dx / L) * 6, ey = y2 - (dy / L) * 6;
     const mx = (sx + ex) / 2 - (dy / L) * L * 0.15, my = (sy + ey) / 2 + (dx / L) * L * 0.15;
-    return { id: a.id, d: `M${f1(sx)},${f1(sy)}Q${f1(mx)},${f1(my)} ${f1(ex)},${f1(ey)}`, atk: a.order.k === 'attack', mine: a.fac === me, ex, ey, ang: Math.atan2(ey - my, ex - mx) * 180 / Math.PI };
+    return { id: a.id, d: `M${f1(sx)},${f1(sy)}Q${f1(mx)},${f1(my)} ${f1(ex)},${f1(ey)}`, atk: a.order.k === 'attack', mine: a.fac === me, x0: Math.min(x1, x2) - 20, x1: Math.max(x1, x2) + 20, ex, ey, ang: Math.atan2(ey - my, ex - mx) * 180 / Math.PI };
   });
   const battles = st.report?.battles ?? [];
+  const countySegs = useMemo(() => chunk(st.counties, (c) => P(c.lon, c.lat)[0], 60), [st]);
+
+  // 山河：不随局势变
+  const scenery = useMemo(() => {
+    const land = '#2A241E';
+    const seg = <T,>(name: string, items: T[], x0: (t: T) => number, x1: (t: T) => number, draw: (it: T[]) => ComponentChildren) => {
+      const by: T[][] = [];
+      for (const t of items) (by[Math.max(0, Math.min(NS - 1, Math.floor((x0(t) + x1(t)) / 2 / SW)))] ??= []).push(t);
+      return by.map((it, k) => it && <Seg key={name + k} x0={Math.min(...it.map(x0)) - 12} x1={Math.max(...it.map(x1)) + 12}>{draw(it)}</Seg>);
+    };
+    return (
+      <g pointer-events="none">
+        {seg('r', G.rivers, (r) => r.x0, (r) => r.x1, (it) => <>
+          {it.map((r, i) => <path key={'h' + i} d={r.d} fill="none" stroke="#F1E9D6" stroke-width={r.w + 2.4} stroke-linecap="round" opacity=".55" />)}
+          {it.map((r, i) => <path key={'r' + i} d={r.d} fill="none" stroke="#5B7A82" stroke-width={r.w + 0.7} stroke-linecap="round" opacity=".85" />)}
+          {it.map((r, i) => r.w > 0.9 ? <path key={'c' + i} d={r.d} fill="none" stroke="#C5D4D0" stroke-width={r.w - 0.35} stroke-linecap="round" /> : null)}
+        </>)}
+        {seg('l', G.lakes, (l) => l.x - 60, (l) => l.x + 60, (it) => it.map((l, i) => <path key={i} d={l.d} fill="#C5D4D0" stroke="#5B7A82" stroke-width=".6" />))}
+        {seg('o', G.oldLakes, (l) => l.x - l.rx, (l) => l.x + l.rx, (it) => it.map((l) => <ellipse key={l.name} cx={l.x} cy={l.y} rx={l.rx} ry={l.ry} fill="#C5D4D0" stroke="#5B7A82" stroke-width=".6" />))}
+        {G.coast.map((c) => <Seg key={'c' + c.k} x0={c.x0} x1={c.x1}><path d={c.d} fill="none" stroke={land} stroke-width=".9" stroke-linejoin="round" opacity=".85" /></Seg>)}
+        <g class="peaks">
+          {seg('p', G.peaks, (k) => k.x, (k) => k.x, (it) => it.map((k, i) => (
+            <g key={i}>
+              <path d={k.c + 'Z'} fill="#EEE6D2" opacity=".6" />
+              <path d={k.c + 'Z'} fill="url(#mtnWash)" />
+              <path d={k.cs} fill="#3E4446" opacity=".26" />
+              <path d={k.cun} fill="none" stroke="#3A3530" stroke-width=".35" stroke-linecap="round" opacity=".55" />
+              <path d={k.c} fill="none" stroke="#2A2622" stroke-width={k.h > 6.5 ? 0.62 : 0.5} stroke-linecap="round" stroke-linejoin="round" opacity=".85" />
+            </g>
+          )))}
+        </g>
+      </g>
+    );
+  }, []);
+  // 州名、海名、山名、河名、远荒之名
+  const placeNames = useMemo(() => {
+    const it: { x: number; el: ComponentChildren }[] = [];
+    for (const [n, lo, la] of ZHOU_LABELS) { const [x, y] = P(lo, la); it.push({ x, el: <text key={'z' + n} x={x} y={y} class="m-zhou" text-anchor="middle">{n}</text> }); }
+    for (const [n, lo, la] of SEAS) { const [x, y] = P(lo, la); it.push({ x, el: <text key={'s' + n} x={x} y={y} class="m-sea" text-anchor="middle">{n}</text> }); }
+    for (const m of [...MOUNTAINS, ...FAR_MOUNTAINS]) if (m.name && m.label) { const [x, y] = P(...m.label); it.push({ x, el: <g key={'m' + m.name} class="m-lod-mid" style={lbl(x, y)}><text class="m-mtn" text-anchor="middle">{m.name}</text></g> }); }
+    for (const [i, r] of G.rivers.entries()) if (r.label) it.push({ x: r.label[0], el: <g key={'r' + i} class="m-lod-mid" style={lbl(r.label[0], r.label[1])}><text class="m-river" text-anchor="middle">{r.name}</text></g> });
+    for (const s of G.sites) if (s.kind === 'wild' && s.name) it.push({ x: s.x, el: <g key={s.id} class="m-lod-mid" style={lbl(s.x, s.y)}><text class="m-wild" text-anchor="middle">{s.name}</text></g> });
+    return chunk(it, (t) => t.x, 120).map((sg) => <Seg key={'n' + sg.k} x0={sg.x0} x1={sg.x1}>{sg.it.map((t) => t.el)}</Seg>);
+  }, []);
 
   return (
     <div class="mapwrap" ref={wrap} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>
@@ -283,100 +385,96 @@ export function MapView(p: {
             <line x1="0" y1="0" x2="0" y2="5" stroke="#2F6B3A" stroke-width="1.4" opacity=".45" />
           </pattern>
           {paper && <pattern id="paperTex" width="220" height="220" patternUnits="userSpaceOnUse"><image href={paper} width="220" height="220" /></pattern>}
-          <clipPath id="landClip"><path d={G.land} /></clipPath>
+          {cellSegs.map((s) => <clipPath key={s.k} id={'land' + s.k}><path d={s.land} /></clipPath>)}
+          <linearGradient id="fadeN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFE7D3" /><stop offset=".3" stop-color="#EFE7D3" stop-opacity=".9" /><stop offset="1" stop-color="#EFE7D3" stop-opacity="0" /></linearGradient>
+          <linearGradient id="fadeS" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EFE7D3" /><stop offset=".3" stop-color="#EFE7D3" stop-opacity=".9" /><stop offset="1" stop-color="#EFE7D3" stop-opacity="0" /></linearGradient>
           <linearGradient id="mtnWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E4648" stop-opacity=".78" /><stop offset=".45" stop-color="#6E7874" stop-opacity=".3" /><stop offset="1" stop-color="#A9AFA4" stop-opacity="0" /></linearGradient>
         </defs>
         <g ref={layer}>
-          <rect x={-400} y={-400} width={WORLD_W + 800} height={WORLD_H + 800} fill="#D6DDD5" />
-          <rect x={-400} y={-400} width={WORLD_W + 800} height={WORLD_H + 800} fill="url(#waves)" opacity=".8" />
-          <path d={G.land} fill="none" stroke="#A6B9B3" stroke-width="10" opacity=".35" />
-          <path d={G.land} fill="none" stroke="#B9C9C2" stroke-width="5" opacity=".7" />
-          <path d={G.land} fill="none" stroke="#C8D3CC" stroke-width="2.2" />
-          <g clip-path="url(#landClip)">
-            {G.sites.map((s, i) => {
-              const isC = s.kind === 'county';
-              const t = isC ? p.targets.get(s.id) : undefined;
-              return (
-                <g key={s.id}>
-                  <path d={G.cells[i]} fill={fillOf(i)} class={isC ? 'cell' : ''} data-id={s.id} onClick={isC ? tap(() => p.onCounty(s.id)) : tap(p.onBlank)} />
-                  {!isC && <path d={G.cells[i]} fill="url(#wildHatch)" pointer-events="none" />}
-                  {t && <path d={G.cells[i]} fill={t === 'attack' ? 'url(#tgtAtk)' : 'url(#tgtMove)'} pointer-events="none" />}
-                  {isC && selFac && county(st, s.id).owner === selFac && <path d={G.cells[i]} fill="#1E1A16" opacity=".08" pointer-events="none" />}
-                </g>
-              );
-            })}
-            <rect x="0" y="0" width={WORLD_W} height={WORLD_H} fill={tc} opacity={ta * 0.45} style="mix-blend-mode:multiply" pointer-events="none" />
-            <g pointer-events="none">
-              {G.edges.map((e, i) => {
-                const oa = ownerOf(e.a), ob = ownerOf(e.b);
-                if (oa === ob) {
-                  if (oa === 'wild') return null;
-                  // 同一郡内的县界很淡，郡界用虚线
-                  return junOf(e.a) === junOf(e.b)
-                    ? <path key={i} d={e.d} fill="none" stroke="#4A4038" stroke-width=".3" stroke-dasharray="1 1.6" opacity=".4" />
-                    : <path key={i} d={e.d} fill="none" stroke="#4A4038" stroke-width=".55" stroke-dasharray="2.4 1.6" opacity=".75" />;
-                }
-                const war = oa !== 'wild' && ob !== 'wild' && (oa === me || ob === me) && atWar(st, oa, ob);
-                const wild = oa === 'wild' || ob === 'wild';
-                return (
-                  <g key={i}>
-                    {!wild && <path d={e.d} fill="none" stroke={war ? '#A8322A' : '#3A3129'} stroke-width={war ? 4.2 : 3.4} stroke-linejoin="round" stroke-linecap="round" opacity={war ? 0.22 : 0.1} />}
-                    <path d={e.d} fill="none" stroke="#2A241E" stroke-width={war ? 1.1 : wild ? 0.6 : 0.85} stroke-linejoin="round" opacity={wild ? 0.45 : 0.9} />
-                    {war && <path d={e.d} fill="none" stroke="#A8322A" stroke-width="1.1" stroke-dasharray="3.5 2.2" />}
-                  </g>
-                );
-              })}
-            </g>
-          </g>
-          {/* 河流湖泽 */}
-          <g pointer-events="none">
-            {G.rivers.map((r, i) => <path key={'h' + i} d={r.d} fill="none" stroke="#F1E9D6" stroke-width={r.w + 2.4} stroke-linecap="round" opacity=".55" />)}
-            {G.rivers.map((r, i) => <path key={'r' + i} d={r.d} fill="none" stroke="#5B7A82" stroke-width={r.w + 0.7} stroke-linecap="round" opacity=".85" />)}
-            {G.rivers.map((r, i) => r.w > 0.9 ? <path key={'c' + i} d={r.d} fill="none" stroke="#C5D4D0" stroke-width={r.w - 0.35} stroke-linecap="round" /> : null)}
-            {G.lakes.map((d, i) => <path key={'l' + i} d={d} fill="#C5D4D0" stroke="#5B7A82" stroke-width=".6" />)}
-            {G.oldLakes.map((l) => <ellipse key={l.name} cx={l.x} cy={l.y} rx={l.rx} ry={l.ry} fill="#C5D4D0" stroke="#5B7A82" stroke-width=".6" />)}
-          </g>
-          <path d={G.land} fill="none" stroke="#2A241E" stroke-width=".9" stroke-linejoin="round" pointer-events="none" opacity=".85" />
-          <g pointer-events="none" class="peaks">
-            {G.peaks.map((k, i) => (
-              <g key={i}>
-                <path d={k.c + 'Z'} fill="#EEE6D2" opacity=".6" />
-                <path d={k.c + 'Z'} fill="url(#mtnWash)" />
-                <path d={k.cs} fill="#3E4446" opacity=".26" />
-                <path d={k.cun} fill="none" stroke="#3A3530" stroke-width=".35" stroke-linecap="round" opacity=".55" />
-                <path d={k.c} fill="none" stroke="#2A2622" stroke-width={k.h > 6.5 ? 0.62 : 0.5} stroke-linecap="round" stroke-linejoin="round" opacity=".85" />
+          <rect class="wide" y={-400} width={WORLD_W * 2} height={WORLD_H + 800} fill="#D6DDD5" />
+          <rect class="wide" y={-400} width={WORLD_W * 2} height={WORLD_H + 800} fill="url(#waves)" opacity=".8" />
+          {G.coast.map((c) => (
+            <Seg key={c.k} x0={c.x0} x1={c.x1}>
+              <path d={c.d} fill="none" stroke="#A6B9B3" stroke-width="10" opacity=".35" />
+              <path d={c.d} fill="none" stroke="#B9C9C2" stroke-width="5" opacity=".7" />
+              <path d={c.d} fill="none" stroke="#C8D3CC" stroke-width="2.2" />
+            </Seg>
+          ))}
+          {cellSegs.map((sg) => (
+            <Seg key={sg.k} x0={sg.x0} x1={sg.x1} events>
+              <g clip-path={`url(#land${sg.k})`}>
+                {sg.cells.map((i) => {
+                  const s = G.sites[i];
+                  const isC = s.kind === 'county';
+                  const t = isC ? p.targets.get(s.id) : undefined;
+                  return (
+                    <g key={s.id}>
+                      <path d={G.cells[i]} fill={steep(fillOf(i), tc, ta * 0.45)} class={isC ? 'cell' : ''} data-id={s.id} onClick={isC ? tap(() => p.onCounty(s.id)) : tap(p.onBlank)} />
+                      {!isC && <path d={G.cells[i]} fill="url(#wildHatch)" pointer-events="none" />}
+                      {t && <path d={G.cells[i]} fill={t === 'attack' ? 'url(#tgtAtk)' : 'url(#tgtMove)'} pointer-events="none" />}
+                      {isC && selFac && county(st, s.id).owner === selFac && <path d={G.cells[i]} fill="#1E1A16" opacity=".08" pointer-events="none" />}
+                    </g>
+                  );
+                })}
               </g>
-            ))}
-          </g>
-          {paper && <rect x="0" y="0" width={WORLD_W} height={WORLD_H} fill="url(#paperTex)" style="mix-blend-mode:multiply" opacity=".85" pointer-events="none" />}
+            </Seg>
+          ))}
+          {cellSegs.map((sg) => (
+            <Seg key={sg.k} x0={sg.x0} x1={sg.x1}>
+              <g clip-path={`url(#land${sg.k})`}>
+                {sg.edges.map((i) => {
+                  const e = G.edges[i];
+                  const oa = ownerOf(e.a), ob = ownerOf(e.b);
+                  if (oa === ob) {
+                    if (oa === 'wild') return null;
+                    // 同一郡内的县界很淡，郡界用虚线
+                    return junOf(e.a) === junOf(e.b)
+                      ? <path key={i} d={e.d} fill="none" stroke="#4A4038" stroke-width=".3" stroke-dasharray="1 1.6" opacity=".4" />
+                      : <path key={i} d={e.d} fill="none" stroke="#4A4038" stroke-width=".55" stroke-dasharray="2.4 1.6" opacity=".75" />;
+                  }
+                  const war = oa !== 'wild' && ob !== 'wild' && (oa === me || ob === me) && atWar(st, oa, ob);
+                  const wild = oa === 'wild' || ob === 'wild';
+                  return (
+                    <g key={i}>
+                      {!wild && <path d={e.d} fill="none" stroke={war ? '#A8322A' : '#3A3129'} stroke-width={war ? 4.2 : 3.4} stroke-linejoin="round" stroke-linecap="round" opacity={war ? 0.22 : 0.1} />}
+                      <path d={e.d} fill="none" stroke="#2A241E" stroke-width={war ? 1.1 : wild ? 0.6 : 0.85} stroke-linejoin="round" opacity={wild ? 0.45 : 0.9} />
+                      {war && <path d={e.d} fill="none" stroke="#A8322A" stroke-width="1.1" stroke-dasharray="3.5 2.2" />}
+                    </g>
+                  );
+                })}
+              </g>
+            </Seg>
+          ))}
+          {/* 河流湖泽、海岸、群山：不随局势变，只画一次 */}
+          {scenery}
+          {paper && <rect class="wide" y="0" width={WORLD_W * 2} height={WORLD_H} fill="url(#paperTex)" style="mix-blend-mode:multiply" opacity=".85" pointer-events="none" />}
           {/* 选中 */}
-          {selCounty && (() => { const i = G.index.get(selCounty)!; return <path d={G.cells[i]} fill="none" stroke="#A8322A" stroke-width="2.2" pointer-events="none" clip-path="url(#landClip)" />; })()}
+          {selCounty && (() => { const i = G.index.get(selCounty)!; const sg = G.strips.find((x) => x.cells.includes(i)); return sg && <Seg x0={sg.x0} x1={sg.x1}><path d={G.cells[i]} fill="none" stroke="#A8322A" stroke-width="2.2" clip-path={`url(#land${sg.k})`} /></Seg>; })()}
 
           {/* 文字 */}
-          <g pointer-events="none">
-            {ZHOU_LABELS.map(([n, lo, la]) => { const [x, y] = P(lo, la); return <text key={n} x={x} y={y} class="m-zhou" text-anchor="middle">{n}</text>; })}
-            {SEAS.map(([n, lo, la]) => { const [x, y] = P(lo, la); return <text key={n} x={x} y={y} class="m-sea" text-anchor="middle">{n}</text>; })}
-            {MOUNTAINS.filter((m) => m.name && m.label).map((m) => <g key={m.name} class="m-lod-mid" style={lbl(...P(...m.label!))}><text class="m-mtn" text-anchor="middle">{m.name}</text></g>)}
-            {G.rivers.filter((r) => r.label).map((r, i) => <g key={'rl' + i} class="m-lod-mid" style={lbl(r.label![0], r.label![1])}><text class="m-river" text-anchor="middle">{r.name}</text></g>)}
-            {G.sites.filter((s) => s.kind === 'wild').map((s) => <g key={s.id} class="m-lod-mid" style={lbl(s.x, s.y)}><text class="m-wild" text-anchor="middle">{s.name}</text></g>)}
-            {realmLabels.map((r) => (
-              <g key={r.id} class={'m-rl ' + r.hide.map((i) => 'rz' + i).join(' ')} transform={`translate(${f1(r.x)} ${f1(r.y)}) rotate(${r.ang.toFixed(1)})`}>
-                <text class="m-realm" text-anchor="middle" dy=".36em" x={f1((r.sp * r.fs) / 2)} style={`font-size:${f1(r.fs)}px;letter-spacing:${r.sp.toFixed(2)}em;stroke-width:${f1(Math.max(0.6, r.fs * 0.09))}px`}>{r.name}</text>
-              </g>
-            ))}
-          </g>
+          {placeNames}
+          {chunk(realmLabels, (r) => r.x).map((sg) => (
+            <Seg key={'rl' + sg.k} x0={Math.min(...sg.it.map((r) => r.x - r.w / 2))} x1={Math.max(...sg.it.map((r) => r.x + r.w / 2))}>
+              {sg.it.map((r) => (
+                <g key={r.id} class={'m-rl ' + r.hide.map((i) => 'rz' + i).join(' ')} transform={`translate(${f1(r.x)} ${f1(r.y)}) rotate(${r.ang.toFixed(1)})`}>
+                  <text class="m-realm" text-anchor="middle" dy=".36em" x={f1((r.sp * r.fs) / 2)} style={`font-size:${f1(r.fs)}px;letter-spacing:${r.sp.toFixed(2)}em;stroke-width:${f1(Math.max(0.6, r.fs * 0.09))}px`}>{r.name}</text>
+                </g>
+              ))}
+            </Seg>
+          ))}
           {/* 郡名、治所 */}
-          <g pointer-events="none">
-            {st.counties.map((c) => {
+          {countySegs.map((sg) => <Seg key={'c' + sg.k} x0={sg.x0} x1={sg.x1}>
+            {sg.it.map((c) => {
               const [x, y] = P(c.lon, c.lat);
               const cap = st.facs[c.owner]?.capital === c.id;
               const sg = c.siege && c.siege.p > 0 ? c.siege.p : 0;
               return (
-                <g key={c.id} style={lbl(x, y)}>
+                <g key={c.id} style={lbl(x, y, FAR_SITE.has(c.id) ? 1.6 : 1)}>
                   {cap ? <g><path d="M-3.4,2.2V-1.2H-2.6V-2.4H-1.5V-1.2H-.55V-2.4H.55V-1.2H1.5V-2.4H2.6V-1.2H3.4V2.2Z" fill="#A8322A" stroke="#1E1A16" stroke-width=".45" /><path d="M-.9,2.2V.6Q0,-.4 .9,.6V2.2" fill="#F4ECDA" /></g>
                     : c.kind === 'seat' ? <g><path d="M-2.5,1.7V-.9H-1.9V-1.8H-1.1V-.9H-.4V-1.8H.4V-.9H1.1V-1.8H1.9V-.9H2.5V1.7Z" fill={c.blds.walls ? '#3A332B' : '#F4ECDA'} stroke="#1E1A16" stroke-width=".45" /><path d="M-.6,1.7V.5Q0,-.2 .6,.5V1.7" fill={c.blds.walls ? '#F4ECDA' : '#1E1A16'} opacity=".8" /></g>
                     : c.kind === 'pass' ? <path d="M-2.6,1.8V-1.2H2.6V1.8M-1,1.8V.2H1V1.8M-3,-1.2H3" fill="#F4ECDA" stroke="#1E1A16" stroke-width=".6" />
                     : c.kind === 'fort' ? <path d="M-2.2,1.6L0,-2L2.2,1.6Z" fill={c.blds.walls ? '#1E1A16' : '#F4ECDA'} stroke="#1E1A16" stroke-width=".6" />
+                    : FAR_SITE.has(c.id) ? <path d="M-2,1.6V-.8L0,-2.4L2,-.8V1.6Z" fill="#F4ECDA" stroke="#6E6252" stroke-width=".6" />
                     : c.kind === 'tribe' ? <path d="M-2.4,1.6L0,-2.2L2.4,1.6ZM0,-2.2V-3.4L1.2,-2.9" fill="#E9DFC8" stroke="#6E6252" stroke-width=".6" />
                     : <circle r="1.3" fill={c.blds.walls ? '#1E1A16' : '#F4ECDA'} stroke="#1E1A16" stroke-width=".55" />}
                   {sg > 0 && <circle r="4.6" fill="none" stroke="#A8322A" stroke-width="1.4" stroke-dasharray={`${(sg * 28.9).toFixed(1)} 30`} transform="rotate(-90)" />}
@@ -384,33 +482,33 @@ export function MapView(p: {
                 </g>
               );
             })}
-          </g>
+          </Seg>)}
           {/* 商路、特产、奇观 */}
           {p.mode === 'trade' && (
             <g pointer-events="none">
               {tradeLines.map((r) => (
-                <g key={r.key} class={'m-route' + (r.mine ? ' mine' : '') + (r.raided ? ' raided' : '')}>
+                <Seg key={r.key} x0={r.x0} x1={r.x1} class={'m-route' + (r.mine ? ' mine' : '') + (r.raided ? ' raided' : '')}>
                   <path d={r.d} fill="none" />
                   <circle cx={r.ex} cy={r.ey} r={r.mine ? 1.8 : 1.3} />
-                </g>
+                </Seg>
               ))}
-              {st.counties.filter((c) => c.good).map((c) => { const [x, y] = P(c.lon, c.lat); return <g key={'g' + c.id} class="m-lod-mid" style={lbl(x - 6.5, y - 6.5)}><circle r="3.6" fill="#F4ECDA" stroke={GOODS[c.good!].color} stroke-width=".9" /><svg x="-2.6" y="-2.6" width="5.2" height="5.2" viewBox="0 0 24 24" fill="none" stroke={GOODS[c.good!].color} stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><IconPath n={GOODS[c.good!].icon} /></svg></g>; })}
+              {countySegs.map((sg) => <Seg key={'gd' + sg.k} x0={sg.x0} x1={sg.x1}>{sg.it.filter((c) => c.good).map((c) => { const [x, y] = P(c.lon, c.lat); return <g key={'g' + c.id} class="m-lod-mid" style={lbl(x - 6.5, y - 6.5)}><circle r="3.6" fill="#F4ECDA" stroke={GOODS[c.good!].color} stroke-width=".9" /><svg x="-2.6" y="-2.6" width="5.2" height="5.2" viewBox="0 0 24 24" fill="none" stroke={GOODS[c.good!].color} stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><IconPath n={GOODS[c.good!].icon} /></svg></g>; })}</Seg>)}
             </g>
           )}
           <g pointer-events="none">
-            {st.counties.filter((c) => c.wonders).flatMap((c) => Object.entries(c.wonders!).filter(([w, lv]) => lv > 0 && WONDER[w]).map(([w, lv], k) => {
+            {countySegs.map((sg) => <Seg key={'wd' + sg.k} x0={sg.x0} x1={sg.x1}>{sg.it.filter((c) => c.wonders).flatMap((c) => Object.entries(c.wonders!).filter(([w, lv]) => lv > 0 && WONDER[w]).map(([w, lv], k) => {
               const [x, y] = P(c.lon, c.lat);
               const W = WONDER[w];
               return <g key={'w' + w} class={'m-wonder' + (p.mode === 'trade' ? '' : ' m-lod-mid')} style={lbl(x + 5.5, y - 2 - k * 7.5)}><rect x="-3.3" y="-3.3" width="6.6" height="6.6" rx="1" fill={W.ancient ? (lv > 1 ? '#7A5230' : '#B8A27A') : '#A8322A'} stroke="#1E1A16" stroke-width=".5" /><svg x="-2.6" y="-2.6" width="5.2" height="5.2" viewBox="0 0 24 24" fill="none" stroke="#F4ECDA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><IconPath n="wonder" /></svg>{p.mode === 'trade' && <text x="4.4" y="1.8" class="m-wonder-n">{W.name}</text>}</g>;
-            }))}
+            }))}</Seg>)}
           </g>
           {/* 进军箭头 */}
           <g pointer-events="none">
             {arrows.map((a) => (
-              <g key={a.id} class={'m-arrow' + (a.atk ? ' atk' : '') + (a.mine ? ' mine' : ' foe')}>
+              <Seg key={a.id} x0={a.x0} x1={a.x1} class={'m-arrow' + (a.atk ? ' atk' : '') + (a.mine ? ' mine' : ' foe')}>
                 <path d={a.d} fill="none" stroke-width={a.atk ? 2.4 : 1.6} stroke-dasharray={a.atk ? undefined : '3 2'} />
                 <path d="M0,0L-5,-2.6L-5,2.6Z" transform={`translate(${f1(a.ex)} ${f1(a.ey)}) rotate(${a.ang.toFixed(0)})`} />
-              </g>
+              </Seg>
             ))}
           </g>
           {/* 上季的战斗 */}
@@ -418,20 +516,33 @@ export function MapView(p: {
             {battles.map((b, i) => {
               const c = county(st, b.county);
               const [x, y] = P(c.lon, c.lat);
-              return <g key={i} class="m-lod-mid" style={lbl(x + 7, y - 2)}><circle r="4.4" fill={b.d > 0 ? '#A8322A' : '#2E4A62'} stroke="#1E1A16" stroke-width=".6" /><g transform="translate(-3.2 -3.2) scale(.27)" stroke="#F4ECDA" stroke-width="2.6" fill="none"><path d="M4 4l12 12M20 4L8 16M14 18l4-4M10 18l-4-4" /></g></g>;
+              return <Seg key={i} x0={x - 10} x1={x + 24}><g class="m-lod-mid" style={lbl(x + 7, y - 2)}><circle r="4.4" fill={b.d > 0 ? '#A8322A' : '#2E4A62'} stroke="#1E1A16" stroke-width=".6" /><g transform="translate(-3.2 -3.2) scale(.27)" stroke="#F4ECDA" stroke-width="2.6" fill="none"><path d="M4 4l12 12M20 4L8 16M14 18l4-4M10 18l-4-4" /></g></g></Seg>;
             })}
           </g>
-          {/* 方面军目标 */}
+          {/* 远行：选中军团的路线，和各军的去处 */}
           <g pointer-events="none">
-            {(st.facs[me]?.fronts ?? []).filter((x) => x.target).map((x) => {
-              const c = county(st, x.target!);
-              const [fx, fy] = P(c.lon, c.lat);
-              return <g key={'fr' + x.id} class="m-front" style={lbl(fx - 6, fy - 6)}><path d="M0,6V-9" stroke="#1E1A16" stroke-width="1" /><path d="M0,-9h10l-2.6,2.8L10,-3.4H0Z" fill="#A8322A" stroke="#1E1A16" stroke-width=".6" /><text x="12" y="-4.6" class="m-front-n">{x.name}</text></g>;
+            {p.path && p.path.slice(1).map((id, i) => {
+              const [a, b] = [county(st, p.path![i]), county(st, id)].map((c) => P(c.lon, c.lat));
+              return <Seg key={'leg' + i} x0={Math.min(a[0], b[0]) - 4} x1={Math.max(a[0], b[0]) + 4}><path class="m-route" d={`M${f1(a[0])},${f1(a[1])}L${f1(b[0])},${f1(b[1])}`} /></Seg>;
             })}
+            {[...new Set([...st.armies.filter((a) => a.fac === me && a.dest).map((a) => a.dest!), ...(p.path ? [p.path[p.path.length - 1]] : [])])].map((id) => {
+              const c = county(st, id);
+              const [fx, fy] = P(c.lon, c.lat);
+              return <Seg key={'far' + id} x0={fx - 20} x1={fx + 24}><g style={lbl(fx - 6, fy - 6)}><path d="M0,6V-9" stroke="#1E1A16" stroke-width="1" /><path d="M0,-9h10l-2.6,2.8L10,-3.4H0Z" fill="#A8322A" stroke="#1E1A16" stroke-width=".6" /></g></Seg>;
+            })}
+          </g>
+          {/* 出使：走过的路和使团此刻的所在；看着某个外国时，先画出要走的路 */}
+          <g pointer-events="none">
+            {roads.map((r) => (
+              <Fragment key={r.key}>
+                {r.legs.map((d, i) => <Seg key={i} x0={d.x0} x1={d.x1}><path class={'m-envoy' + (r.plan ? ' plan' : '')} d={d.d} /></Seg>)}
+                {r.at && <Seg x0={r.at[0] - 12} x1={r.at[0] + 12}><g style={lbl(r.at[0], r.at[1])}><ellipse cy="5.6" rx="3" ry=".9" fill="#1E1A16" opacity=".2" /><path d="M0,5.6V-10" stroke="#5A3A22" stroke-width="1" stroke-linecap="round" /><path d="M0,-10q4.4,.6 4.8,3.6q-2.6,-1.4 -4.8,-1.2M0,-7q3.8,.8 4,3.4q-2.2,-1.2 -4,-1M0,-4q3.2,.7 3.4,3q-2,-1 -3.4,-.9" fill="#A8322A" stroke="#1E1A16" stroke-width=".35" /></g></Seg>}
+              </Fragment>
+            ))}
           </g>
           {/* 军团棋子 */}
-          <g>
-            {stacks.map((s) => {
+          {chunk(stacks, (s) => s.x, 40).map((sg) => <Seg key={'u' + sg.k} x0={sg.x0} x1={sg.x1} events>
+            {sg.it.map((s) => {
               const sel = p.sel?.kind === 'army' && s.armies.some((a) => a.id === p.sel!.id);
               const foe = s.fac !== me && atWar(st, me, s.fac);
               return (
@@ -446,15 +557,18 @@ export function MapView(p: {
                 </g>
               );
             })}
-          </g>
+          </Seg>)}
           {/* 可去的郡 */}
           <g pointer-events="none">
             {[...p.targets.entries()].map(([id, t]) => {
               const c = county(st, id);
               const [x, y] = P(c.lon, c.lat);
-              return <g key={'t' + id} style={lbl(x, y + 14)}><circle r="5.2" fill={t === 'attack' ? '#A8322A' : '#2F6B3A'} stroke="#F4ECDA" stroke-width=".8" /><g transform="translate(-3.6 -3.6) scale(.3)" fill="none" stroke="#F4ECDA" stroke-width="2.6" stroke-linecap="round">{t === 'attack' ? <path d="M4 4l12 12M20 4L8 16" /> : <path d="M4 12h15M14 6l6 6-6 6" />}</g></g>;
+              return <Seg key={'t' + id} x0={x - 14} x1={x + 14}><g style={lbl(x, y + 14)}><circle r="5.2" fill={t === 'attack' ? '#A8322A' : '#2F6B3A'} stroke="#F4ECDA" stroke-width=".8" /><g transform="translate(-3.6 -3.6) scale(.3)" fill="none" stroke="#F4ECDA" stroke-width="2.6" stroke-linecap="round">{t === 'attack' ? <path d="M4 4l12 12M20 4L8 16" /> : <path d="M4 12h15M14 6l6 6-6 6" />}</g></g></Seg>;
             })}
           </g>
+          {/* 上到大漠以北、下到南海尽头，渐渐隐去 */}
+          <rect class="wide" y={-60} width={WORLD_W * 2} height={190} fill="url(#fadeN)" pointer-events="none" />
+          <rect class="wide" y={WORLD_H - 120} width={WORLD_W * 2} height={180} fill="url(#fadeS)" pointer-events="none" />
         </g>
       </svg>
       <div class="map-vignette" />

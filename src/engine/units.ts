@@ -142,20 +142,26 @@ export const troop = (name: string, ying: number) => (EN ? `${tr(name)} ${men(yi
 /** 几样东西并排：中文空格隔开，英文逗号 */
 export const joinSp = (xs: string[]) => xs.join(EN ? ', ' : ' ');
 
-/** 顶栏用的短写法：英文十万以上记千（1,407k），一亿以上记百万（140M），不出小数；中文同 q/dq */
+/** 顶栏用的短写法：英文十万以上记千（1,407k），一亿以上记百万（140M），不出小数 */
 function shortEn(a: number): string {
   if (a < 100000) return comma(a);
   if (a < 100000000) return `${comma(Math.round(a / 1000))}k`;
   return `${comma(Math.round(a / 1000000))}M`;
 }
+/** 顶栏中文短写：二十万以上只到万，一亿以上只到千万，十亿以上只到亿 */
+function shortZh(a: number): string {
+  if (a < 200000) return big(a);
+  if (a < 100000000) return `${Math.round(a / 10000)}万`;
+  const z = Math.round(a / 10000000), y = Math.floor(z / 10), r = z % 10;
+  return y >= 10 || !r ? `${y >= 10 ? Math.round(z / 10) : y}亿` : `${y}亿${r}千万`;
+}
 export function qs(k: Qty, v: number): string {
-  if (!EN) return q(k, v);
+  if (!EN) { const a = Math.round(v * UNIT[k].k); return (a < 0 ? '−' : '') + shortZh(Math.abs(a)); }
   const a = Math.round(v * UNIT[k].k);
   return (a < 0 ? '−' : '') + shortEn(Math.abs(a));
 }
 export function dqs(k: Qty, v: number): string {
-  if (!EN) return dq(k, v);
   const a = Math.round(Math.abs(v) * UNIT[k].k);
   if (a === 0) return '±0';
-  return (v > 0 ? '+' : '−') + shortEn(a);
+  return (v > 0 ? '+' : '−') + (EN ? shortEn(a) : shortZh(a));
 }

@@ -1,9 +1,9 @@
-// v1.0 战争三件套：粮道补给、方面军、议和条款与威胁
+// v1.0 战争三件套：粮道补给、远行（v2.0 取代方面军）、议和条款与威胁
 import { describe, expect, it } from 'vitest';
 import { endTurn, newGame } from '../src/engine/game';
 import { neighbors } from '../src/engine/map';
 import { demandAt, supplyMap, supplyTick } from '../src/engine/supply';
-import { createFront, frontOrders, nextObjective } from '../src/engine/fronts';
+import { marchOrders, route, setDest } from '../src/engine/march';
 import { applyTerms, demandTerms, termCost, termsAcceptance, termsFrom } from '../src/engine/peace';
 import { canDeclare, declareWar, peaceWill } from '../src/engine/diplo';
 import { atWar, countiesOf, county, rel, size } from '../src/engine/util';
@@ -45,23 +45,33 @@ describe('粮道补给', () => {
   });
 });
 
-describe('方面军', () => {
-  it('编组后每季自动朝目标推进、到了敌城边就攻', () => {
+describe('远行', () => {
+  it('点远处一城，每季自己走一程，抵达后停下', () => {
     let st = fresh('yuan');
-    const mine = st.armies.filter((a) => a.fac === 'yuan').sort((a, b) => size(b) - size(a)).slice(0, 4);
-    const fr = createFront(st, 'yuan', mine.map((a) => a.id), st.facs.cao.capital)!;
-    fr.stance = 'attack';
-    expect(fr.armies.length).toBe(4);
-    expect(nextObjective(st, 'yuan', fr)).toBeTruthy();
-    frontOrders(st, 'yuan');
-    expect(mine.some((a) => a.order.k !== 'hold')).toBe(true);
-    // 跑几季：本路军团应当离目标更近或已攻下城池
-    const dist = (loc: string) => { const seen = new Map([[st.facs.cao.capital, 0]]); const q = [st.facs.cao.capital]; while (q.length) { const x = q.shift()!; for (const n of neighbors(x)) if (!seen.has(n)) { seen.set(n, seen.get(x)! + 1); q.push(n); } } return seen.get(loc) ?? 99; };
-    const d0 = Math.min(...mine.map((a) => dist(a.loc)));
-    for (let i = 0; i < 6; i++) { st.pending = []; st = endTurn(st); }
-    const after = st.armies.filter((a) => st.facs.yuan.fronts![0].armies.includes(a.id));
-    expect(after.length).toBeGreaterThan(0);
-    expect(Math.min(...after.map((a) => dist(a.loc)))).toBeLessThanOrEqual(d0);
+    const a = st.armies.filter((x) => x.fac === 'yuan').sort((x, y) => size(y) - size(x))[0];
+    // 找一处走得到、离得最远的自家城
+    const far = countiesOf(st, 'yuan').map((c) => ({ id: c.id, p: route(st, a, c.id) })).filter((x) => x.p && x.p.length >= 3 && x.p.every((id) => county(st, id).owner === 'yuan')).sort((x, y) => y.p!.length - x.p!.length)[0];
+    expect(far).toBeTruthy();
+    setDest(st, a.id, far.id);
+    for (let i = 0; i < far.p!.length + 1; i++) { st.pending = []; st = endTurn(st); }
+    const b = st.armies.find((x) => x.id === a.id)!;
+    expect(b.loc).toBe(far.id);
+    expect(b.dest).toBeUndefined();
+  });
+  it('去处在敌境：先到城外，兵力够才攻，不够就停下待援', () => {
+    const st = fresh('yuan');
+    const a = st.armies.filter((x) => x.fac === 'yuan').sort((x, y) => size(y) - size(x))[0];
+    setDest(st, a.id, st.facs.cao.capital);
+    expect(a.dest).toBe(st.facs.cao.capital);
+    // 挪到敌城边上，兵力减到很少：停下
+    const hostile = st.counties.find((c) => c.owner === 'cao' && neighbors(c.id).some((n) => county(st, n).owner === 'yuan'))!;
+    a.loc = neighbors(hostile.id).find((n) => county(st, n).owner === 'yuan')!;
+    a.dest = hostile.id; a.inf = 0.5; a.cav = 0; a.arc = 0; a.morale = 90;
+    marchOrders(st, 'yuan');
+    expect(a.order.k).toBe('hold'); expect(a.halt).toBe('weak');
+    a.inf = 60;
+    marchOrders(st, 'yuan');
+    expect(a.order).toEqual({ k: 'attack', to: hostile.id });
   });
 });
 

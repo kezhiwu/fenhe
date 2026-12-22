@@ -1,6 +1,6 @@
 # How *Fenhe* was made — a design log
 
-I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built from 14 to 16 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records every round of that conversation: what I asked for, what was built, what we found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–22 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records every round of that conversation: what I asked for, what was built, what we found, and what I decided.
 
 Quotes are my own messages, translated from Chinese. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
@@ -41,6 +41,16 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 15–16 Dec | v1.4.1 | Prompts for every portrait so I can generate them; then three portrait packs | 352 prompts; 126 painted portraits in the game (all 352 after the fourth pack) |
 | 16 Dec | UI2 round 1–3 | 13 reference images from me: "don't take them wholesale, design it yourself and show me screenshots before you build" | Three rounds of redesign; approved |
 | 16 Dec | v1.5 + English | "Implement it; add English in settings — fully English, with the spirit of the Chinese, not machine translation; then turn it into a public portfolio" | UI2 shipped, full English mode, this repository |
+| 21 Dec | v1.6 | "What else does the game need, and which interactions should be better?" → "just start on 1, 2, 3 and 4" | Season reports, automatic and manual saves, step back a season, end-of-season check, first-visit guides |
+| 21 Dec | v1.7 | The second and third items: rivals and the late game, character interaction | Advisers with proposals, sworn brothers, regents, in-laws, heirs; late-game missions |
+| 21 Dec | v1.8, v1.8.1 | The fourth item: iPhone | An iPhone project (not in this repository), bundled fonts, safe areas; a bug that had kept the computer's Cao Cao weak |
+| 21 Dec | v1.9 | "Do the item below 'rivals and the late game'" | Eight more character events, a personal history on every character card |
+| 21 Dec | v2.0 | "Don't go to iPhone yet." Peoples beyond the frontier as real powers; a map without edges like Civ 6; foreign countries; delete field hosts; no more free provinces | 18 frontier peoples, 12 distant realms, an endless map, envoys, investiture, guest lords, long marches |
+| 22 Dec | v2.0.1 | The foreign lands look squashed: "make it level" | One flat map at one scale, 22 more foreign towns, missions for the wider world |
+| 22 Dec | v2.1 | "Do A first, then B" (A: give the late game an ending) | Twelve state works, 32 late events, ways to finish early, posthumous names and historians' verdicts |
+| 22 Dec | v2.2 | B: a hand in the battles | A council before big battles, 13 battle plans, written accounts of each fight |
+| 22 Dec | v2.3 | Prompts for the characters still without a painting, and for the great cities; then 139 pictures from me | 64 portraits, 75 city pictures, some of which change with events |
+| 22 Dec | v2.4 | "Write prompts for the events that need pictures too"; then 136 pictures from me | 98 event scenes, 38 portraits for unnamed people, a new event card |
 
 ---
 
@@ -119,6 +129,38 @@ The game's engine keeps writing its records in Chinese; English is applied at di
 
 Then: *"Put together a public GitHub portfolio repository for admissions officers and interviewers, not for sale. No open-source licence. README based on our conversation and the product, with the tech stack and how to run it, and fill in whatever else is missing. Emphasise information design and user experience. Describe my role clearly. Check for keys, accounts and private files. Attach a playable build to a Release."* That request produced this repository and this log.
 
+## Phase 8 — Polish, rivals, people (v1.6–v1.9, 21 Dec)
+
+*"Next, let's discuss what else the game needs, and which interactions should be better."* The assistant offered four directions on a decision card. I picked polish first, then a few minutes later: *"Just start on 1, 2, 3 and 4."*
+
+- **v1.6 — polish.** Every season opens with a report that separates *ours* from *the realm*. Five automatic season saves, three manual slots, and a button to step back a season. A check before the season ends lists what has been left undone. Each page explains itself the first time it is opened, and never again.
+- **v1.7 — rivals and people.** A strategist and a chief clerk bring proposals; taking or refusing them moves their loyalty. Sworn brotherhood, betrayal, regents for a child lord, in-laws and heirs became chains of events. Rare moments such as Mount Dingjun, Yiling and Jieting now depend on the situation rather than on a fixed year, and turned up in most simulated games instead of almost none.
+- **v1.8 — towards the iPhone.** A Capacitor project, bundled fonts so nothing loads from the network, and safe areas for the notch. That project is not in this repository and has not been confirmed on a device.
+- **v1.8.1 — a bug that looked like balance.** The computer's Cao Cao rarely rose from the 184 start, and tuning did not fix it. The cause was the order of two lines: an event killed a lord before handing over his land, so the "no heir" rule gave it to a neighbour first. With that fixed, Cao Cao became the largest power in 15 of 24 simulated games instead of 1 of 12.
+- **v1.9 — more people.** Eight more character events, two proposals a season, and a *Past* section on each character card that remembers what happened to them.
+
+## Phase 9 — The world beyond the wall (v2.0, 21–22 Dec)
+
+I changed the order of work: *"Don't go straight to iPhone. Keep polishing this greybox first, then move it to the iPhone in one go."* And I described, at length, what was missing. The lands beyond the frontier were blank; the Wuxi people and their king Shamoke, who fought beside Shu, should be a power of their own; the map should be *"like Civilization 6 … scroll left and right … no sense of an edge"*; there should be foreign countries to deal with; and field hosts could go. *"Sum up and review first. Start only when I've confirmed."*
+
+While reviewing that plan I added the point that changed the game most. History should not simply hand people their provinces: *"At most the one time after the Yellow Turbans … give more events … leave more to the player … Liu Bei entering Shu … should need certain conditions … different historical choices."* The assistant put this at the top of the plan, and I approved it on a decision card: all of it, in order.
+
+1. **No free cities.** Grants happen once, for merit, and the player chooses where. Events now give openings: a claim, an ally inside the walls, reinforcements, people who come to join. Unclaimed places can be won over with money and reputation. A lord with no city can live as a guest, run errands, and one day take over. Field hosts, my pick only a week earlier, were deleted; a single army can be sent on a long march instead.
+2. **Frontier peoples as powers.** Ten new ones joined the Xiongnu, Wuhuan, Xianbei and Nanman, with markets, hired troops, raids and stories of their own, Shamoke's among them. Chiefs whose names the histories do not record are called by their titles; no names were invented.
+3. **A map without edges.** The map wraps around like a globe and reaches Rome, India and Japan.
+4. **Dealing with distant realms.** Envoys travel stage by stage and can be delayed, turned back or lost. After that come trade, investiture, borrowed troops, marriages, and 17 events drawn from the histories.
+
+Then I played it. *"The foreign countries' shapes are squashed in a strange way. Make it level … it feels stretched, like the real globe."* The far west had been compressed to save space. **v2.0.1** redrew the whole map at one scale, east to west, and gave the distant realms 22 more towns whose names come from the Chinese histories.
+
+## Phase 10 — Endings, battles, pictures (v2.1–v2.4, 22 Dec)
+
+I asked again how the game could be better. This time the assistant played eight whole games by script before answering, and brought numbers: five of the eight ran for more than forty years without a result, new events dried up after 235, the treasury grew nearly a hundredfold with nothing to spend it on, the player had no say in a battle once it began, and the ending was a single line. It offered three ways forward. I answered: *"Do A first, then B."*
+
+- **v2.1 — A, an ending worth reaching.** Twelve great works that take a whole state, 32 late events that follow the situation rather than the calendar, surrender by persuasion, and several ways to close the age before 280. The ending gives you a posthumous name, a verdict in the historians' manner drawn from your own decisions, and a chart of your territory over the years.
+- **v2.2 — B, a hand in the battles.** The season was split in two so the game can stop at the gates and ask. Seven ways to attack and six to defend, each with conditions and counters; commanders answer according to temperament and remember what you did last time. A written account follows, different by place, season, plan and outcome.
+- **v2.3 — people and cities.** *"The newer characters still use the pictures you made yourself. Write up what each picture needs, and the great historical cities too … I'll have another AI generate them."* I came back with 139 pictures the same night. Some cities change with history: Luoyang before and after the fire, Ye before and after the Bronze Bird Terrace, Xiapi under water.
+- **v2.4 — scenes.** *"Good. Now write prompts for the events that need pictures too."* I returned 136 more. The event card was rebuilt around them: a full-height painting on the left, a column of text on the right, and one tap to see the picture alone.
+
 ---
 
 ## Decisions that shaped the game
@@ -135,26 +177,37 @@ Then: *"Put together a public GitHub portfolio repository for admissions officer
 | Name *Fenhe*, faction names "X's Host" | Me | Short, literary, and true to how history speaks of them |
 | Single tooltip system, no scattered hints | Me | A clean screen; depth on demand |
 | "Odds eight in ten", period units, no decimals | Me | Reads like the period, never like a spreadsheet |
+| Delete field hosts, a system I had chosen a week earlier | Me | A single army on a long march covers the same need more simply |
+| Events open doors; they do not hand out provinces | Me | A campaign should be the player's own |
+| Frontier peoples and distant realms as real powers | Me | The period did not end at the Great Wall |
+| Fix the ending before adding anything new | Assistant measured, I chose | Eight simulated games showed where the game ran dry |
 | Fantasy over simulation | Me | It's a PvE game; fun beats strict historical accuracy |
 
 ## Problems we found and how they were solved
 
 - **Stalemate in the paper prototype** → three fronts and Yuan Shao's succession crisis.
 - **Money and grain with nothing to buy** → buildings and policies (v0.2), then clans and edicts, a granary cap, trade, wonders, and rising army pay.
-- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao ended up the largest power in 18 of 20 computer-only games from 200 CE, and Xu You defected to him in 14.
+- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended up the largest power in 18 of 21 computer-only games from 200 CE, and Xu You defected to him in 19.
 - **Missions completing after they became impossible** → explicit failure conditions.
 - **Faction names like "荀和"** (random names inherited by a dynasty) and anachronistic Warring States titles → historical naming rules.
 - **Map labels overlapping** in crowded periods → a label layout that rotates, shrinks, moves and finally hides labels.
 - **Fonts that didn't belong together** → a two-face rule in Chinese and in English.
 - **Assembled UI text that no dictionary could translate** ("Yuan Shao's Host (stores 5,618k) · Odds 7 in 10") → template matching with backtracking, sentence-level splitting and a reverse check in the browser.
+- **The computer's Cao Cao stayed small** → not a number to tune but a bug in the order of two steps (v1.8.1).
+- **A long game with nothing at the end of it** → state works, late events, early endings and a verdict (v2.1).
+- **Distant lands squashed on the map** → one scale for the whole world (v2.0.1).
+- **Round portraits out of line for 52 people**, among them Zhao Yun and Zhuge Liang, in the public v1.5.1 → the last sprite sheet was shorter than the others and was being stretched; every sheet now has the same size.
+- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet; 305 files with 136 more pictures than before.
 
 ## Numbers
 
-- 242 places (104 commanderies, 76 counties, 12 passes, 6 forts, 44 tribal lands), 352 characters, 18 factions, 3 scenarios (184, 190, 200 CE), play to 280 CE
-- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 94 missions, 5 great clans, 15 edicts, 5 goods, 13 wonders, about 130 scripted historical events
-- 4,508 interface and content strings, all available in English
-- 76 automated tests; batch simulation of whole games; headless-browser QA in both languages
+- 319 places (104 commanderies, 76 counties, 12 passes, 6 forts, 121 beyond the frontier), 406 named characters, 3 scenarios (184, 190, 200 CE) that open with 37 to 58 powers on the map, play to 280 CE
+- 18 frontier peoples and oasis states, 12 distant realms
+- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 111 missions, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works, 13 battle plans, over 230 scripted events
+- 454 painted portraits, 98 event scenes, 75 city pictures
+- 7,541 interface and content strings, all available in English
+- 206 automated tests; batch simulation of whole games; headless-browser QA in both languages
 
 ## What's next
 
-City, goods and unit icons; event illustrations; giving field hosts to the computer; packaging for iPhone with Capacitor.
+The iPhone build, once the prototype has settled. Under consideration: play-tests with people who have never seen the game.

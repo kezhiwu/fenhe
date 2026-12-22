@@ -1,16 +1,17 @@
 // 兴平元年到建安五年（194–200）：吕布袭兖州、三让徐州、孙策借兵、李郭之乱与天子东归、迎天子、
 // 吕布夺下邳、辕门射戟、张绣据宛、宛城之变、袁术称帝、白门楼、易京、煮酒论英雄、衣带诏。
 // 184、190 两个开局都有；前提不满足（人物已死、地盘不在）就不发生。
+import { cheng } from './units';
 import type { FacSpec } from '../data/scenarios';
-import { enlist, raise, spawnArmy, transfer } from './factions';
+import { breakUp, enlist, junOf, raise, spawnArmy, transfer } from './factions';
+import { neighbors } from './map';
 import { addBuff } from './mods';
-import { kill } from './life';
-import { active, alive, endWar, type EventDef, hurtPct, inZhou, largest, makeWar, mergeInto, moveChar, owns, ruledBy, tell, touches } from './evkit';
+import { genChar, kill, makeVassal } from './life';
+import { active, alive, anfu, claim, endWar, type EventDef, hurtPct, inZhou, largest, makeWar, moveChar, owns, ruledBy, tellWorld as say, touches } from './evkit';
 import type { FacId, GameState } from './types';
 import { allied, char, countiesOf, county, facName, log, rand, rel, turnOf as T } from './util';
 
 const early = (st: GameState) => st.scenario === '184' || st.scenario === '190';
-const say = (st: GameState, title: string, body: string, portrait?: string, effects: string[] = []) => tell(st, st.player, title, body, portrait, effects);
 const within = (st: GameState, a: number, b: number) => early(st) && st.turn >= a && st.turn <= b;
 const seatsOf = (st: GameState, f: FacId) => countiesOf(st, f).filter((c) => c.kind === 'seat').length;
 const dist = (st: GameState, a: string, b: string) => { const p = county(st, a), q = county(st, b); return Math.hypot(p.lon - q.lon, p.lat - q.lat); };
@@ -22,16 +23,15 @@ const lvbuLoose = (st: GameState) => {
   return c.fac !== st.player && st.facs[c.fac]?.ruler !== c.id;
 };
 const LVBU: FacSpec = { id: 'lvbu', name: '吕布', ruler: 'lvbu', color: '#6B4E8A', capital: 'dongjun', grain: 300, coin: 120, manpower: 8, iron: 4, horse: 10, prestige: 30, legit: 25, note: '人中吕布，马中赤兔' };
-/** 吕布袭兖州时倒向他的地方：曹操在兖州除治所和就近两城（鄄城优先）以外的地方，加上张邈的地盘 */
+/** 吕布袭兖州时倒向他的地方：曹操在兖州没有兵驻守的城，治所、鄄城和就近一城除外 */
 function puyangSites(st: GameState, f: FacId): string[] {
   const F = st.facs[f];
   const yz = inZhou(st, f, '兖州');
   const keep = new Set<string>([F.capital]);
   if (owns(st, f, 'juancheng')) keep.add('juancheng');
-  for (const c of [...yz].sort((a, b) => dist(st, a.id, F.capital) - dist(st, b.id, F.capital))) { if (keep.size >= 3) break; keep.add(c.id); }
-  const out = yz.filter((c) => !keep.has(c.id)).map((c) => c.id);
-  if (alive(st, 'zhangmiao') && st.player !== 'zhangmiao' && !rel(st, 'zhangmiao', f).ally) out.push(...countiesOf(st, 'zhangmiao').map((c) => c.id));
-  return out;
+  for (const c of [...yz].sort((a, b) => dist(st, a.id, F.capital) - dist(st, b.id, F.capital))) { if (keep.size >= 2) break; keep.add(c.id); }
+  const held = (id: string) => st.armies.filter((a) => a.fac === f && a.loc === id).reduce((n, a) => n + a.inf + a.cav + a.arc, 0) >= 2;
+  return yz.filter((c) => !keep.has(c.id) && !held(c.id)).map((c) => c.id);
 }
 /** 刘备拨给吕布屯驻的地方：小沛；没有小沛就挑徐州一座不是治所的县城 */
 function tunSite(st: GameState, f: FacId): string | null {
@@ -42,6 +42,10 @@ function tunSite(st: GameState, f: FacId): string | null {
 }
 const ZHANGXIU: FacSpec = { id: 'zhangxiu', name: '张绣', ruler: 'zhangxiu', color: '#7D6B4F', capital: 'nanyang', grain: 150, coin: 60, manpower: 5, iron: 3, horse: 6, prestige: 15, legit: 30, minor: true, note: '北地枪王，贾诩为之谋主' };
 
+const ZANGBA: FacSpec = { id: 'zangba', name: '臧霸', ruler: 'zangba', color: '#6F8A9C', capital: 'langya', grain: 80, coin: 30, manpower: 5, iron: 3, horse: 2, prestige: 12, legit: 35, minor: true, note: '泰山诸将，据琅邪自守' };
+const GUOSI: FacSpec = { id: 'guosi', name: '郭汜', ruler: 'guosi', color: '#8B5A4A', capital: 'pingyi', grain: 160, coin: 90, manpower: 7, iron: 4, horse: 12, prestige: 10, legit: 20, minor: true, note: '董卓旧部，与李傕反目' };
+const LIUXUN: FacSpec = { id: 'liuxunz', name: '刘勋', ruler: 'liuxunz', color: '#A07A5E', capital: 'lujiang', grain: 150, coin: 80, manpower: 5, iron: 2, horse: 1, prestige: 12, legit: 35, minor: true, note: '袁术旧部，庐江太守' };
+
 export const HISTORY194: EventDef[] = [
   // —— 兴平元年：吕布袭兖州 ——
   {
@@ -50,29 +54,34 @@ export const HISTORY194: EventDef[] = [
     when: (st, f) => within(st, T(194, 0), T(195, 1)) && lvbuLoose(st) && !alive(st, 'lvbu') && puyangSites(st, f).length >= 1,
     make: (st, f) => ({
       title: '吕布袭兖州', portrait: '陈宫',
-      body: `${active(st, 'chengong', f) ? '你东征之际，东郡留守陈宫' : '你东征之际，'}与陈留太守张邈${active(st, 'chengong', f) ? '' : '、陈宫'}叛变，迎吕布为兖州牧，各郡县纷纷响应。只有荀彧、程昱守住鄄城，与范县、东阿共三城坚守待援。吕布屯驻濮阳，兖州震动。`,
+      body: `${active(st, 'chengong', f) ? '你领兵在外，东郡留守陈宫' : '你领兵在外，'}与陈留太守张邈${active(st, 'chengong', f) ? '' : '、陈宫'}暗中勾连，迎吕布为兖州牧。没有重兵看守的城池纷纷开门。荀彧、程昱守住鄄城，与范县、东阿共三城坚守待援，一日三次派人催你回师。`,
       options: [
-        { id: 'back', label: '回师兖州', effects: ['兖州除治所和两城外尽归吕布，吕布与你开战', '与陶谦罢兵（停战 8 季）', '陈宫随吕布而去'] },
-        { id: 'press', label: '不顾兖州，先破徐州', effects: ['兖州除治所和两城外尽归吕布，吕布与你开战', '复仇之战继续', '陈宫随吕布而去'] },
+        { id: 'back', label: '回师兖州', effects: ['无兵驻守的兖州城池倒向吕布，吕布与你开战', '与陶谦罢兵（停战 8 季）', '陈宫随吕布而去'] },
+        { id: 'press', label: '不顾兖州，先破徐州', effects: ['无兵驻守的兖州城池倒向吕布，吕布与你开战', '复仇之战继续，全军士气 +5', '陈宫随吕布而去'] },
+        { id: 'li', label: '飞书张邈，叙旧日之情', effects: ['钱 −80；张邈犹豫，约半数城池仍为你守', '吕布与你开战，张邈两不相帮'] },
       ],
     }),
     apply: (st, f, opt) => {
-      const give = puyangSites(st, f).map((id) => county(st, id));
-      const cap = (give.find((c) => c.id === 'dongjun') ?? give.find((c) => c.id === 'chenliu') ?? give.find((c) => c.kind === 'seat') ?? give[0])?.id;
+      let ids = puyangSites(st, f);
+      if (opt === 'li') { st.facs[f].coin -= 80; ids = ids.slice(0, Math.max(1, Math.ceil(ids.length / 2))); }
+      const give = ids.map((id) => county(st, id));
+      const cap = (give.find((c) => c.id === 'dongjun') ?? give.find((c) => c.kind === 'seat') ?? give[0])?.id;
       if (!cap) return;
       // 陈宫在曹营的，就此叛去
       const cg = active(st, 'chengong', f);
       if (cg) moveChar(st, 'chengong', 'free');
+      const zm = alive(st, 'zhangmiao') && st.player !== 'zhangmiao' && opt !== 'li';
       const ok = raise(st, { ...LVBU, capital: cap }, {
-        sites: give.map((c) => c.id), from: [f, 'zhangmiao'], officers: ['zhangliao', 'gaoshun', 'chengong', 'diaochan', 'weixu', 'songxian', 'houcheng'],
-        armies: [['lvbu', 'lvbu', cap, 4, 4, 0], ['lvbu', 'gaoshun', cap, 4, 0, 1], ['lvbu', 'zhangliao', cap, 2, 2, 0]], wars: [f],
+        sites: ids, from: [f], officers: ['zhangliao', 'gaoshun', 'chengong', 'diaochan', 'weixu', 'songxian', 'houcheng'],
+        armies: [['lvbu', 'lvbu', cap, 4, 4, 0], ['lvbu', 'gaoshun', cap, 4, 0, 1], ['lvbu', 'zhangliao', cap, 2, 2, 0]], wars: [f], allies: zm ? ['zhangmiao'] : [],
       });
       if (!ok) { if (cg) moveChar(st, 'chengong', f); return; }
-      if (alive(st, 'zhangmiao') && st.player !== 'zhangmiao') mergeInto(st, 'zhangmiao', 'lvbu');
+      if (zm) makeWar(st, 'zhangmiao', f);
       if (alive(st, 'yuanshu')) rel(st, 'lvbu', 'yuanshu').opinion += 20;
       if (opt === 'back') { const tq = ruledBy(st, 'taoqian'); if (tq && rel(st, f, tq).war) endWar(st, f, tq, 8); }
-      log(st, '张邈、陈宫叛迎吕布，兖州郡县皆应');
-      if (f !== st.player) say(st, '吕布袭兖州', '曹操东征徐州，陈宫、张邈叛变，迎吕布为兖州牧，各郡县纷纷响应。只有荀彧、程昱守住鄄城、范县、东阿三城。', '吕布');
+      if (opt === 'press') for (const a of st.armies) if (a.fac === f) a.morale = Math.min(100, a.morale + 5);
+      log(st, '张邈、陈宫叛迎吕布，兖州空虚之城皆应');
+      if (f !== st.player) say(st, '吕布袭兖州', '曹操领兵在外，陈宫、张邈叛变，迎吕布为兖州牧，无兵看守的郡县纷纷响应。荀彧、程昱守住鄄城、范县、东阿三城。', '吕布', [], touches(st, st.player, f));
     },
     ai: () => 'back',
   },
@@ -80,61 +89,164 @@ export const HISTORY194: EventDef[] = [
   {
     id: 'h_dingtao',
     who: (st) => (ruledBy(st, 'lvbu') === 'lvbu' ? ruledBy(st, 'caocao') : null),
-    when: (st, f) => within(st, T(195, 0), T(196, 3)) && rel(st, f, 'lvbu').war && countiesOf(st, 'lvbu').length >= 2,
+    when: (st, f) => within(st, T(195, 0), T(196, 3)) && rel(st, f, 'lvbu').war && countiesOf(st, 'lvbu').length >= 1 && touches(st, f, 'lvbu'),
     make: (st, f) => {
       const mine = st.armies.filter((a) => a.fac === f).reduce((s, a) => s + a.inf + a.cav + a.arc, 0);
       const his = st.armies.filter((a) => a.fac === 'lvbu').reduce((s, a) => s + a.inf + a.cav + a.arc, 0);
       const p = mine >= his ? 0.8 : 0.55;
       return {
         title: '定陶之战', portrait: '吕布', data: { p },
-        body: '蝗灾突起，百姓大饥，你与吕布在濮阳相持百余日，各自退兵。次年麦熟，你再次进军，屯驻定陶、巨野。吕布领万余人来战，你在堤内埋伏精兵，堤外故作疲弱之态，吕布轻敌冒进……',
+        body: '蝗灾突起，百姓大饥，你与吕布相持百余日，各自退兵。次年麦熟，你再次进军，屯驻定陶、巨野。吕布领万余人来战，你在堤内埋伏精兵，堤外故作疲弱之态，吕布轻敌冒进……',
         options: [
-          { id: 'fight', label: '设伏决战', effects: [`约${Math.round(p * 10)}成：大破吕布，收复兖州（吕布只剩一城，东奔徐州）`, '失败则主力折损两成'] },
-          { id: 'wait', label: '据鄄城固守', effects: ['无事'] },
+          { id: 'fight', label: '设伏决战', effects: [`${cheng(p)}把握：吕布全军折损四成、士气大跌`, '乘胜：一年内围城 +30%，城还要一座座去取', '失败则主力折损两成'] },
+          { id: 'liang', label: '割尽麦田，断他粮草', effects: ['吕布存粮减半，全军士气 −20', '你的粮 +60；所据兖州诸城民心 −6'] },
+          { id: 'wait', label: '坚守不出，以待其变', effects: ['全军士气 +10'] },
         ],
       };
     },
     apply: (st, f, opt, ev) => {
-      if (opt !== 'fight') return;
-      const F = st.facs[f];
+      const F = st.facs[f], L = st.facs.lvbu;
+      if (opt === 'wait') { for (const a of st.armies) if (a.fac === f) a.morale = Math.min(100, a.morale + 10); return; }
+      if (opt === 'liang') { L.grain *= 0.5; F.grain += 60; for (const a of st.armies) if (a.fac === 'lvbu') a.morale = Math.max(0, a.morale - 20); for (const c of inZhou(st, f, '兖州')) c.order = Math.max(0, c.order - 6); return; }
       if (rand(st) >= Number(ev.data?.p ?? 0.6)) { const a = largest(st, f); hurtPct(a, 0.2); if (a) a.morale = Math.max(0, a.morale - 15); log(st, '曹操与吕布战于定陶，不利'); return; }
-      const sites = countiesOf(st, 'lvbu').sort((a, b) => dist(st, a.id, F.capital) - dist(st, b.id, F.capital));
-      const last = sites.pop()!;
-      for (const c of sites) transfer(st, c.id, f);
-      st.facs.lvbu.capital = last.id;
-      for (const a of st.armies.filter((x) => x.fac === 'lvbu')) { hurtPct(a, 0.4); a.loc = last.id; a.morale = Math.max(0, a.morale - 20); }
+      for (const a of st.armies.filter((x) => x.fac === 'lvbu')) { hurtPct(a, 0.4); a.morale = Math.max(0, a.morale - 25); }
+      addBuff(st, F, 'x_dingtao', '定陶乘胜', { siege: 0.3, att: 0.1 }, 4);
       F.prestige += 10;
-      log(st, '曹操大破吕布于定陶、巨野，复兖州');
-      if (f !== st.player) say(st, '定陶之战', '曹操在堤内设伏，诱吕布轻进，在定陶、巨野大破吕布。吕布连夜东逃投奔刘备，兖州平定。', '曹操');
+      log(st, '曹操大破吕布于定陶、巨野');
+      if (f !== st.player) say(st, '定陶之战', '曹操在堤内设伏，诱吕布轻进，在定陶、巨野大破吕布。吕布兵马折损近半，兖州形势就此逆转。', '曹操');
+    },
+    ai: () => 'fight',
+  },
+  // —— 兴平二年：李傕、郭汜相攻。西凉诸将各拥其众，长安大乱 ——
+  {
+    id: 'h_liguo',
+    who: (st) => (alive(st, 'dong') && st.facs.dong.ruler !== 'dongzhuo' && !alive(st, 'guosi') && active(st, 'guosi', 'dong') && st.facs.dong.ruler !== 'guosi' ? 'dong' : null),
+    when: (st) => within(st, T(193, 2), T(197, 0)) && countiesOf(st, 'dong').length >= 6,
+    make: (st) => ({
+      title: '李郭交兵', portrait: '郭汜',
+      body: `${char(st, st.facs.dong.ruler)?.name ?? '李傕'}与郭汜同掌长安，白天称兄道弟，夜里各怀鬼胎。郭汜的妻子疑心丈夫在外赴宴有染，在酒菜里挑出豆豉，说是毒药；郭汜灌了粪汁解毒，从此翻脸。樊稠已被疑而死，张济领兵在外观望，城中百姓一斛谷要五十万钱。`,
+      options: [
+        { id: 'fight', label: '先发制人，劫天子入营', effects: ['郭汜据左冯翊、弘农等地自立，与你开战', '张济引兵东去，弃守诸城无主', '大义 −8'] },
+        { id: 'he', label: '交换质子，割地讲和', effects: ['郭汜据左冯翊等地自立，与你停战 8 季', '钱 −100，大义 +2'] },
+        { id: 'sha', label: '设宴诱杀郭汜（幻想）', effects: ['五成把握：郭汜伏诛，部众归你，诸将寒心（忠诚 −12）', '不成：郭汜拥半数城池自立，与你开战'] },
+      ],
+    }),
+    apply: (st, f, opt) => {
+      const D = st.facs[f];
+      if (opt === 'sha' && rand(st) < 0.5) {
+        kill(st, char(st, 'guosi')!, '赴宴被杀', false, f);
+        for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== D.ruler) c.loyalty = Math.max(0, c.loyalty - 12);
+        return;
+      }
+      const cap = county(st, D.capital);
+      const mine = countiesOf(st, f).filter((c) => c.jun !== cap.jun);
+      const far = (c: { lon: number; lat: number }) => Math.hypot(c.lon - cap.lon, c.lat - cap.lat);
+      const west = mine.filter((c) => c.lon <= cap.lon + 2.6).sort((a, b) => far(a) - far(b));
+      const n = Math.max(1, Math.round((countiesOf(st, f).length) * (opt === 'sha' ? 0.5 : 0.35)));
+      const his = (west.length ? west : mine).slice(0, n).map((c) => c.id);
+      if (!his.length) return;
+      const home = his.find((id) => county(st, id).kind === 'seat') ?? his[0];
+      raise(st, { ...GUOSI, capital: home }, { sites: his, from: [f], armies: [['guosi', 'guosi', home, 6, 4, 1]], wars: opt === 'he' ? [] : [f] });
+      for (const a of st.armies) if (a.fac === f && county(st, a.loc).owner === 'guosi' && a.gen !== D.ruler) a.loc = D.capital;
+      // 张济一路东去就食，关东旧占诸城没人守了
+      if (opt !== 'he') for (const c of countiesOf(st, f).filter((x) => x.lon > cap.lon + 2.6).slice(0, 8)) { transfer(st, c.id, 'none'); c.core = 'none'; }
+      for (const a of st.armies.filter((x) => x.fac === f)) { hurtPct(a, opt === 'he' ? 0.1 : 0.35); if (county(st, a.loc).owner !== f) a.loc = D.capital; }
+      if (opt === 'he') { D.coin -= 100; D.legit = Math.min(100, D.legit + 2); rel(st, f, 'guosi').truce = 8; } else D.legit = Math.max(0, D.legit - 8);
+      log(st, '李傕、郭汜相攻，长安大乱');
+      if (f !== st.player) say(st, '李郭交兵', '李傕与郭汜反目，一个劫走天子，一个扣下公卿，在长安城里相攻数月，死者以万计。张济引兵东去，关东旧占的城池没人看守。', '李傕', [], touches(st, st.player, f));
     },
     ai: () => 'fight',
   },
   // —— 兴平元年：三让徐州 ——
   {
-    id: 'h_sanrang',
-    who: (st) => (ruledBy(st, 'taoqian') && ruledBy(st, 'taoqian') !== st.player ? ruledBy(st, 'liubei') : null),
-    when: (st, f) => within(st, T(194, 2), T(196, 0)) && !rel(st, f, ruledBy(st, 'taoqian')!).war,
+    id: 'h_jiuxu',
+    who: (st) => {
+      const Tq = ruledBy(st, 'taoqian'), C = ruledBy(st, 'caocao');
+      if (!Tq || Tq === st.player || !C || !rel(st, Tq, C).war) return null;
+      const P = st.player, F = st.facs[P];
+      const can = (f: FacId) => alive(st, f) && f !== C && f !== Tq && !rel(st, f, Tq).war && !st.facs[f].rebel && st.facs[f].overlord !== C;
+      if (can(P) && F.prestige >= 25 && !F.court && dist(st, largest(st, P)?.loc ?? F.capital, 'pengcheng') < 9 && st.armies.some((a) => a.fac === P)) return P;
+      const L = ruledBy(st, 'liubei');
+      return L && L !== P && can(L) ? L : null;
+    },
+    when: (st) => within(st, T(193, 2), T(194, 3)),
     make: (st) => ({
-      title: '三让徐州', portrait: '陶谦',
-      body: `陶谦病重，对别驾糜竺说：“除了刘备，没人能安定徐州。”陶谦死后，糜竺率州中官民来迎你。你再三推辞：“袁术就在寿春，家中四代出了五位三公，天下归心，可把徐州交给他。”陈登说：“袁术骄横，不是平定乱世之主。我们愿为您聚集步骑十万，上可匡扶天子、救济百姓，下可割据一方、保境安民。”${alive(st, 'kongrong') ? '北海相孔融也劝：“袁术哪是忧国忘家之人？不过是坟中枯骨，何必在意！”' : ''}`,
+      title: '徐州告急', portrait: '陶谦',
+      body: `曹操为父报仇，连下十余城，所过之处鸡犬不留，泗水为之不流。陶谦退守郯县，一日之内派出三拨使者求救${alive(st, 'kongrong') ? '；孔融也写信来，说天下能救徐州的，只有不怕曹操的人' : ''}。此去是拿自己的命，救别人的城。`,
       options: [
-        { id: 'take', label: '受徐州牧', effects: ['陶谦的地盘、兵马、人物并入本方，治所移到下邳', '糜竺、陈登等归你', alive(st, 'yuanshu') ? '袁术好感 −30（他也觊觎徐州）' : ''].filter(Boolean) },
-        { id: 'no', label: '三让不受', effects: ['名望 +10，大义 +5', '徐州由陶谦旧部自守'] },
+        { id: 'go', label: '领兵往救', effects: ['与曹操开战', '主力开赴徐州，陶谦拨丹阳兵 4 营归你', '城少者可借小沛屯驻', '名望 +10，徐州士民感念你的恩义'] },
+        { id: 'he', label: '致书曹操，劝他罢兵', effects: ['三四成把握：两家罢兵，名望 +10，徐州感念你的恩义', '不听：曹操对你好感 −10'] },
+        { id: 'no', label: '道远兵少，爱莫能助', effects: ['大义 −3', '粮 +40'] },
+      ],
+    }),
+    apply: (st, f, opt) => {
+      const F = st.facs[f], Tq = ruledBy(st, 'taoqian')!, C = ruledBy(st, 'caocao')!;
+      if (opt === 'no') { F.legit = Math.max(0, F.legit - 3); F.grain += 40; return; }
+      if (opt === 'he') {
+        const wit = Math.max(...st.chars.filter((c) => c.fac === f && c.status === 'active').map((c) => Math.max(c.wit, c.pol)));
+        if (rand(st) < 0.3 + (wit - 14) * 0.03) { endWar(st, C, Tq, 6); F.prestige += 10; st.flags.jiuxu = f; log(st, `${F.name}致书曹操，曹操罢徐州之兵`); }
+        else rel(st, f, C).opinion -= 10;
+        return;
+      }
+      if (F.guest) { F.guest = undefined; F.overlord = undefined; }
+      if (F.overlord) F.overlord = undefined;
+      makeWar(st, f, C);
+      st.flags.jiuxu = f; F.prestige += 10;
+      const r = rel(st, f, Tq); r.opinion = Math.max(r.opinion, 60); r.ally = true;
+      let at = largest(st, f)?.loc;
+      const pei = ['xiaopei', 'peiguo', 'pengcheng'].find((id) => county(st, id).owner === Tq || (id === 'xiaopei' && county(st, id).owner === 'none'));
+      if (countiesOf(st, f).length <= 2 && pei && pei !== st.facs[Tq].capital) { transfer(st, pei, f); county(st, pei).core = Tq; at = pei; if (countiesOf(st, f).length === 1) F.capital = pei; }
+      else at = st.facs[Tq].capital;
+      const a = largest(st, f);
+      if (a && at) { a.loc = at; a.order = { k: 'hold' }; a.dest = undefined; a.inf += 4; } else if (at) spawnArmy(st, f, at, 4, 0, 0, st.facs[f].ruler);
+      log(st, `${F.name}领兵救徐州${at === pei ? `，屯于${county(st, pei!).name}` : ''}`);
+      if (f !== st.player) say(st, '刘备救徐州', '陶谦被曹操围攻，四处求救。刘备领千余兵和幽州杂胡骑前往，陶谦又拨给他丹阳兵四千，让他屯驻小沛。', '刘备');
+    },
+    ai: () => 'go',
+  },
+  // —— 兴平元年：三让徐州。要先救过徐州，州人才肯迎你 ——
+  {
+    id: 'h_sanrang',
+    who: (st) => {
+      const Tq = ruledBy(st, 'taoqian'), f = String(st.flags.jiuxu ?? '');
+      return Tq && Tq !== st.player && alive(st, f) && !st.facs[f].overlord ? f : null;
+    },
+    when: (st, f) => within(st, T(194, 2), T(196, 0)) && !rel(st, f, ruledBy(st, 'taoqian')!).war && st.facs[f].prestige >= 25,
+    make: (st, f) => ({
+      title: '三让徐州', portrait: '陶谦',
+      body: `陶谦病重，对别驾糜竺说：“除了${char(st, st.facs[f].ruler)?.name ?? '他'}，没人能安定徐州。”陶谦死后，糜竺率官民来迎你。你推辞道：“袁术就在寿春，家中四代出了五位三公，可把徐州交给他。”陈登说：“袁术骄横，不是平定乱世之主。”${alive(st, 'kongrong') ? '孔融也劝：“袁术哪是忧国忘家之人？不过是坟中枯骨，何必在意！”' : ''}只是臧霸据着琅邪，各郡守将嘴上恭敬，心里各有算盘。`,
+      options: [
+        { id: 'take', label: '受徐州牧，入主下邳', effects: ['得下邳一带，治所移往；糜竺、陈登来归', '其余郡县各自观望：宣称其地，三年内招抚更易成', '臧霸据琅邪自立', alive(st, 'yuanshu') ? '袁术好感 −30' : ''].filter(Boolean) },
+        { id: 'son', label: '立陶谦之子，从旁辅佐', effects: ['徐州成为你的附庸，地盘不散', '名望 +10，大义 +12', '糜竺来投'] },
+        { id: 'no', label: '三让不受', effects: ['名望 +15，大义 +8', '徐州由陶谦旧部自守'] },
       ],
     }),
     apply: (st, f, opt) => {
       const Tq = ruledBy(st, 'taoqian')!;
       const tq = char(st, 'taoqian')!;
       const F = st.facs[f];
-      if (opt !== 'take') { F.prestige += 10; F.legit = Math.min(100, F.legit + 5); kill(st, tq, '病逝'); return; }
-      const big = seatsOf(st, Tq) >= seatsOf(st, f);
-      mergeInto(st, Tq, f);
+      if (opt === 'no') { F.prestige += 15; F.legit = Math.min(100, F.legit + 8); kill(st, tq, '病逝'); return; }
+      if (opt === 'son') {
+        const son = genChar(st, Tq, { surname: '陶', kin: 'taoqian', age: 24 }); son.name = '陶商'; son.note = '陶谦长子';
+        st.facs[Tq].heir = son.id;
+        kill(st, tq, '病逝', true);
+        if (alive(st, Tq)) makeVassal(st, f, Tq);
+        F.prestige += 10; F.legit = Math.min(100, F.legit + 12); enlist(st, 'mizhu', f, true);
+        return;
+      }
+      if (st.facs[Tq].id !== 'zangba' && active(st, 'zangba', Tq)) {
+        const ly = junOf(st, 'langya', [Tq]).filter((id) => id !== 'xiapi');
+        if (ly.length) raise(st, ZANGBA, { sites: ly, from: [Tq], armies: [['zangba', 'zangba', 'langya', 3, 1, 0]] });
+      }
+      const base = junOf(st, 'xiapi', [Tq]);
+      breakUp(st, Tq, f, { sites: base.length ? base : [st.facs[Tq].capital], follow: ['mizhu', 'mifang', 'chendeng', 'chengui', 'sunqian', 'caobao'], troops: 0.35, order: 55 });
       kill(st, tq, '病逝', true);
-      if (big || !county(st, F.capital) || county(st, F.capital).owner !== f) F.capital = owns(st, f, 'xiapi') ? 'xiapi' : owns(st, f, 'pengcheng') ? 'pengcheng' : F.capital;
+      if (owns(st, f, 'xiapi') && (countiesOf(st, f).length <= 6 || !owns(st, f, F.capital))) F.capital = 'xiapi';
+      claim(st, f, ['xiapi', 'pengcheng', 'donghai', 'guangling', 'langya']); anfu(st, f, '徐州', 12);
       for (const id of ['mizhu', 'chendeng']) { const c = char(st, id); if (c && c.fac === f) c.loyalty = Math.max(c.loyalty, 80); }
       if (alive(st, 'yuanshu')) rel(st, f, 'yuanshu').opinion -= 30;
-      log(st, '陶谦卒，刘备领徐州牧');
-      if (f !== st.player) say(st, '三让徐州', '陶谦病重，留下遗言“除了刘备，没人能安定徐州”。陶谦死后，糜竺、陈登率州中官民迎刘备，刘备再三推辞，最终出任徐州牧。', '刘备');
+      log(st, `陶谦卒，${F.name}入主下邳，领徐州牧`);
+      if (f !== st.player) say(st, '三让徐州', '陶谦病重，留下遗言“除了刘备，没人能安定徐州”。陶谦死后，糜竺、陈登率州中官民迎刘备入下邳；臧霸据琅邪自守，各郡观望。', '刘备');
     },
     ai: () => 'take',
   },
@@ -199,25 +311,28 @@ export const HISTORY194: EventDef[] = [
   {
     id: 'h_yuzhou',
     who: (st) => ruledBy(st, 'caocao'),
-    when: (st, f) => within(st, T(195, 3), T(196, 3)) && countiesOf(st, f).some((c) => ['兖州', '豫州', '司隶'].includes(c.zhou))
-      && ((alive(st, 'kongzhou') && st.player !== 'kongzhou' && !st.facs.kongzhou.overlord) || ['none', 'han', 'huangjin'].includes(county(st, 'yingchuan').owner)),
+    when: (st, f) => within(st, T(195, 3), T(196, 3)) && countiesOf(st, f).some((c) => ['兖州', '豫州', '司隶'].includes(c.zhou)) && county(st, 'yingchuan').owner !== f && !allied(st, f, county(st, 'yingchuan').owner),
     make: (st) => ({
       title: '略定豫州', portrait: '曹操',
-      body: `${alive(st, 'kongzhou') ? `豫州刺史孔伷卒后，州中无主，${facName(st, 'kongzhou')}不能制。` : ''}汝南、颍川的黄巾何仪、刘辟、黄邵、何曼等，各有数万人，先响应袁术，后又依附孙坚。你进军讨伐，斩了黄邵等人，何仪率众投降。`,
+      body: `${alive(st, 'kongzhou') ? `豫州刺史孔伷老病，${facName(st, 'kongzhou')}号令不行。` : '豫州久无刺史。'}汝南、颍川的黄巾何仪、刘辟、黄邵、何曼等，各有数万人，先响应袁术，后又依附孙坚。谯县壮士许褚聚了几千家筑坞自守，听说你来，愿意引路。`,
       options: [
-        { id: 'take', label: '进军颍川、汝南', effects: [alive(st, 'kongzhou') ? `${facName(st, 'kongzhou')}的地盘、兵马并入本方` : '颍川归你', '许褚率宗族来投', '黄巾降众：兵源 +6'] },
-        { id: 'no', label: '无暇南顾', effects: ['无事'] },
+        { id: 'take', label: '进军颍川，先破黄巾', effects: ['许褚率宗族来投', '宣称颍川、汝南，两年内进攻 +10%、围城 +25%', ...(alive(st, 'kongzhou') && st.player !== 'kongzhou' ? [`与${facName(st, 'kongzhou')}开战`] : [])] },
+        { id: 'fu', label: '抚慰士族，徐徐图之', effects: ['许褚率宗族来投', '三年内在豫州招抚更易成', '大义 +4，钱 −50'] },
+        { id: 'no', label: '无暇南顾，且务屯田', effects: ['粮 +120'] },
       ],
     }),
     apply: (st, f, opt) => {
-      if (opt !== 'take') return;
       const F = st.facs[f];
-      if (alive(st, 'kongzhou') && st.player !== 'kongzhou') mergeInto(st, 'kongzhou', f);
-      for (const id of ['yingchuan', 'changshe', 'yangzhai']) if (st.counties.some((c) => c.id === id) && ['none', 'han', 'huangjin'].includes(county(st, id).owner)) transfer(st, id, f);
+      if (opt === 'no') { F.grain += 120; return; }
       enlist(st, 'xuchu', f, true);
-      F.manpower += 6;
-      log(st, '曹操破汝南、颍川黄巾，略定豫州');
-      if (f !== st.player) say(st, '曹操略定豫州', '曹操进军汝南、颍川，斩黄巾首领黄邵等人，何仪率众投降。豫州郡县多归曹操，谯县人许褚带着宗族来投。', '曹操');
+      if (opt === 'fu') { anfu(st, f, '豫州', 12); F.legit = Math.min(100, F.legit + 4); F.coin -= 50; }
+      else {
+        claim(st, f, ['yingchuan', 'runan', 'chenguo', 'peiguo']); F.manpower += 6; anfu(st, f, '豫州', 6);
+        addBuff(st, F, 'x_yuzhou', '兵向豫州', { att: 0.1, siege: 0.25 }, 8);
+        if (alive(st, 'kongzhou') && st.player !== 'kongzhou' && !allied(st, f, 'kongzhou')) makeWar(st, f, 'kongzhou');
+      }
+      log(st, '曹操进军汝南、颍川，讨黄巾余部');
+      if (f !== st.player) say(st, '曹操进兵豫州', '曹操进军汝南、颍川，斩黄巾首领黄邵等人，何仪率众投降。谯县人许褚带着宗族来投。豫州郡县人心浮动。', '曹操', [], touches(st, st.player, f));
     },
     ai: () => 'take',
   },
@@ -284,14 +399,15 @@ export const HISTORY194: EventDef[] = [
       title: '吕布来投', portrait: '吕布',
       body: '吕布被曹操打败，东来徐州投奔你，对你十分恭敬，说：“我和你都是边地出身……”请你进入内帐，坐在他妻子的床上，让妻子向你下拜，称你为弟。张飞大怒：“吕布是虎狼之辈，不能留！”',
       options: [
-        { id: 'take', label: '收留吕布，使屯小沛', effects: ['吕布放弃兖州残地（归曹操），移屯小沛', '与吕布好感 +20', '日后恐有不测'] },
-        { id: 'no', label: '拒而不纳', effects: ['吕布好感 −30'] },
+        { id: 'take', label: '收留吕布，使屯小沛', effects: ['吕布弃兖州残地（就此无主），移屯小沛', '与吕布好感 +20', '日后恐有不测'] },
+        { id: 'gift', label: '赠以钱粮，请他别投', effects: ['粮 −50，钱 −50', '吕布好感 +10，仍在兖州'] },
+        { id: 'no', label: '拒而不纳', effects: ['吕布好感 −30', '张飞忠诚 +8'] },
       ],
     }),
     apply: (st, f, opt) => {
-      if (opt !== 'take') { rel(st, f, 'lvbu').opinion -= 30; return; }
-      const cao = ruledBy(st, 'caocao');
-      for (const c of countiesOf(st, 'lvbu')) transfer(st, c.id, cao && rel(st, 'lvbu', cao).war ? cao : 'none');
+      if (opt === 'gift') { const F = st.facs[f]; F.grain = Math.max(0, F.grain - 50); F.coin -= 50; rel(st, f, 'lvbu').opinion += 10; return; }
+      if (opt !== 'take') { rel(st, f, 'lvbu').opinion -= 30; const z = char(st, 'zhangfei'); if (z?.fac === f) z.loyalty = Math.min(100, z.loyalty + 8); return; }
+      for (const c of countiesOf(st, 'lvbu')) { transfer(st, c.id, 'none'); c.core = 'none'; }
       const tun = tunSite(st, f)!;
       transfer(st, tun, 'lvbu');
       st.facs.lvbu.capital = tun;
@@ -308,30 +424,37 @@ export const HISTORY194: EventDef[] = [
     id: 'h_xiapi',
     who: (st) => (st.flags.lvbuXiaopei && ruledBy(st, 'lvbu') === 'lvbu' ? ruledBy(st, 'liubei') : null),
     when: (st, f) => within(st, T(196, 0), T(198, 0)) && st.flags.lvbuXiaopei === f && owns(st, 'lvbu', st.facs.lvbu.capital) && owns(st, f, 'xiapi') && !rel(st, f, 'lvbu').war,
-    make: (st) => ({
-      title: '下邳之变', portrait: '张飞',
-      body: `${alive(st, 'yuanshu') ? '袁术来攻，你领兵在盱眙、淮阴迎战，' : '你领兵出征，'}留${active(st, 'zhangfei') ? '张飞' : '部将'}守下邳。下邳相曹豹与张飞不和，张飞杀了他，城中大乱。袁术写信给吕布，劝他偷袭下邳，答应送他军粮。`,
-      options: [
-        { id: 'trust', label: '信任张飞', effects: ['七成可能：吕布袭取下邳，你移屯小沛', active(st, 'zhangfei') ? '张飞忠诚 −5' : ''].filter(Boolean) },
-        { id: 'guard', label: '分兵回守下邳（幻想）', effects: ['吕布不敢动手', '前线最大一支军团士气 −15'] },
-      ],
-    }),
-    apply: (st, f, opt) => {
+    make: (st, f) => {
+      const g = st.armies.filter((a) => a.fac === f && a.loc === 'xiapi').reduce((s, a) => s + a.inf + a.cav + a.arc, 0);
+      const p = Math.max(0.2, 0.75 - g * 0.06);
+      return {
+        title: '下邳之变', portrait: '张飞', data: { p },
+        body: `${alive(st, 'yuanshu') ? '袁术来攻，你领兵在盱眙、淮阴迎战，' : '你领兵出征，'}留${active(st, 'zhangfei') ? '张飞' : '部将'}守下邳。下邳相曹豹与张飞不和，张飞杀了他，城中大乱。袁术写信给吕布，劝他偷袭下邳，答应送他军粮。`,
+        options: [
+          { id: 'trust', label: '信任张飞，不回师', effects: [`${cheng(p)}可能：吕布袭取下邳一城（城中驻军越多越安稳）`, '无事则张飞忠诚 +10'] },
+          { id: 'chendeng', label: '换陈登守城，召张飞随军', effects: ['吕布仍有两成可能得手', '张飞忠诚 −10，主力士气 +5'] },
+          { id: 'guard', label: '分兵回守下邳（幻想）', effects: ['吕布不敢动手', '前线最大一支军团士气 −15'] },
+        ],
+      };
+    },
+    apply: (st, f, opt, ev) => {
       if (alive(st, 'yuanshu') && !allied(st, f, 'yuanshu') && st.facs.yuanshu.ruler === 'yuanshu') makeWar(st, f, 'yuanshu');
+      const z = char(st, 'zhangfei');
       if (opt === 'guard') { const a = largest(st, f); if (a) a.morale = Math.max(0, a.morale - 15); return; }
-      if (rand(st) >= 0.7) return;
+      if (opt === 'chendeng') { if (z && z.fac === f) z.loyalty = Math.max(0, z.loyalty - 10); const a = largest(st, f); if (a) a.morale = Math.min(100, a.morale + 5); }
+      if (rand(st) >= (opt === 'chendeng' ? 0.2 : Number(ev.data?.p ?? 0.7))) { if (opt === 'trust' && z && z.fac === f) z.loyalty = Math.min(100, z.loyalty + 10); return; }
       const F = st.facs[f];
-      const z = char(st, 'zhangfei'); if (z && z.fac === f) z.loyalty = Math.max(0, z.loyalty - 5);
-      const take = st.counties.filter((c) => c.jun === 'xiapi' && c.owner === f).map((c) => c.id);
+      if (z && z.fac === f) z.loyalty = Math.max(0, z.loyalty - 5);
       const tun = st.facs.lvbu.capital;
-      for (const id of take) transfer(st, id, 'lvbu');
+      transfer(st, 'xiapi', 'lvbu');
       transfer(st, tun, f);
       st.facs.lvbu.capital = 'xiapi';
+      for (const a of st.armies.filter((x) => x.fac === 'lvbu' && x.loc === tun)) a.loc = 'xiapi';
       if (!owns(st, f, F.capital)) F.capital = owns(st, f, 'pengcheng') ? 'pengcheng' : tun;
       rel(st, f, 'lvbu').opinion -= 40;
       st.flags.xiapiLost = true;
       log(st, '吕布袭取下邳，刘备还屯小沛');
-      say(st, '吕布夺徐州', '刘备在淮河一带抵御袁术，张飞守下邳，与下邳相曹豹内斗。吕布乘虚夺了下邳，俘虏刘备妻儿。刘备退守小沛，与吕布讲和。', '吕布');
+      say(st, '吕布夺下邳', '刘备在淮河一带抵御袁术，张飞守下邳，与下邳相曹豹内斗。吕布乘虚夺了下邳，俘虏刘备妻儿。刘备退守小沛，与吕布讲和。', '吕布', [], f === st.player);
     },
     ai: () => 'trust',
   },
@@ -445,45 +568,54 @@ export const HISTORY194: EventDef[] = [
     when: (st) => within(st, T(198, 3), T(200, 3)) && st.facs.yuanshu.rank === 3,
     make: () => ({ title: '袁术之死', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
     apply: (st, f) => {
-      const to = [ruledBy(st, 'caocao'), ruledBy(st, 'sunce'), ruledBy(st, 'sunquan')].find((o) => o && o !== st.player && touches(st, o, f))
-        ?? [ruledBy(st, 'caocao'), ruledBy(st, 'sunce'), ruledBy(st, 'sunquan')].find((o) => o && touches(st, o, f));
       const ys = char(st, 'yuanshu')!;
-      if (to) { mergeInto(st, f, to); kill(st, ys, '呕血而死', true); }
-      else kill(st, ys, '呕血而死');
-      log(st, '袁术众叛亲离，呕血而死');
-      say(st, '袁术之死', `袁术称帝之后，越发奢侈，部众离散，想北上投奔袁谭，被刘备、朱灵拦住去路，只得退回寿春。走到江亭，坐在破床上，向厨下讨一碗蜜水，却连蜂蜜也没有。他长叹：“我袁术竟落到这般地步！”吐血一斗多而死。${to ? `其部曲地盘尽归${facName(st, to)}。` : ''}`, '袁术');
+      const near = Object.keys(st.facs).filter((o) => o !== f && alive(st, o) && touches(st, o, f));
+      const lands = [...new Set(countiesOf(st, f).map((c) => c.jun))];
+      const lj = junOf(st, 'lujiang', [f]);
+      if (lj.length && active(st, 'liuxunz', f)) raise(st, LIUXUN, { sites: lj, from: [f], armies: [['liuxunz', 'liuxunz', 'lujiang', 4, 0, 1]] });
+      breakUp(st, f, 'none', { order: 32 });
+      kill(st, ys, '呕血而死', true);
+      for (const o of near) claim(st, o, lands.filter((j) => countiesOf(st, o).some((c) => dist(st, c.id, j) < 3)));
+      log(st, '袁术众叛亲离，呕血而死，淮南诸城各自为守');
+      say(st, '袁术之死', `袁术称帝之后，越发奢侈，部众离散，想北上投奔袁谭，被拦住去路，只得退回寿春。走到江亭，坐在破床上，向厨下讨一碗蜜水，却连蜂蜜也没有。他长叹：“我袁术竟落到这般地步！”吐血一斗多而死。${st.facs.liuxunz?.alive ? '部曲奉其妻儿投了庐江太守刘勋，' : ''}淮南诸城没了主人，谁先到，便是谁的。`, '袁术', near.includes(st.player) ? ['淮南诸城无主：你已宣称近处的郡'] : [], near.includes(st.player));
     },
   },
   // —— 建安三年：水淹下邳 ——
   {
     id: 'h_xiapi_siege',
     who: (st) => (ruledBy(st, 'lvbu') === 'lvbu' ? ruledBy(st, 'caocao') : null),
-    when: (st, f) => within(st, T(197, 3), T(200, 3)) && touches(st, f, 'lvbu') && seatsOf(st, 'lvbu') <= 4 && !rel(st, f, 'lvbu').ally && rel(st, f, 'lvbu').truce <= 0,
+    when: (st, f) => within(st, T(196, 3), T(200, 3)) && !rel(st, f, 'lvbu').ally && rel(st, f, 'lvbu').truce <= 0 && neighbors(st.facs.lvbu.capital).some((n) => st.armies.some((a) => a.fac === f && a.loc === n && a.inf + a.cav + a.arc >= 4)),
     make: (st) => ({
-      title: '下邳之围', portrait: '荀攸',
-      body: `吕布${st.flags.xiapiLost ? '复攻刘备于小沛，' : ''}与袁术连和，屡为边患。你亲自东征，吕布屡战屡败，退守${county(st, st.facs.lvbu.capital).name}，城池坚固，久攻不下。士卒疲惫，你想撤兵。荀攸、郭嘉进言：“吕布有勇无谋，如今三战皆败，锐气已衰……”于是掘开泗水、沂水灌城。`,
+      title: '水淹孤城', portrait: '荀攸',
+      body: `吕布${st.flags.xiapiLost ? '复攻刘备于小沛，' : ''}与袁术连和，屡为边患。你亲自领兵到了${county(st, st.facs.lvbu.capital).name}城下，吕布屡战屡败，退入城中，城池坚固，久攻不下。士卒疲惫，你想撤兵。荀攸、郭嘉进言：“吕布有勇无谋，如今三战皆败，锐气已衰……”不如掘开河水灌城。`,
       options: [
-        { id: 'flood', label: '决泗、沂之水灌城', effects: ['与吕布开战（若未开战）', '胜算八成：侯成、宋宪、魏续缚陈宫，开城降；吕布被擒，其地尽归你', '失手则主力士气 −20'] },
-        { id: 'back', label: '士卒疲敝，还师', effects: ['无事'] },
+        { id: 'flood', label: '决水灌城', effects: ['与吕布开战（若未开战）', '八成把握：侯成、宋宪、魏续开城降，吕布被擒，得此一城；其余各城无主', '城中人口 −2；失手则主力士气 −20'] },
+        { id: 'lure', label: '射书城中，悬赏诱降其将', effects: ['钱 −100，与吕布开战', '张辽等一二将来降，吕布守军士气 −25'] },
+        { id: 'back', label: '士卒疲敝，还师', effects: ['全军士气 +10，粮 +40'] },
       ],
     }),
     apply: (st, f, opt) => {
-      if (opt !== 'flood') return;
+      const F = st.facs[f];
+      if (opt === 'back') { F.grain += 40; for (const a of st.armies) if (a.fac === f) a.morale = Math.min(100, a.morale + 10); return; }
       makeWar(st, f, 'lvbu');
-      if (rand(st) >= 0.8) { const a = largest(st, f); if (a) a.morale = Math.max(0, a.morale - 20); log(st, '曹操围下邳不克'); return; }
-      const lb = char(st, 'lvbu')!;
-      for (const id of ['chengong', 'gaoshun']) { const c = char(st, id); if (c && c.status === 'active' && c.fac === 'lvbu') { moveChar(st, id, 'free'); c.status = 'captive'; c.fac = 'lvbu'; c.captor = f; c.capturedAt = st.turn; } }
+      if (opt === 'lure') {
+        F.coin -= 100;
+        const l = ['zhangliao', 'houcheng', 'songxian', 'weixu'].filter((id) => active(st, id, 'lvbu'));
+        for (const id of l.slice(0, 2)) if (rand(st) < 0.7) { moveChar(st, id, f); log(st, `${char(st, id)!.name}出降`); }
+        for (const a of st.armies) if (a.fac === 'lvbu') a.morale = Math.max(0, a.morale - 25);
+        return;
+      }
+      if (rand(st) >= 0.8) { const a = largest(st, f); if (a) a.morale = Math.max(0, a.morale - 20); log(st, '曹操围吕布不克'); return; }
+      const lb = char(st, 'lvbu')!, cap = st.facs.lvbu.capital;
       for (const id of ['houcheng', 'songxian', 'weixu']) if (active(st, id, 'lvbu')) moveChar(st, id, f);
-      lb.status = 'captive'; lb.captor = f; lb.capturedAt = st.turn;
-      for (const a of st.armies) if (a.gen === 'lvbu') a.gen = undefined;
-      for (const c of countiesOf(st, 'lvbu')) transfer(st, c.id, f);
-      for (const a of st.armies.filter((x) => x.fac === 'lvbu')) a.fac = f;
-      const L = st.facs.lvbu;
-      L.alive = false;
-      for (const c of st.chars) if (c.fac === 'lvbu' && c.status === 'active') { c.fac = 'none'; c.status = 'free'; }
-      for (const k of Object.keys(st.rels)) if (k.split('|').includes('lvbu')) { st.rels[k].war = false; st.rels[k].ally = false; }
-      log(st, '曹操水淹下邳，吕布部将缚陈宫出降，吕布被擒');
-      if (f !== st.player) say(st, '水淹下邳', '曹操掘开泗水、沂水灌下邳。一个多月后，吕布部将侯成、宋宪、魏续绑了陈宫，率众出降。吕布登上白门楼，见围困已急，只好投降。', '吕布');
+      const cap2 = ['chengong', 'gaoshun'].filter((id) => active(st, id, 'lvbu'));
+      breakUp(st, 'lvbu', f, { sites: [cap], troops: 0.3, order: 35 });
+      county(st, cap).pop = Math.max(1, county(st, cap).pop - 2);
+      for (const id of ['lvbu', ...cap2]) { const c = char(st, id)!; for (const a of st.armies) if (a.gen === id) a.gen = undefined; c.status = 'captive'; c.fac = 'lvbu'; c.captor = f; c.capturedAt = st.turn; c.loc = undefined; }
+      void lb;
+      claim(st, f, ['xiapi', 'pengcheng', 'donghai']);
+      log(st, '曹操水淹孤城，吕布部将开城出降，吕布被擒');
+      if (f !== st.player) say(st, '水淹下邳', '曹操掘开河水灌城。一个多月后，吕布部将侯成、宋宪、魏续绑了陈宫，率众出降。吕布登上白门楼，见围困已急，只好投降。', '吕布');
     },
     ai: () => 'flood',
   },
@@ -508,7 +640,7 @@ export const HISTORY194: EventDef[] = [
       const lb = char(st, 'lvbu')!;
       const bring = (id: string) => { const c = char(st, id); if (c && c.status !== 'dead' && c.fac !== st.player && (c.status === 'free' || (c.status === 'captive' && c.captor === f) || c.fac === 'lvbu')) moveChar(st, id, f); };
       if (opt === 'use') {
-        if (st.facs.lvbu?.alive && st.facs.lvbu.ruler === 'lvbu') mergeInto(st, 'lvbu', f);
+        if (st.facs.lvbu?.alive && st.facs.lvbu.ruler === 'lvbu') breakUp(st, 'lvbu', f, { sites: [st.facs.lvbu.capital], troops: 0.4 });
         moveChar(st, 'lvbu', f); lb.loyalty = 40;
         F.prestige = Math.max(0, F.prestige - 5); F.legit = Math.max(0, F.legit - 5);
         bring('zhangliao');
@@ -530,39 +662,67 @@ export const HISTORY194: EventDef[] = [
       const g = ruledBy(st, 'gongsunzan');
       return ruledBy(st, 'yuanshao') === 'yuan' && g && g !== st.player && rel(st, 'yuan', g).war ? 'yuan' : null;
     },
-    when: (st) => { const g = ruledBy(st, 'gongsunzan')!; return within(st, T(197, 2), T(200, 3)) && touches(st, 'yuan', g) && (seatsOf(st, g) <= 4 || seatsOf(st, 'yuan') >= 2 * seatsOf(st, g)); },
+    when: (st) => { const g = ruledBy(st, 'gongsunzan')!; return within(st, T(197, 0), T(200, 3)) && neighbors(st.facs[g].capital).some((n) => st.armies.some((a) => a.fac === 'yuan' && a.loc === n)) && (seatsOf(st, g) <= 4 || seatsOf(st, 'yuan') >= 2 * seatsOf(st, g)); },
     make: () => ({
       title: '易京', portrait: '公孙瓒',
       body: '公孙瓒修筑易京，望楼成千，囤粮三百万斛，自以为“兵法上说百座楼不可攻”。他的儿子公孙续向黑山张燕求救，密使却落在你手里。你四面围城，挖地道直通楼下，先用木柱撑住，挖到一半便放火烧柱，楼台随即倒塌，一步步逼近中心。',
       options: [
-        { id: 'dig', label: '掘地道，攻易京', effects: ['公孙瓒自焚而死，其地尽归你', '名望 +15'] },
-        { id: 'wait', label: '围而不攻', effects: ['无事'] },
+        { id: 'dig', label: '掘地道，攻易京', effects: ['公孙瓒自焚而死，得其治所一带', '主力折损一成，名望 +15', '其余各城无主：宣称其地，三年内在幽州招抚更易成'] },
+        { id: 'zhao', label: '遣使晓谕，许其不死', effects: ['三成可能：公孙瓒称臣，为你附庸', '不从：他的部将离心，忠诚 −15'] },
+        { id: 'wait', label: '围而不攻，坐待其毙', effects: ['公孙瓒存粮减半，全军士气 −15'] },
       ],
     }),
     apply: (st, f, opt) => {
-      if (opt !== 'dig') return;
       const G = ruledBy(st, 'gongsunzan')!;
-      mergeInto(st, G, f);
-      kill(st, char(st, 'gongsunzan')!, '于易京引火自焚', false, f);
+      if (opt === 'wait') { st.facs[G].grain *= 0.5; for (const a of st.armies) if (a.fac === G) a.morale = Math.max(0, a.morale - 15); return; }
+      if (opt === 'zhao') { if (rand(st) < 0.3) makeVassal(st, f, G); else for (const c of st.chars) if (c.fac === G && c.status === 'active' && c.id !== 'gongsunzan') c.loyalty = Math.max(0, c.loyalty - 15); return; }
+      const juns = [...new Set(countiesOf(st, G).map((c) => c.jun))];
+      breakUp(st, G, f, { sites: junOf(st, county(st, st.facs[G].capital).jun, [G]), troops: 0.3, order: 42 });
+      kill(st, char(st, 'gongsunzan')!, '于易京引火自焚', true);
+      hurtPct(largest(st, f), 0.1);
+      claim(st, f, juns); anfu(st, f, '幽州', 12);
       st.facs[f].prestige += 15;
       log(st, '袁绍破易京，公孙瓒自焚');
-      if (f !== st.player) say(st, '易京之战', '袁绍围攻易京，挖地道直通楼下，望楼接连倒塌。公孙瓒自知必败，杀了姐妹妻儿，然后放火自焚。幽州尽归袁绍。', '公孙瓒');
+      if (f !== st.player) say(st, '易京之战', '袁绍围攻易京，挖地道直通楼下，望楼接连倒塌。公孙瓒自知必败，杀了姐妹妻儿，然后放火自焚。幽州诸郡没了主人，纷纷观望。', '公孙瓒');
     },
     ai: () => 'dig',
   },
   // —— 建安四年冬：张绣听贾诩之言降曹 ——
   {
     id: 'h_zhangxiu_jiang',
-    who: (st) => (ruledBy(st, 'zhangxiu') === 'zhangxiu' && ruledBy(st, 'caocao') ? 'zhangxiu' : null),
-    when: (st) => within(st, T(199, 2), T(201, 0)) && !!ruledBy(st, 'yuanshao') && rel(st, ruledBy(st, 'yuanshao')!, ruledBy(st, 'caocao')!).war,
-    make: () => ({ title: '张绣降曹', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
-    apply: (st) => {
-      const C = ruledBy(st, 'caocao')!;
-      mergeInto(st, 'zhangxiu', C);
-      const zx = char(st, 'zhangxiu'); if (zx) zx.loyalty = Math.max(zx.loyalty, 70);
-      log(st, '张绣用贾诩之计，举众降曹');
-      say(st, '张绣降曹', '袁绍遣使招揽张绣，贾诩当众对使者说：“回去告诉袁绍，亲兄弟都容不下，还能容得下天下豪杰吗？”又劝张绣投曹：“袁强曹弱，我们兵少，投袁必不受重视；曹公兵少，得了我们必然欢喜。况且曹公志在天下，必会放下私怨，向四海昭示恩德。”张绣听从，率众降曹。', '贾诩', [`张绣的地盘兵马并入${facName(st, C)}`]);
+    who: (st) => {
+      if (ruledBy(st, 'zhangxiu') !== 'zhangxiu' || st.facs.zhangxiu.overlord) return null;
+      const P = st.player;
+      if (P !== 'zhangxiu' && !st.facs[P].overlord && !rel(st, P, 'zhangxiu').war && touches(st, P, 'zhangxiu') && st.facs[P].prestige >= 40) return P;
+      return ruledBy(st, 'caocao') && !st.facs[ruledBy(st, 'caocao')!].overlord ? ruledBy(st, 'caocao') : null;
     },
+    when: (st) => within(st, T(199, 2), T(201, 0)) && !!ruledBy(st, 'yuanshao') && !!ruledBy(st, 'caocao') && rel(st, ruledBy(st, 'yuanshao')!, ruledBy(st, 'caocao')!).war,
+    make: (st, f) => ({
+      title: '招揽张绣', portrait: '贾诩',
+      body: `袁绍与曹操相持，两家都派人来拉拢宛城的张绣。贾诩替张绣盘算：谁兵少，谁就更稀罕我们；谁志在天下，谁就肯放下私怨。${ruledBy(st, 'caocao') === f ? '你与张绣有杀子之仇，左右都看着你怎么说。' : '你的使者也到了宛城，贾诩笑着给他倒了一杯茶。'}`,
+      options: [
+        { id: 'li', label: '折节相待，约为姻亲', effects: ['钱 −80', '七成把握：张绣归附，为你附庸'] },
+        { id: 'guan', label: '许以高官厚禄', effects: ['钱 −160，名望 +3', '五成把握：张绣归附，为你附庸'] },
+        { id: 'no', label: '反复之人，不足与谋', effects: ['大义 +3', '张绣多半投了别家'] },
+      ],
+    }),
+    apply: (st, f, opt) => {
+      const F = st.facs[f], C = ruledBy(st, 'caocao')!;
+      let to: FacId | null = null;
+      if (opt === 'no') F.legit = Math.min(100, F.legit + 3);
+      else {
+        F.coin -= opt === 'li' ? 80 : 160; if (opt === 'guan') F.prestige += 3;
+        if (rand(st) < (opt === 'li' ? 0.7 : 0.5)) to = f;
+      }
+      if (!to && f !== C && C && !st.facs[C].overlord && C !== st.player) to = C;
+      if (!to) return;
+      if (rel(st, to, 'zhangxiu').war) endWar(st, to, 'zhangxiu', 0);
+      makeVassal(st, to, 'zhangxiu');
+      if (F.revenge === 'zhangxiu') F.revenge = undefined;
+      log(st, `张绣用贾诩之计，归附${facName(st, to)}`);
+      if (f !== st.player || to !== f) say(st, '张绣归降', `袁绍遣使招揽张绣，贾诩当众对使者说：“回去告诉袁绍，亲兄弟都容不下，还能容得下天下豪杰吗？”张绣听他的话，举众归附${facName(st, to)}。`, '贾诩');
+    },
+    ai: () => 'li',
   },
   // —— 建安四年：袁绍南征（官渡之战前夜） ——
   {

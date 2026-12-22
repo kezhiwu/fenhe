@@ -1,6 +1,7 @@
 // 地图上的势力大字（P 社式国名）：按地盘的形状定位置、角度和字号，字号是地图上的固定尺寸，
 // 随地图缩放；互相压字的先挪、再缩，最后放不下就不写（点地块仍能看到归属）。
 import { P, neighbors } from '../engine/map';
+import { isFar } from '../data/tribes';
 import type { County, GameState } from '../engine/types';
 import { EN } from '../i18n/lang';
 import { tr } from '../i18n/tr';
@@ -21,10 +22,12 @@ export interface RealmLabel {
 }
 
 /** 缩放分档：[下限, 上限)。第 4 档是近景，不写势力名 */
-export const RZ_EDGES: [number, number][] = [[0.36, 0.5], [0.5, 0.75], [0.75, 1.1], [1.1, 1.5], [1.5, 3.6]];
+export const RZ_EDGES: [number, number][] = [[0.27, 0.5], [0.5, 0.75], [0.75, 1.1], [1.1, 1.5], [1.5, 3.6]];
 export const rzOf = (z: number) => { const i = RZ_EDGES.findIndex(([, b]) => z < b); return i === -1 ? 4 : i; };
-const MIN_PX = 6.5, MAX_PX = 40; // 屏幕上字太小看不清、太大挡视线
+const MIN_PX = 6.5, MAX_PX = 50, FAR_PX = 70; // 屏幕上字太小看不清、太大挡视线
 const FS_MIN = 4, FS_MAX = 62;
+/** 小地盘（一两座城的部族、小诸侯）先按这个字号试，中景就能看到名字；压着别人再缩 */
+const FS_SMALL = 13.2;
 /** 标签占的矩形（测试用） */
 export const boxOf = (l: RealmLabel): Box => {
   const c = Math.cos((l.ang * Math.PI) / 180), s = Math.sin((l.ang * Math.PI) / 180);
@@ -49,9 +52,9 @@ function unit(cs: County[]): number {
 }
 
 /** 按缩放档决定显示与否 */
-function hiddenIn(fs: number): number[] {
+function hiddenIn(fs: number, max = MAX_PX): number[] {
   const out: number[] = [];
-  RZ_EDGES.forEach(([lo, hi], i) => { if (i === 4 || fs * lo < MIN_PX || fs * hi > MAX_PX) out.push(i); });
+  RZ_EDGES.forEach(([lo, hi], i) => { if (i === 4 || fs * lo < MIN_PX || fs * hi > max) out.push(i); });
   return out;
 }
 
@@ -134,6 +137,9 @@ export function layoutRealms(st: GameState): RealmLabel[] {
         fs = Math.max(FS_MIN, Math.min(L * 0.86 / (n + 0.25 * (n - 1)), Wp * 0.72, FS_MAX));
         sp = n > 1 ? Math.max(0.2, Math.min(n === 2 ? 0.7 : 1.1, (L * 0.8 / fs - n) / (n - 1))) : 0;
       }
+      // 只有一两座城时，名字往下让一点，别被首府的军旗压住
+      if (comp.length <= 3) y0 += u * 0.55;
+      if (fs < FS_SMALL) { fs = FS_SMALL; sp = EN ? 0.06 : 0.2; }
       const w = fs * (n * GW + sp * (n - 1));
       cand.push({ id: F.id + (k ? '-' + k : ''), fac: F.id, name, x: x0, y: y0, fs, ang, sp, w, L, Wp, n, pri: fs * (F.id === st.player ? 1.5 : 1) * (k ? 0.8 : 1) });
     });
@@ -141,29 +147,38 @@ export function layoutRealms(st: GameState): RealmLabel[] {
   cand.sort((a, b) => b.pri - a.pri);
   const placed: Box[] = [];
   const out: RealmLabel[] = [];
-  const mask = (fs: number) => { const h = hiddenIn(fs); let m = 0; for (let i = 0; i < 5; i++) if (!h.includes(i)) m |= 1 << i; return m; };
+  const maxPx = (f: string) => (isFar(f) ? FAR_PX : MAX_PX); // 外国地盘大、城少，走近一点还要看得到国名
+  const mask = (fs: number, f: string) => { const h = hiddenIn(fs, maxPx(f)); let m = 0; for (let i = 0; i < 5; i++) if (!h.includes(i)) m |= 1 << i; return m; };
+  // 每个字该落在自家地盘里：看离这个字最近的那座城归谁
+  const spots = st.counties.map((c) => { const [x, y] = P(c.lon, c.lat); return { x, y, o: c.owner }; });
+  const ownAt = (x: number, y: number) => { let d = Infinity, o: string | null = null; for (const q of spots) { const e = (q.x - x) ** 2 + (q.y - y) ** 2; if (e < d) { d = e; o = q.o; } } return o; };
   for (const L of cand) {
     const c = Math.cos((L.ang * Math.PI) / 180), s = Math.sin((L.ang * Math.PI) / 180);
-    let done = false;
-    for (const k of [1, 0.86, 0.74, 0.62, 0.52]) {
+    let best: { score: number; b: Box; fs: number; sp: number; w: number } | null = null;
+    find: for (const k of [1, 0.86, 0.74, 0.62, 0.52, 0.42]) {
       const fs = L.fs * k;
       if (fs < FS_MIN * 0.9) break;
       const sp = EN ? L.sp : Math.max(0.25, L.sp * (k < 1 ? 0.8 : 1));
       const w = fs * (L.n * GW + sp * (L.n - 1));
-      const vis = mask(fs);
+      const vis = mask(fs, L.fac);
       if (!vis) break;
       const room = Math.max(0, (L.Wp - fs * 1.1) / 2), slide = Math.max(0, (L.L - w) / 2);
-      const tries: [number, number][] = [[0, 0], [0, -room * 0.6], [0, room * 0.6], [-slide * 0.6, 0], [slide * 0.6, 0], [0, -room], [0, room]];
+      const tries: [number, number][] = [[0, 0], [0, -room * 0.6], [0, room * 0.6], [-slide * 0.6, 0], [slide * 0.6, 0], [0, -room], [0, room], [-slide, 0], [slide, 0]];
       for (const [da, dp] of tries) {
         const b: Box = { x: L.x + c * da - s * dp, y: L.y + s * da + c * dp, hw: w / 2 + fs * 0.15, hh: fs * 0.62, c, s, vis };
         if (placed.some((p) => overlap(p, b))) continue;
-        placed.push(b);
-        out.push({ id: L.id, fac: L.fac, name: L.name, x: b.x, y: b.y, fs, ang: L.ang, sp, w, hide: hiddenIn(fs) });
-        done = true;
-        break;
+        const N = EN ? 5 : Math.max(2, L.n);
+        let hit = 0;
+        for (let i = 0; i < N; i++) { const t = (i / (N - 1) - 0.5) * (w - fs * GW); if (ownAt(b.x + c * t, b.y + s * t) === L.fac) hit++; }
+        // 出界一个字，和缩小一两号差不多难看；小到中景看不见更不划算
+        const score = hit / N - (1 - k) * 0.7 - (fs < FS_SMALL ? 0.4 : 0);
+        if (!best || score > best.score + 1e-6) best = { score, b, fs, sp, w };
+        if (hit === N) break find;
       }
-      if (done) break;
     }
+    if (!best) continue;
+    placed.push(best.b);
+    out.push({ id: L.id, fac: L.fac, name: L.name, x: best.b.x, y: best.b.y, fs: best.fs, ang: L.ang, sp: best.sp, w: best.w, hide: hiddenIn(best.fs, maxPx(L.fac)) });
   }
   return out;
 }

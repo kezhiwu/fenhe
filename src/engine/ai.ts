@@ -1,4 +1,7 @@
 // 电脑势力：建设、研究、理念、任务、任命、征兵、用兵、外交。玩家的“自动建设”也用这里的建设逻辑。
+import { aiSummon } from './closing';
+import { aiWorks } from './works';
+import { aiForeign } from './foreign';
 import { BLDS, IMPS, TECHS } from './content';
 import { aiEstates } from './estates';
 import { aiTrade } from './trade';
@@ -11,9 +14,13 @@ import { applyTerms, demandTerms } from './peace';
 import { PEACE } from './rules';
 import { neighbors } from './map';
 import type { Army, BuildTarget, County, FacId, GameState, UnitType } from './types';
-import { allied, alliesOf, armiesAt, armiesOf, atWar, char, countiesOf, county, elapsed, enemiesOf, isFree, log, rand, rel, scoreOf, size } from './util';
+import { allied, alliesOf, armiesAt, armiesOf, atWar, char, countiesOf, county, elapsed, enemiesOf, isFree, log, rand, rel, scoreOf, size, yearOf } from './util';
 import { attackEstimate, canRecruit, defenseEstimate, garrison as garrisonOf, mergeArmies, recruit, splitArmy } from './war';
 import { supplyMap } from './supply';
+import { aiWoo } from './woo';
+import { HOME_TRIBE, isFar } from '../data/tribes';
+import { aiTribes, isTribe, raidedLately } from './tribe';
+import { addBuff } from './mods';
 import { annex, annexReqs, breakFree, canRankUp, makeVassal, rankUp, vassalAcceptance } from './life';
 import { feast, kinAcceptance, marryHouses, swear, whyFeast, whySwear, COURT } from './court';
 
@@ -136,11 +143,18 @@ function frontOfWar(st: GameState, f: FacId, enemies: FacId[]): Set<string> {
   return out;
 }
 
+/** 志在四方的主公：更常挑起战事，也更敢打 */
+const DRIVE: Record<string, number> = { caocao: 2.4, yuanshao: 1.7, sunce: 2, sunjian: 1.5, sunquan: 1.4, liubei: 1.6, gongsunzan: 1.5, lvbu: 1.5, yuanshu: 1.3, mateng: 1.2, machao: 1.5, simayi: 1.4, zhugeliang: 1.5 };
 export function aiMilitary(st: GameState, f: FacId) {
   const F = st.facs[f];
   const mine = countiesOf(st, f);
   const enemies = enemiesOf(st, f);
-  const takeNone = !F.minor || enemies.length === 0;
+  // 无城又兵少：先不去打仗
+  if (!mine.length && !F.rebel && armiesOf(st, f).reduce((s, a) => s + size(a), 0) < 3.5) { for (const a of armiesOf(st, f)) a.order = { k: 'hold' }; return; }
+  const tribal = isTribe(f);
+  const takeNone = !tribal && (!F.minor || enemies.length === 0);
+  // 部族不图郡县：抢得到几座边城就够了
+  const hanHeld = tribal ? mine.filter((c) => c.kind !== 'tribe').length : 0;
   // 塞外部族：没有仗打、又碰上好时机才去征讨
   const raidTribes = enemies.length === 0 && rand(st) < 0.25;
   // 合并同郡的小军团
@@ -191,15 +205,19 @@ export function aiMilitary(st: GameState, f: FacId) {
       if (weak) { F.manpower += size(weak) * 0.5; st.armies = st.armies.filter((x) => x !== weak); }
     }
   }
-  // 先集中兵力打目标：对每个可攻的敌郡，看周围能抽出多少兵
-  const armies = armiesOf(st, f).filter((a) => a.morale > 35);
   const used = new Set<string>();
+  const drive = DRIVE[F.ruler] ?? 1;
+  // 仗开着却久不动兵：对峙越久越肯冒险，边上也抽得更空，免得两军隔河看上十年
+  const idle = F.idle ?? 0;
+  const itch = tribal ? 0 : Math.min(0.32, Math.max(0, idle - 3) * 0.03 * Math.min(2, drive));
+  // 先集中兵力打目标：对每个可攻的敌郡，看周围能抽出多少兵
+  const armies = armiesOf(st, f).filter((a) => a.morale > 35 && !used.has(a.id));
   const defNeed = new Map(need);
   const spare = (loc: string) => (planned.get(loc) ?? 0) - (defNeed.get(loc) ?? 0) * 0.85;
   let staged = 0;
   const targets = new Map<string, County>();
   // 开局第一季不打玩家，给玩家布防的时间
-  const okTarget = (c: County) => hostile(st, f, c, takeNone) && (c.kind !== 'tribe' || c.owner !== 'none' || raidTribes) && !(st.turn === st.t0 && c.owner === st.player);
+  const okTarget = (c: County) => (!tribal || c.kind === 'tribe' ? true : hanHeld < (F.horse > 6 ? 5 : 3)) && (tribal && c.owner === 'none' ? HOME_TRIBE[c.id] === f : hostile(st, f, c, takeNone)) && (c.kind !== 'tribe' || c.owner !== 'none' || raidTribes) && !(st.turn === st.t0 && c.owner === st.player);
   for (const a of armies) for (const n of neighbors(a.loc)) { const c = county(st, n); if (okTarget(c)) targets.set(c.id, c); }
   // 与交战敌国接壤的边境：即使附近没有军团，也列为目标，好让后方兵力集结过来
   for (const c of front) for (const n of neighbors(c.id)) { const t = county(st, n); if (t.owner !== 'none' && enemies.includes(t.owner) && okTarget(t)) targets.set(t.id, t); }
@@ -208,10 +226,13 @@ export function aiMilitary(st: GameState, f: FacId) {
   for (const { c, d } of tlist) {
     const cand = armies.filter((a) => !used.has(a.id) && neighbors(a.loc).includes(c.id)).sort((x, y) => size(y) - size(x));
     const group: Army[] = [];
+    // 合兵有把握：城池自有守卒，边城可以抽得更空些；进取的主公更敢压上
+    const sure = cand.length ? attackEstimate(st, cand, c) / d : 0;
+    const tol = (sure >= 1.25 ? (drive > 1.3 ? 1.2 : 0.9) : 0.5) + itch * 2;
     for (const a of cand) {
       const own = county(st, a.loc).owner === f || allied(st, f, county(st, a.loc).owner);
       // 抽走后本郡太空虚、又不能一举拿下，才不去
-      if (own && spare(a.loc) - str(a) < -(defNeed.get(a.loc) ?? 0) * 0.5 && attackEstimate(st, [...group, a], c) / d < 1.5) continue;
+      if (own && spare(a.loc) - str(a) < -(defNeed.get(a.loc) ?? 0) * (a.loc === F.capital ? Math.min(tol, 0.5 + itch * 2.5 + (sure >= 1.25 && drive > 1.3 ? 0.3 : 0)) : tol) && attackEstimate(st, [...group, a], c) / d < 1.5) continue;
       group.push(a);
       if (attackEstimate(st, group, c) / d > 1.25) break;
     }
@@ -223,7 +244,7 @@ export function aiMilitary(st: GameState, f: FacId) {
     const attrition = nAtt > nDef * 2.5 && ratio > 0.8 && group.every((x) => x.morale > 55) && enemies.includes(c.owner);
     const edge = power(st, f) / Math.max(1, power(st, c.owner === 'none' ? f : c.owner));
     const starve = nAtt >= 1.6 * (nDef - 2 + garrisonOf(st, c)) && ratio > 0.8 && group.every((x) => x.morale > 60) && elapsed(st) > 5;
-    if (ratio + bonus > (edge > 1.5 ? 0.95 : 1.15) || attrition || (starve && enemies.includes(c.owner))) {
+    if (ratio + bonus > (edge > 1.5 ? 0.95 : 1.15) - itch || attrition || (starve && enemies.includes(c.owner))) {
       for (const a of group) { a.order = { k: 'attack', to: c.id }; used.add(a.id); planned.set(a.loc, (planned.get(a.loc) ?? 0) - str(a)); }
     } else if (enemies.length && c.owner !== 'none') {
       // 打不动：把它记为进攻需求，后方兵力往这里集结
@@ -232,6 +253,7 @@ export function aiMilitary(st: GameState, f: FacId) {
       if (stage && staged < 2) { need.set(stage, (defNeed.get(stage) ?? 0) + d * 1.4); staged++; }
     }
   }
+  F.idle = used.size || !front.some((c) => neighbors(c.id).some((n) => enemies.includes(county(st, n).owner))) ? 0 : idle + 1;
   // 朝廷讨贼：挑最好打的一处叛军城池，各地闲兵都往那里集结
   if (F.court) {
     const hit = new Set(armies.filter((a) => a.order.k === 'attack').map((a) => (a.order as { to: string }).to));
@@ -251,7 +273,7 @@ export function aiMilitary(st: GameState, f: FacId) {
       continue;
     }
     const left = (planned.get(a.loc) ?? 0) - str(a);
-    if (here.owner === f && left < (need.get(a.loc) ?? 0) * 0.9) { a.order = { k: 'hold' }; continue; }
+    if (here.owner === f && left < (need.get(a.loc) ?? 0) * (0.9 - itch * 1.5)) { a.order = { k: 'hold' }; continue; }
     const gaps = [...need.entries()].map(([k, v]) => [k, v - (planned.get(k) ?? 0)] as const).filter(([k, g]) => g > 0.5 && k !== a.loc).sort((x, y) => y[1] - x[1]);
     const goals = new Set(gaps.slice(0, 3).map(([k]) => k));
     let step = goals.size ? bfsStep(st, f, a.loc, goals) : null;
@@ -272,8 +294,8 @@ export function aiMilitary(st: GameState, f: FacId) {
   aiSupply(st, f);
 }
 
-/** 粮道：驻军超过当地能供养的，分一部去邻近粮足的本方郡县就食。only：只调这些军团（方面军） */
-export function aiSupply(st: GameState, f: FacId, only?: Set<string>, onSplit?: (from: Army, to: Army) => void) {
+/** 粮道：驻军超过当地能供养的，分一部去邻近粮足的本方郡县就食 */
+function aiSupply(st: GameState, f: FacId) {
   const M = supplyMap(st, f);
   const dest = (a: Army) => (a.order.k === 'move' ? a.order.to : a.loc);
   const dem = new Map<string, number>();
@@ -281,13 +303,13 @@ export function aiSupply(st: GameState, f: FacId, only?: Set<string>, onSplit?: 
   for (const [loc, d] of [...dem]) {
     const cap = M.get(loc)?.cap ?? 0;
     if (d <= cap * 1.1 + 1) continue;
-    const idle = armiesOf(st, f).filter((a) => a.loc === loc && a.order.k === 'hold' && (!only || only.has(a.id))).sort((a, b) => size(a) - size(b));
+    const idle = armiesOf(st, f).filter((a) => a.loc === loc && a.order.k === 'hold').sort((a, b) => size(a) - size(b));
     if (!idle.length) continue;
     const room = (id: string) => (M.get(id)?.cap ?? 0) - (dem.get(id) ?? 0);
     const to = neighbors(loc).filter((n) => county(st, n).owner === f && room(n) > 2).sort((x, y) => room(y) - room(x))[0];
     if (!to) continue;
     let a = idle.find((x) => size(x) >= d - cap && size(x) <= room(to) + 2) ?? idle[0];
-    if (idle.length === 1 && dem.get(loc)! - size(a) < cap * 0.5) { const b = splitArmy(st, a); if (!b) continue; a = b; onSplit?.(idle[0], b); }
+    if (idle.length === 1 && dem.get(loc)! - size(a) < cap * 0.5) { const b = splitArmy(st, a); if (!b) continue; a = b; }
     a.order = { k: 'move', to };
     dem.set(loc, d - size(a)); dem.set(to, (dem.get(to) ?? 0) + size(a));
   }
@@ -331,17 +353,35 @@ export function aiDiplomacy(st: GameState, f: FacId) {
   // 血仇：兵力不太吃亏就去报仇
   const rv = F.revenge;
   if (rv && st.facs[rv]?.alive && !atWar(st, f, rv) && !canDeclare(st, f, rv) && borders(st, f, rv) && rand(st) < 0.25 && power(st, f) > power(st, rv) * 0.7 && !(rv === st.player && elapsed(st) < 5)) declareWar(st, f, rv);
-  // 宣战：兵强、接壤、好感差、没有别的仗。太平久了会越来越想打
-  if (enemiesOf(st, f).length === 0 && elapsed(st) > 1) {
+  // 隔着别家、两年够不着的仇家：各自罢兵（讨贼的朝廷与叛军除外）
+  for (const e of enemiesOf(st, f)) if (e !== st.player && f !== st.player && !F.court && !F.rebel && !st.facs[e].court && !st.facs[e].rebel && F.revenge !== e && st.facs[e].revenge !== f
+    && st.turn - (rel(st, f, e).since ?? 0) >= 8 && !borders(st, f, e)) makePeace(st, f, e);
+  // 宣战：兵强、接壤、好感差、近处没有别的仗（隔着别家、打不着的仇家不算）。太平久了会越来越想打
+  const live = enemiesOf(st, f).filter((e) => borders(st, f, e));
+  const drive = DRIVE[F.ruler] ?? 1;
+  if ((live.length === 0 || (live.length === 1 && drive > 1 && power(st, f) > power(st, live[0]) * 2.5)) && !F.overlord && !F.guest && elapsed(st) > 1) {
     F.peace = (F.peace ?? 0) + 1;
-    const p = F.minor ? 0.03 : Math.min(0.3, 0.06 + 0.01 * (F.peace / 4));
+    const p = isTribe(f) ? 0.015 : F.minor ? 0.03 : Math.min(0.35, 0.06 * drive + 0.01 * (F.peace / 4));
     if (rand(st) < p) {
       const mine = power(st, f);
-      const need = F.minor ? 1.6 : Math.max(1.15, 1.5 - F.peace * 0.01);
-      const cands = Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && borders(st, f, o) && !canDeclare(st, f, o) && (!F.court || st.facs[o].rebel));
+      const need = F.minor ? 1.6 : Math.max(1.15, 1.5 - F.peace * 0.01) - (drive - 1) * 0.15;
+      const cands = Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && borders(st, f, o) && !canDeclare(st, f, o) && !(isFar(o) && !raidedLately(st, o, f)) && (!F.court || st.facs[o].rebel));
       const scored = cands.map((o) => ({ o, ratio: mine / Math.max(1, power(st, o)), op: rel(st, f, o).opinion, cb: !!casusBelli(st, f, o) }))
-        .filter((x) => x.ratio > need && x.op < 15 && (x.cb || F.legit > 30)).sort((a, b) => (b.ratio + (b.cb ? 0.4 : 0)) - (a.ratio + (a.cb ? 0.4 : 0)));
+        // 塞外山中没有多少油水：没来犯边，就不急着去打它
+        .map((x) => (isTribe(x.o) && !isTribe(f) && !raidedLately(st, x.o, f) ? { ...x, ratio: x.ratio * 0.5 } : x))
+        .filter((x) => x.ratio > need && x.op < (drive > 1.3 && F.peace! > 6 ? 45 : 15) && (x.cb || F.legit > 30)).sort((a, b) => (b.ratio + (b.cb ? 0.4 : 0)) - (a.ratio + (a.cb ? 0.4 : 0)));
       if (scored[0] && !(scored[0].o === st.player && elapsed(st) < 5)) { declareWar(st, f, scored[0].o); F.peace = 0; }
+    }
+    // 四面都是盟友，也不能困死：两年没有仗可打，就与最弱的邻盟绝交
+    if (drive > 1.3 && F.peace && F.peace >= 8 && F.peace % 4 === 0 && countiesOf(st, f).length <= 12) {
+      const w = alliesOf(st, f).filter((o) => o !== st.player && borders(st, f, o) && power(st, o) < power(st, f) * 0.85).sort((a, b) => power(st, a) - power(st, b))[0];
+      if (w) { const r = rel(st, f, w); r.ally = false; r.opinion = Math.min(r.opinion, 10) - 20; F.legit = Math.max(0, F.legit - 5); log(st, `${F.name}与${st.facs[w].name}绝交`); }
+    }
+    // 困守一隅的英雄：先给最弱的邻居找一桩名目，免得师出无名
+    if (drive > 1.3 && F.peace && F.peace % 6 === 5) {
+      const w = Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && borders(st, f, o) && !rel(st, f, o).ally && !st.facs[o].court).sort((a, b) => power(st, a) - power(st, b))[0];
+      const c = w && countiesOf(st, w).find((x) => neighbors(x.id).some((n) => county(st, n).owner === f));
+      if (c && !F.claims.includes(c.jun)) F.claims.push(c.jun);
     }
   } else F.peace = 0;
   // 合纵：天下最强的一家正与别家交战时，接壤的各家趁势群起攻之
@@ -359,7 +399,7 @@ export function aiDiplomacy(st: GameState, f: FacId) {
   // 结盟：有共同敌人的邻居
   if (rand(st) < 0.1) {
     for (const o of Object.keys(st.facs)) {
-      if (o === f || o === st.player || !st.facs[o].alive || rel(st, f, o).ally || rel(st, f, o).war) continue;
+      if (o === f || o === st.player || !st.facs[o].alive || isFar(o) || rel(st, f, o).ally || rel(st, f, o).war) continue;
       if (allyAcceptance(st, f, o).ok && allyAcceptance(st, o, f).ok) { makeAlliance(st, f, o); break; }
     }
   }
@@ -382,13 +422,13 @@ function aiDecisions(st: GameState, f: FacId) {
   }
   if (rand(st) < 0.15) {
     for (const o of Object.keys(st.facs)) {
-      if (o === f || !st.facs[o].alive || o === st.player) continue;
+      if (o === f || !st.facs[o].alive || o === st.player || isFar(o)) continue;
       if (!borders(st, f, o)) continue;
       if (vassalAcceptance(st, f, o).ok) { makeVassal(st, f, o); break; }
     }
   }
   for (const S of Object.values(st.facs)) {
-    if (S.alive && S.overlord === f && !annexReqs(st, f, S.id) && rand(st) < 0.08) annex(st, f, S.id);
+    if (S.alive && S.overlord === f && S.id !== st.player && !annexReqs(st, f, S.id) && rand(st) < (isTribe(S.id) ? 0.02 : 0.08)) annex(st, f, S.id);
   }
 }
 
@@ -399,7 +439,7 @@ function aiCourt(st: GameState, f: FacId) {
   if (mine.some((c) => c.loyalty < 40) && !whyFeast(st, f) && F.coin > 200) feast(st, f);
   if (rand(st) < 0.03 && F.coin > 300 && !F.minor) {
     for (const o of Object.keys(st.facs)) {
-      if (o === f || o === st.player || !st.facs[o].alive || rel(st, f, o).kin || !rel(st, f, o).ally) continue;
+      if (o === f || o === st.player || !st.facs[o].alive || isFar(o) || rel(st, f, o).kin || !rel(st, f, o).ally) continue;
       if (kinAcceptance(st, o, f).ok && kinAcceptance(st, f, o).ok) { marryHouses(st, f, o); break; }
     }
   }
@@ -409,9 +449,39 @@ function aiCourt(st: GameState, f: FacId) {
   }
 }
 
+/** 电脑曹操在建安十二年以前：用兵、募兵、养兵都更得力（玩家扮演曹操时没有这一条） */
+const HERO = { id: 'ai_jianxiong', label: '乱世之奸雄', mods: { att: 0.1, man: 0.2, forceLimit: 0.25, recruit: -0.25, upkeep: -0.2, siege: 0.3, notCore: 5 } };
+function aiHero(st: GameState, f: FacId) {
+  const F = st.facs[f];
+  if (F.ruler === 'caocao' && yearOf(st.turn) <= 207) addBuff(st, F, HERO.id, HERO.label, HERO.mods, 4);
+}
+
+/** 部族兵民一体：平时放牧耕猎，不费多少军饷 */
+const TRIBE_LIFE = { id: 'tribe_life', label: '兵民一体', mods: { upkeep: -0.6, recruit: -0.4, forceLimit: 0.3 } };
+/** 远方外国：守着自家疆土过日子，有人打上门来才动兵 */
+const FAR_LIFE = { id: 'far_life', label: '自成一国', mods: { upkeep: -0.9, recruit: -0.6, forceLimit: 1 } };
+function aiFar(st: GameState, f: FacId) {
+  const F = st.facs[f];
+  addBuff(st, F, FAR_LIFE.id, FAR_LIFE.label, FAR_LIFE.mods, 4);
+  if (enemiesOf(st, f).some((e) => borders(st, f, e))) {
+    aiDiplomacy(st, f);
+    aiAppoint(st, f);
+    aiMilitary(st, f);
+    return;
+  }
+  for (const e of enemiesOf(st, f)) if (e !== st.player && st.turn - (rel(st, f, e).since ?? 0) >= 4) makePeace(st, f, e);
+  // 兵马损了就慢慢补
+  const have = armiesOf(st, f).reduce((s, a) => s + size(a), 0);
+  if (have < countiesOf(st, f).length * 2.4 && rand(st) < 0.4) for (const u of ['inf', 'cav', 'arc'] as const) if (!canRecruit(st, f, F.capital, u)) { recruit(st, f, F.capital, u); break; }
+  if (rand(st) < 0.1) autoBuild(st, f, 60);
+}
+
 export function aiTurn(st: GameState, f: FacId) {
   const F = st.facs[f];
   if (!F.alive) return;
+  aiHero(st, f);
+  if (isFar(f)) { aiFar(st, f); return; }
+  if (isTribe(f)) addBuff(st, F, TRIBE_LIFE.id, TRIBE_LIFE.label, TRIBE_LIFE.mods, 4);
   aiDecisions(st, f);
   if (!F.alive) return;
   aiResearch(st, f);
@@ -422,6 +492,11 @@ export function aiTurn(st: GameState, f: FacId) {
   aiEstates(st, f);
   aiDiplomacy(st, f);
   aiBudget(st, f);
+  aiWoo(st, f);
+  aiSummon(st, f);
+  aiWorks(st, f);
+  aiTribes(st, f);
+  aiForeign(st, f);
   aiMilitary(st, f);
   aiGrain(st, f);
   aiTrade(st, f, (c, w) => aiWonder(st, c, w));

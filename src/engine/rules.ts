@@ -36,6 +36,7 @@ export const RULES = {
   siegeStarve: 0.08, // 围困：兵力是守方两倍以上时，即使攻不动，每季也推进围城
   riverMajor: 0.85, // 渡大河进攻
   riverMinor: 0.93,
+  alien: 0.85, sea: 0.7, // 渡海进攻
   casualtyRate: 0.1,
   advanceRate: 2,
   garrisonBase: 1.5,
@@ -82,6 +83,7 @@ export type Rules = typeof RULES;
 
 /** 粮道补给（v1.0）：每郡能供养多少营 */
 export const SUPPLY = {
+  alien: 0.35, sick: 0.04, // 外国地界：能供养的只剩三成半，每季病死百分之四
   capital: 10, // 治所是大粮源
   seat: 2, // 每个郡治是小粮源
   granary: 4, // 每级粮仓再加
@@ -90,6 +92,7 @@ export const SUPPLY = {
   local: 2, // 本地就食
   localPerPop: 1,
   allied: 0.5, // 在盟友、宗主地界就食打折
+  roam: 0.6, // 无城可守的漂泊之军，所到之处就食打六折
   besieged: 0.5, // 被围的城只能就地就食
   loss: 0.03, // 缺粮时每季逃散：缺口 × 3%
   morale: 6, // 缺粮时士气：缺口 × 6

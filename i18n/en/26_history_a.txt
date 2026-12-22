@@ -103,7 +103,7 @@ cd19635d	Sun Quan wavers and does not agree to the alliance
 7769e59e	Huang Gai says: "They are many and we are few; we cannot hold out long. But look how Cao's warships are chained bow to stern. Fire can break them."
 2535c14c	The generals ask to use fire.
 280a838c	Have Huang Gai feign surrender, and attack with fire
-4e4f333e	Attack with fire
+4e4f333e	Fire Attack
 e55841b3	About {0} in 10 to succeed: that enemy army loses 60% and all its spirit
 2142fb62	8
 3d72c724	6

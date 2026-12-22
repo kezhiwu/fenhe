@@ -3,16 +3,22 @@ import { Delaunay } from 'd3-delaunay';
 import NE from '../data/ne.json';
 import { ADJ_ADD, ADJ_REMOVE, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES } from '../data/world';
 import { SITES } from '../data/sites';
-import { FAR_WILDS } from '../data/xian';
+import { FAR_WILDS, LAND_ADJ } from '../data/lands';
 import type { Terrain } from './types';
 
 export type Pt = [number, number];
-export const LON0 = 85.5, LON1 = 131.5, LAT0 = 15.5, LAT1 = 46.5;
+// 天下全图：一张平铺的地图，处处同一比例，和中原一样；左右首尾相接，滑过东海就是大秦的西海。
+export const LONW = -19, LONE = 152, LATS = 4, LATN = 55;
 export const K = 40;
 export const CX = Math.cos((31 * Math.PI) / 180);
-export const WORLD_W = (LON1 - LON0) * K * CX;
-export const WORLD_H = (LAT1 - LAT0) * K;
-export const P = (lon: number, lat: number): Pt => [(lon - LON0) * K * CX, (LAT1 - lat) * K];
+const U = K * CX;
+const px = (lon: number) => (lon - LONW) * U;
+const py = (lat: number) => (LATN - lat) * K;
+export const WORLD_W = px(LONE);
+export const WORLD_H = py(LATS);
+export const P = (lon: number, lat: number): Pt => [px(lon), py(lat)];
+/** 中原那一框（旧图的范围）在图上的位置 */
+export const CORE_BOX = { x0: px(85.5), x1: px(131.5), y0: py(46.5), y1: py(15.5) };
 
 const ne = NE as unknown as { land: Pt[][]; rivers: { name: string; w: number; pts: Pt[] }[]; lakes: { name: string; pts: Pt[] }[] };
 export const LAND: Pt[][] = ne.land;
@@ -26,9 +32,12 @@ function inRing(lon: number, lat: number, ring: Pt[]): boolean {
   }
   return inside;
 }
+const bounds = (r: Pt[]) => { let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity; for (const [x, y] of r) { if (x < a) a = x; if (y < b) b = y; if (x > c) c = x; if (y > d) d = y; } return [a, b, c, d]; };
+const LAND_BB = LAND.map(bounds), LAKE_BB = NE_LAKES.map((l) => bounds(l.pts));
+const inBB = (lon: number, lat: number, b: number[]) => lon >= b[0] && lat >= b[1] && lon <= b[2] && lat <= b[3];
 export function onLand(lon: number, lat: number): boolean {
-  if (!LAND.some((r) => inRing(lon, lat, r))) return false;
-  if (NE_LAKES.some((l) => inRing(lon, lat, l.pts))) return false;
+  if (!LAND.some((r, i) => inBB(lon, lat, LAND_BB[i]) && inRing(lon, lat, r))) return false;
+  if (NE_LAKES.some((l, i) => inBB(lon, lat, LAKE_BB[i]) && inRing(lon, lat, l.pts))) return false;
   return true;
 }
 
@@ -81,6 +90,18 @@ export function tilePos(lon: number, lat: number, i: number): Pt {
   const [dx, dy] = HEX_DIRS[i - 1];
   return [lon + (dx * RING_R) / CX, lat + dy * RING_R];
 }
+/** 天下全图里新添的远方 */
+function farTerrain(lon: number, lat: number, r: number, dr: number): Terrain {
+  if (dr < 0.3) return 'river';
+  if (lon > 125) return r < 0.3 ? 'plain' : r < 0.65 ? 'forest' : 'hills'; // 倭地山岛
+  if (lat > 46.5) return r < 0.35 ? 'forest' : 'steppe'; // 漠北
+  if (lat < 16 && lon > 92) return r < 0.45 ? 'forest' : r < 0.6 ? 'marsh' : 'plain'; // 扶南、顿逊
+  if (lat < 31 && lon > 66) return r < 0.55 ? 'plain' : r < 0.8 ? 'forest' : 'hills'; // 天竺
+  if (lon > 58) return lat > 42 ? (r < 0.8 ? 'steppe' : 'plain') : r < 0.35 ? 'desert' : r < 0.65 ? 'hills' : r < 0.85 ? 'steppe' : 'plain'; // 葱岭内外
+  if (lon > 42) return r < 0.3 ? 'desert' : r < 0.6 ? 'hills' : 'plain'; // 安息
+  if (lat < 33) return r < 0.5 ? 'desert' : 'plain'; // 海南岸
+  return r < 0.5 ? 'plain' : r < 0.8 ? 'hills' : 'forest'; // 大秦
+}
 const BIG_RIVERS = RIVERS.filter((r) => r.w >= 1.0);
 export function terrainAt(lon: number, lat: number, key: string): Terrain {
   if (!onLand(lon, lat)) return 'coast';
@@ -95,6 +116,7 @@ export function terrainAt(lon: number, lat: number, key: string): Terrain {
   if (dm < 0.2) return r < 0.25 ? 'forest' : 'mountain';
   let dr = Infinity;
   for (const rv of BIG_RIVERS) dr = Math.min(dr, lineDist(p, rv.pts));
+  if (lon < 85.5 || lat < 15.5 || lat > 46.5 || lon > 131.5) return farTerrain(lon, lat, r, dr);
   if (lon < 101.6 && lat > 38.3) return dr < 0.15 ? 'river' : r < 0.6 ? 'desert' : 'steppe';
   // 东北林海：夫余、挹娄、高句丽
   if (lon > 123.3 && lat > 41.2) return dr < 0.15 ? 'river' : r < 0.45 ? 'forest' : r < 0.7 ? 'hills' : 'plain';
@@ -118,6 +140,8 @@ export interface MapGraph {
   edges: Edge[];
 }
 let GRAPH: MapGraph | null = null;
+/** 中原那一框以外 */
+const afar = (s: { lon: number; lat: number }) => s.lon < 85.5 || s.lon > 131.5 || s.lat < 15.5 || s.lat > 46.5;
 export const ekey = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);
 const CROSS_RIVERS = RIVERS.filter((r) => r.name === '河' || r.name === '江' || r.name === '淮水' || r.name === '汉水');
 export function graph(): MapGraph {
@@ -141,7 +165,7 @@ export function graph(): MapGraph {
     seen.add(k);
     void halfedges;
     const [ax, ay] = P(A.lon, A.lat), [bx, by] = P(B.lon, B.lat);
-    if (Math.hypot(ax - bx, ay - by) > 175) continue;
+    if (Math.hypot(ax - bx, ay - by) > (afar(A) || afar(B) ? 470 : 175)) continue; // 远方地广城稀
     let land = 0;
     for (let s = 1; s < 10; s++) {
       const t = s / 10;
@@ -167,7 +191,7 @@ export function graph(): MapGraph {
     cross.delete(k);
   }
   const kept = edges.filter((e) => !drop.has(ekey(e.a, e.b)));
-  for (const [a, b, cr] of ADJ_ADD) {
+  for (const [a, b, cr] of [...ADJ_ADD, ...LAND_ADJ]) {
     const k = ekey(a, b);
     if (!cross.has(k)) { adj.get(a)!.push(b); adj.get(b)!.push(a); kept.push({ a, b, cross: cr }); }
     else { const e = kept.find((x) => ekey(x.a, x.b) === k); if (e && cr) e.cross = cr; }

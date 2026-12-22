@@ -71,7 +71,7 @@ a200a760	Yinping Road
 43966e10	The Guanghan Dependency, home of Di tribes, with a path to Jiangyou
 f0a687fd	Rinan
 9c4fa996	Xijuan
-42714f66	Its southern march of Xianglin has been seized by Ou Lian as Linyi
+42714f66	Its southern march of Xianglin has been seized by Qu Lian as Linyi
 ccc22559	Liucheng
 3aa76df0	Seat at Yangle; Tadun of the Wuhuan holds Liucheng
 7951c89c	Eastern Xianbei
@@ -105,7 +105,7 @@ f27a205a	Pulei
 48b35175	A nomad kingdom on Lake Pulei
 170386c9	Nearer Jushi
 5258b8a7	Jiaohe; the Wuji Colonel holds the Gaochang fort nearby
-624e1610	Karashahr
+624e1610	Yanqi
 052eac61	A walled kingdom near the lakeshore
 35b36a6a	Loulan
 1f769a7d	Where the Chief Clerk of the Western Regions farms
@@ -145,7 +145,7 @@ abf18f28	Remnant Yuezhi, who once guarded the frontier for Han
 2c3fc038	Kuaiji Shanyue
 61a4500e	Clan bands in the hills of Kuaiji and Linhai
 17c24f2a	West of the Pamirs
-0cbbb612	The Three Han
+0cbbb612	Samhan
 abc0c559	Linyi
 ec774e51	Wusun
 14d69b7d	Dingling

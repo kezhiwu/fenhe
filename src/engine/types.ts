@@ -2,6 +2,8 @@
 import type { Buff } from './mods';
 import type { EstId, PolCat } from './estdata';
 import type { GoodId } from './tradedata';
+import type { TacId } from './tactics';
+import type { Annal, HistRow, Mark } from './annals';
 
 export type FacId = string;
 export type Terrain = 'plain' | 'river' | 'hills' | 'mountain' | 'forest' | 'marsh' | 'coast' | 'steppe' | 'desert';
@@ -61,6 +63,9 @@ export interface Army {
   morale: number;
   loc: string;
   order: Order;
+  dest?: string; // 远行的去处，每季自己走一程
+  halt?: 'weak' | 'tired' | 'hungry'; // 途中停下的缘由
+  aux?: { of: FacId; until: number }; // 借来的番兵：哪一族的、到哪一季为止
 }
 
 export interface Faction {
@@ -105,18 +110,34 @@ export interface Faction {
   overlord?: FacId; // 依附于谁
   vassalSince?: number;
   peace?: number; // 连续太平的季数（AI 用）
-  fronts?: Front[]; // 方面军（玩家用）
+  idle?: number; // 有仗可打却按兵不动的季数（电脑用）
   threat?: number; // 威胁：扩张太快，邻国戒惧
   feast?: number; // 上次宴饮群臣的回合
   revenge?: FacId; // 誓报血仇的对象
   court?: boolean; // 汉室朝廷：只讨叛逆、不吞并附庸
   rebel?: boolean; // 叛军：不议和
+  woo?: string; // 本季遣使招抚的地点（季末揭晓）
+  guest?: Guest; // 客居别家：寄人篱下时的处境
+  trips?: Trip[]; // 出使外国、还在路上的使团
+  adrift?: number; // 失了最后一城、带兵漂泊的起始回合
   estates?: Partial<Record<EstId, EstState>>; // 世家豪族：好感与影响力
   policies?: Partial<Record<PolCat, { id: string; at: number }>>; // 现行政令与推行的回合
   calm?: number; // 连续无战事的季数
   income?: { coin: number; grain: number; sci: number };
+  work?: { id: string; coin: number; grain: number; turns: number; done: number; pace: 1 | 2 }; // 正在兴办的国之大役
+  works?: string[]; // 办成的大役
+  summon?: { to: FacId; bribe: boolean }; // 本季遣使招降谁（季末揭晓）
   routes?: Route[]; // 商路 // 上季各郡赋入（不计开支），按它定赏赐、政令的花费
 }
+
+/** 使团：往返都要时日。b 是途中遭际添减的胜算 */
+export interface Trip { to: FacId; ch?: string; at: number; until: number; path: string[]; b?: number; met?: boolean }
+
+/** 客军：投奔某家，借城屯驻，替他办差 */
+export interface Guest { host: FacId; since: number; site?: string; trust: number; done: number; next: number }
+
+/** 天下事：与玩家不相干的大事，只进季报，不弹卡片 */
+export interface News { t: number; h: string; b: string; p?: string; e?: string[]; l?: string[] }
 
 /** 商路：从本方有市坊的郡县通往本国或友邦的郡县 */
 export interface Route { from: string; to: string; since: number }
@@ -140,17 +161,8 @@ export interface Rel {
   since?: number; // 开战回合
   kin?: boolean; // 两家联姻
   hostage?: { by: FacId; ch: string; until: number }; // 质子：by 手里扣着对方的人，对方不能向 by 宣战
-}
-
-/** 方面军：几支军团合为一路，指定目标后每季自动推进 */
-export interface Front {
-  id: string;
-  name: string;
-  armies: string[];
-  target?: string;
-  stance: 'attack' | 'steady' | 'hold'; // 猛进、稳进、固守
-  obj?: string; // 上季在打的敌城
-  note?: 'attack' | 'mass' | 'hungry' | 'hold' | 'wait';
+  mart?: number; // 诸侯与部族互市：开市的季数
+  envoy?: number; // 与远方外国通使：使者到达的回合
 }
 
 /** 议和条款：by 是让出的一方 */
@@ -189,8 +201,11 @@ export interface Character {
   regent?: string; // 受谁托孤（辅佐其继承人）
   studied?: number; // 上次劝学的回合
   capturedAt?: number; // 被俘的回合
+  tales?: { t: number; x: string }[]; // 往事：与主公之间的大事，近的在后
   zz?: string; // 正史出处等级
   yy?: number; // 演义知名度 0–5
+  retired?: boolean; // 乞骸骨归田（不再出仕）
+  art?: string; // 无名之辈分到的通用立绘（genface.ts）
 }
 
 export interface EventOption {
@@ -205,6 +220,7 @@ export interface GameEvent {
   title: string;
   body: string;
   portrait?: string;
+  with?: string; // 事关两人时的另一位（人物名），与 portrait 并列
   options: EventOption[];
   data?: Record<string, string | number>;
 }
@@ -228,7 +244,10 @@ export interface BattleReport {
   captured: boolean;
   garrison: boolean; // 守方只有守备
   mods: { label: string; v: number }[];
+  tac?: BattleTac; // 大仗：两边的打法和战况
 }
+/** 大仗的打法、成败和一段战况 */
+export interface BattleTac { att: TacId; def: TacId; okA: boolean | null; okD: boolean | null; why?: 'foil' | 'seen' | 'luck'; genA?: string; genD?: string; lossA: number; lossD: number; duel?: { win: string; lose: string }; story: string[] }
 
 export interface Ledger { label: string; v: number }
 export interface FacReport {
@@ -246,9 +265,12 @@ export interface TurnReport {
   battles: BattleReport[];
   notes: string[];
   facs: Record<FacId, FacReport>;
+  built?: { county: string; name: string }[]; // 本季玩家落成的营建
 }
 
-export interface GameResult { win: boolean; title: string; text: string }
+/** 终局。kind：一统、大势已定、鼎足会盟、归命、覆灭、天下归人、岁月已尽 */
+export type EndKind = 'unify' | 'settle' | 'tripod' | 'submit' | 'fall' | 'other' | 'time';
+export interface GameResult { win: boolean; title: string; text: string; kind?: EndKind }
 
 export interface Flags {
   xuyou?: 'cao' | 'yuan';
@@ -262,10 +284,15 @@ export interface Flags {
   [k: string]: string | number | boolean | undefined;
 }
 
+export type CounselKind = 'take' | 'strike' | 'guard' | 'lijian' | 'ally' | 'kin' | 'peace' | 'drill' | 'calm' | 'farm' | 'build' | 'recruit' | 'appoint' | 'reward' | 'rest' | 'feast' | 'works' | 'thrift';
+export interface Counsel { by: string; k: CounselKind; t: string; x?: string; cost?: number; turn: number }
+
 export interface GameState {
   version: 6;
   scenario: string; // 剧本 id
   t0: number; // 开局回合（184 年春为 1）
+  tactics?: Record<string, TacId>; // 本季各处大仗玩家定下的打法，打完清空
+  tacLog?: [number, FacId, FacId, TacId][]; // 哪一季、谁、对谁、用了什么打法
   tutorial?: number; // 新手教程进行到第几步，未开或已完为 undefined
   seed: number;
   rngState: number;
@@ -283,6 +310,13 @@ export interface GameState {
   log: { turn: number; text: string }[];
   nextId: number;
   report?: TurnReport;
+  news?: News[]; // 天下事，近的在后
+  counsels?: Counsel[]; // 本季谋士所献之策，至多两条：一兵一民（只给玩家）
+  decree?: { t: string; by: string; until: number }; // 采纳攻取之策后立下的军令
   over?: GameResult;
+  annals?: Annal[]; // 起居注：终局写史评用
+  hist?: HistRow[]; // 历年疆域
+  tally?: Record<string, number>; // 行事的分寸：恤民几次、大战多大……
+  mark?: Mark; // 上季的爵位、主公、治所，比出变化来记事
   auto?: boolean; // 玩家各郡自动建设
 }

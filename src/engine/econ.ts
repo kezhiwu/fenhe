@@ -1,10 +1,14 @@
 // 经济：地块产出、郡的产出、人口增长、建设队列、民心、科技与鼓舞、每季结算
+import { isFar, TRIBE } from '../data/tribes';
+import { isTribe, martOf, martsOf } from './tribe';
 import { atWar as atWarF, yearOf } from './util';
 import { BLDS, CENTER_YIELD, IMPS, TECH, TECHS, TERRAIN, TIER_COST, techReq, type Yield } from './content';
 import { expireBuffs, mod, modsOf } from './mods';
 import { RULES as R } from './rules';
 import { finishWonder, tradeLedger, WONDER_HELP, WONDER_RUSH, wonderName, wonderOptions } from './trade';
 import { WONDER } from './tradedata';
+import { tally } from './annals';
+import { stateShare, WORK, workGoing, workPay, workTick, WORK_ORDER, WORK_ORDER_FAST } from './works';
 import type { BldId, BuildTarget, County, FacId, Faction, FacReport, GameState, ImpId, Ledger } from './types';
 import { armiesOf, char, countiesOf, county, govOf, hasTrait, log, size, wholeJun } from './util';
 
@@ -83,6 +87,7 @@ export function orderTarget(st: GameState, c: County): { v: number; parts: Ledge
     const mo = Math.round(mod(st, f, 'order'));
     if (mo) parts.push({ label: '方略理念', v: mo });
     if (f.grain <= 0) parts.push({ label: '缺粮', v: -12 });
+    if (f.work && workGoing(f)) parts.push({ label: '大役', v: f.work.pace > 1 ? -WORK_ORDER_FAST : -WORK_ORDER });
     // 疆域过广：超过 20 郡，每多 2 郡民心 −1（最多 −15），鞭长莫及
     const over = Math.min(15, Math.floor(Math.max(0, seatCount(st, f.id) - 20) / 2));
     if (over > 0) parts.push({ label: '疆域过广', v: -over });
@@ -202,8 +207,12 @@ export function dequeue(st: GameState, c: County, i: number) {
   if (q.target.kind === 'wonder' && st.facs[c.owner]) st.facs[c.owner].coin += WONDER[q.target.w]?.coin ?? 0;
 }
 export const rushCost = (c: County) => (c.queue[0] ? Math.ceil((c.queue[0].cost - c.queue[0].done) * R.rushCoinPerProd * (c.queue[0].target.kind === 'wonder' ? WONDER_RUSH : 1)) : 0);
+/** 本季玩家落成的营建（季报用），endTurn 取走 */
+let BUILT: { county: string; name: string }[] = [];
+export function takeBuilt() { const b = BUILT; BUILT = []; return b; }
 function complete(st: GameState, c: County) {
   const q = c.queue.shift()!;
+  if (c.owner === st.player) BUILT.push({ county: c.id, name: qName(q.target, c) });
   if (q.target.kind === 'bld') c.blds[q.target.b] = (c.blds[q.target.b] ?? 0) + 1;
   else if (q.target.kind === 'wonder') finishWonder(st, c, q.target.w);
   else {
@@ -308,12 +317,13 @@ export function forceLimit(st: GameState, fid: FacId): number {
 
 // —— 每季结算（预览和结算共用一份账）——
 export interface Ledgers { rep: FacReport; outs: Map<string, CountyOut> }
-/** 仓储上限：超出的陈粮每季腐坏一成半 */
-export const SPOIL_RATE = 0.15;
+/** 仓储上限：超出的陈粮每季腐坏一成半；超出两倍的部分堆在露天，坏得更快 */
+export const SPOIL_RATE = 0.15, SPOIL_OPEN = 0.4;
+export const spoil = (grain: number, cap: number) => Math.max(0, Math.min(grain, cap * 2) - cap) * SPOIL_RATE + Math.max(0, grain - cap * 2) * SPOIL_OPEN;
 export function granaryCap(st: GameState, fid: FacId): number {
   let n = 0, lv = 0;
   for (const c of st.counties) if (c.owner === fid) { n++; lv += c.blds.granary ?? 0; }
-  return Math.round(400 + 25 * n + 80 * lv);
+  return Math.round((400 + 25 * n + 80 * lv) * (1 + mod(st, st.facs[fid], 'store')));
 }
 export function ledger(st: GameState, fid: FacId): Ledgers {
   const f = st.facs[fid];
@@ -345,10 +355,14 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
   if (battAll > fl) rep.grain.push({ label: `超出兵额（${Math.round(battAll)}/${Math.round(fl)}）`, v: -(battAll - fl) * R.grainPerBatt });
   if (gAbroad) rep.grain.push({ label: '境外转运', v: -gAbroad });
   const cap = granaryCap(st, fid);
-  if (f.grain > cap) rep.grain.push({ label: `陈粮腐坏（仓储上限 ${cap}）`, v: -(f.grain - cap) * SPOIL_RATE });
+  if (f.grain > cap) rep.grain.push({ label: `陈粮腐坏（仓储上限 ${cap}）`, v: -spoil(f.grain, cap) });
   rep.coin.push({ label: '各郡赋税商旅', v: cIn });
   rep.coin.push(...tradeLedger(st, fid));
   if (idle) rep.coin.push({ label: '闲置的工折钱', v: idle });
+  const mts = isTribe(fid) ? [] : martsOf(st, fid), marts = mts.map(martOf);
+  const mc = (far: boolean) => mts.reduce((s, t, i) => s + (isFar(t) === far ? marts[i].coin : 0), 0);
+  if (mc(false)) rep.coin.push({ label: '与部族互市', v: mc(false) });
+  if (mc(true)) rep.coin.push({ label: '与外国互市', v: mc(true) });
   const batt = arms.reduce((s, a) => s + size(a), 0);
   const us = upkeepScale(st, f);
   rep.coin.push({ label: us.k > 1.05 ? (us.k < 2 ? `军饷（军制加 ${Math.round((us.k - 1) * 100)}%）` : `军饷（军制 ×${Math.round(us.k)}）`) : '军饷', v: -batt * coinPerBatt(st, f) });
@@ -372,11 +386,18 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
     if (short > 0) { rep.grain.push({ label: '朝廷拨粮', v: short * R.grainPerBatt * k }); rep.coin.push({ label: '朝廷军饷', v: short * R.coinPerBatt * k }); }
   }
   if (govs) rep.coin.push({ label: '太守俸禄', v: -govs * R.govSalary });
+  const share = isTribe(fid) ? 0 : stateShare(st, f, cs.length);
+  if (share > 0) rep.coin.push({ label: `国用：官吏、驿传、转运（赋税的 ${Math.round(share * 100)}%）`, v: -cIn * share });
+  const wp = workGoing(f) ? workPay(f) : null;
+  if (wp) { rep.coin.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.coin }); rep.grain.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.grain }); }
   rep.manpower.push({ label: '各郡丁口', v: mIn });
   const M = modsOf(st, f);
   rep.iron.push({ label: '矿冶', v: iIn });
+  const mi = marts.reduce((s, m) => s + (m.iron ?? 0), 0), mh = marts.reduce((s, m) => s + (m.horse ?? 0), 0);
+  if (mi) rep.iron.push({ label: '与部族互市', v: mi });
   if (M.iron) rep.iron.push({ label: '方略理念', v: M.iron });
   rep.horse.push({ label: '牧场', v: hIn });
+  if (mh) rep.horse.push({ label: '与部族互市', v: mh });
   if (M.horse) rep.horse.push({ label: '方略理念', v: M.horse });
   rep.sci.push({ label: '各郡', v: sIn });
   const rl = char(st, f.ruler), ad = char(st, f.advisor);
@@ -414,7 +435,9 @@ export function incomeFrom(rep: FacReport) {
 }
 export function applyEconomy(st: GameState, fid: FacId): FacReport {
   const f = st.facs[fid];
+  const working = workGoing(f);
   const { rep, outs } = ledger(st, fid);
+  if (f.work) workTick(st, fid, working);
   f.income = incomeFrom(rep);
   f.grain += total(rep.grain);
   f.coin += total(rep.coin);
@@ -500,6 +523,7 @@ export function canRelief(st: GameState, c: County): string | null {
 export function relief(st: GameState, c: County) {
   if (canRelief(st, c)) return;
   st.facs[c.owner].grain -= R.reliefGrain;
+  if (c.owner === st.player) tally(st, 'relief', 0.25);
   c.order = Math.min(100, c.order + R.reliefOrder);
   c.relief = st.turn;
 }

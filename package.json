@@ -1,7 +1,7 @@
 {
   "name": "fenhe",
   "private": true,
-  "version": "1.5.1",
+  "version": "2.4.0",
   "description": "Fenhe 《分合》 — a turn-based grand strategy game of the late Han and Three Kingdoms, designed for iPhone. Portfolio project.",
   "author": "Kezhi Wu",
   "license": "UNLICENSED",
@@ -13,6 +13,8 @@
     "sim": "vite-node scripts/batch.ts"
   },
   "dependencies": {
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/preferences": "^9.0.2",
     "d3-delaunay": "^6.0.6",
     "preact": "^11.3.0"
   },

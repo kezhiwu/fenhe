@@ -7,10 +7,10 @@ import { adopt, behead, COURT, exile, execute, feastCost, marry, persuade, persu
 import { loyaltyTarget, recruitChar, recruitCost, reward, title } from '../engine/diplo';
 import { RULES } from '../engine/rules';
 import type { Character, GameState } from '../engine/types';
-import { ageOf, char, county, facName, postOf } from '../engine/util';
+import { ageOf, char, county, dateOf, facName, postOf } from '../engine/util';
 import { Act, Bar, Modal, Seal } from './common';
 import { postName } from './Sheets';
-import { odds, q, sgn } from '../engine/units';
+import { odds, q, sgn, tx } from '../engine/units';
 import { tip } from './tip';
 import { I } from './icons';
 import { Face, Portrait } from './Face';
@@ -27,7 +27,7 @@ export function CharCard({ st, id, act, onClose, onChar }: { st: GameState; id: 
   const mine = ch.status === 'active' && ch.fac === me && !isRuler;
   const myCaptive = ch.status === 'captive' && ch.captor === me;
   const lt = inFac && !isRuler ? loyaltyTarget(st, ch.id) : null;
-  const status = ch.status === 'dead' ? '已故' : ch.status === 'unborn' ? `尚未出仕（${ch.debut ?? '?'} 年）` : ch.status === 'free' || ch.status === 'captive' ? postName(st, ch.id) : isRuler ? `${facName(st, ch.fac)}之主` : `${facName(st, ch.fac)} · ${postName(st, ch.id)}`;
+  const status = ch.status === 'dead' ? (ch.retired ? '归老于乡' : '已故') : ch.status === 'unborn' ? `尚未出仕（${ch.debut ?? '?'} 年）` : ch.status === 'free' || ch.status === 'captive' ? postName(st, ch.id) : isRuler ? `${facName(st, ch.fac)}之主` : `${facName(st, ch.fac)} · ${postName(st, ch.id)}`;
 
   // 亲族与恩怨
   const link = (c: Character | undefined) => c ? <a key={c.id} class="chip btnchip" onClick={() => onChar(c.id)}>{c.status !== 'unborn' && <Face st={st} ch={c} s={14} />}{c.name}{c.status === 'dead' ? <small>故</small> : c.status === 'unborn' ? <small>幼</small> : null}</a> : null;
@@ -61,6 +61,12 @@ export function CharCard({ st, id, act, onClose, onChar }: { st: GameState; id: 
           {ch.traits.length > 0 && <div class="cc-traits">{ch.traits.map((t) => <span key={t} class="trait big" {...tip({ h: t, b: TRAITS[t]?.note ?? '', g: 'traits' })}>{t}<small>{TRAITS[t]?.note}</small></span>)}</div>}
           {ch.note && <div class="muted">{ch.note}</div>}
           <div class="cc-rel">{rows.filter(([, xs]) => xs.some(Boolean)).map(([n, xs]) => <span key={n}><i>{n}</i>{xs.map(link)}</span>)}</div>
+          {!!ch.tales?.length && (
+            <div class="cc-tales">
+              <i>往事</i>
+              {ch.tales.slice(-5).reverse().map((t) => { const d = dateOf(t.t, st.flags.emperor === 'gone'); return <span key={t.t + t.x}><small>{`${d.era}${d.season}`}</small>{tx(t.x)}</span>; })}
+            </div>
+          )}
           {lt && (
             <div class="cc-loy" {...tip({ h: '忠诚', s: `${Math.round(ch.loyalty)}，趋向 ${Math.min(100, Math.round(lt.v))}`, rows: lt.parts.filter((p) => p.v).map((p) => [p.label, sgn(p.v), p.v < 0 ? 'bad' : 'good']), g: 'loyalty' })}>
               <span class="cc-loy-v">忠诚 <b>{Math.round(ch.loyalty)}</b> <Bar v={ch.loyalty} w={50} /> → {Math.min(100, Math.round(lt.v))}</span>

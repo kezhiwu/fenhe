@@ -1,17 +1,18 @@
-// 正式立绘：半身像放在 public/portraits/<id>.webp；圆头像拼成图集 public/portraits/heads-<n>.webp（每张 10×10 格），
-// 打包时原样复制到 dist，按相对路径加载，不内联进 HTML。新图用 scripts/portrait-import.py 导入，会同时重拼图集、更新 artlist.ts。
-// 图集而不是一人一张小图：发布时文件数有上限，352 人各两张会超。
+// 正式立绘：全拼成大图放在 public/portraits/，打包时原样复制到 dist，按相对路径加载，不内联进 HTML。
+//   圆头像 heads-<n>.webp，每张 10×10 格；半身像 p-<n>.webp，每张 2×2 格。拼图而不是一人一张：发布时文件数有上限。
+// 新图用 scripts/portrait-import.py 导入，会同时重拼大图、更新 artlist.ts。
 import { ART_IDS, HEAD_V } from './artlist';
-import { PORTRAIT_ART } from './portrait';
 
 export const ATLAS_N = 100, ATLAS_COLS = 10;
-/** 圆头像在图集里的位置：图集地址、列、行 */
-export const HEAD_ATLAS: Record<string, { f: string; c: number; r: number }> = {};
+export const BUST_N = 4, BUST_COLS = 2, BUST_W = 360, BUST_H = 504;
+interface Cell { f: string; c: number; r: number }
+/** 圆头像、半身像各在哪张大图的第几列第几行 */
+export const HEAD_ATLAS: Record<string, Cell> = {}, BUST_SHEET: Record<string, Cell> = {};
 
 ART_IDS.forEach((id, i) => {
-  PORTRAIT_ART[id] = `portraits/${id}.webp`;
-  const k = i % ATLAS_N;
-  HEAD_ATLAS[id] = { f: `portraits/heads-${Math.floor(i / ATLAS_N)}.webp?v=${HEAD_V}`, c: k % ATLAS_COLS, r: Math.floor(k / ATLAS_COLS) };
+  const at = (name: string, n: number, cols: number): Cell => ({ f: `portraits/${name}-${Math.floor(i / n)}.webp?v=${HEAD_V}`, c: (i % n) % cols, r: Math.floor((i % n) / cols) });
+  HEAD_ATLAS[id] = at('heads', ATLAS_N, ATLAS_COLS);
+  BUST_SHEET[id] = at('p', BUST_N, BUST_COLS);
 });
 
 // 图集载入失败（比如单独打开 HTML、没带 portraits 文件夹）就不用它，之后的头像退回程序画像

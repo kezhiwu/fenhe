@@ -1,0 +1,32 @@
+# v1.7 对手与后期：电脑曹操、冷门史实放宽、后期大目标
+d3ac9eca	Hero of a Riven Age
+686f7b57	{0} has encamped at {1}, facing Huang Zhong across the ridge. His officers ask leave to fight: "Now is the moment." From the heights Huang Zhong charges down the slope with drums thundering, and the valley rings with war cries.
+efabbbb5	Odds 7 in 10: {0} is cut down in the field; his host loses a quarter of its men, morale −30
+7253de0e	is cut down in battle by Huang Zhong
+03e91235	Huang Zhong charges from the heights and cuts down {0}
+b9f1a7fd	the Shu army
+aee8bb5d	{0} stretches its linked camps seven hundred li around {1}, palisade after palisade. It is high summer, and the enemy has moved its camps into the woods to escape the heat. Lu Xun says: "I have found the way to break them." He orders every soldier to carry a bundle of thatch, and attacks with fire.
+f17e3294	Odds 7 in 10: the enemy is routed; that host loses seven tenths of its men, and its general may be taken
+3860fee5	Our great host lies encamped at {0}. {1} will not come out to fight, and the standoff has lasted seven or eight months. It is high summer; the men suffer in the heat, and the officers ask to move the camps into the woods, against the hills and by the water.
+17c63923	Lu Xun is in the enemy camp: 7 in 10 that fire falls on us, and this host loses seven tenths of its men
+360db64e	Lu Xun's fire attack fails
+18618161	Lu Xun burns the linked camps for seven hundred li, and {0} is routed
+8933456b	{0} breaks more than forty of our camps with fire. The army falls apart, and the dead number in the tens of thousands. The remnant abandons its baggage and slips away by night.
+3b7f2067	(Romance) {0} sweeps toward {1} with a great host. Kongming has no general at his side, only a handful of civil officials, and barely a few thousand men in the city.
+104b5cfc	Master {0} Statecraft reforms
+7e3347fe	Hold a commandery seat in {0} provinces
+98a011ea	The Nine Provinces in Hand
+4cbf8451	Embrace all within the realm, gather in the four seas, and swallow the eight wildernesses.
+eaa12f0b	Revise the Statutes
+eb0ce968	Cut away the tangle and fix a new code of eighteen chapters, so that all under Heaven has law to follow.
+e0b42a92	Ten Thousand Nations at Court
+f0eb2c37	The barbarians of the four quarters submit, and far kingdoms come through many interpreters.
+0e845004	Lay Down Arms, Take Up Letters
+fc632845	The realm grows settled: the horses are sent back to the south of Mount Hua, the oxen set loose in the Peach Grove wilds.
+cb7ed62e	The Feng and Shan at Mount Tai
+c9d45db7	Climb Mount Tai and raise an altar to Heaven; descend to Liangfu and sacrifice to Earth. Announce the work complete to Heaven and Earth.
+5c8cfb00	Feng and Shan
+b0ccd7a0	Great Peace under Heaven
+b8fd710c	When the granaries are full, people know propriety; when food and clothing suffice, they know honour and shame.
+5fb61d5a	@skip
+ad412b74	/season

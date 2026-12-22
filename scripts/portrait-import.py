@@ -1,5 +1,5 @@
 # 导入正式立绘：把原图（任意大小，最好 5:7）缩成游戏用的两种尺寸，并更新立绘清单
-#   半身像  public/portraits/<id>.webp     360×504
+#   半身像  art/portraits/<id>.webp        360×504；再由 head-atlas.py 四张一拼成 public/portraits/p-<n>.webp
 #   圆头像  art/heads/<id>.webp            128×128，按 OpenCV 找到的脸部位置裁方形；再由 head-atlas.py 拼成 public/portraits/heads-<n>.webp
 # 用法：python3 scripts/portrait-import.py <原图文件夹> [<原图文件夹> ...]
 # 需要：pip install pillow numpy "opencv-python-headless<5"（OpenCV 5 去掉了 Haar 人脸检测）
@@ -9,10 +9,10 @@ from PIL import Image
 import cv2
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'public', 'portraits')
+OUT = os.path.join(ROOT, 'art', 'portraits')
 OVR_FILE = os.path.join(ROOT, 'scripts', 'portrait-crops.json')
 HEADS = os.path.join(ROOT, 'art', 'heads')
-os.makedirs(HEADS, exist_ok=True)
+os.makedirs(HEADS, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 ovr = json.load(open(OVR_FILE)) if os.path.exists(OVR_FILE) else {}
 cascs = [cv2.CascadeClassifier(cv2.data.haarcascades + n) for n in ('haarcascade_frontalface_alt2.xml', 'haarcascade_frontalface_default.xml')]
 
@@ -37,7 +37,7 @@ for d in sys.argv[1:]:
 missed = []
 for f in sorted(files):
     pid = os.path.splitext(os.path.basename(f))[0]
-    if not re.fullmatch(r'[a-z0-9]+', pid):
+    if not re.fullmatch(r'[a-z0-9_]+', pid):
         print('跳过（文件名不是人物 id）：', f); continue
     im = Image.open(f).convert('RGB')
     W, H = im.size
@@ -62,5 +62,5 @@ for f in sorted(files):
     im.crop((round(x0), round(y0), round(x0 + side), round(y0 + side))).resize((128, 128), Image.LANCZOS).save(os.path.join(HEADS, pid + '.webp'), 'WEBP', quality=78, method=6)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-ids = __import__('head-atlas').build()
+ids, _ = __import__('head-atlas').build()
 print(f'处理 {len(files)} 张，清单共 {len(ids)} 人；没找到脸、按默认位置裁的：{missed or "无"}')

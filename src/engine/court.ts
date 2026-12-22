@@ -1,10 +1,12 @@
 // 人物互动（参考十字军之王的人际交互）：结义、联姻、义子、劝学、放逐、赐死、宴饮、俘虏处置；
 // 两家联姻；将相不和。数值都放在 COURT 里，界面和电脑共用。
+import { tally } from './annals';
 import { RIVALS } from '../data/people';
 import { bloodFeud, kill, succession, vacate } from './life';
+import { APART, apart } from './diplo';
 import { destined } from './war';
 import type { Character, FacId, GameState } from './types';
-import { ageOf, atWar, char, facName, hasTrait, log, rand, rel } from './util';
+import { ageOf, atWar, char, facName, hasTrait, log, rand, rel, tale } from './util';
 
 export const COURT = {
   swear: { prestige: 25, minLoy: 70, max: 3 },
@@ -50,6 +52,7 @@ export function swear(st: GameState, id: string) {
   F.prestige -= COURT.swear.prestige;
   ch.sworn = F.ruler;
   ch.loyalty = Math.min(100, ch.loyalty + 15);
+  tale(st, ch, `与${char(st, F.ruler)?.name}焚香结义`);
   log(st, `${char(st, F.ruler)?.name}与${ch.name}焚香结义，誓同生死`);
 }
 export function whyMarry(st: GameState, id: string): string | null {
@@ -69,6 +72,7 @@ export function marry(st: GameState, id: string) {
   F.coin -= COURT.marry.coin;
   ch.inlaw = F.ruler;
   ch.loyalty = Math.min(100, ch.loyalty + COURT.marry.loy);
+  tale(st, ch, `与${char(st, F.ruler)?.name}家联姻`);
   log(st, `${char(st, F.ruler)?.name}以宗女妻${ch.name}，结为姻亲`);
 }
 export function whyAdopt(st: GameState, id: string): string | null {
@@ -91,6 +95,7 @@ export function adopt(st: GameState, id: string) {
   F.prestige -= COURT.adopt.prestige;
   ch.adopted = F.ruler;
   ch.loyalty = Math.min(100, ch.loyalty + COURT.adopt.loy);
+  tale(st, ch, `拜${char(st, F.ruler)?.name}为义父`);
   log(st, `${char(st, F.ruler)?.name}收${ch.name}为义子`);
 }
 export function whyStudy(st: GameState, id: string): string | null {
@@ -144,6 +149,7 @@ export function execute(st: GameState, id: string) {
   const F = st.facs[f];
   F.legit -= COURT.execute.legit;
   kill(st, ch, '被赐死', false);
+  if (f === st.player) tally(st, 'nujian');
   for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== F.ruler) c.loyalty = Math.max(0, c.loyalty - COURT.execute.loy);
 }
 export function whyFeast(st: GameState, f: FacId): string | null {
@@ -201,6 +207,7 @@ export function release(st: GameState, f: FacId, id: string) {
   const old = st.facs[ch.fac];
   ch.captor = undefined;
   st.facs[f].prestige += COURT.release.prestige;
+  if (f === st.player) tally(st, 'ren');
   if (old?.alive) { ch.status = 'active'; rel(st, f, old.id).opinion += COURT.release.opinion; }
   else { ch.status = 'free'; ch.fac = 'none'; }
   log(st, `${facName(st, f)}释放了${ch.name}`);
@@ -212,12 +219,14 @@ export function behead(st: GameState, f: FacId, id: string) {
   F.legit = Math.max(0, F.legit - COURT.behead.legit);
   F.prestige += COURT.behead.prestige;
   kill(st, ch, '被斩', false, f);
+  if (f === st.player) tally(st, 'jian');
 }
 
 // —— 两家联姻 ——
 export function kinAcceptance(st: GameState, ai: FacId, other: FacId): { ok: boolean; why: string } {
   const r = rel(st, ai, other);
   if (r.war) return { ok: false, why: '正在交战' };
+  if (apart(st, ai, other)) return { ok: false, why: APART };
   if (r.kin) return { ok: false, why: '已是姻亲' };
   const A = st.facs[ai], B = st.facs[other];
   const common = Object.keys(st.facs).some((e) => atWar(st, ai, e) && atWar(st, other, e));

@@ -7,8 +7,7 @@ import { cancelMission, MISSION, MISSIONS, missionStatus, rewardLines, startMiss
 import { groupDone, modsText } from '../engine/mods';
 import { canMusterAt, fill, muster, musterPoint, planFill, planMuster, tplSize, UNIT_ORDER } from '../engine/muster';
 import { neighbors } from '../engine/map';
-import type { Front, GameState, Template, UnitType } from '../engine/types';
-import { createFront, disband, FRONT_NOTE, frontsOf, MAX_FRONTS, setStance, STANCES } from '../engine/fronts';
+import type { GameState, Template, UnitType } from '../engine/types';
 import { armiesOf, atWar, char, countiesOf, county, isFree, size, yearOf } from '../engine/util';
 import { Act, Bar, Ledger, Pips } from './common';
 import { dq, hz, joinSp, men, q, troop, tx } from '../engine/units';
@@ -164,7 +163,7 @@ export function MissionSheet({ st, act }: { st: GameState; act: ActFn }) {
           : <span class="bad" {...tip('mission')}>尚无任务在行</span>}
       </div>
       <div class="mtabs">
-        {trees.map((t) => <button key={t} class={t === tree ? 'on' : ''} onClick={() => setTree(t)} {...tip('mission')}>{t === '*' ? '天下之志' : `${F.name}之志`}</button>)}
+        {trees.map((t) => <button key={t} class={t === tree ? 'on' : ''} onClick={() => setTree(t)} {...tip('mission')}>{t === '*' ? '天下之志' : t === 'wai' ? '异域之志' : `${F.name}之志`}</button>)}
       </div>
       <div class="mwrap">
         <div class="mtree" style={{ width: `${W * (CW + GX)}px`, height: `${H * (CH + GY)}px` }}>
@@ -191,7 +190,8 @@ export function MissionSheet({ st, act }: { st: GameState; act: ActFn }) {
             <div class="md-h"><b>{pick.name}</b>{pick.fantasy && <i class="fan" {...tip('fantasy')}>幻想</i>}<span class="muted">{ST_NAME[missionStatus(st, me, pick.id)]}</span></div>
             <p>{tx(pick.desc)}</p>
             <div><I n="hourglass" s={10} />需时{hz(pick.turns)}季</div>
-            {(pick.req || pick.reqAny) && <div class="muted">前置：{[...(pick.req ?? []).map((r) => MISSION[r].name), ...(pick.reqAny?.length ? [pick.reqAny.map((r) => MISSION[r].name).join('或')] : [])].join('、')}</div>}
+            {!!pick.req?.length && <div class="muted">{`前置：${pick.req.map((r) => MISSION[r].name).join('、')}`}</div>}
+            {!!pick.reqAny?.length && <div class="muted">{`前置（成其一）：${pick.reqAny.map((r) => MISSION[r].name).join('、')}`}</div>}
             {pick.excl && <div class="bad">互斥：{pick.excl.map((r) => MISSION[r].name).join('、')}</div>}
             {pick.minYear && <div class="muted">{pick.minYear} 年后可行</div>}
             {pick.avail && <div class={pick.avail.test(st, me) ? 'good' : 'bad'} {...tip({ h: '前提', b: '推行期间须一直满足，否则季末作罢。' })}>前提：{tx(pick.avail.text)}</div>}
@@ -268,7 +268,6 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
           </div>
           <div class="info" {...tip({ g: 'muster', rows: plan.from.map((x) => [county(st, x.id).name, men(x.n) + '人', '']) })}>本季可征<b>{men(plan.cap)}</b>人{plan.from.length > 0 && ` · 就近${hz(plan.from.length)}处征集，于${at ? county(st, at).name : '?'}成军`}</div>
           <Act icon="barracks" sfx="muster" label={`征召「${t.name}」`} cost={`${men(plan.n)}人`} why={plan.why} tip="muster" onClick={() => act((s) => { const a = muster(s, me, s.facs[me].templates.find((y) => y.id === t.id)!, at!, gen || undefined); if (a) setGen(''); })} />
-          <FrontList st={st} act={act} onArmy={onArmy} />
           <div class="sub-h" {...tip('template')}>按此编制补满</div>
           <div class="herearmies">
             {armiesOf(st, me).sort((a, b) => size(b) - size(a)).map((a) => {
@@ -284,33 +283,5 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
         </div>
       )}
     </div>
-  );
-}
-
-/** 方面军一览：目标、姿态、解散 */
-function FrontList({ st, act, onArmy }: { st: GameState; act: ActFn; onArmy: (id: string) => void }) {
-  const me = st.player;
-  const fs = frontsOf(st, me);
-  const loose = armiesOf(st, me).filter((a) => !fs.some((x) => x.armies.includes(a.id)));
-  return (
-    <>
-      <div class="sub-h" {...tip('front')}>方面军</div>
-      <div class="front-list">
-        {fs.map((x) => {
-          const as = armiesOf(st, me).filter((a) => x.armies.includes(a.id));
-          return (
-            <div key={x.id} class="front-row">
-              <I n="flag" s={13} /><b>{x.name}</b>
-              <span class="muted">{hz(as.length)}军 {men(as.reduce((t, a) => t + size(a), 0))}人 · {x.target ? '进军' + county(st, x.target).name : '待命'}{x.note ? ` · ${FRONT_NOTE[x.note]}` : ''}</span>
-              <span class="seg">{(Object.keys(STANCES) as Front['stance'][]).map((k) => <button key={k} class={x.stance === k ? 'on' : ''} onClick={() => act((s) => setStance(s, me, x.id, k))} {...tip({ h: STANCES[k].name, b: STANCES[k].desc, g: 'stance' })}>{STANCES[k].name}</button>)}</span>
-              {as[0] && <button class="mini" onClick={() => onArmy(as[0].id)}>看</button>}
-              <button class="mini ghost" onClick={() => act((s) => disband(s, me, x.id))}>解散</button>
-            </div>
-          );
-        })}
-        {fs.length < MAX_FRONTS && loose.length > 0 && <button class="mini ghost" onClick={() => act((s) => { createFront(s, me, loose.filter((a) => size(a) >= 2).map((a) => a.id)); })} {...tip({ h: '合编一路', b: '把未编入方面军、兵过两千的军团编成新的一路。', g: 'front' })}><I n="plus" s={11} />未编之军合为一路</button>}
-        {!fs.length && !loose.length && <div class="info">尚无军团。</div>}
-      </div>
-    </>
   );
 }

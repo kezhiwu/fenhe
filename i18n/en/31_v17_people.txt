@@ -1,0 +1,177 @@
+# v1.7 谋士献策、人物事件链
+d04cf329	Counsellor
+f6d6be5d	Turned away too often, {0} loses heart and will offer no counsel for some seasons
+d03fbddf	{0} Loyalty +{1}
+f73652d4	"{0} is thinly held, and our army is close at hand: one drumroll will take it. Let my lord march at once. Wait, and their relief will come."
+d9e0987c	Standing order: take {1} within {0} seasons, for Prestige +10 and {2} Loyalty +6 more; if the time runs out, Prestige −5
+8d362071	Nearby armies' morale +10
+be52796f	"{0} chafes unrewarded under {1}. Send a silver-tongued envoy with gold and silk, and {2} can be made ours."
+8faec5aa	Odds {0} in 10: {1} Loyalty −25; below 20, they will most likely come over to us
+a6e8b759	"{0} shares our enemy and stands against {1} as we do. Send an envoy with rich gifts and make us lips and teeth, and neither need fear for its back."
+d3ede591	Coin −{0}, {1} Favor +25
+6775d5f2	If their Favor is high enough, the alliance is sealed at once
+c67c6f18	"Year after year of war has worn the men to the bone. {0} also wishes to lay down arms. Better to make peace for now, rest the people, and plan the next move later."
+4a069705	Make peace with {0}: no land ceded, no indemnity paid
+d3a70269	"The people of {0} are restless; I fear unrest. Send a good official to calm them and remit a year of levies."
+e7c6d5d6	{0} Support +20
+7f90f2fc	"The granaries are not full, and the army has no grain in reserve. Encourage the fields and open more military farms: feed the people first, and the soldiers will follow."
+5831efb0	Grain +15% (8 seasons)
+92660402	"The treasury is still well stocked, yet the capital still has no {0}. Let my lord settle it soon; I ask to oversee the works myself."
+b0febefe	Begin a {0} at the capital, half of it built at once (the cost is paid in full)
+ec41beff	"Troops that are not drilled grow slack. The armies have long stood garrison and their edge is dulling. Hold a review and proclaim the orders anew."
+86fbe6ff	All armies' morale +15
+32c35dea	New recruits' morale +10 (8 seasons)
+ed194c34	"The treasury is empty and spending outruns income. Cut needless costs, halt the corvée works, and live within our means until a good harvest."
+6d42d1f3	Upkeep −10%, build speed −15% (6 seasons)
+d7d1f370	"{0} lives in seclusion at {1}, a man fit to order the realm. I knew him of old; let me carry my lord's invitation."
+dfa6b15a	his home village
+aefc40e4	Prestige −{0}, Coin −{1} (only half the usual cost to summon)
+f86a5432	{0} joins us, Loyalty 60
+f380d794	Taking {0}'s advice, a standing order is issued to take {1}
+580a25db	{0}'s agent turns {1}
+7e072f9c	{0}'s agent fails to turn {1}
+a6ea298d	Rich gifts are sent to {0}, but no alliance comes of it
+c90907fd	Review of the Armies
+10bfa9b0	Living Within Our Means
+260b6b36	On {1}'s recommendation, {0} answers {2}'s summons
+0afd637a	{0}'s counsel goes unheeded once too often, and they lose heart
+ecd8bad7	Following {0}'s plan, {1} is taken: the standing order is fulfilled
+ea92bf20	The order to take {0} runs out unfulfilled
+05294a0f	A Sworn Brother in Peril
+36f8241f	{0} has been defeated and taken by {1}, and lies captive in their camp. Once you burned incense together and swore to live and die as one; now your brother is in enemy hands, and every officer in the tent is watching what their lord will do.
+73084668	Send an envoy to ransom him
+334584dd	7 in 10: {0} lets him go; {1} Loyalty +15
+46c75ad6	Swear to bring my brother back
+07ae818a	Sworn officers' Loyalty +5
+90b3341b	The greater cause comes first; endure for now
+149ff3c0	Other sworn brothers' Loyalty −15
+322e8709	{0} ransoms {1} for a heavy price
+f249ee51	{0} refuses to release {1}
+93213ab5	To Save a Sworn Brother
+01bc4554	{0} swears to rescue {1} and takes up arms against {2}
+9a419e7b	A Sworn Brother Asks to Lead
+6ae2bb0a	{0} strides into the tent in full armour and bows: "Brother, your kindness to me is as heavy as a mountain, and I have nothing to repay it with. Give me my own troops as the vanguard. I will not come back to camp until the enemy line is broken!"
+0ba1493a	Pour a farewell cup
+99b62ef7	{0}'s host: morale +20
+1dfbd18d	{0} Loyalty +5; 1 in 10 to be wounded (lifespan −2 years)
+c71ef4b7	Not yet, brother; the time is not right
+b4f4dabc	{0} Loyalty −5
+4420b60d	{0} Leads the Vanguard
+be7fd411	{0} charges into the thick of it and is badly wounded
+cf329b45	A Secret Report
+d84a97f2	Someone knocks late at night with a secret report: {0} has lately been exchanging letters with {1}, in evasive language; there may be treachery. {2} holds {3}. If he truly turns, the damage will be no small thing.
+a9cbc239	troops
+e4a29d57	a commandery
+4399bc10	Reward him richly and bind him with kindness
+6c1c1d9d	{0} Loyalty +20; the matter is dropped
+43d58036	Feign ignorance and watch him
+605287a5	In a few seasons a letter may be intercepted, catching him red-handed
+40970ea6	Strip his command and recall him to court
+3e48c652	{0} gives up his army and any governorship
+cc320de8	{0} Loyalty −10
+b381ea04	Pay no heed to slander; treat him as before
+a5fd1f1d	{0} Loyalty +5
+fee0f3a3	If he truly means treason, sooner or later he will rise
+5eb94f5b	An Intercepted Letter
+0040724a	A patrol stops a messenger and finds a secret letter from {0} to {1}, promising to open a city from within. The witness and the evidence are both in hand.
+37ee992f	Strike first: seize and execute him
+bd326e9d	{0} is put to death
+500f0046	Officers' Loyalty −3
+3c22afe5	Burn the letter before all and forgive the past
+0b1e179e	{0} Loyalty +30
+18ee0c1d	Prestige +5, officers' Loyalty +3
+17c19e60	Turned Against Us
+b9fe342f	{0} has turned at last: {1}, he has gone over to {2} by night. My lord would not believe the slander then; regret comes too late now.
+f55751f2	taking his own troops with him
+6f4a14ba	leaving his seal of office behind
+83e3e895	Send troops to punish him
+56274079	Let him go
+0bae5a07	is executed for treason
+400d1873	{0} burns {1}'s secret letter before the whole court
+03466971	{0} changes its banners and follows {1}
+cb53b52b	Punishing the Traitor
+32b00078	The Regent's Power
+10db67c5	{0} is only {1}. Every affair of war and state is decided by {2}, who received the dying lord's charge. Some at court say: "Government comes from {3}; our lord only performs the sacrifices." Others say: "Without {4}, the state would not stand."
+508b13db	Entrust him with all government, great and small
+95264a6e	Support +3 in every commandery (8 seasons)
+5f7fbbdf	Legitimacy −2
+acc22530	Divide his powers and attend to affairs in person
+7fe5842a	{0} Loyalty −15
+493c4130	{0}: POL +1, WIT +1
+5c50a4c0	{0} as Regent
+849ac0af	Returning the Reins
+34023458	{0} is now {1}. {2} submits a memorial: "When the late lord entrusted his son to me, I dared not spare my strength. Now that my lord is in the prime of life, I ask to return the government and retire to a quiet corner."
+43a1adbf	Grant the request and rule in person
+39623f07	{0} Loyalty +10; no longer regent
+a6ba972d	Uncle, I still need your help
+3df72f0e	{0} Loyalty +5; remains regent
+1d69e4a6	The Regent Clings to Power
+df827c1c	{0} is now {1}, yet {2} will not return the government. His faction fills the court, and memorials go first to his mansion and only then to his lord's desk.
+b89cb93c	Summon trusted men in secret and take back power
+6ccaa805	6 in 10: power is recovered; {0} is stripped of every post, Loyalty −30
+2d134866	4 in 10: the plot leaks; {0} flees, Support −10 in every commandery
+5a37bea3	Bide your time
+79db8a07	Prestige −10, Legitimacy −5
+ffb352e5	{0} keeps the reins
+eeb677d6	{0} returns the government to {1}
+53b5d51d	{0} takes back power; {1} is dismissed
+56feeb71	The plot leaks, and {0} flees
+2eea403f	In-laws Beg for Help
+31e19f7f	{0} is hard pressed by {1}. Their envoy rides through the night and kneels weeping at the steps: "Our houses are joined by marriage and share one fate. When the lips are gone, the teeth feel the cold. Send help, and send it fast!"
+9530992c	Send troops to their aid
+051a39d2	{0} Favor +30
+5a36abb5	Send grain only
+8d6cb4da	{0} Favor +10
+f79f4aec	Sit back and watch
+8567c9cf	The marriage bond is broken: Favor −40
+22a09812	{0} sends troops to aid its in-laws, {1}
+e0d12c7b	{0} stands by while {1} is in danger, and the marriage bond is broken
+1f3aa7a7	A Child of Both Houses
+9367195b	{0} sends happy news: a child of the marriage between our houses has been born. {1} is celebrating, and asks my lord to give the child a name.
+5b5a861d	Name the child and send rich gifts
+ec17269e	{0} Favor +20
+fc2dbe2a	Send a letter of congratulation
+a5e611f6	{0} Favor +5
+5c1b357a	Choosing a Tutor
+4e530a71	{0} is only {1}, quick-witted and eager to learn. {2} wishes to find him a fine teacher in the classics, history and the art of war.
+0bcad61c	Study the classics under {0}
+2a9e617e	{0}: WIT +2, POL +1
+7eb4736e	Study bow and horse under {0}
+53c67d26	{0}: CMD +2, VAL +1
+92f4dd12	Teach him yourself
+a57e6210	{0}: CMD +1, WIT +1
+042c9102	He will hold you in greater reverence
+1acc00a8	is taught by his father in person
+3234dc31	becomes the pupil of {0}
+eb3084b2	a famed teacher
+64153d40	Proving Himself
+424c52a9	{0} is a grown man now and asks to go out into the world: "I will not grow old and die among the women of the inner palace."
+101c5c2c	Lead an army on campaign
+95d1655a	{0} commands one of our hosts
+77d76346	{0}: CMD +2, VAL +1; 1 in 10 to be wounded
+2ccc56f5	Serve as Administrator of {0}
+f1138698	{0}: POL +2
+728ccb80	{0} Support +5
+2cdf9132	Stay at his father's side
+e4813df5	{0}: WIT +1, Loyalty +10
+4228b43b	{0} is wounded on campaign
+b5a297cb	The Struggle for the Succession
+4fbe44a9	{0} is the elder, but {1} has the greater name. Their followers take sides and scheme against each other at court. Some urge my lord to "make the eldest heir"; others say "choose the worthiest son."
+d8f93c4c	The eldest: {0} as heir
+a2cf0ff0	The worthiest: name {0} heir instead
+c12f8c80	{0} Loyalty −25
+e99c43a3	Grant each a fief to settle their hearts
+4a24eaff	Coin −100
+b4f5732a	Both Loyalty +5; the succession stays as it is
+a98624a7	{0} names {1} heir instead
+1b85dd8d	@skip
+34583167	@skip
+e0f198c5	Adopt
+21ec7814	Reject
+ed2a458a	{0} Advises
+3851d8b0	Decide later
+b9bf19f5	{0} has a proposal. Will my lord adopt it?
+bd6877d4	Hear them out
+=军师献策	The Strategist Advises
+=长史献策	The Chief Clerk Advises
+=谋士献策	A Counsellor Advises

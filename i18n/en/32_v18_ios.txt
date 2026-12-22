@@ -1,0 +1,4 @@
+# v1.8 iPhone：设置里的画面选项
+bfffd007	Screen
+c58a458d	Clear of the notch
+151d3892	Edge to edge

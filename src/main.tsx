@@ -1,10 +1,4 @@
-import { render } from 'preact';
-import { App } from './ui/App';
-import './ui/style.css';
-import './ui/fonts';
-import { EN } from './i18n/lang';
-import { startDomTranslate } from './i18n/dom';
+// 先在原生 App 里把存档、语言设置从 Preferences 补回 localStorage，再加载游戏（语言在模块加载时就读）
+import { nativeStorage } from './ui/native';
 
-document.documentElement.lang = EN ? 'en' : 'zh-CN';
-render(<App />, document.getElementById('app')!);
-if (EN) startDomTranslate();
+void nativeStorage().then(() => import('./boot'));

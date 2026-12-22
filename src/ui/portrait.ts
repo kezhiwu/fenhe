@@ -1,12 +1,12 @@
 // 人物画像：按人物的年龄、身份、出身、势力由程序画出木刻风格的头像（SVG），同一人每次都一样。
 // 名人另有专属特征（关羽赤面长髯、张飞环眼虬髯、诸葛亮纶巾羽扇……）。全部原创，不借任何现成游戏的立绘。
-// 以后有了正式立绘，填进 PORTRAIT_ART 即可替换（键为人物 id，值为图片地址或 data URI）。
+// 有正式立绘的人用立绘（art.ts），没有的才用这里画的。
 
+import { TRIBE as TRIBES, TRIBE_CHARS } from '../data/tribes';
 import type { Character, GameState } from '../engine/types';
-import { ageOf } from '../engine/util';
+import { ageOf, yearOf } from '../engine/util';
+import { genFace, nameless } from '../engine/genface';
 
-export const PORTRAIT_ART: Record<string, string> = {};
-export const HEAD_ART: Record<string, string> = {};
 
 type Eye = 'almond' | 'phoenix' | 'round' | 'narrow' | 'calm' | 'female';
 type Brow = 'normal' | 'fierce' | 'silk' | 'thin' | 'flat';
@@ -57,8 +57,11 @@ for (const id of ['kebineng', 'helian', 'kuitou', 'budugen', 'suli']) TRIBE[id] 
 for (const id of ['tadun', 'qiuliju', 'loupan', 'nanlou', 'supuyan', 'wuyan']) TRIBE[id] = 'wuhuan';
 for (const id of ['menghuo', 'mengyou', 'zhurong', 'dailai', 'wutugu', 'mulu', 'duosi', 'gaoding']) TRIBE[id] = 'nanman';
 TRIBE.beigongboyu = 'qiang';
+// 后起诸部：按风俗归到相近的装束。高句丽、夫余、西域诸国衣冠自成一路
+const GARB: Record<string, string> = { man: 'nanman', yue: 'wuhuan', qiang: 'qiang', di: 'qiang', dong: 'dong', xi: 'xi', qi: 'xiongnu', wo: 'dong', nan: 'nanman', zhu: 'xi', qin: 'xi' };
+for (const [id, , , , , , , , , , hint] of TRIBE_CHARS) if (hint) TRIBE[id] = GARB[TRIBES[hint].kind];
 export const TRIBE_OF = (id: string) => TRIBE[id];
-const FEMALE = new Set(['diaochan', 'zhurong']);
+const FEMALE = new Set(['diaochan', 'zhurong', 'beimihu', 'yiyu']);
 const EUNUCH = new Set(['zhangrang', 'zhaozhong', 'jianshuo']);
 const DAO = new Set(['zhangjiao', 'zhangbao', 'zhangliang', 'zhanglu']);
 const YELLOW = new Set(['bocai', 'zhangmancheng', 'zhaohong', 'hanzhong', 'sunzhong', 'pengtuo', 'buji', 'chengyuanzhi', 'dengmao', 'guanhai', 'peiyuanshao', 'heyi', 'huangshao', 'heman', 'liupi', 'gongdu']);
@@ -101,6 +104,28 @@ const FAMOUS: Record<string, Partial<Look> & { young?: boolean }> = {
   zhangrang: { beard: 'none', mous: false },
 };
 
+// —— 事件里的过客：不在名册上，也该有张脸 ——
+const VISITOR: Record<string, { id: string; garb?: string; age: number; look: Partial<Look> }> = {
+  秦论: { id: 'qinlun', garb: 'xi', age: 45, look: { skin: '#D8A97C', eye: 'round', nose: 2, brow: 'fierce', beard: 'full', beardLen: 9, mous: true, hair: '#6B3F22', beardColor: '#6B3F22', hat: 'ze', hatColor: '#7A2E3A', body: 'robe', robe: '#6E7F5A', mouth: 'smile', halo: '#A67C3A' } },
+  康泰: { id: 'kangtai', age: 27, look: { eye: 'almond', brow: 'normal', beard: 'none', mous: true, hat: 'jinxian', body: 'robe', robe: '#5E7F86', mouth: 'smile', face: 'oval', halo: '#5E8F96' } },
+  支富: { id: 'zhifu', garb: 'xi', age: 36, look: { skin: '#C99A6B', eye: 'round', nose: 2, brow: 'fierce', beard: 'full', beardLen: 7, mous: true, hat: 'fur', body: 'fur', robe: '#8A6A45', mouth: 'neutral', halo: '#B08A4E' } },
+  康植: { id: 'kangzhi', garb: 'xi', age: 34, look: { skin: '#D3A67A', eye: 'narrow', nose: 1, brow: 'flat', beard: 'short', beardLen: 5, mous: true, hat: 'fur', body: 'fur', robe: '#6B5A6E', halo: '#8A7790' } },
+  胡僧: { id: 'huseng', garb: 'xi', age: 40, look: { skin: '#C9996C', eye: 'almond', nose: 2, brow: 'normal', beard: 'short', beardLen: 4, mous: true, hat: 'kun', body: 'robe', robe: '#A5583A', mouth: 'smile', halo: '#C9A227' } },
+  幻人: { id: 'huanren', garb: 'xi', age: 32, look: { skin: '#B88458', eye: 'round', nose: 1, brow: 'normal', beard: 'mous', mous: false, hat: 'ze', hatColor: '#B8862E', body: 'robe', robe: '#7A3F6A', mouth: 'smile', halo: '#A8322A', extras: ['earring'] } },
+  华佗: { id: 'huatuo', age: 62, look: { eye: 'calm', brow: 'silk', beard: 'long', beardLen: 26, mous: true, hair: '#E4DFD4', beardColor: '#E4DFD4', hat: 'ze', hatColor: '#E9DFC8', body: 'robe', robe: '#D8CCB0', mouth: 'smile', halo: '#8FA77A' } },
+  孙夫人: { id: 'sunfuren', age: 20, look: { skin: '#F0D6B8', eye: 'female', brow: 'normal', beard: 'none', mous: false, hat: 'bun', body: 'female', robe: '#B5402E', mouth: 'female', face: 'oval', halo: '#A8322A' } },
+  汉献帝: { id: 'xiandi', age: 39, look: { eye: 'calm', brow: 'thin', beard: 'mous', mous: true, hat: 'mian', body: 'imperial', robe: '#2A2622', mouth: 'neutral', face: 'long', halo: '#8A7E6A' } },
+  宗女: { id: 'gen_gongzhu', age: 18, look: { skin: '#F0D6B8', eye: 'female', brow: 'thin', beard: 'none', mous: false, hat: 'bun', body: 'female', robe: '#B5402E', mouth: 'female', face: 'oval', halo: '#A8322A' } },
+  安息王子: { id: 'anxiwangzi', garb: 'xi', age: 26, look: { skin: '#D8AE84', eye: 'almond', nose: 2, brow: 'normal', beard: 'short', beardLen: 5, mous: true, hat: 'fur', body: 'robe', robe: '#3F5F7F', halo: '#4F7F9F' } },
+};
+/** 名册上没有的过客，临时凑一个人出来给事件卡画像 */
+export function visitor(st: GameState, name?: string): Character | undefined {
+  const v = name ? VISITOR[name] : undefined;
+  if (!v) return undefined;
+  const born = yearOf(st.turn) - v.age;
+  return { id: v.id, name: name!, fac: 'none', lead: 9, war: 9, wit: 11, pol: 11, loyalty: 60, loyMod: 0, status: 'free', born, dies: born + 70, traits: [] };
+}
+
 function mix(a: string, b: string, t: number) {
   const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
   const [x, y] = [p(a), p(b)];
@@ -109,14 +134,15 @@ function mix(a: string, b: string, t: number) {
 
 /** 由人物和局面算出长相（年龄、在位与否、势力颜色会变） */
 export function lookOf(st: GameState, ch: Character): Look {
-  const r = rng(ch.id);
+  const guest = VISITOR[ch.name];
+  const r = rng(guest ? ch.name : ch.id);
   const age = ch.status === 'unborn' ? 12 : Math.max(12, ageOf(st, ch));
-  const tribe = TRIBE[ch.id] ?? (/^(xiongnu|xianbei|wuhuan|nanman)/.test(ch.hint ?? '') ? (ch.hint ?? '').replace(/_.*/, '') : undefined);
+  const tribe = TRIBE[ch.id] ?? (/^(xiongnu|xianbei|wuhuan|nanman)/.test(ch.hint ?? '') ? (ch.hint ?? '').replace(/_.*/, '') : TRIBES[ch.fac] ? GARB[TRIBES[ch.fac].kind] : guest?.garb);
   const female = FEMALE.has(ch.id);
   const F = st.facs[ch.fac];
   const isRuler = !!F && F.alive && F.ruler === ch.id;
   const wu = (ch.war >= 13 && ch.war >= ch.wit) || ch.traits.includes('勇猛') || ch.traits.includes('骑将');
-  const fame = FAMOUS[ch.id] ?? {};
+  const fame: Partial<Look> & { young?: boolean } = FAMOUS[ch.id] ?? guest?.look ?? {};
   const ageShift = Math.floor(r() * 10) - 5; // 有人早白头
   const look = age + ageShift + (fame.young ? -12 : 0);
   const hair = look >= 60 ? '#D2CDC3' : look >= 48 ? '#7A746C' : pick(r, ['#1E1A16', '#1E1A16', '#2E241C']);
@@ -168,6 +194,8 @@ export function lookOf(st: GameState, ch: Character): Look {
     if (tribe === 'nanman') { L.hat = 'feather'; L.extras.push('earring', 'paint'); }
     else if (tribe === 'xianbei') { L.hat = 'fur'; L.extras.push('braid'); }
     else if (tribe === 'wuhuan') { L.hat = 'kun'; L.extras.push('earring'); }
+    else if (tribe === 'dong') { L.body = wu ? 'armor' : 'robe'; L.hat = wu ? 'ze' : 'wuguan'; }
+    else if (tribe === 'xi') { L.body = 'robe'; L.hat = 'fur'; L.extras.push('earring'); }
     else L.hat = 'fur';
     if (L.beard === 'goatee' || L.beard === 'long') L.beard = 'full';
   }
@@ -482,7 +510,9 @@ function hatSvg(L: Look, g: Geo, back: boolean) {
     case 'kun': {
       if (back) return '';
       // 髡头：头顶剃光，两侧留发
-      s += path(`M${f2(cx - w - 0.8)},${f2(E - 1)} C${f2(cx - w - 1.6)},${T - 13} ${f2(cx + w + 1.6)},${T - 13} ${f2(cx + w + 0.8)},${f2(E - 1)} Z`, L.skin, INK, 0.9);
+      const dome = `M${f2(cx - w - 0.8)},${f2(E - 1)} C${f2(cx - w - 1.6)},${T - 13} ${f2(cx + w + 1.6)},${T - 13} ${f2(cx + w + 0.8)},${f2(E - 1)}`;
+      s += path(`${dome} L${f2(cx + w - 1)},${f2(E - 8)} Q${cx},${f2(E - 11)} ${f2(cx - w + 1)},${f2(E - 8)} Z`, L.skin, 'none', 0); // 只盖住头顶，不压眉眼
+      s += path(dome, 'none', INK, 0.9);
       s += path(`M${f2(cx - 6)},${T - 6} Q${cx},${T - 9} ${f2(cx + 6)},${T - 6}`, 'none', INK, 0.5, ' opacity=".4"');
       s += both(path(`M${f2(cx + w + 1)},${T - 2} Q${f2(cx + w + 3)},${f2(E + 2)} ${f2(cx + w + 0.5)},${f2(E + 5)} L${f2(cx + w - 1.5)},${f2(T + 2)} Z`, L.hair, INK, 0.6));
       return s;
@@ -683,18 +713,10 @@ export function portraitUri(L: Look, head = false) {
   return uri;
 }
 
-/** 人物画像地址：先用正式立绘，没有就用程序画的 */
-export function portraitOf(st: GameState, ch: Character, head = false) {
-  return (head ? HEAD_ART[ch.id] : PORTRAIT_ART[ch.id]) || portraitUri(lookOf(st, ch), head);
-}
-/** 立绘图片载入失败（比如单独打开 HTML、没带 portraits 文件夹）时退回程序画像 */
-export function artFallback(st: GameState, ch: Character, head = false) {
-  return (e: Event) => {
-    const img = e.currentTarget as HTMLImageElement;
-    if (img.src.startsWith('data:')) return;
-    img.src = portraitUri(lookOf(st, ch), head);
-  };
-}
+/** 立绘的文件名：过客后来投到帐下，仍用他那张脸；无名之辈用通用立绘 */
+export const artId = (st: GameState, ch: Character) => VISITOR[ch.name]?.id ?? (nameless(ch) ? 'gen_' + genFace(st, ch) : ch.id);
+/** 程序画的像：没有立绘，或立绘载入失败（比如单独打开 HTML、没带 portraits 文件夹）时用 */
+export const drawnFace = (st: GameState, ch: Character, head = false) => portraitUri(lookOf(st, ch), head);
 
 // —— 外貌说明（给自己生成正式立绘时参考） ——
 const ZH: Record<string, string> = {

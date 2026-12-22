@@ -17,6 +17,10 @@ export const atWar = (st: GameState, a: FacId, b: FacId) => a !== b && a !== 'no
 /** 同盟或宗主与附庸：可以互相过境、协防 */
 export const allied = (st: GameState, a: FacId, b: FacId) =>
   a === b || (a !== 'none' && b !== 'none' && (!!st.rels[rk(a, b)]?.ally || st.facs[a]?.overlord === b || st.facs[b]?.overlord === a));
+/** 无城可守、又不依附于人的一家：带着兵马漂泊 */
+export const wandering = (st: GameState, f: FacId) => { const F = st.facs[f]; return !!F?.alive && !F.overlord && !F.court && !st.counties.some((c) => c.owner === f); };
+/** 能不能走进这家的地界：自家、盟友；漂泊之军可向不交战的人家借道 */
+export const canPass = (st: GameState, f: FacId, owner: FacId) => owner !== 'none' && (allied(st, f, owner) || (!atWar(st, f, owner) && wandering(st, f)));
 /** 战争分，从 a 的角度 */
 export function scoreOf(st: GameState, a: FacId, b: FacId): number {
   const r = st.rels[rk(a, b)];
@@ -61,7 +65,7 @@ export const facName = (st: GameState, f: FacId) => (f === 'none' ? '无主' : s
 export const fac = (st: GameState, f: FacId): Faction | undefined => st.facs[f];
 
 /** 人物现在担任的职务 */
-export function postOf(st: GameState, id: string): { kind: 'ruler' | 'general' | 'governor' | 'advisor' | 'steward' | 'none'; ref?: string } {
+export function postOf(st: GameState, id: string): { kind: 'ruler' | 'general' | 'governor' | 'advisor' | 'steward' | 'envoy' | 'none'; ref?: string } {
   const ch = char(st, id);
   if (!ch || ch.status !== 'active') return { kind: 'none' };
   const f = st.facs[ch.fac];
@@ -75,6 +79,8 @@ export function postOf(st: GameState, id: string): { kind: 'ruler' | 'general' |
   if (c) return { kind: 'governor', ref: c.id };
   if (f?.advisor === id) return { kind: 'advisor' };
   if (f?.steward === id) return { kind: 'steward' };
+  const t = f?.trips?.find((x) => x.ch === id);
+  if (t) return { kind: 'envoy', ref: t.to };
   return { kind: 'none' };
 }
 export const isFree = (st: GameState, id: string) => { const p = postOf(st, id).kind; return p === 'none'; };
@@ -82,6 +88,12 @@ export const isFree = (st: GameState, id: string) => { const p = postOf(st, id).
 export function log(st: GameState, text: string) {
   st.log.unshift({ turn: st.turn, text });
   if (st.log.length > 80) st.log.length = 80;
+}
+/** 记进这人的往事（人物卡上看得到），只留最近八件 */
+export function tale(st: GameState, ch: Character | undefined, x: string) {
+  if (!ch) return;
+  (ch.tales ??= []).push({ t: st.turn, x });
+  if (ch.tales.length > 8) ch.tales.shift();
 }
 export const SEASONS = ['春', '夏', '秋', '冬'];
 const CN = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];

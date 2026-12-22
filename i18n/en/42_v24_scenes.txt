@@ -1,0 +1,9 @@
+71f2858d	Daughter of the Clan
+14c73558	Back to the tale
+6920d9f8	View the painting
+213d13d4	only {0} years old, with senior ministers as regents
+ee200ee7	and takes the reins
+b35d989d	By the late lord's will, {0} succeeds, {1}.
+9994df12	{0} succeeds as eldest son, {1}.
+08bf5f63	{0} succeeds as a kinsman, {1}.
+454e97f9	There is no heir. By the generals' choice {0} succeeds, {1}.

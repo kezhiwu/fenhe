@@ -1,4 +1,4 @@
-// 批量跑局：电脑接管所有势力。N=局数 S=剧本(184/190/200) P=扮演方（只影响胜负判定） T=最多回合（绝对回合，184 春=1） V=打印第一局
+// 批量跑局：电脑接管所有势力。N=局数 S=剧本(184/190/200) P=挂名玩家（184 年天下分裂和部分史实事件会跳过玩家，要量哪一家就别填哪一家） T=最多回合（绝对回合，184 春=1） V=打印第一局
 import { blocSeats, endTurn, newGame } from '../src/engine/game';
 import { countiesOf, dateOf, size } from '../src/engine/util';
 import { seats } from '../src/engine/life';
@@ -6,7 +6,7 @@ import type { GameState } from '../src/engine/types';
 
 const N = Number(process.env.N ?? 10);
 const S = process.env.S ?? '200';
-const P = process.env.P ?? 'cao';
+const P = process.env.P ?? (S === '200' ? 'cao' : 'liubei');
 const T = Number(process.env.T ?? 999);
 const VERBOSE = !!process.env.V;
 const res: Record<string, number> = {};

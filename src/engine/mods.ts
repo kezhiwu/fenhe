@@ -56,6 +56,7 @@ export const MOD_INFO = {
   tech: { n: '方略花费', pct: true, bad: true },
   route: { n: '商路数', pct: false },
   routeC: { n: '商路收益', pct: true },
+  store: { n: '仓储上限', pct: true },
 } as const satisfies Record<string, { n: string; pct: boolean; bad?: boolean; pp?: boolean }>;
 export type ModKey = keyof typeof MOD_INFO;
 export type Mods = Partial<Record<ModKey, number>>;

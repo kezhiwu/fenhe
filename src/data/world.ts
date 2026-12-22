@@ -391,6 +391,8 @@ export const ADJ_REMOVE: [string, string][] = [
   ['shangjun', 'wuyuan'], ['shangjun', 'shuofang'], ['wuwei', 'lingzhou'], ['wuwei', 'juyan'], ['zangke', 'shian'], ['zangke', 'zhi'],
   ['jiaozhi', 'yulin'], ['wuhu', 'bengu'], ['wuhu', 'weixian'], ['wuhu', 'gouding'], ['dongye', 'yueren'], ['chibi', 'yuzhang'],
   ['xicheng', 'fufeng'], ['xicheng', 'meixian'], ['wuguan', 'henan'], ['wuguan', 'shangyong'], ['wuguan', 'xinye'], ['wuguan', 'hongnong'],
+  // 天山、昆仑、葱岭、里海隔着，图上挨着也走不通
+  ['gumo', 'yutian'], ['gumo', 'yumi'], ['gumo', 'yilie'], ['qiemo', 'yanqi'], ['qiuci', 'wusun_e'], ['chigu', 'suoju'], ['cheshi', 'jiankun'], ['jibin', 'suoju'], ['shuangmi', 'suoju'], ['fandou', 'yancai'], ['jufeng', 'tangming'],
   ['badong', 'xicheng'], ['badong', 'shangyong'], ['dangqu', 'xicheng'], ['shangyong', 'xinye'], ['xianbei_h', 'lingzhou'], ['qiang_mn', 'guanghan'],
 ];
 export const ADJ_ADD: [string, string, string?][] = [

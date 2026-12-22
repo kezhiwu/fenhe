@@ -5,11 +5,11 @@ import { newGame } from '../engine/game';
 import type { GameState } from '../engine/types';
 import { SCENARIOS, scenarioById, seatsIn } from '../data/scenarios';
 import { char } from '../engine/util';
-import { artFallback, portraitOf } from './portrait';
+import { Portrait } from './Face';
 import { EN } from '../i18n/lang';
 
 export const GAME_NAME = '分合';
-export const VERSION = 'v1.5.1';
+export const VERSION = 'v2.4';
 const W = 844, H = 390;
 
 // —— 山水：几层远近山、雾、江、帆、雁、松，一次算好 ——
@@ -119,12 +119,13 @@ export function TitleMark() {
   );
 }
 
-export function TitleScreen(p: { saved: GameState | null; onContinue: () => void; onNew: () => void; onTutorial: () => void; onBook: () => void; onSettings: () => void }) {
+export function TitleScreen(p: { saved: GameState | null; onContinue: () => void; onLoad?: () => void; onNew: () => void; onTutorial: () => void; onBook: () => void; onSettings: () => void }) {
   const can = !!p.saved && !p.saved.over;
   const sv = p.saved;
   const items: { k: string; label: string; sub?: string; on: () => void }[] = [
     ...(can ? [{ k: 'continue', label: '继续棋局', sub: `${scenarioById(sv!.scenario).title.replace(/（.*）/, '')} · ${sv!.facs[sv!.player]?.name ?? ''} · 第 ${sv!.turn - sv!.t0 + 1} 季`, on: p.onContinue }] : []),
     { k: 'new', label: '新开一局', on: p.onNew },
+    ...(p.onLoad ? [{ k: 'load', label: '读取存档', on: p.onLoad }] : []),
     { k: 'tutorial', label: '新手教程', sub: can ? undefined : '中平元年 · 扮演刘备', on: p.onTutorial },
     { k: 'book', label: '典籍', on: p.onBook },
     { k: 'settings', label: '设置', on: p.onSettings },
@@ -189,7 +190,7 @@ export function PickScreen(p: { onBack: () => void; onStart: (fac: string, sc: s
           return (
             <button key={f.id} class={'scroll-card' + (f.id === cur?.id ? ' on' : '')} data-fac={f.id} data-sfx="choose" onClick={() => setSel(f.id)} onDblClick={() => p.onStart(f.id, sc.id)}>
               <i class="rod t" />
-              {ch ? <img src={portraitOf(st, ch)} onError={artFallback(st, ch)} alt="" draggable={false} /> : <div class="sc-noimg" />}
+              {ch ? <Portrait st={st} ch={ch} cls="sc-img" /> : <div class="sc-noimg" />}
               <b class="sc-nm" style={{ fontSize: `${f.shown.length > 4 ? 13 : f.shown.length > 3 ? 15 : 17}px` }}>{f.shown}</b>
               <span class="sc-n">{f.n} 郡 · {DIFF_NAME[f.diff]}</span>
               <i class="rod b" />

@@ -2,12 +2,15 @@
 // 有前置、互斥分支；奖励有限时增益、永久增益、人物、钱粮、精兵、宣称与地盘。史实线与幻想线并存。
 import { SITE_BY_ID } from '../data/sites';
 import { defect } from './diplo';
-import { spawnArmy, transfer } from './factions';
+import { spawnArmy } from './factions';
 import { addBuff, modsText, type Mods } from './mods';
 import { debut, seats } from './life';
 import type { FacId, GameState } from './types';
 import { allied, armiesOf, char, countiesOf, county, log, size, yearOf } from './util';
-import { tell } from './evkit';
+import { anfu, tell } from './evkit';
+import { FAR_IDS, fiefOf, metList } from './foreign';
+import { auxOf, martsOf } from './tribe';
+import { isFar, TRIBE } from '../data/tribes';
 
 /** test：现在是否达成；fail：是否已不可能达成（如所需人物已死），推行中遇到就取消任务 */
 export interface Goal { text: string; test: (st: GameState, f: FacId) => boolean; prog?: (st: GameState, f: FacId) => [number, number]; fail?: (st: GameState, f: FacId) => boolean }
@@ -69,7 +72,18 @@ const G = {
   order: (n: number): Goal => ({ text: `各郡民心平均 ${n}`, test: (st, f) => avgOrder(st, f) >= n, prog: (st, f) => [Math.round(avgOrder(st, f)), n] }),
   gone: (fac: string, name: string): Goal => ({ text: `${name}覆灭或称臣`, test: (st, f) => !st.facs[fac]?.alive || st.facs[fac]?.overlord === f }),
   ruler: (id: string): Goal => ({ text: `${nameOf(id)}仍为主公`, test: (st, f) => st.facs[f].ruler === id && !dead(st, id), fail: (st, f) => st.facs[f].ruler !== id || dead(st, id) }),
+  techs: (n: number): Goal => ({ text: `学成方略 ${n} 项`, test: (st, f) => st.facs[f].techs.length >= n, prog: (st, f) => [st.facs[f].techs.length, n] }),
+  zhouN: (n: number): Goal => ({ text: `在 ${n} 个州据有郡城`, test: (st, f) => zhous(st, f) >= n, prog: (st, f) => [zhous(st, f), n] }),
   peace: (): Goal => ({ text: '没有在打仗', test: (st, f) => !Object.keys(st.facs).some((o) => st.rels[[f, o].sort().join('|')]?.war) }),
+  // —— 异域之志用的 ——
+  metAny: (n: number): Goal => ({ text: `与 ${n} 个外国通使`, test: (st, f) => metList(st, f).length >= n, prog: (st, f) => [metList(st, f).length, n] }),
+  met: (n: number, ...ids: string[]): Goal => ({ text: ids.length === 1 ? `与${realmName(ids[0])}通使` : `${ids.map(realmName).join('、')}中与 ${n} 国通使`, test: (st, f) => metOf(st, f, ids) >= n, prog: (st, f) => [metOf(st, f, ids), n] }),
+  marts: (n: number, ...ids: string[]): Goal => ({
+    text: ids.length ? `与${realmName(ids[0])}或${realmName(ids[1])}互市` : `与 ${n} 个外国互市`,
+    test: (st, f) => farMarts(st, f, ids) >= n, prog: (st, f) => [farMarts(st, f, ids), n],
+  }),
+  fiefs: (n: number): Goal => ({ text: `册封 ${n} 个外国`, test: (st, f) => fiefs(st, f) >= n, prog: (st, f) => [fiefs(st, f), n] }),
+  farAux: (): Goal => ({ text: '军中有外国借来的兵', test: (st, f) => auxOf(st, f).some((a) => isFar(a.aux!.of)) }),
   and: (...gs: Goal[]): Goal => ({ text: gs.map((g) => g.text).join('，且'), test: (st, f) => gs.every((g) => g.test(st, f)), fail: (st, f) => gs.some((g) => !!g.fail?.(st, f)) }),
   or: (...gs: Goal[]): Goal => ({ text: gs.map((g) => g.text).join('，或'), test: (st, f) => gs.some((g) => g.test(st, f)), fail: (st, f) => gs.every((g) => !!g.fail?.(st, f)) }),
 };
@@ -78,10 +92,15 @@ const NAMES: Record<string, string> = {
   tianfeng: '田丰', jushou: '沮授', yuanshang: '袁尚', yuantan: '袁谭', zhouyu: '周瑜', sunce: '孙策',
 };
 const nameOf = (id: string) => NAMES[id] ?? id;
+const realmName = (id: string) => TRIBE[id].name;
+const metOf = (st: GameState, f: FacId, ids: string[]) => metList(st, f).filter((t) => ids.includes(t)).length;
+const farMarts = (st: GameState, f: FacId, ids: string[]) => martsOf(st, f).filter((t) => isFar(t) && (!ids.length || ids.includes(t))).length;
+const fiefs = (st: GameState, f: FacId) => FAR_IDS.filter((t) => fiefOf(st, t) === f).length;
 const dead = (st: GameState, id: string) => { const c = char(st, id); return !c || c.status === 'dead'; };
 const people = (st: GameState, f: FacId) => st.chars.filter((c) => c.fac === f && c.status === 'active').length;
 const batt = (st: GameState, f: FacId) => armiesOf(st, f).reduce((s, a) => s + size(a), 0);
 const impN = (st: GameState, f: FacId, imps: string[]) => countiesOf(st, f).reduce((s, c) => s + c.tiles.filter((t) => t.imp && imps.includes(t.imp) && t.lvl > 0).length, 0);
+const zhous = (st: GameState, f: FacId) => new Set(countiesOf(st, f).filter((c) => c.kind === 'seat').map((c) => c.zhou)).size;
 const avgOrder = (st: GameState, f: FacId) => { const cs = countiesOf(st, f); return cs.length ? cs.reduce((s, c) => s + c.order, 0) / cs.length : 0; };
 
 const M = (id: string, tree: string, name: string, x: number, y: number, turns: number, desc: string, reward: Reward, o: Partial<MissionDef> = {}): MissionDef =>
@@ -113,6 +132,13 @@ export const MISSIONS: MissionDef[] = [
   M('g_wang', '*', '南面称王', 2, 5, 4, '加九锡，建王号。', { prestige: 20, perm: { label: '王业', mods: { coin: 0.05 } } }, { req: ['g_gong'], goal: G.rank(2) }),
   M('g_di', '*', '承天受命', 2, 6, 4, '受禅登坛，改元建号。', { perm: { label: '天命', mods: { legit: 1, loyalty: 5 } } }, { req: ['g_wang'], goal: G.rank(3) }),
   M('g_tong', '*', '混一宇内', 1, 6, 4, '四海一家，天下归心。', { perm: { label: '混一宇内', mods: { grain: 0.1, coin: 0.1 } } }, { req: ['g_34'], goal: G.seats(60) }),
+  // 后期大目标（v1.7）：称帝、坐大以后还有事可做
+  M('g_jiuzhou', '*', '囊括九州', 0, 6, 6, '包举宇内，囊括四海，并吞八荒。', { prestige: 20, perm: { label: '囊括九州', mods: { forceLimit: 0.1, notCore: 5 } } }, { req: ['g_34'], goal: G.zhouN(9), minYear: 205 }),
+  M('g_lvling', '*', '修订律令', 3, 5, 6, '删繁就简，定新律十八篇，天下有法可依。', { legit: 10, perm: { label: '新律', mods: { order: 5, coin: 0.05 } } }, { reqAny: ['g_tianzi', 'g_gong'], goal: G.and(G.techs(24), G.bld(6, 'academy')), minYear: 210 }),
+  M('g_wanguo', '*', '万国来朝', 4, 4, 6, '四夷宾服，远国重译而至。', { prestige: 30, perm: { label: '万国来朝', mods: { tribute: 0.25, opinion: 10 } } }, { req: ['g_chao'], goal: G.vassals(4) }),
+  M('g_wenzhi', '*', '偃武修文', 3, 6, 8, '天下渐定，归马于华山之阳，放牛于桃林之野。', { perm: { label: '偃武修文', mods: { sci: 0.15, upkeep: -0.15, order: 5 } } }, { req: ['g_di'], goal: G.and(G.peace(), G.order(65)) }),
+  M('g_fengshan', '*', '封禅泰山', 2, 7, 4, '登泰山，筑坛祭天；降禅梁父，祭地。告成功于天地。', { prestige: 60, legit: 20, perm: { label: '封禅', mods: { legit: 1, loyalty: 5, order: 5 } } }, { req: ['g_di'], goal: G.and(G.own('taishan'), G.seats(50)) }),
+  M('g_dazhi', '*', '天下大治', 1, 7, 8, '仓廪实而知礼节，衣食足而知荣辱。', { perm: { label: '天下大治', mods: { growth: 0.2, grain: 0.1, coin: 0.1 } } }, { reqAny: ['g_tong', 'g_wenzhi'], goal: G.and(G.order(75), G.grain(5000)) }),
 
   // ———— 刘备：兴复汉室 ————
   M('lb_taoyuan', 'liubei', '桃园结义', 2, 0, 2, '“不求同年同月同日生，但愿同年同月同日死。”', { legit: 5, perm: { label: '桃园之义', mods: { loyalty: 5 } } }),
@@ -199,14 +225,27 @@ export const MISSIONS: MissionDef[] = [
   M('hj_heishan', 'huangjin', '黑山之众', 3, 2, 4, '联络张燕，合黑山百万之众。', { man: 10, perm: { label: '黑山', mods: { def: 0.05 } } }, { req: ['hj_sanshiliu'], goal: G.or(G.own('heishan'), G.ally()) }),
   M('hj_jiandu', 'huangjin', '定都钜鹿', 2, 3, 4, '以钜鹿为都，立天公将军之号。（幻想线）', { perm: { label: '天公之都', mods: { order: 5 } } }, { req: ['hj_huangtian'], goal: G.own('julu'), fantasy: true }),
   M('hj_taiping2', 'huangjin', '太平世界', 2, 4, 6, '人人均平，天下太平。（幻想线）', { perm: { label: '太平世界', mods: { grain: 0.1, order: 5, legit: 1 } } }, { req: ['hj_jiandu'], goal: G.seats(30), fantasy: true }),
+
+  // ———— 异域之志：和外国打交道，哪家都能走 ————
+  M('w_yiguan', 'wai', '置译馆', 2, 0, 2, '通外国，先得有人听得懂外国话。募译长，备符节，在城南留出几间客舍。', { coin: 60, perm: { label: '译馆', mods: { opinion: 5 } } }),
+  M('w_zaokong', 'wai', '凿空', 2, 1, 4, '张骞出使，十三年才回来，去时百余人，回来只剩两个。路总要有人先走一遍。', { prestige: 8, coin: 120 }, { req: ['w_yiguan'], goal: G.metAny(1) }),
+  M('w_xiyu', 'wai', '西域故道', 1, 2, 4, '驿亭多已坍了，井还在。沿着旧路往西，看看还有谁记得汉家。', { horse: 6, perm: { label: '西域道通', mods: { horse: 1 } } }, { req: ['w_zaokong'], goal: G.met(2, 'wusun', 'dawan', 'kangju') }),
+  M('w_zhanghai', 'wai', '涨海帆樯', 3, 2, 4, '候着北风出海，候着南风回来。海商走惯了的路，使者也走得。', { coin: 150, perm: { label: '涨海通航', mods: { routeC: 0.1 } } }, { req: ['w_zaokong'], goal: G.met(2, 'wo', 'linyi', 'funan') }),
+  M('w_tianma', 'wai', '天马西来', 0, 3, 4, '孝武皇帝为了几十匹好马，两次兴兵大宛。如今不必打，拿丝绢去换便是。', { horse: 10, perm: { label: '天马', mods: { cav: 0.05 } } }, { req: ['w_xiyu'], goal: G.marts(1, 'dawan', 'wusun') }),
+  M('w_fojing', 'wai', '白马驮经', 1, 3, 4, '永平年间，白马驮着佛经进了洛阳。再去西边问一问，那书里到底说了些什么。', { order: 5, perm: { label: '远来的经卷', mods: { order: 2 } } }, { req: ['w_xiyu'], goal: G.met(1, 'guishuang', 'tianzhu') }),
+  M('w_mingzhu', 'wai', '明珠翠羽', 3, 3, 4, '象牙、明珠、翠羽、沉香，从前只在宫里见得到，如今要让它们上市。', { coin: 200, perm: { label: '远物入市', mods: { coin: 0.04 } } }, { req: ['w_zhanghai'], goal: G.marts(3) }),
+  M('w_congzheng', 'wai', '诸国从征', 4, 3, 4, '班超在西域三十一年，手下的汉兵从没多过两千，仗大半是借诸国的兵打的。', { prestige: 10, perm: { label: '诸国从征', mods: { att: 0.03 } } }, { req: ['w_zhanghai'], goal: G.farAux() }),
+  M('w_ganying', 'wai', '甘英未竟', 1, 4, 6, '永元九年，甘英走到条支海边，船家说这海顺风要走三个月，逆风要走两年，他便回来了。这一回，再往前走。（幻想线）', { prestige: 25, perm: { label: '亲见大秦', mods: { sci: 0.1 } } }, { reqAny: ['w_tianma', 'w_fojing'], goal: G.met(1, 'daqin'), fantasy: true }),
+  M('w_shoufeng', 'wai', '诸国受封', 3, 4, 4, '刻金印，制紫绶，写明是哪一国的王。隔着几万里，他们也愿意要这一方印。', { prestige: 15, legit: 10, perm: { label: '外藩受封', mods: { legit: 0.5 } } }, { reqAny: ['w_mingzhu', 'w_congzheng'], goal: G.fiefs(3) }),
+  M('w_tu', 'wai', '四海图成', 2, 5, 6, '使者们带回来的里数、山川、物产，拼在一张大帛上。帛的边上还空着，留给以后的人。', { prestige: 30, perm: { label: '四海图', mods: { sci: 0.1, coin: 0.05, routeC: 0.1 } } }, { reqAny: ['w_ganying', 'w_shoufeng'], goal: G.metAny(8) }),
 ];
 export const MISSION = Object.fromEntries(MISSIONS.map((m) => [m.id, m])) as Record<string, MissionDef>;
 /** 互斥是双向的 */
 const EXCL = new Map<string, Set<string>>();
 for (const m of MISSIONS) for (const x of m.excl ?? []) { (EXCL.get(m.id) ?? EXCL.set(m.id, new Set()).get(m.id)!).add(x); (EXCL.get(x) ?? EXCL.set(x, new Set()).get(x)!).add(m.id); }
 
-/** 一家能看到的任务：自家的树 + 通用树 */
-export const treesOf = (f: FacId) => [...(MISSIONS.some((m) => m.tree === f) ? [f] : []), '*'];
+/** 一家能看到的任务：自家的树 + 通用树 + 异域之志 */
+export const treesOf = (f: FacId) => [...(MISSIONS.some((m) => m.tree === f) ? [f] : []), '*', 'wai'];
 export type MStatus = 'done' | 'active' | 'open' | 'locked' | 'excluded' | 'unavail';
 export function missionStatus(st: GameState, f: FacId, id: string): MStatus {
   const F = st.facs[f];
@@ -256,7 +295,7 @@ export function rewardLines(r: Reward): string[] {
   if (r.free) out.push(`在野名士${'〇一二三四五六七八九十'[Math.min(10, r.free)]}人来投`);
   if (r.army) out.push(`精兵：${r.army.name}（${[r.army.inf && `${r.army.inf}营步卒`, r.army.arc && `${r.army.arc}营弓弩手`, r.army.cav && `${r.army.cav}营骑`].filter(Boolean).join('、')}）`);
   if (r.claims?.length) out.push(`宣称 ${r.claims.length} 郡：${r.claims.slice(0, 4).map(cname).join('、')}${r.claims.length > 4 ? '等' : ''}（宣战有名，攻下即为故地）`);
-  if (r.land?.length) out.push(`得地：${r.land.map(cname).join('、')}`);
+  if (r.land?.length) out.push(`宣称${r.land.map(cname).join('、')}，两年内当地招抚更易成`);
   if (r.order) out.push(`各郡民心 +${r.order}`);
   if (r.text) out.push(r.text);
   return out;
@@ -302,11 +341,12 @@ export function applyReward(st: GameState, f: FacId, m: MissionDef) {
     if (loc) spawnArmy(st, f, loc, r.army.inf, r.army.cav, r.army.arc, g, r.army.morale ?? 75);
   }
   for (const id of r.claims ?? []) if (!F.claims.includes(id)) F.claims.push(id);
+  // 任务不白送城：给的是名分（宣称）和人心（该州招抚更易成）
   for (const id of r.land ?? []) {
     const c = county(st, id);
-    const o = st.facs[c.owner];
-    if (c.owner === 'none' || o?.court || o?.overlord === f) transfer(st, id, f);
-    else if (!F.claims.includes(c.jun)) F.claims.push(c.jun);
+    if (c.owner === f) continue;
+    if (!F.claims.includes(c.jun)) F.claims.push(c.jun);
+    anfu(st, f, c.zhou, 8);
   }
   if (r.order) for (const c of countiesOf(st, f)) c.order = Math.min(100, c.order + r.order);
   r.fn?.(st, f);
@@ -349,9 +389,9 @@ export function missionTick(st: GameState) {
 export function aiMission(st: GameState, f: FacId) {
   const F = st.facs[f];
   if (F.mission || F.court) return;
-  const open = MISSIONS.filter((m) => treesOf(f).includes(m.tree) && missionStatus(st, f, m.id) === 'open');
+  const open = MISSIONS.filter((m) => m.tree !== 'wai' && treesOf(f).includes(m.tree) && missionStatus(st, f, m.id) === 'open' && !m.fantasy); // 电脑不走幻想线，免得挡住史实事件；异域之志也只留给玩家
   if (!open.length) return;
-  const score = (m: MissionDef) => (m.goal ? (m.goal.test(st, f) ? 3 : m.goal.prog ? (m.goal.prog(st, f)[0] / Math.max(1, m.goal.prog(st, f)[1])) * 2 : 0.5) : 2.5) + (m.tree === f ? 0.5 : 0) - (m.fantasy ? 0.8 : 0) - m.y * 0.05;
+  const score = (m: MissionDef) => (m.goal ? (m.goal.test(st, f) ? 3 : m.goal.prog ? (m.goal.prog(st, f)[0] / Math.max(1, m.goal.prog(st, f)[1])) * 2 : 0.5) : 2.5) + (m.tree === f ? 0.5 : 0) - m.y * 0.05;
   open.sort((a, b) => score(b) - score(a));
   if (score(open[0]) < 1) return;
   startMission(st, f, open[0].id);

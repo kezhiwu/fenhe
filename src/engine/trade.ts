@@ -2,6 +2,7 @@
 // 物产：各地特产，天下按供需定价；有一处产地就有加成，产地每季按价钱入钱（有市坊更多）。
 // 商路：有市坊的郡县通往本国或不在交战的别国郡县，按路程、市坊、对方缺的物产赚钱；外邦商路两家都得利、增进好感；开战即断。
 // 奇观：古迹开局就在，可修缮；营造类天下只有一家能建成，建成后谁占了那座城归谁。
+import { isFar } from '../data/tribes';
 import { GOOD_IDS, GOOD_SITES, GOODS, WONDER, WONDERS, type GoodId, type WonderDef } from './tradedata';
 import { neighbors } from './map';
 import { dropMods, mod } from './mods';
@@ -28,7 +29,7 @@ function market(st: GameState) {
   const S: Record<GoodId, number> = { salt: 0, iron: 0, horse: 0, silk: 0, copper: 0 };
   const size = new Map<FacId, number>();
   for (const c of st.counties) {
-    if (c.owner === 'none') continue;
+    if (c.owner === 'none' || isFar(c.owner)) continue; // 远方外国不在汉地的市价里
     size.set(c.owner, (size.get(c.owner) ?? 0) + 1);
     if (!c.good) continue;
     S[c.good]++;

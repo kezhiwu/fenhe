@@ -1,26 +1,34 @@
 // 开局、回合结算、胜负
+import { counselTick } from './counsel';
 import { CHARS } from '../data/world';
 import { ensureEstates, estateTick } from './estates';
 import { LIFE, NEW_CHARS } from '../data/people';
 import { EARLY_CHARS, EARLY_DEBUT, EARLY_FATHER, PROV } from '../data/people_early';
 import { ownerIn, scenarioById, type Scenario } from '../data/scenarios';
 import { SITES, type Site } from '../data/sites';
+import { foreignTick } from './foreign';
+import { tribeTick } from './tribe';
+import { HOME_TRIBE, TRIBE, TRIBE_CHARS } from '../data/tribes';
 import { aiTurn, autoBuild } from './ai';
 import { TERRAIN } from './content';
-import { applyEconomy, has, techCost } from './econ';
+import { applyEconomy, has, takeBuilt, techCost } from './econ';
 import { charsTick, diploTick, runScheme, setAdvisor, setGovernor } from './diplo';
 import { checkEvents, resolveWuchao } from './events';
 import { MISSION, missionTick } from './missions';
 import { addBuff } from './mods';
-import { emperorTick, lifeTick, vassalTick } from './life';
+import { emperorTick, genChar, lifeTick, vassalTick } from './life';
 import { courtTick } from './court';
 import { makeFaction } from './factions';
 import { terrainAt, tilePos } from './map';
 import { RULES as R } from './rules';
 import type { Character, County, FacId, Faction, GameState, ImpId, Terrain, Tile } from './types';
-import { armiesOf, countiesOf, dateOf, facName, rel, turnOf } from './util';
+import { armiesOf, char, countiesOf, dateOf, facName, rel, turnOf, yearOf } from './util';
 import { resolveMilitary } from './war';
-import { frontOrders } from './fronts';
+import { arriveNotes, marchOrders } from './march';
+import { guestTick } from './guest';
+import { wooTick } from './woo';
+import { blocSeats, summonTick, totalSeats } from './closing';
+import { annalTick } from './annals';
 import { threatTick } from './peace';
 import { initTrade, tradeTick } from './trade';
 import { initName } from './names';
@@ -65,7 +73,8 @@ function makeCounty(site: Site, capitals: Set<string>): County {
   }
   const blds: County['blds'] = {};
   const cap = capitals.has(id);
-  if (cap) Object.assign(blds, { walls: 2, market: 1, granary: 1, office: 1 });
+  if (cap && kind === 'tribe') Object.assign(blds, { walls: 1, market: 1, granary: 1 });
+  else if (cap) Object.assign(blds, { walls: 2, market: 1, granary: 1, office: 1 });
   else if (kind === 'pass' || kind === 'fort') blds.walls = 2;
   else if (kind !== 'tribe') {
     if (pop >= 4 || kind === 'seat' && pop >= 3) blds.walls = 1;
@@ -75,7 +84,7 @@ function makeCounty(site: Site, capitals: Set<string>): County {
   return {
     id, name, jun, junName, kind, zhou, seat, note, lon, lat, owner, core: owner, pop, growth: 0,
     housing: kind === 'tribe' ? pop + 1 : kind === 'pass' || kind === 'fort' ? pop + 2 : Math.min(12, pop + 2 + Math.floor(rivers / 2)),
-    order: cap ? 72 : kind === 'tribe' ? 30 : owner === 'none' ? 40 : 60, tiles, blds, queue: [], terrain,
+    order: cap ? 72 : kind === 'tribe' ? (HOME_TRIBE[id] === owner ? 65 : 30) : owner === 'none' ? 40 : 60, tiles, blds, queue: [], terrain,
   };
 }
 
@@ -118,7 +127,7 @@ export function buildChars(sc: Scenario): Character[] {
     const d = early ? EARLY_DEBUT[id] : undefined;
     put(ch, d?.[0] ?? debut, d ? d[1] : hint);
   }
-  for (const [id, name, lead, war, wit, pol, loyMod, born, dies, debut, hint, father, traits, note, zz, yy] of EARLY_CHARS) {
+  for (const [id, name, lead, war, wit, pol, loyMod, born, dies, debut, hint, father, traits, note, zz, yy] of [...EARLY_CHARS, ...TRIBE_CHARS]) {
     const ch: Character = { id, name, fac: 'none', lead, war, wit, pol, loyalty: 70 + Math.min(20, loyMod), loyMod, note, status: 'free', born, dies, father, traits: [...(traits ?? [])], zz, yy };
     put(ch, debut, hint);
   }
@@ -201,22 +210,64 @@ export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random
   return st;
 }
 
+/** 旧档补上后来添画的地方：天下全图里的新地点、三韩西域诸部和远方外国 */
+export function widenWorld(st: GameState) {
+  const have = new Set(st.counties.map((c) => c.id));
+  const add = SITES.filter((s) => !have.has(s.id));
+  if (!add.length) return;
+  const sc = scenarioById(st.scenario);
+  const caps = new Set(sc.facs.map((f) => f.capital));
+  const fresh = sc.facs.filter((d) => !st.facs[d.id] && TRIBE[d.id]?.sites.every((s) => !have.has(s)));
+  for (const s of add) { const o = ownerIn(sc, s); st.counties.push(makeCounty({ ...s, owner: fresh.some((d) => d.id === o) || (TRIBE[o]?.far && st.facs[o]?.alive) ? o : 'none' }, caps)); }
+  const pos = new Map(SITES.map((s, i) => [s.id, i]));
+  st.counties.sort((a, b) => pos.get(a.id)! - pos.get(b.id)!);
+  const known = new Set(st.chars.map((c) => c.id)), year = yearOf(st.turn), ids = new Set(fresh.map((d) => d.id));
+  for (const ch of buildChars(sc)) {
+    if (known.has(ch.id) || !ch.hint || !ids.has(ch.hint)) continue;
+    if (ch.dies < year) { ch.status = 'dead'; ch.fac = 'none'; } else if ((ch.debut ?? 9999) <= year) { ch.status = 'active'; ch.fac = ch.hint; }
+    st.chars.push(ch);
+  }
+  for (const d of fresh) {
+    const F = (st.facs[d.id] = makeFaction(d, TRIBE[d.id].sites.length, [], year));
+    if (char(st, F.ruler)?.status !== 'active') F.ruler = st.chars.find((c) => c.fac === d.id && c.status === 'active')?.id ?? '';
+    if (!F.ruler) { const ch = genChar(st, d.id, { age: 35 }); ch.name = TRIBE[d.id].chief; F.ruler = ch.id; }
+    initName(st, F, d.name);
+    ensureEstates(st, F);
+    for (const [f, g, loc, inf, cav, arc] of sc.armies) if (f === d.id) st.armies.push({ id: 'a' + st.nextId++, fac: f, gen: char(st, g)?.fac === f ? g : undefined, inf, cav, arc, morale: 80, loc, order: { k: 'hold' } });
+  }
+  initTrade(st);
+}
+
 export function mutate(st: GameState, fn: (s: GameState) => void): GameState {
   const s = structuredClone(st);
   fn(s);
   return s;
 }
 
+/** 一季的结算。玩家有大仗要打时，界面先走 openTurn，问过打法（tactics.ts councils/decide）再走 closeTurn */
 export function endTurn(st0: GameState, opts: { aiAll?: boolean } = {}): GameState {
+  return closeTurn(openTurn(st0, opts), opts);
+}
+/** 前半：各家下令、用间、出使，兵马到了城下，还没开打 */
+export function openTurn(st0: GameState, opts: { aiAll?: boolean } = {}): GameState {
   const st = structuredClone(st0);
   if (st.over) return st;
+  takeBuilt();
   if (opts.aiAll) { st.pending = []; }
   const order = Object.keys(st.facs).filter((f) => st.facs[f].alive);
   for (const f of order) if (f !== st.player || opts.aiAll) aiTurn(st, f);
   if (st.auto && !opts.aiAll) autoBuild(st, st.player, 60);
-  if (!opts.aiAll) frontOrders(st, st.player);
+  if (!opts.aiAll) marchOrders(st, st.player);
   for (const f of order) if (st.facs[f].scheme) runScheme(st, f);
-  const battles = resolveMilitary(st);
+  for (const f of order) if (st.facs[f].woo) wooTick(st, f);
+  for (const f of order) if (st.facs[f].summon) summonTick(st, f);
+  return st;
+}
+/** 后半：开打，结算钱粮人事（直接改传进来的 st） */
+export function closeTurn(st: GameState, opts: { aiAll?: boolean } = {}): GameState {
+  if (st.over) return st;
+  const battles = resolveMilitary(st, !opts.aiAll);
+  if (!opts.aiAll) arriveNotes(st, st.player);
   resolveWuchao(st);
   const facs: NonNullable<GameState['report']>['facs'] = {};
   for (const f of Object.keys(st.facs)) if (st.facs[f].alive) facs[f] = applyEconomy(st, f);
@@ -227,42 +278,43 @@ export function endTurn(st0: GameState, opts: { aiAll?: boolean } = {}): GameSta
   charsTick(st);
   courtTick(st);
   vassalTick(st);
+  guestTick(st, opts.aiAll);
+  tribeTick(st, opts.aiAll);
+  foreignTick(st, opts.aiAll);
   emperorTick(st);
   const turn = st.turn;
   st.turn += 1;
   lifeTick(st);
   missionTick(st);
   checkEvents(st, opts.aiAll);
-  st.report = { turn, battles, notes: st.log.filter((l) => l.turn === turn).map((l) => l.text), facs };
+  st.report = { turn, battles, notes: st.log.filter((l) => l.turn === turn).map((l) => l.text), facs, built: takeBuilt() };
+  if (!opts.aiAll) counselTick(st);
+  annalTick(st, battles);
   checkOver(st);
   return st;
 }
 
-/** 一家及其附庸据有的郡（不含塞外部族） */
-export function blocSeats(st: GameState, f: FacId) {
-  return st.counties.filter((c) => c.kind === 'seat' && (c.owner === f || st.facs[c.owner]?.overlord === f)).length;
-}
-export const totalSeats = (st: GameState) => st.counties.filter((c) => c.kind === 'seat').length;
+export { blocSeats, totalSeats };
 
 export function checkOver(st: GameState) {
   const me = st.player;
   const F = st.facs[me];
   const mine = countiesOf(st, me);
   if (!F.alive || (mine.length === 0 && armiesOf(st, me).length === 0)) {
-    st.over = { win: false, title: '势力覆灭', text: mine.length ? `${F.name}的最后一座城池也已失守。` : `${F.name}兵马散尽，无处容身。` };
+    st.over = { win: false, title: '势力覆灭', kind: 'fall', text: mine.length ? `${F.name}的最后一座城池也已失守。` : `${F.name}兵马散尽，无处容身。` };
     return;
   }
   const all = totalSeats(st);
   const need = Math.ceil(all * R.unifyShare);
   const { year } = dateOf(st.turn - 1);
   if (blocSeats(st, me) >= need) {
-    st.over = { win: true, title: '一统天下', text: `公元 ${year} 年，${F.name}据有天下 ${blocSeats(st, me)} 郡（共 ${all} 郡），四海归一。用时 ${st.turn - st.t0} 季。` };
+    st.over = { win: true, title: '一统天下', kind: 'unify', text: `公元 ${year} 年，${F.name}据有天下 ${blocSeats(st, me)} 郡（共 ${all} 郡），四海归一。用时 ${st.turn - st.t0} 季。` };
     return;
   }
   for (const o of Object.keys(st.facs)) {
     if (o === me || !st.facs[o].alive || st.facs[o].overlord || st.facs[o].court) continue; // 汉室朝廷名义上领有天下，不算一统
     if (blocSeats(st, o) >= need) {
-      st.over = { win: false, title: '天下归于他人', text: `公元 ${year} 年，${facName(st, o)}据有天下 ${blocSeats(st, o)} 郡，大势已定。${F.name}据有 ${blocSeats(st, me)} 郡。` };
+      st.over = { win: false, title: '天下归于他人', kind: 'other', text: `公元 ${year} 年，${facName(st, o)}据有天下 ${blocSeats(st, o)} 郡，大势已定。${F.name}据有 ${blocSeats(st, me)} 郡。` };
       return;
     }
   }
@@ -271,7 +323,7 @@ export function checkOver(st: GameState) {
     const pos = rank.findIndex((x) => x.o === me) + 1;
     const top = rank.slice(0, 3).map((x) => `${facName(st, x.o)} ${x.n} 郡`).join('、');
     st.over = {
-      win: pos === 1,
+      win: pos === 1, kind: 'time',
       title: pos === 1 ? '天下第一' : pos <= 3 ? '鼎足一方' : '偏安一隅',
       text: `到了公元 280 年冬，天下仍未一统。${F.name}据有 ${blocSeats(st, me)} 郡，列第 ${pos}。前三：${top}。`,
     };

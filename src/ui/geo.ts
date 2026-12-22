@@ -2,10 +2,21 @@
 import { Delaunay } from 'd3-delaunay';
 import { MOUNTAINS, OLD_LAKES } from '../data/world';
 import { SITES } from '../data/sites';
-import { FAR_WILDS } from '../data/xian';
+import { FAR_MOUNTAINS, FAR_WILDS } from '../data/lands';
 import { LAND, NE_LAKES, P, RIVERS, WORLD_H, WORLD_W, type Pt } from '../engine/map';
 
 export { P, WORLD_H, WORLD_W };
+/** 全图竖着切成几条：左右循环时，每条各自挪到离视野最近的那一圈；看不见的不画 */
+export const NS = 8, SW = WORLD_W / NS;
+export const stripOf = (x: number) => Math.max(0, Math.min(NS - 1, Math.floor(x / SW)));
+/** 一条里的东西和它的左右边界（地图单位） */
+export interface Chunk<T> { k: number; x0: number; x1: number; it: T[] }
+/** 按横坐标分条；pad 是文字、箭头这类伸出去的宽度 */
+export function chunk<T>(items: T[], xOf: (t: T) => number, pad = 0): Chunk<T>[] {
+  const out: Chunk<T>[] = [];
+  for (const t of items) { const x = xOf(t), k = stripOf(x); const c = (out[k] ??= { k, x0: x, x1: x, it: [] }); c.it.push(t); if (x < c.x0) c.x0 = x; if (x > c.x1) c.x1 = x; }
+  return out.filter(Boolean).map((c) => ({ ...c, x0: c.x0 - pad, x1: c.x1 + pad }));
+}
 export const f1 = (v: number) => v.toFixed(1);
 export const fp = (p: Pt) => `${f1(p[0])},${f1(p[1])}`;
 export function rng(seed: number) {
@@ -37,6 +48,20 @@ export function smooth(pts: Pt[]): string {
   return d;
 }
 
+/** 用两条竖线裁多边形 */
+function clipX(r: Pt[], x0: number, x1: number): Pt[] {
+  const cut = (ps: Pt[], x: number, keep: (v: number) => boolean) => {
+    const out: Pt[] = [];
+    for (let i = 0; i < ps.length; i++) {
+      const a = ps[i], b = ps[(i + 1) % ps.length], ia = keep(a[0]), ib = keep(b[0]);
+      if (ia) out.push(a);
+      if (ia !== ib) out.push([x, a[1] + ((b[1] - a[1]) * (x - a[0])) / (b[0] - a[0])]);
+    }
+    return out;
+  };
+  return cut(cut(r, x0, (v) => v >= x0), x1, (v) => v <= x1);
+}
+
 export interface Site { kind: 'county' | 'wild'; id: string; name: string; x: number; y: number }
 export interface Geo {
   sites: Site[];
@@ -44,11 +69,13 @@ export interface Geo {
   cells: string[];
   centroid: Pt[];
   edges: { d: string; a: number; b: number }[];
-  land: string;
-  lakes: string[];
+  /** 每条里的格子范围，和裁这几格用的陆地 */
+  strips: { k: number; x0: number; x1: number; land: string; cells: number[]; edges: number[] }[];
+  coast: { d: string; k: number; x0: number; x1: number }[];
+  lakes: { d: string; x: number }[];
   oldLakes: { name: string; x: number; y: number; rx: number; ry: number }[];
-  rivers: { d: string; w: number; name: string; label?: Pt }[];
-  peaks: { d: string; shade: string; y: number; c: string; cs: string; cun: string; h: number }[];
+  rivers: { d: string; w: number; name: string; label?: Pt; x0: number; x1: number }[];
+  peaks: { x: number; y: number; c: string; cs: string; cun: string; h: number }[];
 }
 let GEO: Geo | null = null;
 export function geo(): Geo {
@@ -64,12 +91,13 @@ export function geo(): Geo {
   const pts: Pt[] = [...sites.map((s) => [s.x, s.y] as Pt), ...ghosts];
   const vor = Delaunay.from(pts).voronoi([-80, -80, WORLD_W + 80, WORLD_H + 80]);
   const key = (p: Pt) => `${p[0].toFixed(2)},${p[1].toFixed(2)}`;
+  const box: [number, number][] = []; // 每格的左右边界
   const emap = new Map<string, { pts: Pt[]; cells: number[] }>();
   const cells: string[] = [];
   const centroid: Pt[] = [];
   sites.forEach((s, i) => {
     const poly = vor.cellPolygon(i) as Pt[] | null;
-    if (!poly) { cells.push(''); centroid.push([s.x, s.y]); return; }
+    if (!poly) { cells.push(''); centroid.push([s.x, s.y]); box.push([s.x, s.x]); return; }
     const seq: Pt[] = [];
     let cx = 0, cy = 0;
     for (let j = 0; j < poly.length - 1; j++) {
@@ -90,20 +118,41 @@ export function geo(): Geo {
       seq.push(...ps.slice(0, -1));
     }
     cells.push('M' + seq.map(fp).join('L') + 'Z');
+    box.push([Math.min(...seq.map((q) => q[0])), Math.max(...seq.map((q) => q[0]))]);
     centroid.push([cx / (poly.length - 1), cy / (poly.length - 1)]);
   });
   const edges = [...emap.values()].filter((e) => e.cells.length === 2 && e.cells.every((c) => c < sites.length)).map((e) => ({ d: 'M' + e.pts.map(fp).join('L'), a: e.cells[0], b: e.cells[1] }));
-  const land = LAND.map((ring) => 'M' + ring.map(([lo, la]) => fp(P(lo, la))).join('L') + 'Z').join('');
-  const lakes = NE_LAKES.map((l) => 'M' + l.pts.map(([lo, la]) => fp(P(lo, la))).join('L') + 'Z');
+  const rings = LAND.map((ring) => ring.map(([lo, la]) => P(lo, la)));
+  // 分条：格子按城的位置归条，每条用自己那一段陆地来裁
+  const strips = Array.from({ length: NS }, (_, k) => {
+    const own = sites.map((_, i) => i).filter((i) => cells[i] && stripOf(sites[i].x) === k);
+    const x0 = Math.max(-40, Math.min(...own.map((i) => box[i][0]))), x1 = Math.min(WORLD_W + 40, Math.max(...own.map((i) => box[i][1])));
+    if (!own.length) return null;
+    return { k, x0, x1, cells: own, edges: edges.map((_, i) => i).filter((i) => stripOf(sites[edges[i].a].x) === k), land: rings.map((r) => clipX(r, x0 - 2, x1 + 2)).filter((r) => r.length > 2).map((r) => 'M' + r.map(fp).join('L') + 'Z').join('') };
+  }).filter((x) => x !== null);
+  // 海岸线也分条，免得远在天边的海岸也跟着描
+  const coastBy: string[][] = Array.from({ length: NS }, () => []);
+  for (const r of rings) {
+    let run: Pt[] = [], rk = -1;
+    const flush = () => { if (run.length > 1) coastBy[rk].push('M' + run.map(fp).join('L')); };
+    for (let i = 0; i < r.length - 1; i++) {
+      const k = stripOf((r[i][0] + r[i + 1][0]) / 2);
+      if (k !== rk) { flush(); run = [r[i]]; rk = k; }
+      run.push(r[i + 1]);
+    }
+    flush();
+  }
+  const coast = coastBy.map((d, k) => ({ d: d.join(''), k, x0: k * SW - 60, x1: (k + 1) * SW + 60 })).filter((c) => c.d);
+  const lakes = NE_LAKES.map((l) => ({ d: 'M' + l.pts.map(([lo, la]) => fp(P(lo, la))).join('L') + 'Z', x: P(...l.pts[0])[0] }));
   const oldLakes = OLD_LAKES.map((l) => { const [x, y] = P(l.lon, l.lat); return { name: l.name, x, y, rx: l.rx * 40 * 0.857, ry: l.ry * 40 }; });
   const rivers = RIVERS.map((r, i) => {
     const p = r.pts.map(([lo, la]) => P(lo, la));
     const wig: Pt[] = [];
     p.forEach((q, j) => { wig.push(q); if (j < p.length - 1) wig.push(...jitter(q, p[j + 1], 0.1, 1, rng(hash('r' + i + '-' + j)))); });
-    return { d: smooth(wig), w: r.w * 0.55, name: r.name, label: r.label ? P(...r.label) : undefined };
+    return { x0: Math.min(...p.map((q) => q[0])), x1: Math.max(...p.map((q) => q[0])), d: smooth(wig), w: r.w * 0.55, name: r.name, label: r.label ? P(...r.label) : undefined };
   });
   const peaks: Geo['peaks'] = [];
-  MOUNTAINS.forEach((m, mi) => {
+  [...MOUNTAINS, ...FAR_MOUNTAINS].forEach((m, mi) => {
     const rand = rng(hash('m' + mi));
     const ps = m.pts.map(([lo, la]) => P(lo, la));
     for (let j = 0; j < ps.length - 1; j++) {
@@ -119,9 +168,7 @@ export function geo(): Geo {
           const y = a[1] + (b[1] - a[1]) * t + (rand() - 0.5) * 4 + (r ? 3.5 : 0);
           const h = 9 * s, w = 6.5 * s, tip = (rand() - 0.5) * 2 * s;
           peaks.push({
-            y,
-            d: `M${f1(x - w)},${f1(y)}L${f1(x - w * 0.35)},${f1(y - h * 0.6)}L${f1(x + tip)},${f1(y - h)}L${f1(x + w * 0.4)},${f1(y - h * 0.55)}L${f1(x + w)},${f1(y)}`,
-            shade: `M${f1(x + tip)},${f1(y - h)}L${f1(x + w * 0.4)},${f1(y - h * 0.55)}L${f1(x + w)},${f1(y)}L${f1(x + w * 0.15)},${f1(y)}Z`,
+            x, y,
             // 墨线山：曲线山脊、阴面淡墨、两三笔皴
             c: `M${f1(x - w)},${f1(y)}Q${f1(x - w * 0.62)},${f1(y - h * 0.3)} ${f1(x - w * 0.36)},${f1(y - h * 0.62)}Q${f1(x - w * 0.12)},${f1(y - h * 0.97)} ${f1(x + tip)},${f1(y - h)}Q${f1(x + w * 0.2)},${f1(y - h * 0.86)} ${f1(x + w * 0.42)},${f1(y - h * 0.52)}Q${f1(x + w * 0.7)},${f1(y - h * 0.18)} ${f1(x + w)},${f1(y)}`,
             cs: `M${f1(x + tip)},${f1(y - h)}Q${f1(x + w * 0.2)},${f1(y - h * 0.86)} ${f1(x + w * 0.42)},${f1(y - h * 0.52)}Q${f1(x + w * 0.7)},${f1(y - h * 0.18)} ${f1(x + w)},${f1(y)}L${f1(x + w * 0.05)},${f1(y)}Q${f1(x + tip * 0.4)},${f1(y - h * 0.5)} ${f1(x + tip)},${f1(y - h)}Z`,
@@ -134,7 +181,7 @@ export function geo(): Geo {
   });
   peaks.sort((p, q) => p.y - q.y);
   const index = new Map(sites.map((s, i) => [s.id, i]));
-  GEO = { sites, index, cells, centroid, edges, land, lakes, oldLakes, rivers, peaks };
+  GEO = { sites, index, cells, centroid, edges, strips, coast, lakes, oldLakes, rivers, peaks };
   return GEO;
 }
 
@@ -170,6 +217,12 @@ export const mix = (a: string, b: string, t: number) => {
   const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16));
   const pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
   return `rgb(${pa.map((x, i) => Math.round(x + (pb[i] - x) * Math.max(0, Math.min(1, t)))).join(',')})`;
+};
+/** 按 a 的浓淡叠一层正片叠底的颜色（季节色） */
+export const steep = (c: string, by: string, a: number) => {
+  const n = c[0] === '#' ? [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)) : c.slice(4, -1).split(',').map(Number);
+  const m = [1, 3, 5].map((i) => parseInt(by.slice(i, i + 2), 16));
+  return `rgb(${n.map((x, i) => Math.round(x * (1 - a + (a * m[i]) / 255))).join(',')})`;
 };
 /** 势力色先褪掉一些饱和度，再兑上纸色：淡彩铺底 */
 export const wash = (hex: string, k = 0.55, sat = 0.6) => {

@@ -2,6 +2,7 @@
 // 地盘以郡为单位按当年史实排定（县城默认随郡，可单独改），史书没写明归属的郡交给“无主”（汉官自守或豪强据守）。
 import { ALLIES, ARMIES, FACTIONS, OPINION, SUBJECTS, WARS, type FactionDef } from './world';
 import { SITES, type Site } from './sites';
+import { withTribes } from './tribes';
 
 export interface FacSpec extends FactionDef {
   court?: boolean; // 汉室朝廷：只讨伐叛逆，不吞并附庸
@@ -300,8 +301,8 @@ const S200: Scenario = {
   },
 };
 
-export const SCENARIOS: Scenario[] = [S184, S190, S200];
-export const scenarioById = (id: string) => SCENARIOS.find((s) => s.id === id) ?? S200;
+export const SCENARIOS: Scenario[] = [S184, S190, S200].map(withTribes);
+export const scenarioById = (id: string) => SCENARIOS.find((s) => s.id === id) ?? SCENARIOS[2];
 
 /** 地点在该剧本开局的主人 */
 export function ownerIn(sc: Scenario, s: Site): string {

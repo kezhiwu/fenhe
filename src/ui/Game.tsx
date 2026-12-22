@@ -1,18 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { NewsCard, PendingCard } from './EventCard';
 import { EST, EST_IDS, TIER_NAME, tierOf } from '../engine/estdata';
 import { ledger, total } from '../engine/econ';
 import { slotsOpen } from '../engine/ideas';
 import { MISSIONS, missionStatus, treesOf } from '../engine/missions';
 import { chooseEvent } from '../engine/events';
-import { endTurn, mutate } from '../engine/game';
-import { assignArmy } from '../engine/fronts';
+import { closeTurn, mutate, openTurn } from '../engine/game';
+import { councilCtx, councils, type Council } from '../engine/tactics';
+import { route, setDest, toStorm } from '../engine/march';
 import { RULES } from '../engine/rules';
-import type { GameState, ResId } from '../engine/types';
+import type { GameState, News, ResId } from '../engine/types';
+import { neighbors } from '../engine/map';
+import { whyWoo, wooOdds } from '../engine/woo';
 import { ageOf, armiesOf, char, countiesOf, county, dateOf, facName, size } from '../engine/util';
 import { canRankUp, heirCandidates, RANK_NAME } from '../engine/life';
 import { Help } from './App';
 import { Modal, Seal, tipRows } from './common';
-import { dq, dqs, hz, men, q, qs, sgn, tx } from '../engine/units';
+import { dq, dqs, hz, men, odds, q, qs, sgn, tx } from '../engine/units';
 import { tip, TipLayer } from './tip';
 import { I, RES_COLOR, RES_ICON, RES_NAME } from './icons';
 import { MapView, type MapMode, type Sel } from './MapView';
@@ -25,10 +29,20 @@ import { MuteBtn, SoundCtl } from './Sound';
 import { LangCtl } from './LangCtl';
 import { initial } from '../i18n/tr';
 import { EN, SEMI } from '../i18n/lang';
-import { Face, Portrait } from './Face';
+import { Face } from './Face';
+import { Ending } from './Ending';
+import { closings } from '../engine/closing';
+import { whyWork, workCost, WORKS } from '../engine/works';
 import { InkScene, TitleMark } from './Title';
 import { scenarioById } from '../data/scenarios';
 import { GOOD_IDS, GOODS } from '../engine/tradedata';
+import { aboutMe, Linked, useLinker, type Go } from './Linked';
+import { autosave, loadSave, prevSeason } from './saves';
+import { SaveBook, saveLabel } from './SaveBook';
+import { councilOn, endCheckOn, PlayCtl, setEndCheck } from './Prefs';
+import { BattleScroll, CouncilModal } from './Council';
+import { CounselInline, CounselModal } from './Counsel';
+import { counselText } from '../engine/counsel';
 
 const MODES: { id: MapMode; icon: string; name: string }[] = [
   { id: 'owner', icon: 'legit', name: '势力' },
@@ -43,7 +57,7 @@ const TOP_RES: ResId[] = ['grain', 'coin', 'manpower', 'prestige'];
 const MORE_RES: ResId[] = ['iron', 'horse', 'sci', 'legit'];
 
 
-export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onChange: (s: GameState) => void; onQuit: () => void; onRestart: () => void }) {
+export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameState; onChange: (s: GameState) => void; onQuit: () => void; onRestart: () => void; onLoad: (s: GameState) => void }) {
   const me = st.player;
   const F = st.facs[me];
   const [mode, setMode] = useState<MapMode>('owner');
@@ -53,9 +67,13 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
   const setSheet = (id: SheetId | null) => { if (id) lastTab[groupOf(id).id] = id; setSheet0(id); };
   const [res, setRes] = useState<ResId | null>(null);
   const [menu, setMenu] = useState(false);
+  const [gaze, setGaze] = useState(false); // 终局之后回头看地图
   const [modeOpen, setModeOpen] = useState(false);
-  const [help, setHelp] = useState(false);
+  const [help, setHelp] = useState<string | false>(false);
+  const [book, setBook] = useState(false);
+  const [check, setCheck] = useState<number | null>(null); // 入季前检查：弹出时记下是哪一季
   const [report, setReport] = useState(false);
+  const [counsel, setCounsel] = useState<number | null>(null); // 正在看第几条献策
   const [outline, setOutline] = useState(false);
   const [focus, setFocus] = useState<{ id: string; n: number } | null>(null);
   const [who, setWho] = useState<string | null>(null);
@@ -64,25 +82,60 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
   const resTip = (k: ResId) => ({ h: RES_NAME[k], s: `${q(k, F[k], true)} · 每季 ${dq(k, total(rep[k]), true)}`, rows: tipRows(rep[k], (v) => dq(k, v)), g: k });
   const selArmy = sel?.kind === 'army' ? st.armies.find((a) => a.id === sel.id) : undefined;
   const targets = useMemo(() => armyTargets(st, selArmy), [st, sel]);
+  const [far, setFar] = useState<string | null>(null); // 远行：点了哪一处，还没下令
+  const farTo = selArmy && selArmy.fac === me ? far : null;
+  const farPath = useMemo(() => { const to = farTo ?? (selArmy?.fac === me ? selArmy.dest : undefined); return selArmy && to ? route(st, selArmy, to) : null; }, [st, sel, farTo]);
+  const mates = selArmy ? armiesOf(st, me).filter((a) => a.loc === selArmy.loc && a.id !== selArmy.id) : [];
+  useEffect(() => setFar(null), [sel?.id, st.turn]);
   const d = dateOf(st.turn, st.flags.emperor === 'gone');
   const ev = st.pending[0];
-  const evCh = ev?.portrait ? (st.chars.find((c) => c.name === ev.portrait && c.status !== 'dead' && c.status !== 'unborn') ?? st.chars.find((c) => c.name === ev.portrait)) : undefined;
 
   const goCounty = (id: string, center = false) => { setSel({ kind: 'county', id }); if (center) setFocus({ id, n: Date.now() }); };
   const onCounty = (id: string) => {
     if (selArmy && targets.has(id)) {
       const how = targets.get(id)!;
-      act((s) => { const a = s.armies.find((x) => x.id === selArmy.id); if (a) { a.order = { k: how, to: id }; assignArmy(s, s.player, a.id, null); } });
+      act((s) => { const a = s.armies.find((x) => x.id === selArmy.id); if (a) { a.order = { k: how, to: id }; a.dest = undefined; a.halt = undefined; } });
+      setFar(null);
       sfx(how === 'attack' ? 'charge' : 'march');
       return;
     }
+    if (selArmy && selArmy.fac === me && id !== selArmy.loc && far !== id && route(st, selArmy, id)) { setFar(id); return; }
     goCounty(id);
+  };
+  const setOut = (all: boolean) => {
+    if (!selArmy || !farTo) return;
+    const ids = [selArmy.id, ...(all ? mates.map((a) => a.id) : [])];
+    act((s) => { for (const id of ids) setDest(s, id, farTo); });
+    sfx('march');
+    setFar(null);
   };
   const onArmy = (id: string) => setSel({ kind: 'army', id });
   const onFac = (f: string) => setSel({ kind: 'fac', id: f });
+  const [saveTick, setSaveTick] = useState(0); // 自动存档是异步的，存好后再算“上季”
+  const prev = useMemo(() => prevSeason(st), [st.turn, st.seed, book, saveTick]);
+  const goBack = async () => { const pv = prevSeason(st); if (!pv) return; const s = await loadSave(pv); if (s) { setReport(false); setMenu(false); setSel(null); onLoad(s); } };
+  // 入下一季：各家先走一步；有大仗就开军议问打法，再开打结算
+  const [war, setWar] = useState<{ mid: GameState; q: Council[]; i: number } | null>(null);
+  const [scroll, setScroll] = useState<{ list: number[]; i: number } | null>(null); // 正在看哪几场战况
   const doEnd = () => {
-    const ns = endTurn(st);
+    setCheck(null);
+    void autosave(st).then(() => setSaveTick((n) => n + 1));
+    const mid = openTurn(st), q = councilOn() ? councils(mid) : [];
+    if (q.length) { sfx('event', 1.1); setWar({ mid, q, i: 0 }); } else finish(mid, []);
+  };
+  const nextCouncil = (rest = false) => {
+    if (!war) return;
+    if (rest) { setWar(null); finish(war.mid, war.q.slice(0, war.i)); return; } // 以后都不问了：余下的仗主将自己定
+    // 前一仗收了兵，后一仗可能也打不成了：跳过
+    let i = war.i + 1;
+    while (i < war.q.length && !councilCtx(war.mid, war.q[i])) i++;
+    if (i < war.q.length) setWar({ ...war, i }); else { setWar(null); finish(war.mid, war.q); }
+  };
+  const finish = (mid: GameState, asked: Council[]) => {
+    const ns = closeTurn(mid);
     onChange(ns);
+    const list = (ns.report?.battles ?? []).map((b, i) => (b.tac && asked.some((k) => k.county === b.county) ? i : -1)).filter((i) => i >= 0);
+    setScroll(list.length ? { list, i: 0 } : null);
     const out = turnSound(st, ns);
     if (out) sfx(out, 0.55);
     if (sel?.kind === 'army' && !ns.armies.some((a) => a.id === sel.id)) setSel(null);
@@ -103,6 +156,11 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
   // —— 提醒：图标一排，长按（悬停）看是什么事，点一下前往 ——
   const alerts: { icon: string; tone: 'bad' | 'warn' | 'info'; h: string; b?: string; rows?: [string, string][]; n?: number; go: () => void }[] = [];
   if (ev) alerts.push({ icon: 'report', tone: 'bad', h: '待决事件', b: ev.title, n: st.pending.length, go: () => {} });
+  (st.counsels ?? []).forEach((_, i) => {
+    const cs = counselText(st, i);
+    if (cs) alerts.push({ icon: 'report', tone: 'info', h: `${cs.role}献策`, b: `${cs.by.name}有一策，采纳与否，请主公定夺。`, go: () => setCounsel(i) });
+  });
+  if (st.decree) { const t = st.decree.t; alerts.push({ icon: 'swords', tone: 'info', h: `军令：攻取${county(st, t).name}`, b: `${hz(Math.max(0, st.decree.until - st.turn + 1))}季之内攻下，名望 +100；逾期名望 −50。`, go: () => goCounty(t, true) }); }
   const gNet = total(rep.grain);
   if (gNet < 0 && F.grain + gNet * 5 < 0) alerts.push({ icon: 'grain', tone: 'bad', h: `存粮仅支${hz(Math.max(0, Math.floor(F.grain / -gNet)))}季`, b: `存粮 ${q('grain', F.grain, true)}，每季 ${dq('grain', gNet, true)}。宜[[relief|赈济]]少些、裁减驻军，或[[trade_grain|籴]]粮。`, go: () => setRes('grain') });
   if (!F.research) alerts.push({ icon: 'sci', tone: 'warn', h: '方略未定', b: '学在积累，选一项[[tech|方略]]来研究。', go: () => setSheet('tech') });
@@ -117,13 +175,25 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
   if (shaky.length) alerts.push({ icon: 'order', tone: 'bad', h: `${shaky.length > 1 ? shaky[0].name + '等' + hz(shaky.length) + '人' : shaky[0].name}心生去意`, b: '[[loyalty|忠诚]]低于 20 就会出走投敌。可赏赐、加官、宴饮群臣。', rows: shaky.slice(0, 6).map((c) => [c.name, '忠诚 ' + Math.round(c.loyalty)]), n: shaky.length, go: () => setSheet('chars') });
   const sieges = countiesOf(st, me).filter((c) => c.siege && c.siege.p > 0);
   if (sieges.length) alerts.push({ icon: 'swords', tone: 'bad', h: `${sieges.map((c) => c.name).slice(0, 3).join('、')}被围`, rows: sieges.slice(0, 6).map((c) => [c.name, `围城 ${Math.round(c.siege!.p * 100)}%`]), n: sieges.length, go: () => goCounty(sieges[0].id, true) });
+  const wooable = F.woo || F.court ? [] : [...new Set(countiesOf(st, me).flatMap((c) => neighbors(c.id)))].filter((id) => county(st, id).owner === 'none' && !whyWoo(st, me, id)).map((id) => ({ id, p: wooOdds(st, me, id).p })).filter((x) => x.p >= 0.45).sort((a, b) => b.p - a.p);
+  if (wooable.length) alerts.push({ icon: 'gift', tone: 'info', h: `可招抚${county(st, wooable[0].id).name}${wooable.length > 1 ? `等${hz(wooable.length)}处` : ''}`, rows: wooable.slice(0, 6).map((x) => [county(st, x.id).name, odds(x.p)]), n: wooable.length, go: () => goCounty(wooable[0].id) });
+  if (F.guest) alerts.push({ icon: 'hall', tone: 'info', h: `客居${facName(st, F.guest.host)}`, b: `宾主之谊 ${Math.round(F.guest.trust)}。点开看能否辞行、自立或反客为主。`, go: () => onFac(F.guest!.host) });
   if (canRankUp(st, me)) alerts.push({ icon: 'prestige', tone: 'info', h: `可进位为${RANK_NAME[F.rank + 1]}`, b: '见[[rank|爵位]]。', go: () => setSheet('decide') });
+  const works = F.work ? [] : WORKS.filter((W) => !whyWork(st, me, W) && F.coin > workCost(st, me, W).coin * 0.7);
+  if (works.length) alerts.push({ icon: 'wonder', tone: 'info', h: '府库充盈，可兴大役', rows: works.slice(0, 6).map((W) => [W.name, q('coin', workCost(st, me, W).coin)]), b: '见[[works|国之大役]]。', go: () => setSheet('works') });
+  const ends = closings(st).filter((c) => c.ok);
+  if (ends.length && !st.over) alerts.push({ icon: 'flag', tone: 'info', h: `可以收官：${ends[0].name}`, b: '见[[closing|收官]]。不收也可以，接着打。', go: () => setSheet('decide') });
   const ruler = char(st, F.ruler);
   if (ruler && ageOf(st, ruler) >= 50 && !heirCandidates(st, me, ruler.id).length) alerts.push({ icon: 'person', tone: 'warn', h: `主公年${hz(ageOf(st, ruler))}，尚未立嗣`, b: '主公身后无人可继，由众将推举，大义大损。见[[heir|储君]]。', go: () => setSheet('decide') });
   const sore = F.estates ? EST_IDS.filter((g) => tierOf(F.estates![g]!.app) === 'angry' || tierOf(F.estates![g]!.app) === 'rebel') : [];
   if (sore.length) alerts.push({ icon: 'hall', tone: sore.some((g) => tierOf(F.estates![g]!.app) === 'rebel') ? 'bad' : 'warn', h: sore.map((g) => `${EST[g].name}${TIER_NAME[tierOf(F.estates![g]!.app)]}`).join('、'), rows: sore.map((g) => [EST[g].name, '好感 ' + sgn(F.estates![g]!.app)]), b: '见[[estates|世家豪族]]。', n: sore.length, go: () => setSheet('court') });
   const lowOrder = countiesOf(st, me).filter((c) => c.order < 30);
   if (lowOrder.length) alerts.push({ icon: 'relief', tone: 'warn', h: `${hz(lowOrder.length)}郡民心不稳`, rows: lowOrder.slice(0, 8).map((c) => [c.name, '民心 ' + Math.round(c.order)]), b: '[[order|民心]]低于 30，产出大减，敌国可施招降。', n: lowOrder.length, go: () => goCounty(lowOrder[0].id, true) });
+
+  // 入季前检查：没定方略、郡县闲置、理念空槽、没有任务、大军无主将
+  const todo = alerts.filter((a) => ['sci', 'prod', 'policy', 'mission', 'person'].includes(a.icon) && a.tone !== 'bad' && !a.h.includes('立嗣'));
+  const lk = useLinker(st);
+  const go: Go = { county: (id) => goCounty(id, true), char: (id) => setWho(id), fac: (f) => onFac(f) };
 
   const panelOpen = !!sel;
   const myArmies = armiesOf(st, me).sort((a, b) => size(b) - size(a));
@@ -150,7 +220,7 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
         <div class="res-more">
           {MORE_RES.map((k) => <button key={k} data-tut={'res-' + k} class="res2" onClick={() => setRes(k)} {...tip(resTip(k), true)}><I n={RES_ICON[k]} s={12} /><span>{qs(k, F[k])}</span></button>)}
         </div>
-        <button class="date" onClick={() => setHelp(true)} {...tip({ h: `${d.era}${d.season}`, s: `公元 ${d.year} 年`, b: '一回合是一[[season|季]]。点开典籍，可查全部词条。' })}>
+        <button class="date" onClick={() => setHelp('season')} {...tip({ h: `${d.era}${d.season}`, s: `公元 ${d.year} 年`, b: '一回合是一[[season|季]]。点开典籍，可查全部词条。' })}>
           <span class="date-main">{d.era} · {d.season}</span>
           <span class="date-sub">{st.over ? '终局' : `公元 ${d.year} · 第 ${st.turn - st.t0 + 1} 季`}</span>
         </button>
@@ -158,7 +228,7 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
         <button class="menu-btn" onClick={() => setMenu(true)} aria-label="菜单"><I n="menu" s={17} /></button>
       </div>
 
-      <MapView st={st} mode={mode} sel={sel} targets={targets} focus={focus} inset={{ l: outline ? 190 : 0, r: panelOpen ? 300 : 0 }}
+      <MapView st={st} mode={mode} sel={sel} targets={targets} path={selArmy && farPath ? [selArmy.loc, ...farPath] : null} focus={focus} inset={{ l: outline ? 190 : 0, r: panelOpen ? 300 : 0 }}
         onCounty={onCounty} onArmy={onArmy} onBlank={() => setSel(null)} />
 
       <div class="alerts" style={{ left: `${(outline ? 190 : 0) + 8}px` }}>
@@ -178,29 +248,23 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
 
       <button class="tab left" onClick={() => setOutline(!outline)} style={{ left: outline ? '190px' : '0' }}>{outline ? '收' : '大纲'}</button>
       <div class={'outline-drawer' + (outline ? '' : ' closed')}>
-        {(F.fronts ?? []).length > 0 && <><div class="ol-h"><I n="flag" s={12} />方面军</div>{F.fronts!.map((x) => {
-          const as = myArmies.filter((a) => x.armies.includes(a.id));
-          return <button key={x.id} class="ol-row" onClick={() => { if (as[0]) { setSel({ kind: 'army', id: as[0].id }); setFocus({ id: x.target ?? as[0].loc, n: Date.now() }); } }}>
-            <I n="flag" s={11} /><span class="ol-n">{x.name}</span><span class="ol-v">{men(as.reduce((t, a) => t + size(a), 0))}</span><span class="ol-l">{x.target ? '→' + county(st, x.target).name : '待命'}</span>
-          </button>;
-        })}</>}
         <div class="ol-h"><I n="shield" s={12} />军团 {myArmies.length}</div>
         {myArmies.map((a) => (
           <button key={a.id} class={'ol-row' + (sel?.id === a.id ? ' on' : '')} onClick={() => { setSel({ kind: 'army', id: a.id }); setFocus({ id: a.loc, n: Date.now() }); }}>
             <I n={a.order.k === 'hold' ? 'hold' : a.order.k === 'attack' ? 'swords' : 'arrow'} s={11} />
             <Face st={st} ch={char(st, a.gen)} s={15} /><span class="ol-n">{char(st, a.gen)?.name ?? '无主将'}</span>
             <span class="ol-v">{men(size(a))}</span>
-            <span class="ol-l">{county(st, a.loc).name}</span>
+            <span class="ol-l">{county(st, a.loc).name}{a.dest ? `→${county(st, a.dest).name}` : ''}</span>
           </button>
         ))}
         {wars.length > 0 && <><div class="ol-h"><I n="war" s={12} />战事</div>{wars.map((f) => <button key={f} class="ol-row" onClick={() => onFac(f)}><Seal st={st} f={f} s={12} /><span class="ol-n">{facName(st, f)}</span></button>)}</>}
         <div class="ol-h"><I n="report" s={12} />近事</div>
-        {st.log.slice(0, 14).map((l, i) => <div key={i} class="ol-log"><span class="muted">{dateOf(l.turn).year % 100}·{dateOf(l.turn).season}</span> {tx(l.text)}</div>)}
+        {st.log.slice(0, 14).map((l, i) => <div key={i} class="ol-log"><span class="muted">{dateOf(l.turn).year % 100}·{dateOf(l.turn).season}</span> <Linked text={l.text} lk={lk} go={go} /></div>)}
       </div>
 
       {sel?.kind === 'county' && <CountyPanel key={sel.id} st={st} id={sel.id} act={act} onFac={onFac} onArmy={onArmy} onCounty={(id) => goCounty(id, true)} onClose={() => setSel(null)} onMuster={(at) => { act((s) => { s.facs[me].muster = at; }); setSheet('army'); }} />}
       {sel?.kind === 'army' && <ArmyPanel st={st} id={sel.id} act={act} onCounty={(id) => goCounty(id, true)} onArmy={onArmy} onClose={() => setSel(null)} />}
-      {sel?.kind === 'fac' && <FacPanel key={sel.id} st={st} f={sel.id} act={act} onCounty={(id) => goCounty(id, true)} onChar={setWho} onClose={() => setSel(null)} />}
+      {sel?.kind === 'fac' && <FacPanel key={sel.id} st={st} f={sel.id} act={act} onCounty={(id) => goCounty(id, true)} onLook={(id) => setFocus({ id, n: Date.now() })} onChar={setWho} onClose={() => setSel(null)} />}
 
       <div class="groups" style={{ left: `${(outline ? 190 : 0) + 8}px` }}>
         {GROUPS.map((g) => {
@@ -208,52 +272,52 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
           return <button key={g.id} data-tut={'grp-' + g.id} data-sfx="page" class={'grp' + (on ? ' on' : '')} onClick={() => setSheet(on ? null : (lastTab[g.id] ?? g.tabs[0]))} {...tip({ h: g.name, b: g.tabs.map((t) => SHEET_NAME[t]).join('、') })}><b>{g.ch}</b><span>{g.name}</span></button>;
         })}
       </div>
-      {!sheet && <button class={'end' + (ev ? ' blocked' : '')} data-sfx={ev || st.over ? 'tap' : 'turn'} onClick={ev ? undefined : doEnd} disabled={!!st.over} style={{ right: `${(panelOpen ? 300 : 0) + 10}px` }} {...tip(ev ? { h: '待决事件', b: `先定夺「${ev.title}」，才能入下一季。` } : { h: '下一季', b: '各家同时行动，季末结算战事、营建与收支。见[[season|季]]。' })}>
+      {!sheet && <button class={'end' + (ev ? ' blocked' : '')} data-sfx={ev || st.over ? 'tap' : 'turn'} onClick={ev ? undefined : () => (todo.length && endCheckOn() && check !== st.turn ? setCheck(st.turn) : doEnd())} disabled={!!st.over} style={{ right: `${(panelOpen ? 300 : 0) + 10}px` }} {...tip(ev ? { h: '待决事件', b: `先定夺「${ev.title}」，才能入下一季。` } : { h: '下一季', b: '各家同时行动，季末结算战事、营建与收支。见[[season|季]]。' })}>
         <b class="end-t">{ev ? '待决事件' : st.over ? '已结束' : '下一季'}</b>
         <small class="end-s">{ev ? `${st.pending.length} 件未决` : st.over ? '' : (() => { const nd = dateOf(st.turn + 1, st.flags.emperor === 'gone'); return `入${nd.season} · ${nd.era}`; })()}</small>
       </button>}
 
-      {sheet && <Sheet id={sheet} st={st} act={act} onClose={() => setSheet(null)} onSheet={setSheet} onChar={setWho} onCounty={(id) => { setSheet(null); goCounty(id, true); }} onFac={(f) => { setSheet(null); onFac(f); }} onArmy={(id) => { setSheet(null); const a = st.armies.find((x) => x.id === id); setSel({ kind: 'army', id }); if (a) setFocus({ id: a.loc, n: Date.now() }); }} />}
+      {farTo && farPath && selArmy && !sheet && !ev && (() => {
+        const storm = toStorm(st, me, farPath);
+        return (
+          <div class="farbar" style={{ left: `${(outline ? 190 : 0) + 8}px`, right: `${(panelOpen ? 300 : 0) + 8}px` }}>
+            <div class="farbar-in">
+              <I n="flag" s={13} /><span><b>{char(st, selArmy.gen)?.name ?? '此军'}往{county(st, farTo).name}</b>，{hz(farPath.length)}程{storm.length ? `，须破${storm.slice(0, 3).map((id) => county(st, id).name).join('、')}${storm.length > 3 ? `等${hz(storm.length)}城` : ''}` : '，沿途皆是自己人'}</span>
+              <button class="mini on" data-sfx="none" onClick={() => setOut(false)}>出发</button>
+              {mates.length > 0 && <button class="mini" data-sfx="none" onClick={() => setOut(true)} {...tip({ h: '同城诸军同往', b: `连同驻的${hz(mates.length)}军一道出发。` })}>同城诸军同往</button>}
+              <button class="mini ghost" onClick={() => goCounty(farTo)}>看此地</button>
+              <button class="mini ghost" onClick={() => setFar(null)} aria-label="作罢"><I n="close" s={10} /></button>
+            </div>
+          </div>
+        );
+      })()}
+      {check === st.turn && !sheet && !ev && (
+        <div class="endcheck" style={{ right: `${(panelOpen ? 300 : 0) + 10}px` }}>
+          <div class="ec-h">尚有未办之事</div>
+          {todo.map((a, i) => (
+            <button key={i} class="ec-row" onClick={() => { setCheck(null); a.go(); }}>
+              <I n={a.icon} s={13} /><span>{a.h}</span><em>去办</em>
+            </button>
+          ))}
+          <div class="ec-acts">
+            <button class="mini ghost" onClick={() => { setEndCheck(false); doEnd(); }}>以后不再提醒</button>
+            <button class="mini on" data-sfx="turn" onClick={doEnd}>仍入下一季</button>
+          </div>
+        </div>
+      )}
+      {sheet && <Sheet id={sheet} st={st} act={act} onClose={() => setSheet(null)} onSheet={setSheet} onChar={setWho} onHelp={(g) => setHelp(g)} onCounty={(id) => { setSheet(null); goCounty(id, true); }} onFac={(f) => { setSheet(null); onFac(f); const at = st.facs[f]?.capital; if (st.facs[f]?.alive && at) setFocus({ id: at, n: Date.now() }); }} onArmy={(id) => { setSheet(null); const a = st.armies.find((x) => x.id === id); setSel({ kind: 'army', id }); if (a) setFocus({ id: a.loc, n: Date.now() }); }} />}
       {who && <CharCard st={st} id={who} act={act} onClose={() => setWho(null)} onChar={setWho} />}
 
 
-      {ev && !report && (
-        <div class="modal-back ev-back">
-          <div class="modal event2">
-            <div class="ev2-pic">
-              {evCh ? <Portrait st={st} ch={evCh} /> : <div class="ev2-noimg"><span>{initial(ev.portrait ?? ev.title)}</span></div>}
-              {evCh && <div class="ev2-who"><b>{evCh.name}</b>{evCh.fac && st.facs[evCh.fac] ? <small>{st.facs[evCh.fac].name}</small> : null}</div>}
-            </div>
-            <div class="ev2-r">
-              <div class="ev2-h"><small>{d.era} · {d.season}</small><h2>{ev.title}</h2></div>
-              <p class="ev2-body">{tx(ev.body)}</p>
-              <div class="ev2-opts">
-                {ev.options.map((o, i) => (
-                  <button key={o.id} class="ev-opt" data-sfx="choose" disabled={!!o.disabled} onClick={() => act((s) => chooseEvent(s, ev.id, o.id))}>
-                    <i class="ev2-n">{(EN ? 'ABCDE' : '甲乙丙丁戊')[i]}</i>
-                    <span class="ev2-l"><b>{o.label}</b><small>{o.effects.map(tx).join(SEMI)}</small></span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
+      {ev && !report && <PendingCard st={st} onPick={(id, opt) => act((x) => chooseEvent(x, id, opt))} />}
 
-      {report && st.report && <Report st={st} onClose={() => setReport(false)} onCounty={(id) => { setReport(false); goCounty(id, true); }} />}
+      {war && <CouncilModal key={war.i} st={war.mid} k={war.q[war.i]} n={war.i + 1} of={war.q.length} onDone={nextCouncil} />}
+      {scroll && st.report?.battles[scroll.list[scroll.i]]?.tac && <BattleScroll key={scroll.i} st={st} b={st.report.battles[scroll.list[scroll.i]]} n={scroll.i + 1} of={scroll.list.length} onClose={() => setScroll(scroll.i + 1 < scroll.list.length ? { ...scroll, i: scroll.i + 1 } : null)} />}
+      {report && !scroll && st.report && <Report st={st} onBattle={(i) => setScroll({ list: [i], i: 0 })} onClose={() => setReport(false)} go={{ county: (id) => { setReport(false); goCounty(id, true); }, char: (id) => setWho(id), fac: (f) => { setReport(false); onFac(f); } }} onBack={prev ? goBack : undefined} onCounsel={(i) => { setReport(false); setCounsel(i); }} />}
+      {counsel !== null && !report && !ev && <CounselModal st={st} i={counsel} act={act} onClose={() => setCounsel(null)} onNext={(i) => setCounsel(i)} />}
 
-      {st.over && !report && !ev && (
-        <div class="pause over">
-          <InkScene dim />
-          <TitleMark />
-          <div class="over-card">
-            <div class="oc-t">{st.over.title}</div>
-            <p>{st.over.text}</p>
-            <p class="info">{scenarioById(st.scenario).name} · {facName(st, st.player)} · {d.era}{d.season} · 共 {st.turn - st.t0 + 1} 季</p>
-            <button class="ps-go" onClick={onRestart}>回到主菜单</button>
-          </div>
-        </div>
-      )}
+      {st.over && !report && !ev && !gaze && <Ending st={st} onMenu={onRestart} onLook={() => setGaze(true)} />}
+      {st.over && gaze && <button class="gaze-back brush" onClick={() => setGaze(false)}>史评</button>}
 
       {menu && (
         <div class="pause">
@@ -262,14 +326,17 @@ export function Game({ st, onChange, onQuit, onRestart }: { st: GameState; onCha
           <div class="pause-info">{scenarioById(st.scenario).name} · {facName(st, st.player)} · {d.era}{d.season} · 第 {st.turn - st.t0 + 1} 季</div>
           <nav class="ts-menu pause-menu">
             <button class="ts-mi on" data-sfx="choose" onClick={() => setMenu(false)}><span>回到棋局</span></button>
-            <button class="ts-mi" onClick={() => { setMenu(false); setHelp(true); }}><span>典籍</span></button>
+            <button class="ts-mi" onClick={() => setBook(true)}><span>存档</span><em>手动存档与读档</em></button>
+            {prev && <button class="ts-mi" onClick={goBack}><span>回到上季</span><em>{saveLabel(prev).h}末</em></button>}
+            <button class="ts-mi" onClick={() => { setMenu(false); setHelp('season'); }}><span>典籍</span></button>
             <button class="ts-mi" onClick={onQuit}><span>回主菜单</span><em>已自动存档</em></button>
             <button class="ts-mi" onClick={onRestart}><span>放弃本局</span></button>
           </nav>
-          <div class="pause-snd"><LangCtl /><SoundCtl /></div>
+          <div class="pause-snd"><LangCtl /><SoundCtl /><PlayCtl /></div>
         </div>
       )}
-      {help && <Help onClose={() => setHelp(false)} />}
+      {help && <Help start={help} onClose={() => setHelp(false)} />}
+      {book && <SaveBook st={st} onLoad={(s) => { setMenu(false); setSel(null); onLoad(s); }} onClose={() => setBook(false)} />}
       <TipLayer onClose={(el) => { if (el.hasAttribute('data-tut') && el.getAttribute('data-tut')!.startsWith('res-')) setRes(null); }} />
       {st.tutorial && !st.over && <Coach st={st} act={act} ui={{ sel, sheet, who, res, report, ev: !!ev }} />}
     </div>
@@ -306,43 +373,67 @@ function Legend({ mode }: { mode: MapMode }) {
   return <div class="legend">{L[mode].map(([c, t]) => <span key={t}><i style={{ background: c }} />{t}</span>)}</div>;
 }
 
-function Report({ st, onClose, onCounty }: { st: GameState; onClose: () => void; onCounty: (id: string) => void }) {
+function Report({ st, onClose, go, onBack, onCounsel, onBattle }: { st: GameState; onBattle: (i: number) => void; onClose: () => void; go: Go; onBack?: () => void; onCounsel: (i: number) => void }) {
   const r = st.report!;
   const me = st.player;
+  const lk = useLinker(st);
   const mine = r.battles.filter((b) => b.att.fac === me || b.def.fac === me || county(st, b.county).owner === me);
   const others = r.battles.length - mine.length;
   const d = dateOf(r.turn, st.flags.emperor === 'gone');
   const fr = r.facs[me];
+  // 本方攻克/失守已在战事里列出，近事里同一句不再重复
+  const taken = mine.filter((b) => b.captured).map((b) => county(st, b.county).name);
+  // 天下大事：另立一条，点开看原委；流水里的同一句不再重复
+  const news = (st.news ?? []).filter((n) => n.t === r.turn + 1);
+  const [openNews, setOpenNews] = useState<News | null>(null);
+  const told = new Set((st.news ?? []).flatMap((n) => n.l ?? []));
+  const myNotes = r.notes.filter((n) => aboutMe(st, n) && !(n.includes('攻下') && taken.some((c) => n.includes(c))));
+  const world = r.notes.filter((n) => !aboutMe(st, n) && !told.has(n));
+  const built = r.built ?? [];
+  const quiet = !built.length && !myNotes.length && !mine.length;
   return (
-    <Modal title={`${d.era}${d.season} · 战报`} icon="report" onClose={onClose} cls="report">
+    <Modal title={`${d.era}${d.season} · 季报`} icon="report" onClose={onClose} cls="report season">
       {fr && (
         <div class="rep-res">
           {(['grain', 'coin', 'manpower', 'sci', 'prestige'] as const).map((k) => <span key={k} class="y" style={{ color: RES_COLOR[k] }} {...tip({ h: RES_NAME[k], s: `本季 ${dq(k, total(fr[k]), true)}`, rows: tipRows(fr[k], (v) => dq(k, v)) })}><I n={RES_ICON[k]} s={13} />{dq(k, total(fr[k]))}</span>)}
         </div>
       )}
-      {mine.length > 0 ? (
-        <div class="battles">
+      {(st.counsels ?? []).map((c, i) => <CounselInline key={c.k} st={st} i={i} onOpen={() => onCounsel(i)} />)}
+      <div class="rp-cols">
+        <section class="rp-col">
+          <h4><I n="legit" s={12} />本方</h4>
           {mine.map((b, i) => {
             const c = county(st, b.county);
             const iAtt = b.att.fac === me;
             const good = iAtt ? b.d > 0 : b.d <= 0;
             return (
-              <div key={i} class={'battle ' + (good ? 'good' : 'bad')} onClick={() => onCounty(b.county)}>
-                <div class="bt-h"><I n="swords" s={13} /><b>{c.name}</b>{b.captured ? <span class="tag">{iAtt ? '攻克' : '失守'}</span> : b.p > 0 ? <span class="tag">围城 {Math.round(b.p * 100)}%</span> : null}</div>
-                <div class="bt-s">
-                  <span {...tip({ h: '攻方', rows: [['兵力', men(b.att.n) + '人'], ['战力', String(Math.round(b.att.E * 10))], ...(b.att.flank > 1 ? [['包抄', pctUp(b.att.flank), 'good'] as [string, string, 'good']] : [])], b: '见[[power|战力]]、[[flank|包抄]]。' })}><Seal st={st} f={b.att.fac} s={13} />{char(st, b.att.general)?.name ?? '无主将'} {men(b.att.n)}人 · 战力 {Math.round(b.att.E * 10)}</span>
-                  <span class="vs">对</span>
-                  <span><Seal st={st} f={b.def.fac} s={13} />{b.garrison ? '守备' : char(st, b.def.general)?.name ?? '无主将'} {men(b.def.n)}人 · 战力 {Math.round(b.def.E * 10)}</span>
-                </div>
-                <div class="bt-d" {...tip({ h: '战况', rows: b.mods.map((m) => [m.label, pctUp(m.v), m.v >= 1 ? 'good' : 'bad'] as [string, string, 'good' | 'bad']), g: 'power' })}>折损 {men(b.att.loss)} 对 {men(b.def.loss)}{b.mods.length ? ' · ' + b.mods.map((m) => `${m.label}${pctUp(m.v)}`).join('，') : ''}</div>
+              <div key={'b' + i} class={'rp-bt ' + (good ? 'good' : 'bad')} onClick={() => (b.tac ? onBattle(r.battles.indexOf(b)) : go.county(b.county))} {...tip({ h: `${c.name}之战`, rows: [['攻方', `${char(st, b.att.general)?.name ?? '无主将'} ${men(b.att.n)}人`, ''], ['守方', `${b.garrison ? '守备' : char(st, b.def.general)?.name ?? '无主将'} ${men(b.def.n)}人`, ''], ['战力', `${Math.round(b.att.E * 10)} 对 ${Math.round(b.def.E * 10)}`, ''], ['折损', `${men(b.att.loss)} 对 ${men(b.def.loss)}`, ''], ...b.mods.map((m) => [m.label, pctUp(m.v), m.v >= 1 ? 'good' : 'bad'] as [string, string, 'good' | 'bad'])], g: 'power' })}>
+                <I n="swords" s={12} /><b>{c.name}</b>
+                <span class="tag">{b.captured ? (iAtt ? '攻克' : '失守') : b.p > 0 ? `围城 ${Math.round(b.p * 100)}%` : good ? '小胜' : '失利'}</span>
+                <span class="rp-bt-s"><Seal st={st} f={b.att.fac} s={11} />{men(b.att.n)} 对 <Seal st={st} f={b.def.fac} s={11} />{men(b.def.n)}</span>
+                {b.tac && <span class="rp-zk">看经过</span>}
               </div>
             );
           })}
-        </div>
-      ) : <p class="info">本季我军未有交锋。</p>}
-      {others > 0 && <p class="info">天下另有{hz(others)}处交兵。</p>}
-      {r.notes.length > 0 && <ul class="notes">{r.notes.slice(0, 12).map((n, i) => <li key={i}>{tx(n)}</li>)}</ul>}
-      <div class="acts2"><button class="btn" onClick={onClose}>知道了</button></div>
+          {built.length > 0 && (
+            <div class="rp-li"><I n="prod" s={12} /><span>落成：{built.map((x, i) => <span key={i}>{i > 0 ? '、' : ''}<a class="lk lk-county" onClick={() => go.county(x.county)}>{county(st, x.county).name}</a>{x.name}</span>)}</span></div>
+          )}
+          {myNotes.map((n, i) => <div key={'m' + i} class="rp-li"><i class="rp-dot" /><Linked text={n} lk={lk} go={go} /></div>)}
+          {quiet && <p class="info">本季无事。</p>}
+        </section>
+        <section class="rp-col">
+          <h4><I n="ally" s={12} />天下</h4>
+          {news.map((n, i) => <button key={'n' + i} class="rp-news" onClick={() => setOpenNews(n)}><b>{tx(n.h)}</b><span>{tx(n.b)}</span></button>)}
+          {world.slice(0, Math.max(4, 12 - news.length * 2)).map((n, i) => <div key={'w' + i} class="rp-li"><i class="rp-dot" /><Linked text={n} lk={lk} go={go} /></div>)}
+          {others > 0 && <p class="info">天下另有{hz(others)}处交兵。</p>}
+          {!world.length && !news.length && !others && <p class="info">天下无事。</p>}
+        </section>
+      </div>
+      <div class="acts2 rp-acts">
+        {onBack && <button class="mini ghost" onClick={onBack} {...tip({ h: '回到上季', b: '读入上季末的自动存档，重下这一季。' })}><span class="flip"><I n="arrow" s={11} /></span>回到上季</button>}
+        <button class="btn" onClick={onClose}>知道了</button>
+      </div>
+      {openNews && <NewsCard st={st} n={openNews} onClose={() => setOpenNews(null)} />}
     </Modal>
   );
 }

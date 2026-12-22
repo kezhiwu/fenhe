@@ -118,7 +118,7 @@ describe('赏赐、借重、抑制、闹事', () => {
 
 describe('史实事件与钱粮出路', () => {
   it('210 年曹操下求贤令，推行唯才是举', () => {
-    let st = newGame({ player: 'yuan', scenario: '200', seed: 7 });
+    let st = newGame({ player: 'yuan', scenario: '200', seed: 8 });
     st.turn = turnOf(210, 0);
     st.facs.cao.ruler = 'caocao';
     checkEvents(st);

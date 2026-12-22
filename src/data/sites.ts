@@ -1,5 +1,6 @@
 // 把郡治、县城关隘、边地部族合成一张“地点”表：地图上每个可占领的格子都是一个地点。
 import { COUNTIES } from './world';
+import { FAR_LANDS, NEAR_LANDS } from './lands';
 import { JUN_FIX, NEW_JUN, TRIBES, XIAN } from './xian';
 
 export type SiteKind = 'seat' | 'xian' | 'pass' | 'fort' | 'tribe';
@@ -28,11 +29,13 @@ export const SITES: Site[] = [
     if (!j) throw new Error('县城所属的郡不存在：' + id);
     return { id, name, jun, junName: j.name, zhou: j.zhou, owner: owner ?? j.owner, lon, lat, pop, seat: name, kind, note };
   }),
-  ...TRIBES.map(([id, name, lon, lat, pop, note, zhou]): Site => ({
+  ...[...TRIBES, ...NEAR_LANDS, ...FAR_LANDS].map(([id, name, lon, lat, pop, note, zhou]): Site => ({
     id, name, jun: id, junName: name, zhou: zhou ?? '塞外', owner: 'none', lon, lat, pop, seat: name, kind: 'tribe', note,
   })),
 ];
 
+/** 远方外国的城邑：不是部落，也不算汉地 */
+export const FAR_SITE = new Set(FAR_LANDS.map((r) => r[0]));
 export const SITE_BY_ID = new Map(SITES.map((s) => [s.id, s]));
 /** 每个郡下面的地点（郡治在前） */
 export const JUN_SITES = new Map<string, string[]>();

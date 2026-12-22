@@ -21,13 +21,6 @@ b9f26767	distant kinsman
 68ed256b	Child Ruler
 4863aa02	{0} {1}; {3}{2} succeeds
 43c5da87	chosen by acclaim, 
-18850f24	{0} {1}. {2}{3} succeeds {4}{5}.
-366a3da6	By the late lord's will, 
-034be5f7	as eldest son
-1002a2d6	as a kinsman
-1f6975a7	with no heir, by the generals' choice
-a435c9fe	, only {0} years old, with senior ministers as regents
-92d7dbda	, and takes the reins
 ca63e894	Carry on the great enterprise
 24870efe	Legitimacy −{0}
 02c0fad3	Prestige −15, officers' Loyalty −15

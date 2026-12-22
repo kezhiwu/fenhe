@@ -5,7 +5,7 @@ import { neighbors } from './map';
 import type { Army, FacId, GameEvent, GameState, PeaceTerm } from './types';
 import { applyTerms, demandTerms, offerTerms, termText } from './peace';
 import { peaceWill } from './diplo';
-import { allied, armiesOf, atWar, char, countiesOf, county, elapsed, enemiesOf, facName, log, rand, rel, size, turnOf as T } from './util';
+import { allied, armiesOf, atWar, char, countiesOf, county, elapsed, enemiesOf, facName, log, rand, rel, size, tale, turnOf as T } from './util';
 import { kill, seats } from './life';
 import { active, addMod, alive, type EventDef, hurt, hurtPct, largest, owns } from './evkit';
 import { HISTORY } from './history';
@@ -14,8 +14,15 @@ import { HISTORY190 } from './history190';
 import { HISTORY191 } from './history191';
 import { HISTORY194 } from './history194';
 import { PEOPLE_EVENTS } from './people_events';
+import { PEOPLE_CHAINS } from './people_chains';
+import { PEOPLE_TALES } from './people_tales';
+import { GUEST_EVENTS } from './guest_events';
+import { FOREIGN_TALES } from './foreign_tales';
+import { TRIBE_TALES } from './tribe_tales';
 import { scenarioById } from '../data/scenarios';
 import { armyName, refreshName } from './names';
+import { note, tally, weigh, weighAfter } from './annals';
+import { LATE_TALES } from './late_tales';
 
 const QING = ['pingyuan', 'jinan', 'lean', 'qiguo', 'beihai', 'donglai'];
 const JI = ['weijun', 'zhaoguo', 'julu', 'changshan', 'zhongshan', 'bohai', 'hejian', 'qinghe', 'anping'];
@@ -49,6 +56,8 @@ const INTRO: Record<string, string> = {
   liubiao: '荆州带甲十万，沃野千里，北有曹操，东有孙策。袁绍遣使求援，曹操也来示好。坐保江汉，还是趁乱北上？',
   liuzhang: '益州天府之国，四塞险固。北边张鲁据汉中，以五斗米道聚众，与我为仇；州中东州兵与本地大族又不和。',
 };
+/** 寻常年景的数目随疆域水涨船高：不少于 min，约合一季粮入的三成 */
+const big = (st: GameState, f: FacId, min: number) => Math.max(min, Math.round(((st.facs[f].income?.grain ?? 0) * 0.3) / 10) * 10);
 const BASE: EventDef[] = [
   {
     id: 'intro',
@@ -78,7 +87,7 @@ const BASE: EventDef[] = [
     make: () => ({
       title: '孙策遇刺', portrait: '孙策',
       body: '孙策在丹徒出猎，被许贡的门客刺伤，不久身亡，年仅二十六。临终把印绶交给弟弟孙权，嘱托张昭、周瑜辅佐他：“率江东之众阵前决胜、与天下争雄，你不如我；举贤任能、让人人尽心、保住江东，我不如你。”',
-      options: [{ id: 'ok', label: '江东易主', effects: ['孙策身亡，孙权继位', '孙氏势力的名望 −10'] }],
+      options: [{ id: 'ok', label: '江东易主', effects: ['孙策身亡，孙权继位', '孙氏势力的名望 −10', '张昭受托孤之重，辅佐孙权'] }],
     }),
     apply: (st) => {
       const ce = char(st, 'sunce')!;
@@ -90,6 +99,9 @@ const BASE: EventDef[] = [
       ce.status = 'dead';
       for (const a of st.armies) if (a.gen === 'sunce') a.gen = undefined;
       F.ruler = 'sunquan'; refreshName(st, F);
+      st.flags.reign_sunce = st.turn;
+      const zz = char(st, 'zhangzhao');
+      if (zz && zz.status === 'active' && zz.fac === 'sunce') { zz.regent = 'sunquan'; tale(st, zz, '受孙策临终之托，辅佐孙权'); }
       for (const c of st.counties) if (c.governor === 'sunquan') c.governor = undefined;
       log(st, '孙策遇刺身亡，孙权继位');
     },
@@ -103,6 +115,7 @@ const BASE: EventDef[] = [
       body: '刘备与黄巾余部刘辟等合兵于汝南，遥应袁绍，郡县多叛，许都以南震动。',
       options: [
         { id: 'suppress', label: '遣曹仁讨之', effects: ['钱 −40', '汝南民心 +10', '曹仁所部士气 −10'] },
+        { id: 'zhao', label: '赦刘辟，专购刘备', effects: ['钱 −80，兵员 +2 营', '汝南民心 +5，与刘备好感 −20'] },
         { id: 'ignore', label: '无暇南顾', effects: ['汝南民心 −30', '有四成可能汝南郡城倒向刘备'] },
       ],
     }),
@@ -111,6 +124,8 @@ const BASE: EventDef[] = [
       if (opt === 'suppress') {
         st.facs.cao.coin -= 40; c.order = Math.min(100, c.order + 10);
         const a = st.armies.find((x) => x.gen === 'caoren'); if (a) a.morale -= 10;
+      } else if (opt === 'zhao') {
+        st.facs.cao.coin -= 80; st.facs.cao.manpower += 2; c.order = Math.min(100, c.order + 5); rel(st, 'cao', 'liubei').opinion -= 20;
       } else {
         c.order = Math.max(0, c.order - 30);
         if (rand(st) < 0.4) {
@@ -344,17 +359,17 @@ const BASE: EventDef[] = [
     make: (st, f) => {
       const c = countiesOf(st, f).sort((a, b) => b.pop - a.pop)[Math.floor(rand(st) * 4)];
       return {
-        title: '蝗灾', portrait: '飞蝗', data: { c: c.id },
+        title: '蝗灾', portrait: '飞蝗', data: { c: c.id, g: big(st, f, 60) },
         body: `${c.name}飞蝗蔽日，禾稼尽损，饥民流散。`,
         options: [
-          { id: 'relief', label: '开仓赈济', effects: ['粮 −60', `${c.name}民心 +10`] },
+          { id: 'relief', label: '开仓赈济', effects: [`粮 −${big(st, f, 60)}`, `${c.name}民心 +10`] },
           { id: 'none', label: '各郡自理', effects: [`${c.name}民心 −15，人口增长清零`] },
         ],
       };
     },
     apply: (st, f, opt, ev) => {
       const c = county(st, String(ev.data!.c));
-      if (opt === 'relief') { st.facs[f].grain -= 60; c.order = Math.min(100, c.order + 10); }
+      if (opt === 'relief') { st.facs[f].grain -= Number(ev.data!.g ?? 60); c.order = Math.min(100, c.order + 10); tally(st, 'relief'); }
       else { c.order = Math.max(0, c.order - 15); c.growth = Math.min(0, c.growth); }
     },
   },
@@ -362,8 +377,8 @@ const BASE: EventDef[] = [
     id: 'harvest', repeat: true,
     who: (st) => st.player,
     when: (st) => st.turn % 4 === 3 && rand(st) < 0.25,
-    make: () => ({ title: '岁大熟', portrait: '丰年', body: '今秋风调雨顺，谷价大贱。', options: [{ id: 'store', label: '平籴入仓', effects: ['粮 +80'] }, { id: 'sell', label: '许民自卖', effects: ['钱 +40，各郡民心 +3'] }] }),
-    apply: (st, f, opt) => { if (opt === 'store') st.facs[f].grain += 80; else { st.facs[f].coin += 40; for (const c of countiesOf(st, f)) c.order = Math.min(100, c.order + 3); } },
+    make: (st, f) => { const g = big(st, f, 80), m = Math.round(g / 2); return { title: '岁大熟', portrait: '丰年', data: { g, m }, body: '今秋风调雨顺，谷价大贱。', options: [{ id: 'store', label: '平籴入仓', effects: [`粮 +${g}`] }, { id: 'sell', label: '许民自卖', effects: [`钱 +${m}，各郡民心 +3`] }] }; },
+    apply: (st, f, opt, ev) => { if (opt === 'store') st.facs[f].grain += Number(ev.data?.g ?? 80); else { st.facs[f].coin += Number(ev.data?.m ?? 40); for (const c of countiesOf(st, f)) c.order = Math.min(100, c.order + 3); } },
   },
   {
     id: 'scholar', repeat: true,
@@ -466,7 +481,7 @@ const BASE: EventDef[] = [
     apply: (st, f, opt, ev) => { const o = String(ev.data!.o); if (opt === 'yes') makeAlliance(st, f, o); else rel(st, f, o).opinion -= 10; },
   },
 ];
-const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...PEOPLE_EVENTS, ...ESTATE_EVENTS];
+export const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...GUEST_EVENTS, ...TRIBE_TALES, ...FOREIGN_TALES, ...LATE_TALES, ...PEOPLE_EVENTS, ...PEOPLE_CHAINS, ...PEOPLE_TALES, ...ESTATE_EVENTS];
 function scoreOfSafe(st: GameState, a: FacId, b: FacId) {
   const k = a < b ? `${a}|${b}` : `${b}|${a}`;
   const r = st.rels[k];
@@ -537,6 +552,7 @@ export function resolveWuchao(st: GameState) {
   }
 }
 
+const FILLER = new Set(['harvest', 'locust', 'scholar', 'qingfeng', 'gongshi', 'qiuxue', 'yq_yuan', 'tr_shi']);
 /** 本回合要发生的事件：玩家的进入待处理，电脑势力自动选择 */
 export function checkEvents(st: GameState, aiAll = false) {
   for (const d of DEFS) {
@@ -547,6 +563,8 @@ export function checkEvents(st: GameState, aiAll = false) {
     const list = Array.isArray(w) ? w : [w];
     if (!list.some((f) => alive(st, f))) continue;
     if (!d.when(st, list[0])) continue;
+    // 寻常小事见得多了，便不再件件来报
+    if (FILLER.has(d.id)) { const k = `n_${d.id}`, n = Number(st.flags[k] ?? 0); if (rand(st) > 1 / (1 + 0.3 * n)) continue; st.flags[k] = n + 1; }
     if (!d.repeat) st.fired.push(d.id);
     for (const f of list) {
       if (!alive(st, f)) continue;
@@ -555,7 +573,11 @@ export function checkEvents(st: GameState, aiAll = false) {
       if (f === st.player && !aiAll) st.pending.push(ev);
       else {
         const opt = d.ai ? d.ai(st, f) : ev.options[0].id;
+        const top = st.log[0], n0 = st.news?.length ? st.news[st.news.length - 1] : undefined;
         d.apply(st, f, opt, ev);
+        // 天下事记下自己写的那几句大事记，季报里不再重复
+        const nw = st.news?.[st.news.length - 1];
+        if (nw && nw !== n0) { const i = top ? st.log.indexOf(top) : st.log.length; nw.l = st.log.slice(0, i < 0 ? 0 : i).map((x) => x.text); }
       }
     }
     if (d.id === 'wuchao') st.flags.wuchao = st.flags.wuchaoResult as string;
@@ -566,7 +588,11 @@ export function chooseEvent(st: GameState, evId: string, opt: string) {
   if (!ev) return;
   const d = DEFS.find((x) => x.id === ev.def);
   st.pending = st.pending.filter((e) => e !== ev);
-  d?.apply(st, st.player, opt, ev);
+  if (ev.def === 'notice' || !d) return;
+  const w = weigh(st);
+  d.apply(st, st.player, opt, ev);
+  weighAfter(st, w);
+  if (!d.repeat || d.id.startsWith('lt_')) note(st, 'ev', ev.title, ev.options.find((o) => o.id === opt)?.label);
 }
 
 /** 电脑占优时向玩家要的价：够它罢兵、再多要两成 */
