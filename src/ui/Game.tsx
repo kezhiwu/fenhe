@@ -29,6 +29,7 @@ import { Doings, MatchWin } from './Home';
 import { Coach } from './Tutorial';
 import { setMusic, sfx, type Sfx } from './audio';
 import { MuteBtn, SoundCtl } from './Sound';
+import { LangCtl } from './LangCtl';
 import { Face } from './Face';
 import { Ending } from './Ending';
 import { TreePage } from './tree/Page';
@@ -358,7 +359,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
             {quit ? <button class="ts-mi sure" onClick={onRestart}><span>确定放弃？</span><em>结束当前战役，存档簿中的存档保留</em></button>
               : <button class="ts-mi" onClick={() => setQuit(true)}><span>放弃本局</span></button>}
           </nav>
-          <div class="pause-snd"><LevelCtl cls="cfg-row lv-row" level={st.level ?? 'mid'} onPick={(v) => act((s) => { s.level = v === 'mid' ? undefined : v; for (const F of Object.values(s.facs)) dropMods(F); stale(s); })} /><SoundCtl /><PlayCtl /></div>
+          <div class="pause-snd"><LangCtl /><LevelCtl cls="cfg-row lv-row" level={st.level ?? 'mid'} onPick={(v) => act((s) => { s.level = v === 'mid' ? undefined : v; for (const F of Object.values(s.facs)) dropMods(F); stale(s); })} /><SoundCtl /><PlayCtl /></div>
         </div>
       )}
       {help && <Help start={help} onClose={() => setHelp(false)} />}

@@ -6,6 +6,7 @@ import { Help } from './Help';
 import { LIVE } from './clock';
 import { nowPlaying } from './crash';
 import { CopyErrors, Guard } from './Guard';
+import { backFromLang, LangCtl } from './LangCtl';
 import { installAudio, setMusic } from './audio';
 import { Modal } from './common';
 import { SoundCtl } from './Sound';
@@ -36,7 +37,7 @@ function useStageScale() {
 }
 
 export function App() {
-  const [st, setSt] = useState<GameState | null>(null);
+  const [st, setSt] = useState<GameState | null>(() => (backFromLang() ? loadCurrent() : null));
   const [saved, setSaved] = useState<GameState | null>(loadCurrent);
   const [mode, setMode] = useState<'random' | 'expected'>('random');
   const [dismissRotate, setDismissRotate] = useState(false);
@@ -97,6 +98,7 @@ function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode
       {book && <SaveBook onLoad={p.onLoad} onClose={() => setBook(false)} />}
       {cfg && (
         <Modal title="设置" icon="sound" onClose={() => setCfg(false)} cls="small">
+          <LangCtl />
           <div class="cfg-row"><b>战斗结算</b>
             <div class="seg">
               <button class={p.mode === 'random' ? 'on' : ''} onClick={() => p.setMode('random')}>随机</button>

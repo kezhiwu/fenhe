@@ -964,6 +964,8 @@ body { font-family: var(--serif); }
 .guide-acts .mini { min-height: 32px; padding: 2px 12px; font-size: 12px; justify-content: center; }
 .pause-snd .lv-say { flex: 1 0 100%; font-size: 10.5px; color: var(--ink2); }
 .pause-snd .cfg-row { flex-wrap: wrap; gap: 5px 6px; margin-bottom: 5px; }
+.modal.small .cfg-row { flex-wrap: wrap; gap: 5px 10px; margin-bottom: 6px; }
+.cfg-row .seg button, .cfg-row .mini { white-space: nowrap; }
 
 /* 读得清、点得着：iPhone 横屏下 1 像素≈1 点，正文不小于 11 点，按钮不矮于 28 点 */
 .tbl2 { font-size: 12px; }
@@ -1046,6 +1048,7 @@ html[lang=en] .ts-en-s { font: italic 13px/1.45 var(--serif); color: #3A332B; te
 html[lang=en] .ts-seal2, html[lang=en] .ts-seal { left: auto; right: 34px; top: 178px; font: 700 10.5px/12px var(--brush); padding: 4px 6px 3px; text-align: center; }
 html[lang=en] .ts-mi { font-family: var(--brush); font-weight: 700; font-size: 21px; width: 270px; }
 html[lang=en] .ts-mi em { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 11.5px; }
+html[lang=en] .pause-menu .ts-mi { width: 250px; }
 html[lang=en] .ts-foot { font-size: 11.5px; font-variant: small-caps; }
 
 /* 选势力 */

@@ -34756,7 +34756,7 @@
  {
   "id": "3d3e17a1",
   "zh": "等",
-  "at": "src/engine/clock.ts:278 src/engine/missions.ts:94 src/ui/Court.tsx:45 src/ui/Game.tsx:210 src/ui/Trade.tsx:44"
+  "at": "src/engine/clock.ts:278 src/engine/missions.ts:94 src/ui/Court.tsx:45 src/ui/Game.tsx:211 src/ui/Trade.tsx:44"
  },
  {
   "id": "7e421895",
@@ -40447,7 +40447,7 @@
  {
   "id": "b56d9ac6",
   "zh": "确认",
-  "at": "src/engine/events.ts:92 src/engine/evkit.ts:53 src/engine/grand_tales.ts:25 src/engine/history184.ts:278 src/engine/history194.ts:466 src/engine/late_tales.ts:834 src/ui/EventCard.tsx:65 src/ui/Game.tsx:450 src/ui/Sheets.tsx:83"
+  "at": "src/engine/events.ts:92 src/engine/evkit.ts:53 src/engine/grand_tales.ts:25 src/engine/history184.ts:278 src/engine/history194.ts:466 src/engine/late_tales.ts:834 src/ui/EventCard.tsx:65 src/ui/Game.tsx:451 src/ui/Sheets.tsx:83"
  },
  {
   "id": "fdf5392a",
@@ -53627,7 +53627,7 @@
  {
   "id": "e099cf3a",
   "zh": "同盟",
-  "at": "src/engine/home.ts:246 src/ui/Game.tsx:385 src/ui/Panels.tsx:376 src/ui/Sheets.tsx:286 src/ui/codex.ts:91"
+  "at": "src/engine/home.ts:246 src/ui/Game.tsx:386 src/ui/Panels.tsx:376 src/ui/Sheets.tsx:286 src/ui/codex.ts:91"
  },
  {
   "id": "5a0bdccd",
@@ -55084,7 +55084,7 @@
  {
   "id": "15917f3b",
   "zh": "日",
-  "at": "src/engine/late_tales.ts:359 src/ui/Game.tsx:320"
+  "at": "src/engine/late_tales.ts:359 src/ui/Game.tsx:321"
  },
  {
   "id": "0330b249",
@@ -57022,7 +57022,7 @@
  {
   "id": "4912771a",
   "zh": "人",
-  "at": "src/engine/life.ts:330 src/engine/units.ts:14 src/ui/Game.tsx:208 src/ui/Panels.tsx:244 src/ui/Sheets.tsx:95 src/ui/Systems.tsx:210 src/ui/tree/bits.tsx:25"
+  "at": "src/engine/life.ts:330 src/engine/units.ts:14 src/ui/Game.tsx:209 src/ui/Panels.tsx:244 src/ui/Sheets.tsx:95 src/ui/Systems.tsx:210 src/ui/tree/bits.tsx:25"
  },
  {
   "id": "68a3e282",
@@ -57744,7 +57744,7 @@
  {
   "id": "c87eaac8",
   "zh": "民心",
-  "at": "src/engine/mods.ts:25 src/ui/Game.tsx:58 src/ui/Panels.tsx:208 src/ui/Sheets.tsx:157 src/ui/codex.ts:23"
+  "at": "src/engine/mods.ts:25 src/ui/Game.tsx:59 src/ui/Panels.tsx:208 src/ui/Sheets.tsx:157 src/ui/codex.ts:23"
  },
  {
   "id": "4d0055b1",
@@ -63573,12 +63573,12 @@
  {
   "id": "d10e24ca",
   "zh": "攻克",
-  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:428"
+  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:429"
  },
  {
   "id": "b01c5188",
   "zh": "失守",
-  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:428"
+  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:429"
  },
  {
   "id": "73acdb7c",
@@ -63603,12 +63603,12 @@
  {
   "id": "c1c01b10",
   "zh": "小胜",
-  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:428"
+  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:429"
  },
  {
   "id": "8e7343e2",
   "zh": "失利",
-  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:428"
+  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:429"
  },
  {
   "id": "d306bedb",
@@ -64116,7 +64116,7 @@
  {
   "id": "7bdbbe59",
   "zh": "商路",
-  "at": "src/engine/trade.ts:211 src/ui/Game.tsx:61 src/ui/Trade.tsx:50 src/ui/codex.ts:44"
+  "at": "src/engine/trade.ts:211 src/ui/Game.tsx:62 src/ui/Trade.tsx:50 src/ui/codex.ts:44"
  },
  {
   "id": "bd7b8bbd",
@@ -65051,7 +65051,7 @@
  {
   "id": "c1c51a97",
   "zh": "本方",
-  "at": "src/engine/tree/words.ts:135 src/ui/Game.tsx:420 src/ui/Panels.tsx:374 src/ui/Sheets.tsx:385"
+  "at": "src/engine/tree/words.ts:135 src/ui/Game.tsx:421 src/ui/Panels.tsx:374 src/ui/Sheets.tsx:385"
  },
  {
   "id": "a38b54e9",
@@ -67184,7 +67184,7 @@
  {
   "id": "258f526b",
   "zh": "人口",
-  "at": "src/engine/units.ts:22 src/ui/Game.tsx:57 src/ui/Panels.tsx:207 src/ui/Sheets.tsx:157 src/ui/codex.ts:21"
+  "at": "src/engine/units.ts:22 src/ui/Game.tsx:58 src/ui/Panels.tsx:207 src/ui/Sheets.tsx:157 src/ui/codex.ts:21"
  },
  {
   "id": "09cfc22e",
@@ -67328,7 +67328,7 @@
  {
   "id": "407d07ee",
   "zh": "公元 {0} 年",
-  "at": "src/engine/util.ts:169 src/ui/Ending.tsx:120 src/ui/Game.tsx:257 src/ui/tree/Page.tsx:227",
+  "at": "src/engine/util.ts:169 src/ui/Ending.tsx:120 src/ui/Game.tsx:258 src/ui/tree/Page.tsx:227",
   "args": [
    "year"
   ]
@@ -67897,7 +67897,7 @@
  {
   "id": "5934d192",
   "zh": "守方",
-  "at": "src/engine/war.ts:81 src/ui/Game.tsx:426"
+  "at": "src/engine/war.ts:81 src/ui/Game.tsx:427"
  },
  {
   "id": "3013ef24",
@@ -68438,42 +68438,42 @@
  {
   "id": "a688168f",
   "zh": "请将设备横置",
-  "at": "src/ui/App.tsx:73"
+  "at": "src/ui/App.tsx:74"
  },
  {
   "id": "830f3fc0",
   "zh": "仍然继续",
-  "at": "src/ui/App.tsx:74"
+  "at": "src/ui/App.tsx:75"
  },
  {
   "id": "7debf9cb",
   "zh": "设置",
-  "at": "src/ui/App.tsx:99 src/ui/Title.tsx:136"
+  "at": "src/ui/App.tsx:100 src/ui/Title.tsx:136"
  },
  {
   "id": "6e33bfad",
   "zh": "战斗结算",
-  "at": "src/ui/App.tsx:100"
+  "at": "src/ui/App.tsx:102"
  },
  {
   "id": "834fd63c",
   "zh": "随机",
-  "at": "src/ui/App.tsx:102"
+  "at": "src/ui/App.tsx:104"
  },
  {
   "id": "6de9c830",
   "zh": "期望值",
-  "at": "src/ui/App.tsx:103"
+  "at": "src/ui/App.tsx:105"
  },
  {
   "id": "f48be528",
   "zh": "随机：战斗结果带有随机波动。期望值：按平均结果结算。新开一局后生效。",
-  "at": "src/ui/App.tsx:106"
+  "at": "src/ui/App.tsx:108"
  },
  {
   "id": "5a3ba9eb",
   "zh": "海岸线与大河取自 Natural Earth 公开数据；正文字体为文鼎 PL 中楷（Arphic Public License）；英文字体 EB Garamond、Cormorant Garamond（SIL Open Font License）。",
-  "at": "src/ui/App.tsx:110"
+  "at": "src/ui/App.tsx:112"
  },
  {
   "id": "fd6c156a",
@@ -68679,7 +68679,7 @@
  {
   "id": "6c14bd7f",
   "zh": "关闭",
-  "at": "src/ui/CharCard.tsx:89 src/ui/City.tsx:40 src/ui/Council.tsx:112 src/ui/EventCard.tsx:58 src/ui/Home.tsx:121 src/ui/Panels.tsx:203 src/ui/Sheets.tsx:110 src/ui/Win.tsx:91 src/ui/common.tsx:12 src/ui/tip.tsx:189 src/ui/tree/Page.tsx:145"
+  "at": "src/ui/CharCard.tsx:89 src/ui/City.tsx:40 src/ui/Council.tsx:112 src/ui/EventCard.tsx:58 src/ui/Home.tsx:121 src/ui/Panels.tsx:203 src/ui/Sheets.tsx:110 src/ui/Win.tsx:91 src/ui/common.tsx:12 src/ui/tip.tsx:190 src/ui/tree/Page.tsx:145"
  },
  {
   "id": "1dccf37b",
@@ -69003,7 +69003,7 @@
  {
   "id": "b4283309",
   "zh": "无主将",
-  "at": "src/ui/Corps.tsx:29 src/ui/Game.tsx:290 src/ui/Panels.tsx:281 src/ui/Systems.tsx:218"
+  "at": "src/ui/Corps.tsx:29 src/ui/Game.tsx:291 src/ui/Panels.tsx:281 src/ui/Systems.tsx:218"
  },
  {
   "id": "adc052d3",
@@ -69029,7 +69029,7 @@
  {
   "id": "37c18413",
   "zh": "守备",
-  "at": "src/ui/Council.tsx:25 src/ui/Game.tsx:426 src/ui/Panels.tsx:209 src/ui/codex.ts:75"
+  "at": "src/ui/Council.tsx:25 src/ui/Game.tsx:427 src/ui/Panels.tsx:209 src/ui/codex.ts:75"
  },
  {
   "id": "87be3f5a",
@@ -69076,7 +69076,7 @@
  {
   "id": "75727f81",
   "zh": "围城 {0}%",
-  "at": "src/ui/Council.tsx:61 src/ui/Game.tsx:212",
+  "at": "src/ui/Council.tsx:61 src/ui/Game.tsx:213",
   "args": [
    "Math.round(x.siege * 100)"
   ]
@@ -69206,7 +69206,7 @@
  {
   "id": "18305f4d",
   "zh": "{0}之战",
-  "at": "src/ui/Council.tsx:104 src/ui/Game.tsx:426",
+  "at": "src/ui/Council.tsx:104 src/ui/Game.tsx:427",
   "args": [
    "c.name"
   ]
@@ -69227,7 +69227,7 @@
  {
   "id": "ed2a458a",
   "zh": "{0}献策",
-  "at": "src/ui/Counsel.tsx:22 src/ui/Game.tsx:194",
+  "at": "src/ui/Counsel.tsx:22 src/ui/Game.tsx:195",
   "args": [
    "t.role"
   ]
@@ -69397,7 +69397,7 @@
  {
   "id": "20b9aa3a",
   "zh": "钱 {0}",
-  "at": "src/ui/Court.tsx:77 src/ui/Panels.tsx:96 src/ui/Title.tsx:236 src/ui/clock.tsx:51 src/ui/tree/Page.tsx:30",
+  "at": "src/ui/Court.tsx:77 src/ui/Panels.tsx:96 src/ui/Title.tsx:236 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
   "args": [
    "q('coin', pc, true)"
   ]
@@ -69435,7 +69435,7 @@
  {
   "id": "fc13c46f",
   "zh": "史评",
-  "at": "src/ui/Ending.tsx:51 src/ui/Game.tsx:345"
+  "at": "src/ui/Ending.tsx:51 src/ui/Game.tsx:346"
  },
  {
   "id": "ea7751ac",
@@ -69501,27 +69501,27 @@
  {
   "id": "f3447891",
   "zh": "势力",
-  "at": "src/ui/Game.tsx:55 src/ui/Sheets.tsx:264"
+  "at": "src/ui/Game.tsx:56 src/ui/Sheets.tsx:264"
  },
  {
   "id": "eb3774e3",
   "zh": "开发",
-  "at": "src/ui/Game.tsx:56"
+  "at": "src/ui/Game.tsx:57"
  },
  {
   "id": "0294cd89",
   "zh": "外交",
-  "at": "src/ui/Game.tsx:59 src/ui/Sheets.tsx:49 src/ui/codex.ts:6"
+  "at": "src/ui/Game.tsx:60 src/ui/Sheets.tsx:49 src/ui/codex.ts:6"
  },
  {
   "id": "79a28d68",
   "zh": "补给",
-  "at": "src/ui/Game.tsx:60 src/ui/Panels.tsx:421"
+  "at": "src/ui/Game.tsx:61 src/ui/Panels.tsx:421"
  },
  {
   "id": "54bf9a69",
   "zh": "{0} · 每月 {1}",
-  "at": "src/ui/Game.tsx:92",
+  "at": "src/ui/Game.tsx:93",
   "args": [
    "q(k, F[k], true)",
    "dq(k, total(rep[k]) / 3, true)"
@@ -69530,7 +69530,7 @@
  {
   "id": "7258cbce",
   "zh": "入{0}。{1}看季报",
-  "at": "src/ui/Game.tsx:143",
+  "at": "src/ui/Game.tsx:144",
   "args": [
    "nd.season",
    "built ? `营建落成${hz(built)}处。` : ''"
@@ -69539,7 +69539,7 @@
  {
   "id": "52368da4",
   "zh": "营建落成{0}处。",
-  "at": "src/ui/Game.tsx:143",
+  "at": "src/ui/Game.tsx:144",
   "args": [
    "hz(built)"
   ]
@@ -69547,22 +69547,22 @@
  {
   "id": "ec56ec03",
   "zh": "存档写入失败，可能因存储空间不足。清理空间之前请保持游戏开启。",
-  "at": "src/ui/Game.tsx:150"
+  "at": "src/ui/Game.tsx:151"
  },
  {
   "id": "ac012799",
   "zh": "存档已恢复正常。",
-  "at": "src/ui/Game.tsx:150"
+  "at": "src/ui/Game.tsx:151"
  },
  {
   "id": "deae46d3",
   "zh": "待决事件",
-  "at": "src/ui/Game.tsx:191 src/ui/clock.tsx:186"
+  "at": "src/ui/Game.tsx:192 src/ui/clock.tsx:190"
  },
  {
   "id": "cc863f91",
   "zh": "{0}提出一项建议，待裁定。",
-  "at": "src/ui/Game.tsx:194",
+  "at": "src/ui/Game.tsx:195",
   "args": [
    "cs.by.name"
   ]
@@ -69570,7 +69570,7 @@
  {
   "id": "7783a070",
   "zh": "军令：攻取{0}",
-  "at": "src/ui/Game.tsx:196",
+  "at": "src/ui/Game.tsx:197",
   "args": [
    "county(st, t).name"
   ]
@@ -69578,7 +69578,7 @@
  {
   "id": "da5545a8",
   "zh": "{0}季之内攻下，名望 +100；逾期名望 −50。",
-  "at": "src/ui/Game.tsx:196",
+  "at": "src/ui/Game.tsx:197",
   "args": [
    "hz(Math.max(0, st.decree.until - st.turn + 1))"
   ]
@@ -69586,7 +69586,7 @@
  {
   "id": "8ae21394",
   "zh": "存粮仅支{0}个月",
-  "at": "src/ui/Game.tsx:198",
+  "at": "src/ui/Game.tsx:199",
   "args": [
    "hz(Math.max(0, Math.floor(F.grain / -gNet * 3)))"
   ]
@@ -69594,7 +69594,7 @@
  {
   "id": "e1f2c876",
   "zh": "存粮 {0}，每月 {1}。宜减少[[relief|赈济]]、裁减驻军或[[trade_grain|籴]]粮。",
-  "at": "src/ui/Game.tsx:198",
+  "at": "src/ui/Game.tsx:199",
   "args": [
    "q('grain', F.grain, true)",
    "dq('grain', gNet / 3, true)"
@@ -69603,17 +69603,17 @@
  {
   "id": "c8d2f5f5",
   "zh": "方略未定",
-  "at": "src/ui/Game.tsx:199"
+  "at": "src/ui/Game.tsx:200"
  },
  {
   "id": "bc2afdb0",
   "zh": "学正在积累，可选择一项[[tech|方略]]研究。",
-  "at": "src/ui/Game.tsx:199"
+  "at": "src/ui/Game.tsx:200"
  },
  {
   "id": "c13e550f",
   "zh": "{0}城闲置，无营建",
-  "at": "src/ui/Game.tsx:201",
+  "at": "src/ui/Game.tsx:202",
   "args": [
    "hz(idle.length)"
   ]
@@ -69621,12 +69621,12 @@
  {
   "id": "44e7d0b5",
   "zh": "点击安排营建，亦可在城中托付太守办理。",
-  "at": "src/ui/Game.tsx:201"
+  "at": "src/ui/Game.tsx:202"
  },
  {
   "id": "12d1ad8c",
   "zh": "理念空缺{0}席",
-  "at": "src/ui/Game.tsx:203",
+  "at": "src/ui/Game.tsx:204",
   "args": [
    "hz(emptySlots)"
   ]
@@ -69634,12 +69634,12 @@
  {
   "id": "b58c91af",
   "zh": "可选择一组[[idea|理念]]放入空槽。",
-  "at": "src/ui/Game.tsx:203"
+  "at": "src/ui/Game.tsx:204"
  },
  {
   "id": "05a6fe96",
   "zh": "危机：{0}",
-  "at": "src/ui/Game.tsx:205",
+  "at": "src/ui/Game.tsx:206",
   "args": [
    "risks[0].name"
   ]
@@ -69647,12 +69647,12 @@
  {
   "id": "43656f03",
   "zh": "期限之内须达成所列条件，否则承受代价。点开[[mission|任务]]查看。",
-  "at": "src/ui/Game.tsx:205"
+  "at": "src/ui/Game.tsx:206"
  },
  {
   "id": "3d1ccaa8",
   "zh": "余 {0} 个月",
-  "at": "src/ui/Game.tsx:205",
+  "at": "src/ui/Game.tsx:206",
   "args": [
    "monthsLeft(st, tv.S.risk[n.id].till)"
   ]
@@ -69660,17 +69660,17 @@
  {
   "id": "f44ed769",
   "zh": "有任务可以推行",
-  "at": "src/ui/Game.tsx:206"
+  "at": "src/ui/Game.tsx:207"
  },
  {
   "id": "cd4ae839",
   "zh": "前置与条件均已满足，可在[[mission|任务]]中选择一项推行。",
-  "at": "src/ui/Game.tsx:206"
+  "at": "src/ui/Game.tsx:207"
  },
  {
   "id": "a9ca61f9",
   "zh": "{0}军无主将",
-  "at": "src/ui/Game.tsx:208",
+  "at": "src/ui/Game.tsx:209",
   "args": [
    "hz(noGen.length)"
   ]
@@ -69678,7 +69678,7 @@
  {
   "id": "201a77a6",
   "zh": "{0}有离去之意",
-  "at": "src/ui/Game.tsx:210",
+  "at": "src/ui/Game.tsx:211",
   "args": [
    "shaky.length > 1 ? shaky[0].name + '等' + hz(shaky.length) + "
   ]
@@ -69686,17 +69686,17 @@
  {
   "id": "f3450115",
   "zh": "[[loyalty|忠诚]]低于 20 时可能出走或投敌。可赏赐、加官或宴饮群臣。",
-  "at": "src/ui/Game.tsx:210"
+  "at": "src/ui/Game.tsx:211"
  },
  {
   "id": "06b66744",
   "zh": "忠诚 ",
-  "at": "src/ui/Game.tsx:210"
+  "at": "src/ui/Game.tsx:211"
  },
  {
   "id": "4088e576",
   "zh": "{0}被围",
-  "at": "src/ui/Game.tsx:212",
+  "at": "src/ui/Game.tsx:213",
   "args": [
    "sieges.map((c) => c.name).slice(0, 3).join('、')"
   ]
@@ -69704,7 +69704,7 @@
  {
   "id": "3a986755",
   "zh": "可招抚{0}{1}",
-  "at": "src/ui/Game.tsx:214",
+  "at": "src/ui/Game.tsx:215",
   "args": [
    "county(st, wooable[0].id).name",
    "wooable.length > 1 ? `等${hz(wooable.length)}处` : ''"
@@ -69713,7 +69713,7 @@
  {
   "id": "a53d75c7",
   "zh": "等{0}处",
-  "at": "src/ui/Game.tsx:214",
+  "at": "src/ui/Game.tsx:215",
   "args": [
    "hz(wooable.length)"
   ]
@@ -69721,7 +69721,7 @@
  {
   "id": "6e312f72",
   "zh": "客居{0}",
-  "at": "src/ui/Game.tsx:215",
+  "at": "src/ui/Game.tsx:216",
   "args": [
    "facName(st, F.guest.host)"
   ]
@@ -69729,7 +69729,7 @@
  {
   "id": "007c430e",
   "zh": "宾主之谊 {0}。点击查看可否辞行、自立或反客为主。",
-  "at": "src/ui/Game.tsx:215",
+  "at": "src/ui/Game.tsx:216",
   "args": [
    "Math.round(F.guest.trust)"
   ]
@@ -69737,7 +69737,7 @@
  {
   "id": "93a8c2de",
   "zh": "可进位为{0}",
-  "at": "src/ui/Game.tsx:216",
+  "at": "src/ui/Game.tsx:217",
   "args": [
    "rankTitle(me, F.rank + 1)"
   ]
@@ -69745,22 +69745,22 @@
  {
   "id": "3ef71be7",
   "zh": "见[[rank|爵位]]。",
-  "at": "src/ui/Game.tsx:216"
+  "at": "src/ui/Game.tsx:217"
  },
  {
   "id": "980f35a1",
   "zh": "府库充盈，可兴大役",
-  "at": "src/ui/Game.tsx:218"
+  "at": "src/ui/Game.tsx:219"
  },
  {
   "id": "8dae4b19",
   "zh": "见[[works|国之大役]]。",
-  "at": "src/ui/Game.tsx:218"
+  "at": "src/ui/Game.tsx:219"
  },
  {
   "id": "2b31afe2",
   "zh": "可以收官：{0}",
-  "at": "src/ui/Game.tsx:220",
+  "at": "src/ui/Game.tsx:221",
   "args": [
    "ends[0].name"
   ]
@@ -69768,12 +69768,12 @@
  {
   "id": "4fe9e34f",
   "zh": "见[[closing|收官]]。亦可继续游戏。",
-  "at": "src/ui/Game.tsx:220"
+  "at": "src/ui/Game.tsx:221"
  },
  {
   "id": "5f0c1468",
   "zh": "主公年{0}，尚未立嗣",
-  "at": "src/ui/Game.tsx:222",
+  "at": "src/ui/Game.tsx:223",
   "args": [
    "hz(ageOf(st, ruler))"
   ]
@@ -69781,22 +69781,22 @@
  {
   "id": "b896ff85",
   "zh": "主公去世后若无人可继，由众将推举，大义大幅下降。见[[heir|储君]]。",
-  "at": "src/ui/Game.tsx:222"
+  "at": "src/ui/Game.tsx:223"
  },
  {
   "id": "20e0d234",
   "zh": "好感 ",
-  "at": "src/ui/Game.tsx:224"
+  "at": "src/ui/Game.tsx:225"
  },
  {
   "id": "ca01643d",
   "zh": "见[[estates|世家豪族]]。",
-  "at": "src/ui/Game.tsx:224"
+  "at": "src/ui/Game.tsx:225"
  },
  {
   "id": "a31a428d",
   "zh": "{0}郡民心不稳",
-  "at": "src/ui/Game.tsx:226",
+  "at": "src/ui/Game.tsx:227",
   "args": [
    "hz(lowOrder.length)"
   ]
@@ -69804,72 +69804,72 @@
  {
   "id": "c9dd3733",
   "zh": "民心 ",
-  "at": "src/ui/Game.tsx:226"
+  "at": "src/ui/Game.tsx:227"
  },
  {
   "id": "47bfdef3",
   "zh": "[[order|民心]]低于 30 时产出大减，敌国可施招降。",
-  "at": "src/ui/Game.tsx:226"
+  "at": "src/ui/Game.tsx:227"
  },
  {
   "id": "467d185e",
   "zh": "本方势力。点击查看概况；名称由来见[[names|势力名]]。",
-  "at": "src/ui/Game.tsx:239"
+  "at": "src/ui/Game.tsx:240"
  },
  {
   "id": "1f3629c9",
   "zh": "公元",
-  "at": "src/ui/Game.tsx:257"
+  "at": "src/ui/Game.tsx:258"
  },
  {
   "id": "d35a7e21",
   "zh": "时间逐日推进，可随时暂停。攻城每十天一次，钱粮于月底结算，人事于[[season|季]]末判定。点击典籍可查阅全部词条。",
-  "at": "src/ui/Game.tsx:257"
+  "at": "src/ui/Game.tsx:258"
  },
  {
   "id": "2d2208e3",
   "zh": "终局",
-  "at": "src/ui/Game.tsx:259"
+  "at": "src/ui/Game.tsx:260"
  },
  {
   "id": "70824562",
   "zh": "菜单",
-  "at": "src/ui/Game.tsx:262"
+  "at": "src/ui/Game.tsx:263"
  },
  {
   "id": "59a684ee",
   "zh": "收",
-  "at": "src/ui/Game.tsx:284"
+  "at": "src/ui/Game.tsx:285"
  },
  {
   "id": "f0931ada",
   "zh": "大纲",
-  "at": "src/ui/Game.tsx:284"
+  "at": "src/ui/Game.tsx:285"
  },
  {
   "id": "403a2a9c",
   "zh": "军团",
-  "at": "src/ui/Game.tsx:286 src/ui/codex.ts:60"
+  "at": "src/ui/Game.tsx:287 src/ui/codex.ts:60"
  },
  {
   "id": "efb7ea69",
   "zh": "往来",
-  "at": "src/ui/Game.tsx:295"
+  "at": "src/ui/Game.tsx:296"
  },
  {
   "id": "497ea005",
   "zh": "战事",
-  "at": "src/ui/Game.tsx:297"
+  "at": "src/ui/Game.tsx:298"
  },
  {
   "id": "3047182d",
   "zh": "近事",
-  "at": "src/ui/Game.tsx:298"
+  "at": "src/ui/Game.tsx:299"
  },
  {
   "id": "aa0fb722",
   "zh": "{0} 件待决",
-  "at": "src/ui/Game.tsx:313",
+  "at": "src/ui/Game.tsx:314",
   "args": [
    "dueEvents(st).length"
   ]
@@ -69877,12 +69877,12 @@
  {
   "id": "911fc049",
   "zh": "，约",
-  "at": "src/ui/Game.tsx:320"
+  "at": "src/ui/Game.tsx:321"
  },
  {
   "id": "5f5a61e5",
   "zh": "{0}往{1}",
-  "at": "src/ui/Game.tsx:320",
+  "at": "src/ui/Game.tsx:321",
   "args": [
    "char(st, selArmy.gen)?.name ?? '此军'",
    "county(st, farTo).name"
@@ -69891,12 +69891,12 @@
  {
   "id": "8e5ad83f",
   "zh": "此军",
-  "at": "src/ui/Game.tsx:320"
+  "at": "src/ui/Game.tsx:321"
  },
  {
   "id": "26c6411d",
   "zh": "，须破{0}{1}",
-  "at": "src/ui/Game.tsx:320",
+  "at": "src/ui/Game.tsx:321",
   "args": [
    "storm.slice(0, 3).map((id) => county(st, id).name).join('、')",
    "storm.length > 3 ? `等${hz(storm.length)}城` : ''"
@@ -69905,7 +69905,7 @@
  {
   "id": "e47ea57d",
   "zh": "等{0}城",
-  "at": "src/ui/Game.tsx:320",
+  "at": "src/ui/Game.tsx:321",
   "args": [
    "hz(storm.length)"
   ]
@@ -69913,22 +69913,22 @@
  {
   "id": "1537c922",
   "zh": "，沿途均为本方或盟友地界",
-  "at": "src/ui/Game.tsx:320"
+  "at": "src/ui/Game.tsx:321"
  },
  {
   "id": "986b2ca2",
   "zh": "出发",
-  "at": "src/ui/Game.tsx:321"
+  "at": "src/ui/Game.tsx:322"
  },
  {
   "id": "a8fe4172",
   "zh": "同城各军同往",
-  "at": "src/ui/Game.tsx:322"
+  "at": "src/ui/Game.tsx:323"
  },
  {
   "id": "9f3ec467",
   "zh": "与同驻的{0}军一并出发。",
-  "at": "src/ui/Game.tsx:322",
+  "at": "src/ui/Game.tsx:323",
   "args": [
    "hz(mates.length)"
   ]
@@ -69936,17 +69936,17 @@
  {
   "id": "e4e4f516",
   "zh": "看此地",
-  "at": "src/ui/Game.tsx:323"
+  "at": "src/ui/Game.tsx:324"
  },
  {
   "id": "1e25ed1f",
   "zh": "作罢",
-  "at": "src/ui/Game.tsx:324 src/ui/Sheets.tsx:312"
+  "at": "src/ui/Game.tsx:325 src/ui/Sheets.tsx:312"
  },
  {
   "id": "b19e30fa",
   "zh": "{0} · {1} · {2}{3} · 第 {4} 季",
-  "at": "src/ui/Game.tsx:351",
+  "at": "src/ui/Game.tsx:352",
   "args": [
    "scenarioById(st.scenario).name",
    "facName(st, st.player)",
@@ -69958,27 +69958,27 @@
  {
   "id": "23aa7134",
   "zh": "返回游戏",
-  "at": "src/ui/Game.tsx:353"
+  "at": "src/ui/Game.tsx:354"
  },
  {
   "id": "40e191bd",
   "zh": "存档",
-  "at": "src/ui/Game.tsx:354 src/ui/SaveBook.tsx:48"
+  "at": "src/ui/Game.tsx:355 src/ui/SaveBook.tsx:48"
  },
  {
   "id": "8c3d249a",
   "zh": "手动存档与读档",
-  "at": "src/ui/Game.tsx:354"
+  "at": "src/ui/Game.tsx:355"
  },
  {
   "id": "e014b084",
   "zh": "回到上季",
-  "at": "src/ui/Game.tsx:355"
+  "at": "src/ui/Game.tsx:356"
  },
  {
   "id": "b2e083d0",
   "zh": "{0}初",
-  "at": "src/ui/Game.tsx:355",
+  "at": "src/ui/Game.tsx:356",
   "args": [
    "saveLabel(prev).h"
   ]
@@ -69986,117 +69986,117 @@
  {
   "id": "265d72a5",
   "zh": "典籍",
-  "at": "src/ui/Game.tsx:356 src/ui/Sheets.tsx:84 src/ui/Title.tsx:135"
+  "at": "src/ui/Game.tsx:357 src/ui/Sheets.tsx:84 src/ui/Title.tsx:135"
  },
  {
   "id": "db1cbbe5",
   "zh": "回主菜单",
-  "at": "src/ui/Game.tsx:357 src/ui/Guard.tsx:31"
+  "at": "src/ui/Game.tsx:358 src/ui/Guard.tsx:31"
  },
  {
   "id": "cad5bc09",
   "zh": "已自动存档",
-  "at": "src/ui/Game.tsx:357"
+  "at": "src/ui/Game.tsx:358"
  },
  {
   "id": "96d8338a",
   "zh": "确定放弃？",
-  "at": "src/ui/Game.tsx:358"
+  "at": "src/ui/Game.tsx:359"
  },
  {
   "id": "8d0a0591",
   "zh": "结束当前战役，存档簿中的存档保留",
-  "at": "src/ui/Game.tsx:358"
+  "at": "src/ui/Game.tsx:359"
  },
  {
   "id": "f9e1958b",
   "zh": "放弃本局",
-  "at": "src/ui/Game.tsx:359"
+  "at": "src/ui/Game.tsx:360"
  },
  {
   "id": "f8a11bbb",
   "zh": "交战边界",
-  "at": "src/ui/Game.tsx:381"
+  "at": "src/ui/Game.tsx:382"
  },
  {
   "id": "caba373c",
   "zh": "势力边界",
-  "at": "src/ui/Game.tsx:381"
+  "at": "src/ui/Game.tsx:382"
  },
  {
   "id": "f465a8be",
   "zh": "未开发",
-  "at": "src/ui/Game.tsx:382"
+  "at": "src/ui/Game.tsx:383"
  },
  {
   "id": "2b0a95b9",
   "zh": "改良和建筑多",
-  "at": "src/ui/Game.tsx:382"
+  "at": "src/ui/Game.tsx:383"
  },
  {
   "id": "01d3d694",
   "zh": "人少",
-  "at": "src/ui/Game.tsx:383"
+  "at": "src/ui/Game.tsx:384"
  },
  {
   "id": "19a0064e",
   "zh": "人多",
-  "at": "src/ui/Game.tsx:383"
+  "at": "src/ui/Game.tsx:384"
  },
  {
   "id": "3947ffbb",
   "zh": "民心低",
-  "at": "src/ui/Game.tsx:384"
+  "at": "src/ui/Game.tsx:385"
  },
  {
   "id": "0f7bad0a",
   "zh": "民心高",
-  "at": "src/ui/Game.tsx:384"
+  "at": "src/ui/Game.tsx:385"
  },
  {
   "id": "c9d4f939",
   "zh": "交战",
-  "at": "src/ui/Game.tsx:385 src/ui/Panels.tsx:375 src/ui/Sheets.tsx:286"
+  "at": "src/ui/Game.tsx:386 src/ui/Panels.tsx:375 src/ui/Sheets.tsx:286"
  },
  {
   "id": "165a8bb4",
   "zh": "停战",
-  "at": "src/ui/Game.tsx:385 src/ui/Panels.tsx:585 src/ui/Sheets.tsx:286 src/ui/codex.ts:92"
+  "at": "src/ui/Game.tsx:386 src/ui/Panels.tsx:585 src/ui/Sheets.tsx:286 src/ui/codex.ts:92"
  },
  {
   "id": "c4fb03ce",
   "zh": "粮足（可养营数多）",
-  "at": "src/ui/Game.tsx:386"
+  "at": "src/ui/Game.tsx:387"
  },
  {
   "id": "48c0c555",
   "zh": "驻军缺粮",
-  "at": "src/ui/Game.tsx:386 src/ui/Panels.tsx:421"
+  "at": "src/ui/Game.tsx:387 src/ui/Panels.tsx:421"
  },
  {
   "id": "3d7fb988",
   "zh": "粮道被劫",
-  "at": "src/ui/Game.tsx:386"
+  "at": "src/ui/Game.tsx:387"
  },
  {
   "id": "c02eca8a",
   "zh": "本方商路",
-  "at": "src/ui/Game.tsx:387"
+  "at": "src/ui/Game.tsx:388"
  },
  {
   "id": "067c5ac2",
   "zh": "奇观",
-  "at": "src/ui/Game.tsx:387 src/ui/codex.ts:45"
+  "at": "src/ui/Game.tsx:388 src/ui/codex.ts:45"
  },
  {
   "id": "5fb61d5a",
   "zh": "攻下",
-  "at": "src/ui/Game.tsx:406"
+  "at": "src/ui/Game.tsx:407"
  },
  {
   "id": "5e8b931e",
   "zh": "{0}{1} · 季报",
-  "at": "src/ui/Game.tsx:411",
+  "at": "src/ui/Game.tsx:412",
   "args": [
    "d.era",
    "d.season"
@@ -70105,7 +70105,7 @@
  {
   "id": "de3ef967",
   "zh": "本季 {0}",
-  "at": "src/ui/Game.tsx:414",
+  "at": "src/ui/Game.tsx:415",
   "args": [
    "dq(k, total(fr[k]), true)"
   ]
@@ -70113,12 +70113,12 @@
  {
   "id": "36b31c71",
   "zh": "攻方",
-  "at": "src/ui/Game.tsx:426"
+  "at": "src/ui/Game.tsx:427"
  },
  {
   "id": "a7c16b67",
   "zh": "{0} {1}人",
-  "at": "src/ui/Game.tsx:426 src/ui/Panels.tsx:476",
+  "at": "src/ui/Game.tsx:427 src/ui/Panels.tsx:476",
   "args": [
    "char(st, b.att.general)?.name ?? '无主将'",
    "men(b.att.n)"
@@ -70127,12 +70127,12 @@
  {
   "id": "63a0e9b5",
   "zh": "战力",
-  "at": "src/ui/Game.tsx:426 src/ui/codex.ts:70"
+  "at": "src/ui/Game.tsx:427 src/ui/codex.ts:70"
  },
  {
   "id": "625d3cd0",
   "zh": "{0} 对 {1}",
-  "at": "src/ui/Game.tsx:426",
+  "at": "src/ui/Game.tsx:427",
   "args": [
    "Math.round(b.att.E * 10)",
    "Math.round(b.def.E * 10)"
@@ -70141,22 +70141,22 @@
  {
   "id": "5d7fd32e",
   "zh": "折损",
-  "at": "src/ui/Game.tsx:426"
+  "at": "src/ui/Game.tsx:427"
  },
  {
   "id": "02b83ec7",
   "zh": "对",
-  "at": "src/ui/Game.tsx:429"
+  "at": "src/ui/Game.tsx:430"
  },
  {
   "id": "f2c142f1",
   "zh": "查看经过",
-  "at": "src/ui/Game.tsx:430"
+  "at": "src/ui/Game.tsx:431"
  },
  {
   "id": "d9effcb9",
   "zh": "落成：{0}",
-  "at": "src/ui/Game.tsx:435",
+  "at": "src/ui/Game.tsx:436",
   "args": [
    "built.map((x, i) => <span key={i}>{i > 0 ? '、' : ''}<a class"
   ]
@@ -70164,17 +70164,17 @@
  {
   "id": "82943d87",
   "zh": "本季无事。",
-  "at": "src/ui/Game.tsx:438"
+  "at": "src/ui/Game.tsx:439"
  },
  {
   "id": "86a53247",
   "zh": "天下",
-  "at": "src/ui/Game.tsx:441 src/ui/codex.ts:6"
+  "at": "src/ui/Game.tsx:442 src/ui/codex.ts:6"
  },
  {
   "id": "74a726d2",
   "zh": "天下另有{0}处交兵。",
-  "at": "src/ui/Game.tsx:444",
+  "at": "src/ui/Game.tsx:445",
   "args": [
    "hz(others)"
   ]
@@ -70182,12 +70182,12 @@
  {
   "id": "e7ffa77b",
   "zh": "天下无事。",
-  "at": "src/ui/Game.tsx:445"
+  "at": "src/ui/Game.tsx:446"
  },
  {
   "id": "d492ed25",
   "zh": "读入上一季首日的自动存档。",
-  "at": "src/ui/Game.tsx:449"
+  "at": "src/ui/Game.tsx:450"
  },
  {
   "id": "1ae3b388",
@@ -70552,12 +70552,12 @@
  {
   "id": "7be2d2d2",
   "zh": "中文",
-  "at": "src/ui/LangCtl.tsx:6"
+  "at": "src/ui/LangCtl.tsx:10"
  },
  {
   "id": "cd99b225",
   "zh": "语言",
-  "at": "src/ui/LangCtl.tsx:8"
+  "at": "src/ui/LangCtl.tsx:21"
  },
  {
   "id": "d2fcea8f",
@@ -72563,7 +72563,7 @@
  {
   "id": "130448bc",
   "zh": "暂停",
-  "at": "src/ui/Prefs.tsx:65 src/ui/clock.tsx:186"
+  "at": "src/ui/Prefs.tsx:65 src/ui/clock.tsx:190"
  },
  {
   "id": "75e42871",
@@ -73896,7 +73896,7 @@
  {
   "id": "1c0d5148",
   "zh": "粮 {0}",
-  "at": "src/ui/Title.tsx:236 src/ui/clock.tsx:51 src/ui/tree/Page.tsx:30",
+  "at": "src/ui/Title.tsx:236 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
   "args": [
    "q('grain', cur.grain)"
   ]
@@ -74326,92 +74326,92 @@
  {
   "id": "608ece4a",
   "zh": "一年约六分钟",
-  "at": "src/ui/clock.tsx:19"
+  "at": "src/ui/clock.tsx:21"
  },
  {
   "id": "3136e191",
   "zh": "一年约两分钟",
-  "at": "src/ui/clock.tsx:19"
+  "at": "src/ui/clock.tsx:21"
  },
  {
   "id": "33c69517",
   "zh": "一年约三十六秒",
-  "at": "src/ui/clock.tsx:19"
+  "at": "src/ui/clock.tsx:21"
  },
  {
   "id": "e270dca0",
   "zh": "一年约十二秒",
-  "at": "src/ui/clock.tsx:19"
+  "at": "src/ui/clock.tsx:21"
  },
  {
   "id": "8d94d31e",
   "zh": "正月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "cd2a4bdc",
   "zh": "二月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "14aba5f4",
   "zh": "三月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "03ce1d56",
   "zh": "四月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "93e2b9f9",
   "zh": "五月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "8f3cddd5",
   "zh": "六月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "dfd42b9c",
   "zh": "七月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "384f3abe",
   "zh": "八月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "d5712c61",
   "zh": "九月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "5b17a061",
   "zh": "十月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "dfef764f",
   "zh": "十一月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "37b5ae5f",
   "zh": "十二月",
-  "at": "src/ui/clock.tsx:29"
+  "at": "src/ui/clock.tsx:31"
  },
  {
   "id": "4ca906d8",
   "zh": "初",
-  "at": "src/ui/clock.tsx:33"
+  "at": "src/ui/clock.tsx:35"
  },
  {
   "id": "a472c51c",
   "zh": "折{0} · 斩{1}",
-  "at": "src/ui/clock.tsx:118",
+  "at": "src/ui/clock.tsx:121",
   "args": [
    "men(own.loss)",
    "men(foe.loss)"
@@ -74420,7 +74420,7 @@
  {
   "id": "3aa30f2d",
   "zh": "{0}落成",
-  "at": "src/ui/clock.tsx:124",
+  "at": "src/ui/clock.tsx:127",
   "args": [
    "x.name"
   ]
@@ -74428,7 +74428,7 @@
  {
   "id": "0e819224",
   "zh": "{0}之战{1}：折{2}，斩{3}",
-  "at": "src/ui/clock.tsx:140",
+  "at": "src/ui/clock.tsx:143",
   "args": [
    "county(st, x.county).name",
    "outcome(x, me).t",
@@ -74439,7 +74439,7 @@
  {
   "id": "84f3dea2",
   "zh": " · 公元 {0}",
-  "at": "src/ui/clock.tsx:173",
+  "at": "src/ui/clock.tsx:177",
   "args": [
    "yearOf(st.turn)"
   ]
@@ -74447,7 +74447,7 @@
  {
   "id": "ef162b56",
   "zh": "{0}速",
-  "at": "src/ui/clock.tsx:182",
+  "at": "src/ui/clock.tsx:186",
   "args": [
    "n"
   ]
@@ -74455,7 +74455,7 @@
  {
   "id": "688a93cc",
   "zh": "{0}。键盘按 {1}。",
-  "at": "src/ui/clock.tsx:182",
+  "at": "src/ui/clock.tsx:186",
   "args": [
    "SPEED_HINT[i]",
    "i + 1"
@@ -74464,42 +74464,42 @@
  {
   "id": "acc3a4f5",
   "zh": "推进至下一事件",
-  "at": "src/ui/clock.tsx:184"
+  "at": "src/ui/clock.tsx:188"
  },
  {
   "id": "5c3fdb85",
   "zh": "快速推进，军队抵达、城池攻克、敌军来犯或换季时停止。快捷键 N。",
-  "at": "src/ui/clock.tsx:184"
+  "at": "src/ui/clock.tsx:188"
  },
  {
   "id": "bac3f75b",
   "zh": "有事件待处理，处理后时间方可推进。点击打开。",
-  "at": "src/ui/clock.tsx:186"
+  "at": "src/ui/clock.tsx:190"
  },
  {
   "id": "76c9ebc7",
   "zh": "继续推进",
-  "at": "src/ui/clock.tsx:186"
+  "at": "src/ui/clock.tsx:190"
  },
  {
   "id": "f40bdfab",
   "zh": "暂停时仍可查看与下令。快捷键：空格。",
-  "at": "src/ui/clock.tsx:186"
+  "at": "src/ui/clock.tsx:190"
  },
  {
   "id": "20391328",
   "zh": "已结束",
-  "at": "src/ui/clock.tsx:188"
+  "at": "src/ui/clock.tsx:192"
  },
  {
   "id": "d681c6b0",
   "zh": "推进",
-  "at": "src/ui/clock.tsx:188"
+  "at": "src/ui/clock.tsx:192"
  },
  {
   "id": "f1af4b37",
   "zh": "已暂停，可下令",
-  "at": "src/ui/clock.tsx:188"
+  "at": "src/ui/clock.tsx:192"
  },
  {
   "id": "2fae07e2",
@@ -75899,12 +75899,12 @@
  {
   "id": "b7aa393d",
   "zh": "钉住",
-  "at": "src/ui/tip.tsx:188"
+  "at": "src/ui/tip.tsx:189"
  },
  {
   "id": "64fe2737",
   "zh": "钉",
-  "at": "src/ui/tip.tsx:188"
+  "at": "src/ui/tip.tsx:189"
  },
  {
   "id": "09910b1b",

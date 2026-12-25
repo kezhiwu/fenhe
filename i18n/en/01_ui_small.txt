@@ -5,7 +5,7 @@ a688168f	Rotate the device to landscape
 6e33bfad	Battle outcomes
 834fd63c	Chance
 6de9c830	Expected
-f48be528	Random: battle results vary by chance. Expected: battles resolve at their average outcome. Applies to new campaigns.
+f48be528	Chance: battle results vary at random. Expected: every battle resolves at its average result. Applies to new campaigns.
 2534e4fa	Search the Annals
 de95f2f5	No such entry
 0072c315	Close

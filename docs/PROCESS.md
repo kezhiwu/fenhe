@@ -59,6 +59,7 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 23 Dec | build 11 | "Events pop up in a heap"; "if the prerequisites are not met, the mission has to be locked" | Events spread over the whole campaign, 68 new everyday events, missions with visible locks |
 | 23–24 Dec | build 12 | "The focus now is the mission trees of each country and region"; sample first; "each country can have only one tree" | 82 mission trees, one for each realm, with 3,769 missions |
 | 24 Dec | build 13 | "All of the copy is very colloquial … it should be neutral and objective"; then the rest of the game in the same voice | About 14,000 strings rewritten in Chinese and English; this repository updated |
+| 24 Dec | v3.0.1 | "It may open in English, but Settings must be able to switch directly to Chinese, and then every page has to change" | The language switch is back in Settings and in the menu of a campaign |
 
 ---
 
@@ -272,6 +273,8 @@ The second sample followed written rules: third-person statements, the historica
 - **Overseas scenes painted with Han clothing**, because the prompts had not named the place → prompts now open with the place and the local dress, and every picture is looked at before it is assigned.
 - **Text that sounded colloquial or machine-written** → written rules, a sample approved by me, a script that flags forbidden phrases, then a full rewrite (builds 12–13).
 - **A blank page on slow connections** while several megabytes of script arrived → the page now shows the title first and loads the script last.
+- **A missing language switch**: it was taken out of Settings during the change to the calendar and not put back. I found this when I opened the web version → it is now the first line of Settings and of the campaign menu, and a test fails if any module is written but not used (v3.0.1).
+- **Lost days**: leaving through the menu or closing the page while the calendar was running returned to the last pause → the game is now saved whenever a page opens, every eight seconds while time runs, and at the moment the page closes (v3.0.1).
 
 ## Numbers
 
@@ -284,7 +287,7 @@ The second sample followed written rules: third-person statements, the historica
 - 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
 - 14,055 interface and content strings, all available in English
 - About 65,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
-- 805 automated tests in 35 files; batch simulation of whole games; headless-browser checks in both languages
+- 807 automated tests in 35 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 

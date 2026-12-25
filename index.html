@@ -21,6 +21,7 @@ html, body { height: 100%; margin: 0; background: #2A241E; }
 (function () {
   var d = '%VITE_LANG%', s = null;
   try { s = localStorage.getItem('fenhe-lang'); } catch (e) { /* 无痕模式 */ }
+  s = s || (/[?&]lang=(zh|en)(&|$)/.exec(location.search) || [])[1];
   if (s ? s === 'en' : d === 'en' || (d === 'auto' && !/^zh/i.test(navigator.language || 'zh'))) document.querySelector('.boot b').textContent = 'FENHE';
 })();
 </script>

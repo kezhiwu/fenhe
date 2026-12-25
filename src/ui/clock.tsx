@@ -16,6 +16,8 @@ import { tip } from './tip';
 /** 四档速度：一秒走几天（一年约六分钟、两分钟、三十六秒、十二秒） */
 export const SPEEDS = [1, 3, 10, 30];
 export const SPEED_NAME = ['缓', '常', '疾', '飞'];
+/** 走着的时候每隔几秒顺手存一次（毫秒）：网页突然关掉，丢的只是这几秒 */
+const KEEP = 8000;
 const SPEED_HINT = ['一年约六分钟', '一年约两分钟', '一年约三十六秒', '一年约十二秒'];
 
 /** 此刻的棋局和“今天过了几成”，地图每帧来读 */
@@ -57,7 +59,7 @@ export function useClock(o: Opts) {
   const [skip, setSkip0] = useState(false);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [pops, setPops] = useState<Pop[]>([]);
-  const R = useRef({ run: false, v: 1, skip: false, acc: 0, dirty: false, pub: 0, id: 1, halted: -99, o });
+  const R = useRef({ run: false, v: 1, skip: false, acc: 0, dirty: false, pub: 0, kept: 0, id: 1, halted: -99, o });
   R.current.o = o;
   startClock(o.st);
   LIVE.st = o.st;
@@ -65,6 +67,7 @@ export function useClock(o: Opts) {
   const publish = (save = false) => {
     const r = R.current, ns = { ...LIVE.st! };
     LIVE.st = ns; r.dirty = false; r.pub = performance.now();
+    if (save) r.kept = r.pub;
     r.o.publish(ns, save);
   };
   const setRun = (on: boolean) => {
@@ -98,7 +101,7 @@ export function useClock(o: Opts) {
         if (performance.now() - t0 > 10) { r.acc = Math.min(r.acc, 1); break; } // 机器慢就走慢些，不卡画面
       }
       LIVE.f = Math.min(1, r.acc);
-      if (r.dirty && now - r.pub > 280 && LIVE.st === st) publish();
+      if (r.dirty && now - r.pub > 280 && LIVE.st === st) publish(now - r.kept > KEEP);
       return true;
     };
     /** 走一天；返回 false 表示停下来了 */
@@ -149,6 +152,7 @@ export function useClock(o: Opts) {
     return () => { off(); document.removeEventListener('visibilitychange', hide); LIVE.st = null; };
   }, []);
 
+  useEffect(() => { if (o.held && R.current.run) publish(true); }, [o.held]); // 走到一半开了菜单、整页：先存好，从菜单离开也不丢日子
   useEffect(wake); // 走起来了、小窗合上了：叫醒逐帧循环
   return { run, v, skip, toasts, pops, setRun, setV, setSkip, say, drop: (id: number) => setToasts((L) => L.filter((x) => x.id !== id)) };
 }

@@ -61,6 +61,7 @@ async function idb(): Promise<Store | null> {
   if (!db) return null;
   const run = <T,>(mode: IDBTransactionMode, f: (s: IDBObjectStore) => IDBRequest<T>) => new Promise<T>((ok, no) => {
     const t = db.transaction('saves', mode), q = f(t.objectStore('saves'));
+    if (mode === 'readwrite') t.commit?.(); // 不等回话就交：网页正在关掉时，不这样会整笔作废
     t.oncomplete = () => ok(q.result);
     t.onerror = t.onabort = () => no(t.error ?? new Error('IndexedDB'));
   });

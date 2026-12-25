@@ -15,7 +15,7 @@
 |---|---|
 | **What** | Single-player grand strategy; a historical fantasy played against the computer, not a history simulator |
 | **Platform** | Web build laid out for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
-| **Status** | Playable prototype v3.0: three scenarios, start to finish, in Chinese and English |
+| **Status** | Playable prototype v3.0.1: three scenarios, start to finish, in Chinese and English |
 | **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,055 interface and content strings |
 | **Timeline** | Concept from 20 November 2026; built 14–16 and 21–24 December 2026, in fifteen phases and more than 40 playable builds |
 | **My role** | Designer of the game, its systems and its interface, and lead on the writing; I wrote the requirements and accepted every build |
@@ -46,7 +46,7 @@
 
 - **In the browser, nothing to install:** <https://kezhiwu.github.io/fenhe/>
 - **Download:** [the current build as a zip](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip) (about 135 MB). Unzip it and double-click `index.html`. If portraits or fonts do not appear, `HOW-TO-PLAY.txt` inside explains how to start it from a local web server instead.
-- **Language:** the game opens in Chinese if the browser is set to Chinese and in English otherwise. It can be switched at any time under *Settings* (设置) → **中文 / English**, and the choice is remembered.
+- **Language:** the game opens in English. The first line of *Settings* switches the whole interface between **中文 and English**, and so does the menu inside a campaign, which then returns to the same day. The choice is remembered. [This link](https://kezhiwu.github.io/fenhe/?lang=zh) opens it in Chinese.
 - **Screen:** a phone in landscape, or any desktop browser window; the stage is 844 × 390 and scales to fit. Mouse hover and touch long-press both open the tooltips.
 
 **A first campaign in five steps**
@@ -193,7 +193,7 @@ Next: the new tutorial and the iPhone build. Under consideration: play-tests wit
 | Map | **Natural Earth** coastlines and rivers (public domain), **d3-delaunay** Voronoi cells for 525 places | Real geography at one scale, with generated territory shapes |
 | Saves | **IndexedDB** in the browser, files on iPhone | Large saves without freezing the screen; a new file is written before the old one is replaced |
 | Sound | **Web Audio API**, everything synthesized live (Karplus–Strong plucked strings, flute, bells, gongs, drums), pentatonic generative music | No audio files to license or download |
-| Tests | **Vitest** (805 tests), batch simulations of whole games | Rules and balance checked automatically |
+| Tests | **Vitest** (807 tests), batch simulations of whole games | Rules and balance checked automatically |
 | Interface checks | **Playwright** with headless Chromium | Plays through the interface, takes screenshots, clicks at random, finds untranslated text |
 | Languages | Extraction with the TypeScript compiler API, translation by the assistant under my rules for terms, a template matcher at run time | 14,055 strings; English needs no change to the engine |
 | Pictures | Python, **OpenCV** (face-centered portrait crops), Pillow (sprite sheets, trimming, color keying), fontTools (font subsetting) | A repeatable pipeline |
@@ -250,9 +250,9 @@ Requirements: **Node.js 22** or newer.
 npm ci
 npm run dev                  # development server, open the printed URL
 npm run build                # type-check and build to dist/
-VITE_LANG=auto npm run build # follow the browser's language (used for the web version and the download)
-VITE_LANG=en npm run build   # always open in English the first time
-npm test                     # 805 tests, about five minutes
+VITE_LANG=en npm run build   # open in English the first time (used for the web version and the download)
+VITE_LANG=auto npm run build # follow the browser's language the first time
+npm test                     # 807 tests, about five minutes
 S=200 N=20 npm run sim       # the computer plays every realm: 20 games from 200 CE
 ```
 
@@ -267,7 +267,7 @@ Translation workflow: `node scripts/i18n-extract.cjs` extracts the strings again
 
 ## Quality checks
 
-- **Rule tests** (805 in 35 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
+- **Rule tests** (807 in 35 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
 - **Balance by simulation.** After changes to a system, the computer plays every realm for whole games. Latest check: 21 computer-only games from 200 CE, each run for up to 36 years. Cao Cao’s side ended as the largest power in China in 15 of them, Yuan Shao’s in 5 and Liu Zhang’s in 1; Xu You defected to Cao Cao in 17, and the stores at Wuchao burned in 10. The historical outcome is the most frequent one, but not the only one.
 - **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string.
 - **Speed.** Measured on a processor slowed to a quarter of its speed: dragging the map rose from 25 to 49 frames per second, zooming from 6 to 42, and the running calendar from 20 to 40.
