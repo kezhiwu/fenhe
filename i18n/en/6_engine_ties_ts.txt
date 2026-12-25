@@ -1,0 +1,64 @@
+70c81e6a	Hearty
+0ec76096	Open-hearted and outspoken
+15bfc844	Drinking together, hunting, fine horses
+d3d68bd6	evasive speech
+23601d05	Quiet
+f98301cd	Reserved and observant
+bd5e855c	Visits, requests for advice, books
+4553cbf3	noisy hunting parties
+49fc7063	Upright
+3d0154ae	Speaks plainly and does not tolerate corruption
+e1dd60d7	Being consulted in good faith
+b8d22ece	private gifts and underhand methods
+eddccdf1	Smooth
+1643d5fa	Any friendly approach
+f2fa6302	open conflict
+7c90b290	Vain
+2ee2f4d1	Attaches great weight to reputation
+767c3250	Visits, public requests for advice, titles
+577de4ce	being neglected
+f0fcefb7	Covetous of wealth
+a451c6b0	Lavish gifts
+96ef556c	promises without substance
+65125567	Wary
+33f19d2f	Guarded in speech and suspicious of others
+fe2cf468	Drinking in private, secrets kept
+e6cbe9ff	seeing others favored
+c6b44630	Loyal
+5470d412	Values honor and repays every kindness
+5cd82e9a	Help in hardship, dangers shared
+c00fde98	breaches of faith
+e28434c2	Mother and child
+ebec1e46	Children of one father
+039c64c3	Brother and sister
+f91d1539	Husband and wife
+e1a9649a	Wives of one husband
+12f94c44	Adopted father and son
+70996ee3	Bound by a trust
+c1b34a35	Teacher and pupil
+a92254f5	Long at odds
+f3e14939	Lord and subject
+1cf9c8c4	Temper
+ce395f95	Kindred spirits
+92614879	At odds by nature
+50b05065	Serve different masters
+51d714a4	Friends to the death
+3e8dcdc2	Close friends
+2b378e9e	Friendly
+2d79d5fc	Acquaintances
+299f63e7	On bad terms
+ae03228c	Enemies
+b548d9a2	Theft of army grain
+f128b6ac	The granaries hold 30% less than the accounts show
+7e1200e5	Dealings with the enemy
+96a7e588	Has long corresponded secretly with the enemy
+1671dd34	False claim of merit
+a2e7f7aa	The head presented was taken by a junior officer
+53555358	Concealment of households
+8cd73e85	Shelters ten times as many tenants as reported
+bc909a13	Attachment to a former lord
+768ead5b	Still bows toward the former lord at each new and full moon
+bda76109	False accusation of a colleague
+4600d9b3	Wrote the anonymous accusation that ruined a colleague
+aa2cb309	Hides armor
+7227f3a7	Three hundred suits of armor lie in the cellar of the country house

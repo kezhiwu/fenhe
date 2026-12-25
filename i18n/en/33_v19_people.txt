@@ -1,182 +1,179 @@
 # v1.9 献策新六种、人物事件链续篇、往事
-ca4b8576	"Year upon year of war: the able men carry spears and half the fields lie waste. Lighten the corvée and the levies and let the people rest, and their anger will cool and the households fill again."
+6517abfa	After years of war many able-bodied men are under arms and fields lie untilled. The proposal is to lighten labor service and taxes and let the people recover.
 2510a382	War weariness −6; every commandery Support +3, population growth +20% (6 seasons)
-dac12f07	"The borders are quiet, and this is the hour to act. {0} is weak in arms and has lost its people, and {1} bites into our land like a dog's tooth; take it, and our own gate is secure. Let me first put the right name to it, and the march can follow."
-f526f4ad	Gain a "Claim on their land": declaring war on {0} will cost no Legitimacy
+9144a6a4	The borders are quiet, which makes expansion possible. {0} has few troops and little popular support, and {1} juts into our land; holding it would secure the frontier. The proposal is to announce a claim first and march later.
+f763d1ba	Gain the just cause “Claim on their land”: declaring war on {0} will cost no Legitimacy
 5ef9c2d5	Cost of raising troops −15% (8 seasons)
-ab70061d	"The strings have rotted and the coins in the treasury are past counting. Better stored among the people than stored in a vault. Cut channels, raise dykes and mend the roads, and in a few years the return is tenfold."
+e1467122	The treasury is full. The proposal is to spend on waterworks and roads for the benefit of the people.
 b1453028	Every commandery Support +4, population growth +20%, Coin +10% (12 seasons)
-7813fb06	"Each of your officers keeps to his post, and it is long since they shared a mat. Set out wine, talk of old days and weigh their merits, and high and low will understand each other, and hearts will hold."
+7e340ca5	The officers are scattered among their posts and have not met for a long time. The proposal is to hold a banquet, review their services and strengthen their ties with the ruler.
 26026fa9	Coin −{0} (half the usual cost)
 7f657297	Feast the court: everyone's Loyalty +{0}
-e3c00736	"The host of {0} is upon our border, and {1} has few men and fewer captains; it may fall between dawn and dusk. Call up the able-bodied, mend the walls, lay in grain, and give the enemy no gap to enter by."
+d51f9f02	The army of {0} is at the border, and {1} is weakly held and in danger of falling. The proposal is to call up the able-bodied, repair the walls and store grain.
 62b659fe	Coin −{0}, Manpower −{1}
 031132fb	{0} gains {1} battalions, Support +5
-2cf8e7cb	"{0} is a house to lean on, not one to plot against. Promise them a daughter of our clan, and in an hour of need we shall have kin to turn to."
+6fb9875a	{0} is strong and would be a useful ally. The proposal is to offer a daughter of the clan in marriage.
 782795a1	Bound by marriage with {0}; Favor rises greatly
-e7d6f097	"{0} has long been without an administrator, and its people have no one to look to. {1} has the gift for ruling men, yet sits idle at home. I will stake my own house on the choice."
+528edf66	{0} has long been without an administrator. {1} has a talent for government and holds no post, and is proposed for the office.
 ee302c85	{0} becomes Administrator of {1}, Loyalty +5
-98c1a1cf	"{0} has served long in the field and earned much, yet of late there is bitterness in his talk. A heart once lost is not won back. Send a rich gift, and warm words with it."
+e05ca811	{0} has served long and well away from the capital and has lately been heard to complain. The proposal is to send generous gifts and a message of appreciation.
 4423a8a0	Coin −{0} (usually Coin {1})
 bbc6f857	Lighter Levies
-e29715e1	On {0}'s advice, the house proclaims that {1} was ours of old
+d6477017	On {0}'s advice, {1} is declared to be ancestral land
 f0fc9798	Channels and Roads
 44cdb684	Rich gifts were sent to {0}, but the match was not made
 b4195767	Vouched for by {0}, became Administrator of {1}
-e9ce4fef	Entered service on {0}'s word
-0230e3ad	Burned incense and swore brotherhood with {0}
+e9ce4fef	Entered service on the recommendation of {0}
+0230e3ad	Swore brotherhood with {0}
 2df31e9b	Joined by marriage to the house of {0}
 162a5163	Took {0} as foster father
-26f864a0	Zhang Zhao is entrusted with the realm, to guide Sun Quan
-7f4faf8d	Charged by the dying Sun Ce to guide Sun Quan
+f9227510	Zhang Zhao assists Sun Quan under his brother's last instructions
+600d0967	Charged by the dying Sun Ce to assist Sun Quan
 b7b25cb5	Raised by the court to guide the young lord {0}
 2dc5a736	{0} is chosen as regent
-658a6506	An Elder Brother in Peril
-35507b4a	If {0} ever returns, there will be a knot between you
-f7a08519	Beaten and taken; {0} paid a heavy ransom
-1973df15	Vow to Save a Brother
-ed0cbe39	Taken by the enemy; {0} swore before the army to win him back
-6e2ce90f	Taken by {0}; {1} sent no help
-b2c30dfb	An Elder Brother Asks to Lead
-87adb2a5	{0} enters the tent in armor and salutes: "Your foolish elder brother has a few years on you, but his horse and blade have not grown rusty. Give me my own men and the van, and I will tread this line flat for you, little brother!"
-2dc3ce74	Not yet; the hour has not come
-a762f555	Asked for the van; the lord poured his parting cup
-05126fc0	His secret letter came to light; the lord burned it before all and asked no more
-11cbd3ef	{0} placed the affairs of state in his hands
-298fa1e0	{0} divided his power and took up the lesser business himself
-b0c4950b	Sent up a memorial returning power to {0}
-190bdf38	Schooled from childhood at his father's knee
-33c8772b	Charged with teaching {0}
-a90ff854	Led an army for the first time
-8118e9d7	Governed a commandery for the first time
-f8d6a62c	Kept at his father's side
-3aeb6ea8	{0} has the title, but {1} has a name for talent too, and the retainers of each struggle for their man by light and by dark. Some urge you to "set up the eldest"; others answer, "set up the ablest".
+0fb33666	A Sworn Brother Captured
+ec0913ca	{0} will be resentful on returning
+44608514	Defeated and captured; ransomed by {0} at a high price
+c9fbd4a4	War for a Sworn Brother
+c356c63c	Captured; {0} went to war for the rescue
+71678f3a	Captured by {0}; {1} made no attempt at rescue
+b2c30dfb	A Sworn Brother Asks to Lead
+a93ab1bf	{0} asks to lead the vanguard with the troops already under command.
+dd54ee6b	Refuse; the time is not right
+f3d51fbe	Asked to lead the vanguard and was sent off with a banquet
+29c9fdc3	The secret letter was found; the ruler burned it in public and took no action
+11cbd3ef	Entrusted with the government by {0}
+fc709de3	{0} took back part of the authority
+f86c4658	Handed the government back to {0}
+d56b79f8	Taught from childhood by the father
+33c8772b	Appointed tutor to {0}
+a90ff854	First command of an army
+8118e9d7	First governorship
+5c6d0a33	Remained with the father
+75107b45	{0} has precedence, but {1} is known for ability, and their retainers are quarreling at court. Some ministers favor the principle of seniority; others would choose the more capable.
 f69759cf	Named heir
-9612188b	Lost the contest for the succession; {0} was named
-af384734	Made General for his merits
-a1c32dfe	{0} has been often ill of late, and the heir {1} is only {2}. It would be wise to choose a trusted minister now and entrust him with what comes after.
-107bd7f4	Entrusted with the orphan, to guide {0}
-56c59fab	An Oath in Blood
-a08751d3	The army is home with a victory, and there is wine in the camp. After the third round {0} leaves his mat and kneels: "Since I followed you, we have worn one coat in the field and eaten from one pot in the tent. I am no great man, yet I would call you brother. We did not ask to be born together; let us ask only to die together!" Every cup in the tent is raised, and every eye is on you.
-a53c69d9	Burn incense, smear the blood, and be brothers
-1a8860bb	Prestige −{0} (usually double)
-23367b99	{0} Loyalty +15, lasting +40, proof against sowing discord
-99cf26b9	Take off your war cloak and put it on his shoulders
-9c75e327	Lord and officer have their places; accept the thought alone
+9d9ac527	Lost the contest for the succession to {0}
+231842a6	Appointed general for distinguished service
+738868f4	{0} has been ill of late, and the heir, {1}, is only {2}. The ministers advise naming a trusted officer to assist the succession.
+0960f920	Charged with assisting {0}
+97cc4754	An Oath of Brotherhood
+fcbdfcf7	At a victory banquet {0} asked to become the ruler's sworn sibling. The bond would last for life, though other officers may feel less favored.
+561009d4	Swear the oath
+3db672bc	Prestige −{0} (half the usual cost)
+23367b99	{0} Loyalty +15, lasting +40, immune to schemes of discord
+0a0fb8ab	Present a robe as a mark of favor
+dcb8d8e0	Decline, as ruler and subject
 c27ae78c	Legitimacy +1
-db7310c7	Swore brotherhood in blood with {0} at the victory feast
-b033c927	{0} and {1} smear the blood and swear to be brothers
-3edea092	{0} gave him the cloak off his own back
+634e51d8	Swore brotherhood with {0} at a victory banquet
+feeb7a81	{0} and {1} swear brotherhood
+e07ae743	Received a robe from {0}
 a0512197	An Elder Brother Surrounded
 726b459b	A Sworn Brother Surrounded
-867c0a15	{0} is trapped at {1}; {2} has closed in on four sides and storms the walls by day and by night. One rider cuts his way out, soaked in blood, and hands up a letter written in more of it: "The old man is here, and so the city is here. Do what you must, little brother, and give no thought to me."
-7018b8b4	{0} is trapped at {1}; {2} has closed in on four sides and storms the walls by day and by night. One rider cuts his way out, soaked in blood, and hands up a letter written in more of it: "While I am here, the city is here. Give no thought to me, elder brother."
-f05bfb99	Muster every army and ride through the night
+d68f2937	{0} is besieged at {2} by {1}. A messenger has broken through with a letter promising to hold out and advising against sending troops.
+8218f298	{0} is besieged at {2} by {1}. A messenger has broken through to ask for relief, with a promise to hold until orders arrive.
+20628f95	March to the relief of the city
 77ae84eb	{0}'s army morale +25, nearby armies' morale +10
 0fbeaa27	Defense +10% (3 seasons)
-8fee8c49	Order a breakout: while the hills stand, there will be firewood
-24b88e53	{0}'s army loses three men in ten and falls back to {1}
-6c16856c	Order him to hold to the last, until the enemy tires
-f1cd59ae	7 in 10: the walls hold, and {0}'s defense +20% (3 seasons)
-bd36a179	3 in 10: his strength fails, and he is a prisoner of {0}
+00884342	Order a breakout
+a96e5762	The troops of {0} lose 30% and fall back to {1}
+ca81bbb6	Order the garrison to hold until the enemy withdraws
+c04d37a1	70% chance: the city holds, and the troops of {0} gain Defense +20% (3 seasons)
+0a94c4d2	30% chance: the city falls, and the commander is captured by {0}
 e73ba16d	To the Relief of {0}
-116d3903	Surrounded at {0}; the lord rode through the night to his relief
-0acdd45d	{0} marches to the relief of {1} and frees {2}
-a6daf122	Broke out of the siege of {0}
-62e73fb9	{0} breaks out of {1} and falls back to {2}
+dbbb595e	Besieged at {0} and relieved by the ruler
+3d5fdd09	{0} marches to {1} and relieves {2}
+8b81fedf	Broke out of the siege of {0}
+e33c5282	{0} has broken out of {1} and fallen back to {2}
 8054cfd5	{0} Holds {1}
-7cd9bf22	Held {0} to the last, and the enemy could not take it
-2892783c	{0} holds {1}, and {2} cannot break in
-5304de84	His strength spent, {0} is taken by {1}
-92c5b2ac	Brothers Estranged
-7a89dd3a	Since {0} came back from the enemy's camp he enters the tent with an officer's bow and nothing more, and never speaks of the oath. Men whisper: day and night in his cell he looked toward home, and not one soldier came.
-8751e0cb	{0} pleads illness of late, and misses court and feast alike. Someone heard him sigh in his cups: "The words we spoke over the incense that year. How many still remember them?"
-ab684a03	Go to his gate with thorns on your back and take his hand
-ac7b54a9	Pour wine, talk of old days, and leave that matter unsaid
-a920eac3	6 in 10: {0} Loyalty +20; 4 in 10: he sweeps his sleeve and goes, Loyalty −5
-dce2c862	The heart is gone already; cut the robe and end it
-97d5be87	{0} is your sworn brother no more, Loyalty −15
-7df0a79a	{0} came with thorns on his back, and they were brothers again
-360e2c12	{0} goes with thorns on his back to {1}, and they are brothers again
-3f075068	Drank with the lord over old times, and the grudge was gone
-8bf59ced	{0} sweeps his sleeve and leaves
-18f5e8fe	Cut the robe with {0}
-c783b57c	{0} and {1} cut the robe between them
-0f7498da	A Quarrel of Counsels
-203db285	The talk turns to {0}. {1} steps out with a hand on his sword: "Speed is the soul of war. Strike before they gather, and one battle ends it!" {2} shakes his head: "They are many and their edge is keen, and our grain is short. Dig deep, build high, and let them wear themselves away." Neither will yield, and the whole hall is looking at you.
-3b7c9ed6	Follow {0}: strike at once
+1baf80c9	Held {0} against the enemy
+abd82cd0	{0} has held {1} against {2}
+936b4d26	{0} was defeated and captured by {1}
+32afbe02	Sworn Brothers at Odds
+6f1d898e	{0} has returned from captivity and resents that no help was sent. Since then the relationship has been strictly formal, and the oath is not mentioned.
+1bb3ef32	{0} has stayed away from court and banquets, pleading illness, and resents the ruler's neglect of their oath.
+d5bd3e87	Go in person to apologize
+f3099acc	Hold a banquet and leave the matter unmentioned
+394ffaa9	60% chance: {0} Loyalty +20; 40% chance: the banquet ends badly, Loyalty −5
+ae706ba8	Dissolve the oath
+309b9f4d	No longer sworn siblings with {0}, Loyalty −15
+0a775994	{0} apologized in person, and the two were reconciled
+fe1f9219	{0} has apologized in person and is reconciled with {1}
+d685056a	Reconciled with the ruler at a banquet
+fd7c8b18	{0} left the banquet
+256f267e	Dissolved the oath with {0}
+56c98926	{0} and {1} have dissolved their oath
+15295c6c	A Dispute over Strategy
+1ff38c6a	The court is debating the campaign against {0}. {1} favors a quick attack before the enemy has assembled. {2} points out that the enemy is strong and supplies are short, and advises holding firm until they tire. Neither will yield.
+bc9b31bc	Adopt the quick offensive of {0}
 87afb60e	{0} Loyalty +6, {1} Loyalty −4
-bee3a67e	A few seasons will show who was right
-6b72b8d4	Follow {0}: hold and wait
+6f057407	The outcome will be clear in a few seasons
+0d994a36	Adopt the defensive strategy of {0}
 3f9d3458	Defense +10% (6 seasons), War weariness −8
-5a010e07	There is sense in both; another day
+5a0eb2e9	Postpone the decision
 e854022c	Prestige −3
 4eafef8b	Both lose 2 Loyalty
-1c3af0cf	{0}'s Counsel
-e708e59b	His Words Come True
-61425c08	In that quarrel before the court you followed {0} and struck at once. Season after season cities have fallen and the army's name has grown, just as he said. The generals look at him now with other eyes.
-bd73ed54	In that quarrel before the court you followed {0} and held your ground. Season after season behind deep ditches and high walls, {1} has found no crack to enter by, just as he said. The generals look at him now with other eyes.
-fb330623	Reward the merit with gold and silk
+8d85d43c	The Strategy of {0}
+17d43db9	A Strategy Vindicated
+a0cfa7f1	The court adopted the quick offensive proposed by {0}. Several cities have been taken in the seasons since, and the strategist's standing in the army has risen.
+9f65a9c5	The court adopted the defensive strategy proposed by {0}. The line has held for several seasons, {1} has made no progress, and the strategist's standing in the army has risen.
 3ad8c933	{0} Loyalty +12
-291a0753	Take his hand: "But for you, I would have ruined it all"
+a486aeee	Praise the merit in public
 6e62e6ec	Prestige +3
-56a94569	Would That I Had Listened
-6ee57e2f	In that quarrel before the court {0} laid the danger bare, and you would not hear him. Now land is lost and men are dead, as he foretold. {1} comes in without a word and only sets the old memorial down on your table.
-393941cb	Come down the steps and own the fault
+211b453e	Advice Not Taken
+6976efe7	{0} opposed the strategy adopted by the court and was overruled. The campaign has gone badly, and cities have been lost. {1} has presented the original memorial again.
+64ba8508	Admit the mistake in public
 a8978bb7	{0} Loyalty +15, officers' Loyalty +2
-c0c6a71c	Say nothing
-418f8898	Shame turns to rage: throw him in a cell
+1e29edd4	Make no reply
+cdfb66bf	Imprison the critic for insolence
 aad2a7d5	{0} is stripped of every post, Loyalty −40
 d9be6c18	Officers' Loyalty −4, Legitimacy −3
-667d08fa	His counsel proved true, and the lord gave him gold and silk
-7d808ad8	His counsel proved true, and the lord thanked him hand in hand
-f6d077c5	True words unheeded and proved at last; the lord came down the steps to own it
-bb0458a3	{0} owns his fault to {1}
-13c0cd39	Honest words angered the lord, and he was thrown in a cell
-7d40e305	{0} is jailed for plain speaking, and the scholars' hearts grow cold
-548f5eaf	In-laws Repay a Debt
-9b8a609b	An envoy from {0}: "When our house stood in peril you came to save us. The whole clan remembers, and not a day has gone by that we forgot. We hear that you and {1} stand locked together, and this is our hour to repay. Command us in anything; there is nothing we will refuse."
-c7b1f27b	Ask them to march beside you
+a18f20d2	Strategy vindicated; richly rewarded
+db312914	Strategy vindicated; praised in public
+584e7e82	Advice proved right after being rejected; the ruler apologized in public
+168b3010	{0} has apologized to {1}
+8db421e7	Imprisoned for frank advice
+d4a017e5	{0} has been imprisoned for frank advice, to the displeasure of the scholars
+09088e83	In-laws Offer Help
+301b93f8	{0} has sent an envoy, recalling the help it once received in a crisis. Having learned of our war with {1}, it offers assistance.
+145f9266	Ask it to join the war
 077a6a56	{0} goes to war with {1}
 3b4b29cf	{0} Favor −5
-a8c99e53	Ask them for grain
+e4535d47	Ask it for grain
 93b75039	Grain +{0}
-92ef1c21	The thought is enough; you would not drag them in
-f42ac50b	Mindful of an old kindness, {0} marches to help {1} against {2}
+e93b5261	Decline with thanks
+2f0bdea5	{0} has gone to war in return for past help, joining {1} against {2}
 c8c80c8b	{0} sends grain to help {1}
-ba23a416	The Lessons Told
-b53a5d49	{0} has been some seasons with the army, eating and sleeping among the men, and the old generals all say the boy has the makings of a great captain. Now he is home to pay his respects. What will you have him master?
-a28dd9ec	{0} has governed for some seasons with no paper left on the desk, and on the day he left the people lined the road to see him go. Now he is home to pay his respects. What will you have him master?
-1970c8b3	{0} has stood at your side for some seasons, steeped in the great affairs of the army and the state, and his answers have begun to have shape. What will you have him master?
-90950d19	Have him master "{0}"
-f4a566d7	{0} gains the trait "{1}": {2}
-1c0b0bb2	Bid him not be proud, and read three years more
+99f0be50	Studies Completed
+929b18fb	{0} has served with the army for several seasons, sharing the soldiers' food and quarters, and is well regarded by the veterans. A field of specialization can now be chosen.
+39f99f92	{0} has governed a district for several seasons and kept its business in order, and the people turned out to see the young governor leave. A field of specialization can now be chosen.
+f9e50cb2	{0} has attended the ruler for several seasons and is familiar with civil and military affairs. A field of specialization can now be chosen.
+9776e17c	Specialize in “{0}”
+f4a566d7	{0} gains the trait “{1}”: {2}
+6f2f0212	Continue studying for three years
 f1a2767a	{0}: WIT +1, POL +1, Loyalty +10
-0b2e1c3c	Came home with his lessons, shut the gate and read three years more
-d24eac50	Finished his lessons, known for "{0}"
-874bc0c4	{0} has finished his lessons, and is known for "{1}"
-165a2f1c	{0} lost the contest, and night after night his retainers gather in his house and urge him to see to himself while there is time. {1} is quietly adding to his guard as well. Two branches of one stem have become fire and water, and an old minister comes weeping: "The cart ahead has overturned; let the cart behind take warning. Decide it now, my lord!"
-3af13dfa	Take {0}'s soldiers and send his retainers home
+dd66388b	Returned from training and continued studying for three years
+d24eac50	Completed training; known for “{0}”
+874bc0c4	{0} has completed training and is known for “{1}”
+cefec1c5	Since {0} lost the contest for the succession, retainers have been gathering at the residence and urging action. {1} has secretly added guards. Senior ministers ask the ruler to settle the matter soon.
+8f46c730	Remove {0} from command and disperse the retainers
 ed13051b	{0} gives up his command and his commandery, Loyalty −10
-ed9af29f	The matter ends there
-83688afe	Send {0} to hold {1}
+f1554257	The dispute is settled
+56e27829	Send {0} to govern {1}
 e6430256	{0} becomes Administrator of {1}, Loyalty +10
-7ea7cc82	Call both to eat and sleep beside you, and move them as a father
-3b03a794	7 in 10: both gain 20 Loyalty; 3 in 10: they part in anger, and both lose 10
-c898e7b1	His soldiers were taken and his retainers scattered
-7a2b19b0	Sent out to hold {0}, far from the succession
-28fd32f4	Made peace with {0}, every grudge forgotten
-164e621e	{0} and {1} are brothers again
-df28e860	{0} and {1} part in anger
+1fb62af9	Summon both and attempt a reconciliation
+057b974a	70% chance: Loyalty +20 for both; 30% chance: the attempt fails, Loyalty −10 for both
+0b019a79	Removed from command; retainers dispersed
+7a2b19b0	Sent to govern {0}, away from the succession dispute
+19386e95	Reconciled with {0}
+0b33fb63	The reconciliation of {0} and {1} has failed
 cf1e2400	Days Gone By
-18a1eb95	Adopt ({0})
-66f80a8c	Hear the other counsel
+d84c1bb1	Other proposal
 7783a070	Standing order: take {0}
 da5545a8	Take it within {0} seasons for Prestige +100; if the time runs out, Prestige −50.
-a7201f3f	Spend 250 Prestige to swear brotherhood with an officer of Loyalty 70 or more; three at most. Lasting Loyalty +40, and no one can sow discord between you. After a victory a fierce captain may ask for the oath himself at the feast, at half the Prestige. Leave a brother in peril, and one day the bond may crack.
+b5834a2e	Costs 250 Prestige. The ruler swears brotherhood with an officer of Loyalty 70 or more; three at most. Loyalty +40 for the long term, and immunity to discord. After a victory a brave general may ask for the oath, at half the Prestige. If a sworn brother is left in danger without help, the bond may break.
 c1a14f1c	Counsel
-f75e1435	Each season the [[advisor|Strategist]] speaks on war and the [[steward|Chief Clerk]] on the people, one counsel each at most, and other counsellors may speak up before them. Adopt it and the speaker gains 4 Loyalty; turn it away and he loses 4, or double if he is Proud or Ambitious. Turn a man away three times running and he loses heart and is silent for four seasons. Leave it unanswered and it lapses at the season's end, at no cost.
+238d9ab5	Each season the [[advisor|Strategist]] advises on war and the [[steward|Chief Clerk]] on civil affairs, with one proposal each at most; other advisers may also speak. Adopting a proposal gives its author Loyalty +4, refusing it −4, doubled for the Proud and the Ambitious. After three refusals in a row the adviser offers nothing for four seasons. A proposal left unanswered lapses at the end of the season without penalty.
 dd7be3bb	Standing Order
-d3e0e7e6	Adopting a counsel to attack sets a standing order: take the city within six seasons for Prestige +100 and 6 more Loyalty for the man who proposed it; if the time runs out, Prestige −50.
-65ab3f27	{0} is taught by his father himself
+4e130eea	Adopting a proposal to attack creates an order: take the city within six seasons for Prestige +100 and a further Loyalty +6 for its author. If time runs out, Prestige −50.
+65ab3f27	{0} is being taught by the father in person
 6c0b3181	{0} takes {1} as his tutor

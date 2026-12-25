@@ -1,0 +1,45 @@
+5715774d	under one in ten
+d21b4e30	Likes
+16c5d3f1	Dislikes
+df144b7e	{0} days to go
+e5ee3054	Asking for {1}{2} for {0} ({3})
+c388d11c	Father {0}
+dbbbae08	Mother {0}, living
+da0e0db4	Principal wife
+f5d3dd69	Husband
+24664070	From {0}
+8c42a660	Take office
+fb190de3	Ask her to serve
+f0e95064	She may lead armies, govern and serve as strategist. Senior ministers will object: Legitimacy −3, Scholar-Gentry Favor −5.
+404bc5d1	Come home
+4828661d	No principal wife yet
+36965c80	Not yet married. A principal wife who runs the household well benefits the treasury, Support and morale.
+2f0ae974	{0} children
+c0c131ab	Child of {0}
+f94740c7	Married to {0}
+e0d251f1	In {0}
+9edc4b6d	{0}'s tutor
+2af58c35	While being taught, the child improves most in the tutor's best ability and takes on some of the tutor's temperament, until coming of age.
+f7c1085a	Studies under {0}
+9a2dd48b	Still in swaddling
+d3e6952e	Let her take office
+e36288b7	Name as heir
+a4ca6f02	No children yet
+984c9c02	Unmarried officers
+ecc6e858	Arrange marriages for officers
+ab8300b8	A marriage is arranged for an unmarried officer: Regard rises, and rises further if a woman of the ruler's clan is given.
+92ccde14	Go-between on the road
+7b7e983c	Choosing a husband for {0}
+fbbe2a82	A second wife for {0}
+cf88e969	A match for {0}
+778fc8f9	All
+e00136ae	Gains
+cb368d14	To lose
+4a4a8152	No family has a suitable match at present. Look again in a year or two; more become available as territory and Prestige grow.
+8b468ea2	Not possible
+96217bfa	Dowry
+b9f7343c	Bride-price
+5d7b0f9c	Chances
+9117609f	Send the go-between
+fcafac31	Answer in {0} days
+f82d5b65	The treasury cannot pay the betrothal gifts.

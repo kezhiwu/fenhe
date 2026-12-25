@@ -1,25 +1,18 @@
 // 外交（宣战、议和、结盟、赠礼）、人物（忠诚、职务）、计策
-import { isFar } from '../data/tribes';
-import { hasBuff, mod } from './mods';
-import { estateOf } from './estates';
+import { setOwner } from './land';
+import { strange, TRIBE } from '../data/tribes';
+import { mod } from './mods';
 import { EST, TIER_NAME, tierOf } from './estdata';
-import { hegemon } from './econ';
 import { neighbors } from './map';
 import { PEACE as P, RULES as R } from './rules';
 import type { County, FacId, GameState, SchemeId } from './types';
-import { rivalPenalty } from './court';
-import { isTribe, raidedLately, restingOpinion } from './tribe';
-import { allied, alliesOf, armiesOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, rand, rel, scoreOf, size, turnOf } from './util';
+import { deedsSum, feel } from './ties';
+import { allied, alliesOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, rand, rel, scoreOf, size, turnOf } from './util';
+import { estateOf, rivalPenalty, defect, isKin } from './posts';
+import { hegemon, isTribe, raidedLately, restingOpinion, borders, power } from './facts';
 
-export function borders(st: GameState, a: FacId, b: FacId): boolean {
-  return countiesOf(st, a).some((c) => neighbors(c.id).some((n) => county(st, n).owner === b));
-}
-/** 山川悬隔：和远方外国既不接壤、又没有通过使者，什么都谈不上 */
-export const apart = (st: GameState, a: FacId, b: FacId): boolean => (isFar(a) || isFar(b)) && st.rels[[a, b].sort().join('|')]?.envoy === undefined && !borders(st, a, b);
-export const APART = '山川悬隔，未通使命';
-export function power(st: GameState, f: FacId): number {
-  return armiesOf(st, f).reduce((s, a) => s + size(a) * (0.5 + a.morale / 200), 0) + countiesOf(st, f).length * 0.8;
-}
+/** 同一片天下里，隔着一两家也还打得着：借道、越海都行 */
+const overSea = (st: GameState, a: FacId, b: FacId) => { const near = new Set(countiesOf(st, a).flatMap((c) => neighbors(c.id))); return countiesOf(st, b).some((c) => neighbors(c.id).some((n) => near.has(n))); };
 
 /** 宣战理由：有就不耗大义 */
 export function casusBelli(st: GameState, a: FacId, b: FacId): string | null {
@@ -28,7 +21,8 @@ export function casusBelli(st: GameState, a: FacId, b: FacId): string | null {
   if (alliesOf(st, a).some((x) => atWar(st, x, b))) return '援助盟友';
   const claims = st.facs[a]?.claims ?? [];
   if (claims.length && countiesOf(st, b).some((c) => claims.includes(c.jun))) return '宣称其地';
-  if (st.flags.emperor === a || hasBuff(st, st.facs[a], 'fengtianzi')) return '奉天子以讨不臣';
+  if (st.flags.emperor === a) return '奉天子以讨不臣';
+  if (st.flags[`casus_${a}`]) return String(st.flags[`casus_${a}`]);
   if (st.facs[b]?.rank === 3 && st.flags.emperor && st.flags.emperor !== 'gone' && st.flags.emperor !== b) return '讨伐僭逆';
   if (isTribe(b) && raidedLately(st, b, a)) return '惩其犯边';
   if ((st.facs[b]?.legit ?? 50) < 25 && !isTribe(b)) return '讨伐逆贼';
@@ -38,14 +32,14 @@ export function canDeclare(st: GameState, a: FacId, b: FacId): string | null {
   if (a === b || !st.facs[b]?.alive) return '无效目标';
   const r = rel(st, a, b);
   if (r.war) return '已在交战';
-  if ((isFar(a) || isFar(b)) && !borders(st, a, b)) return '相隔太远，兵马到不了';
-  if (st.facs[a].overlord) return `你依附于${facName(st, st.facs[a].overlord!)}，不能自行宣战（可在决议里自立）`;
-  if (st.facs[b].overlord === a) return '是你的附庸';
-  if (st.facs[b].overlord && st.facs[b].overlord === st.facs[a].overlord) return '同为一家的附庸';
-  if (r.ally) return '是盟友，先解除同盟';
-  if (r.truce > 0) return `停战协议还剩 ${r.truce} 季`;
+  if ((strange(a, b) || (TRIBE[a]?.far && !overSea(st, a, b))) && !borders(st, a, b)) return '相距过远，兵马无法抵达';
+  if (st.facs[a].overlord) return `依附于${facName(st, st.facs[a].overlord!)}期间不能自行宣战（可在决议中自立）`;
+  if (st.facs[b].overlord === a) return '对方为本方附庸';
+  if (st.facs[b].overlord && st.facs[b].overlord === st.facs[a].overlord) return '双方为同一宗主的附庸';
+  if (r.ally) return '对方为盟友，须先解除同盟';
+  if (r.truce > 0) return `停战协议尚余 ${r.truce} 季`;
   if (r.hostage && r.hostage.by === b && r.hostage.until > st.turn) return `${char(st, r.hostage.ch)?.name ?? '质子'}在${facName(st, b)}为质，不能宣战`;
-  if (!casusBelli(st, a, b) && st.facs[a].legit < R.declareLegitCost) return '大义不足，无法师出无名';
+  if (!casusBelli(st, a, b) && st.facs[a].legit < R.declareLegitCost) return '大义不足，不能无名兴兵';
   return null;
 }
 export function declareWar(st: GameState, a: FacId, b: FacId) {
@@ -54,7 +48,7 @@ export function declareWar(st: GameState, a: FacId, b: FacId) {
   if (!cb) st.facs[a].legit -= R.declareLegitCost;
   const r = rel(st, a, b);
   if (r.kin) { r.kin = false; st.facs[a].legit = Math.max(0, st.facs[a].legit - 10); log(st, `${facName(st, a)}背弃姻亲，大义 −10`); }
-  if (r.hostage && r.hostage.by === a) { st.facs[a].legit = Math.max(0, st.facs[a].legit - 10); log(st, `${facName(st, a)}扣质兴兵，失信于天下，大义 −10`); r.hostage = undefined; }
+  if (r.hostage && r.hostage.by === a) { st.facs[a].legit = Math.max(0, st.facs[a].legit - 10); log(st, `${facName(st, a)}扣留质子而兴兵，失信于诸侯，大义 −10`); r.hostage = undefined; }
   r.war = true; r.score = 0; r.since = st.turn; r.opinion = Math.min(r.opinion, -40);
   log(st, `${facName(st, a)}向${facName(st, b)}宣战${cb ? `（${cb}）` : '（师出无名，大义 −' + R.declareLegitCost + '）'}`);
   // 守方的盟友、宗主和附庸参战
@@ -81,9 +75,9 @@ export function peaceWill(st: GameState, ai: FacId, other: FacId): number {
 }
 export function peaceAcceptance(st: GameState, ai: FacId, other: FacId): { ok: boolean; why: string } {
   const v = peaceWill(st, ai, other);
-  if (v <= -999) return { ok: false, why: '朝廷与叛逆势不两立' };
+  if (v <= -999) return { ok: false, why: '朝廷不与叛逆往来' };
   const sc = scoreOf(st, ai, other);
-  return { ok: v > 0, why: v > 0 ? '愿意罢兵' : sc > 10 ? '自认占优，不肯罢兵' : '还想再打' };
+  return { ok: v > 0, why: v > 0 ? '愿意罢兵' : sc > 10 ? '自认占优，拒绝罢兵' : '还想再打' };
 }
 export function makePeace(st: GameState, a: FacId, b: FacId) {
   const r = rel(st, a, b);
@@ -110,7 +104,7 @@ function dist(st: GameState, a: string, b: string) {
 export function allyAcceptance(st: GameState, ai: FacId, other: FacId): { ok: boolean; why: string } {
   const r = rel(st, ai, other);
   if (r.war) return { ok: false, why: '正在交战' };
-  if ((isFar(ai) || isFar(other)) && !borders(st, ai, other)) return { ok: false, why: '相隔太远，彼此救应不及' };
+  if (strange(ai, other) && !borders(st, ai, other)) return { ok: false, why: '相距过远，无法相互救援' };
   if (st.facs[ai].overlord || st.facs[other].overlord) return { ok: false, why: '附庸不能另行结盟' };
   const common = enemiesOf(st, ai).some((e) => atWar(st, other, e));
   const h = hegemon(st);
@@ -119,7 +113,7 @@ export function allyAcceptance(st: GameState, ai: FacId, other: FacId): { ok: bo
   const thr = (st.facs[other].threat ?? 0) * P.allyThreat;
   const dread = Object.values(st.facs).some((x) => x.alive && x.id !== ai && x.id !== other && (x.threat ?? 0) >= P.fearThreat && borders(st, ai, x.id) && borders(st, other, x.id));
   const v = r.opinion + (common ? 25 : 0) + (fear || dread ? 20 : 0) + (r.kin ? 20 : 0) - (st.facs[other].legit < 30 ? 15 : 0) + mod(st, st.facs[other], 'opinion') - thr;
-  return { ok: v >= R.allyOpinion, why: v >= R.allyOpinion ? '愿结盟好' : `好感不够（需 ${R.allyOpinion}，现 ${Math.round(v)}）` };
+  return { ok: v >= R.allyOpinion, why: v >= R.allyOpinion ? '愿结盟好' : `好感不足（需 ${R.allyOpinion}，现 ${Math.round(v)}）` };
 }
 export function makeAlliance(st: GameState, a: FacId, b: FacId) {
   const r = rel(st, a, b);
@@ -167,7 +161,7 @@ export function diploTick(st: GameState) {
     if (r.truce > 0) r.truce -= 1;
     const [a, b] = k.split('|');
     // 素无往来的两家不必记账
-    if (!r.war && !r.ally && !r.kin && !r.truce && !r.score && !r.hostage && r.mart === undefined && r.envoy === undefined && (r.opinion === 0 && !isTribe(a) && !isTribe(b) || (isFar(a) || isFar(b)) && !borders(st, a, b))) { delete st.rels[k]; continue; }
+    if (!r.war && !r.ally && !r.kin && !r.truce && !r.score && !r.hostage && r.mart === undefined && r.envoy === undefined && (r.opinion === 0 && !isTribe(a) && !isTribe(b) || strange(a, b) && !borders(st, a, b))) { delete st.rels[k]; continue; }
     const fa = foes.get(a), fb = foes.get(b);
     const shared = !!fa && !!fb && [...fa].some((e) => fb.has(e));
     const target = (r.ally ? 60 : r.war ? -60 : Math.max(shared ? 25 : -100, restingOpinion(st, a, b, r))) + (r.kin && !r.war ? 20 : 0);
@@ -184,6 +178,8 @@ export function loyaltyTarget(st: GameState, id: string): { v: number; parts: { 
     parts.push({ label: '主公大义', v: Math.round((F.legit - 50) / 2) });
     const lm = Math.round(mod(st, F, 'loyalty'));
     if (lm) parts.push({ label: '方略理念任务', v: lm });
+    const km = Math.round(mod(st, F, 'kin'));
+    if (km && F.ruler !== ch.id && isKin(st, ch, F.ruler)) parts.push({ label: '宗族', v: km });
     if (F.exhaustion > 30) parts.push({ label: '厌战', v: -Math.round((F.exhaustion - 30) / 3) });
   }
   if (ch.titled) parts.push({ label: '已加官', v: 15 });
@@ -191,6 +187,7 @@ export function loyaltyTarget(st: GameState, id: string): { v: number; parts: { 
   if (F && ch.adopted && ch.adopted === F.ruler) parts.push({ label: '义子', v: 20 });
   if (F && ch.inlaw && ch.inlaw === F.ruler) parts.push({ label: '姻亲', v: 15 });
   if (F && ch.regent && ch.regent === F.ruler) parts.push({ label: '受托孤之重', v: 30 });
+  if (F && F.ruler !== ch.id) { const v = Math.max(-18, Math.min(18, Math.round(deedsSum(st, ch, F.ruler) * 0.3))); if (v) parts.push({ label: v > 0 ? '与主公的交情' : '与主公的嫌隙', v }); }
   const rv = F ? rivalPenalty(st, ch) : null;
   if (rv) parts.push({ label: `与${rv.who}不和`, v: rv.v });
   if (hasTrait(ch, '忠义')) parts.push({ label: '忠义', v: 12 });
@@ -233,6 +230,7 @@ export function reward(st: GameState, id: string): boolean {
   F.coin -= R.rewardCoin;
   ch.loyalty = Math.min(100, ch.loyalty + R.rewardLoyalty);
   ch.rewarded = st.turn;
+  feel(st, ch, F.ruler, 6, '厚加赏赐');
   return true;
 }
 export function title(st: GameState, id: string): boolean {
@@ -241,6 +239,7 @@ export function title(st: GameState, id: string): boolean {
   if (!F || ch.titled || F.prestige < R.titlePrestige) return false;
   F.prestige -= R.titlePrestige;
   ch.titled = true;
+  feel(st, ch, F.ruler, 12, '加官进爵', true);
   ch.loyalty = Math.min(100, ch.loyalty + R.titleLoyalty);
   return true;
 }
@@ -258,46 +257,13 @@ export function recruitChar(st: GameState, f: FacId, id: string): boolean {
   log(st, `${ch.name}应${F.name}征辟`);
   return true;
 }
-export function setGovernor(st: GameState, cid: string, id: string | undefined) {
-  const c = county(st, cid);
-  if (id) {
-    for (const x of st.counties) if (x.governor === id) x.governor = undefined;
-    for (const a of st.armies) if (a.gen === id) a.gen = undefined;
-    const F = st.facs[c.owner];
-    if (F?.advisor === id) F.advisor = undefined;
-    if (F?.steward === id) F.steward = undefined;
-  }
-  c.governor = id;
-}
-export function setGeneral(st: GameState, armyId: string, id: string | undefined) {
-  const a = st.armies.find((x) => x.id === armyId);
-  if (!a) return;
-  if (id) {
-    for (const x of st.armies) if (x.gen === id) x.gen = undefined;
-    for (const x of st.counties) if (x.governor === id) x.governor = undefined;
-    const F = st.facs[a.fac];
-    if (F?.advisor === id) F.advisor = undefined;
-    if (F?.steward === id) F.steward = undefined;
-  }
-  a.gen = id;
-}
-export function setAdvisor(st: GameState, f: FacId, slot: 'advisor' | 'steward', id: string | undefined) {
-  const F = st.facs[f];
-  if (id) {
-    for (const x of st.armies) if (x.gen === id) x.gen = undefined;
-    for (const x of st.counties) if (x.governor === id) x.governor = undefined;
-    if (F.advisor === id) F.advisor = undefined;
-    if (F.steward === id) F.steward = undefined;
-  }
-  F[slot] = id;
-}
 
 // —— 计策（参考十字军之王的谋划）——
 export const SCHEMES: Record<SchemeId, { name: string; cost: { coin?: number; prestige?: number }; base: number; target: 'fac' | 'char' | 'county'; desc: string }> = {
-  jieliang: { name: '劫粮', cost: { coin: 40 }, base: 0.35, target: 'fac', desc: '烧掉交战敌国三成存粮，并截断其大军身后的粮道两季' },
+  jieliang: { name: '劫粮', cost: { coin: 40 }, base: 0.35, target: 'fac', desc: '焚毁交战敌国三成存粮，并截断其大军的粮道两季' },
   liuyan: { name: '流言', cost: { coin: 20 }, base: 0.5, target: 'county', desc: '敌郡民心 −25' },
-  lijian: { name: '离间', cost: { coin: 30 }, base: 0.45, target: 'char', desc: '敌方人物忠诚 −25，低于 20 可能来投' },
-  zhaoxiang: { name: '招降', cost: { prestige: 15 }, base: 0.3, target: 'county', desc: '民心低于 30 的敌郡易帜归附（守军撤走）' },
+  lijian: { name: '离间', cost: { coin: 30 }, base: 0.45, target: 'char', desc: '敌方人物忠诚 −25，低于 20 时可能来投' },
+  zhaoxiang: { name: '招降', cost: { prestige: 15 }, base: 0.3, target: 'county', desc: '民心低于 30 的敌郡改旗归附（守军撤走）' },
 };
 export function schemeChance(st: GameState, f: FacId, id: SchemeId, target: string): number {
   const F = st.facs[f];
@@ -305,28 +271,30 @@ export function schemeChance(st: GameState, f: FacId, id: SchemeId, target: stri
   let p = SCHEMES[id].base + ((adv?.wit ?? 10) - 10) * 0.03 + (hasTrait(adv, '奇谋') ? 0.1 : 0) + mod(st, F, 'scheme');
   if (id === 'lijian') { const ch = char(st, target); if (ch) p += (60 - ch.loyalty) * 0.005; }
   if (id === 'zhaoxiang') { const c = county(st, target); p += (30 - c.order) * 0.01; }
+  const foe = SCHEMES[id].target === 'fac' ? target : SCHEMES[id].target === 'char' ? char(st, target)?.fac : county(st, target)?.owner;
+  p *= Math.max(0.2, 1 + mod(st, st.facs[foe ?? ''], 'foil'));
   return Math.max(0.05, Math.min(0.9, p));
 }
 export function schemeValid(st: GameState, f: FacId, id: SchemeId, target: string): string | null {
   const F = st.facs[f];
   const k = SCHEMES[id].cost;
   const at = id === 'lijian' ? char(st, target)?.fac : id === 'jieliang' ? target : county(st, target)?.owner;
-  if (at && isFar(at) && !borders(st, f, at)) return '相隔太远，施展不得';
-  if ((k.coin ?? 0) > F.coin) return '钱不够';
-  if ((k.prestige ?? 0) > F.prestige) return '名望不够';
-  if (id === 'jieliang' && !atWar(st, f, target)) return '只能对交战的敌国';
+  if (at && strange(f, at) && !borders(st, f, at)) return '相距过远，无法施行';
+  if ((k.coin ?? 0) > F.coin) return '钱不足';
+  if ((k.prestige ?? 0) > F.prestige) return '名望不足';
+  if (id === 'jieliang' && !atWar(st, f, target)) return '仅可用于交战的敌国';
   if (id === 'lijian') {
     const ch = char(st, target);
     if (!ch || ch.fac === f || ch.status !== 'active' || st.facs[ch.fac]?.ruler === ch.id) return '目标无效';
-    if (hasTrait(ch, '忠义') || (ch.sworn && ch.sworn === st.facs[ch.fac]?.ruler)) return '忠义之士，无从离间';
+    if (hasTrait(ch, '忠义') || (ch.sworn && ch.sworn === st.facs[ch.fac]?.ruler)) return '其人忠义，离间无效';
   }
   if (id === 'liuyan' || id === 'zhaoxiang') {
     const c = county(st, target);
     if (!c || c.owner === f || c.owner === 'none') return '目标无效';
     if (id === 'zhaoxiang') {
-      if (!atWar(st, f, c.owner)) return '只能招降交战敌国的郡';
+      if (!atWar(st, f, c.owner)) return '仅可招降交战敌国的郡';
       if (c.order >= 30) return '该郡民心不低于 30';
-      if (!neighbors(c.id).some((n) => county(st, n).owner === f)) return '需与本方接壤';
+      if (!neighbors(c.id).some((n) => county(st, n).owner === f)) return '须与本方接壤';
     }
   }
   return null;
@@ -343,19 +311,19 @@ export function runScheme(st: GameState, f: FacId): string | null {
   if (s.id === 'jieliang') {
     const T = st.facs[s.target];
     if (ok) {
-      const lost = Math.round(T.grain * 0.3); T.grain -= lost; msg = `劫粮得手：${T.name}损失粮 ${lost}`;
+      const lost = Math.round(T.grain * 0.3); T.grain -= lost; msg = `劫粮成功：${T.name}损失粮 ${lost}`;
       const cut = raidTarget(st, s.target);
       if (cut) { cut.raided = st.turn + 2; msg += `，${cut.name}粮道断绝两季`; }
     }
     else msg = `劫粮失败`;
   } else if (s.id === 'liuyan') {
     const c = county(st, s.target);
-    if (ok) { c.order = Math.max(0, c.order - 25); msg = `流言四起：${c.name}民心 −25`; } else msg = '流言没有传开';
+    if (ok) { c.order = Math.max(0, c.order - 25); msg = `流言传开：${c.name}民心 −25`; } else msg = '流言未能传开';
   } else if (s.id === 'lijian') {
     const ch = char(st, s.target)!;
     if (ok) {
       ch.loyalty -= 25;
-      msg = `离间${ch.name}得手，忠诚降到 ${Math.round(ch.loyalty)}`;
+      msg = `离间${ch.name}成功，忠诚降至 ${Math.round(ch.loyalty)}`;
       if (ch.loyalty < R.defectBelow && rand(st) < 0.5) { defect(st, ch.id, f); msg += `，${ch.name}来投`; }
     } else msg = `离间${ch.name}失败`;
   } else if (s.id === 'zhaoxiang') {
@@ -366,7 +334,7 @@ export function runScheme(st: GameState, f: FacId): string | null {
         const back = neighbors(c.id).find((n) => county(st, n).owner === old);
         if (back) a.loc = back; else st.armies = st.armies.filter((x) => x !== a);
       }
-      c.owner = f; c.captured = st.turn; c.siege = undefined; c.governor = undefined; c.queue = [];
+      setOwner(st, c, f); c.captured = st.turn; c.siege = undefined; c.governor = undefined; c.queue = [];
       msg = `${c.name}易帜归附`;
     } else msg = `招降${county(st, s.target).name}失败`;
   }
@@ -374,27 +342,6 @@ export function runScheme(st: GameState, f: FacId): string | null {
   return msg;
 }
 
-/** 人物投奔另一方。若他是主将，带走军团（移到新主的最近郡） */
-export function defect(st: GameState, id: string, to: FacId) {
-  const ch = char(st, id);
-  if (!ch) return;
-  const from = ch.fac;
-  ch.fac = to; ch.loyalty = 55; ch.titled = false;
-  for (const c of st.counties) if (c.governor === id) c.governor = undefined;
-  const F = st.facs[from];
-  if (F?.advisor === id) F.advisor = undefined;
-  if (F?.steward === id) F.steward = undefined;
-  const a = st.armies.find((x) => x.gen === id);
-  if (a) {
-    a.fac = to; a.order = { k: 'hold' };
-    const loc = county(st, a.loc);
-    if (loc.owner !== to) {
-      const own = countiesOf(st, to).sort((x, y) => Math.hypot(x.lon - loc.lon, x.lat - loc.lat) - Math.hypot(y.lon - loc.lon, y.lat - loc.lat))[0];
-      if (own) a.loc = own.id; else st.armies = st.armies.filter((x) => x !== a);
-    }
-  }
-  log(st, `${ch.name}离开${facName(st, from)}，投奔${facName(st, to)}${a ? `，带走 ${Math.round(size(a))} 营` : ''}`);
-}
 
 /** 劫粮道：敌方最大一支军团身后最近的本方郡县 */
 export function raidTarget(st: GameState, f: FacId): County | undefined {

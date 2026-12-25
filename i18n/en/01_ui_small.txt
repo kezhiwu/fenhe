@@ -1,11 +1,11 @@
 # App / Title / Sound / MapView / misc
-2fca2e83	Turn your phone sideways to play
+a688168f	Rotate the device to landscape
 830f3fc0	Continue anyway
 7debf9cb	Settings
 6e33bfad	Battle outcomes
 834fd63c	Chance
 6de9c830	Expected
-5a7ded04	Chance: Heaven has its say in every battle. Expected: battles resolve at their average outcome. Takes effect in a new game.
+f48be528	Random: battle results vary by chance. Expected: battles resolve at their average outcome. Applies to new campaigns.
 2534e4fa	Search the Annals
 de95f2f5	No such entry
 0072c315	Close
@@ -19,23 +19,20 @@ d159a330	{0} · {1} · Season {2}
 c29fa927	New Campaign
 0de9c550	Tutorial
 4380f0d4	Zhongping 1 · Play as Liu Bei
-75e69561	184 – 280 CE · Greybox {0}
 abded80c	Easy
 0869071c	Normal
 ed2da649	Hard
 11d02415	Back
-3cb9e23a	Choose Your Lord
-b3907294	{0} commanderies · {1}
+3cb9e23a	Choose a Lord
 471c7b46	Select
-7c308faf	. A general in the court's service, ennobled for putting down rebels
-98d7b2c8	. Living under another's roof, without a city to call his own
-14a0b1bc	Commanderies {0}  Cities {1}  Troops {2}  Grain {3}  Coin {4}  Difficulty {5}
+e5e7684f	. A general of the court, ennobled for service against the rebels
+c4821fd4	. Under another's protection, holding no city at present
 2e0376fa	Begin ›
 afb3c40c	Music
 505e64c2	Effects
 e45f8e6b	Muted (tap to restore)
 685898f4	Mute all
-9708b7e7	All music and sound are synthesized live: guqin and xiao flute in peacetime, war drums and pipa once the fighting starts. On iPhone, the silent switch mutes everything.
+3bbc5cef	Music and sound are synthesized in real time: guqin and xiao in peacetime, war drums and pipa in wartime. On iPhone, the silent switch mutes them.
 616c3312	Sound on
 afdbd1dd	Mute
 55b13546	Henan
@@ -49,18 +46,18 @@ b7aa393d	Pin
 92bcbf71	Total
 # Court
 212e32ab	The imperial court and rebel hosts have no great clans.
-5a3c5c04	The great clans will be reckoned from next season.
+4391737b	The great clans are settled from next season on.
 5be321f3	Influence
 5c8bf670	Favor
-eddad445	Content to keep their place
+be1d50cc	No unrest
 23cd3076	{0} {1}
-47cdd17e	None of your officers come from this background
+e392eed6	No officer has this background
 3ff95d00	Favor +{0}, once every four seasons
 d1883b03	{0}. Favor −{1}; requires Favor of 0 or more.
 aa2e2b20	Restrain
 d146911f	Legitimacy −{0}, Influence −40% ({1} seasons), Favor −25.
 0ca89541	Edicts
-8ec640aa	Each edict costs {0}; edicts of a kind should not be changed again within {1} seasons
+00c0835d	Each edict costs {0}; edicts of the same kind cannot be changed again for {1} seasons
 b13a33cc	In force {0}%
 41fb42f8	years on
 d818880c	{0}
@@ -106,39 +103,38 @@ dbe930d6	{0} {1}
 622f3c5a	@skip
 8be87291	Han
 # game end
-3f9cb575	Your House Has Fallen
-2b0f4591	The last city of {0} has fallen.
-aa699080	The armies of {0} have scattered; there is nowhere left to stand.
+3f9cb575	The House Has Fallen
+c4f36bd3	The last city of {0} has fallen.
+aa699080	The armies of {0} have dispersed, and no refuge remains.
 57ee8726	All Under Heaven United
-1571406f	In {0} CE, {1} holds {2} of the realm's {3} commanderies. The four seas are one again. It took {4} seasons.
 7bd8e952	The Realm Falls to Another
-94d8285a	In {0} CE, {1} holds {2} commanderies and the tide of the age is settled. {3} holds {4}.
+f15d92e6	In {0} CE, {1} holds {2} commanderies, and the outcome is settled. {3} holds {4}.
 853252d3	{0}: {1} commanderies
 b275e9bb	First Under Heaven
 3220d8ba	One Leg of the Tripod
 376f9a56	A Corner of the Realm
-6b101579	Winter of 280 CE, and the realm is still not one. {0} holds {1} commanderies, ranked {2}. The top three: {3}.
+e4ba3cc2	Winter of 280 CE. The realm remains divided. {0} holds {1} commanderies, ranked {2}. The top three: {3}.
 # muster / ideas / names / misc engine
 587ffe10	Main Body
 d56ad33f	Vanguard
 a01a2593	Garrison
-735c8f5e	The muster roll is empty
-2071785a	Must muster in a commandery of yours that is not under siege
-c362ff85	Only {0} more battalions can be raised realm-wide this season (1 per commandery per season, +1 with Barracks)
-a26a7657	Not enough Coin (need {0})
-845a528c	Not enough Manpower (need {0})
-9165cd7c	Not enough Iron (need {0})
-bd4adf22	Not enough Horses (need {0})
+8e4615a0	The formation is empty
+50ddbab6	The muster point must be one of our counties not under siege
+de1a14e7	Only {0} more battalions can be raised realm-wide this season (1 per commandery, +1 with Barracks)
+0615a75c	Not enough Coin (need {0})
+5a671d76	Not enough Manpower (needs {0})
+da8054c8	Not enough Iron (need {0})
+4a595e1d	Not enough Horses (need {0})
 113d4fe3	At full strength
 f24ddc2b	Chosen
-abbf2567	The next ideal slot opens at {0} statecraft advances
+7b55bdd6	The next ideal slot requires {0} statecraft advances
 ebca7243	All ideal slots are filled
-ad9226b9	Place this school in an ideal slot first
+c6cc0487	This school must first be placed in an ideal slot
 6d130ade	Fully mastered
-ca708e06	Not enough Learning (need {0})
+f6ffbc98	Not enough Learning (need {0})
 7fbbf75e	Ideal: {0} · {1}
 8f2a5eb6	{0} mastered
-90cbaba8	Ideal pairing "{0}" takes effect
+90cbaba8	Ideal pairing “{0}” takes effect
 629d5931	Han Court
 41336673	White Wave Army
 1dfeb805	Black Mountain Army
@@ -147,12 +143,12 @@ c535dde9	{0} rises
 cd6e38da	Han River
 2d6dade6	@skip
 33922c45	Beyond the Wall
-9e7e1b1c	{0} fears the might of {1} and joins a league against it
-7b8d792c	{0} fears {1}'s endless expansion and takes up arms
+e11dedb6	Wary of the strength of {1}, {0} has joined a league against it
+e6f173fe	Wary of the continued expansion of {1}, {0} has taken up arms
 106897aa	under 5,000
 777c9529	about {0}
-ba50bc06	{0} is no longer friendly ground; the garrison withdraws to {1}
-20638cd7	The army at {0} is short of grain (supply {1}%): desertion and failing morale
+6bee088a	{0} is no longer friendly territory; the garrison withdraws to {1}
+5c900fd5	The army at {0} is short of grain (supply {1}%): desertions and falling Morale
 5a3ba9eb	Coastlines and great rivers from Natural Earth public data. Chinese text set in AR PL UKai (Arphic Public License); English text in EB Garamond and Cormorant Garamond (SIL Open Font License).
 7be2d2d2	@skip
 cd99b225	Language

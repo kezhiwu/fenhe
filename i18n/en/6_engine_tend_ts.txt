@@ -1,0 +1,11 @@
+48bf6011	Balanced
+44ecd948	Whatever is most lacking first
+a5700fef	Farming
+698c671c	Fields and granaries first
+5f49537e	Trade
+5a34161a	Market towns, fisheries and salt first
+321a947c	War
+d425bd6e	Walls, camps, iron and horses first
+1fb75269	Learning
+6879649e	Academy and offices first
+92d885d9	{0} more a month

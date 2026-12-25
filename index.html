@@ -3,11 +3,27 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>分合·灰盒</title>
-<meta name="claude:search" content="《分合》：三国题材回合制大战略游戏的可玩灰盒原型 v1.4.1：中平元年（184）黄巾之乱、初平元年（190）群雄讨董、建安五年（200）官渡之战三个开局，打到一统天下或公元 280 年。184 年开局天下归汉，群雄以汉臣身份讨黄巾受封，按史实经历凉州之乱、废史立牧、董卓进京，到 190 年天下分裂；附刘备新手引导教程。242 个郡城、县城、关隘与部族（含匈奴、乌桓、鲜卑、西域、南中诸部）；349 名人物按《三国志》记载与《演义》知名度统一评定能力；人物生死继承、爵位、附庸、宫廷互动、史实与演义事件、土地开发；木刻水墨风格界面，主要人物配有工笔重彩风格的正式立绘。" />
+<title>分合 Fenhe</title>
+<meta name="description" content="Fenhe 《分合》: a single-player grand strategy game of the late Han and Three Kingdoms (184–280 CE), from Rome to Japan, in English and Chinese. A portfolio prototype by Kezhi Wu." />
+<style>
+/* 载入画面：脚本读完以前先看到这个 */
+html, body { height: 100%; margin: 0; background: #2A241E; }
+.boot { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; color: #F4ECDA; font: 600 28px/1 Georgia, 'Songti SC', serif; letter-spacing: .28em; text-indent: .28em; }
+.boot i { width: 132px; height: 2px; overflow: hidden; background: rgba(244, 236, 218, .18); }
+.boot i::after { content: ''; display: block; width: 38%; height: 100%; background: #A8322A; animation: boot 1.1s ease-in-out infinite alternate; }
+@keyframes boot { to { transform: translateX(163%); } }
+</style>
 </head>
 <body>
-<div id="app"><div class="boot">分合 · 载入中</div></div>
+<div id="app"><div class="boot"><b>分合</b><i></i></div></div>
+<script>
+/* 英文界面的载入画面写 FENHE（语言的定法同 src/i18n/lang.ts） */
+(function () {
+  var d = '%VITE_LANG%', s = null;
+  try { s = localStorage.getItem('fenhe-lang'); } catch (e) { /* 无痕模式 */ }
+  if (s ? s === 'en' : d === 'en' || (d === 'auto' && !/^zh/i.test(navigator.language || 'zh'))) document.querySelector('.boot b').textContent = 'FENHE';
+})();
+</script>
 <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

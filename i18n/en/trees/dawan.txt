@@ -1,0 +1,159 @@
+# Fergana, which the Han call Dayuan, has over seventy towns, wine, and horses that sweat blood, and its nobles have often killed its kings. The third volume has three exclusive routes: the blood-sweating horsemen, the seal of the king of Dayuan, or the market of the states. The fourth covers Kashgar, Kangju, the Kushans and the Wusun.
+M Hearts of the Nobles | How far the nobles of the seventy towns support the king. Above 50, loyalty and taxes gain by it; below 50, both suffer.
+A The Old Wine Opened | Wine laid down long ago is brought up, and the nobles of the towns come to drink it.
+A Ershi Horses for Sale | Good horses kept at Ershi are sold to men of Kangju and the Kushan lands.
+A Two Heavenly Horses | By the old promise of King Chanfeng, envoys take two heavenly horses across the Pamirs to China.
+O Viceroy | The “Book of Han” says that Dayuan had one viceroy and one king who aids the state.
+O King Who Aids the State | An office of Dayuan named in the “Book of Han,” equal to the viceroy.
+O Master of the Ershi Herd | Keeps the pastures outside Ershi and knows the blood of every horse. Invented.
+== Land of the Heavenly Horses | War came for the horses, and the nobles killed their king to end it | before 184
+* a0 The City of Guishan
+" “The king of Dayuan rules from the city of Guishan,” with sixty thousand households, three hundred thousand people and sixty thousand soldiers. The people “all have deep eyes and thick beards. They are good at trade and fight over a hair's weight.” They farm rice and wheat and do not follow herds.
+* a1 The Farthest City
+" At the bend of the Jaxartes stands an old city built by Alexander of Macedon and called Alexandria the Farthest, where he left his old and wounded soldiers. The Sakas held it afterward, and its walls, streets and water channels are still there.
++ The Greek Wall
+* a2 Wine
+" The people “make wine from grapes. The rich keep ten thousand piculs and more, and the oldest stays good for some dozens of years.” They love wine, and their horses love alfalfa. Han envoys took the seeds east, and both were planted all round the emperor's palaces.
++ Dozens of Years Old
+* a3 Sons of the Heavenly Horse
+" The old story is that there were horses on a high mountain that no one could catch. Mares of five colors were left below, and the foals they bore all sweated blood, and so they are called sons of the heavenly horse. Emperor Wu heard of it and sent an envoy with a thousand pieces of gold and a golden horse.
++ Sons of the Heavenly Horse
+* a4 Horses Hidden at Ershi
+" The best horses were at Ershi, and the Han envoys were not allowed to have them. In anger they smashed the golden horse and left, and the king of Yucheng waylaid and killed them. In 104 BC Li Guangli was made General of Ershi and came with some tens of thousands of men.
++ Stopped at Yucheng
+* a5 The Nobles Kill Wugua
+" The Han came again, turned the river away from the city, and besieged it for over forty days. The nobles took counsel, killed King Wugua, and sent his head to Li Guangli with an offer of horses. The Han took some dozens of the best and over three thousand of the rest.
++ After the Outer Wall Fell
+* a6 The Promise of Chanfeng
+" The Han made Mocai king. After a year the nobles said that he was a flatterer who had let the country be slaughtered. They “killed Mocai together and made Chanfeng, brother of Wugua, king.” He sent a son as hostage and promised two heavenly horses every year.
++ Two Every Year
+* a7 Yanliu Taken Away
+" In the time of Emperor Guangwu, King Xian of Yarkand said that the tribute was short and came with tens of thousands of men. King Yanliu surrendered, and Xian made Qiaosaiti, king of Keriya, king here. Kangju attacked again and again, Qiaosaiti ran home, and Yanliu got his throne back.
++ The Old King Back
+== Seventy Towns and More | Afraid of Kangju in the north, deferring to the Kushans in the south, with a noble in every town
+* b1 The Nobles in Council
+" Since Wugua and Mocai the nobles have made and killed the kings of this land. Each of the seventy towns has its master. Nothing great is done until they meet at Guishan, and one or two of them can stop whatever the king wants.
+1 Decide every great matter with them | Decided in Council
+2 Bring the taxes of the towns to the king | Taxes to the King
+* b2 What the Women Say
+" By custom “women are held in honor, and what a woman says the husband carries out.” The wives of the nobles keep the stores of their houses and set the terms for every caravan. The king has the queen meet them at Guishan every year to fix the price of wine and horses.
++ The Husband Carries It Out
+* b3 Wells Inside the Wall
+" “There were no wells in the king's city, and everyone drew water from the stream outside,” so Li Guangli turned the stream away. Later the city got men from Han who knew how to dig wells. Wells are now sunk in all the towns, so that it cannot happen again.
++ Wells in the Towns
+* b4 Riders of Kangju
+" Kangju is next to Fergana and has twice the soldiers, and it “attacked again and again” as early as the time of Qiaosaiti. One of its lesser kings now rides south from Yuni, raids the pastures outside Guishan, drives horses out of the alfalfa fields, and demands the tribute of former days.
++ No More Tribute
+- The Alfalfa Fields Lie Waste
+! A neighboring state sends an army
+* b5 The Ring of Two Hearts
+" The “Book of Jin” says that here “a man who takes a wife first sends a golden ring of two hearts, and three maids are sent to test him, and if he proves no man the marriage is off.” The ring has spread to Sogdia and Kashgar, and traders on long roads carry one as a pledge.
++ The Golden Ring
+* b6 Gold and Silver Made into Vessels
+" When these people “get gold and silver from China they make it into vessels and do not use it as money.” Caravans pay for horses with silk, the silk goes on and the gold stays in the nobles' houses. The king means to take one part in ten and strike coins for the markets.
++ The First Royal Coins
+* b7 Between Two Great Powers
+" Kangju lies to the north and the Kushans to the south, each many times stronger. The Kushan envoy asks for horses against Parthia, and the envoy of Kangju asks for soldiers against the Kushans. They reach Guishan on the same day, each with a daughter of his king.
+1 Marry the Kushan princess | Son-in-Law of the Kushans
+2 Marry the princess of Kangju | Son-in-Law of Kangju
+* b8 The Han Soldiers Teach Casting
+" West of Dayuan “there was no silk or lacquer, and no one knew how to cast iron, until deserters from the Han envoys taught them to cast weapons.” Their descendants still live and work as smiths west of Guishan, and can make long swords and plates for horse armor.
++ Forge of the Deserters
+== The Work of Guishan | Three exclusive routes: the blood-sweating horsemen, the seal of the king, or the market of the states
+* c1 The Blood-Sweating Horsemen
+" States on every side ask for these horses by the hundred, while the country itself has only a few thousand riders. The king forbids the best to leave and gives them all to his own people, man and horse in iron. With war in place of trade, neither great neighbor will attack lightly.
++ No Good Horse Leaves
+* c2 Two Thousand in Armor
+" Two thousand young men of the towns are given horses from Ershi. The horse wears scale armor to its knees, and the rider carries a lance of eighteen spans. In winter they train on the ice of the Jaxartes and in summer at the foot of the Pamirs, in two divisions.
++ Scales to the Knee
+* c3 Ten Thousand Fields of Alfalfa
+" “The horses love alfalfa,” and one of them eats twice as much as a family of five. The people of the towns are called out to lead water from the Jaxartes to both banks. The land is sown with alfalfa, cut in autumn and stored, so that ten thousand horses stay fat through the winter.
++ Cut in Autumn, Stored for Winter
+* c4 The Two Great Powers Together
+" Kangju and the Kushans are enemies, but when they hear that no more horses will come they are both angry, and agree to divide the land. Kangju marches from Yuni and the Kushans from Termez, ten thousand men each, to meet below Guishan when the grapes are ripe.
++ Two Great Powers Turned Back
+- Every Vine Cut Down
+! Neighboring states send an army
+* z1 Lord of the Heavenly Horses
+" From the Jaxartes to the Pamirs every state with good horses keeps the treaty and sells none abroad without leave. At the gate of Guishan stands a golden horse like the one the Han envoys smashed, and those who pass get down and bow.
+? Hold Yuni, Kashgar or Marakanda
++ Lord of the Heavenly Horses
+* d1 Horses for the Emperor Again
+" The “Records of the Three Kingdoms” says that in 265 “Kangju and Dayuan sent famous horses, which went to the Chancellor's office, to show his merit in winning over all lands and drawing in the far ones.” The king means to send envoys this very year and ask China for a patent and a seal.
++ Horses from Far Away
+* d2 The Embassy Crosses the Pass
+" Three hundred people with twenty horses, glass and wine cross the Pamirs by Xiuxun and go on through Kashgar and Kucha to Dunhuang, eight months on the road. Every state receives them well, and several hundred traders ask to travel with them.
++ Hundreds Who Joined the Train
+* d3 The Hostage Comes Home
+" Since Chanfeng sent his son there has always been a prince in Luoyang. They learn to write Chinese and to reckon the calendar, and come home to be the king who aids the state. This one now translates laws and teaches the sons of the nobles, and the country begins to keep records.
++ The Keeping of Records
+* d4 The Nobles Refuse the Patent
+" When the nobles hear that the king has asked China for a patent, they say that Mocai is alive again and will bring soldiers from the east to master them. Several lords meet at Yucheng and hold the returning envoys. They ask the king to break the seal, or they will make another king.
++ The Seal Kept, the Towns at Peace
+- Talk of Another King
+* z2 Seal of the King of Dayuan
+" The “Book of Jin” says that in 285 “Emperor Wu sent Yang Hao to invest their king Lanyu as king of Dayuan. When Lanyu died his son Mozhi took the throne and sent blood-sweating horses.” The gold seal with its purple cord was received in the court at Guishan.
++ Seal of the King of Dayuan
+* e1 A Hair's Weight
+" “From Dayuan west to Parthia the speech of the countries differs, but not greatly, and the people understand one another.” Any trader from west of the Pamirs can make himself understood in the market of Guishan, and so the goods of the east come here first and then go everywhere.
++ They Understand One Another
+* e2 Markets in Seven Towns
+" The king picks seven of the towns that lie on the road and gives each one month for its market: silk, horses, wine, jade, felt, iron and slaves. In the other months they are shut, so that the towns do not fight over trade.
++ Markets by Turns
+* e3 The Pass at Xiuxun
+" Xiuxun lies “west of the Pamirs” on the only road between Fergana and Kashgar. Its people live with their herds and often make travelers pay. A post is now set up at the pass, and their chief is given wine and silk to guide and guard the caravans.
++ Guided by the Chief
+* e4 Tolls of the Nobles
+" As the caravans grow the lords of the towns each set up a gate on the road, and a camel is taxed ten times. The Sogdians agree to go another way, from Yuni straight to the Warm Lake, and for a whole month no one comes to the market of Guishan.
++ Taxed Once and Through
+- The Traders Go Another Way
+* z3 Market of the States
+" Shops stand for ten li outside Guishan. Parthian glass, Indian cotton, felt from Kashgar and Chinese silk all have a fixed price, which hangs at the market gate. The nobles no longer think of killing kings, and count it an honor to own a shop.
++ Market of the States
+== The Neighbors | Kashgar in the east, Kangju in the north, the Kushans in the south, the Wusun in the northeast
+* f1 East of the Pamirs
+" Over a thousand li southeast across the Pamirs lies Kashgar. When Chenpan sent his son to Han, envoys of Dayuan and Yarkand went with him. Kashgar has a market street, and horses going east are sold there first, at six or seven tenths of the price.
+? Hold Kashgar, or bring relations with it to 40
++ Envoys Who Traveled Together
+* f2 The Winter Land of Kangju
+" Kangju lies to the north. When Emperor Wu attacked Dayuan it watched the Han army, saw that it was still strong, and did not dare to come. Its king spends the winter at Yueyueni, one mountain away from the pastures of Ershi, and every year when the herds come and go there are fights over horses.
+? Hold Yueyueni, or bring relations with Kangju to 40
++ Pasture Across the Mountain
+* f3 The Ford of the Oxus
+" Southwest from Guishan the road comes to Termez, and across the Oxus lies Bactra, the city of the Great Yuezhi. They once lived between Dunhuang and Qilian. The Xiongnu broke them, and they “passed through Dayuan, struck Bactria in the west and made it their subject.”
+? Hold Termez, or bring relations with the Kushans to 40
++ The People Who Passed Through
+* f4 The Valley West of the Warm Lake
+" The Wusun live northeast of Dayuan. The “Records of the Historian” puts them “some two thousand li off, a moving state that follows its herds.” In the war over the horses they sent two thousand riders and favored neither side. A valley north of Yucheng leads to the Warm Lake, and the border runs through it.
+? Hold West of the Warm Lake, or bring relations with the Wusun to 40
++ The Northern Valley
+* f5 The Cities of Sogdia
+" Sogdia belongs to Kangju. It “yields famous horses, cattle, sheep, grapes and many other fruits, and since its water is good its wine has a special name,” and competes with that of Fergana. Marakanda is its chief city, seventy li round, and the Macedonians once held it too.
+? Hold Marakanda, or reach 700 Prestige
++ Rival Wines
+* f6 The Law of the Fallen Rider
+" The “Book of Jin” gives one of its laws: “If a man lends out a horse that is not well broken and the rider falls and dies, the owner of the horse pays for the burial.” The whole country lives by breaking horses, and so the law was made. It is now cut in stone in every market.
++ The Owner Pays
+* f7 Jugglers and Players
+" When the Han envoys went home the states sent with them “the eggs of great birds and conjurers from Lixuan.” Since then men who swallow swords and breathe fire have often come from Parthia and Rome to Guishan, and show their arts to the nobles at the new year.
++ Shows at the New Year
+* f8 The Old Capital of Bactria
+" When Zhang Qian was in Bactria he saw bamboo canes from Qiong and cloth from Shu, and was told that merchants bought them in India. Bactra is still where all the roads of the west meet. With its market open, the wine and horses of Fergana can go as far as the southern sea.
+? Exchange envoys with the Kushans, or hold Bactra
++ Canes and Cloth from Shu
+* f9 Those Who Would Carry the King's Head
+" Wugua's head was once a pledge to the Han army, and Mocai's blood was shed in his own court. Now seven noble houses meet at night in Ershi. They dislike the king's rule, and say that when trouble comes from abroad only the death of a king can end it.
++ Hostages from Seven Houses
+- The Night Meeting at Ershi
+* z8 West of the Pamirs
+" Sakas, Bactrians, Yuezhi and Kangju have ruled this land by turns, and all of them came from outside. Now the king of Guishan holds the cities of Sogdia and the ford of the Oxus, and for the first time the states west of the Pamirs follow a man of the country.
++ West of the Pamirs
+* z9 No One Comes for the Horses with an Army
+" China, Yarkand, Kangju and the Kushans all once came with armies for horses or tribute. Now each state has its share. They meet every year at Ershi, those who first joined the treaty choose first, and no one moves ten thousand men for one horse any more.
++ The states meet every year at Ershi and share the horses by treaty
++ Horses by Treaty
+V Every great matter was decided with the nobles of the seventy towns.
+V The king married a Kushan princess and stood against Kangju.
+V No good horse left the country, and it lived by its armored riders.
+V Heavenly horses were sent again, and the seal of king was received.
+V Guishan became the market of the states and did not fight.

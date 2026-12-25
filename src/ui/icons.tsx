@@ -48,6 +48,7 @@ const P: Record<string, JSX.Element> = {
   policy: <g><rect x="5" y="3" width="14" height="18" rx="1" /><path d="M9 8h6M9 12h6M9 16h3" /></g>,
   county: <g><path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3z" /><path d="M9 4v13M15 7v13" /></g>,
   ledger: <g><path d="M5 3h12l2 2v16H5z" /><path d="M8 8h8M8 12h8M8 16h5" /></g>,
+  min: <g><path d="M5 17h14" /></g>,
   close: <g><path d="M6 6l12 12M18 6L6 18" /></g>,
   menu: <g><path d="M4 7h16M4 12h16M4 17h16" /></g>,
   home: <g><circle cx="12" cy="12" r="3" /><path d="M12 2v5M12 17v5M2 12h5M17 12h5" /></g>,

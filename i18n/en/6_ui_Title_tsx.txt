@@ -1,0 +1,14 @@
+b0a089e6	184 — 280 CE · {0}
+b50036c0	Han China
+e2ca054c	The chiefdoms of Wa have jointly enthroned a queen, whom Kuna does not accept; the states of the Three Han absorb one another; Goguryeo and Buyeo hold the forests of the north.
+d74d407d	Wusun and Kangju move with their herds, the thirty-six kingdoms of the Western Regions each hold an oasis, and caravans pass between east and west.
+88fa49f3	Funan builds ships of eight or nine zhang, Lin-yi has lately broken away from Xianglin county, and the market of Dunxun draws more than ten thousand people a day.
+de285d8c	Kushan power is waning, the Sakas and Satavahanas contend for the Deccan, and the three Tamil kings are constantly at war.
+962c49b4	Germanic tribes threaten the Roman frontier, a priestly family of Fars is becoming a danger to the Arsacids, and kings on both shores of the Red Sea compete for supremacy.
+9057b8e1	Commodus reigns and fights beasts in the arena himself; the Senate and the emperor are at odds.
+35bb71b6	The rule of Commodus grows more erratic, and the provincial commanders each hold strong armies.
+c1532955	Severus has taken Ctesiphon and established the province of Mesopotamia.
+3774cdda	{0} commanderies
+182ac8b4	{0} cities
+1778e05a	. The dream: 
+66b963e0	Commanderies {0}

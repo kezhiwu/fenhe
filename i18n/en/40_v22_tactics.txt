@@ -1,193 +1,193 @@
 # v2.2：大仗打法、战前军议、战况文字
 0e77e80b	Frontal Assault
-cea3a432	Form the line and go forward. No tricks, no gambles.
-a8ec8f40	Strength alone decides
+722a9028	A frontal attack in regular formation.
+fae4b9f5	The outcome depends on strength alone
 44473432	Night Raid
-99f3458f	Picked men go in after dark, gagged and silent, to break up the camp.
-edeaa649	Our strength +30%, enemy morale −10
-527696da	We walk into a trap: our strength −18%
+5712350a	Picked men attack the enemy camp by night.
+dbce952b	Own strength +30%, enemy morale −10
+a9c02041	Ambushed: own strength −18%
 052274b7	Long winter night
-5ec5d2b8	Enemy worn out
+1a437364	Enemy exhausted
 a4859517	Short summer night
 f8a6a0ca	Cut Supplies
-68f1eb8c	Leave the walls alone and send light horse against the grain road.
+e7c277ea	The assault is delayed while light cavalry cuts the enemy's supply line.
 813bf496	Enemy strength −16%, morale −12, siege progress +12%
-52a91587	Men split off for nothing: our strength −8%
+90749011	Troops divided to no effect: own strength −8%
 bc6a109f	Plenty of horse
-15932f96	Many mouths inside the walls
-e76ab892	Enemy already short of grain
+4262e7bc	A large force inside consumes grain quickly
+6597aaac	Enemy short of grain
 e33790b4	Feigned Retreat
-63871d4e	Run as if beaten, and draw them away from the walls.
-4be1fc2b	Walls and passes count for nothing
-4a9dfd30	The sham rout turns real: our strength −14%
-a754fec9	Only a garrison inside; it will not come out
-011a12e8	Enemy general spoils for a fight
+88db9e7a	A feigned retreat to draw the enemy away from the walls.
+933e0d11	Bonuses from walls and passes do not apply
+05124ce1	The feigned retreat becomes a real one: own strength −14%
+fec06039	Only a garrison inside, which will not come out
+011a12e8	Enemy general is bold and aggressive
 cfb7be28	Enemy general is proud
-e02879d9	Enemy general is a patient defender
-1cf9d795	They outnumber us and will dare to chase
-773fbf80	Wait for the right wind, then burn their camp and stores.
-27796e8d	Our strength +36%, enemy losses up by three-tenths
-3f3b51df	The wind turns on us: our strength −16%
-4241dfb6	Summer rain; nothing will catch
-3945f8c0	Sand on every side; nothing to burn
+e02879d9	Enemy general is skilled in defense and slow to come out
+7349c667	The enemy has the larger force and is likely to pursue
+65ed7e85	When the wind is favorable, the enemy's camp and stores are set on fire.
+b30c07e3	Own strength +36%, enemy losses +30%
+5360b67d	The wind turns and the fire spreads back: own strength −16%
+b4a04ebf	Summer rain makes a fire unlikely
+d3f1644b	Desert, with nothing to burn
 bda45616	Dry season
 6486f2de	Thick grass and timber
-93f2f6e2	Enemy camps stand side by side
-aefb210f	Fire ships can cross the water
+93f2f6e2	Enemy camps are joined together
+afe82817	Fire ships can be used across the water
 a5968ed6	Flooding
-99fe0a29	Dam the river, then let it go into the city.
+99fe0a29	The river is dammed and then released against the city.
 48edd1e6	Enemy strength −24%, siege progress +30%; Support −15, Legitimacy −2
-f5295fc9	The water never comes: our strength −6%
-1d2f7f46	No river to turn
+ce7a9218	The water fails to reach the city: own strength −6%
+b80e2472	No river nearby
 f0f3c74c	The river runs low in winter
 83a7fbae	High water, summer and autumn
 a393ef9a	Hands enough to dig
 957120b0	War of Hearts
-6a160cbe	Free the prisoners, shoot letters over the wall, and win without a blow.
-fa2b0d3c	Enemy morale −20, losses halved on both sides, siege progress +15%
-01010950	Wasted breath: our strength −5%
-8a9ffdf5	The townsfolk have no love for them
-b4206a9f	Enemy spirits are low
+697c1c55	Prisoners are released and letters shot over the wall to weaken the defenders' will.
+55989dc7	Enemy morale −20, losses on both sides halved, siege progress +15%
+bcdf6579	The appeal fails: own strength −5%
+8a9ffdf5	The townspeople do not support the defenders
+b4206a9f	Enemy morale is low
 f007ad9b	A long siege
-8843455b	Right is on our side
+ef6aaf53	Own Legitimacy is higher
 6694fc3a	Enemy general is loyal to the bone
 be7fe3c8	Hold Fast
-05bc12d6	Deep ditch, high wall. Let them shout.
-83ba7977	Garrison strength +6%, losses down by 15%
+82904a4c	The defenders hold the walls and refuse battle.
+dfbd49ab	Defenders' strength +6%, losses −15%
 b786db43	Sally Out
-2a95a134	Open the gate and strike before they find their footing.
-4d67b14f	Defenders' strength +24%; win, and siege progress falls to zero
-28d27d0d	Caught away from the walls: defenders' strength −20%
-0914df32	No field troops in the city
-82db028b	Enemy tired from the road
+548eeee4	The defenders sally out before the enemy has taken up position.
+25bce78e	Defenders' strength +24%; on victory, siege progress falls to zero
+bfb50a30	Without the protection of the walls: defenders' strength −20%
+de283813	No field troops in the city
+82db028b	Enemy tired after a long march
 a03b3505	Badly outnumbered
 3586af03	Ambush
-a103b09e	Hide men in valley and wood, and wait until half of them have passed.
+a764d0bf	Troops hidden in valleys and woods strike when half of the enemy has crossed or passed.
 e650f82f	Defenders' strength +34%
-71f0fba5	The ambush waits for no one: defenders' strength −10%
-01ac285f	Only a garrison; no men to spare for an ambush
-fb9505c9	Flat, open country; nowhere to hide
-239f0fd5	The city is ringed; no one can slip out
+aabd901b	The ambush finds no enemy: defenders' strength −10%
+c8d69b59	Only a garrison; no men can be spared for an ambush
+c41918d2	The country is too open for an ambush
+3dea9dbe	The city is surrounded, and no ambush can be sent out
 90cc8fae	Deep hills, thick woods
-3c258bc2	Enemy must cross water
-2c195ecb	Enemy general rides at the front
+45826458	Enemy must cross water
+e919ff79	Enemy general is bold and often advances too far
 8706d816	Camp Raid
-4fc1e68e	Down the wall on ropes by night, straight for the command tent.
+f811add9	Men are let down from the walls at night to raid the enemy's headquarters.
 5fa5e607	Defenders' strength +12%, enemy strength −12%, enemy morale −15
-dd4ec069	The camp is empty: defenders' strength −15%
-9c30794b	Only a garrison; it cannot leave the walls
-086b3ab0	A long siege has made them careless
+6877c4bb	The camp is on its guard: defenders' strength −15%
+3c9d38b2	Only a garrison, which cannot leave the walls
+086b3ab0	After a long siege the enemy has grown careless
 3ba8a849	Scorched Earth
-7f49df06	Fill the wells, cut the wheat, bring everyone inside.
+e70f8add	Wells are filled, the wheat is cut, and the people outside are moved within the walls.
 b3dc687d	Enemy strength −12%, siege progress −10%; local Support −12, population growth reset
-00a45d76	Throw open the gates, play the zither on the tower, and bet that they dare not enter.
-9e7a4f1c	The enemy withdraws; not a man is lost
-126875a2	The bluff is called: defenders' strength −45%
-6fb6ae9d	There are men enough to hold; no need to gamble
-92c0f6da	The commander lacks the nerve
-aa52449c	He has played this once already; no one will fall for it again
+e998d2d6	The gates are opened and the commander plays the zither on the tower, so that the enemy suspects an ambush.
+c539d6cc	The enemy withdraws, and no one is lost
+cb30800b	The ruse is discovered: defenders' strength −45%
+4f021f6f	There are enough men to hold the city
+83abedfc	Commander's Wit is below 14
+fe1fe7a7	This ruse has been used before and no longer works
 c7a20e05	Enemy general is suspicious
-85a19ac8	Enemy general is a schemer and will think one step too far
-0fd11bb3	Enemy general is bold and will not care
+20d6e22e	Enemy general is a schemer and easily suspicious
+247b6ae6	Enemy general is bold and not easily deterred
 4f9f00b8	Commander's valor
 d389eef3	Commander's leadership
 e5f098a6	Wits of commander and strategist
 30c65786	Eloquence of commander and strategist
-b66e775b	Base odds
-ec6e866b	A specialty of {0}
+a4284a0a	Base odds
+2164c5f8	A specialty of {0}
 5cef56a6	{0} is a master of stratagem
-cf33dfd7	They have seen this trick before
-d810561d	Their likely reply
+5715b2fb	Used recently; the enemy is prepared
+b859f6cd	Likely enemy response
 f6a99ee3	Attacker's {0} worked
-a1de5256	Attacker's Feigned Retreat worked
+7e7f74ca	The attacker's feigned retreat succeeded
 17f94753	Attacker's {0} failed
 17ed578e	Defender's Hold Fast
-9dd2f75a	Defender's Scorched Earth
+9dd2f75a	The defender scorched the earth
 30ee0938	Defender's {0} worked
 cb00535d	Defender's {0} failed
-5e940178	{0} drew up before {1}. The drums began, the van went in, and three times it advanced and fell back without losing its line.
-a480c4c1	There was nothing clever about it. {0} put up the ladders; as one wave came down another went up, from first light until sunset.
-982ddd6c	Three times the van went up under falling logs, and three times it was thrown back.
-73a5e618	They fought from dawn to dusk, and it was the centre under {0} that wavered first.
-38f29db2	At the third watch {0} sent in picked men with gags between their teeth. The watchmen died first. Then the fires went up, and men and horses trampled one another in the dark.
-baa56192	There was no moon. {0} led light horse around behind {1} and went in shouting, before the defenders could find their armor.
-eb907292	At midnight {0} crept up to the palisade. The camp was far too quiet. A wooden clapper sounded once, and the arrows came down like rain.
-140c10ff	The raiders took a wrong turning. When they reached {0} it was already getting light, and the men on the wall could see every one of them.
-5e5d5fbc	{0} sent light horse by the back paths to burn the grain outside the city. That same night horses could be heard being slaughtered within.
-fb443ffe	The grain carts were stopped just past the defile. The men in {0} waited three days, and all that came was a handful of runaway porters.
-7762ee7f	The raiders ran into the escort halfway there and came back without some dozens of their horses.
-2c77576d	{0} had long since moved the grain inside. The raiders burned a few stacks of straw.
-25af20e9	{0} broke camp as if the grain had run out, leaving flags and drums along the road. {1} opened the gates and gave chase. Halfway there, the men who had been running all turned around.
-b253727e	For three days {0} sent only the old and the weak to jeer beneath the wall. On the fourth, {1} could bear it no longer.
-07c8ffe3	{0} fell back thirty li and looked around. The gates of {1} were still shut, and the men on the wall were sitting down to eat.
-12da7c21	The sham rout was too well played. The van broke in earnest, the rear ran after it, and it took a long while to gather them again.
-7fd6c0fb	The wind rose all at once, and {0} had the reed bundles lit. Fire ran with the wind. In the time it takes to eat a meal, the camps outside the wall were nothing but smoke.
-7233ad5c	After dark they loosed arrows wrapped in oiled cloth. Palisade, hay and tents caught one after another, until half the sky was red.
-957d814d	The fire was barely lit when the wind turned. The smoke blew back into their own lines, and {0} had to order a retreat.
-c1c34562	The rain picked a bad moment. The reeds were soaked, and the torches raised nothing but a little white smoke.
-ed371c58	{0} set the villagers to breaching the dyke. The water made no sound as it entered {1}. By daylight the whole town was standing on its roofs.
-bcc882fd	Ten days to dam the river, one night to let it go. A corner of the wall at {0} went soft, and the defenders paddled about on doors.
-3426354f	They were halfway through the dyke when the river fell. What reached the wall barely covered a man's feet.
-8b16734f	{0} sent men out by night to stop the breach. They brought back a boatload of spades as well.
-18055fb3	{0} sent every prisoner home with three measures of rice. A few nights later there were fewer watch-calls from the wall of {1}.
-54c4f18e	Someone below the wall began to sing the songs of the place. At first the men above cursed him. Then they stopped. Then some of them came down on ropes.
-b8bdd595	{0} read the letters aloud before the whole garrison and burned them. The drums on the wall beat louder than the day before.
-041f6e86	The envoy shouted terms all day until his voice was gone. The only reply from the wall was an old shoe.
-9d6a6931	{0} kept behind the ditch and the wall, let them hurl what insults they liked, and went on calling for more stone.
-219aa128	{0} ate and slept on the wall beside the men, and walked it with a lantern once every watch of the night.
-892da54f	“If not now, before they find their feet, then when?” said {0}. The gate opened, and the charge went straight for the standard of {1}, through and back again.
-66ec333e	The gate swung open and out came {0} at the head of the horse. The besiegers had not thought the besieged would dare.
-176a7a50	{0} came out to fight and followed too far. When it was time to turn back, the road home was full of enemy flags.
-6054038c	There is no wall to lean on in the open. {0} held for half a day and came back into the city with half the flags gone.
-d3d9e8ff	{0} hid the men in a valley outside {1}, and did not give the signal until half the van had gone by.
-907f817e	The wood was too quiet. There were not even birds. By the time the scouts of {0} noticed, it was too late.
-8c19ae9a	{0} reined in at the mouth of the valley and tried a flight of arrows first. The ambushers could not sit still, and showed themselves.
-ab9235d1	The ambush waited a day and a night. The enemy had taken another road.
-faae8f55	At the fourth watch {0} let five hundred men down the wall, and they made for the command tent of {1}. The whole camp was shouting, and friend cut down friend.
-341542a1	{0} chose a hundred riders, gagged the men and took the bells off the horses. They cut a circle through the enemy camp and were home before dawn, not one missing.
-161f683d	The raiders slipped in and found an empty tent with the lamp still burning. {0} had been waiting outside it for half the night.
-292f2774	One of the ropes snapped, and the sentries heard. {0} stood on the wall and watched the torches close in, without a word.
-eb74659a	For thirty li around {0} the wells were filled, the wheat was cut and the houses were pulled down. The men of {1} marched all day and could not find so much as a cup of hot water.
-411fbcfb	{0} brought the people inside and burned whatever could not be carried. When the smoke cleared there was nothing left outside the walls.
-f5f45693	{0} came up to {1} and found all four gates open. A few old soldiers were sweeping the street. On the tower, {2} had lit incense and was playing the zither. {3} looked for a long time, then gave the order to withdraw.
-8203590d	{0} furled the flags, stilled the drums, threw open the gate and sat a horse before it, alone. {1} smelled an ambush and led the army away.
-9f9e21ee	All four gates stood open, and someone was sweeping the street. {0} laughed. “There are no men left in there.”
-c4f8cfca	The sound of the zither drifted down from the wall. {0} listened for a while and said, “The strings are too tight.” The army went in, and {1} fled and left the zither behind.
+c7502452	{0} formed up outside {1}. The vanguard attacked three times and kept its order throughout.
+c51e84d2	{0} assaulted the walls with scaling ladders, sending the units up in turn from dawn to sunset.
+7cc0cf82	The vanguard attacked three times with battering rams and was thrown back each time.
+3bfbfd23	The armies fought from dawn to dusk, and the center under {0} was the first to give way.
+accff9bd	{0} sent picked men at midnight. They overpowered the watch and set fires, and the garrison's camp fell into confusion.
+0c7f2a96	On a moonless night {0} led light cavalry around behind {1} and attacked before the defenders could arm.
+4c3a26bf	{0} approached the palisade by night, but the defenders were ready and drove the raiders back with massed archery.
+e4f5d5cd	The night raiders lost their way. Dawn was breaking when they reached {0}, and they were seen.
+fd167e32	{0} sent light cavalry by side roads to burn the grain stored outside the walls. The garrison began slaughtering its horses that night.
+e4d94f64	The supply column was intercepted at the pass. The garrison of {0} waited three days, and no supplies arrived.
+540cb0aa	The raiding party met the main escort on the road and withdrew after losing several dozen horses.
+4baa829a	{0} had already moved the grain inside the walls, and the raiders burned only a little fodder.
+65ee0f5c	{0} feigned a shortage of grain, broke camp and left banners and drums along the road. {1} came out in pursuit and was counterattacked.
+ad9bf19f	For three days {0} sent only old and weak soldiers to challenge the walls. On the fourth day {1} came out and fell into the trap.
+077bdd94	{0} withdrew thirty li to draw the enemy out, but the garrison of {1} kept its gates closed.
+834317c9	The feigned retreat threw the vanguard into real confusion, which spread to the rear. It took a long time to restore order.
+5ceeb8dc	{0} set fire to bundles of reeds with the wind behind them. The flames spread quickly and destroyed the camps outside the walls.
+2c84d3d0	Fire arrows were loosed after dark, and the palisades, haystacks and tents caught fire one after another.
+8f446f54	The wind changed after the fires were lit and blew the smoke back, and {0} had to order a withdrawal.
+98dd7e50	Rain fell on the day of the attack. The kindling was soaked and would not catch.
+0af2cd5c	{0} had laborers breach the dike and let the water into {1}. The city flooded overnight, and the inhabitants took to the rooftops.
+ed07f07e	The besiegers dammed the river for ten days and then released it. A corner of the wall of {0} collapsed, and the garrison moved about on door planks.
+7362123c	The river fell before the breach was complete, and the water that reached the walls was only ankle-deep.
+91b18e84	{0} sent men by night to close the breach, and they also captured a boatload of spades and picks.
+ff25acc1	{0} released the prisoners with three sheng of rice each. Within days the morale of the garrison of {1} had visibly declined.
+4d193ead	The besiegers sang local songs below the walls. The defenders grew homesick, and some let themselves down by rope to surrender.
+6b99f32d	{0} read the call to surrender aloud and burned it, and the garrison's resolve was unaffected.
+1a4bd374	The envoy called on the city to surrender for a whole day and received no reply.
+7ae75f29	{0} stayed behind deep ditches and high ramparts, ignored every challenge and kept strengthening the walls.
+83a24d66	{0} ate and slept on the walls with the soldiers and made the night rounds in person.
+30c8b9af	{0} opened the gates before the enemy was settled and charged the center under {1} twice.
+e17c28cd	{0} led a sortie from the city, which the attackers had not expected.
+41664c0b	{0} pursued too far from the city, and the line of retreat was cut.
+d5da3996	{0} fought in the open for half a day and returned to the city with heavy losses.
+88f1ee2b	{0} laid an ambush in the valley outside {1} and attacked when half the enemy vanguard had passed.
+2d3ead12	The vanguard under {0} was ambushed in the woods before it could form up.
+19b76d52	{0} halted at the mouth of the valley and probed it with arrows, which forced the ambushers to show themselves early.
+906840ce	The ambushers waited a day and a night, but the enemy took another road.
+0387a482	In the fourth watch {0} lowered five hundred men from the walls to raid the headquarters of {1}. In the confusion the enemy fought one another.
+ed4f1de0	{0} raided the enemy camp by night with about a hundred riders and brought every one of them back before dawn.
+b8977ff8	The raiders found the camp empty and were then ambushed by {0}.
+c5b200b0	A rope broke as the men were being lowered and alerted the sentries. The party sent by {0} was surrounded.
+f63c9fb8	Within thirty li of {0} the wells were filled, the crops cut and the houses pulled down. The troops of {1} could find no supplies.
+9664acf0	{0} moved the people of the countryside into the city and burned whatever could not be carried.
+11265ccd	{0} reached the walls and found the four gates of {1} open, a few old soldiers sweeping the streets and {2} playing the qin on the tower. {3} suspected an ambush and ordered a withdrawal.
+6a302170	{0} lowered the banners, silenced the drums and opened the camp gates. {1} suspected an ambush and withdrew.
+6296cdeb	{0} judged that the open gates were a bluff and that few troops were inside, and ordered the attack.
+f8a0945c	{0} was not deceived by the open gates and marched straight in, and {1} abandoned the tower.
 cb4eae7e	the marshal
 009e2c48	the warden
-1f8cd010	The siege had gone on for some time. {0} still lay outside {2} with {1} men, and every day the trenches were a little closer.
-9c0ef9af	In {0} they had stopped counting the days. {1} had {2} men left, and it was time to settle the matter.
-c9e4e1ab	The spring waters were rising when {0} came up to {2} with {1} men.
-0720a960	It was sowing time when {0} came with {1} men. The farmers of {2} left their ploughs and ran for the gates.
-110c06fb	It had rained since the start of summer. {0} and {1} men came to {2} through the mud.
-46d5489d	Armor was too hot to touch. {0} and {1} men did not reach {2} until evening.
-8f3e007a	The harvest was barely in when {0} marched on {2} with {1} men.
-f915fff4	High autumn, and the horses were fat. By the time the watch at {0} saw the dust, {1} was within ten li with {2} men.
-719c3627	The ground was frozen hard. {0} camped outside {2} with {1} men, who blew on their hands and dug.
-da86bd7d	The snow had just stopped. {0} came through it with {1} men, and overnight there were hundreds of new campfires outside {2}.
+8c3a317a	{0} continued the siege of {2} with {1} troops, and the trenches moved closer each day.
+43fa0359	{0} had long been under siege. {1} still had {2} troops, and fighting resumed.
+b15d1e4e	In spring, as the rivers rose, {0} advanced on {2} with {1} troops.
+32f0abec	{0} attacked {2} with {1} troops during the spring planting, and the farmers outside withdrew into the city.
+20508163	Rain fell throughout early summer, and {0} reached {2} over muddy roads with {1} troops.
+a53c39ce	At the height of summer {0} arrived before {2} at dusk with {1} troops.
+f4e97fc1	Once the autumn harvest was in, {0} attacked {2} with {1} troops.
+90495ad8	In autumn the garrison of {0} sighted the {2} troops of {1} when they were already within ten li of the city.
+da0bfa9d	In the depth of winter {0} encamped outside {2} with {1} troops, and the frozen ground slowed the siege works.
+d5f6b480	After heavy snow {0} reached {2} with {1} troops and set up camp outside the walls.
 51c0c8af	Inside, {0} had {1} men.
-2b43c92f	There were {0} men inside, and no general of note to lead them.
-b8e01930	There was only a garrison of {0}, and {1} went up on the wall in person.
-80d446fb	There was only a garrison of {0} inside.
-a0a9c5b2	{0} had seen it coming. “This is what they will try,” came the word to the officers, and quiet preparations were made.
-41bed226	{0} saw only half the usual cooking smoke across the way, and knew that some trick was afoot.
-965464c0	{0} lay all night in the reeds on both banks of the ford. Only when half the van of {1} was across did the drums begin.
-091277c1	In the thick of it, {0} cut {1} down from the saddle.
-ef3c1f3d	{0} picked out the banner of {1}, rode straight at it, and within a few passes it was over.
-a344aa54	Asked about it later, {0} said only this: “Too careful a general. Show such a one an open gate, and all he sees is an ambush.”
-e6ebf04d	The plan had failed, but the attackers had the numbers, and step by step they pressed on.
-339ccd7c	{0} gave up on cleverness, beat the drums and stormed the wall.
-e2b9cfdc	But the rear could not come up in time, and the opening came to nothing.
-0585849e	The plan had worked, yet the city still stood. The men of {0} held hard.
-06b2f3e4	At sunset the gate opened. {0} led the army in, with orders that no household be disturbed.
-6d54d21d	{0} fell, and before the day was out the flags of {1} were on the wall.
-b3dda180	The besiegers' works were swept flat, and the siege of {0} was over.
-bc0c4338	Neither side had the better of it, and both drew off.
-8da7a60e	The outer city was lost, and the defenders fell back to the citadel. {0} would hardly last another season.
-c04c40f6	The defenders went back behind their walls, and {0} moved the siege works a li closer.
-53502407	{0} could make no headway and sounded the recall.
-9f46eb6f	{0} fled in ruin. Flags, drums and baggage lay strewn along half a li of road.
-f33f4413	Losses: {0} attackers, {1} defenders.
+d17db9e5	There were {0} troops in the city and no general to command them.
+20619e46	Only {0} garrison troops held the city, under {1}.
+52d6f448	Only {0} garrison troops held the city.
+9d6f54fa	{0} had anticipated the enemy's plan and prepared for it.
+f74919c8	{0} noticed fewer cooking fires in the enemy camp and concluded that something was planned.
+737c0628	{0} laid an ambush on both banks of the crossing and attacked when half of the vanguard under {1} was over.
+52ea3ba2	{0} killed {1} in the fighting.
+dceef943	{0} recognized the banner of {1}, broke through the ranks and killed the enemy general.
+a3505b13	{0} later explained that the enemy commander was cautious and would take undefended gates for an ambush.
+6233ea37	The plan failed, but the attackers advanced steadily by weight of numbers.
+83cc771d	{0} then ordered a direct assault.
+f45c42f2	The rear units did not come up in time, and the advantage was not exploited.
+4421b023	The plan worked, but the troops of {0} defended stubbornly and the city held.
+e47ade41	The gates opened at sunset. {0} entered the city and ordered that the inhabitants be left unharmed.
+02dbedf6	{0} fell and passed under the control of {1}.
+b5740030	The besiegers' camp was overrun, and the siege of {0} was lifted.
+05c82ebc	Neither side gained the advantage, and both withdrew.
+b091cd84	The outer wall was lost and the garrison fell back to the inner city. {0} may fall within the next season.
+722dc96e	The garrison withdrew inside the walls, and {0} moved the siege camp forward by one li.
+0c4fc649	{0} made no progress and called off the attack.
+5446c59b	{0} was defeated and withdrew, abandoning a great quantity of banners, drums and baggage.
+14b73d07	The attackers lost {0} men and the defenders {1}.
 73acdb7c	Withdrew
 eb4ba356	Turned Away
 beb7816e	Stalemate
@@ -197,37 +197,30 @@ d306bedb	Rout
 154083ba	DEF
 d1a085bc	Walls {0}
 e591a92f	No walls
-1dc761d1	Attacker morale {0}
-a6d13ac1	Defender morale {0}
 0a9c8467	Scouts
-ac70155b	{0} will most likely choose {1}, or perhaps {2}.
-15986e0a	{0} will most likely choose {1}.
-4d5d1855	A shrewd opponent: about {0} chance that a ruse is seen through.
+9392cd36	{0} will probably choose {1}, or otherwise {2}.
+eeeb0544	{0} will probably choose {1}.
+520fbf64	The enemy commander has high Wit; the chance that a ruse is detected is about {0}.
 3c44356b	Council at {0}
 f9fab7ad	Battle {0} of {1}
-eac231a1	Not possible now
+bd15b2e1	Not available now
 4408c881	Sure
 364bd549	Advised
-9a6d42a2	Certain
-b140f26b	Worked
-f57568e8	Failed
-32b711a9	{0} would choose {1} too.
-28289d64	{0} would rather choose {1}.
+9c89fd4f	Certain
+7c9b9bda	{0} also favors {1}.
+893d01ae	{0} favors {1} instead.
 79082955	Always leave it to the general
-955c9ea4	Call it off
+955c9ea4	Call off the attack
 66b91929	Leave it to the general
-08b50246	{0}
-be3c0124	Attackers {0}
+53b51df7	{0}
 7f1a850c	lost {0}
-84c0ba97	Defenders {0}
-9eca2f0d	Next battle
-665f1743	Close
+70885560	Next battle
 e30bed4e	War council
-3b3b4265	Ask me
-6f79dea5	When one of your battles is big enough, ending the season opens a war council first. Attackers may choose Frontal Assault, Night Raid, Cut Supplies, Feigned Retreat, Fire Attack, Flooding or War of Hearts; defenders, Hold Fast, Sally Out, Ambush, Camp Raid, Scorched Earth or The Empty Fort. Each shows its odds. They depend on your commander and strategist, the season and terrain, troops and morale, and on what the other side is likely to do. A shrewd opponent sometimes guesses your plan, and a trick used too often stops working. Afterwards there is an account of the battle; tap the battle in the season report to read it again. If you would rather not be asked, choose “Always leave it to the general”. You can turn it back on in the menu at any time.
-1347d46b	Read
-30ca49d6	If it works
-dcb46d23	If it fails
-4284abb2	Winter in the south gets into the bones. {0} camped outside {2} with {1} men, and even the firewood was damp.
-3887462b	It had rained for half a month. By the time {0} reached {2} with {1} men, there was white mold on the armor.
-c4f1af9f	{0} would not let it go, and came up under the wall in person. Any man who turned back lost his head.
+42289d95	Ask first
+63eb892f	A council of war is held before any large battle involving our troops. Attackers may choose Frontal Assault, Night Raid, Cut Supplies, Feigned Retreat, Fire Attack, Flooding or War of Hearts; defenders may choose Hold Fast, Sally Out, Ambush, Camp Raid, Scorched Earth or The Empty Fort. Each shows its odds, which depend on the commander and strategist, the season and terrain, troop types and morale, and the enemy's likely response. An enemy with high Wit may see through the plan, and repeated use makes a tactic less effective. An account of the battle can be read in the season report. Choose “Always leave it to the general” to stop being asked; this can be reversed in the menu.
+f2c142f1	Details
+23579efd	On success:
+8703d7ba	On failure:
+5efd8aab	In the damp cold of the southern winter, {0} encamped outside {2} with {1} troops, short of firewood.
+b1d5e974	After half a month of winter rain {0} reached {2} with {1} troops, their arms and armor damp and rusting.
+c168e648	{0} directed the assault in person and had those who fell back executed.

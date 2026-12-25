@@ -1,10 +1,10 @@
-// 原生 App（iPhone）专用：存档和设置在写进 localStorage 的同时写进 Preferences（iOS 的 UserDefaults）。
-// 系统清理网页数据时 localStorage 可能被清掉，开机时再从 Preferences 补回来。网页版什么也不做。
+// 原生 App（iPhone）专用：语言、音量这类小设置写进 localStorage 的同时写进 Preferences（iOS 的 UserDefaults）。
+// 系统清理网页数据时 localStorage 可能被清掉，开机时再从 Preferences 补回来。网页版什么也不做。存档另有去处，见 store.ts。
 import { Capacitor } from '@capacitor/core';
 import { Preferences } from '@capacitor/preferences';
 
 export const NATIVE = Capacitor.isNativePlatform();
-const KEEP = /^(shanhe-|fenhe-)/;
+const KEEP = /^fenhe-(?!rt-)/;
 
 export async function nativeStorage() {
   if (!NATIVE) return;

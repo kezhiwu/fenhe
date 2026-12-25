@@ -23,24 +23,33 @@ describe('190–200 年事件', () => {
     expect(char(st, 'sunce')!.fac).toBe('sunce');
   });
   it('电脑跑到 200 年：讨董、连环计、孙坚之死、曹操征徐州、天子东归都会发生', () => {
-    const st = run(newGame({ player: 'cao', scenario: '190', seed: 1, aiAll: true }), turnOf(200, 0));
-    for (const id of ['h_huaxiong', 'h_yuxi', 'h_xianshan', 'h_lianhuan', 'h_caosong', 'h_donggui', 'h_yingtianzi']) expect(st.fired, id).toContain(id);
+    // 用一家不相干的来看：玩家自己那一家的旧事由任务树接手，不再单独弹出
+    const st = run(newGame({ player: 'gongsundu', scenario: '190', seed: 4, aiAll: true }), turnOf(200, 0));
+    for (const id of ['h_huaxiong', 'h_yuxi', 'h_xianshan', 'h_lianhuan', 'h_caosong', 'h_donggui']) expect(st.fired, id).toContain(id);
+    // 奉迎天子：荀彧来劝，或者曹操已经自己打到洛阳、把天子接了过去
+    expect(st.fired.includes('h_yingtianzi') || st.flags.emperor === 'cao').toBe(true);
     expect(char(st, 'sunjian')!.status).toBe('dead');
     expect(st.facs.sunce.ruler).toBe('sunce');
     expect(char(st, 'dongzhuo')!.status).toBe('dead');
     expect(st.facs[String(st.flags.emperor)]?.alive).toBe(true); // 迎了以后还可能被别家夺去，在谁手里都行
   });
-  it('玩家扮演董卓：连环计可以用李儒之计化解（幻想线）', () => {
-    let st = newGame({ player: 'dong', scenario: '190', seed: 7 });
-    st.pending = [];
-    while (st.turn < turnOf(192, 0)) { st = endTurn(st); st.pending = st.pending.filter((e) => e.def === 'h_lianhuan'); if (st.pending.length) break; }
-    while (!st.pending.some((e) => e.def === 'h_lianhuan') && st.turn < turnOf(194, 0)) { st = endTurn(st); st.pending = st.pending.filter((e) => e.def === 'h_lianhuan'); }
-    const ev = st.pending.find((e) => e.def === 'h_lianhuan');
-    expect(ev).toBeTruthy();
-    chooseEvent(st, ev!.id, 'give');
-    expect(char(st, 'dongzhuo')!.status).toBe('active');
-    expect(char(st, 'lvbu')!.fac).toBe('dong');
-    expect(st.flags.lvbuLoyal).toBe(true);
+  it('玩家扮演董卓：王允之谋成与不成，看朝野人心', () => {
+    const play = (renxin: number) => {
+      let st = newGame({ player: 'dong', scenario: '190', seed: 7 });
+      for (let i = 0; i < 14; i++) {
+        const S = st.facs.dong.tree!;
+        S.m.renxin = renxin;
+        if (st.turn >= turnOf(191, 0) && !('b13' in S.done)) { S.done.b13 = 2; S.order.push('b13'); }
+        st = endTurn(st); st.pending = []; st.over = undefined;
+      }
+      return st;
+    };
+    const bad = play(10), good = play(70);
+    expect(char(bad, 'dongzhuo')!.status).toBe('dead');
+    expect(bad.facs.dong.tree!.done.b14).toBe(-2);
+    expect(char(good, 'dongzhuo')!.status).toBe('active');
+    expect(good.facs.dong.tree!.done.b14).toBeGreaterThanOrEqual(-1);
+    expect(good.fired).not.toContain('h_lianhuan');
   });
   it('184 年开局一路跑到 200 年不出错，天下照样分裂', () => {
     const st = run(newGame({ player: 'liubei', scenario: '184', seed: 11, aiAll: true }), turnOf(200, 0));

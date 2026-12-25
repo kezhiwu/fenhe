@@ -1,16 +1,25 @@
 // 人物的生老病死与登场、主公继承；称公称王称帝、天子；依附（附庸）关系
+import { setOwner } from './land';
 import { keepFaces } from './genface';
 import { q } from './units';
-import { neighbors as adj } from './map';
 import { mod } from './mods';
 import { RULES as R } from './rules';
 import type { Character, County, FacId, Faction, GameState } from './types';
-import { ageOf, atWar, char, countiesOf, county, facName, log, rand, rel, scoreOf, surnameOf, tale, yearOf } from './util';
+import { ageOf, atWar, char, countiesOf, county, DAYS, elapsed, facName, log, rand, rel, scoreOf, surnameOf, tale, yearOf } from './util';
+import { hash } from './map';
 import { refreshName } from './names';
+import { emptySeat } from './office';
 import { TRIBE } from '../data/tribes';
-import { APART, apart, power } from './diplo';
+import { CULTS } from '../data/cultures';
+import type { CultId } from '../data/abroad/kit';
+import { grandHave, grandOf, outsider, realmy } from './spheres';
+import { WOMEN_KNOWN } from '../data/ladies';
+import { birthsTick, comeOfAge, fatedWeds, schooling } from './home';
+import { birthEvent } from './people_home';
+import { mourn, seedBonds } from './ties';
+import { APART, apart, power, RANK_NAME, rankTitle, seats } from './facts';
+import { isF, heirCandidates } from './family';
 
-export const RANK_NAME = ['州牧', '公', '王', '帝'];
 /** 这些主公志在天下，不会请降为附庸 */
 export const PROUD = new Set(['caocao', 'yuanshao', 'liubei', 'sunce', 'sunquan', 'liubiao', 'liuzhang', 'caopi', 'yuanshang', 'yuantan']);
 
@@ -22,6 +31,7 @@ export function vacate(st: GameState, id: string) {
     if (F.advisor === id) F.advisor = undefined;
     if (F.steward === id) F.steward = undefined;
     if (F.heir === id) F.heir = undefined;
+    emptySeat(st, F, id);
   }
 }
 
@@ -31,11 +41,12 @@ export function kill(st: GameState, ch: Character, how = '病逝', silent = fals
   const wasRuler = (ch.status === 'active' || ch.status === 'captive') && st.facs[ch.fac]?.ruler === ch.id && st.facs[ch.fac].alive;
   const f = ch.fac;
   ch.status = 'dead';
+  if (ch.spouse) st.flags[`died_${ch.id}`] = st.turn;
   ch.captor = undefined;
   vacate(st, ch.id);
   const age = ageOf(st, ch);
   if (!silent && !wasRuler && (ch.lead + ch.war + ch.wit + ch.pol >= 52 || f === st.player)) log(st, `${ch.name}${how}${age > 0 ? `，年${age}` : ''}`);
-  if (by) bloodFeud(st, ch, by);
+  if (by) { bloodFeud(st, ch, by); mourn(st, ch, char(st, st.facs[by]?.ruler), `杀害${ch.name}`); }
   if (wasRuler) succession(st, f, ch.id, how);
 }
 
@@ -49,12 +60,12 @@ export function bloodFeud(st: GameState, victim: Character, by: FacId) {
       : victim.adopted === R0.id ? '义子' : victim.father && victim.father === R0.father ? '兄弟' : null;
     if (!tie) continue;
     F.revenge = by;
-    log(st, `${R0.name}闻${tie}${victim.name}死于${facName(st, by)}之手，誓报此仇`);
+    log(st, `${R0.name}因${tie}${victim.name}死于${facName(st, by)}之手，立誓复仇`);
     if (F.id === st.player) {
       st.pending.push({
-        id: 'n' + st.nextId++, def: 'notice', title: '血仇', portrait: victim.name,
-        body: `${tie}${victim.name}死于${facName(st, by)}之手。${R0.name}悲恸不已，誓报此仇。`,
-        options: [{ id: 'ok', label: '此仇不共戴天', effects: [`对${facName(st, by)}宣战有“复仇”理由，不耗大义`, '复仇之战中全军士气不易低落'] }],
+        id: 'n' + st.nextId++, def: 'notice', soon: true, title: '血仇', portrait: victim.name,
+        body: `${tie}${victim.name}死于${facName(st, by)}之手，${R0.name}立誓复仇。`,
+        options: [{ id: 'ok', label: '立誓复仇', effects: [`对${facName(st, by)}宣战具有“复仇”理由，不损大义`, '复仇之战中全军士气不易下降'] }],
       });
     }
   }
@@ -79,8 +90,8 @@ export function debut(st: GameState, ch: Character) {
   ch.fac = to;
   ch.status = to === 'none' ? 'free' : 'active';
   ch.loyalty = Math.max(30, Math.min(95, 60 + ch.loyMod / 2 + (fa && to === fa.fac ? 20 : 0)));
-  if (to === st.player) log(st, fa && to === fa.fac ? `${ch.name}长成，随父出仕` : `${ch.name}前来投效`);
-  else if (to === 'none' && ch.lead + ch.war + ch.wit + ch.pol >= 50) log(st, `名士${ch.name}在野，可以征辟`);
+  if (to === st.player) log(st, fa && to === fa.fac ? `${ch.name}成年，开始出仕` : `${ch.name}前来投效`);
+  else if (to === 'none' && !outsider(st.player, ch) && ch.lead + ch.war + ch.wit + ch.pol >= 50) log(st, `名士${ch.name}在野，可以征辟`);
 }
 
 /** 这几位的死由史实事件处理（事件触发前、且仍在其位时不会随机病逝） */
@@ -103,57 +114,56 @@ function scriptedHold(st: GameState, ch: Character): boolean {
   if (ch.status !== 'active') return false;
   return s[1] === 'active' ? ch.fac !== 'none' : st.facs[ch.fac]?.ruler === ch.id;
 }
-/** 每年春天：老去、病逝、登场 */
+/** 一个人的一年：到年纪的登场，到年份的病逝 */
+function yearOfLife(st: GameState, ch: Character, year: number) {
+  if (ch.status === 'unborn') {
+    if ((ch.debut ?? 9999) <= year) { if (isF(ch) && !WOMEN_KNOWN.includes(ch.id)) comeOfAge(st, ch); else debut(st, ch); }
+    return;
+  }
+  if (ch.status === 'dead' || scriptedHold(st, ch)) return;
+  const age = year - ch.born;
+  // 史实卒年前后病逝；之前只有很小的意外
+  let p = year >= ch.dies ? 0.55 : year === ch.dies - 1 ? 0.15 : 0.002 + (age >= 65 ? 0.01 : 0);
+  if (year >= ch.dies && age >= 75) p = 0.8;
+  if (p > 0 && rand(st) < p) kill(st, ch, '病逝');
+}
+/** 汉帝：建安三十九年（234 年）前后寿终 */
+function lastHan(st: GameState) {
+  if (!st.flags.emperor || st.flags.emperor === 'gone' || yearOf(st.turn) < 234 || rand(st) >= 0.5) return;
+  st.flags.emperor = 'gone';
+  log(st, '汉帝驾崩，汉祚遂绝');
+}
+/** 一年一回的家国琐事：荐举、读书、添丁、婚嫁、交游 */
+const YEARLY: ((st: GameState) => void)[] = [generics, schooling, (st) => { for (const b of birthsTick(st)) birthEvent(st, b); }, fatedWeds, seedBonds, keepFaces, lastHan];
+/** 按季走的局：都在春天一并了结 */
 export function lifeTick(st: GameState) {
   if ((st.turn - 1) % 4 !== 0) return;
   const year = yearOf(st.turn);
-  for (const ch of st.chars) {
-    if (ch.status === 'unborn') {
-      if ((ch.debut ?? 9999) <= year) debut(st, ch);
-      continue;
-    }
-    if (ch.status === 'dead') continue;
-    if (scriptedHold(st, ch)) continue;
-    const age = year - ch.born;
-    // 史实卒年前后病逝；之前只有很小的意外
-    let p = year >= ch.dies ? 0.55 : year === ch.dies - 1 ? 0.15 : 0.002 + (age >= 65 ? 0.01 : 0);
-    if (year >= ch.dies && age >= 75) p = 0.8;
-    if (p > 0 && rand(st) < p) kill(st, ch, '病逝');
+  for (const ch of st.chars) yearOfLife(st, ch, year);
+  for (const f of YEARLY) f(st);
+}
+/** 日历制：人人各有日子，不都在正月初一登场、下世；家国琐事也分在一年里的不同日子 */
+let almanac: { of?: Character[]; year?: number; days: string[][] } = { days: [] };
+export function lifeDay(st: GameState) {
+  if (elapsed(st) < 4) return; // 开局头一年，人物都照剧本站好了
+  const year = yearOf(st.turn), d = ((st.turn - 1) % 4) * DAYS + (st.day ?? 0);
+  if (almanac.of !== st.chars || almanac.year !== year) {
+    almanac = { of: st.chars, year, days: Array.from({ length: DAYS * 4 }, () => []) };
+    // 该登场的春天就登场，其余的一年里哪天都有
+    for (const ch of st.chars) if (ch.status !== 'dead' && (ch.status !== 'unborn' || (ch.debut ?? 9999) <= year)) almanac.days[Math.floor(hash(ch.id + year) * (ch.status === 'unborn' ? DAYS : DAYS * 4))].push(ch.id);
   }
-  generics(st);
-  births(st);
-  keepFaces(st);
-  // 汉帝：建安三十九年（234 年）前后寿终
-  if (st.flags.emperor && st.flags.emperor !== 'gone' && year >= 234 && rand(st) < 0.5) {
-    st.flags.emperor = 'gone';
-    log(st, '汉帝驾崩，汉祚遂绝');
-  }
+  for (const id of almanac.days[d]) { const ch = char(st, id); if (ch) yearOfLife(st, ch, year); }
+  YEARLY.forEach((f, i) => { if (Math.floor(hash('year' + i + year) * DAYS * 4) === d) f(st); });
 }
 
 // —— 继承 ——
-export function heirCandidates(st: GameState, f: FacId, rulerId: string): Character[] {
-  const F = st.facs[f];
-  const ok = (c: Character | undefined) => !!c && c.status === 'active' && c.fac === f && c.id !== rulerId;
-  const out: Character[] = [];
-  const h = char(st, F.heir);
-  if (ok(h)) out.push(h!);
-  const ruler = char(st, rulerId);
-  const sons = st.chars.filter((c) => ok(c) && c.father === rulerId).sort((a, b) => a.born - b.born);
-  // 未成年的儿子（五岁以上）也能嗣位，由重臣辅政
-  const year = yearOf(st.turn);
-  const kids = st.chars.filter((c) => c.status === 'unborn' && c.father === rulerId && c.born <= year - 5).sort((a, b) => a.born - b.born);
-  const adopted = st.chars.filter((c) => ok(c) && c.adopted === rulerId).sort((a, b) => a.born - b.born);
-  const brothers = ruler?.father ? st.chars.filter((c) => ok(c) && c.father === ruler.father).sort((a, b) => a.born - b.born) : [];
-  for (const c of [...sons, ...kids, ...adopted, ...brothers]) if (!out.includes(c)) out.push(c);
-  return out;
-}
 export function succession(st: GameState, f: FacId, oldId: string, how: string) {
   const F = st.facs[f];
   if (!F?.alive) return;
   const kin = heirCandidates(st, f, oldId);
   let next = kin[0];
   let kind: 'heir' | 'son' | 'kin' | 'minister' = 'kin';
-  if (next) kind = next.id === F.heir ? 'heir' : next.father === oldId || next.adopted === oldId ? 'son' : 'kin';
+  if (next) kind = next.id === F.heir ? 'heir' : next.father === oldId || next.mother === oldId || next.adopted === oldId ? 'son' : 'kin';
   const old = char(st, oldId);
   if (!next && f !== st.player && !TRIBE[f] && (F.minor || seats(st, f) <= 2)) {
     // 小势力无嗣：部众举州归附盟友或交好的邻居
@@ -162,7 +172,7 @@ export function succession(st: GameState, f: FacId, oldId: string, how: string) 
   }
   if (!next) {
     // 无子嗣：多半从宗族里过继一位，少数时候由重臣接掌
-    const best = st.chars.filter((c) => c.status === 'active' && c.fac === f && c.id !== oldId)
+    const best = st.chars.filter((c) => c.status === 'active' && c.fac === f && c.id !== oldId && !isF(c))
       .sort((a, b) => (b.lead + b.wit + b.pol + b.loyalty / 4) - (a.lead + a.wit + a.pol + a.loyalty / 4))[0];
     if (best && (TRIBE[f] || best.lead + best.wit + best.pol >= 48 || rand(st) < 0.3)) { next = best; kind = 'minister'; }
     else { next = genChar(st, f, { surname: old ? surnameOf(old.name) : undefined, age: 28, kin: old?.father }); next.note = '宗族子弟'; kind = 'kin'; }
@@ -174,9 +184,10 @@ export function succession(st: GameState, f: FacId, oldId: string, how: string) 
     kind = 'minister';
   }
   if (TRIBE[f] && kind === 'minister') kind = 'kin'; // 部族推举酋豪，本是常事
-  if (TRIBE[f] && next.id.startsWith('g')) next.name = TRIBE[f].chief;
+  if (TRIBE[f] && !TRIBE[f].cult && next.id.startsWith('g')) next.name = TRIBE[f].chief; // 有国风的外国，生出来就有当地的名字
   const child = next.status === 'unborn';
   if (child) { next.status = 'active'; next.fac = f; next.note = '幼主'; }
+  if (next.status === 'home') { next.status = 'active'; next.fac = f; } // 女儿嗣位
   F.ruler = next.id;
   F.heir = undefined;
   F.revenge = undefined;
@@ -191,19 +202,20 @@ export function succession(st: GameState, f: FacId, oldId: string, how: string) 
       .sort((a, b) => b.wit + b.pol + b.loyalty / 10 - a.wit - a.pol - a.loyalty / 10)[0];
     if (g) { g.regent = next.id; tale(st, g, `受众臣推举，辅佐幼主${next.name}`); log(st, `${g.name}受推辅政`); }
   }
-  const legitLoss = { heir: 3, son: 8, kin: 12, minister: 25 }[kind] + (child ? 5 : 0);
+  const calm = Math.max(0, 1 + mod(st, F, 'turmoil')); // 继承动荡：任务可以压下来
+  const legitLoss = Math.round(({ heir: 3, son: 8, kin: 12, minister: 25 }[kind] + (child ? 5 : 0) + (isF(next) && !TRIBE[f] ? 6 : 0)) * calm), hearts = Math.round((kind === 'minister' ? 15 : 6) * calm);
   F.legit = Math.max(0, F.legit - legitLoss);
   if (kind === 'minister') F.prestige = Math.max(0, F.prestige - 15);
-  for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== next.id && c.regent !== next.id) c.loyalty = Math.max(0, c.loyalty - (kind === 'minister' ? 15 : 6));
+  for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== next.id && c.regent !== next.id) c.loyalty = Math.max(0, c.loyalty - hearts);
   if (TRIBE[f] && next.name === old?.name) log(st, `${old.name}${how}，部众另立新主`);
-  else log(st, `${old?.name ?? '主公'}${how}，${next.name}${kind === 'minister' ? '被众人推举' : ''}继位`);
+  else log(st, `${old?.name ?? '主公'}${how}，${next.name}${kind === 'minister' ? '由众人推举' : ''}继位`);
   if (f === st.player) {
     const n = next.name, tail = child ? `年方${ageOf(st, next)}岁，由重臣辅政` : '主持大局';
-    const how2 = { heir: `依遗命，${n}继位，${tail}。`, son: `${n}以长子身份继位，${tail}。`, kin: `${n}以宗亲身份继位，${tail}。`, minister: `无嗣可立，众将推举${n}继位，${tail}。` }[kind];
+    const how2 = { heir: `依遗命，${n}继位，${tail}。`, son: `${n}以${isF(next) ? '女儿' : '子嗣'}身份继位，${tail}。`, kin: `${n}以宗亲身份继位，${tail}。`, minister: `无嗣可立，众将推举${n}继位，${tail}。` }[kind];
     st.pending.push({
-      id: 'n' + st.nextId++, def: 'notice', title: `${old?.name ?? '主公'}${how}`, portrait: n,
+      id: 'n' + st.nextId++, def: 'notice', soon: true, title: `${old?.name ?? '主公'}${how}`, portrait: n,
       body: `${old?.name ?? '主公'}${how}。${how2}`,
-      options: [{ id: 'ok', label: '继承大业', effects: [`大义 −${legitLoss}`, kind === 'minister' ? '名望 −15，部下忠诚 −15' : '部下忠诚 −6'] }],
+      options: [{ id: 'ok', label: '继承大业', effects: [`大义 −${legitLoss}`, `${kind === 'minister' ? '名望 −15，' : ''}部下忠诚 −${hearts}`] }],
     });
   }
 }
@@ -220,7 +232,7 @@ export function absorb(st: GameState, f: FacId, to: FacId, oldName: string, how:
   const whole = F.overlord === to;
   const home = county(st, F.capital)?.jun;
   const goes = (id: string) => whole || county(st, id).jun === home;
-  for (const c of countiesOf(st, f)) { c.owner = goes(c.id) ? to : 'none'; c.queue = []; c.siege = undefined; c.captured = st.turn; if (c.owner === 'none') { c.core = 'none'; c.governor = undefined; } }
+  for (const c of countiesOf(st, f)) { setOwner(st, c, goes(c.id) ? to : 'none'); c.queue = []; c.siege = undefined; c.captured = st.turn; if (c.owner === 'none') { c.core = 'none'; c.governor = undefined; } }
   st.armies = st.armies.filter((a) => a.fac !== f || goes(a.loc));
   for (const a of st.armies) if (a.fac === f) { a.fac = to; a.order = { k: 'hold' }; a.dest = undefined; }
   for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = to; ch.loyalty = Math.min(ch.loyalty, 65); }
@@ -232,9 +244,9 @@ export function absorb(st: GameState, f: FacId, to: FacId, oldName: string, how:
   log(st, `${oldName}${how}，无嗣可立，${F.name}旧部奉印绶归附${T0.name}`);
   if (to === st.player) {
     st.pending.push({
-      id: 'n' + st.nextId++, def: 'notice', title: `${F.name}来归`, portrait: oldName,
-      body: `${oldName}${how}，膝下无人可继。其部将、属吏商议之后，奉印绶、图籍来投。${whole ? '' : '只是别处守将未必都听他们的，除了治所一带，其余城池各自闭门观望。'}`,
-      options: [{ id: 'ok', label: '收其印绶，善待旧部', effects: whole ? [`${F.name}的地盘、兵马、人物并入本方`] : [`得${F.name}治所一郡和旧部人物`, '其余城池无主，可招抚，可攻取'] }],
+      id: 'n' + st.nextId++, def: 'notice', soon: true, title: `${F.name}来归`, portrait: oldName,
+      body: `${oldName}${how}，无人继嗣。其部属商议后，奉印绶图籍前来归附。${whole ? '' : '治所以外的城池由守将自行据守，尚未归附。'}`,
+      options: [{ id: 'ok', label: '接受归附，安置旧部', effects: whole ? [`${F.name}的地盘、兵马、人物并入本方`] : [`接收${F.name}治所所在的郡及其旧部`, '其余城池成为无主之地，可招抚或攻取'] }],
     });
   }
 }
@@ -243,11 +255,11 @@ export function collapse(st: GameState, f: FacId) {
   const F = st.facs[f];
   if (!F?.alive) return;
   const heir = F.overlord && st.facs[F.overlord]?.alive ? F.overlord : 'none';
-  for (const c of countiesOf(st, f)) { c.owner = heir; c.governor = undefined; c.queue = []; c.captured = st.turn; c.siege = undefined; }
+  for (const c of countiesOf(st, f)) { setOwner(st, c, heir); c.governor = undefined; c.queue = []; c.captured = st.turn; c.siege = undefined; }
   for (const a of st.armies.filter((x) => x.fac === f)) { if (heir !== 'none') a.fac = heir; }
   st.armies = st.armies.filter((a) => a.fac !== f);
   F.alive = false;
-  for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = 'none'; ch.status = 'free'; }
+  for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = 'none'; ch.status = 'free'; ch.loc ??= F.capital; }
   for (const k of Object.keys(st.rels)) if (k.split('|').includes(f)) { st.rels[k].war = false; st.rels[k].ally = false; }
   for (const o of Object.values(st.facs)) if (o.overlord === f) o.overlord = undefined;
   log(st, `${F.name}后继无人，势力瓦解`);
@@ -283,11 +295,18 @@ export function stateName(st: GameState, f: FacId): string {
 // —— 无名之辈：史实人物渐渐凋零后，各家仍有人可用 ——
 const SURN = '王李张刘陈杨赵黄周吴徐孙胡朱高林何郭马罗梁宋郑谢韩唐冯于董萧程曹袁邓许傅沈曾彭吕苏卢蒋蔡贾丁魏薛叶阎余潘杜戴夏钟汪田任姜范方石姚谭廖邹熊金陆郝孔白崔康毛邱秦江史顾侯邵孟龙万段雷钱汤尹黎易常武乔贺赖龚文';
 const GIVEN = ['宏', '安', '平', '靖', '康', '和', '泰', '肃', '嘉', '昭', '彦', '纂', '綝', '翊', '震', '恪', '质', '谦', '隆', '奋', '规', '整', '颙', '充', '浚', '辅', '弼', '统', '基', '绪'];
+/** 海外的无名之辈：从当地常用名里取 */
+function foreignName(cult: CultId, r: () => number): string {
+  const C = CULTS[cult], pick = (x: string) => { const l = x.split(' '); return l[Math.floor(r() * l.length)]; };
+  if (!C.sur) return pick(C.men);
+  return cult === 'kor' ? pick(C.sur) + pick(C.men) : cult === 'rome' ? `${pick(C.men)}·${pick(C.sur)}` : cult === 'ger' || cult === 'ind' || cult === 'tam' ? pick(C.men) + pick(C.sur) : `${pick(C.men)}·${pick(C.sur)}`;
+}
 export function genChar(st: GameState, f: FacId, opts: { surname?: string; kin?: string; age?: number } = {}): Character {
   const year = yearOf(st.turn);
   const r = () => rand(st);
-  const sur = opts.surname ?? SURN[Math.floor(r() * SURN.length)];
-  const name = sur + GIVEN[Math.floor(r() * GIVEN.length)];
+  const cult = TRIBE[f]?.cult;
+  const sur = cult ? '' : opts.surname ?? SURN[Math.floor(r() * SURN.length)];
+  const name = cult ? foreignName(cult, r) : sur + GIVEN[Math.floor(r() * GIVEN.length)];
   const age = opts.age ?? 22 + Math.floor(r() * 15);
   const ch: Character = {
     id: 'g' + st.nextId++, name, fac: f, status: 'active', loyalty: 65,
@@ -301,12 +320,14 @@ export function genChar(st: GameState, f: FacId, opts: { surname?: string; kin?:
 function generics(st: GameState) {
   for (const F of Object.values(st.facs)) {
     if (!F.alive) continue;
-    if (TRIBE[F.id]) { tribesman(st, F); continue; }
+    const abroad = !!TRIBE[F.id]?.cult;
+    if (TRIBE[F.id] && !abroad) { tribesman(st, F); continue; }
     const n = st.chars.filter((c) => c.status === 'active' && c.fac === F.id).length;
-    const want = Math.max(3, Math.ceil(seats(st, F.id) * 0.6));
+    const want = abroad ? (F.id === st.player ? 6 : 2) + Math.min(12, Math.floor(countiesOf(st, F.id).length / 3)) : Math.max(3, Math.ceil(seats(st, F.id) * 0.6));
     if (n < want && rand(st) < 0.6) {
       const ruler = char(st, F.ruler);
     const ch = genChar(st, F.id, rand(st) < 0.3 && ruler ? { surname: surnameOf(ruler.name) } : {});
+      if (abroad) ch.note = TRIBE[F.id].name + '人';
       if (F.id === st.player) log(st, `郡中举荐${ch.name}（统${ch.lead} 武${ch.war} 谋${ch.wit} 政${ch.pol}）`);
     }
   }
@@ -319,30 +340,23 @@ function tribesman(st: GameState, F: Faction) {
   ch.note = '部中推举';
   ch.lead = Math.min(12, ch.lead + 1); ch.war = Math.min(14, ch.war + 2); ch.pol = Math.min(9, ch.pol);
 }
-/** 主公添丁：二十到五十岁、儿子不满三个的主公，每年约两成可能得子，十六岁出仕 */
-function births(st: GameState) {
-  const year = yearOf(st.turn);
-  for (const F of Object.values(st.facs)) {
-    if (!F.alive) continue;
-    const R0 = char(st, F.ruler);
-    if (!R0 || TRIBE[F.id]) continue;
-    const age = year - R0.born;
-    if (age < 20 || age > 50) continue;
-    const sons = st.chars.filter((c) => c.father === R0.id && c.status !== 'dead').length;
-    if (sons >= 3 || rand(st) > 0.18) continue;
-    const ch = genChar(st, F.id, { surname: surnameOf(R0.name), kin: R0.id, age: 0 });
-    ch.status = 'unborn'; ch.fac = 'none'; ch.debut = year + 16; ch.hint = F.id; ch.note = `${R0.name}之子`;
-    if (F.id === st.player) log(st, `${R0.name}喜得一子，取名${ch.name}`);
-  }
-}
-export const seats = (st: GameState, f: FacId) => countiesOf(st, f).filter((c) => c.kind === 'seat').length;
 export interface RankReq { label: string; ok: boolean }
+/** 海外之国进位：看大业成了几分，不管汉家天子 */
+function realmReqs(st: GameState, F: Faction, to: number): { to: number; reqs: RankReq[]; cost: number } {
+  const all = grandOf(F.id).size, n = grandHave(st, F.id), need = Math.max(2 + to * 2, Math.ceil(all * [0.3, 0.5, 0.7][F.rank])), pres = [70, 120, 180][F.rank], legit = [40, 48, 55][F.rank];
+  return { to, cost: [20, 30, 40][F.rank], reqs: [
+    { label: `大业之地据有 ${need} 处（现 ${n}）`, ok: n >= need },
+    { label: `名望 ${q('prestige', pres)}（现 ${q('prestige', F.prestige)}）`, ok: F.prestige >= pres },
+    { label: `大义 ${q('legit', legit)}（现 ${q('legit', F.legit)}）`, ok: F.legit >= legit },
+  ] };
+}
 export function rankUpReqs(st: GameState, f: FacId): { to: number; reqs: RankReq[]; cost: number } | null {
   const F = st.facs[f];
   if (!F || F.rank >= 3 || F.overlord) return null;
   const to = F.rank + 1;
+  if (realmy(f)) return realmReqs(st, F, to);
   // 称帝：汉帝尚在时要 32 郡；汉亡后 16 郡即可争正统
-  const hanGone = st.flags.emperor === 'gone' || Object.values(st.facs).some((o) => o.alive && o.rank === 3);
+  const hanGone = st.flags.emperor === 'gone' || Object.values(st.facs).some((o) => o.alive && o.rank === 3 && !TRIBE[o.id]);
   const need = [[18, 140, 50], [26, 200, 55], [hanGone ? 16 : 32, 260, 60]][F.rank];
   // 汉帝尚在而不在自己手里：自立为公为王没有诏命，大义要求更高
   const noEdict = to < 3 && st.flags.emperor && st.flags.emperor !== 'gone' && st.flags.emperor !== f;
@@ -351,9 +365,9 @@ export function rankUpReqs(st: GameState, f: FacId): { to: number; reqs: RankReq
   const reqs: RankReq[] = [
     { label: `据有 ${need[0]} 个郡（现 ${n}）`, ok: n >= need[0] },
     { label: `名望 ${q('prestige', need[1])}（现 ${q('prestige', F.prestige)}）`, ok: F.prestige >= need[1] },
-    { label: `大义 ${q('legit', need[2])}${noEdict ? `（无天子诏命，多要 ${q('legit', 10)}）` : ''}（现 ${q('legit', F.legit)}）`, ok: F.legit >= need[2] },
+    { label: `大义 ${q('legit', need[2])}${noEdict ? `（无天子诏命，另需 ${q('legit', 10)}）` : ''}（现 ${q('legit', F.legit)}）`, ok: F.legit >= need[2] },
   ];
-  if (to === 3 && st.flags.emperor && st.flags.emperor !== 'gone' && st.flags.emperor !== f) reqs.push({ label: `汉帝尚在别家：称帝必遭天下共讨（大义 −${q('legit', 20)}，各家好感 −25）`, ok: true });
+  if (to === 3 && st.flags.emperor && st.flags.emperor !== 'gone' && st.flags.emperor !== f) reqs.push({ label: `汉帝仍在他方：称帝将遭各方讨伐（大义 −${q('legit', 20)}，各方好感 −25）`, ok: true });
   return { to, reqs, cost: [30, 40, 50][F.rank] };
 }
 export function canRankUp(st: GameState, f: FacId): boolean {
@@ -363,11 +377,21 @@ export function canRankUp(st: GameState, f: FacId): boolean {
 export function rankUp(st: GameState, f: FacId) {
   const r = rankUpReqs(st, f);
   if (!r || !r.reqs.every((x) => x.ok)) return;
-  const F = st.facs[f];
+  st.facs[f].prestige -= r.cost;
+  promote(st, f);
+}
+/** 位号升一级：不问条件、不收花费（任务里写明了的进位也走这里） */
+export function promote(st: GameState, f: FacId) {
+  const F = st.facs[f], to = Math.min(3, F.rank + 1), r = { to };
   const ruler = char(st, F.ruler);
   const nm = stateName(st, f);
-  F.prestige -= r.cost;
-  F.rank = r.to;
+  F.rank = to;
+  if (realmy(f)) { // 海外之国不改国号，只换称号
+    F.legit = Math.min(100, F.legit + 5);
+    log(st, `${F.name}之主${ruler?.name}进称${rankTitle(f, r.to)}`);
+    for (const c of st.chars) if (c.status === 'active' && c.fac === f) c.loyalty = Math.min(100, c.loyalty + 5);
+    return;
+  }
   F.title = nm;
   F.name = nm;
   if (r.to === 3) {
@@ -375,7 +399,7 @@ export function rankUp(st: GameState, f: FacId) {
     else if (st.flags.emperor && st.flags.emperor !== 'gone') {
       F.legit = Math.max(0, F.legit - 20);
       for (const o of Object.keys(st.facs)) if (o !== f && st.facs[o].alive) rel(st, f, o).opinion -= 25;
-      log(st, `${ruler?.name}僭号称帝，国号${nm}，天下哗然`);
+      log(st, `${ruler?.name}自行称帝，国号${nm}，各方均不承认`);
     } else log(st, `${ruler?.name}即皇帝位，国号${nm}`);
   } else {
     log(st, `${ruler?.name}进位${nm}${RANK_NAME[r.to]}`);
@@ -435,33 +459,33 @@ export function vassalAcceptance(st: GameState, over: FacId, sub: FacId): { ok: 
   const A = st.facs[over], B = st.facs[sub];
   if (!A?.alive || !B?.alive) return { ok: false, why: '无效' };
   if (B.overlord) return { ok: false, why: '已有宗主' };
-  if (A.overlord) return { ok: false, why: '你自己也是附庸' };
+  if (A.overlord) return { ok: false, why: '本方亦为附庸' };
   if (sub === st.player) return { ok: false, why: '玩家' };
   if (apart(st, over, sub)) return { ok: false, why: APART };
   const ratio = countiesOf(st, over).length / Math.max(1, countiesOf(st, sub).length);
   const op = rel(st, over, sub).opinion + mod(st, A, 'opinion');
   const war = atWar(st, over, sub);
   const need = war ? 3 : 5;
-  if (A.minor) return { ok: false, why: '你自己也是小势力' };
-  if (B.rank >= 1) return { ok: false, why: '已称公称王，不肯屈居人下' };
-  if (PROUD.has(B.ruler)) return { ok: false, why: `${char(st, B.ruler)?.name ?? ''}志在天下，不肯屈居人下` };
+  if (A.minor) return { ok: false, why: '本方势力过小' };
+  if (B.rank >= 1) return { ok: false, why: '已称公称王，不愿归附' };
+  if (PROUD.has(B.ruler)) return { ok: false, why: `${char(st, B.ruler)?.name ?? ''}志在天下，不愿归附` };
   if (TRIBE[sub]) {
     // 部族看的是威望、交情和兵威，不看地盘
     const k = power(st, over) / Math.max(1, power(st, sub));
     if (war) {
       const sc = scoreOf(st, over, sub);
-      if (sc < 20 && k < 6) return { ok: false, why: `战争分要到 20（现 ${Math.round(sc)}），或兵势是对方的 6 倍` };
-      return { ok: true, why: '兵临寨前，愿意请降归附' };
+      if (sc < 20 && k < 6) return { ok: false, why: `战争分须达 20（现 ${Math.round(sc)}），或兵力为对方 6 倍` };
+      return { ok: true, why: '兵临寨前，愿意归降' };
     }
-    if (k < 2) return { ok: false, why: '兵势须是对方的 2 倍' };
-    if (A.prestige < 40) return { ok: false, why: `名望要到 ${q('prestige', 40)}（现 ${q('prestige', A.prestige)}）` };
-    if (op < 30) return { ok: false, why: `好感要到 30（现 ${Math.round(op)}）` };
+    if (k < 2) return { ok: false, why: '兵力须为对方 2 倍' };
+    if (A.prestige < 40) return { ok: false, why: `名望须达 ${q('prestige', 40)}（现 ${q('prestige', A.prestige)}）` };
+    if (op < 30) return { ok: false, why: `好感须达 30（现 ${Math.round(op)}）` };
     return { ok: true, why: '愿奉正朔，受印绶' };
   }
-  if (ratio < need) return { ok: false, why: `地盘须是对方的 ${need} 倍（现不足 ${Math.max(1, Math.ceil(ratio))} 倍）` };
-  if (war && scoreOf(st, over, sub) < 20 && ratio < 6) return { ok: false, why: `战争分要到 20（现 ${Math.round(scoreOf(st, over, sub))}）` };
-  if (!war && op < 30) return { ok: false, why: `好感要到 30（现 ${Math.round(op)}）` };
-  return { ok: true, why: war ? '兵临城下，愿意请降归附' : '愿意归附' };
+  if (ratio < need) return { ok: false, why: `疆域须为对方 ${need} 倍（现不足 ${Math.max(1, Math.ceil(ratio))} 倍）` };
+  if (war && scoreOf(st, over, sub) < 20 && ratio < 6) return { ok: false, why: `战争分须达 20（现 ${Math.round(scoreOf(st, over, sub))}）` };
+  if (!war && op < 30) return { ok: false, why: `好感须达 30（现 ${Math.round(op)}）` };
+  return { ok: true, why: war ? '兵临城下，愿意归降' : '愿意归附' };
 }
 export function makeVassal(st: GameState, over: FacId, sub: FacId) {
   const B = st.facs[sub];
@@ -479,12 +503,12 @@ export function makeVassal(st: GameState, over: FacId, sub: FacId) {
 /** 吞并附庸：好感够、归附满 10 季 */
 export function annexReqs(st: GameState, over: FacId, sub: FacId): string | null {
   const B = st.facs[sub];
-  if (B?.overlord !== over) return '不是你的附庸';
+  if (B?.overlord !== over) return '并非本方附庸';
   // 部族要改设郡县，得更久、更亲
   const [term, op] = TRIBE[sub] ? [20, 55] : [12, 40];
   const left = term - (st.turn - (B.vassalSince ?? 0));
-  if (left > 0) return `归附满 ${term} 季才能吞并（还差 ${left} 季）`;
-  if (rel(st, over, sub).opinion < op) return `好感要到 ${op}（现 ${Math.round(rel(st, over, sub).opinion)}）`;
+  if (left > 0) return `归附满 ${term} 季方可吞并（尚差 ${left} 季）`;
+  if (rel(st, over, sub).opinion < op) return `好感须达 ${op}（现 ${Math.round(rel(st, over, sub).opinion)}）`;
   if (st.facs[over].prestige < 30) return `名望不足 ${q('prestige', 30)}`;
   return null;
 }
@@ -492,7 +516,7 @@ export function annex(st: GameState, over: FacId, sub: FacId) {
   if (annexReqs(st, over, sub)) return;
   st.facs[over].prestige -= 30;
   const B = st.facs[sub];
-  for (const c of countiesOf(st, sub)) { c.owner = over; c.queue = []; }
+  for (const c of countiesOf(st, sub)) { setOwner(st, c, over); c.queue = []; }
   for (const a of st.armies) if (a.fac === sub) a.fac = over;
   for (const ch of st.chars) if (ch.fac === sub && ch.status === 'active') { ch.fac = over; ch.loyalty = Math.min(ch.loyalty, 60); }
   B.alive = false; B.overlord = undefined;

@@ -7,6 +7,11 @@ const ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
 const orig = new WeakMap<Text, string>(); // 节点原来的中文
 const mine = new WeakMap<Text, string>(); // 我们写进去的英文（用来认出自己的改动）
 
+/** 玩海外之国时，把“郡、太守”这些英文通称换成当地的叫法（ui/dress.ts 设定）；标了 data-lit 的正文照原话，正文里标 data-lens 的一段仍旧换 */
+let lens: ((s: string) => string) | null = null;
+export const setDomLens = (f: typeof lens) => { lens = f; };
+export const isLit = (el: Element | null | undefined): boolean => !!el?.closest('[data-lit],[data-lens]')?.hasAttribute('data-lit');
+
 const SKIP = 'script,style,[data-notr]';
 const skip = (n: Node) => { const el = n.nodeType === 1 ? (n as Element) : n.parentElement; return !el || !!el.closest(SKIP); };
 
@@ -18,6 +23,7 @@ function source(t: Text): string {
   return t.data;
 }
 function put(t: Text, zh: string, en: string) {
+  if (lens && en && !isLit(t.parentElement)) en = lens(en);
   orig.set(t, zh); mine.set(t, en);
   if (t.data !== en) t.data = en;
 }
@@ -42,8 +48,10 @@ function fixGroup(el: Element) {
     const zh = source(t);
     // 夹在两个链接之间的顿号、逗号：英文里后面要空一格
     if (!hasCJK(zh)) { if (orig.has(t) || FWP.test(zh)) { const e = punctOnly(zh); put(t, zh, /^[,;]$/.test(e.trim()) && kids[i + 1] ? e.trim() + ' ' : e); } return; }
-    let en = tr(zh).trim();
     const prev = kids[i - 1], next = kids[i + 1];
+    // 数目后面跟着的“人”：麾下 5 人 → 5，可征 18,000 人 → 18,000 men
+    const cnt = /^\s*人/.test(zh) && (prev?.textContent ?? '').trim().match(/([\d,]+)$/);
+    let en = cnt ? ((cnt[1].length > 3 ? 'men' : '') + tr(zh.replace(/^\s*人/, ''))).trim() : tr(zh).trim();
     // 原文首尾有空格的照留；紧挨着别的字时补一个空格（旁边的节点可能还是中文，等会儿也会变成英文）
     const pt = prev?.textContent ?? '', nt = (next?.textContent ?? '').trimStart();
     if (prev && (/^\s/.test(zh) || ((wordy.test(pt) || /[㐀-鿿:：]$/.test(pt)) && wordyStart.test(en)))) en = ' ' + en;

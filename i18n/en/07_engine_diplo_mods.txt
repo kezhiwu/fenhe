@@ -8,33 +8,32 @@ fda8c18e	Punishing a usurper
 a5e9c671	Punishing rebels
 5f6b88be	Invalid target
 5b2ffc3e	Already at war
-69c85831	You are a vassal of {0} and cannot declare war on your own (declare independence in Decisions)
-14330d12	Is your vassal
-6b307d68	Fellow vassals of the same lord
-e54130a9	An ally; dissolve the alliance first
-82b12558	{0} seasons left on the truce
+877c0644	A vassal of {0} cannot declare war on its own (independence is declared under Decisions)
+de697177	Both are vassals of the same overlord
+a45ac529	An ally; the alliance must be dissolved first
+1e1efefb	{0} seasons left on the truce
 0cf8b199	{0} is a hostage with {1}; war is impossible
 387c02f0	the hostage
-f93aa54a	Not enough Legitimacy to march without just cause
+3d1ef632	Not enough Legitimacy to go to war without cause
 872a5f51	{0} betrays its in-laws: Legitimacy −10
-44ff7785	{0} goes to war while holding a hostage and loses the realm's trust: Legitimacy −10
+a29da39f	{0} goes to war while holding a hostage and loses the trust of other lords: Legitimacy −10
 2121bb73	{0} declares war on {1}{2}
 d9f919e9	 (without just cause, Legitimacy −
 bcf630ff	{0} honors its pact and joins the war against {1}
-e52c0a9d	Court and rebels cannot share the same sky
+a099b4d5	The court does not deal with rebels
 e9ce7ddb	Willing to lay down arms
-85f366ce	Believes it has the upper hand; refuses peace
+4550e7c4	Believes it has the advantage and refuses peace
 ccad7394	Still wants to fight
 23461621	{0} and {1} make peace
 9b1552e4	A vassal cannot make alliances of its own
 ce77e683	Willing to ally
-c5d69a65	Not enough Favor (need {0}, have {1})
+99cb6308	Not enough Favor (needs {0}, now {1})
 2f7892aa	{0} and {1} form an alliance
 90f27ccc	{0} and {1} break their alliance
 c3fa7c6a	Conditions not met
 bcdf74c7	They are allied with our enemy
 3389e1ca	The ally will not march (willingness {0}, needs 45)
-8d31297e	At {1}'s request, {0} marches against {2}
+8d31297e	At the request of {1}, {0} marches against {2}
 f6555ce7	March
 # loyalty factors
 5f83e7f6	Base
@@ -45,38 +44,38 @@ de37b4ca	Lord's legitimacy
 650bd1bd	Promoted
 33209f50	Sworn brother
 d03d5316	Adopted son
-c115c362	In-law
+0e31f3d5	Kinship with the Satavahanas
 5b2d4660	Entrusted with an orphan heir
 0ea5e34c	At odds with {0}
 3a85e8c7	Proud (passed over for office)
-39b2a76e	A suspicious lord
-34d783d6	A benevolent lord
+39b2a76e	A suspicious ruler
+34d783d6	A benevolent ruler
 742e5dc0	Rank
 ba336393	Father and son
-f1916d4c	Brothers
+957300ee	relative
 07ee5c4f	Recently rewarded
 5a6d9a2d	Holds high office
 82d541ec	{0} answers {1}'s summons
 # schemes
 36edbfd9	Raid the Granaries
-417cc5cd	Burn 30% of an enemy's grain stores and cut the supply lines behind its armies for two seasons
+50186011	Burns 30% of an enemy's grain stores and cuts the supply line of its armies for two seasons
 24058e98	Rumors
 4650d600	Enemy commandery Support −25
-371cfead	Enemy officer's Loyalty −25; below 20, they may defect to us
+61d55cb4	An enemy officer's Loyalty −25; below 20, the officer may defect to our side
 1a95bc6b	Incite Defection
-16f44a46	An enemy commandery with Support below 30 changes banners and joins us (its garrison withdraws)
-70668aff	Only against enemies at war with us
+b4ce1d0c	An enemy commandery with Support below 30 comes over to our side (its garrison withdraws)
+9391f823	Only against enemies at war with us
 dc32819c	Invalid target
-84a59f75	A loyal and upright soul; there is no driving a wedge
-8074014e	Only commanderies of enemies at war with us can be incited
+ebc7726b	Loyal and upright; sowing discord has no effect
+18f8acb8	Only commanderies of enemies at war with us can be incited
 e08d01b7	That commandery's Support is not below 30
-73d72b4d	Must border our lands
-b28e2ad8	The raid succeeds: {0} loses {1} Grain
+745ac9d5	Must border our lands
+a0ab770a	The raid succeeds: {0} loses {1} Grain
 9837a065	, and {0}'s supply line is cut for two seasons
 c12e3f17	The raid fails
-57de04a6	Rumors spread: {0} Support −25
-a2544377	The rumors fail to take hold
-9b3d60d0	Discord sown with {0}; Loyalty falls to {1}
+bb9ab113	Rumors spread: {0} Support −25
+be52aa2c	The rumors fail to spread
+966718e1	Discord is sown with {0}; Loyalty falls to {1}
 9905752d	, and {0} comes over to us
 9aa39947	The attempt to turn {0} fails
 fe02b609	{0} changes banners and joins us
@@ -112,7 +111,7 @@ b7ad128c	Morale recovery/season
 36dae7ed	Cost of raising troops
 997067c8	Troop quota
 b3593e94	City garrison
-6ff177f1	Grain and Coin per commandery taken
+87a4552f	Grain and Coin per commandery taken
 b6ff7df5	War weariness growth
 e9bf7949	Prestige/season
 707ffa8e	Legitimacy/season
@@ -124,12 +123,14 @@ ae9bf7bb	Scout range
 b8fb45bf	Ideal cost
 188d38f2	Trade routes
 2eb27b67	Trade route income
-96237aa4	Statecraft "{0}"
-d3460ba8	Ideal "{0}"
-217185c3	Pairing "{0}"
-1b18f84a	Edict "{0}"{1}
+96237aa4	Statecraft “{0}”
+d3460ba8	Ideal “{0}”
+217185c3	Pairing “{0}”
+1b18f84a	Edict “{0}”{1}
 03b5099a	 ({0}% in force)
-7a6f9dd1	Relic "{0}"{1}
+7a6f9dd1	Relic “{0}”{1}
 afb2a320	 (restored)
-bd19234b	Wonder "{0}"
-21fea271	Goods "{0}"
+bd19234b	Wonder “{0}”
+21fea271	Goods “{0}”
+c115c362	In-law
+f1916d4c	Brothers

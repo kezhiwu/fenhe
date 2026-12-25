@@ -1,0 +1,9 @@
+25147350	{0} posts open now; a higher title opens more
+1c1ccc82	Fill by merit
+56c3743d	Fills each vacancy with the most suitable officer who holds no post.
+e83bc3b6	No vacancies
+b4b63479	No officer is without a post
+ad585325	{0} holds it: {1}
+3c45c7d1	Depends on {0}. At an ability of {1}: {2}
+f3fc9ebc	Title too low
+ffe6aeb8	(has a post)

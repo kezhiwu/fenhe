@@ -1,0 +1,139 @@
+# Liu Yu, of the imperial house, governs You with a kindness that reaches Han and tribes alike. The third volume has three exclusive routes by his purpose: to bring the Emperor home, to accept the title, or to put down Gongsun Zan. The fourth covers Liaodong, the lands beyond the frontier, Ji and Bing, and the empire.
+M Good Faith in the North | How far the Han and the tribes of You trust Liu Yu. Above 50, Support and what the tribes yield gain by it; below 50, both suffer.
+A Open the Market at Shanggu | Trade silk and grain for horses with the Wuhuan and the Xianbei at Ningcheng in Shanggu.
+A Gifts to the Tribes | Give silk and goods to the chiefs of the Wuhuan and the Xianbei.
+A Worn Clothes and Straw Shoes | Eat plainly, wear nothing fine, set an example of thrift, and give what is saved to the poor.
+O Attendant of You | Held by Tian Chou, sent as envoy to Chang'an at twenty-two.
+O Colonel Protector of the Wuhuan | Once held by Yan Rou, who had long lived among the tribes and was trusted by them.
+O Superintendent of Salt and Iron at Yuyang | Yuyang had long had salt and iron. Liu Yu reopened the works to pay for the province.
+== Of the Donghai Line | Zhang Chun's revolt settled, Han and tribes cared for
+* a0 Humane in Office
+" Liu Yu, styled Bo'an, came from Tan in Donghai and was descended from Prince Gong of Donghai. As Inspector of You “his virtue moved Han and tribes, and the Xianbei, Wuhuan, Buyeo and Yemaek all brought tribute in season, and none dared trouble the frontier.”
+* a1 The Revolt of Zhang Ju and Zhang Chun
+" Zhang Ju called himself the Son of Heaven and Zhang Chun the General of All Heaven, and with the Wuhuan King Qiao they raided You and Ji. The court made Liu Yu Governor of You. He dismissed the garrisons and sent word to King Qiao in good faith, and Zhang Chun was killed by his own guest Wang Zheng.
++ Won by Good Faith
+* a2 Farming Encouraged
+" Liu Yu “ruled gently, encouraged farming, opened the profits of the tribal market at Shanggu, and drew on the salt and iron of Yuyang. The people were glad, the harvests were good, and a shi of grain cost thirty cash.” More than a million people fled to him from Qing and Xu.
++ Glad People and Good Harvests
+* a3 Refugees from Qing and Xu
+" You had always depended on more than two hundred million cash a year from Qing and Ji, and now nothing came. When the refugees arrived Liu Yu “took them all in, cared for them and set them up in work, until they forgot that they had moved.”
++ The Move Forgotten
+* a4 The Offer of the Throne
+" Yuan Shao and Han Fu sent Zhang Qi to offer him the throne. Liu Yu rebuked them: “The realm is falling and our lord wanders in the dust. I have had great favor and have not yet wiped out the shame of the state. You gentlemen hold provinces. You should give all your strength to the royal house, and instead you plot treason to stain me!”
+1 Refuse and behead the envoy | All for the Royal House
+2 Decline, and keep the envoys coming | The Hope of the House
+== You Province | Tian Chou to Chang'an, and Gongsun Zan camped east of Ji
+* b1 Tian Chou's Mission
+" Liu Yu wished to send a memorial to Chang'an, and all named Tian Chou of Youbeiping, twenty-two and of rare spirit. Tian Chou chose twenty riders of his own, “went out beyond the frontier, along the northern hills straight for Shuofang, by hidden paths, and so reached Chang'an.”
+1 Send him by hidden paths beyond the frontier | By Hidden Paths
+2 Send him by the high road with a thousand horse | An Envoy with a Thousand Horse
+* b2 Liu He's Journey
+" Liu Yu's son Liu He was a Palace Attendant. The Son of Heaven had him escape and tell his father to come with troops. At Nanyang Yuan Shu held him and had him write for soldiers. Gongsun Zan advised against sending them; when Liu Yu would not listen, Zan secretly told Yuan Shu to seize Liu He and keep the troops.
+1 Send several thousand horse to Liu He | Riders for the Emperor
+2 Take Gongsun Zan's advice and send none | Careful with Troops
+* b3 Gongsun Zan Out of Hand
+" Gongsun Zan “cared only to gather followers and grow strong, and let his men trouble the people.” He robbed what Liu Yu sent to the tribes, and when Liu Yu could not control him he built himself a small city southeast of Ji.
+1 Cut his supplies and report him | His Supplies Cut
+2 Ask him to meet and speak kindly to him | Forbearance
+* b4 Yan Rou and the Tribes
+" Yan Rou of Guangyang “was carried off when young among the Wuhuan and Xianbei, and came to be trusted by them.” Since Liu Yu has treated the tribes well, the Wuhuan King Qiao and the Xianbei chiefs are all willing to send him troops.
++ Trusted by Han and Tribes
+* b5 The Garrison of Ji
+" Ji is the seat of You, “a great city between Bohai and Jieshi, open to Qi and Zhao in the south.” Liu Yu had dismissed the garrisons and kept only ten thousand horse and foot at Guangyang, and the city was not well guarded.
++ The Defense of Ji
+* b6 A Hundred Thousand Men
+" In the winter of 193 Liu Yu himself led a hundred thousand men against Gongsun Zan and warned them: “Hurt no one else. Kill only Bogui.” He “cared for people's houses and forbade burning.” He could not take the place, and Gongsun Zan broke out with a few hundred picked men and fire, and the host scattered.
++ No Burning
+- The Defeat at Juyong
+* b7 The Advice of Wei You
+" When Liu Yu planned to attack Gongsun Zan his officer Wei You said: “The realm looks to you, and you cannot do without counselors and claws. Zan's talents can be relied on. He has small faults, but should be borne with.” Liu Yu agreed; when Wei You died his anger rose again.
++ Counselors and Claws
+== His Purpose | Three exclusive routes: bring the Emperor home, accept the title, or put down Gongsun Zan
+* c1 The Shame of the State Wiped Out
+" The Son of Heaven had sent Liu He east “to tell Yu to come with troops and receive him.” Liu Yu stores grain, drills his men, gathers the riders of the Wuhuan and Xianbei, and means to go west by Bing into Guanzhong to bring the Emperor home.
++ The Emperor's Own Kin
+* c2 The Road through Bing
+" From Dai and Yanmen one goes down through Taiyuan and Hedong, and across the river is Guanzhong. Yufuluo of the Xiongnu at Pingyang and Zhang Yang in Shangdang can both be asked to join.
++ The Road through Bing
+* c3 The Emperor Brought Home
+" Emperor Xian returns east, and his officials shelter among thorns and broken walls. If Liu Yu's army arrives it can bring him north to Ji. If someone else has been first, Liu Yu sends tribute as a subject should.
+1 Bring him north to Ji | The Son of Heaven is brought to our seat | The Court at Ji | The Son of Heaven has no one to turn to, or the one who kept him is gone
+2 Send tribute in every season | Tribute from the North
+* c4 The Fear of Those in Power
+" Liu Yu is of the imperial house and has a great army, and Cao Cao and Yuan Shao both fear him. It is said that he will take the throne for himself. One side works to turn the tribes against him, another brings troops to the border.
++ A Heart Without Stain
+- Rumors
+! A neighboring state sends an army
+* z1 The Wall of the Han
+" The histories say that Emperor Xian sent Duan Xun to raise Liu Yu's fief and put six provinces under him, but Gongsun Zan had him killed. Here Liu Yu has the six provinces, the temples are safe, and the people of the north call him simply “the Lord Liu.”
++ Six Provinces in Charge
+* d1 The Officers Urge Him
+" Emperor Xian has long been in the hands of powerful ministers, and no one hears whether he lives. Yuan Shao and Han Fu renew their offer, and Han and tribal leaders join them. Guangwu rose north of the river and restored the house, and they point to him.
++ Likened to Guangwu
+* d2 Temples and Altars
+" The High Temple is set up at Ji for the founder of Han, Guangwu and those after, with Prince Gong of Donghai beside them. The ceremonies follow the old statutes, in the care of the academicians.
++ The Temples
+* d3 Tribes and Han at One Court
+" King Qiao of the Wuhuan, Suli of the Xianbei and envoys of Buyeo all come to Ji to offer congratulations. Their sons enter the palace, and half of the guard are tribal horsemen.
++ The Tribal Guard
+* d4 Charged with Usurpation
+" Letters of reproach come from Xu, Shouchun and Xiangyang. Tian Chou and Xianyu Fu think of leaving. Gongsun Zan moves in the name of “clearing those beside the ruler.”
++ The North Is His
+- Old Officers Gone
+* z2 Han of the North
+" Liu Yu takes the throne at Ji and keeps the name of Han. His rule is mild and simple, Han and tribes trade in one market, and he makes no wars. The people north of the river call him the Humane Emperor.
++ The Humane Emperor
+* e1 Against Gongsun Zan
+" Gongsun Zan is worse every day and can be borne no longer. Liu Yu calls his attendants together at Ji. Xianyu Fu, Qi Zhou and Xianyu Yin all ask to strike first, on the one condition that the people are not harmed.
++ The First to Strike
+* e2 Tens of Thousands, Tribes and Han
+" The histories say that after Liu Yu's death Xianyu Fu made Yan Rou major over the Wuhuan, “called together tens of thousands of tribesmen and Han,” fought Zou Dan, whom Gongsun Zan had put in Yuyang, north of Lu, and killed him and four thousand others.
++ Tens of Thousands, Tribes and Han
+* e3 The Siege of Yijing
+" Gongsun Zan built mounds on the Yi River: “ten rings of moat, with mounds inside them five or six zhang high and towers on top.” He stored three million hu of grain and said: “By the time this grain is eaten we shall know how things stand in the realm.”
++ The Grain of the Towers
+* e4 The Tribes of the Frontier
+" With Gongsun Zan broken, Tadun of the Wuhuan leads the tribes of three commanderies. They grow stronger every day and ask for more and more as the price of their help. Kebineng of the Xianbei has his eye on Dai.
++ No Alarm on the Frontier
+- Riders over the Wall
+* z3 The North at Peace
+" Gongsun Zan is put down, and You is one. Liu Yu still wears worn clothes and straw shoes and has no second dish of meat. What is lost on the road is not picked up, and beyond the frontier men swear by the name of Lord Liu.
++ The North at Peace
+== Within and Beyond the Wall | Liaodong, the steppe, Ji and Bing, and the empire
+* f1 Mount Xuwu
+" When Tian Chou came back from Chang'an Liu Yu was dead. He wept at the tomb, went into Mount Xuwu, and “found a level place deep in the hills, plowed to feed his parents, and the people came to him, more than five thousand families in a few years.” He gave them rules and a school.
+1 Have him hold Xuwu and guard Lulong | The Rules of Xuwu
+2 Keep him at the seat to run the schools | The Provincial School
+* f2 Liaodong
+" Gongsun Du, whom Dong Zhuo had made Administrator of Liaodong, was far off by the sea, “attacked Goguryeo in the east and the Wuhuan in the west, was feared overseas,” and took no orders from You.
++ Tribute from beyond the Sea
+* f3 The Tribes Bring Tribute
+" While Liu Yu held the province “the Xianbei, Wuhuan, Buyeo and Yemaek all brought tribute in season.” The frontier was quiet, and You did not send out a single soldier.
++ Not One Soldier Sent
+* f4 The Grain of Ji
+" You had to deal with the lands beyond, at great cost, and by the old rule “more than two hundred million was taken each year from Qing and Ji to supply it.” Now Yuan Shao holds Ji, and nothing has come for a long time.
++ The Levy of Qing and Ji
+* f5 The Ironworks of Yuyang
+" Yuyang had an iron office and Quanzhou a salt office. When Peng Chong held Yuyang he “traded its salt and iron for grain, stored up treasure, and grew rich and strong.” The offices are restored, to make arms and plows.
++ The Ironworks of Yuyang
+* f6 The Riders of Yanmen and Dai
+" Dai, Yanmen and Taiyuan are good horse country, and their people ride and shoot. When the riders of You and Bing are joined, the foot soldiers of the north cannot stand against them.
++ The Riders of You and Bing
+* f7 A Humane Man at War
+" Liu Yu's armies burn no houses and rob no one. They move by rule, and win slowly. The officers call this kindness without force, and the tribal riders complain that they get nothing.
++ A Humane Army
+- Kindness Without Force
+* z8 Guangwu Seen Again
+" The riders of You settle the north a second time, cross the river to the central plain, and take Guanzhong, Jing and Yang. An elder of the imperial house has restored the realm. He is likened to Guangwu, and called more humane.
+? Hold the number of commanderies required for unification
++ A Second Restoration
+* z9 One Family, Tribes and Han
+" The market of Shanggu never closes. Wuhuan and Xianbei live and marry among the Han. For decades no beacon is lit on either side of the wall, and shrines to Liu Yu stand all along the frontier.
++ You is known to Han and tribes for its good faith and makes no more war
++ One Family, Tribes and Han
+V Tian Chou went by hidden paths to Chang'an and back, ten thousand li.
+V Liu Yu declined the throne and kept in touch with the north.
+V The Son of Heaven moved his capital north to Ji.
+V Liu Yu had charge of six provinces, the wall of the house of Han.
+V Liu Yu took the throne at Ji, and his state was Han still.
+V Gongsun Zan was put down, and Han and tribes in You were at peace.

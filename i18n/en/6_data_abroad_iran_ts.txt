@@ -1,0 +1,192 @@
+0aa02d57	Babylonia
+d6b4e304	Ctesiphon
+b78e0d5f	The royal capital on the east bank of the Tigris, facing the Greek city of Seleucia
+291d5661	Babylon
+7676b628	The capital of ancient Babylonia, now in decline, with only its astronomer priests remaining
+ea0d815c	Nehardea
+a5f8f1d9	A center of Jewish learning and the seat of the Exilarch
+8a9996c7	Adiabene
+9e399692	Arbela
+c8fb119d	Near here, at Gaugamela, Alexander defeated Darius
+e93cb5a0	Hatra
+a04a6c11	A round city in the desert devoted to the Sun, which neither Trajan nor Severus could take
+b6a811d5	Characene
+8ff0038e	Charax
+23179c36	Elymais
+9d758dd1	Susa
+6635ec72	The winter capital of old Persia
+48a68b31	The temple in the mountains holds gold and has been plundered by many kings
+554d9a71	Persis
+e10bd650	Stakhr
+f220fec6	It lies near Persepolis, the old Persian capital, and the sacred fire in the temple of Anahita never goes out
+a59f8373	Darabgerd
+9675f5bb	A round city that Ardashir once commanded
+e8015ae9	Gor
+162284df	A basin ringed by mountains where Ardashir built a new round city
+b5921358	Carmania
+043dd342	Hormuz
+bfe5f539	A port on the strait from which dates and horses are shipped
+22e674e9	Media
+2b6910b0	Ecbatana
+e98b75a1	It lies thirty-four hundred li west of Parthia proper and is the king's summer capital
+66ba00c2	Rhagae
+c68bafe0	The great city of eastern Media
+2620ad68	Aspadana
+2d798b4d	An oasis in the middle of the plateau
+ddc4ed92	Atropatene
+55e4f3ae	Ganzak
+3be3acb5	A land of deep mountains and many horses, and the seat of a sacred fire
+42dfeb67	Kabala
+ba304d11	The capital of the Caucasian Albanians, with the pass of the Alans to its north
+9bacedfc	Parthia
+28800b17	Hecatompylos
+3a69db8d	The old seat of the Parthian kings, twenty-five thousand li from Luoyang
+aa3e837a	Nisa
+f9ad16bc	The site of the royal tombs and wine stores of the Arsacids
+821e8381	Hyrcania
+57f1d771	Forest land on the Caspian coast, with many tigers
+8484c5bd	Abarshahr
+c18fe9c0	The old pastures of the Parni
+1fc679fb	Merv
+98ca5050	Margiana
+6da35377	Aria
+b75081fc	An oasis on the Hari
+418bfeef	Wuyi
+7ac8e7c9	Sakastan
+27a4b7b6	A hot, flat country with lions and rhinoceroses, the lands of the house of Suren
+ee580e08	Arachosia
+fcde061c	A city founded by Alexander on the southern road to India
+b4d00111	Armenia
+86a39d75	Artaxata
+c1efe5e3	Hannibal is said to have chosen the site for the king of Armenia
+e56c910a	Karin
+2f5e18f5	The uplands at the source of the Euphrates
+c94186fc	Tigranocerta
+3371fb01	A city founded by Tigranes the Great
+18b671d1	Iberia
+92f131a9	Mtskheta
+7043aa49	The royal city south of the passes of the Caucasus
+6a1633ce	Phasis
+00003e37	The place where Jason sought the Golden Fleece in Greek legend
+71c1e599	Arabia
+01a28391	Saba
+d1de13b5	Marib
+e0ce501f	Its great dam waters the gardens on both banks
+f8046efb	Sanaa
+dabcf3aa	A city of the highlands, where the palace of Ghumdan stands
+a1963c82	Najran
+d321b884	The first stop for the incense going north
+98072e88	Himyar
+bbcb3351	Zafar
+56f89256	The royal city on the hilltop
+6020f8fd	Muza
+8a8e3d90	A market town near the mouth of the Red Sea, whose ships and sailors are mostly Arab
+dca1aa3a	Aden
+d914738f	Known as Arabia the Blessed, where ships from India and Egypt meet to trade
+836eb563	Hadramawt
+458f624c	Shabwa
+7bf5fa8b	It has sixty temples, and frankincense is taxed at one tenth
+0760229a	Qana
+543ed581	The harbor where frankincense is loaded
+4d5cfb22	Sumhuram
+8d418b0d	It stands below the hills where the frankincense trees grow
+978ca472	Yathrib
+ae457378	An oasis of date palms where caravans stop
+b153d50c	Gerrha
+a20c7f67	A rich city on the western shore of the Persian Gulf, built of blocks of salt
+5ed772e5	Dumatha
+ecf19850	Wells and a castle in the middle of the desert
+0b15752b	Omana
+2b8c7192	It produces copper and builds ships of sewn planks
+edefe3f5	Ethiopia
+0e249ea3	Aksum
+5172869b	The royal capital, famous for its great stelae
+b6c440a0	Adulis
+9c7df089	A port that ships ivory, tortoiseshell and rhinoceros horn
+0d35ce32	Avalites
+fbb213f2	A market on the southern shore of the strait, where myrrh is loaded
+174c471a	Kush
+5a0dfe12	Meroe
+24d6b2ff	A center of ironworking with great heaps of slag; the queen mother is called the Kandake
+106e72a4	Napata
+f1523dc9	The holy mountain of Amun
+4c7ae45c	Primis
+75679b43	North of the Second Cataract; the border zone with Rome is twelve schoinoi long
+a54792aa	Africa
+9a59a24d	Garama
+3e36186f	The Garamantes have dug hundreds of li of water channels beneath the desert
+0613520f	Vologases
+45b77418	Valarsh
+be32181f	First king of Armenia and then of Parthia; his support for Niger brought an attack by Severus
+389cc0f0	Osroes
+9ebef5a1	He made himself king in Media and struck his own coins
+aa94c52f	Vologases VI
+1e63a0ca	He held Ctesiphon and divided the kingdom with his brother Artabanus
+d86f0187	Artabanus
+d29b2abd	The last king of Parthia; he fought the Romans for three days at Nisibis and made them pay, and later fell at Hormozdgan
+95341bd5	Suren
+e66dfab7	Head of one of the seven great houses, with the hereditary right to crown the king; his name is not recorded
+72082c8f	Karen
+f7b16898	Of one of the seven great houses, holding Nahavand in Media; his name is not recorded
+00fd36a8	Narses
+3200302d	King of Adiabene, friendly to Rome; the Parthian king had him drowned in the Great Zab
+1b81767f	Gochihr
+0b161cdf	King of Persis, of the Bazrangid house; killed by Pabag
+0bfecbd1	Papak
+4fda308f	Priest of the sacred fire in the temple of Anahita; his sons killed the old king for him
+c5368870	Shapur son of Papak
+f0300eb3	Eldest son of Pabag; killed by a falling stone in an old palace
+df4d52f0	Ardashir
+de98e653	Commander of Darabgerd; he later united Iran and became King of Kings
+2f641f82	Denag
+b590dd89	Ardashir's queen
+59952438	Tansar
+32271e9b	High priest, who wrote to the vassal kings for Ardashir urging them to submit, and collected the scattered scriptures
+295b9f0e	Shapur
+8ab1aa1d	King of Persia; he captured a Roman emperor and built Gundeshapur
+3c8bb906	Kartir
+fd360718	High priest under several kings, who had his own achievements carved on the royal reliefs
+0c13b675	Mani
+f62554ba	Painter and prophet, founder of Manichaeism; his religion later spread as far as Tang China
+60345016	Khosrov
+6605b0c6	King of Armenia and son of the Parthian king; Caracalla later lured him away and held him prisoner for two years
+a9c2b1f1	Tiridates
+2e34b1cb	Son of Khosrov, who received his crown from Rome
+e2828a2a	Mamikonian
+7b1044bc	Hereditary commander of Armenia, whose family tradition says that its ancestors came from the land of the Qin in the east
+b9c288ec	Amazasp
+72ab1204	King of Iberia, of the line of Pharasmanes II
+7d505537	Rev
+cb694e2a	King of Iberia, called the Just, who ended the sacrifice of children
+8b7fe9e4	Abdsamiya
+2888b63d	King of the Arabs; he sent mounted archers to help Niger and twice held Hatra
+73a442d8	Sanatruq
+a52cf185	The last king of Hatra; the Persians took the city, and legend says that his daughter opened the gate
+6279538c	Orodes
+69aafeec	King of Elymais, known only from coins
+22fd1d3a	The Sakastan Shah
+04a3163c	Lord of Wuyi Shanli, of the Indo-Parthian royal house; his name is not recorded
+0f64d267	Alhan
+f4561e25	King of Saba, in full Alhan Nahfan, of the Hamdan; an ally of Aksum
+fc038497	Shair
+05b055f5	King of Saba, in full Sha'ir Awtar; he took Shabwa and later turned against the Aksumites
+4b38b9fc	Tharan
+a9985f6a	King of Himyar, in full Tharan Yuhan'im
+9145ca8d	Laziz
+f0176c09	King of Himyar, in full Li'azz Yuhanif; he joined Saba in driving out an Aksumite prince
+40cee52d	Shammar
+70c76b7b	Shammar Yuhar'ish, who united South Arabia
+21e74726	Yadail
+e253cad9	King of Hadramawt, in full Yada'il Bayin
+9afe7db7	Iliazz
+df6ba5d0	King of Hadramawt, in full Il'azz Yalut, married to a princess of Saba; his wife's brother later took him captive to Marib
+acdb481d	Zoscales
+86a52aab	King of Aksum; the Periplus of the Erythraean Sea says that he was miserly but versed in Greek
+8dbabdd8	Gadarat
+92383e6d	The first king of Aksum to take an army across the sea to Arabia
+3d885f57	Beygat
+c4a253c0	Son of Gadarat, who held Zafar for seven months
+f0564a5e	Azeba
+7f9ee536	King of Aksum, who continued the wars across the strait
+8eabb1b5	Teqorideamani
+885b0511	King of Kush, who sent envoys to Philae with gold for Isis

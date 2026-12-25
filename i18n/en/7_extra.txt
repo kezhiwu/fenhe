@@ -1,0 +1,71 @@
+# 开场白里主公的小传只取分号之前的半句（engine/abroad/tales.ts 的 openBio），这半句另给英文
+=常治伊都国，检察诸国，诸国畏惮之	who lives in Ito and inspects the many lands, all of which are afraid of him
+=投马国官名	the chief of Toma
+=治月支国，辰韩十二国属之	who holds court at Yuezhi, with twelve Jinhan states beneath him
+=大昆弥	the Greater Kunmi
+=赤发绿瞳，黑瞳者自称李陵之后	chief of a people with red hair and green eyes; those with black eyes say they come from Li Ling
+=扶南王混填之后，诈力并诸小邑	heir of Huntian, King of Funan, who took in the small towns by guile and by force
+=雍由调之后	heir of Yongyoudiao
+=其俗好佛，不杀生	king of a people who love the Buddha and do not kill
+=约德亚人推举的统帅	the general the Yaudheyas chose for themselves
+=出云神话中让国的大国主	the great lord of the land in the myths of Izumo, who gave up his country
+=即婆苏提婆，其名已从天竺之俗	whose name already follows Indian custom
+=憍赏弥王，出自摩伽家族	king of Kaushambi, of the Magha house
+=茂论的先王，塞种所置恒河总督之后	predecessor of Maolun and heir of a governor the Shakas set over the Ganges
+=曾为叔父所废	who was once deposed by his uncle
+=朱罗王，曾围攻梵吉城	king of the Cholas, who has besieged Vanji
+=前王妻舅，夺位自立	brother-in-law of the former king, who seized the throne
+=先为亚美尼亚王，后继安息王位	first king of Armenia, then king of Parthia
+=法尔斯王，出自巴兹兰吉家族	king of Persis, of the Bazrangid house
+=乌弋山离之主，出自印度帕提亚王室	lord of Wuyi Shanli, of the Indo-Parthian royal house
+=马可·奥勒留之子	son of Marcus Aurelius
+=大莱普提斯人，一九三年受潘诺尼亚军团拥立为帝	a native of Leptis Magna, proclaimed emperor by the legions of Pannonia in 193
+=夸迪人自行拥立之王	a king chosen by the Quadi themselves
+=哥特第五代国王，率族人南下斯基泰	fifth king of the Goths, who is leading his people south into Scythia
+=萨巴王，全名沙伊尔·奥塔尔	king of Saba, in full Sha'ir Awtar
+=哈德拉毛王，全名伊利阿兹·亚卢特，娶萨巴公主	king of Hadramawt, in full Il'azz Yalut, married to a princess of Saba
+=伐休之孙	grandson of Beolhyu
+=安息王，公元一四七年即位	king of Parthia, on the throne since 147
+=亚美尼亚王，安息王之子	king of Armenia, son of a king of Parthia
+=国有五王，并羁属扶南	who share the country and are all subject to Funan
+=大总督，楼陀罗僧诃之子	great satrap, son of Rudrasimha
+=库施王，仅见于麦罗埃的金字塔	king of Kush, known only from his pyramid at Meroe
+=潘地亚王，少年即位	king of the Pandyas, who came to the throne young
+# 界面上单独出现的零碎
+=期限	Time limit
+=位号	Rank
+=鱼鳞甲	Fish-scale Mail
+=农田或军屯	farms or military farms
+=攻守平均	balanced in attack and defense
+=守城最强	strongest on the walls
+={0}娶{1}	{0} marries {1}
+={0}持家	{0} runs the household
+={0}所出	born of {0}
+=东安息	Eastern Parthia
+=好感到 {0}	Favor reaches {0}
+={0}娶{1}为妻	{0} marries {1}
+={0}纳{1}为侧室	{0} takes {1} as a second consort
+={0}娶{1}为妻，与{2}结为姻亲	{0} marries {1}, and is now kin by marriage with {2}
+={0}纳{1}为侧室，与{2}结为姻亲	{0} takes {1} as a second consort, and is now kin by marriage with {2}
+=汉地任何一家	any house in China
+=鲜卑大人夫人	a Xianbei chieftain's wife
+=未开垦	Unbroken ground
+=平原 · 未开垦	Plains · Unbroken ground
+=有职	in office
+=长子	eldest son
+=次子	second son
+=三子	third son
+=四子	fourth son
+=五子	fifth son
+=三女	third daughter
+=四女	fourth daughter
+=五女	fifth daughter
+=康居五小王郡	The Five Lesser Kings
+04fbdab9	The Legions
+d3eb74a9	Legionaries
+49bb8e7b	Spearmen
+2cf26d4b	Tribal Foot
+728c0abd	{0}'s lady
+a195f1c0	@skip
+2431aa15	No consort yet
+ba05c2ab	Not yet married. A husband who runs the household well benefits the treasury, Support and morale.

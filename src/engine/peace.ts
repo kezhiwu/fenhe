@@ -1,12 +1,14 @@
 // 议和条款（参考欧陆风云的战争分数换要求）：割郡、赔款、称臣、质子、断盟。
 // 条款按战争分计价；一方肯让多少，看它的罢兵意愿（peaceWill）。扩张会积累“威胁”，邻国戒惧、合纵。
-import { breakAlliance, makePeace, peaceWill, power } from './diplo';
+import { breakAlliance, makePeace, peaceWill } from './diplo';
 import { transfer } from './factions';
-import { heirCandidates, makeVassal } from './life';
+import { makeVassal } from './life';
 import { neighbors } from './map';
 import { PEACE as P } from './rules';
 import type { County, FacId, GameState, PeaceTerm } from './types';
 import { alliesOf, char, countiesOf, county, facName, log, rel, scoreOf } from './util';
+import { power } from './facts';
+import { heirCandidates } from './family';
 
 export const TERM_NAME: Record<PeaceTerm['k'], string> = { cede: '割地', pay: '赔款', vassal: '称臣', hostage: '质子', unally: '断盟' };
 
@@ -71,15 +73,15 @@ export function termsBalance(st: GameState, ai: FacId, oth: FacId, terms: PeaceT
 /** ai 一方是否接受这组条款 */
 export function termsAcceptance(st: GameState, ai: FacId, oth: FacId, terms: PeaceTerm[]): { ok: boolean; v: number; why: string } {
   const will = peaceWill(st, ai, oth);
-  if (will <= -999) return { ok: false, v: -999, why: '朝廷与叛逆势不两立' };
+  if (will <= -999) return { ok: false, v: -999, why: '朝廷不与叛逆往来' };
   const { give, get } = termsBalance(st, ai, oth, terms);
   const cedes = terms.filter((t) => t.k === 'cede' && t.by === ai).length;
   if (cedes > P.maxCede) return { ok: false, v: -1, why: `一次最多割让 ${P.maxCede} 处` };
   // 要价要有战果撑着：净让出的不能超过对方的战争分（另有 5 分余地）
   const sc = Math.max(0, scoreOf(st, oth, ai));
-  if (give - get > sc + P.slack) return { ok: false, v: -1, why: `战果不够（战争分 ${Math.round(sc)}，要价 ${give - get}）` };
+  if (give - get > sc + P.slack) return { ok: false, v: -1, why: `战果不足（战争分 ${Math.round(sc)}，要价 ${give - get}）` };
   const v = Math.round(will - give + get);
-  return { ok: v >= 0, v, why: v >= 0 ? '愿依此罢兵' : will < 0 && give === 0 ? `还想再打（要你让出约 ${Math.ceil(-will)} 分）` : `要价太高（差 ${-v} 分）` };
+  return { ok: v >= 0, v, why: v >= 0 ? '愿依此议和' : will < 0 && give === 0 ? `仍欲继续作战（须再让出约 ${Math.ceil(-will)} 分）` : `要价过高（差 ${-v} 分）` };
 }
 
 /** 执行条款并议和 */

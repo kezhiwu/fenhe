@@ -1,0 +1,35 @@
+f6d88d3a	Slow
+e25eac0e	Steady
+af51af4d	Swift
+322b8afd	Flying
+608ece4a	A year in about six minutes
+3136e191	A year in about two minutes
+33c69517	A year in about thirty-six seconds
+e270dca0	A year in about twelve seconds
+8d94d31e	First month
+cd2a4bdc	Second month
+14aba5f4	Third month
+03ce1d56	Fourth month
+93e2b9f9	Fifth month
+8f3cddd5	Sixth month
+dfd42b9c	Seventh month
+384f3abe	Eighth month
+d5712c61	Ninth month
+5b17a061	Tenth month
+dfef764f	Eleventh month
+37b5ae5f	Twelfth month
+4ca906d8	day
+1c0d5148	Grain {0}
+a472c51c	Lost {0} · slew {1}
+3aa30f2d	{0} finished
+84f3dea2	· {0} CE
+ef162b56	{0} pace
+688a93cc	{0}. Press {1} on a keyboard.
+acc3a4f5	Advance to the next event
+5c3fdb85	Advances quickly and stops when an army arrives, a city falls, an enemy approaches or the season changes. Shortcut: N.
+bac3f75b	An event awaits a decision, and time cannot advance until it is resolved. Tap to open it.
+130448bc	Pause
+76c9ebc7	Resume
+f40bdfab	Orders can still be given while paused. Shortcut: Space.
+d681c6b0	Advance
+f1af4b37	Paused; orders can be given

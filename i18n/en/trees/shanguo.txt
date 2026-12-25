@@ -1,0 +1,163 @@
+# The Shan Kingdom lies beyond the border of Yongchang and is in touch with Rome to the southwest. Its king Yongyoudiao twice sent envoys to Luoyang and was made Grand Commandant of Han. The third volume has three exclusive routes: a vassal of Han, the way to the sea, or a king in his own right. The fourth covers Ailao, Halin, Kamarupa, Yongchang and Pundra.
+M The Petty Lords | Under the king of Shan are many petty lords, each with his own hills. This measures how closely they hold to him. Above 50, support and the size of the army gain by it; below 50, both suffer.
+A Ribbons for the Lords | Ribbons and seals are made after those that came from Luoyang and given to the petty lords in due season, to settle who stands above whom.
+A Gems of the Northern Hills | Hillmen are sent north to dig for bright stones and amber, which are sold in the market of Yongchang.
+A The Conjurers Perform | The conjurers from west of the sea breathe fire and juggle at court, and envoys of the neighbors are asked to watch. | The Conjurers Perform
+O Chief Interpreter | Speaks the tongues of Han and of the land west of the sea, and gets a message to Luoyang through several others. Invented.
+O Master of Music | Has charge of the music that the petty lords send, and brings the players together at court. Invented.
+O Captain of Elephants | Leads the hillmen and the elephants and holds the passes. Invented.
+== Beyond Yongchang | Yongyoudiao sends envoys to Luoyang twice, with treasures, music and conjurers | before 184
+* a0 The Shan Kingdom
+" The “Book of the Later Han” says that “the Shan Kingdom is in touch with Da Qin to the southwest.” It lies beyond the border of Yongchang, by most accounts in the northeast of what was later Burma, a country of hills with level basins between them. The king lives in the great basin, each petty lord holds a valley, and goods are carried by elephant and pony.
+* a1 Gold Seal, Purple Ribbon
+" In the ninth year of Yongyuan, 97, “Yongyoudiao sent envoys through several interpreters with the treasures of his country. Emperor He gave him a gold seal with a purple ribbon, and all the petty lords received seals and ribbons, money and silk.” It is seven thousand li from Yongchang to Luoyang, and the message passed through several tongues.
++ Ribbons for Every Lord
+* a2 Conjurers from the West
+" In 120 he sent envoys again, with “music and conjurers, who could change things and breathe fire, take their own limbs apart, and change the heads of oxen and horses. They were also good at juggling balls, up to a thousand. They said of themselves: we are men from west of the sea.” That is Da Qin, and they must have come by ship.
++ A Thousand Balls
+* a3 Cloth and Canes of Shu
+" In Bactria Zhang Qian saw canes from Qiong and cloth from Shu, and was told that merchants bought them in India. Emperor Wu sent envoys to find the road, and the Kunming tribes stopped them all. It does exist: it crosses the hills west of Yongchang, passes through the land of the Shan and comes to India.
++ The Road to India
+* a4 The Petty Lords
+" Every tribe beyond the border has its own chief. Among the Ailao “the chiefs who call themselves king all have ears that hang three inches below the shoulder.” The petty lords of the Shan hold their own valleys as well. When the king has need of them he sends an arrow for a sign, and they come with their people and elephants.
++ An Arrow for a Sign
+* a5 Grand Commandant of Han
+" At the New Year audience of 121 Emperor An had the conjurers perform in the court. The counselor Chen Shan left his seat and said that tricks of the tribes had no place there. The emperor did not listen. He “made Yongyoudiao Grand Commandant of Han, and gave seals and ribbons, gold and silver, and colored silks to each by his rank.”
++ Music for the New Year
+* a6 Bronzes of the Samon
+" Old graves in the valley of the Samon hold flowers of bronze, small packets of bronze wire and figures of women, of kinds hardly known elsewhere, and they are close to those found at Lijiashan south of Lake Dian. The two peoples traded bronzes for centuries before Han set up its commanderies.
++ Flowers of Bronze
+* a7 Dunrenyi
+" Dunrenyi lies north of the Shan Kingdom. In 94 its king too found his own way to Han and “sent envoys with interpreters to offer a rhinoceros and a great elephant.” It has since grown weak and leans on the Shan. It pays them elephants and rhinoceros horn every year and still governs its own people.
++ Tribute of Elephants
+== Luoyang Is Far | Men from west of the sea come again, the officers of Yongchang ask for gold, and no envoy of Han has crossed the border for years
+* b1 More Men from the West
+" A ship from west of the sea has put in at the mouth of the river. Some twenty conjurers and musicians have come up from it. They say that their forefathers once amazed Luoyang with their art, and wish to go there again by the old road. There is war east of the passes, the roads are cut, and the chief interpreter advises against it.
+1 Send them north with tribute | Conjurers Sent Again
+2 Keep them at court to teach the young | Arts of the Court
+* b2 Fields of the Basin
+" The great basin is level and short of water, and dries out as soon as the rain stops. A weir is now built at its mouth, hill streams are led into ditches, and wheels with bamboo buckets lift the water. Rice can be grown all around the basin, and one harvest feeds the people for three years.
++ Streams Led to the Basin
+* b3 Gates in the Passes
+" Only three passes lead from Yongchang to the Shan, all of them between cliffs, where men and horses go in single file. A wooden gate is now set in each with fifty hillmen to keep it. It is let down at night, and traders pay a pound of salt or a foot of cloth to go through.
++ Gates in Three Passes
+* b4 Yongchang Asks for Gold
+" Yongchang is rich in gold and gems, and few of its governors have had clean hands. In the time of Emperor Huan one of them cast a striped snake of gold for the general-in-chief Liang Ji. Officers of the commandery now send soldiers through the passes. They ask the Shan for a fixed weight of gold and amber, and will call it rebellion if it does not come.
++ No More Demands
+- Gold for the Commandery
+! A neighboring state sends an army
+* b5 Song of the Lan Ford
+" Under Emperor Ming the road was first opened over Mount Bonan and across the Lancang. Those who had to go that way suffered and made a song: “Great is the grace of Han, it opens the lands that never obeyed. We climb Bonan, we cross the Lan ford. We cross the Lancang, and all for others.” It is the road by which the Shan go to Yongchang.
++ Across the Lancang
+* b6 Merchants of Shu
+" Great families of Shu have moved south to escape the fighting. Their merchants come to the passes and ask for a market inside the country, to trade cloth, iron and salt of Shu for gems and ivory. Some of the petty lords like the profit. Others fear that so many strangers will one day show the way to soldiers.
+1 Let them hold a market in the great basin | Market of the Great Basin
+2 Trade at the pass, and at noon only | A Market at Noon
+* b7 Monks Ask for a Stupa
+" Three monks have come up the river from the Pyu and ask leave to raise a stupa of brick in the great basin. The petty lords have always sacrificed to the spirits of hill and forest, and say that to break the ground will bring sickness. The king's mother follows the Buddha. His uncle is chief of those who serve the spirits.
+1 Let them raise it | Stupa of the Great Basin
+2 Keep to the spirits of the hills | Each Hill Its Own Spirit
+* b8 Music of All the Hills
+" The music that Yongyoudiao sent to Han was gathered from the petty lords. The king now calls the people of the valleys together again in the great basin, with bronze drums, reed pipes and horns. They sing and dance for seven days and drink from bamboo cups, and only two valleys have not come.
++ Bronze Drums and Reed Pipes
+== Han, the Sea and the Hills | Three exclusive routes: a vassal of Han, the way to the sea, or a king in his own right
+* c1 A Vassal of Han
+" The Shan have held the seals of Han for more than a hundred years, and the petty lords know their rank by the color of their ribbons. Luoyang now has another master, and there is a court in Shu that calls itself Han. The king means to keep the old ribbon and send envoys to Yongchang, so that the lords may be easy in their minds.
++ The Old Ribbon Kept
+* c2 A Road to Shu
+" By the old road it is twenty days from the passes to Buwei, and in the summer fevers no one can use it. The Shan and the commandery now work on it together. Plank ways are cut into the cliffs, a bridge of bamboo ropes is hung over the Lancang, and there are post houses all along, so that it is open in every season.
++ Bridge of Bamboo Ropes
+* c3 Princes Learn to Write
+" The Shan have no writing, and only the chief interpreter can read what is on the seals. Twenty sons of the petty lords are now chosen, and a scholar from Yongchang teaches them the clerical script and reckoning in the great basin. In three years they can write out their own lists of tribute.
++ They Write Their Own Lists
+* c4 Letters from Nanzhong
+" Yong Kai, head of a great family in Yizhou Commandery, has killed the governor and rebelled, and many of the tribes have joined him. In Yongchang the officers Lü Kai and Wang Kang close the border and hold out. Yong Kai sends gold and cattle and asks the Shan to cut the road to Yongchang. If they refuse, he will set the Ailao on them.
++ The Road Kept Open
+- The Road Cut
+! A neighboring state sends an army
+* z1 Commandant of Han Again
+" An envoy of Han comes over the three passes from Yongchang and reads his decree in the great basin. The king of Shan is again Grand Commandant of Han, and is given a canopy of state besides. The petty lords take their ribbons in turn, in the same order as in the days of Yongyoudiao.
+? Hold Yongchang, or bring relations with its master to 60
++ Grand Commandant of Han
+* d1 The Way to the Sea
+" The “Weilüe” says of Da Qin that “there is a water route to Yizhou and Yongchang, and that is why rare things come from Yongchang.” It goes up the great river from the sea to Halin, where goods leave the boats and cross the hills to the Shan. The king means to have the profit himself and let no one stand in between.
++ A Water Route to Yongchang
+* d2 Boats of the Great River
+" The great river comes out of the northern hills and runs two thousand li south to the sea. Later ages call it the Irrawaddy. Teak is now felled on its upper waters and built into a hundred long boats with flat bottoms, which can move in the low water of winter and go three hundred li a day on the floods of summer.
++ Boats of Teak
+* d3 Lodgings for the Sea Men
+" The men from west of the sea come on the summer wind and must wait for that of winter, and have had nowhere to stay. Lodgings and storehouses are now built for them on the river bank. They may serve their own gods there, and their craftsmen teach the people to blow glass from the sand and ash of the hills.
++ Glass Is Blown
+* d4 Tolls on the River
+" The towns of the Pyu stretch bamboo ropes across the river where it is narrow and take three parts in ten from every boat. The Shan crews refuse, cut the ropes and go down. The Pyu gather at Halin with a hundred elephants on the bank, and say that they will come up the river.
++ The Ropes Are Cut
+- Three Parts in Ten
+! A neighboring state sends an army
+* z2 In Touch with Da Qin
+" There are lodgings of the Shan all the way from the great basin to the sea, and more than ten ships from the west come every year. Glass, coral and gold coin go north from here to Yongchang, silk and amber go south, and every petty lord has his share of the duty.
++ Market of the Western Sea
+* e1 A King in His Own Right
+" The house of Han is gone, the ribbons have rotted, and no one sends new ones. Some of the petty lords say that each should now be his own master. The king breaks the old seal on the stone of the great basin, casts one of his own, and has every lord change his ribbon.
++ Seals of His Own
+* e2 Elephants on Hill Roads
+" The soldiers of Yongchang fear elephants and are not used to hill roads. Eighty elephants that climb well are now chosen to carry crossbowmen and grain. They wear bells, which are taken off at night, and the lord of every valley they pass gives them fodder and salt.
++ Bells Taken Off at Night
+* e3 Arrows of Pu Bamboo
+" A great bamboo grows in Yongchang and beyond the border. “Its joints are ten feet apart, and it is called Pu bamboo.” The stem is straight and light and is used for arrows and houses, and a single joint will hold water. Every valley now sends ten thousand arrows a year to the great basin.
++ Joints of Ten Feet
+* e4 The Commandery Marches
+" Yongchang has heard that the Shan broke the seal of Han and took in people who ran from it. It sends the troops of the commandery together with the Ailao, by three roads. It is already the fifth month. The fevers are rising, and men die every day in the valleys.
++ Fevers of the Fifth Month
+- Entered by Three Roads
+! A neighboring state sends an army
+* z3 King of All the Hills
+" The nine clans of the Ailao and the valleys of the Shan meet in the great basin. They kill a white ox, drink its blood for an oath, and make the king of Shan king of all the hills. No one beyond the border calls himself by the name of a commandery any more.
++ An Oath in Blood
+== Lands Beyond the Border | Ailao in the east, Yongchang in the north, Kamarupa and Pundra in the west, and Halin of the Pyu in the south
+* f1 Ailao
+" The ancestor of the Ailao was a woman named Shayi, who touched a log in the water and bore ten sons. The youngest was Jiulong, and his brothers made him king. Their land “is rich and fine, and good for the five grains and for mulberry and silk.” It submitted to Han in the Yongping years, and the counties of Ailao and Bonan were set up.
+? Hold Ailao, or bring relations with Nanzhong to 40
++ Five Grains and Silk
+* f2 Halin
+" Halin is the northern city of the Pyu, several li across, with walls of brick and twelve gates. South of it are salt springs, which can supply all the hills. Everyone who comes down from the Shan passes it, and goods from the western sea are landed there.
+? Hold Halin, or bring relations with the Pyu to 40
++ Salt of Halin
+* f3 Kamarupa
+" Over the western hills from Dunrenyi, down in the valley of a great river, is Kamarupa, the eastern edge of India. Its people are small and dark, breed elephants well and serve the god Shiva. Much of the cloth of Shu is sold on from here to the banks of the Ganges.
+? Hold Kamarupa, or reach 900 Prestige
++ The Eastern Edge of India
+* f4 Yongchang
+" In 69 Han joined the land of the Ailao with six western counties of Yizhou Commandery to make Yongchang. It has copper, iron, lead, tin, gold, silver, bright stones and amber, and a cloth made from the flowers of a tree, “five feet wide, and so white that it takes no dirt.”
+? Hold Yongchang, or bring relations with its master to 40
++ It Takes No Dirt
+* f5 Pundra
+" The “Weilüe” says that Panyue is also called Hanyuewang, that it is several thousand li southeast of India and near Yi Province, and that merchants of Shu have been there. It lies by the mouths of the Ganges, and goods of the Shan can go on from there to the heart of India.
+? Hold Pundra, or bring relations with Magadha to 40
++ Where Merchants of Shu Go
+* f6 Bricks with Finger Marks
+" The Pyu make very large bricks and draw lines across them with their fingers before they are fired. What it means is not known. Some say it counts the work, and some that it helps the mortar hold. Their brickmakers are now brought to the great basin, and brick takes the place of wood at the passes.
++ Lines Drawn by Fingers
+* f7 Amber of the North
+" Amber comes from the hills north of Dunrenyi and lies many feet under the ground. The red is the best, and some pieces have ants and flies inside. In Han it is held to be pine resin a thousand years old, and the palace uses it for pillows and pendants.
++ Red Is Best
+* f8 Ponies of the Hills
+" The horses of Yongchang and beyond are small and climb well. They carry a hundred pounds along the cliffs all day without tiring, and in Han they are called ponies that go under fruit trees. Every valley now has a fixed number to send each year, for loads and for soldiers.
++ Under the Fruit Trees
+* f9 Two Valleys, One Stream
+" The lord of the upper valley has dammed the stream for his fields, and the lower valley is dry and cannot sow. Its men broke the dam by night, and thirty people are dead. Both lords are kin to the king by marriage. Each calls on his friends, and half the valleys stand with the upper and half with the lower.
++ Water by Turns
+- A Feud of Two Valleys
+* z8 Greatest Beyond the Border
+" The gold of Yongchang in the north, the valleys of the Ailao in the east and the round city of the Pyu in the south are all under the seal of the Shan. The petty lords once received their ribbons from Luoyang. The officers of Yongchang now receive their seals in the great basin.
++ Seal of the Great Basin
+* z9 The World Comes to Watch
+" The music of the Shan and the arts of the western sea are known in every country. Envoys from India, the Pyu and Shu gather in the great basin each year to watch the fire-breathers and the jugglers. There has been no great war in the hills for thirty years, and the gates in the passes stay open day and night.
++ The gates stay open day and night, and envoys gather in the great basin every year
++ Known in Every Country
+V The Shan sent conjurers to Han once more.
+V The arts of the western sea were taught to the young of the Shan.
+V Merchants of Shu held a market in the great basin.
+V Monks of the Pyu raised a stupa of brick in the great basin.
+V The king of Shan was again Grand Commandant of Han.
+V Goods from the western sea went to Yongchang through the Shan.
+V The Ailao and the valleys of the Shan had one king.

@@ -1,0 +1,131 @@
+8a12a2cf	Gate Commander
+48ebd067	Central Protector
+df4d3d02	Commandant of the Capital
+ae57e4fb	Minister of the Guards
+8b96c1b8	Commands the bodyguard and selects military officers.
+cc90005f	Farm Clerk
+8f94fa0c	Agricultural Commandant
+d9f590a6	Minister of Grain
+ca71d1c5	Grand Minister of Agriculture
+70f6d9df	Has charge of the farming colonies, their crops and their settlers.
+010b8a0e	Local Inspector
+48314f30	Imperial Censor
+bf654f94	Colonel-Director of the Retainers
+f0e89e45	Tours the counties and inspects the officials.
+50784b46	Clerk of Letters
+5c8f95af	Libationer of Letters
+3768e3a4	Libationer of the Academy
+35e9e656	Minister of Ceremonies
+618b332d	Has charge of schools and rites and directs the teaching of the classics.
+5a8b4d79	Attendant Counselor
+535785bc	Master of Guests
+a98bcd44	Grand Usher
+5e944923	Grand Herald
+5604980b	Receives envoys and takes part in negotiations.
+532b8bf7	Prefect of the Grain Supply
+4fd0369e	Has charge of the grain supply of Rome and of the ships from Egypt and Africa.
+32c0717a	Prefect of the City
+177b256c	A post held by a senior senator, who commands three urban cohorts and keeps order in Rome.
+67556067	Prefect of the Fleet
+655ed99b	Stationed at Misenum in command of the fleet. Pliny the Elder held this post and died in the eruption of Vesuvius.
+5a08e2c5	Master of Petitions
+c4196169	Handles the petitions from the provinces and drafts the emperor's replies.
+80e31ea5	Secretary for Greek Letters
+e596f6e1	Writes the emperor's letters in Greek to the cities and kingdoms of the east. The post usually goes to a famous orator.
+b2a5d6a5	The Chiliarch
+d1d30e8e	Commands the guard of the palace gate. No one sees the king without his leave.
+191c9fd1	Master of Horse
+5989bb38	A high Persian office, ranked in the inscriptions after the kings and before the great nobles.
+afc1bfb4	Has charge of the treasury at Ctesiphon and the tribute of the provinces.
+db56f5a8	Chief of the Magi
+5d01e01e	Keeps the sacred fire, judges matters of marriage and burial, and crowns the king.
+f7bd2f59	Master of the Armory
+a22d63e7	Keeps the armory and the register of armor and weapons.
+ece1a9ba	The Kushans have one at Mathura and one at Varanasi to govern the Ganges valley. The Indian title is mahakshatrapa.
+866b2f05	Guards the Khyber and the Iron Gate. The Bactrian title is karalrango.
+3a4c2372	Lord of the Host
+7dfa7015	Called “staff-bearer” in the inscriptions; on campaign this officer marches ahead of the banners.
+15c89003	Overseer of Temples
+7b4c0c6d	More than twenty gods are worshipped in the country, and this officer conducts the rites.
+5f438f74	Master of Caravans
+15bd6d41	Inspects and taxes the caravans that pass through the country.
+b2e39cbc	A Brahmin learned in the Vedas who advises the king and has a voice in matters of peace and war.
+e6e531cb	Collector-General
+8df2722e	According to the Arthashastra, this officer collects seven kinds of revenue: from towns, country, mines, fields, forests, herds and roads.
+e07a4260	Commands the four arms: foot, horse, chariots and elephants.
+4feac882	Master of Elephants
+55e089b1	Has charge of catching, feeding and training war elephants.
+558d016d	Warden of the Border
+0265cdcc	Guards the passes and fords and checks travelers.
+eff7e260	The Priest
+1c021171	One of the five groups said in Tamil poetry to attend the king; they conduct the rites.
+e20cd021	A commander of the army who receives a gold ring engraved with his name from the king at a triumph.
+4dceed6f	Goes on embassies and passes between the armies in time of war.
+60b8b89b	The Spy
+273ff224	Enters enemy cities in the guise of ascetics, flower sellers and fortune-tellers to gather information.
+392e9d97	Harbormaster
+8b1c79a2	Collects port duties. Goods may leave only after being stamped with the tiger, the fish or the bow.
+3ec1e928	Ikima
+3714afde	The highest office of Yamatai; below it come Mimasho, Mimawakaki and others.
+c815accf	Stationed at Ito to inspect the other lands, which hold him in awe; the post is like that of a Han regional inspector.
+2657a398	Great Wa
+ee672be6	Every land has a market where goods are exchanged, and this officer oversees them.
+4d654aef	On a crossing he does not comb his hair, wash, eat meat or go near women, so that the voyage may be safe. If all goes well he is richly rewarded; if not, he is punished.
+9d62bb2d	Hinamori
+d725f4c2	The deputy in each land, in charge of the beacons and palisades on the border.
+1d55604f	Daero
+952f8634	Chosen by the great clans. When there is a daero, no paeja is appointed.
+c4aac855	Paeja
+d0a2f929	Leads the people of his clan in war and reports their numbers to the king afterward.
+07aaeb8a	Utae
+58418d69	Originally the chief of a clan, now an official in the royal city.
+38630962	Collects the taxes of Okjeo and Dongye in cloth, fish, salt and food from the sea.
+7f36c62f	The Black Robes
+1fea676b	They wear black, do not shave their heads and lead the young men in military training.
+199a794a	Senapati
+3c723cf8	One of the two great officers of Linyi, in command of the army. The title comes from an Indian word for general.
+b6129573	Sarvadhikara
+87c16b61	One of the two great officers of Linyi, in charge of government.
+5686a64d	Danapati
+3342b783	The first class of lesser officers, in charge of the land tax.
+6b4b4c8b	Kalapati
+15986261	The second class of lesser officers, in charge of shields and bows.
+79c2ccf0	Adhikarin
+ef5ae606	The third class of lesser officers, stationed in the timber forts.
+d5a5240e	Great Lu
+a530b751	The chief minister of Wusun, who helps the kunmo to govern.
+a9435b06	Left Great General
+ab69e14f	Has charge of the pastures and troops of the left wing.
+226ee1bc	Chief of a tribe of his own, who joins the campaign when summoned.
+8db83015	Great Overseer
+45c2461e	Keeps count of people and livestock.
+43388652	Captain of Horse
+d0af470a	Selects and raises the horses.
+5cf40b68	War Leader
+ceeee66c	The war leader of a Germanic tribe, chosen by the people for courage alongside a king of royal birth.
+65e59d86	Priest of the White Horses
+5fcd3126	Keeps white horses in a sacred grove and, before a war, reads the omens from their neighing.
+d4c8803d	Chief of the Hundred
+89908a24	Every village sends a hundred men, whom this officer commands and judges.
+cfa1fac7	Captain of the Companions
+ccf11bcd	The chief's sworn companions. One who survives a chief fallen in battle is disgraced for life.
+f30ed47d	The Singer
+6a5619fd	They keep the history of the tribe in song, as the people have no writing.
+cc2c7794	The Qayl
+3116c088	The head of a tribe, who leads its people in war and controls its wells and pastures.
+a98d2653	Master of the Dam
+eaddabf5	Has charge of irrigation and shares out water to the villages by the water clock.
+67d4676a	Leads great caravans across the desert. The city sets up a column in honor of those who succeed.
+aa749c8b	Captain of the Camel Riders
+590bdeb4	Knows the wells and tracks of the desert and guides the army.
+205c5d1d	Temple Treasurer
+a54ed362	Keeps the incense of the temple. Only after a tenth has been taken may the rest be weighed and sold.
+5d85b34f	Marquis Who Upholds the State
+09e7a0c6	Second only to the king, and usually an uncle of the king.
+5dd6aff4	Marquis Who Repels the Hu
+a997ef6e	A title created by the Han, meaning “repeller of the Hu,” and held by natives of the Western Regions.
+c2636a44	Has charge of interpreters for all languages.
+f7207f8f	The Cozbo
+189d8136	A title found on the Kharosthi tablets; this officer handles local lawsuits and pursuits.
+7af037e4	The Tax Officer
+c70e659b	Collects taxes in kind such as grain, wine and felt.

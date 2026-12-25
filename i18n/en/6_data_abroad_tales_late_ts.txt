@@ -1,0 +1,458 @@
+03f8268a	The Guard and Alexander
+dee40b99	The emperor worships the sun god of Emesa. The god's black stone has been brought to Rome, and senators are required to attend its rites, to the displeasure of the Guard and the Senate. The emperor's cousin Alexander, thirteen years old and well educated, has the support of the Praetorians.
+296f6059	Raise Alexander to the throne
+c17d203a	His mother Julia Mamaea moves into the palace and takes part in government
+c6c7651c	Reward the Guard; {0} remains on the throne
+fb496714	Put the jurist Ulpian in charge of the government
+d457af3b	Government by Jurists
+22a56edb	The Persian Embassy
+509b61cf	The king of Persia has sent four hundred envoys, chosen for their height, richly dressed and armed with bows. They demand that Rome give up Syria and all of Asia, on the ground that these lands belonged to the empire of Cyrus. According to Herodian, the embassy was meant to intimidate.
+32c94a9c	Confiscate their goods and settle them as farmers in Phrygia
+ebdfad90	Advance on Ctesiphon in three columns
+25bb3968	Eastern Expeditionary Army
+eac56bab	Advance in Three Columns
+bf8fb75f	Send the envoys back with gifts and ask that the border be kept
+f2c378d5	Mutiny on the Rhine
+647fc92e	The emperor intends to buy peace from the Germans, which the army regards as weakness. The newly raised Pannonian troops have proclaimed their Thracian commander Maximinus emperor and are marching on the imperial tent. The emperor and his mother are both in the camp.
+dc240880	Maximinus takes the throne
+7802ed70	Soldier Emperor
+c96b6e57	Promise double pay and calm the army
+f884d261	Break camp and march against the Germans
+35183ba6	Across the Rhine
+38081079	The Year of the Six Emperors
+f61cfae1	Landowners in Africa killed a tax official and proclaimed the governor Gordian, a man of about eighty, who fell together with his son some twenty days later. The Senate then chose Pupienus and Balbinus as emperors and made Gordian's thirteen-year-old grandson Caesar. Maximinus has marched on Italy and is besieging Aquileia without success, and his army is short of food.
+f70fbc89	Maximinus is killed by the troops, and power passes in the end to Philip
+c9133809	Maximinus takes Aquileia
+3e6e8bd7	Iron Rule
+aedfcfec	The Senate pays off both armies and chooses Philip
+b1563a70	The Millennium of Rome
+5abc6bb9	By Varro's reckoning, Rome is a thousand years old this year. Secular games are planned, and thirty-two elephants, ten elk, sixty lions, ten giraffes and a rhinoceros have been gathered. Treasury officials point out that the cost would cover half a year's pay for the Danube legions.
+d6dab99a	Hold the games on the full scale
+10cb0fa1	Hold them on a smaller scale
+b9ad3d84	Give the money to the legions
+8bbc6e0f	The Danube Legions Proclaim Decius
+a05edc04	The Danube legions mutinied, and the senator Decius was sent to restore order, after advising the emperor to choose someone else. On arrival the troops forced the title of emperor on him. Decius has written to Rome promising to lay it down on his return.
+b5da10d4	The letter is not believed, and Decius takes the throne by force
+d040c4a5	Danube Legions
+d7a9c03c	Accept the explanation and make him co-emperor
+e4fd198b	Joint Emperors
+d8f5db89	Send someone else, with a donative for the troops
+d4fccf27	The Battle of Abritus
+6aa58a0c	The Goths have sacked Philippopolis and are withdrawing north with captives and plunder. Decius has caught up with them at Abritus, where his son has been killed by an arrow. The Goths are drawn up in three divisions, the third behind a marsh.
+8f6e7e0f	Order the attack
+e8197d78	The emperor is killed in the marsh, and his body is never found
+e1933630	Halt and wait for the water to go down
+a457d95a	Holding Position
+275ca060	Let them leave with their captives and pay a yearly subsidy
+e3cf28b3	The Plague of Cyprian
+9bd5e9dd	A plague has come from Ethiopia through Egypt and is spreading across the empire. Its victims suffer from red eyes, vomiting and gangrene. According to Bishop Dionysius, Alexandria now has fewer people between fourteen and eighty than it once had between forty and seventy.
+50fa7b8b	Open the public granaries and pay for burials
+65eba7d9	Order sacrifices to the gods throughout the empire and punish those who refuse
+6142b0ea	Allow the churches to care for the sick
+bc22bc7b	Valerian and Gallienus
+11a8cf50	Persia is attacking in the east, and the Rhine and Danube frontiers are under threat at the same time. The senator Valerian, now about sixty, proposes that the empire be divided, with himself ruling the east and his son Gallienus the west.
+a8ea5726	Divide the empire in this way
+7be886bc	Joint Rule of Father and Son
+1b8cfb81	Choose Gallienus alone and have him form a cavalry corps
+e6a81d61	Mobile Cavalry
+f9e83ef5	{0} continues to rule alone
+49e4fc9b	The Siege of Edessa
+a4fb76b3	Valerian has marched to relieve Edessa, but plague has broken out in the army and greatly reduced its strength. Shapur of Persia proposes that the two rulers meet in person, each with only a few attendants.
+8e6ea803	Attend in person, and be taken prisoner
+20c885cb	Send a representative and withdraw the army by night
+6ca496d5	Army Preserved
+23e266b3	Refuse the meeting and give battle
+33bd2925	Battle of Edessa
+c89452b6	Aurelian, Commander of Cavalry
+2a7416b4	Aurelian rose from the ranks and is known for strict discipline; the soldiers' nickname for him is “Hand on Hilt.” Gaul and Palmyra have broken away, dividing the empire into three, and the Danube legions want Aurelian as emperor.
+90012986	Proclaim Aurelian emperor
+07bd8fb5	Armored Cavalry
+0108672e	Restorer of the World
+73098ec4	Appoint him commander in the east
+aa0cde5f	Commander in the East
+7b533a28	Give him no high command
+3e426574	Rome has built no new walls in the centuries since the Servian Wall. The Germans have lately reached deep into Italy, and Aurelian has ordered a wall about nineteen kilometers long around the city. The work falls to the city guilds, and houses, tombs and aqueducts along the line are built into it.
+e4cdc185	Build the whole circuit
+aff63603	The Aurelian Wall
+b52c376b	Build only the gates and towers
+5aec83cc	Gates and Towers
+600137bd	Cancel the work and strengthen the Danube instead
+15d6d0f5	The Lands of Cyrus
+6add645a	{0} claims the inheritance of Cyrus and Darius and has had a map of the old empire drawn. The priest Tansar points out that about half of it now consists of Roman provinces.
+9ee9d3b3	Demand their return, and go to war if refused
+89409a28	Take Nisibis and Carrhae first
+c4ac0029	Press no claim for now and leave it to the next generation
+bf4cf602	The Traitor in Hatra
+74030bff	Hatra is strongly fortified and held out against both Trajan and Severus. According to Arab historians, the daughter of its ruler secretly offered Shapur during the siege to open a gate, on condition of marriage.
+dddbb119	Accept and enter the city by night
+765fead3	Enter the city, then execute her for betraying her father
+4750d960	Send her back and continue the siege
+241920b1	Siege Corps
+d29ff746	The Crowning of Shapur
+27e5516a	Ardashir is now old and plans to crown Shapur as co-ruler during his own lifetime, with coins bearing the portraits of father and son together.
+3ff0f546	Crown him at once and strike the coins
+3c284403	Two Generations of Rule
+abbd4811	Wait another year
+7f1b537a	The Heir in Training
+fcfb082b	First obtain the consent of the seven great houses
+7ba390df	The Audience of Mani
+708b6d9a	Mani has been received by Shapur and has presented the Shabuhragan, which explains the world by the two principles of light and darkness. Mani claims to be the last prophet, after Zoroaster, the Buddha and Jesus. The high priest Kartir objects.
+b7c326d7	Allow him to preach throughout the realm and travel with the court
+6c970448	Religion of Light
+5cec3d6d	Hear him out but forbid preaching
+f3244e3d	Execute him, as the high priest advises
+f4e49cb1	The Peace of Misiche
+354b0d5c	The Romans have been defeated at Misiche. Their emperor died about the time of the battle, and accounts of the cause differ. The new emperor is anxious to return home and offers five hundred thousand denarii for peace.
+2da75459	Take the money and rename Misiche “Victorious Is Shapur”
+aa17d3c0	Take the money and require Rome to leave Armenia
+0c18a0f2	Refuse and march into Syria
+77922eb2	The Surprise of Antioch
+d97bec7a	According to Ammianus, the people of Antioch were at the theater when the Persians arrived and noticed nothing until archers had occupied the heights above.
+86ced20e	Take the city before it can prepare
+33b4578b	Carry off only the craftsmen and performers
+bd4da792	Make a show of force and withdraw
+2e111742	The Captives' Dam
+4de9abb1	The Roman prisoners include many craftsmen and engineers. {0} plans a dam on the Karun that will also serve as a bridge, for irrigation and traffic. Later legend says that the captive Roman emperor took part in the work.
+3c597332	Build the dam and a new city
+fb310df3	Caesar's Dam
+b7819920	Settle them at Gundeshapur to teach and practice medicine
+a93ff674	Gundeshapur
+fe707631	Enroll the best fighters in the army
+58ded32b	Captive Regiment
+0e250266	The Inscription of Kartir
+12453396	The high priest Kartir asks to carve an inscription beside the reliefs of former kings. It would record the founding of sacred fires in every province and the suppression of Jews, Buddhists, Brahmans, Christians and Manichaeans.
+26da57c4	Allow it and support the suppression
+6c90b3ed	One Sacred Fire
+d13782ef	Allow it, but forbid expulsions
+9f6c82a6	Refuse the request
+da5e2a78	The Kushanshah
+1f50a8bd	The commander of Lanshi offers to submit and asks whether the coinage will be changed. {0} agrees to keep the Kushan design, with the Persian king on the front and Shiva and the bull still on the back.
+dfa57a01	Make a prince Kushanshah and march east
+86155a45	Eastern Campaign
+3600be49	Win them over with money
+ba2f6fe8	Leave the east as it is
+82b9caca	The Last Years of the Parthian Kingdom
+6db2a9f8	{0} continues to strike coins as king of Parthia, but many provinces no longer use them. Only four of the seven great houses have answered the summons; the other three have sent gifts and apologies.
+e71a7adb	Fight on with the four houses
+b8f570c8	Army of the Great Houses
+62362523	Ask the king's kin in Armenia for troops
+4ca2751d	Armenian Cavalry
+a628e0d1	Withdraw to the mountains
+0a6ebd71	Holding the Mountains
+ee2745e9	The Last Arsacid King
+840e5aaf	The Arsacids have lost both Ctesiphon and Nisa, and {0} is the only king of the house still reigning. Exiled nobles are arriving and asking for a war of revenge.
+5ee245ef	Go to war with Persia
+6a69fbfe	Exiled Knights
+c980bca2	Take in the exiles but do not go to war
+2224e334	Write to Rome for help
+3ad4e46b	Roman Arms
+e29ff5c0	The Plot of Anak
+af5f2dc6	Anak came as a refugee, claiming to have quarreled with the king of Persia, and has been allowed to hunt with {0}. Armenian histories record that Anak was in fact sent by the Persian king to carry out an assassination.
+98ea6d4a	The guards intervene in time
+fe54058e	The king is badly wounded, and the prince is taken to Rome
+800309f1	Prince's Guard
+fc5b2ab0	Warned in advance, the king tightens security
+9f20ce39	The Roman Garrison at Hatra
+acf2e526	Rome has sent a cohort to help defend the city. Hatra once drove off Trajan and Severus; now Roman troops are quartered inside and have set up Latin inscriptions in the temple of the Sun.
+67f9d4cd	Give them the west gate to defend
+0edacc9a	Roman Cohort
+91850f2f	Let them hold the west gate, but keep the keys
+b2abf925	Ask them to leave
+2531c679	The Siege of Hatra
+028b3682	The Persians have besieged the city for nearly a year. Water and arrows are still sufficient. Attendants report that the daughter of {0} has several times signaled to the enemy from the northwest tower and that the keys to the gate have been moved.
+f1316bbf	Change the locks without comment
+d6690a94	Gates Secured
+a8bbfeda	Assemble the people and reaffirm the defense
+3c2e35e6	Holding Alone
+991a1d27	Send her out to negotiate
+8a5ff970	Rome Confirms the King of Edessa
+ca615651	The Roman emperor has confirmed the royal house of Edessa on its throne, granted the king consular rank and allowed him to go on striking coins. Edessa lies between Rome and Persia, and both powers want it to take a side.
+3c91f4d2	Pay tribute to both powers
+6dd676fb	Repair the walls while the two are at war
+3a77120a	Walls of Edessa
+2985b43d	Have the disciples of Bardaisan write a history of the kingdom
+520d287a	The Raid on Histria
+c6a0aeb9	Histria, a Greek city near the mouth of the Danube, has newly repaired walls but few defenders. Rome has had six emperors within a year, and the frontier is poorly guarded.
+ea29b6c6	Storm the city
+a23678d9	Surround it and demand a yearly payment
+3dab31a3	Attack the Carpi first
+bbb9b7e0	Cniva Crosses the Danube
+827a5bb0	Cniva proposes crossing the Danube in several columns, pushing deep into the Balkans and attacking cities such as Philippopolis. The army can use the roads that the Romans have built.
+7e1c88f2	Cross in several columns
+b4892c53	Army of the Crossing
+ec9b670e	Cross in one column, plunder and withdraw
+8c9e59ff	Do not cross this year
+9c8b7b08	Ambush in the Marsh
+f3d9d0c3	The Roman emperor is leading the pursuit in person. Cniva has divided the army into three. The first two divisions are to feign retreat, while the third waits behind a marsh to draw the enemy in.
+630d56e6	Lure the enemy into the marsh
+3470072d	Battle of the Marsh
+5949dff5	Warn the enemy of the marsh and use it to make peace
+61a139ab	Meet them head-on with the first two divisions
+8881883a	Open Battle
+0b8b05ec	The Goths Cross the Black Sea
+3dd53217	The people of the northern shore are willing to lend ships and crews. Trapezus has strong walls and a doubled garrison, but according to Zosimus the soldiers neglect their duties and spend their days drinking.
+9b3dfe9d	Scale the walls at night with tree trunks
+4991441f	Seize only the ships in the harbor
+0db96a08	Black Sea Raiders
+d85dc620	Bring back the captured clergy and hear them preach
+0b516aa4	Gothic Christians
+561a7d58	The Goths Ask for Ships
+9a7e3e99	The Goths ask for ships to raid the Roman coasts and promise a tenth of the spoils. The royal house has long guarded the northern shore of the Black Sea for Rome, but the Goths are already encamped outside the city of {0}.
+ecb5c5a8	Lend the ships
+cdb82296	Lend only the oldest ships
+d8a82fef	Refuse and scuttle the ships
+68c12de2	The Alemannic Confederation
+282201ee	The tribes have met and agreed on a common name, the Alemanni. The historian Asinius Quadratus explains it as “all men,” meaning that the league is made up of many peoples.
+c3b410e2	Cross the frontier wall together
+726d1ab3	All Men
+2275c4ba	Train cavalry first
+2713f209	Forest Cavalry
+e1de6070	Send men to serve with the Romans and learn their methods
+ecf775b9	Chrocus Turns to Gaul
+14762a09	According to Gregory of Tours, the mother of the Alemannic king Chrocus advised that whoever cannot build better than earlier men should destroy what they built. Chrocus now proposes to march into Gaul and pull down its cities.
+766fc49c	March into Gaul and destroy its cities
+cf36537f	Take only plunder and bring home stone columns
+be225995	Stone Hall of the King
+0b738a73	Rome Abandons the Limes
+faa9c9a3	Roman troops have left the frontier wall between the Rhine and the upper Danube, and the watchtowers stand empty. The fields and ditches south of the wall are intact, and most of the inhabitants have gone.
+dc70c787	Move in and farm the land
+5d380887	Fields South of the Wall
+1423deee	Pull down the towers for their stone
+8f87fb0a	Demand payment from Rome for staying out
+2e372a89	The Marriage of Pipa
+d913079a	The Roman emperor Gallienus asks for Pipa, the king's daughter, and offers part of Upper Pannonia in return. The Romans have not said whether she would be a wife or a concubine.
+2878127e	Agree, with the grant of land recorded in bronze
+5e806558	Agree, on condition that the emperor comes in person
+c336a2dd	Refuse, since her status is unclear
+73eadc40	King of the Great Yuezhi, Friend of Wei
+837d904f	The envoys have returned after nearly two years with a gold seal from Luoyang reading “King of the Great Yuezhi, Friend of Wei.” Some at court hold that a title granted by a foreign state is beneath the crown. The decision rests with {0}.
+14ae0c34	Accept the title and make it known to the Persians
+62a6be23	Accept and ask for more silk
+07aced4e	Return the seal, with the gift of a lion
+bc6c77b8	The Coins of the Kushanshahs
+cd961fed	Merchants have brought new coins from Lanshi. The design is still Kushan, with Shiva and the bull on the back, but the king named on them is a Persian. The lands along the Oxus have evidently passed under Persian rule.
+17421385	March to recover the cities on the Oxus
+7bc4ac5c	Army of the Yabghus
+8d0c62ac	Hold the Khyber Pass
+46849a6d	Defense of the Passes
+e7d655b2	Compete by raising the purity of our own gold coins
+3e9c53a9	Full-weight Gold Coins
+3b140ee4	The Ganges Lands Break Away
+1420db9c	The governor of Mathura has stopped sending reports. The Yaudheyas strike coins reading “Victory to the Yaudheyas,” and the king of Kaushambi is collecting taxes inside the border. Kushan rule on the Ganges now exists only in name.
+2ff06d23	Give up the Ganges and reorganize what remains
+c03b52af	Leaner Administration
+ffedf5a4	Lead a campaign to the Ganges
+d18e654e	Ganges Expedition
+69dbfd49	Marry into the royal houses of the Ganges
+72113393	The Horse Sacrifice of Chamtamula
+4d69c06c	Chamtamula is holding the horse sacrifice, and the horse has passed the hill of Nagarjuna and two of our cities. By custom, stopping the horse is a declaration of war, and letting it pass is recognition of its owner's sovereignty.
+6f0e88fc	Stop the horse
+992a372f	Horse Sacrifice Defied
+f852475a	Let it pass and recognize Chamtamula as king in the east
+36dcea43	Send a mare as a token of goodwill
+510f5cd6	The Abhira Inscription
+30559728	A new inscription in the caves of Nashik records a gift of medicines for the monks and is dated by the regnal years of “King Ishvarasena.” Ishvarasena has taken the royal title and a calendar of his own without any grant from the crown.
+b36fd395	March on Nashik and demand its removal
+2bdcc770	Continue the endowment and take no action
+9b44e6a3	Appoint him great satrap
+0cebe465	The New Era of Ishvaradatta
+7d5422ce	The great satraps have always dated their coins by the Saka era, now in about its 158th year. The coins of Ishvaradatta read “year one” and “year two” instead, a sign that he intends to rule in his own right.
+7e38fd3e	Ishvaradatta takes power and keeps the new era
+f892db00	Put down Ishvaradatta and restore the old era
+00c9e529	Let both coinages circulate
+ff2281a8	Dual Coinage
+097483ec	The Abdication of Sanghabodhi
+6bf1a7a9	Sanghabodhi, a devout Buddhist, refused to have men killed in war and gave up the throne when a kinsman rose in arms. He is now in the forest with a thousand pieces of gold on his head. The Mahavamsa relates that he offered his head to a poor man who had shared a meal with him.
+f34c85ae	Bury him with honor and support the Sangha
+e92031bd	King Sanghabodhi
+7075b8c0	Send men into the forest to bring him back
+ab375156	Withdraw the reward and divide the island between the two
+dc0fd364	The Kalabhras
+5b35f5d9	A people known as the Kalabhras have come down from the hills into the plains. They recognize neither the land deeds of the Brahmans nor the authority of the old kings. Later writers call the period that followed a dark age.
+80a78fe6	Drive them back by force
+d9243022	War on the Hill People
+c6468880	Settle them on waste land
+d8220722	New Settlers
+fe588ee8	Recruit them as soldiers
+4c8be538	Hill Troops
+d2e05cb4	The Embassy of Zhu Ying and Kang Tai
+08a29d92	Lü Dai, Inspector of Jiao Province, has sent Zhu Ying and Kang Tai to the countries of the southern seas, where they record the terrain, products and customs. They hope that Linyi will send tribute and submit as a vassal.
+b9ae2fbb	Send tribute and submit as a vassal
+2755194d	Silk and iron are given in return
+5bd09ee6	Send tribute, but not as a vassal
+0351964b	Keep the envoys for three years and help them complete their records
+8f1b9e3b	The Succession of Pham Hung
+94bf4b12	The line of Qu Lian has no male heir. Pham Hung, a grandson through a daughter, is a strong fighter and archer and on good terms with the king of Funan. Some ministers propose him as king.
+41130e08	Make Pham Hung king
+718206be	Sacrifice to his grandfather first, then enthrone him
+a5f46195	Choose another member of the Qu clan
+e14c9e54	Retainers of the Qu Clan
+67eaa2bb	Battle Bay
+b07e3735	The northern states are at war with one another, and Rinan is lightly defended. In Jiuzhen a woman named Zhao Yu, later known as Lady Trieu, has risen in revolt and asks Linyi to attack at the same time.
+18a5eb54	Agree to attack together
+d89ef924	Elephant Corps
+c5e255cc	Attack from Two Sides
+0518a12d	Advance only as far as Mount Heng
+7723548b	Send war elephants but no troops
+7b1c164a	Musicians for Wu
+fb8d81cb	Fan Zhan plans an embassy to Wu with musicians, glass and aromatic woods. Having seized the throne, he hopes that the embassy will bring recognition abroad and increase trade by sea.
+06da0de7	Send the musicians
+ce886dc3	Sea Trade Route
+7c53282c	Trade ivory for iron
+3ff7eaa6	Send no embassy for now
+d9bf3782	The Revenge of Fan Chang
+9714b275	When Fan Man died, the infant Fan Chang was hidden among the common people. Now twenty years old, Fan Chang has gathered a band of fighters and plans to kill the usurper Fan Zhan to avenge his father.
+5d3694c1	The attempt succeeds, and Fan Chang takes the throne
+f3b02183	The attempt fails, and Fan Chang is killed
+d33ec9eb	Both are killed in turn, and the general Fan Xun takes the throne
+df2c5b10	Kang Tai, an envoy from Wu, praises the country but remarks that it is improper for its men to go unclothed. King Fan Xun is considering an order that all men wear a length of cloth around the waist.
+e8ea308a	The order of the cloth
+0afcb289	Do not compel it, but exempt weavers from tax
+ff45410d	Queen of Wa, Friend of Wei
+1755c796	Nashime has returned from Luoyang. The Wei emperor has named the queen “Queen of Wa, Friend of Wei,” with a gold seal and purple ribbon, and has sent brocades, two five-foot swords and a hundred bronze mirrors, with orders that the gifts be shown to her people.
+785c7c8e	Distribute the mirrors among the chiefdoms
+b3207d83	Store the mirrors and show only the seal
+2e1baa3c	Have craftsmen copy the mirrors
+b6edcf67	Copied Mirrors
+0415f32f	The Yellow Banner
+f95d7ced	Saishi Uetsu went to Daifang Commandery to report the fighting with Kuna. The administrator has sent the officer Zhang Zheng back with an imperial edict, a yellow banner and a proclamation addressed to both sides.
+1b910f2c	March under the yellow banner
+5231cca8	Proclamation and Yellow Banner
+1ae797d1	Ask Zhang Zheng to mediate in Kuna
+0d9a6a93	Place the banner in a shrine
+d90b2fbd	Embassy to Jin
+e86b22f1	Travelers returning by sea report that Jin has replaced Wei and that the era name is now Taishi. Iyo is considering a new embassy with tribute.
+8fa884ad	Send twenty envoys with five thousand white pearls
+37af94a7	Send only a letter
+3ff7eaa6	Send no embassy for now
+06599127	The Mediation of Zhang Zheng
+0e6c8db0	The Wei officer Zhang Zheng has arrived in Kuna and read out a proclamation calling for an end to the war with the queen's country. The party numbers only a few men and brings no troops.
+21e36b35	Receive the envoy courteously and continue the war
+1d595f5f	Ask for trade in iron
+8c75dba9	The Battle of Sado
+caae494b	A Wa fleet lies off the mouth of the Sado and is preparing to land. Uro has studied the wind and proposes using it to burn the enemy ships.
+7bc6f9e5	Set fire to the ships with the wind
+ff0b584e	Ships Burned
+c54eecd5	Wait until they land, then surround them
+7a5dd311	Take payment and let them leave
+fd370af4	Uro's Remark
+acd73e0c	At a banquet for an envoy from Wa, Uro joked that the king of Wa would one day be made a salt worker and the queen a kitchen maid. The king of Wa was furious and has sent an army to demand satisfaction.
+41a32580	Uro goes to the Wa camp to take responsibility
+d3603087	The Wa burn Uro to death
+1c53a00e	Reject the demand and fight
+221c26e7	Apologize and send a hundred shi of salt
+a207bde0	The Accession of Michu
+1de5db18	The king of the Seok clan has no son. Michu belongs to the Kim clan, whose founder is said to have been found in a golden box in the Rooster Forest, and is married to a king's daughter. Some at court propose Michu as king.
+88a9d0af	Choose Michu of the Kim clan
+0e348bfd	Three Royal Clans
+b4de43aa	Choose a distant kinsman of the Seok clan
+223c9f35	Let the Pak, Seok and Kim clans draw lots
+7b74d5e0	The Raid on Lelang
+a915d513	Guanqiu Jian of Wei has attacked Goguryeo together with the troops of Lelang and Daifang, leaving Lelang poorly defended. Goi is considering a raid to carry off people from the border.
+a2feea34	Attack in force and carry off the border people
+42013bff	Send a small party and withdraw before dawn
+441daafc	Guard the border for them and take no one
+ddccacd0	The administrator writes to express thanks
+db51d4e8	The Offices of Baekje
+7199b32b	Goi has created six ministers, the Jwapyeong, and sixteen ranks of office, distinguished by robes of purple, scarlet and blue. A proposed law would make officials who take bribes or steal repay three times the amount and bar them from office for life.
+bbf2a2b7	Introduce the ranks and the law together
+f6af8af8	Six Jwapyeong and Sixteen Ranks
+90d3d82f	Introduce the ranks first
+bc2c7085	Introduce the law first
+a068d5c7	The Battle of Giri Camp
+06f3595a	Officials in Daifang intend to transfer eight chiefdoms of Jinhan to Lelang, and an error in translation has angered the Han. Sinbunhwal has attacked Giri camp, and Gong Zun, Administrator of Daifang, is marching against it.
+463fa81e	Join forces and fight
+f8967eed	Allied Han Army
+1d7c6d21	Change the interpreter and negotiate again
+1c082295	Keep the eight chiefdoms in return for more tribute in cloth
+f5ce4bf3	The Attack on Xi'anping
+c9c3c17c	{0} earlier sent troops to help Wei against Gongsun Yuan. Since Liaodong passed to Wei, relations have cooled. Xi'anping, at the mouth of the Yalu, controls the route between Liaodong and Lelang.
+4d3b9711	Take Xi'anping
+fec89192	Estuary Cut Off
+89eec891	Scout the border under cover of a hunt
+217ebd3e	Send envoys to Luoyang for the New Year
+db3da683	The minister Deungnae repeatedly urged {0} not to make an enemy of Wei and, when ignored, starved himself to death. Guanqiu Jian has now taken Hwando. His troops have orders not to damage the minister's tomb, and the minister's family has been released.
+47256256	Withdraw to Okjeo and leave a rearguard
+7121eb82	Orderly Retreat
+b36e4fc6	Send Nyuyu to feign surrender and kill an enemy general
+febf38c6	Sue for peace and honor Deungnae posthumously
+679b3d72	Xuantu Asks for Grain
+7d4bfddd	Guanqiu Jian is attacking Goguryeo and has sent the Administrator of Xuantu to ask Buyeo for grain. The great envoy Wigeo governs Buyeo. A disloyal uncle and the uncle's son have been put to death and their property confiscated.
+8cdda2a2	Supply the grain and hand over the confiscated property
+aec91214	Supply only the grain
+6b84b94b	Refuse on the ground that the roads are bad
+2ecb5907	Help from Aksum
+55904ffb	Under attack from Saba, the king at Zafar asked Aksum for help. The Aksumite troops who crossed the sea have stayed on and begun to interfere in the collection of taxes.
+3e135575	Attack Saba together with Aksum
+e57f26a7	Allied Troops from Aksum
+a7baec56	Expel the Aksumite troops
+25bf2b15	Give them half the taxes
+40c73d73	The Titles of Shammar
+fda6b549	Shammar has ordered an inscription with the title “King of Saba, Dhu Raydan, Hadramawt and Yamnat.” Hadramawt and Yamnat are not yet under his rule.
+6356cf16	Carve the full title and march to unite the kingdoms
+a2ac452f	Himyarite Army
+9a7fdc1a	Carve only the lands already held
+d8af8368	Carve the full title but do not march yet
+2d30ee13	The Marib Dam Cracks
+a7aa3835	The Marib dam has cracked again. After years of war to the north and south, only half the usual number have answered the call to repair it, and some of the people have begun to move north.
+83fea191	End the war and repair the dam
+844c3f6c	Dam Repaired
+7ceb726e	Repair it after the war
+f52d6f60	All Efforts to the War
+9f6c9de9	Let the people move north and assist them
+fcb26c6d	The Siege of Najran
+a64e8263	The Aksumite governor at Najran has been besieged by the Sabaeans for a hundred and seventy days. Food in the city is nearly exhausted, and a messenger has been sent across the sea for help.
+47dc1871	Send a relief fleet
+6a28f087	Overseas Army
+4980e4fc	Ask Himyar to send troops
+018e3806	Order the garrison to break out and return
+8f98a34b	The First Gold Coins of Aksum
+7434aaf6	According to Manichaean writings there are four great kingdoms in the world: Persia, Rome, Aksum and the land of silk. {0} plans to strike gold coins with the royal name in Greek between two ears of wheat.
+3b4ede39	Strike gold coins
+70ecb760	Aksumite Gold Coins
+99570e34	Strike silver coins with touches of gold
+946c7148	Silver Coins
+ab9aef24	Collect examples of foreign coins first
+b39a9ecd	The Offering at Philae
+21034374	The envoy Pasan has carried ten talents of gold to Philae as an offering to Isis and left an inscription describing the journey. The Blemmyes are increasingly active along the route, and Roman patrols are fewer.
+f16e42b7	Continue the offerings under our own escort
+3fc551d8	Pilgrim Road Guarded
+03a06f2b	Push the border north while it is poorly guarded
+95e5aa6b	Hire the Blemmyes as escorts
+e76b9673	Blemmyes
+051e1392	A Neighbor's Revenge
+69a444e8	The father of a neighboring king was once publicly humiliated here by our late ruler and on his deathbed charged his son with revenge. The son has now arrived before the city with an army.
+330daa74	Defending the Homeland
+7e253d4b	Open the gates, sue for peace and honor the father
+6c4fec15	Ask the monasteries of both states to mediate
+bad7ad64	The Envoy from Jin
+92510ccd	An envoy from the Central Plains has come for the first time in many years. Jin has replaced Wei and will again appoint officials for the Western Regions and issue new seals to every state.
+d080c180	Accept the new seal and send a son to court
+44dd6d0b	Accept the new seal and keep the old one
+cd14ef6f	Decline, citing the power of the Xianbei
+e87704e3	A Memorial and Fine Horses
+55a54e3b	The Book of Jin records that a king of Kangju sent envoys to Luoyang in the Taishi era with a sealed memorial and fine horses. {0} is deciding on the scale of the embassy.
+935fbb08	Send fine horses and ask for titles and gifts
+09cb326a	Send a few horses and trade for iron and silk
+94c2ecb4	Pasture is short; send no embassy
+8350499f	An envoy from the Central Plains asks whether the blood-sweating horses still exist. A groom has brought out one with spots of blood on its shoulder but explains that they come from insect bites. {0} must decide how to answer.
+66c350ea	Say nothing and sell at a high price
+c7010116	Explain the cause and add a gift of grapes
+7c57b36c	Exchange horses for a royal title
+7352c84b	Xianbei Migrants from the East
+1035ba1b	The Xianbei are at war among themselves, and defeated groups are moving west with their herds and asking for pasture here.
+fed1eb5b	Grant them pasture and take them in
+721fc74a	New Herding Subjects
+4fcd0155	Take horses from them and send them on west
+bafa6458	Send men east to learn more
+b8be3aa7	The Goths Move South
+d16633e5	The Goths are moving south from the forests with their families. They live mainly by farming and fight on foot with round shields. Their first groups have reached our pastures.
+80a78fe6	Drive them back by force
+6e27b47d	Lancers
+0d9def7d	Cross the river with the Goths against Rome
+3b925b1d	Intermarry and teach them to ride
+881f7bee	The Caucasus Passes
+5de1d30e	Persia and Rome have both sent envoys, each offering payment for our cavalry to cross the Caucasus passes and attack the other. One of the passes is held by the Iberians.
+d2641668	Take payment from both and raid both
+d9878804	Take the Persian payment
+f35063a4	Take the Roman payment

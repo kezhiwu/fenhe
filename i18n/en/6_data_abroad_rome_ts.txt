@@ -1,0 +1,338 @@
+1a4257b3	The city of seven hills, with about a million people, fed by grain from Egypt and Africa
+a0fe7bcf	Puteoli
+bdd15319	The great port of Campania, where the grain ships from Alexandria unload
+dae67395	Brundisium
+fb0f5bdc	The end of the Via Appia and the crossing point for Greece
+76c3dbb9	Cisalpine Gaul
+16184200	Mediolanum
+efdd8b5f	The chief city of the Po plain, commanding the passes of the Alps
+d6cb8678	Aquileia
+e2ef4bcc	The southern end of the Amber Road, once besieged by the Marcomanni
+b874c662	Ravenna
+515a61a8	Home port of the Adriatic fleet
+b5d51e00	Sicily
+9d76aa66	Syracuse
+fc3c2722	The first Roman province and once its granary
+bd61a805	Sardinia and Corsica
+cc4217a9	Carales
+8d4da493	A place of mines and exile
+9d57bcac	Gallia Lugdunensis
+6e107281	Lugdunum
+2fbd54d8	The council of the Three Gauls meets here, and there is a mint
+5d7940b2	Lutetia
+3c6048dd	A city on an island in the Seine, the old capital of the Parisii
+80dd43f6	Gallia Narbonensis
+5df9b67b	Narbo
+02c98295	The oldest colony in Gaul
+e31420f8	Massilia
+3de2d0cc	The old harbor the Greeks built
+c8fe92d1	Aquitania
+e06e4f49	Burdigala
+f8ec8cff	The wine port at the mouth of the Garonne
+5bb17a61	Gallia Belgica
+0e9944bb	Treveri
+698658e9	A large city on the Moselle that supplies the armies of the Rhine
+ae127ccd	Durocortorum
+206cf967	The capital of the Remi, where eight roads meet
+f7e06a08	Germania Inferior
+0791e6da	Colonia
+5570d999	Agrippina's colony, and base of the Rhine fleet
+deaa0d01	Germania Superior
+dfe56077	Mogontiacum
+6b6c4544	Base of the Twenty-second Legion; the limes lies east of the river
+f5e78588	Argentorate
+e80bb156	Camp of the Eighth Legion
+1693c580	Londinium
+d4dab9c6	A trading port on the Thames, on an island with a foggy climate
+6ed9094b	Isca
+d54b8f37	Base of the Second Legion, watching over the hills of the Silures
+80ef5efd	Eboracum
+f1565db1	Base of the Sixth Legion, with the Wall to its north
+ce80a3e5	Hispania Tarraconensis
+93ac85f1	Tarraco
+e3b7af11	The largest province, where the sun goes down
+85164d0f	Legio
+32b86df0	Base of the Seventh Legion Gemina, with gold mines in the nearby mountains
+79177a29	Toletum
+1f32d19f	A hill town in a bend of the Tagus
+7a6af202	Carthago Nova
+f00e7ce6	It produces silver and fish sauce
+b936810e	Baetica
+ca1d4319	Corduba
+5a151ec1	Olive oil is shipped from here to Rome; the birthplace of Trajan is nearby
+277d729b	Gades
+b7c29c2a	The great harbor beyond the Pillars of Hercules
+ef5af25a	Lusitania
+f2cf9a0d	Emerita
+efb7f8ea	The city of the veterans
+72ed7cc4	Olisipo
+da6a95a6	A harbor on the Atlantic
+55441371	Mauretania
+16f49b66	Volubilis
+9c41110e	Mountains rise above the sea, and the wastes of the Moors lie to the south
+4aa03d8f	Caesarea in Mauretania
+a37008b9	King Juba's old capital, and a naval station
+c84938f5	Numidia
+63c1cb21	Lambaesis
+a0155595	Base of the Third Legion Augusta, which defends the whole of Africa
+17e042aa	Cirta
+f64d1bc0	The old capital of the Numidian kings
+552c04ea	Carthage
+ca3f1b9a	The second city of the West, which supplies two thirds of Rome's grain
+c8625151	Thysdrus
+02c76616	A city grown rich on olive oil
+38f93657	Lepcis Magna
+3ebeae0e	Severus's home town
+8e4822c3	Cyrenaica
+1b3db9da	Cyrene
+25744b57	Raetia
+a7dbc6f3	Augusta Vindelicum
+60620557	The road over the mountains from Italy reaches the Danube here
+996a2f7e	Noricum
+59dfaa7a	Virunum
+ce0d0c3a	Noricum produces iron and is famous for its swords
+f4f4a90f	Pannonia Superior
+243d67fb	Carnuntum
+1cd9c6c1	Base of the Fourteenth Legion Gemina; Marcus Aurelius wrote part of his book here
+71fa5705	Savaria
+6e347528	The center of the provincial cult, on the Amber Road
+b207a242	Pannonia Inferior
+f72dcbcc	Aquincum
+75cb402d	Base of the Second Legion Adiutrix, with the Iazyges on the far bank
+6da76c04	Sirmium
+1bb92227	A key town on the Sava where emperors stay on campaign
+b2d0bf6d	Dalmatia
+83e1952c	Salona
+03bfca53	The chief city of the eastern Adriatic, with gold mines in the mountains
+a62b1440	Moesia Superior
+68f78545	Viminacium
+cf7e80b1	Camp of the Seventh Claudia
+41cf6db4	Naissus
+570c6460	Five roads meet here
+7ed058dc	Moesia Inferior
+95439685	Novae
+94abc087	Camp of the First Italica
+f150be11	Tomis
+25d6db8c	Ovid's place of exile and the first of the cities on the west coast of the Black Sea
+40282cb5	Dacia
+fbf7241d	Sarmizegetusa
+9a87fc0d	A province conquered by Trajan and known for its gold mines
+b0e113d8	Apulum
+7fd8339e	Camp of the Thirteenth Gemina
+c05cc114	Porolissum
+2821fd43	The northern door of Dacia
+927ebb9b	Macedonia
+a6f68c88	Thessalonica
+e9fce908	The Egnatian Way goes straight through the city
+1b58a23f	Achaia
+48d97e5a	Athens
+728f5c85	The chairs of the philosophical schools are paid for by the emperor
+97200946	Corinth
+e5eeadd7	The governor's seat, between two seas
+b002712d	Thrace
+5809ea75	Byzantium
+d356431e	A strong city commanding the strait; besieged from 193, it fell only after nearly three years
+01b4cebc	Philippopolis
+ff49d5f0	Where the Thracians meet
+f5d2ecc8	Crete
+83c69421	Gortyn
+8056c43e	The governor's seat in Crete
+ba847c9f	Asia
+c450909b	Ephesus
+832173fe	The chief city of Asia and the seat of the temple of Artemis
+fc35fa8d	Pergamum
+03eb4bee	The seat of a sanctuary of the god of healing, and the birthplace of Galen
+689608e3	Bithynia and Pontus
+bd8626d5	Nicomedia
+a35d4b86	Chief city of Bithynia
+4d333783	Sinope
+a0d8a021	The old harbor on the south of the Black Sea
+57eaf461	Galatia
+d1e35ff9	Ancyra
+e59f2b68	The Deeds of Augustus are carved on the walls of a temple here
+136791e5	Cappadocia
+70dda402	Caesarea in Cappadocia
+10d07e0e	Known for its horses
+29fd0797	Satala
+5a45480a	Base of the Fifteenth Legion, facing Armenia
+05b5bcac	Melitene
+04af2213	Camp of the Twelfth Fulminata, at the crossing of the upper Euphrates
+2d920188	Cilicia
+8d061da3	Tarsus
+0f76e980	The Cilician Gates lead to Syria; Issus lies to the east
+c77ffdf5	Lycia and Pamphylia
+eaf49a69	Perge
+d14fe675	The great city of Pamphylia
+d45a0ffe	Cyprus
+d6229150	Paphos
+8c7dbaed	The sacred island of Aphrodite, which produces copper
+48d6075e	Antioch
+a5b82ce0	The greatest city of the east, on the Orontes
+10309bed	Zeugma
+96c9cdd8	The bridge of boats on the Euphrates. Camp of the Fourth Scythica
+ad3dfdea	Emesa
+26701d7a	The black stone of the Sun god is worshipped here; the birthplace of Julia Domna
+611e1010	Phoenicia
+532e4fdd	Tyre
+bf8866b1	The city of purple dye
+e68b5e3b	Damascus
+89187fe2	An old oasis city on the edge of the desert
+493e9cc5	Palmyra
+3541f6a1	A caravan city that carries on the trade between two empires
+643d25b3	Syria Palaestina
+83e8ef99	Aelia
+609455cc	The city Hadrian built where Jerusalem had been
+48b3ef10	Caesarea Maritima
+6d1bdc2f	The seat of the governor, on the coast
+b1ae2a08	Bostra
+eb3c1989	Camp of the Third Cyrenaica
+970620a0	Petra
+314845a3	A trading city cut into the rock, from which incense is carried north
+dd14d4f0	Nisibis
+02d4dc8f	A city long disputed between Rome and Parthia
+79da74e5	Dura-Europos
+5b65b285	A frontier city on the Euphrates, with Parthia on the far bank
+9a3751c3	Edessa
+e8a6d736	The house of Abgar has long been its kings, and Syriac is spoken
+d17f5231	Alexandria
+c11391b6	It has the lighthouse and the library, and the grain ships sail from here; the country is the emperor's own property
+2a48640a	Memphis
+7c657e7f	It stands at the head of the Delta, with the pyramids to the west
+5146e023	Coptos
+551eb100	Goods from the Nile boats go on from here by camel to the Red Sea
+b7932398	Berenice
+edf39fbb	A Red Sea port from which ships leave for India every July
+912617f8	Germania
+a786711a	Marobodunum
+e825c100	A royal seat ringed by the mountains of Bohemia
+83b3fe28	Quadi
+6e49f7b5	It lies on both banks of the Morava, and its kings need the approval of Rome
+12154ff6	Hermunduri
+c2eb7e4f	The first of the Germans to be allowed to trade inside Roman cities
+3ba9f58a	Chatti
+f42bbf28	Known for their infantry; warriors may cut their hair only after killing an enemy
+6c2f1664	Frisii
+7dbf52be	They live on mounds along the North Sea coast
+528a5c91	Saxones
+70e6766c	Boat people of the Elbe mouth
+a5772763	Semnones
+414323af	They claim to be the oldest branch of the Suebi and worship in a sacred grove
+3c3190ff	Vandali
+1302c5d9	The Lugian tribes on the Oder
+ceef1a10	Burgundiones
+7a7c6b5d	Between the Vistula and the Oder
+1ad47348	Gothiscandza
+36c63b2f	The place where the Goths landed, rich in amber
+eca3c8bc	Gepidae
+7f30eeb3	Close kin of the Goths, named for arriving late when they crossed the sea
+e811c35d	A people of horsemen on the great plain who wear scale armor of horn
+ca47b469	Carpi
+06128dbb	The free Dacians of the east
+550e007f	Roxolani
+36718b30	Iron riders north of the Danube mouth
+91102d63	Panticapaeum
+6e17b863	A kingdom on both sides of the strait where Greeks and steppe peoples live together and sell grain
+4d0d503c	Chersonesus
+004c7c87	An old Dorian city, now garrisoned by Roman troops
+98c8c855	Olbia
+a21cc76d	A Greek city at the mouth of the Bug
+30495436	Tanais
+237e44a1	It stands at the mouth of the Don, where goods from the steppe are loaded onto ships
+e10483eb	Commodus
+f3eb1d37	Son of Marcus Aurelius; he claimed to be Hercules, fought beasts in the arena and was killed by his household on the last night of 192
+9eac313a	Marcia
+facf6af6	The favorite of Commodus; she pleaded with him in vain and later joined the plot to poison him
+7a4fe9d8	Perennis
+c79525f9	Praetorian prefect who governed the empire for Commodus; accused of treason by the legions of Britain in 185 and killed with all his family
+973de1b9	Cleander
+c6d5ec4c	Loves money
+302a14bd	A chamberlain born a slave who sold offices openly and made twenty-five consuls in one year; put to death after the grain riot of 190
+7a60bb61	Pertinax
+901edac3	A freedman's son and former schoolteacher who rose from centurion to consul; he reigned for eighty-seven days in 193
+a66773c0	Severus
+a8b509cf	Niger
+929cc043	Governor of Syria; proclaimed emperor by the eastern provinces and defeated at Issus
+0e5e8cc7	Albinus
+93d16ef1	Governor of Britain, favored by the Senate for his birth; defeated and killed at Lugdunum
+b151a668	Julianus
+e4abb766	A senator; in 193 he bought the throne at the Praetorian camp and reigned for sixty-six days
+f9aa4512	Laetus
+c8b85fdf	Praetorian prefect; he helped to remove Commodus and raise Pertinax, and later did nothing to save him
+c39cf88d	Pompeianus
+53cc6fbe	A native of Antioch, son-in-law and general of Marcus Aurelius, who refused the throne three times
+ba3e0eee	Marcellus
+b82fc7f3	Governor of Britain, a severe commander who kept his officers at their posts through the night; he dealt the northern tribes heavy defeats
+2d641393	Candidus
+05762dd4	Severus's leading general, who fought at Cyzicus and Nicaea
+ff75c975	Anullinus
+81f1ad45	An old friend of Severus who broke the enemy in a thunderstorm at Issus
+7818c48b	Plautianus
+27f90e0f	A fellow townsman of Severus and praetorian prefect, so powerful that he had more statues than the emperor
+7b0a32c5	Domna
+50a3b051	Daughter of a priest of Emesa, whose horoscope is said to have promised her a king; she gathered scholars at court and is known as the philosopher empress
+6df471de	Caracalla
+fa82f564	Elder son of Severus; he killed his brother to rule alone and later granted citizenship to all free people of the empire
+88ca0e5a	Geta
+baef0bb2	Younger son of Severus; killed by his brother's order, he died in his mother's arms
+478419e0	Dio
+c32cf51a	A native of Bithynia, twice consul, and author of a Roman History in eighty books
+36f44e7d	Galen
+adc5711d	A native of Pergamum, physician to the emperors and author of a great many books
+979ad247	Papinian
+9a621c07	The foremost of the jurists; put to death for refusing to justify Caracalla's murder of his brother
+851f8332	Ulpian
+ad290635	A native of Tyre; about a third of the Digest is taken from his works
+45677d8a	Maesa
+02de2222	Sister of Domna; she restored the Severan dynasty by placing her grandsons on the throne
+0c5b8d60	Macrinus
+a0db6606	A Moor and praetorian prefect; the first emperor who had not been a senator
+8b15355e	Maximinus
+e23ff6ab	A Thracian herdsman by birth, said to have stood over eight feet tall and to have been a prodigious drinker
+0d016259	Gordian
+1b923679	Governor of Africa; he was proclaimed emperor at the age of eighty
+6be6db38	Severus Alexander
+dedf4edd	He came to the throne at thirteen, and his mother decided most affairs of state
+c711f697	Decius
+acb16c4d	Proclaimed by the Danube legions; he died in a marsh fighting the Goths
+4340988d	Philip
+ac495cdc	A native of the province of Arabia; the thousandth year of Rome fell in his reign
+2cf037e5	Valerian
+3c0371ed	A Roman emperor; taken prisoner by the Persian king in 260
+8bedef75	Gallienus
+ce5db862	He created a mobile cavalry force and reigned for fifteen years while the empire was divided
+1baa4082	Aurelian
+57582266	Nicknamed “Hand on Hilt”; he reunited the divided empire in five years
+ac472f1a	Odaenathus
+1f7c2a83	Lord of Palmyra; he drove the Persians back across the Euphrates
+94ca1848	Postumus
+a85a0e86	A Rhine general of humble birth; he founded an empire in Gaul with its own senate and consuls and never marched on Rome
+587fa2a6	Zenobia
+158e69e9	Queen of Palmyra, who claimed descent from Cleopatra
+2f24dd31	Tertullian
+9a608a63	A lawyer and Christian apologist of Carthage with a sharp pen
+d59b036b	Abgar
+d5eac41d	King of Osrhoene, called the Great, who dealt with both empires
+ff2326c1	Bardaisan
+b3bc4f61	A philosopher of Edessa, poet and archer, and author of the Book of the Laws of the Countries
+447145fe	Ariogaesus
+83e48f63	A king chosen by the Quadi themselves; Marcus Aurelius offered a thousand pieces of gold for his capture
+c8c1d5b7	Ballomar
+ccf31a56	King of the Marcomanni, who once led eleven tribes across the Danube and besieged Aquileia
+e94bd93c	Gaiobomarus
+e900e346	King of the Quadi. Killed by Caracalla
+6aba1736	Chrocus
+89e14808	King of the Alemanni; he led an invasion of Gaul
+067442b4	Berig
+1ce05a03	The king who, according to Jordanes, led the Goths across the sea in three ships
+96f11d41	Filimer
+15482ff8	The fifth king of the Goths, who led his people south into Scythia; a bridge broke on the way and the people were divided
+b01a52f1	Ostrogotha
+873988a9	A king of the Goths known for his kindness
+e5df37de	Cniva
+e9ad5d8a	A king of the Goths; at Abritus he defeated and killed the Roman emperor Decius
+1ad1ea0f	Zanticus
+32ce0304	King of the Iazyges, who made peace with Rome and gave eight thousand horsemen
+49638691	Sauromates
+c3437353	King of the Bosporus, styled “friend of Rome,” who drove back the Siraces and the Scythians
+d72fa246	Rhescuporis
+c433c7d0	Son of Sauromates, also styled king of the Tauri

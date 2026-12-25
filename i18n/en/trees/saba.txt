@@ -1,0 +1,160 @@
+# The capital of Saba is Marib, which grew rich on its great dam and on incense. Its kings come from the house of Hamdan in the tribe of Hashid, and have disputed the title King of Saba with Himyar for more than a century. The third volume has three exclusive routes: the federator, the two banks of the dam, or the incense road. The fourth covers Zafar, Shabwa, Yathrib, Aden and Adulis.
+M League of Almaqah | How well Saba, Hashid and Bakil keep the league they made before the god Almaqah. Above 50, irrigation and support gain by it; below 50, both suffer.
+A Pilgrimage to Awwam | In spring people of all the tribes gather at the temple of Awwam and stay for eight days.
+A Tax on Incense | The toll on incense passing through goes up by a tenth, and the caravans resent it.
+A Yearly Work on the Dam | In the dry season every tribe sends men to clear silt and set stones, and the king feeds them. | A Year of Work on the Dam
+O Master of the Dam | Has charge of the north and south sluices and the men who repair them.
+O Qayl of the Highlands | Qayl is the title of a tribal lord. He leads the men of the highlands.
+O Priest of Awwam | Keeps the temple of Almaqah, and writes down the dreams of pilgrims and the answers of the god.
+== The Dam and the Temple | A dam that waters two plains, a Roman army that ran out of water, and two kings with one title | before 184
+* a0 Saba
+" The capital of Saba is Marib, where the mountains meet the desert. It grew rich on incense and on its great dam, and the story of its queen's visit to Solomon is told in many countries. The present kings are of the house of Hamdan and hold Sanaa and Najran as well.
+* a1 The Two Plains
+" The great dam lies across the mouth of Wadi Dhana. It is nearly two thousand feet long and over twenty feet high, of earth faced with stone. A stone sluice at each end leads the mountain water into canals for the northern and southern plains, some twenty-five thousand acres in all.
++ Stone Sluices
+* a2 The Temple of Awwam
+" The temple is eight li southeast of Marib. Its oval wall is half a mile round, and the eight pillars at the gate are each a single stone. Every year people of all the tribes come here and sleep in the temple so that the god may answer them in a dream. The court is full of bronze statues and inscribed stones.
++ Answers in Dreams
+* a3 The Army of Gallus
+" More than two hundred years ago the Roman general Gallus came from the Red Sea with ten thousand men. The Nabataean Syllaeus misled him, and he marched for months through waterless country. He besieged Marsiaba for six days, ran out of water and turned back, with great numbers sick.
++ Six Days and No Water
+* a4 The Federator
+" More than eight hundred years ago Karibil of Saba was called mukarrib, which means federator. He marched out eight times, north to Najran and south to the sea of Aden, and destroyed the kingdom of Awsan. His deeds are carved in the temple at Sirwah.
++ Eight Campaigns
+* a5 The King Who Stays Indoors
+" Strabo says that the king of Saba judges his people inside the palace and may not leave it, because an oracle told the crowd to stone him if he did. The kings of Hamdan lead their own armies and the rule is long forgotten, but lawsuits are still heard in the palace.
++ The Rule Forgotten
+* a6 The Incense Road
+" Frankincense and myrrh come from Hadramawt, pass Marib and Najran, and go north to Gaza in sixty-five stages. Since the Romans learned the monsoon their ships have sailed straight to India, and there is less profit in the road.
++ Sixty-Five Stages
+* a7 Two Kings, One Title
+" The king of Hamdan calls himself King of Saba and Dhu Raydan, and so does the king of Himyar. They have fought for more than a century, each calling the other a pretender, and the highland tribes go over to whichever is winning.
++ King of Saba
+== Alhan and Shair | A pact with Aksum, a flood at the dam, and a marriage with Hadramawt that goes wrong
+* b1 A Pact across the Sea
+" Envoys of Aksum have crossed the sea to propose a pact: the two kings shall make war together and make peace together. The words are still to be read in the temple of Awwam. The tribal lords say that Aksum already holds the coast, and that an ally today may be an enemy tomorrow.
+1 Agree, and carve it in the temple | War and Peace Together
+2 Decline, and guard the coast | Guarding the Coast
+* b2 The Walls of Sanaa
+" Sanaa lies on the high plateau, cool in summer and full of springs, six days from Marib. People later said that Shair Awtar first gave it walls. The king now has a second palace here where the sons of the tribal lords live. He is at Marib in winter and at Sanaa in summer.
++ Walls on the Plateau
+* b3 Horsemen of Najran
+" Najran lies on the southern edge of the desert, with palm groves and deep wells, and every caravan from the north changes its water here. Desert tribesmen are now hired to ride guard. The king gives the horses, and at the end of the year each is rewarded by the number of caravans he has seen through.
++ Caravan Guards
+* b4 Flood at the Dam
+" The two rainy seasons have come together this year. The mountain water pours into Wadi Dhana, the stones of the northern sluice have shifted and the dam is leaking. People say that great rats are gnawing it, but nobody can find any. The farmers of both plains have left their fields for high ground, and grain costs more every day.
++ All the Tribes at Work
+- No Water for the North Plain
+* b5 The Camel That Would Not Be Tamed
+" When Shair was a prince he tried to tame a wild camel. It threw him, and he was not hurt at all. In thanks he gave a statue of himself to the god Samawi in the temple of Watar at Marib, and the stone is still there.
++ Thrown and Not Hurt
+* b6 A Match with Hadramawt
+" Iliazz of Hadramawt has sent to Marib to ask for the king's sister, with a hundred camel loads of frankincense as a gift. If he is accepted there need be no fear for the incense road. If he is refused, more men are needed in the east. The tribal lords do not agree.
+1 Give her to him | Queen at Shabwa
+2 Refuse, and man the border | The Eastern Garrison
+* b7 Quarrel with Shabwa
+" Iliazz has seized caravans from Saba and exchanged envoys with Himyar. History records that Shair Awtar marched east, took Shabwa and its king, and plundered the port of Qana. The generals want war, and the merchants want peace.
+1 March on Shabwa | The March East
+2 Make peace | Caravans Move Again
+* b8 The Work Inscriptions
+" Many stones of the dam are carved with the year of a repair, what it cost, and how many men came to do it. A register is now kept in the same way. How many men each tribe sends, and how much canal it clears, is cut in the stone beside the sluice.
++ Numbers in Stone
+== League, Dam and Road | Three exclusive routes: the federator, the two banks of the dam, or the incense road
+* c1 Mukarrib Once More
+" The four countries of South Arabia have been at war for more than a century, and two houses use the same title. The tribal lords meet in the temple of Awwam and ask the king to be mukarrib again, and to bring Saba, Himyar and Hadramawt together.
++ Mukarrib
+* c2 Men of the Highlands
+" Hashid and Bakil live in the highlands, where every man carries a spear and a dagger. They used to follow their own qayls and stay at home. By the new pact they get half of what is taken, march when the king's army comes, and go home for the harvest.
++ Half the Spoils
+* c3 The Raid on Qaryat
+" An inscription in the temple of Barran tells how Shair Awtar went north into the desert, took Qaryat, captured Rabia king of Kinda, and gave a bronze statue from the spoil to Almaqah. The road there is now opened again, and the tribes of Kinda keep watch for Saba.
++ Outposts in the Desert
+* c4 The Army of Dhu Raydan
+" The king of Himyar has taken the old title as an insult. He is marching north with the men of Zafar and the coast, and says that Marib was his fathers' city. His vanguard is over the pass, and two of the highland tribes have not moved.
++ The Pass Held
+- Two Tribes That Waited
+! A neighboring state sends an army
+* z1 One League of All
+" The lords of every country meet in the temple of Awwam, mark a pillar with the blood of one bull, and agree to use the calendar and measures of Saba. The king is called mukarrib. It is carved beside the old stone at Sirwah, nine hundred years later and in the same letters.
++ One Calendar, One Measure
+* d1 Raising the Dam
+" Sand builds up behind the dam year after year and the water stands higher, and the old dam cannot hold two rainy seasons. The master of the dam asks to raise it to forty-five feet, with five stone spillways, and a long canal to a tank from which the fields are watered.
++ Five Spillways
+* d2 The Dividing Tank
+" A stone canal over half a mile long leads the water to a tank where the sand settles, and fourteen outlets take it to the villages. The width of each is fixed with a bronze rule. The keepers are changed every ten days, and may not give a relative more or less.
++ Measured in Bronze
+* d3 Law of the Two Plains
+" The northern and southern plains go to law over water every year. Each tribe now sends one elder to the sluice, and they settle the order: wheat upstream first, dates downstream after, and in a dry year both plains go without three parts in ten.
++ Council at the Sluice
+* d4 Two Seasons without Rain
+" Neither the spring rain nor the autumn rain has come. There is no water in Wadi Dhana and the mud behind the dam has cracked. The desert tribes are driving their camels and sheep into the two plains, farmers stand guard at the canals with their hoes, and some have been killed. The caravans have gone over to the coast.
++ Wells behind the Dam
+- Fighting at the Canals
+* z2 The Land of Two Gardens
+" The plains north and south of the dam have grown into two great gardens. A woman who walks under the trees with a basket on her head finds it full of fruit when she gets home. Merchants from the north say that there are no flies or scorpions here, and that the land could feed three times its people. Hadramawt buys its wheat here every year.
++ Gardens North and South
+* e1 The Road Reopened
+" Ships fear the reefs and pirates of the Red Sea, and some merchants are coming back to the road. The king proposes to cut the toll at Marib to one part in twenty, to keep water and grain at every station, and to pay for whatever is lost there.
++ One Part in Twenty
+* e2 Wells along the Road
+" North of Najran the wells may be three days apart. Nine new ones are now dug between them and lined with stone. Each has a tower with a lamp at night. The families who keep them pay no tax, and are moved to a new well if theirs runs dry.
++ Nine Lamps
+* e3 Old Nabataean Friends
+" Petra was once the hub of the incense road. It is Roman now, but its merchant houses are still there. Envoys go to Petra and Gaza and agree on two caravans a year. The goods are checked at Marib and sealed with the seal of Awwam, and are not opened again on the way.
++ The Seal of Awwam
+* e4 Aksum on the Coast
+" The army of Aksum holds the Tihama coast, and inscriptions name its governor at Najran. It has now cut the northern road so that all incense must go out through Adulis, and some of the people of Najran have accepted its terms.
++ Driven to the Sea
+- The Northern Road Cut
+! A neighboring state sends an army
+* z3 Lord of the Sixty-Five Stages
+" From Qana to Gaza there are sixty-five stages, each with a well and a lamp. A merchant travels the whole way on one seal in three months. Incense for the temples of Rome and myrrh for the palace of Persia come by this road, and the price at Marib is the price everywhere.
++ One Seal All the Way
+== Mountains, Desert and Two Seas | Zafar and Aden to the south, Shabwa to the east, Yathrib to the north, and Adulis across the water
+* f1 Zafar
+" Zafar is the capital of Himyar. Its palace, called Raydan, stands on the top of a hill with terraced fields all round it. Its king calls himself King of Saba and Dhu Raydan. The Periplus says that by embassies and gifts he is a friend of the Roman emperors.
+? Hold Zafar, or bring relations with Himyar to 40
++ The Palace of Raydan
+* f2 Shabwa
+" Shabwa is the capital of Hadramawt, with hills of salt and many temples inside its walls. Incense may enter by one gate only. The priests take a tenth of it for the god Sayin before any can be sold, and whoever goes another way is severely punished.
+? Hold Shabwa, or bring relations with Hadramawt to 40
++ One Gate Only
+* f3 Yathrib
+" Yathrib lies halfway along the northern road, with fields of black lava all round it and palm groves and tribal forts within. Jews and Arabs live there side by side and stand surety for each other. Whoever holds it holds the caravans from the north.
+? Hold Yathrib, or reach 500 Prestige
++ Forts among the Palms
+* f4 Aden
+" Aden used to be called Arabia the Blessed. The Periplus says that in old times the ships of India dared not go on to Egypt, nor those of Egypt to India, and that the goods of both met here. The harbor lies inside a dead volcano, out of wind and wave.
+? Hold Aden, or reach 600 Prestige
++ Arabia the Blessed
+* f5 Adulis
+" Adulis is on the western shore of the sea, and ivory, tortoiseshell and slaves come down to it from eight days inland. The Periplus says that its lord Zoscales is miserly and always striving for more, but otherwise upright, and well read in Greek.
+? Hold Adulis, or bring relations with Aksum to 40
++ Gate of the Western Shore
+* f6 The Palace of Ghumdan
+" In later times people told of the palace of Ghumdan at Sanaa, twenty stories high. A bronze lion stood at each corner and roared when the wind blew through it, and the roof was a single slab of clear stone, through which one could tell what birds flew over. The palace is now begun, and each tribe brings the stone for one story.
++ The Roar of Bronze Lions
+* f7 Letters on Palm Sticks
+" Saba has two ways of writing. Square letters are for stone. For daily use people scratch a quick hand on palm sticks, and contracts, letters home and debts are all written that way. Every district now has a scribe. Contracts are cut in pairs, and each side keeps one.
++ Split Contracts
+* f8 Highland Terraces
+" The people of the plateau build fields of stone up the hillsides, step above step, and the rain runs down from one to the next. They used to grow sorghum and wheat. Vines and myrrh are now given out as well, and a new step is free of tax for three years.
++ Step by Step
+* f9 Two Enemies at Once
+" Aksum and Himyar were at war with each other. Now each has promised the other land, and both are marching, one up from the coast and one north from Zafar. The desert tribes have taken the chance to raid Najran for its palms and wells.
++ The Two Set Apart
+- The Palms Stripped
+! A neighboring state sends an army
+* z8 King of Four Countries
+" Saba, Dhu Raydan, Hadramawt and the land across the sea have one king, and his title is carved in all four capitals. Envoys come from the city of Solomon to ask how much the old queen ruled, and the scribes answer with the present lists.
++ A Title of Four Countries
+* z9 Peace below the Dam
+" People of every country come to the temple of Awwam, and all leave their daggers at the gate. For ten years nobody below the dam has fought over water, and desert camels drink from the same canal as highland cattle. The king gives another statue, and the inscription says only that there was enough rain that year.
++ One more statue stands in the temple, thanking the god for rain
++ Rain Enough That Year
+V Saba and Aksum agreed to make war and peace together.
+V The king's sister was married to Hadramawt.
+V Saba marched east against Shabwa.
+V The countries of South Arabia met at Awwam under one mukarrib.
+V Below the great dam the two plains became two gardens.
+V From Qana to Gaza merchants went through sixty-five stages on one seal.

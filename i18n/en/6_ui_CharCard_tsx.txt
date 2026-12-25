@@ -1,0 +1,55 @@
+fd6c156a	Regard {0}
+1d78b4ff	fading
+f193e03a	Not yet of age
+01024f5c	Second wife
+a615e2a9	Wife
+f6b9226d	Lives in {0}
+f1d0d390	Living in the country
+79b38a8c	Husband
+78ce0b02	Mother
+13bc78a9	Children
+021a21d9	Tutor
+aa9eb3f6	Not possible now
+3fe000db	At once
+a830a3d1	Person
+9752aad2	Self-cultivation
+6e980e8a	Dealings
+f804f122	Aged {0}
+42f23602	{0} years old
+c54cac30	View of the ruler: {0}
+c531c5d2	Debts of kindness
+1ad87ab7	Owes the ruler a favor
+ba0b6241	Benefactor
+88c26f16	The ruler owes a favor
+357a5803	A hold on them
+1dccf37b	Likes: {0}
+f738cea8	Unknown. It can be learned by visiting, drinking together or investigating.
+50704872	Source
+cd41014c	Origins
+879a0bbf	Faction: {0}
+764d4134	Life
+1a61cc5e	View of the ruler
+0ced2ed5	No dealings between them.
+67ac9611	Close to
+0de997fc	No close friends.
+ba0d1e1d	At odds with
+dfa63bb7	No grudges.
+e4e99322	, another
+3b90b835	days.
+d21970bb	Under way:
+2aa0b15d	Dealings with {0} are still under way:
+dfe5a318	Open
+f772a572	Secret
+94a28d7d	Horses {0} Coin {1}
+e7e3254d	Coin {0}
+3ddf1b58	Horses {0}
+820034a4	{0} days
+df75c6b6	Takes effect at once
+f29039f8	Authority
+f6282d73	Matchmaking
+f8099676	Find a match
+4dd7dbb0	A family is chosen and a go-between sent. Regard rises when the marriage is made, and rises further if a woman of the ruler's clan is given.
+f88962cc	A Clan Bride
+e1544d68	Marriage talks
+18d42580	{0}'s view of {1}
+577f28f9	{0}'s view

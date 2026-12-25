@@ -1,75 +1,68 @@
 c5ca3950	Resources
 86a53247	The Realm
-928d4984	A commandery first feeds its [[pop|people]]; six-tenths of what remains goes to the treasury, four-tenths stays for growth. An army eats 10,000 bushels per thousand men each season, half again when fighting beyond our borders. Grain can go to [[relief|relief]] or to [[settle|settling people]], or be [[trade_grain|sold]] for Coin. Too much in store will rot; see [[storage|Storage]].
-148bdce5	Comes from the taxes and trade of the commanderies: market towns, markets, fisheries and salt, [[goods|goods]] and [[route|trade routes]]. Spent on [[muster|raising troops]], [[upkeep|army pay]], administrators' salaries, hurrying construction, gifts, [[scheme|schemes]], and rewards for officers.
-fa25424f	Men available for service. Drawn from each commandery's population, with more from barracks and military farms. Every thousand soldiers raised costs a thousand Manpower; disband an army and half return.
-cb53ae51	Produced by mines and forges. Every thousand [[arc|archers]] raised costs 10 Iron. Holding an iron source adds more; see [[goods|Goods]].
-b1df45e1	Bred on pastures, counted by the head. Every thousand [[cav|cavalry]] raised costs a thousand horses. Liang, Bing and You provinces and the lands beyond the Wall are rich in horses.
-7d89021a	Produced by academies, commandery towns and idle hands. Spent to research [[tech|statecraft]] and learn [[idea|ideals]], both from one shared pool.
-1fce68f6	Grows a little each season, and more from taking cities, winning battles and [[mission|missions]]. Spent to [[title|ennoble]], [[recruit|summon to office]], [[persuade|urge surrender]], [[rank|rise in rank]], move the capital, and [[scheme|incite defection]]. Prestige beyond what is needed (1,500, plus 500 for each rank) fades by three percent each season.
-227b94c5	Where the realm's heart leans. High Legitimacy raises [[order|Support]] in every commandery and the [[loyalty|Loyalty]] of every officer. [[war|Declaring war]] without just cause, forcing a loyal servant to die, and betraying in-laws all cost Legitimacy.
-a88fe694	Counted in souls, one level to a hundred thousand. More people mean more land worked, more taxes, more Manpower. Growth depends on surplus grain; each commandery town has a limit, raised by building and clearing land.
-2be0b36f	A commandery's labor each season, spent on [[build|construction]]. Population, mines, timber yards and the administrator's Politics all add Works. While a [[wonder|wonder]] is being built, laborers come from every commandery to help.
-89dcddda	From 0 to 100, drifting each season toward a target. The target depends on [[legit|Legitimacy]], the administrator, whether it is homeland, whether it has just changed hands, [[policy|edicts]] and more; long-press a commandery's Support for the details. Below 30, output falls sharply and rivals can [[scheme|incite defection]].
+2fae07e2	Each commandery first feeds its own [[pop|people]]; sixty percent of the surplus goes to the treasury and forty percent to growth. An army eats 10,000 bushels per thousand men each season, and half as much again when fighting abroad. Grain can be used for [[relief|relief]] and [[settle|settlement]], or [[trade_grain|sold]] for Coin. Stores above the limit rot; see [[storage|Storage]].
+9e82b73e	Comes from the taxes and trade of the commanderies: market towns, markets, fisheries and salt works, [[goods|goods]] and [[route|trade routes]]. Spent on [[muster|raising troops]], [[upkeep|army pay]], administrators' salaries, hurrying construction, gifts, [[scheme|schemes]] and rewards for officers.
+077b6270	Men available for service. They come from the population of the commanderies, with more from barracks and military farms. Every thousand soldiers raised costs a thousand Manpower, and half is returned when an army is disbanded.
+972e6312	Produced by mines and forges. Every thousand [[arc|archers]] raised costs 10 Iron. Holding an iron source gives a further bonus; see [[goods|Goods]].
+b1df45e1	Produced by pastures and counted by the head. Every thousand [[cav|cavalry]] raised costs a thousand horses. Liang, Bing and You provinces and the lands beyond the Wall are rich in horses.
+7610c204	Produced by academies, commandery towns and idle hands. Used to research [[tech|statecraft]] and to learn [[idea|ideals]], both from the same pool.
+3afabce5	Grows slightly each season, and is also gained by taking cities, winning battles and completing [[mission|missions]]. Spent to [[title|ennoble]], [[recruit|summon to office]], [[persuade|urge surrender]], [[rank|rise in rank]], move the capital and [[scheme|incite defection]]. Anything above what is needed (1,500, plus 500 for each rank) fades by 3% each season.
+90024747	The right to rule. High Legitimacy raises [[order|Support]] in every commandery and the [[loyalty|Loyalty]] of every officer. [[war|Declaring war]] without just cause, ordering a loyal servant to die and breaking a marriage tie all reduce it.
+20970b48	Counted in people, a hundred thousand to a level. A larger population works more land and yields more tax and Manpower. Growth depends on surplus grain. Each commandery town has a limit, which is raised by building and by clearing land.
+fad68033	The labor a commandery has each season, used for [[build|construction]]. It rises with population, mines, timber yards and the administrator's Politics. While a [[wonder|wonder]] is being built, laborers from every commandery help.
+b72ebf56	From 0 to 100, moving each season toward a target value. The target depends on [[legit|Legitimacy]], the administrator, whether the land is a homeland, whether it has recently changed hands, [[policy|edicts]] and more; long-press a commandery's Support for details. Below 30, output falls sharply and rivals can [[scheme|incite defection]].
 c07e7562	Storage
-1ee766bc	The grain limit depends on how many commanderies you hold and their granary levels. Anything above it rots at fifteen percent a season. Surplus grain is best spent on [[relief|relief]], [[settle|settling people]], or [[trade_grain|selling]].
-8c2dd7a7	About 3,500 cash per thousand men each season. After 200 CE, pay rises with every year that passes and every [[tech|statecraft]] advance beyond the twelfth; by the 260s it is a dozen times what it was at the start. The ledger shows it as "Army pay (military system ×N)".
+7da93b88	About 3,500 cash per thousand men each season. After 200 it rises every year, and again with each [[tech|statecraft]] advance beyond the twelfth; by the 260s it is more than ten times what it was at the start. The ledger shows it as “Army pay (military system ×N).”
 c6e96569	Ledger
-55ef0249	Long-press any resource on the top bar to see each season's income and outgo: green for income, red for spending.
+0c63730e	Long-press any resource on the top bar to see its seasonal income and spending: green for income, red for spending.
 517d8d81	Commanderies and Counties
-c493151f	The realm has 104 commanderies; beneath them lie county towns, passes and forts, with tribes beyond the Wall and in Nanzhong. [[governor|Administrators]] are appointed only at the commandery seat and govern the whole commandery. When one house holds every place in a commandery, it is [[whole_jun|united]].
-ecc4acb7	When the seat, county towns and passes of a commandery all belong to one house: output +10% across the commandery, Support +5.
-35ccaa34	Appointed at the commandery seat; what counts is Politics. High Politics raises the commandery's output and Support, by half again with a government office. Administrators draw a salary.
+03f6a02e	When the seat, county towns and passes of a commandery all belong to one side: output +10% across the commandery, Support +5.
+2f8b28ec	Appointed at the commandery seat; Politics is the ability that counts. High Politics raises output and Support across the commandery, by half as much again where there is a government office. Administrators draw a salary.
 295d80d5	Capital
-54d152c5	Your seat of government. The capital is a great source of grain and better defended. You can [[move_capital|move the capital]] in Decisions.
-50b3b2ff	Spend 200 Prestige to move the capital to another commandery town; the new capital's walls rise one level.
+dbcfcae8	The seat of government, a major source of grain with a stronger garrison. The capital can be [[move_capital|moved]] in Decisions.
+67aca016	Costs 200 Prestige. The capital moves to another commandery town, whose walls rise by one level.
 ea36ca6e	Plots
-919be961	Each commandery has one city and six plots: plain, river valley, hills, mountains, forest, marsh, steppe, lakes and sea. The more people, the more plots are worked. On the land you can clear farmland, pastures, mines, timber yards, fisheries and salt works, market towns and military farms, each upgradable two or three times.
-78ee4c73	In the city you can build walls, barracks, markets, granaries, academies and government offices; on the land, you can clear and improve. Each commandery queues up to three projects, finished season by season with local [[prod|Works]], or hurried with Coin.
-fd09c70e	Open the granaries and hand out 400,000 bushels: Support +15 in this commandery.
-bc6dfa1b	Spend 800,000 bushels and 200,000 cash to settle refugees on new land: Population +100,000 in this commandery. Once every four seasons per commandery.
+42bded4f	Each commandery has one city and six plots, which may be plain, river valley, hills, mountains, forest, marsh, steppe or water. The larger the population, the more plots are worked. Farmland, pastures, mines, timber yards, fisheries and salt works, market towns and military farms can be built on them, each with two or three levels.
+b44344e8	Walls, barracks, markets, granaries, academies and government offices can be built in the city, and the land around it can be cleared. Each commandery queues up to three projects, which are completed season by season with local [[prod|Works]] or hurried with Coin.
+3c4d9780	Costs 400,000 bushels of Grain: Support +15 in the commandery.
+2adaf4ae	Costs 800,000 bushels and 200,000 cash to settle refugees: Population +100,000 in the commandery. Once every four seasons per commandery.
 4bbd9438	Selling and Buying Grain
 edce1d79	Sell: 1,000,000 bushels for 400,000 cash. Buy: 700,000 cash for 1,000,000 bushels.
 24f84be7	Great Clans
-ca70b4b9	Five groups, the Scholar-Gentry, Local Magnates, Military Families, Kin and Consorts, and Daoist Sects, each with its own [[clout|Influence]] and [[estate_app|Favor]]. The devoted grant bonuses, the discontent impose penalties, and the resentful make trouble: storms of criticism, fortified manors breaking away, generals marching off with their troops, kinsmen drifting away, sorcerers stirring revolt.
+cf61e66f	Five groups: the Scholar-Gentry, the Local Magnates, the Military Families, the Kin and Consorts, and the Daoist Sects, each with its own [[clout|Influence]] and [[estate_app|Favor]]. Devoted groups give bonuses, discontented ones penalties, and resentful ones cause incidents: public criticism, manors that break away, generals who leave with their troops, disloyal kinsmen and sectarian risings.
 165d5d59	Group Favor
-b1e87fb4	From −100 to 100, drifting each season toward a target. Above 30 they are devoted, below −30 discontent, below −60 resentful. You may reward them (once every four seasons), lean on them (gain a benefit, lose Favor), or restrain them (cost Legitimacy, suppress Influence).
+6c653f2f	From −100 to 100, moving each season toward a target value. Above 30 the group is devoted, below −30 discontented, below −60 resentful. It can be rewarded (once every four seasons), leaned on (a gain at the cost of Favor) or restrained (costs Legitimacy, lowers Influence).
 056e650a	Influence
-95f9dee4	The five groups share one hundred parts. The greater their Influence, the greater the benefit when devoted, and the greater the harm when discontent. [[policy|Edicts]] and restraint can shift Influence.
-07f1e605	Five kinds, Land, Appointments, Revenue, Military and Teaching, one edict in force for each. Enacting one costs Coin, reaches full effect in four seasons, and edicts of a kind should not be changed again within twelve. Each edict pleases some and angers others; see the likes and dislikes of the [[estates|Great Clans]].
-398af805	Salt, iron, horses, silk and copper each come from certain places. Holding one source grants its benefits: salt aids Support and growth, iron aids attack and Iron, horses aid cavalry and Horses, silk aids Prestige and diplomacy, copper aids Coin. Sources bring in Coin each season, the price rising and falling with supply and demand across the realm.
-28e03a11	Commanderies with a market can open trade routes to our own lands or to houses we are not at war with. You may run one route plus the square root of your total market levels. Income depends on distance, the markets at both ends and population; routes to other houses can carry goods they lack, giving them over thirty percent and warming relations. War cuts the route, and it closes in any season enemy troops press on the border.
-28833566	Relics stand from the start and can be restored once; built wonders require a certain year and that you hold the city, and there is only one in the realm, passing to whoever takes the city. Pay to begin; laborers come from every commandery to help, and you may hurry it with Coin. If another house finishes first, your starting payment is refunded.
+c542fcfa	The influence of the five groups adds up to 100%. The greater it is, the larger the bonus when a group is devoted and the penalty when it is discontented. [[policy|Edicts]] and restraint change it.
+3b2a14e8	There are five kinds: Land, Appointments, Revenue, Military and Teaching, with one edict in force for each. Enacting one costs Coin and takes full effect after four seasons, and it cannot be replaced for twelve. The likes and dislikes of each group are listed under [[estates|Great Clans]].
+fe0aaf7c	Salt, iron, horses, silk and copper each come from certain places. Holding one source gives a bonus: salt for Support and growth, iron for attack and Iron output, horses for cavalry and Horse output, silk for Prestige and diplomacy, copper for Coin. Each source brings in Coin every season at a price that moves with supply and demand.
+14936ffb	Places with a market can open trade routes to other places of our own or of realms we are not at war with. The limit is 1 plus the square root of the total market levels. Income depends on distance and on the markets and population at both ends. Routes to other realms carry goods they lack, give them a little over 30% of the income and improve relations. War ends a route, and it is closed in any season when enemy troops stand at the border.
+86356796	Relics exist from the start and can be restored once. Wonders that must be built require a certain year and possession of the city; there is only one of each in the realm, and it passes to whoever takes the city. The cost is paid at the start, laborers from every commandery help, and work can be hurried with Coin. If another realm finishes first, the starting payment is refunded.
 20cb2816	Auto-build
-a988394e	When on, idle commanderies are given something to build at the end of each season.
-e69de0ed	Three branches, Agriculture, Warcraft and Governance, twelve tiers each, every tier tied to a year. Researching ahead of time grows dearer the earlier you go: a year early costs over a fifth more, five years double, ten years six times over; behind the times, each year makes it five percent cheaper, up to half off. A larger realm pays more. Meeting an [[boost|inspiration]] takes thirty percent off.
-c6c6520b	A particular condition for a statecraft, such as "hold a certain commandery" or "build so many academies." Once met, that statecraft costs 30% less.
-f87b7661	At 2, 6, 10, 14, 18, 23, 28 and 33 statecraft advances, an ideal slot opens. Each slot holds one school of ideals, learned one by one with Learning; master all five for the school's bonus, and master two particular schools for a [[combo|pairing bonus]]. Remove a school and what was learned is lost.
-e4ea6413	A bonus earned only by mastering both schools, such as the Art of War with Mounted Archery for "Iron Horse Through the Line."
-130407df	Pursue one at a time over several seasons. It is complete only when the time has passed and the goal is met. If a condition fails during the pursuit, or the goal becomes impossible (say, a needed person dies), it is abandoned at season's end. Rewards include bonuses, officers who come to serve, elite troops, Grain and Coin, and claims.
-858ed2cb	Fantasy Branches
-48dc7813	Missions marked "Myth" depart from history, such as "The Little Conqueror Lives." Of an "Either" pair, only one path may be taken.
-18ea30c8	Tap a banner on the map to select it; neighboring commanderies it can reach glow green and those it can attack glow red; tap one to give the order. The character on the banner is the general's surname; with no general, it shows foot, horse or bow.
+d6a23679	Three branches, Agriculture, Warcraft and Governance, each with twelve tiers tied to a year. Researching ahead of time costs more: +24% a year early, +200% five years early, +600% ten years early. Behind the times, it costs 5% less for each year, down to −50%. A larger realm pays more. Meeting an [[boost|inspiration]] gives −30%.
+48cb1d13	A particular condition for a statecraft advance, such as holding a certain commandery or building a number of academies. Once it is met, that advance costs 30% less.
+e46d92a9	An ideal slot opens at 2, 6, 10, 14, 18, 23, 28 and 33 statecraft advances. Each slot holds one school of ideals, learned one at a time with Learning. All five ideals of a school together give the school's bonus, and certain pairs of completed schools give a [[combo|pairing bonus]]. If a school is removed, what was learned is lost.
+06b54ef8	A bonus for completing two schools, such as the Art of War and Mounted Archery, which give “Iron Horse Through the Line.”
+1c91c2a4	Tap a banner on the map to select the army. Neighboring places it can move to are marked green and those it can attack red; tap one to give the order. The character on the banner is the general's surname, or foot, horse or bow if there is no general.
 dd0cab79	Battalion
-f697fc99	The unit of formations: one battalion is a thousand men. Troop strength on the map and in panels is always given in men.
-b9676383	Balanced in attack and defense, and the cheapest.
+5738f34d	The unit of organization: one battalion is a thousand men. Strength on the map and in panels is always given in men.
+6ee750da	Balanced in attack and defense, and the cheapest.
 1099c637	Strongest on the walls, a little weaker in attack. Each thousand men cost 10 Iron.
-71e27bba	Strongest charge on plains and steppe, weaker in mountains, forest and marsh. Each thousand riders cost a thousand horses.
-900c9e53	Set how many battalions of foot, bow and horse, then choose the muster point and general, and raise the whole army at once. An army already in our lands can be refilled to its formation in one tap.
-20047e0a	Raised from the nearest places across the realm: each commandery gives a thousand men a season, a thousand more with barracks. Costs Coin and Manpower; archers also cost Iron, cavalry also Horses. Recruit morale depends on [[idea|ideals]] and statecraft.
-26389160	High Command means high strength: each point of Command adds about 3%. An army with no general counts as Command 8. Valor bears on duels and charges in events. The lord may lead troops in person.
+e0c63523	Strongest on plains and steppe, weaker in mountains, forest and marsh. Each thousand riders cost a thousand horses.
+00f4342d	Set the number of battalions of foot, bow and horse, choose a muster point and a general, and the whole army is raised at once. Armies on our own land can be refilled to full strength.
+3d0f1336	Men are raised from the nearest places first: a thousand from each commandery every season, and a thousand more where there are barracks. Costs Coin and Manpower, plus Iron for archers and Horses for cavalry. The morale of recruits depends on [[idea|ideals]] and statecraft.
+2065ff4d	Each point of Command adds about 3% to strength. An army without a general counts as Command 8. Valor matters in duels and charges. The ruler may also lead troops in person.
 dc89dbfe	Morale
-a059ec8c	From 0 to 100. Battle and [[starve|hunger]] drain morale; it recovers each season in garrison. An army with too little morale breaks at the first clash.
-2263eb76	Troops multiplied by troop type, the general's Command, morale, terrain, walls, river crossings and [[supply|supply]]. Only when the attacker's strength exceeds the defender's does the [[siege|siege]] advance.
+a2989b09	From 0 to 100. Battle and [[starve|hunger]] lower it, and it recovers each season in garrison. An army with very low morale breaks as soon as it is engaged.
+c8103a8d	The product of troop numbers, troop type, the general's Command, morale, terrain, walls, river crossings and [[supply|supply]]. The [[siege|siege]] advances only when the attacker's strength exceeds the defender's.
 f77cbfb4	Odds
-ecfd64b8	"Odds N in 10" is a rough measure of confidence; the dice are rolled at season's end. In games set to "Expected," outcomes follow the average.
-51cf406b	Armies meet across the width of the field; the larger side's surplus troops sweep around the flanks, adding up to 80% to its strength. Bearing down with a great host, the many against the few, is the surest advantage.
+d35d2d27	“N in 10” gives the approximate chance of success; the outcome is decided at the end of the season. When the resolution mode is “Expected,” battles follow the average result.
+495eabbb	Armies engage across the width of the battlefield. The surplus of the larger army attacks the flanks and adds up to 80% to its strength.
 dc16edb3	Siege
-cb849851	While the attacker has the upper hand, siege progress builds; when it fills, the city falls. With more than twice the defenders' numbers, the siege creeps forward each season even if the assault stalls, starving the garrison out.
-44af655a	Each level of walls adds 12% to the defenders' strength, and thickens the garrison.
-bb6cd748	Troops permanently stationed in the city, growing with population and walls, more at the capital. When the field army is away, the garrison holds the walls.
+edc2e74b	Each level of walls adds 12% to the defenders' strength and enlarges the garrison.
+7897adf2	Troops permanently stationed in the city. Their number grows with population and walls and is larger at the capital. They defend the city when no field army is present.
 80c0fef6	Defender strength +50%. Forts +25%.
 b8c984b1	River Crossing
-54ed9d51	Attacking across a great river: strength −15%; across a small river, −7%. The River Fleets ideals reduce this.
-cda3a978	Every place can feed only so many troops: local foraging depends on population, plus grain sent from the capital, commandery seats and granaries along our own and our allies' lands, discounted at each step. A besieged city or a raided supply line carries nothing. The Supply map shows how many men each place can feed.
-6faf9443	When a garrison outgrows what the land can feed: some desert each season, morale falls, and in battle strength drops to as little as 70%. Don't pile a great army into one place; build granaries at frontline commandery seats.
+315b3bb9	Attacking across a great river: strength −15%; across a small river: −7%. The River Fleets ideals reduce the penalty.
+c843473e	Each place can support a limited number of troops: local supply, based on population, plus grain sent from the capital, commandery seats and granaries through our own and allied land, which shrinks with distance. Nothing gets through to a besieged city or along a raided supply line. The Supply map shows how many men each place can support.
+1482d424	When troops exceed what a place can support, some desert each season, morale falls, and strength may drop to 70%. Large forces are better spread out, and granaries at frontline seats help.

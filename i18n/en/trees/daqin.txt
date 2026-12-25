@@ -1,0 +1,322 @@
+# Under Commodus favorites ruled and the army grew restless. After his murder at the end of 192 the throne depended on the army, the Senate and the people. The first four volumes run from Commodus to the crisis of the third century. The fifth settles the form of the state by the standing of these three, in three exclusive routes. The sixth covers war in the East, trade by land and sea, and recovery at home.
+M The Legions | The support of the legions for the emperor. Above 50, Morale and Manpower rise; below 50, both suffer. At 70 the Military Monarchy can be established.
+M The Senate | The support of the Senate for the emperor. Above 50, edicts cost less; below 50, they cost more and the governors grow less loyal. At 60 the Principate can be restored.
+M The People | The support of the people of Rome and the provinces. Above 50, Support and market town income rise; below 50, revolts grow more likely. At 70 the Christian Empire can be established.
+A Donative to the Legions | An extra payment is handed out before the standards of each legion.
+A Attend the Senate | The emperor goes to the Senate in person and hears its speeches.
+A Hold the Games | Games are held in the Colosseum and grain tokens are scattered among the crowd.
+S Coins of the Empire | Some missions strike a commemorative coin. The legends are in the original Latin.
+== Commodus | The last emperor of the Antonine house
+* k0 The Antonine House
+" In 180 Marcus Aurelius died of illness on the Danube front. His son Commodus succeeded him, made peace with the Marcomanni and the Quadi and went back to Rome.
+* k1 The Fall of Perennis
+" The Praetorian Prefect Perennis had charge of the government. In 185 the legions of Britain sent fifteen hundred men to Rome to accuse him of plotting to make his son emperor.
+1 Hand him over to the soldiers | The Army's Petition
+2 Reject the charge and send the envoys home | The Prefect in Charge
+* k2 The Deserters' War
+" The deserter Maternus gathered several thousand men and plundered Gaul and Spain. He then slipped into Rome to murder the emperor at the festival of the Great Mother, but was betrayed and taken.
+1 Execute the leaders and strengthen patrols | Provincial Patrols
+2 Pardon the rest and enroll them in the legions | Deserters Enrolled
+* k3 Famine and Cleander
+" Rome ran short of grain in 190. The people blamed the chamberlain Cleander for hoarding it, rushed from the circus to the emperor's villa and demanded his death.
+1 Put Cleander to death to calm the people | Grain Prices Lowered
+2 Open the granaries and spare the favorite | Finance by the Household
+* k4 The City of Commodus
+" Commodus compared himself to Hercules and fought beasts in the arena. He proposed to rename Rome the City of Commodus and to name the twelve months after himself.
+1 Allow the new name | The Roman Hercules
+2 Have his household dissuade him | Advice from the Household
+== The Year of the Five Emperors | From the murder of Commodus to the end of the civil war
+* a0 The Murder of Commodus
+" On December 31, 192, the emperor Commodus was strangled in the palace by the wrestler Narcissus. The Antonine house came to an end, and the throne had no clear heir.
+1 The Senate declares him a public enemy and erases his name | Pertinax succeeds | Damnation of Memory
+2 Announce a natural death and keep his honors | Pertinax succeeds | Old Followers Reassured
+* a1 Pertinax Takes the Throne
+" Pertinax was the son of a freedman. He taught as a young man, rose through the army and the governorships, and was sixty-six when he took the throne. The treasury held one million sesterces, and the guard demanded its customary gift.
+1 Sell the palace furnishings to pay the gift | The Palace Cleared
+2 Refuse the guard | Frugality
+* a2 The Empire at Auction
+" On March 28, 193, the guard murdered Pertinax and offered the throne for sale at its camp. Didius Julianus won with a bid of twenty-five thousand sesterces for each soldier, and the Senate was forced to accept him.
+1 Call the frontier legions against the guard | The Legions to the Rescue
+2 Turn to the Senate and deny his title | The Throne Is Not for Sale
+* a3 Severus Proclaimed
+" On April 9, 193, Septimius Severus, governor of Upper Pannonia, was proclaimed emperor by his army at Carnuntum. The legions of the Danube were the nearest to Italy and the strongest.
++ Severus takes the throne and holds Italy, the Danube, Greece and Africa; Niger and Albinus each hold a part of the empire
++ The Legions of the Danube
+& FIDEI LEG | L | The loyalty of the legions
+* a4 Niger Proclaimed
+" Pescennius Niger, governor of Syria, was well regarded in Rome, and the crowd had called his name in the circus. His army held Syria, and Egypt declared for him.
++ Niger takes the throne and holds Asia Minor, Syria and Egypt; Severus and Albinus each hold a part of the empire
++ The Wealth of the East
+& IVSTI AVG | J | The justice of the emperor
+* a5 Albinus Proclaimed
+" Clodius Albinus, governor of Britain, came from a distinguished family of North Africa. He was close to the Senate and had the support of some of its members.
++ Albinus takes the throne and holds Gaul, Spain and Britain; Severus and Niger each hold a part of the empire
++ Friend of the Senate
+& PROVID AVG | P | The foresight of the emperor
+* a11 The March on Rome
+" When Severus reached the walls of Rome, the Senate sentenced Julianus to death on June 1 and recognized Severus. Julianus had reigned for only sixty-six days.
++ Augustus
+* a6 The Guard Disbanded
+" Severus ordered the Praetorians to parade outside the city without arms, surrounded them with his own legions, disarmed them and banished them a hundred miles from Rome.
+1 Dismiss them all and choose new men from the legions | The New Praetorians
+2 Reprimand them and keep them on | The Old Praetorians
+* a12 The Funeral of Pertinax
+" Pertinax was given a state funeral. Dio records that a wax image lay on the bier, and that a boy with a fan of peacock feathers stood beside it to keep off the flies, as if the emperor still lived.
++ Rightful Succession
+* a13 The Title of Caesar
+" A rival with an army stood at either end of the empire. Severus gave Albinus the title of Caesar to keep him out of the war while he marched east.
+= The other claimants have all fallen
+1 Grant one rival the title of Caesar | The rival not yet at war will stay out of it for three years | Time Gained
+2 Fight on both fronts at once | War with the other claimants | A Quick War
+* a14 East Against West
+" In 194 the army of Severus beat Niger at Issus and the provinces of the East came over. It was here that Alexander had defeated Darius III in 333 BCE.
++ The Provinces Come Over
+* a7 The Grain Supply
+" Rome lived on the grain of Egypt and Africa, and a late fleet meant riots. Fixed sailing dates and new warehouses at the port of Ostia would keep the supply safe.
++ The Grain Supply of Rome
+& ANNONA AVG | A | The grain supply of the emperor
+* a8 The Siege of Byzantium
+" Byzantium stood by Niger and was besieged for nearly three years. Dio records that its women cut their hair to make ropes for the engines. When the city fell its walls were pulled down.
++ Tolls of the Straits
+* a10 The Battle of Lugdunum
+" On February 19, 197, the two sides met at Lugdunum to decide the civil war. Dio records a hundred and fifty thousand men on each side and says that the fortunes of the day changed several times.
+? The other two claimants destroyed or made vassals
++ One Empire Again
+* a9 The Treason of the Senators
+" After the civil war, letters from more than sixty senators were found in the enemy camp. Dio records that Severus released thirty-five of them and put twenty-nine to death.
+1 Execute the twenty-nine senators | Estates Confiscated
+2 Burn the letters and ask no questions | Clemency
+== The Severan House | The army, the Senate and the succession
+* b1 Favor to the Army
+" In 197 Severus raised the soldiers' pay, let them marry and allowed them to wear gold rings. The cost of the army grew sharply and the silver content of the coinage fell.
++ Favor to the Army
+- Lighter Silver
+& VIRTVS MILITVM | M | The valor of the soldiers
+* b2 The Principate Restored
+" After the model of Augustus, the emperor presides over the Senate as first citizen. Major edicts go before it, and the governors are chosen from among its members.
++ First Citizen
+& LIBERTAS AVG | F | The liberty secured by the emperor
+* b3 Ctesiphon Taken
+" In 198 the army of Severus stormed Ctesiphon, the capital of Parthia. Roman armies had entered the city twice before, under Trajan and under Lucius Verus.
++ Spoils of Parthia
+& VICT PARTHICAE | V | Victory over Parthia
+* b4 The Siege of Hatra
+" Hatra commanded the desert trade routes behind strong walls. Herodian records that its defenders hurled jars filled with venomous insects. Severus besieged it twice and failed both times.
++ War in the Desert
+* b5 Domna's Scholars
+" The empress Julia Domna came from the priestly house of Emesa and gathered scholars at court. Philostratus wrote the Life of Apollonius at her command.
++ A Circle of Scholars
+& MATER CASTRORVM | M | The mother of the camps
+* b6 The Jurists
+" Papinian, Ulpian and Paul all sat on the emperor's council. Ulpian defined justice as “the constant and perpetual will to give each man his right.”
++ The Jurists
+* b7 The Building of Leptis Magna
+" Leptis Magna was the birthplace of Severus. He gave it a forum, a basilica and a harbor, and made it one of the most splendid cities of Africa.
++ The Grain Tax of Africa
+* b8 The Power of Plautianus
+" The Praetorian Prefect Plautianus came from the emperor's home town, and his daughter married the elder prince. His power grew until his statues outnumbered and outsized those of the imperial family.
+1 Put Plautianus to death and seize his property | Power Taken Back
+2 Keep him as a check on the prince | Praetorian Prefect
+* b9 Bulla the Brigand
+" The brigand Bulla Felix roamed Italy for two years with six hundred men before he was caught. Dio records that he sent the authorities a message: feed your slaves well, and there will be no brigands.
+1 Give him to the beasts | Brigands Hunted Down
+2 Take his advice and treat slaves better | The Slave Relief Edict
+* b10 Ten Years on the Throne
+" In 202 the emperor celebrated ten years of rule. Dio records ten gold pieces for every citizen on the grain list, and four hundred wild beasts let loose at once from a ship built in the arena.
++ The Ten-Year Festival
+& LAETITIA TEMPORVM | L | The joy of the age
+* b11 The Caledonian War
+" In 208 Severus crossed the sea with his army and marched north against the Caledonians. Dio records that the tribes used cattle and sheep to lure his men into the marshes, and that fifty thousand were lost.
+1 March to the northern end of the island | The Edge of the North
+2 Fall back and repair Hadrian's Wall | The Line of the Wall
+& VICTORIAE BRIT | B | Victories in Britain
+* b12 The Succession
+" On February 4, 211, Severus died at Eboracum. He told his sons to live in harmony, enrich the soldiers and scorn all others. The survival of the dynasty depends on the choice of an heir.
+1 Joint rule by both sons | The Soldiers Enriched | The house of Severus is on the throne
+2 The elder son | Lord of the Camps | The house of Severus is on the throne
+3 The younger son | A Civil Ruler | The house of Severus is on the throne
+4 Adopt the ablest man as heir | An able man is adopted and named heir | Succession by Adoption
+* b13 The Murder of Geta
+" In December 211 Caracalla invited Geta to a reconciliation and had centurions kill him in their mother's arms. He then ordered Geta's name and portraits to be destroyed.
++ Sole Ruler
+- Papinian is put to death for refusing to defend the deed
+* b14 The Elder Son in the Camp
+" The elder prince keeps to the camp, eats and marches with the soldiers to win their support, and refuses to accept his brother. The Senate proposes to divide the empire at the straits.
++ The elder prince accepts the division and moves to the East
++ East and West Divided
+* b15 The Antonine Constitution
+" In 212 Caracalla granted Roman citizenship to almost every free person in the empire. Dio held that he did so to widen the inheritance tax and other revenues.
++ Citizenship for All
+& INDVLGENTIAE AVG | I | The generosity of the emperor
+* b16 The Great Baths
+" The Baths of Caracalla were completed in 216. They could hold some sixteen hundred bathers at a time and had exercise grounds and libraries.
++ Public Baths
+== The Crisis of the Third Century | Barracks emperors, invasion and a divided empire
+* c1 The Barracks Emperors
+" In 235 the legions of the Rhine proclaimed Maximinus, who had risen from the ranks and never entered Rome as emperor. More than twenty men claimed the throne in the fifty years that followed.
++ The Legions Restrained
+* c2 The Millennium of Rome
+" In 248 the emperor Philip celebrated the thousandth year of Rome with the Secular Games, showing thirty-two elephants and rare beasts from many lands in the arena.
++ The Thousand-Year City
+& SAECVLARES AVG | S | The Secular Games
+* c3 The Battle of Abritus
+" In 251 the emperor Decius pursued the Goths who had crossed the Danube and fell in the marshes near Abritus. He was the first Roman emperor to die in battle against a foreign enemy.
+? Lose no province during the crisis
++ “The Goths Settled” (Volume 6)
++ The Danube Line
+! The northern tribes cross the Danube
+* c4 The Plague of Cyprian
+" From 249 a plague spread through the whole empire, and five thousand are said to have died in Rome in a single day. Cyprian, bishop of Carthage, described its symptoms, and it was later named after him.
++ “The Christian Question”
++ Public Medicine
+- Fields Left Waste
+* c5 Valerian Captured
+" In 260 the emperor Valerian was defeated at Edessa and taken by Shapur I of Persia. He was the first Roman emperor to be captured by an enemy, and both ends of the empire soon broke away.
+? Hold on to Antioch or Edessa
++ The Eastern Line
+! A great power of the East attacks
+* c6 The Mobile Cavalry
+" The emperor Gallienus drew cavalry from the legions, formed it into a separate force and stationed it at Mediolanum, to answer alarms on several frontiers at once.
++ The Mobile Cavalry
+* c7 The Queen of Palmyra
+" Zenobia, Queen of Palmyra, ruled the provinces of the East in the name of her son Vaballathus and took Egypt. Her coins placed Vaballathus beside the emperor.
+1 March against her | The East Recovered
+2 Conclude a marriage | A Marriage in the East
+3 Recognize her rule in the East | A Vassal in the East
+* c8 Gaul Recovered
+" In 260 Postumus broke away with Gaul, Britain and Spain. In 274 the Gallic emperor Tetricus surrendered near Châlons, and was later given office in Italy.
++ Gaul Comes Over
+* c9 The Aurelian Walls
+" After Germanic tribes had broken into Italy, Aurelian ordered new walls for Rome in 271. They ran for about nineteen kilometers, and many tombs and aqueducts were built into them.
++ The Aurelian Walls
+& SECVRITAS AVG | S | The security kept by the emperor
+* c10 The Larger Dole
+" Aurelian replaced the grain dole with bread, added pork and olive oil and widened the list of those entitled to it in Rome. These measures became permanent.
++ The Larger Dole
+& VBERTAS AVG | U | Abundance
+* c11 The Revolt of the Mint
+" The silver coin held less than five percent silver, and Aurelian set out to reform the mint. The workers of Rome rose under the treasurer Felicissimus, and seven thousand soldiers died in putting them down.
++ New Coinage
+- Bad Money
+& MONETA AVG | C | The coinage of the emperor
+* c12 Restorer of the World
+" In 274 Aurelian held a triumph in Rome, and his coins named him “Restorer of the World.” After more than ten years of division the empire was one again.
++ Restorer of the World
+& RESTITVTOR ORBIS | R | Restorer of the world
+* c13 The Christian Question
+" By Trajan's rule Christians were not to be sought out, but those accused and convicted were to be punished. They nursed the sick during the plague, and their numbers grew.
+1 Punish them by the old rule | The Old Rule Kept
+2 Bring no more charges | Toleration
+3 Call the bishops to the palace | Questions and Answers
+* c14 The Old Rites Restored
+" The temples of the gods are repaired, and the state festivals and the taking of omens are revived. Jupiter is honored as protector of the empire, and senators still serve as priests.
++ Rites of the Gods
+& IOVI CONSERVATORI | J | To Jupiter the Protector
+* c15 The Unconquered Sun
+" In 274 Aurelian built a temple to the Unconquered Sun in Rome, gave it priests of its own and founded games in honor of the Sun every four years.
++ The Unconquered Sun
+& SOL DOMINVS IMPERII | S | The Sun, lord of the empire
+* c16 Christianity Recognized
+" The persecution ends and the property of the churches is returned. Christians may meet in public and hold office.
++ The Church Feeds the Poor
+- Temple Revenues Ended
+& SPES PVBLICA | H | The hope of the people
+* c17 The Rule of Four
+" In 293 Diocletian set up two Augusti and two Caesars. Each held court in his own quarter of the empire and answered for its frontiers.
++ The Rule of Four
+- Four Courts
+& CONCORDIA AVGG | C | The harmony of the emperors
+* c18 One Emperor
+" There are no colleagues. All power over army and state rests with one man, and every commander acts on his orders.
++ One Emperor
+- Every Matter in Person
+== The Constitution | The foundation on which the empire rests | After reunification
+* z1 The Principate Reborn
+" Emperor and Senate govern together. The Senate must approve the succession, and the army is again under its control.
++ The state becomes a Principate, and succession unrest falls sharply
++ The Roman Peace
+& PAX ROMANA | P | The Roman peace
+* z2 The Military Monarchy
+" The throne rests upon the legions. The emperor lives among his soldiers, and the Senate keeps only its ceremonies.
++ The state becomes a Military Monarchy, and the Morale of every army rises
++ The Soldier Emperor
+& VIRTVS AVG | V | The valor of the emperor
+* z3 The Christian Empire
+" The emperor is baptized, bishops take part in the government, and the Church ties the provinces together. Eusebius records that Constantine saw the sign “By this, conquer” before his battle.
++ The state becomes a Christian Empire, with Christianity as its faith
++ By This, Conquer
+& HOC SIGNO VICTOR ERIS | X | By this sign you shall conquer
+== East and West | War in the East, trade by land and sea, and recovery at home | After a route ending
+* d0 The Gates of Janus Closed
+" By Roman custom the gates of Janus stood open in war and were closed when there was peace on every side. Augustus closed them three times in his reign.
++ Peace on Every Side
+& IANVM CLVSIT | J | He closed the gates of Janus
+* d1 The Monsoon Route
+" Strabo records some hundred and twenty ships sailing each year from the Red Sea ports to India. They went out with the summer monsoon and came home in winter.
++ The Monsoon Route
+* d2 The Price of Silk
+" The Augustan History says that Aurelian's wife asked for a purple silk robe and that he refused, since silk was worth its weight in gold. The Romans still did not know where silk came from or how it was made.
+1 Issue a law against luxury | Luxury Forbidden
+2 Send envoys east to find its source | “The Embassy of Andun”
+* d3 The Embassy of Andun
+" The Book of the Later Han says that in 166 “Andun, King of Da Qin, sent envoys from beyond Rinan with ivory, rhinoceros horn and tortoiseshell.” No Roman source mentions such an embassy.
++ Beyond Rinan
+* d4 Envoys of the Seres
+" Envoys of the Seres reach Rome after three years on the road. Neither side knows the other's language. Letters are exchanged through a chain of Parthian and Kushan interpreters, and trade is agreed.
++ Relations are opened with the realms of the East
++ Trade on the Silk Road
+& SERES | S | The Seres, people of silk
+* d5 A Base in Mesopotamia
+" Earlier campaigns in the East often failed for want of supplies. Roads and granaries are built between Edessa and Nisibis before the army takes up its camps.
++ Granaries of Mesopotamia
+* d6 The Province of Persia
+" The old nobility and taxes of Persia are kept, the Zoroastrian rites are preserved, and a governor holds the land with his legions.
+? Hold Ctesiphon, and two of Susa, Ecbatana, Istakhr and Arbela
++ The Province of Persia
+& PERSIA CAPTA | P | Persia taken
+* d7 The Indus Reached
+" In 326 BCE the army of Alexander marched east through Taxila to the Hyphasis. There the soldiers refused to go on, and he turned back.
++ Ports of the Indus
+& INDIA ADQVISITA | I | India gained
+* d8 A World Empire
+" The empire runs from Britain to the Indus, with the trade of the Mediterranean and the Indian Ocean, and is larger than that of Alexander.
++ A World Empire
+& AETERNITAS IMPERII | E | The eternity of the empire
+* d9 The Great Library Rebuilt
+" The Library of Alexandria was damaged in war after war and its books were scattered. New halls are built, manuscripts are gathered from every land, and each work is copied three times and kept in three cities.
++ The Great Library
+* d10 The Roman Roads Repaired
+" The roads of Rome ran through every province, with a milestone at each thousand paces. Long neglected in the years of war, they are now restored.
++ The Roman Roads
+* d11 Limits on Slave Owners
+" Following the affair of Bulla, owners are forbidden to kill slaves at will and a minimum ration is fixed. Hadrian and Antoninus Pius had passed similar laws.
++ Laws for Slaves
+- Smaller Estate Harvests
+* d12 The Goths Settled
+" Gothic tribes ask to cross the Danube and settle within the empire. In 376 Rome let them in, and its officials robbed them without restraint. Two years later came the battle of Adrianople.
+1 Admit them, with land and a place in the army | Allied Tribes
+2 Forbid the crossing | The Crossings Closed
+* d13 Eternal Rome
+" The roads and the sea lanes are open, the books are gathered again, and legions, Senate and people live at peace. The empire enters a long age of stability.
+? Standing with the Legions, the Senate and the People all at 50 or more
++ Eternal Rome
+& ROMAE AETERNAE | R | To Rome the eternal
+V The new Praetorians were chosen from the legions of the provinces, and Italians no longer filled every place.
+V The Praetorian Guard lasted until 312, when Constantine disbanded it.
+V Twenty-nine senators were put to death and their property went to the treasury.
+V The treasonable letters were burned, and no senator was pursued.
+V The edicts for the relief of slaves later entered the law codes.
+V The property of Plautianus was seized and his statues were taken down everywhere.
+V The garrisons in Caledonia could not hold out, and withdrew to the Wall within a few years.
+V Geta's name was cut out of inscriptions everywhere, and the marks can still be seen.
+V Succession by adoption was restored, and none that followed led to civil war.
+V Caracalla reigned for six years and was assassinated on campaign in the East.
+V In Geta's reign the Senate recovered some of its powers.
+V Zenobia lived in Rome as empress, and the provinces of the East did not break away again.
+V Zenobia was brought to Rome as a captive and later lived at Tibur.
+V Palmyra governed the East as a vassal and paid tribute every year.
+V Tertullian wrote that “the blood of Christians is seed.” Persecution did not stop their growth.
+V The Goths entered the frontier armies, and after some generations spoke Latin.
+V The Senate again appointed the governors of the provinces.
+V The emperors lived with the frontier armies, and Rome was a capital in name only.
+V Sunday became a day of rest, and bishops took part in the affairs of every city.

@@ -2,16 +2,18 @@
 // 名人另有专属特征（关羽赤面长髯、张飞环眼虬髯、诸葛亮纶巾羽扇……）。全部原创，不借任何现成游戏的立绘。
 // 有正式立绘的人用立绘（art.ts），没有的才用这里画的。
 
+import { LENT_FACE } from '../data/abroad/faces';
 import { TRIBE as TRIBES, TRIBE_CHARS } from '../data/tribes';
 import type { Character, GameState } from '../engine/types';
 import { ageOf, yearOf } from '../engine/util';
-import { genFace, nameless } from '../engine/genface';
+import { genFace, ladyFace, nameless } from '../engine/genface';
+import { ART_IDS } from './artlist';
 
 
 type Eye = 'almond' | 'phoenix' | 'round' | 'narrow' | 'calm' | 'female';
 type Brow = 'normal' | 'fierce' | 'silk' | 'thin' | 'flat';
 type Beard = 'none' | 'mous' | 'goatee' | 'short' | 'long' | 'bristle' | 'full';
-type Hat = 'jinxian' | 'yuanyou' | 'mian' | 'wuguan' | 'helmet' | 'lunjin' | 'ze' | 'yellow' | 'dao' | 'topknot' | 'bun' | 'fur' | 'kun' | 'feather' | 'zijin';
+type Hat = 'jinxian' | 'yuanyou' | 'mian' | 'wuguan' | 'helmet' | 'lunjin' | 'ze' | 'yellow' | 'dao' | 'topknot' | 'bun' | 'veil' | 'fur' | 'kun' | 'feather' | 'zijin';
 type Body = 'robe' | 'armor' | 'fur' | 'imperial' | 'dao' | 'female' | 'crane';
 
 export interface Look {
@@ -36,6 +38,8 @@ export interface Look {
   age: number;
   jw: number; // 脸宽微调
   je: number; // 眼位微调
+  bun?: number; // 女子发式：0 高髻步摇 1 堕马髻 2 双环 3 巾帼低髻 4 丫髻（女童）
+  orn?: string; // 簪饰的颜色
   extras: string[]; // fan 羽扇、patch 眼罩、earring 耳环、paint 面纹、bigears 大耳、braid 发辫、feather 雉翎、eunuch
 }
 
@@ -61,7 +65,7 @@ TRIBE.beigongboyu = 'qiang';
 const GARB: Record<string, string> = { man: 'nanman', yue: 'wuhuan', qiang: 'qiang', di: 'qiang', dong: 'dong', xi: 'xi', qi: 'xiongnu', wo: 'dong', nan: 'nanman', zhu: 'xi', qin: 'xi' };
 for (const [id, , , , , , , , , , hint] of TRIBE_CHARS) if (hint) TRIBE[id] = GARB[TRIBES[hint].kind];
 export const TRIBE_OF = (id: string) => TRIBE[id];
-const FEMALE = new Set(['diaochan', 'zhurong', 'beimihu', 'yiyu']);
+const ROBES = ['#B5402E', '#3F5F7F', '#6E7F5A', '#7A3F6A', '#A5792A', '#4F7A78', '#B56A6A', '#5A4F7A', '#8F4A3A', '#48705E'];
 const EUNUCH = new Set(['zhangrang', 'zhaozhong', 'jianshuo']);
 const DAO = new Set(['zhangjiao', 'zhangbao', 'zhangliang', 'zhanglu']);
 const YELLOW = new Set(['bocai', 'zhangmancheng', 'zhaohong', 'hanzhong', 'sunzhong', 'pengtuo', 'buji', 'chengyuanzhi', 'dengmao', 'guanhai', 'peiyuanshao', 'heyi', 'huangshao', 'heman', 'liupi', 'gongdu']);
@@ -137,8 +141,8 @@ export function lookOf(st: GameState, ch: Character): Look {
   const guest = VISITOR[ch.name];
   const r = rng(guest ? ch.name : ch.id);
   const age = ch.status === 'unborn' ? 12 : Math.max(12, ageOf(st, ch));
-  const tribe = TRIBE[ch.id] ?? (/^(xiongnu|xianbei|wuhuan|nanman)/.test(ch.hint ?? '') ? (ch.hint ?? '').replace(/_.*/, '') : TRIBES[ch.fac] ? GARB[TRIBES[ch.fac].kind] : guest?.garb);
-  const female = FEMALE.has(ch.id);
+  const tribe = TRIBE[ch.id] ?? (/^(xiongnu|xianbei|wuhuan|nanman)/.test(ch.hint ?? '') ? (ch.hint ?? '').replace(/_.*/, '') : ch.sex === 'f' ? (ch.kinFac && TRIBES[ch.kinFac] ? GARB[TRIBES[ch.kinFac].kind] : undefined) : TRIBES[ch.fac] ? GARB[TRIBES[ch.fac].kind] : guest?.garb);
+  const female = ch.sex === 'f' || guest?.look.mouth === 'female';
   const F = st.facs[ch.fac];
   const isRuler = !!F && F.alive && F.ruler === ch.id;
   const wu = (ch.war >= 13 && ch.war >= ch.wit) || ch.traits.includes('勇猛') || ch.traits.includes('骑将');
@@ -146,7 +150,7 @@ export function lookOf(st: GameState, ch: Character): Look {
   const ageShift = Math.floor(r() * 10) - 5; // 有人早白头
   const look = age + ageShift + (fame.young ? -12 : 0);
   const hair = look >= 60 ? '#D2CDC3' : look >= 48 ? '#7A746C' : pick(r, ['#1E1A16', '#1E1A16', '#2E241C']);
-  const skin = tribe === 'nanman' ? pick(r, ['#B88458', '#AD7B50']) : tribe ? pick(r, ['#C99A6B', '#C4946A']) : female ? '#F0D6B8' : pick(r, ['#E9C9A2', '#E3BE94', '#EDD2AE', '#DDB48A']);
+  const skin = female ? (tribe === 'nanman' ? '#C99468' : tribe ? pick(r, ['#E0B68A', '#DDB088', '#E8C49C']) : pick(r, ['#F2DCC0', '#F0D6B8', '#EDCFAE'])) : tribe === 'nanman' ? pick(r, ['#B88458', '#AD7B50']) : tribe ? pick(r, ['#C99A6B', '#C4946A']) : pick(r, ['#E9C9A2', '#E3BE94', '#EDD2AE', '#DDB48A']);
   const facColor = F?.color ?? '#8A7E6A';
 
   const L: Look = {
@@ -199,7 +203,19 @@ export function lookOf(st: GameState, ch: Character): Look {
     else L.hat = 'fur';
     if (L.beard === 'goatee' || L.beard === 'long') L.beard = 'full';
   }
-  if (female) { L.hat = tribe === 'nanman' ? 'feather' : 'bun'; L.body = tribe ? 'fur' : 'female'; L.robe = tribe ? L.robe : mix(facColor, '#F4ECDA', 0.45); L.face = 'oval'; L.nose = 0; }
+  if (female) {
+    const far = tribe === 'xi', step = tribe && !far && tribe !== 'nanman' && tribe !== 'dong';
+    L.hat = tribe === 'nanman' ? 'feather' : step ? 'fur' : far ? 'veil' : 'bun';
+    L.body = wu && age >= 18 ? 'armor' : 'female';
+    L.robe = mix(pick(r, ROBES), '#F4ECDA', 0.12 + r() * 0.2); L.halo = mix(L.robe, '#E6DAC0', 0.3);
+    L.face = pick(r, ['oval', 'oval', 'long', 'round']); L.nose = 0; L.jw = 0;
+    L.brow = wu ? 'normal' : pick(r, ['thin', 'thin', 'silk2' as Brow]); if (L.brow === ('silk2' as Brow)) L.brow = 'thin';
+    L.eye = pick(r, ['female', 'female', 'calm']);
+    L.bun = age < 14 ? 4 : age < 20 ? pick(r, [2, 2, 1]) : age >= 45 ? 3 : pick(r, [0, 0, 1, 1, 3]);
+    L.orn = pick(r, ['#C9A227', '#C9A227', '#3E7A5E', '#A8322A', '#E9DFC8']);
+    L.extras = step ? ['braid', 'earring'] : age >= 16 ? ['earring'] : [];
+    if (L.body === 'armor') L.helmColor = undefined;
+  }
   // 在位的主公
   if (isRuler && !tribe && !DAO.has(ch.id) && !female && age >= 16) {
     if (F.rank >= 3) { L.hat = 'mian'; L.body = 'imperial'; }
@@ -488,11 +504,59 @@ function hatSvg(L: Look, g: Geo, back: boolean) {
       return s;
     }
     case 'bun': {
-      if (back) return path(`M${f2(cx - w - 2)},${T + 2} C${f2(cx - w - 6)},${f2(E + 10)} ${f2(cx - w - 4)},${f2(g.C + 6)} ${f2(cx - w - 7)},${f2(g.C + 14)} L${f2(cx + w + 7)},${f2(g.C + 14)} C${f2(cx + w + 4)},${f2(g.C + 6)} ${f2(cx + w + 6)},${f2(E + 10)} ${f2(cx + w + 2)},${T + 2} Z`, L.hair, INK, 0.8);
-      s += `<ellipse cx="${cx - 7}" cy="${T - 11}" rx="7.5" ry="6.5" fill="${L.hair}" stroke="${INK}" stroke-width="1"/><ellipse cx="${cx + 5}" cy="${T - 16}" rx="7.5" ry="7.5" fill="${L.hair}" stroke="${INK}" stroke-width="1"/>`;
-      s += path(`M${f2(cx - w - 1)},${T + 4} C${f2(cx - w - 1)},${T - 8} ${f2(cx + w + 1)},${T - 8} ${f2(cx + w + 1)},${T + 4} Q${cx + 4},${T - 2} ${cx},${T + 3} Q${cx - 4},${T - 2} ${f2(cx - w - 1)},${T + 4} Z`, L.hair, INK, 0.8);
-      s += path(`M${cx + 6},${T - 18} L${cx + 17},${T - 25}`, 'none', '#C9A227', 1.3) + path(`M${cx + 15},${T - 24} l0,6 M${cx + 17},${T - 25} l0,7`, 'none', INK, 0.4);
-      s += `<circle cx="${cx + 15}" cy="${T - 17.5}" r="1" fill="#A8322A"/><circle cx="${cx + 17}" cy="${T - 17.5}" r="1" fill="#3E7A5E"/><circle cx="${cx - 9}" cy="${T - 12}" r="2.2" fill="#A8322A" stroke="${INK}" stroke-width=".4"/>`;
+      const v = L.bun ?? 0, H = L.hair, G = L.orn ?? '#C9A227';
+      if (back) {
+        if (v === 4) return '';
+        if (v === 3) return path(`M${f2(cx - w - 1.6)},${T + 4} C${f2(cx - w - 4)},${f2(E + 4)} ${f2(cx - w - 1)},${f2(E + 11)} ${f2(cx - w + 3)},${f2(E + 13)} L${f2(cx + w - 3)},${f2(E + 13)} C${f2(cx + w + 1)},${f2(E + 11)} ${f2(cx + w + 4)},${f2(E + 4)} ${f2(cx + w + 1.6)},${T + 4} Z`, H, INK, 0.8);
+        const long = v === 2 ? 22 : 15; // 垂在背后的长发
+        return path(`M${f2(cx - w - 1.6)},${T + 2} C${f2(cx - w - 5)},${f2(E + 10)} ${f2(cx - w - 3)},${f2(g.C + 4)} ${f2(cx - w - 5)},${f2(g.C + long)} L${f2(cx + w + 5)},${f2(g.C + long)} C${f2(cx + w + 3)},${f2(g.C + 4)} ${f2(cx + w + 5)},${f2(E + 10)} ${f2(cx + w + 1.6)},${T + 2} Z`, H, INK, 0.8);
+      }
+      const line = H === '#D2CDC3' ? '#9A948A' : '#5A5047';
+      const strands = (d: string) => path(d, 'none', line, 0.45, ' opacity=".9"');
+      // 中分的鬓发，拢向耳后
+      const part = () => path(`M${cx},${T - 9} C${f2(cx - w * 0.9)},${T - 10} ${f2(cx - w - 2.2)},${T - 2} ${f2(cx - w - 1.4)},${f2(E + 1)} C${f2(cx - w * 0.95)},${T + 7} ${f2(cx - w * 0.5)},${T + 3.5} ${cx},${T - 0.5} C${f2(cx + w * 0.5)},${T + 3.5} ${f2(cx + w * 0.95)},${T + 7} ${f2(cx + w + 1.4)},${f2(E + 1)} C${f2(cx + w + 2.2)},${T - 2} ${f2(cx + w * 0.9)},${T - 10} ${cx},${T - 9} Z`, H, INK, 0.8)
+        + strands(`M${cx - 2},${T - 2} C${f2(cx - w * 0.6)},${T - 1} ${f2(cx - w * 0.95)},${T + 3} ${f2(cx - w - 0.8)},${f2(E - 2)} M${cx + 2},${T - 2} C${f2(cx + w * 0.6)},${T - 1} ${f2(cx + w * 0.95)},${T + 3} ${f2(cx + w + 0.8)},${f2(E - 2)} M${cx - 3},${T - 5.5} C${f2(cx - w * 0.7)},${T - 5} ${f2(cx - w)},${T} ${f2(cx - w - 1.4)},${f2(E - 5)} M${cx + 3},${T - 5.5} C${f2(cx + w * 0.7)},${T - 5} ${f2(cx + w)},${T} ${f2(cx + w + 1.4)},${f2(E - 5)}`);
+      const drop = (x: number, y: number) => path(`M${f2(x)},${f2(y)} l0,7 M${f2(x + 2.2)},${f2(y - 0.6)} l0,9`, 'none', INK, 0.4) + `<circle cx="${f2(x)}" cy="${f2(y + 7.6)}" r="1.1" fill="${G}" stroke="${INK}" stroke-width=".3"/><circle cx="${f2(x + 2.2)}" cy="${f2(y + 9)}" r="1.1" fill="#A8322A" stroke="${INK}" stroke-width=".3"/>`;
+      const flower = (x: number, y: number, c: string) => [0, 72, 144, 216, 288].map((a) => `<ellipse cx="${f2(x)}" cy="${f2(y - 2)}" rx="1.3" ry="1.9" fill="${c}" stroke="${INK}" stroke-width=".3" transform="rotate(${a} ${f2(x)} ${f2(y)})"/>`).join('') + `<circle cx="${f2(x)}" cy="${f2(y)}" r="1" fill="#E9C94A"/>`;
+      if (v === 4) { // 丫髻：两个小鬏，系红绳
+        s += both(`<circle cx="${f2(cx + w * 0.85)}" cy="${T - 9}" r="6" fill="${H}" stroke="${INK}" stroke-width="1"/>` + strands(`M${f2(cx + w * 0.85 - 3)},${T - 11} q3,-3 6,0 M${f2(cx + w * 0.85 - 4)},${T - 8} q4,-3 8,0`) + path(`M${f2(cx + w * 0.85 - 4.5)},${T - 4.8} q4,2.6 8,0.4 l1.6,4.6 M${f2(cx + w * 0.85 + 2.6)},${T - 4} l-0.6,4.6`, 'none', '#A8322A', 1.5));
+        return s + part();
+      }
+      if (v === 2) { // 双环
+        const ring = `<ellipse cx="${f2(cx + 8.5)}" cy="${T - 17}" rx="5.4" ry="8.4" fill="none" stroke="${INK}" stroke-width="5.6" transform="rotate(16 ${f2(cx + 8.5)} ${T - 17})"/><ellipse cx="${f2(cx + 8.5)}" cy="${T - 17}" rx="5.4" ry="8.4" fill="none" stroke="${H}" stroke-width="4" transform="rotate(16 ${f2(cx + 8.5)} ${T - 17})"/>`;
+        s += both(ring) + part();
+        s += path(`M${cx - 6},${T - 9} Q${cx},${T - 13} ${cx + 6},${T - 9} L${cx + 5},${T - 6.4} Q${cx},${T - 10} ${cx - 5},${T - 6.4} Z`, G, INK, 0.6) + `<circle cx="${cx}" cy="${T - 9.4}" r="1.5" fill="#A8322A" stroke="${INK}" stroke-width=".4"/>`;
+        return s;
+      }
+      if (v === 1) { // 堕马髻：发髻侧垂一边
+        s += part();
+        s += `<g transform="rotate(-20 ${cx - 9} ${T - 11})"><ellipse cx="${cx - 9}" cy="${T - 12}" rx="13" ry="8" fill="${H}" stroke="${INK}" stroke-width="1"/>${strands(`M${cx - 20},${T - 12} q11,-8 21,-1 M${cx - 19},${T - 9} q10,-7 20,-0.6 M${cx - 15},${T - 6} q7,-4 14,-0.4`)}</g>`;
+        s += path(`M${f2(cx - w - 1)},${T - 5} C${f2(cx - w - 7)},${T + 4} ${f2(cx - w - 2)},${f2(E + 4)} ${f2(cx - w - 4)},${f2(E + 12)}`, 'none', H, 2.6);
+        s += flower(cx + 4, T - 12, L.orn === '#E9DFC8' ? '#F2EADB' : '#C9574A') + flower(cx + 8.5, T - 9, '#E3A79A');
+        s += path(`M${cx - 2},${T - 14} L${cx - 24},${T - 7}`, 'none', G, 1.3) + `<circle cx="${cx - 24}" cy="${T - 7}" r="1.4" fill="${G}" stroke="${INK}" stroke-width=".4"/>`;
+        return s;
+      }
+      if (v === 3) { // 巾帼：低髻束带，额前一枚饰片
+        s += `<ellipse cx="${cx}" cy="${T - 11}" rx="11" ry="6.5" fill="${H}" stroke="${INK}" stroke-width="1"/>` + strands(`M${cx - 9},${T - 12} q9,-6 18,0 M${cx - 8},${T - 9.4} q8,-5 16,0`) + part();
+        s += path(`M${f2(cx - w - 1.8)},${T - 0.5} Q${cx},${T - 9.5} ${f2(cx + w + 1.8)},${T - 0.5} L${f2(cx + w + 1.6)},${T + 3} Q${cx},${T - 5.4} ${f2(cx - w - 1.6)},${T + 3} Z`, mix(L.robe, INK, 0.25), INK, 0.7);
+        s += path(`M${cx - 3},${T - 6.6} L${cx},${T - 9.4} L${cx + 3},${T - 6.6} L${cx},${T - 3} Z`, G, INK, 0.6) + `<circle cx="${cx}" cy="${T - 6.3}" r="1" fill="#A8322A"/>`;
+        return s;
+      }
+      // 高髻步摇
+      s += path(`M${cx - 10},${T - 8} C${cx - 14},${T - 20} ${cx - 9},${T - 31} ${cx + 1},${T - 31} C${cx + 11},${T - 31} ${cx + 13},${T - 19} ${cx + 9},${T - 8} Z`, H, INK, 1);
+      s += strands(`M${cx - 7},${T - 9} C${cx - 10},${T - 20} ${cx - 5},${T - 28} ${cx + 1},${T - 28} M${cx - 3},${T - 9} C${cx - 5},${T - 19} ${cx - 1},${T - 25} ${cx + 3},${T - 25.5} M${cx + 2},${T - 9} C${cx + 1},${T - 18} ${cx + 5},${T - 22} ${cx + 8},${T - 21}`);
+      s += part();
+      s += path(`M${cx - 9.6},${T - 12} Q${cx},${T - 17} ${cx + 9.6},${T - 12} L${cx + 9.2},${T - 9} Q${cx},${T - 13.6} ${cx - 9.2},${T - 9} Z`, G, INK, 0.6);
+      s += path(`M${cx + 5},${T - 18} L${cx + 19},${T - 23}`, 'none', G, 1.4) + drop(cx + 16.5, T - 22) + path(`M${cx - 6},${T - 19} L${cx - 17},${T - 23}`, 'none', G, 1.4) + `<circle cx="${cx - 17}" cy="${T - 23}" r="1.7" fill="#A8322A" stroke="${INK}" stroke-width=".4"/>`;
+      return s;
+    }
+    case 'veil': { // 披巾：一方长巾从头顶垂到肩上，额前一串金叶
+      const V = mix(L.robe, '#F4ECDA', 0.35);
+      if (back) return path(`M${f2(cx - w - 4)},${T} C${f2(cx - w - 9)},${f2(E + 12)} ${f2(cx - w - 8)},${f2(g.C + 6)} ${f2(cx - w - 13)},${f2(g.C + 24)} L${f2(cx + w + 13)},${f2(g.C + 24)} C${f2(cx + w + 8)},${f2(g.C + 6)} ${f2(cx + w + 9)},${f2(E + 12)} ${f2(cx + w + 4)},${T} C${f2(cx + w + 1)},${T - 20} ${f2(cx - w - 1)},${T - 20} ${f2(cx - w - 4)},${T} Z`, V, INK, 1);
+      s += path(`M${f2(cx - w - 3.6)},${f2(E + 3)} C${f2(cx - w - 5)},${T - 22} ${f2(cx + w + 5)},${T - 22} ${f2(cx + w + 3.6)},${f2(E + 3)} C${f2(cx + w + 0.6)},${T + 2} ${f2(cx + w * 0.6)},${T - 7} ${cx},${T - 7} C${f2(cx - w * 0.6)},${T - 7} ${f2(cx - w - 0.6)},${T + 2} ${f2(cx - w - 3.6)},${f2(E + 3)} Z`, V, INK, 1);
+      s += path(`M${f2(cx - w * 0.9)},${T - 2} Q${cx},${T - 9} ${f2(cx + w * 0.9)},${T - 2}`, 'none', L.orn ?? '#C9A227', 1.5);
+      for (let k = -4; k <= 4; k++) s += `<circle cx="${f2(cx + k * w * 0.2)}" cy="${f2(T - 3.6 + k * k * 0.16)}" r="1.25" fill="#D9B23A" stroke="${INK}" stroke-width=".35"/>`;
+      s += path(`M${f2(cx - w - 4)},${f2(E + 6)} Q${f2(cx - w - 7)},${f2(g.C)} ${f2(cx - w - 8)},${f2(g.C + 14)} M${f2(cx + w + 4)},${f2(E + 6)} Q${f2(cx + w + 7)},${f2(g.C)} ${f2(cx + w + 8)},${f2(g.C + 14)}`, 'none', mix(V, INK, 0.45), 0.6);
       return s;
     }
     case 'fur': {
@@ -680,7 +744,7 @@ function render(L: Look) {
   let hz = '';
   for (let k = 0; k < 9; k++) hz += `M${f2(cx + w * 0.5 + k * 2.1)},${C + 2} l14,-30 `;
   s += `<g clip-path="url(#fc)">${path(hz, 'none', INK, 0.5, ' opacity=".22"')}${path(`M${cx - w},${C - 3} Q${cx},${C + 6} ${cx + w},${C - 3}`, 'none', INK, 3, ' opacity=".08"')}</g>`;
-  if (L.hat !== 'kun' && L.hat !== 'feather') s += hairCap(L, g);
+  if (L.hat !== 'kun' && L.hat !== 'feather' && L.hat !== 'bun') s += hairCap(L, g);
   s += wrinkles(L, g);
   // 眉眼
   const ex = w * 0.44;
@@ -714,7 +778,9 @@ export function portraitUri(L: Look, head = false) {
 }
 
 /** 立绘的文件名：过客后来投到帐下，仍用他那张脸；无名之辈用通用立绘 */
-export const artId = (st: GameState, ch: Character) => VISITOR[ch.name]?.id ?? (nameless(ch) ? 'gen_' + genFace(st, ch) : ch.id);
+const PAINTED = new Set<string>(ART_IDS);
+const generic = (f: string) => 'gen_' + f;
+export const artId = (st: GameState, ch: Character) => VISITOR[ch.name]?.id ?? (nameless(ch) ? generic(genFace(st, ch)!) : PAINTED.has(ch.id) ? ch.id : LENT_FACE[ch.id] ?? (ch.sex === 'f' ? generic(ladyFace(st, ch)) : ch.id));
 /** 程序画的像：没有立绘，或立绘载入失败（比如单独打开 HTML、没带 portraits 文件夹）时用 */
 export const drawnFace = (st: GameState, ch: Character, head = false) => portraitUri(lookOf(st, ch), head);
 
@@ -724,7 +790,7 @@ const ZH: Record<string, string> = {
   almond: '杏眼', phoenix: '丹凤眼', round_e: '环眼', narrow: '细长眼', calm: '垂目', female: '秀目',
   normal: '剑眉', fierce: '浓眉倒竖', silk: '卧蚕眉', thin: '细眉', flat: '一字粗眉',
   none: '无须', mous: '八字胡', goatee: '山羊须', short: '短须', long_b: '长髯', bristle: '虬髯', full: '络腮胡',
-  jinxian: '进贤冠', yuanyou: '远游冠', mian: '冕旒', wuguan: '武弁大冠', helmet: '兜鍪（红缨）', lunjin: '纶巾', ze: '帻', yellow: '黄巾', dao: '道冠', topknot: '总发', bun: '高髻步摇', fur: '皮帽', kun: '髡头', feather: '羽冠', zijin: '紫金冠插雉翎',
+  jinxian: '进贤冠', yuanyou: '远游冠', mian: '冕旒', wuguan: '武弁大冠', helmet: '兜鍪（红缨）', lunjin: '纶巾', ze: '帻', yellow: '黄巾', dao: '道冠', topknot: '总发', bun: '高髻步摇', veil: '披巾金叶', fur: '皮帽', kun: '髡头', feather: '羽冠', zijin: '紫金冠插雉翎',
   robe: '交领袍', armor: '鱼鳞甲', fur_b: '皮袍毛领', imperial: '玄衣纁裳', dao_b: '道袍', female_b: '襦裙披帛', crane: '鹤氅',
   fan: '羽扇', patch: '眼罩', earring: '金耳环', paint: '面纹', bigears: '两耳垂肩', braid: '发辫', eunuch: '貂蝉冠饰', feather_x: '帽插羽毛',
 };
@@ -733,7 +799,7 @@ const EN: Record<string, string> = {
   almond: 'almond eyes', phoenix: 'upswept phoenix eyes', round_e: 'large round glaring eyes', narrow: 'narrow eyes', calm: 'calm half-lidded eyes', female: 'graceful eyes',
   normal: 'straight brows', fierce: 'thick angry brows', silk: 'thick silkworm brows', thin: 'thin brows', flat: 'heavy straight brows',
   none: 'clean-shaven', mous: 'thin mustache', goatee: 'goatee', short: 'short beard', long_b: 'very long flowing beard', bristle: 'bristly tiger whiskers', full: 'full beard',
-  jinxian: 'Han scholar-official cap', yuanyou: 'tall noble crown', mian: 'imperial mianguan crown with bead tassels', wuguan: 'Han military cap with pheasant feather', helmet: 'iron helmet with red plume', lunjin: 'silk scarf cap', ze: 'cloth headwrap', yellow: 'yellow headband', dao: 'small Taoist crown', topknot: 'hair in a topknot', bun: 'high hair bun with dangling hairpins', fur: 'fur hat', kun: 'shaved crown with side locks', feather: 'tribal feather crown', zijin: 'purple-gold crown with two long pheasant tail feathers',
+  jinxian: 'Han scholar-official cap', yuanyou: 'tall noble crown', mian: 'imperial mianguan crown with bead tassels', wuguan: 'Han military cap with pheasant feather', helmet: 'iron helmet with red plume', lunjin: 'silk scarf cap', ze: 'cloth headwrap', yellow: 'yellow headband', dao: 'small Taoist crown', topknot: 'hair in a topknot', bun: 'high hair bun with dangling hairpins', veil: 'long veil with gold leaves on the brow', fur: 'fur hat', kun: 'shaved crown with side locks', feather: 'tribal feather crown', zijin: 'purple-gold crown with two long pheasant tail feathers',
   robe: 'cross-collared robe', armor: 'lamellar armor', fur_b: 'leather robe with fur collar', imperial: 'black imperial robe with red trim', dao_b: 'Taoist robe', female_b: 'Han dress with silk shawl', crane: 'white crane-feather cloak',
   fan: 'holding a white feather fan', patch: 'eye patch over left eye', earring: 'gold earrings', paint: 'red face paint', bigears: 'very long earlobes', braid: 'braids', eunuch: 'eunuch court ornament', feather_x: 'feather in cap',
 };

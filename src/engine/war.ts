@@ -1,43 +1,27 @@
 // 军事：移动、征兵、战斗（沿用 v1 的阵地宽度、包抄、固守公式，改成按郡结算）
-import { HOME_TRIBE } from '../data/tribes';
-import { OPEN_TERRAIN, TERRAIN, UNITS } from './content';
+import { setOwner } from './land';
+import { homeFall } from './home';
+import { HILLY, OPEN_TERRAIN, TERRAIN, UNITS } from './content';
 import { mod, modsOf } from './mods';
 import { crossing, neighbors } from './map';
 import { PEACE, RULES as R } from './rules';
 import { alienAt } from './supply';
 import type { Army, BattleReport, BattleTac, County, FacId, GameState, Side, UnitType } from './types';
-import { addScore, allied, armiesAt, atWar, canPass, char, county, countiesOf, facName, hasTrait, log, rand, size, turnOf } from './util';
-import { scenarioById } from '../data/scenarios';
+import { addScore, allied, armiesAt, atWar, char, county, countiesOf, facName, hasTrait, log, rand, scaleArmy, size } from './util';
 import { kill, vacate } from './life';
 import { canDrift, drift } from './guest';
 import { supplyBattle, supplyTick } from './supply';
 import { engage } from './tactics';
 import { tell } from './tale';
 import { tally } from './annals';
+import { corpsEdge, joinCorps } from './corps';
+import { destined } from './facts';
+import { recruitCost, recruitLimit, canEnter, onRoad, garrison } from './field';
 
 /** 关隘、营垒的守方加成 */
 export const siteDef = (c: County) => (c.kind === 'pass' ? 1 + R.passDef : c.kind === 'fort' ? 1 + R.fortDef : 1);
 
-export function canEnter(st: GameState, a: Army, to: string): 'move' | 'attack' | null {
-  if (!neighbors(a.loc).includes(to)) return null;
-  const c = county(st, to);
-  if (c.owner === a.fac || allied(st, a.fac, c.owner)) return 'move';
-  if (c.owner === 'none' || atWar(st, a.fac, c.owner)) return 'attack';
-  return canPass(st, a.fac, c.owner) ? 'move' : null;
-}
 
-export function garrison(st: GameState, c: County) {
-  const f = st.facs[c.owner];
-  let n = R.garrisonBase + c.pop * R.garrisonPerPop + (c.blds.walls ?? 0) * R.garrisonPerWall;
-  if (f && f.capital === c.id) n += R.garrisonCapital;
-  if (c.kind === 'pass') n += 1.5;
-  if (c.kind === 'fort') n += 1;
-  if (c.kind === 'tribe' && HOME_TRIBE[c.id] === c.owner) n = Math.max(n, 2.5 + c.pop * 0.8 + (f?.capital === c.id ? 1.5 : 0)); // 部众守自家山谷，人人皆兵
-  if (c.owner === 'none') n = c.kind === 'tribe' ? 3 + c.pop : 1 + c.pop * 0.3;
-  if (f?.rebel) n *= 0.5; // 叛军守不住城
-  if (f) n *= 1 + mod(st, f, 'garrison');
-  return n;
-}
 
 const leadF = (lead: number) => 1 + R.leadBonus * (lead - 10);
 const moraleF = (m: number) => 0.5 + 0.5 * Math.max(0, Math.min(100, m)) / 100;
@@ -78,25 +62,27 @@ export function strength(st: GameState, F: Force, role: 'att' | 'def', c: County
 function applyLoss(F: Force, loss: number) {
   if (F.n <= 0) return;
   const k = Math.min(1, loss / F.n);
-  for (const a of F.armies) { a.inf *= 1 - k; a.cav *= 1 - k; a.arc *= 1 - k; }
+  for (const a of F.armies) scaleArmy(a, 1 - k);
 }
 
-/** 一个郡上的一场战斗 */
-export function battleAt(st: GameState, c: County, attackers: Army[], rep: BattleReport[], tac = false): void {
+/** 一个郡上的一场战斗。k 是这一阵抵得上一季的几分之几：按季走的局是 1，日历制每旬打一阵，只算一小份 */
+export function battleAt(st: GameState, c: County, attackers: Army[], rep: BattleReport[], tac = false, k = 1): void {
   const attFac = mainFac(attackers);
-  const defenders = armiesAt(st, c.id).filter((a) => (a.fac === c.owner || allied(st, a.fac, c.owner)) && a.order.k !== 'attack' && size(a) > 0.05);
+  const defenders = armiesAt(st, c.id).filter((a) => (a.fac === c.owner || allied(st, a.fac, c.owner)) && a.order.k !== 'attack' && !onRoad(a) && size(a) > 0.05);
   const gar = garrison(st, c);
   const A = force(st, attFac, attackers);
   const D = force(st, c.owner, defenders, gar);
   const fa = st.facs[attFac], fd = st.facs[c.owner];
   const sa = strength(st, A, 'att', c), sd = strength(st, D, 'def', c);
   const mods: { label: string; v: number }[] = [];
-  let Ea = sa.E, Ed = sd.E * R.defenseBonus;
+  const xa = corpsEdge(attackers, A.n, 'att', c, D), xd = corpsEdge(defenders, D.n, 'def', c, A);
+  let Ea = sa.E * xa.k, Ed = sd.E * R.defenseBonus * xd.k;
+  mods.push(...xa.labels, ...xd.labels);
   mods.push({ label: '守方', v: R.defenseBonus });
   const tdef = TERRAIN[c.terrain].def;
   if (tdef) { Ed *= 1 + tdef; mods.push({ label: `地形（${TERRAIN[c.terrain].name}）`, v: 1 + tdef }); }
   const walls = c.blds.walls ?? 0;
-  if (walls) { const w = 1 + walls * R.wallBonus * Math.max(0, 1 - mod(st, fa, 'wallPierce')); Ed *= w; mods.push({ label: `城墙 ${walls} 级`, v: w }); }
+  if (walls) { const w = 1 + walls * R.wallBonus * Math.max(0, 1 - mod(st, fa, 'wallPierce') - xa.wall); Ed *= w; mods.push({ label: `城墙 ${walls} 级`, v: w }); }
   const sd2 = siteDef(c);
   if (sd2 > 1) { Ed *= sd2; mods.push({ label: c.kind === 'pass' ? '关隘' : '营垒', v: sd2 }); }
   const dm = mod(st, fd, 'def');
@@ -106,7 +92,8 @@ export function battleAt(st: GameState, c: County, attackers: Army[], rep: Battl
   const cr = fromLocs.map((l) => crossing(l, c.id)).find((x) => x);
   if (cr) {
     const k = cr === '海' ? (hasTrait(gA, '水战') ? 0.88 : R.sea) : hasTrait(gA, '水战') ? 1 : cr === '河' || cr === '江' ? R.riverMajor : R.riverMinor;
-    Ea *= k; mods.push({ label: hasTrait(gA, '水战') ? `渡${cr}（${gA!.name}善水战）` : `渡${cr}`, v: k });
+    const kx = k + (1 - k) * xa.cross;
+    Ea *= kx; mods.push({ label: hasTrait(gA, '水战') ? `渡${cr}（${gA!.name}善水战）` : `渡${cr}`, v: kx });
     if (hasTrait(gD, '水战') && cr === '江') { Ed *= 1.1; mods.push({ label: `${gD!.name}善水战`, v: 1.1 }); }
     const rv = mod(st, fa, 'river');
     if (rv) { Ea *= 1 + rv; mods.push({ label: '舟师', v: 1 + rv }); }
@@ -114,6 +101,12 @@ export function battleAt(st: GameState, c: County, attackers: Army[], rep: Battl
   if (hasTrait(gA, '勇猛')) { Ea *= 1.08; mods.push({ label: `${gA!.name}勇猛`, v: 1.08 }); }
   if (hasTrait(gA, '骑将') && OPEN_TERRAIN.has(c.terrain) && A.cav > 0) { Ea *= 1.1; mods.push({ label: `${gA!.name}善用骑兵`, v: 1.1 }); }
   if (hasTrait(gD, '善守')) { Ed *= 1.15; mods.push({ label: `${gD!.name}善守`, v: 1.15 }); }
+  // 山地作战：山岳、丘陵、林地里才用得上
+  if (HILLY.has(c.terrain)) {
+    const ha = mod(st, fa, 'hill'), hd = mod(st, fd, 'hill');
+    if (ha) { Ea *= 1 + ha; mods.push({ label: '攻方习于山地', v: 1 + ha }); }
+    if (hd) { Ed *= 1 + hd; mods.push({ label: '守方习于山地', v: 1 + hd }); }
+  }
   const am = mod(st, fa, 'att');
   if (am) { Ea *= 1 + am; mods.push({ label: '攻方方略理念', v: 1 + am }); }
   const adv = char(st, fa?.advisor);
@@ -143,30 +136,30 @@ export function battleAt(st: GameState, c: County, attackers: Army[], rep: Battl
   }
   const back = !!im?.retreat; // 空城计：攻军自退，没打起来
   const d = back ? -0.3 : (Ea - Ed) / (Ea + Ed || 1);
-  const lossA = back ? 0 : R.casualtyRate * Ed * (im?.lossA ?? 1), lossD = back ? 0 : R.casualtyRate * Ea * (D.n > 0 ? 1 : 0) * (im?.lossD ?? 1);
+  const lossA = back ? 0 : k * R.casualtyRate * Ed * (im?.lossA ?? 1), lossD = back ? 0 : k * R.casualtyRate * Ea * (D.n > 0 ? 1 : 0) * (im?.lossD ?? 1);
   applyLoss(A, lossA);
   const gLoss = Math.min(lossD, D.n);
   applyLoss(D, gLoss * (D.n - D.garrison) / (D.n || 1));
-  for (const a of attackers) a.morale = Math.max(0, a.morale - R.moraleBattleBase - (d < 0 ? R.moraleLoserExtra * -d : -R.moraleWinner));
-  for (const a of defenders) a.morale = Math.max(0, a.morale - R.moraleBattleBase - (d > 0 ? R.moraleLoserExtra * d : -R.moraleWinner));
+  for (const a of attackers) a.morale = Math.max(0, a.morale - k * (R.moraleBattleBase + (d < 0 ? R.moraleLoserExtra * -d : -R.moraleWinner)));
+  for (const a of defenders) a.morale = Math.max(0, a.morale - k * (R.moraleBattleBase + (d > 0 ? R.moraleLoserExtra * d : -R.moraleWinner)));
   if (im) { for (const a of attackers) a.morale = clampM(a.morale + im.morA); for (const a of defenders) a.morale = clampM(a.morale + im.morD); }
   // 围城进度
   const prev = c.siege && c.siege.by === attFac ? c.siege.p : 0;
   let p = prev;
-  if (d > 0) p += d * R.advanceRate * (1 + mod(st, fa, 'siege')) + (defenders.length ? 0 : 0.3);
-  else p = Math.max(0, p + d * 0.5);
+  if (d > 0) p += k * (d * R.advanceRate * (1 + mod(st, fa, 'siege')) + (defenders.length ? 0 : 0.3));
+  else p = Math.max(0, p + k * d * 0.5);
   // 围困：兵力不少于守方（含守备）、又没被打得大败，每季都能推进围城
-  if (prev > 0 && A.n >= 1.5 * D.n && d > -0.2 && A.n - lossA >= 1.5) { const k = R.siegeStarve * Math.min(2.5, A.n / Math.max(1, D.n)); p += k; mods.push({ label: '围困', v: 1 + k }); }
+  if (prev > 0 && A.n >= 1.5 * D.n && d > -0.2 && A.n - lossA >= 1.5) { const s = R.siegeStarve * Math.min(2.5, A.n / Math.max(1, D.n)); p += k * s; mods.push({ label: '围困', v: 1 + s }); }
   if (im) p = back || (im.k.def === 'ying' && im.k.okD && d <= 0) ? 0 : Math.max(0, p + (d > 0 || im.siege < 0 ? im.siege : im.siege * 0.5));
   c.siege = { by: attFac, p };
   // 斩将：双方主将武力悬殊时，弱者有机会阵亡
-  const cut = back ? null : duel(st, A.general, D.general, d, c);
+  const cut = back ? null : duel(st, A.general, D.general, d, c, k);
   const won = d > 0 ? attFac : c.owner;
   if (st.facs[won]) {
-    st.facs[won].wins += 1;
+    if (k === 1) st.facs[won].wins += 1; // 日历制在季末按处计功
     if (A.n > sa.W && d > 0 && sa.flank > 1) bonusFlank(st, attFac);
   }
-  if (c.owner !== 'none') addScore(st, attFac, c.owner, d > 0 ? R.warScoreBattle : -R.warScoreBattle);
+  if (c.owner !== 'none') addScore(st, attFac, c.owner, k * (d > 0 ? R.warScoreBattle : -R.warScoreBattle));
   const captured = p >= 1;
   const side = (F: Force, loss: number, s: { E: number; flank: number }, E: number): Side => ({
     fac: F.fac, armies: F.armies.map((a) => a.id), n: F.n, E, loss, lead: F.lead, general: F.general, flank: s.flank,
@@ -191,24 +184,18 @@ function mainFac(armies: Army[]): FacId {
   return [...m.entries()].sort((a, b) => b[1] - a[1])[0][0];
 }
 
-/** 184 年开局里，190 年要割据一方的人物在那之前不会阵亡（史实骨架） */
-let DESTINED: Set<string> | null = null;
-export function destined(st: GameState, id: string) {
-  if (st.scenario !== '184' || st.turn >= turnOf(190, 0)) return false;
-  DESTINED ??= new Set(scenarioById('190').facs.map((f) => f.ruler).concat(['caocao', 'liubei', 'sunjian', 'sunce', 'guanyu', 'zhangfei', 'lvbu', 'dongzhuo', 'yuanshao', 'yuanshu']));
-  return DESTINED.has(id);
-}
+
 
 const clampM = (m: number) => Math.max(0, Math.min(100, m));
 /** 主将交锋；有人阵亡时返回是谁斩了谁 */
-function duel(st: GameState, ga: string | undefined, gd: string | undefined, d: number, c: County): { win: string; lose: string } | null {
+function duel(st: GameState, ga: string | undefined, gd: string | undefined, d: number, c: County, k = 1): { win: string; lose: string } | null {
   const A = char(st, ga), D = char(st, gd);
   if (!A || !D) return null;
   const diff = A.war - D.war;
   if (Math.abs(diff) < 4) return null;
   const [win, lose] = diff > 0 ? [A, D] : [D, A];
   if ((diff > 0 && d < -0.1) || (diff < 0 && d > 0.1)) return null; // 败军之将斩不了人
-  const pKill = (Math.abs(diff) - 3) * 0.06;
+  const pKill = (Math.abs(diff) - 3) * 0.06 * k;
   if (destined(st, lose.id)) { if (rand(st) < pKill) log(st, `${win.name}于${c.name}击败${lose.name}，${lose.name}突围走脱`); return null; }
   if (rand(st) < pKill) {
     log(st, `${win.name}于${c.name}阵斩${lose.name}`);
@@ -231,7 +218,7 @@ export function capture(st: GameState, c: County, by: FacId, attackers: Army[]) 
     if (back) { a.loc = back.id; a.order = { k: 'hold' }; a.morale = Math.max(0, a.morale - 10); }
     else destroyArmy(st, a, by);
   }
-  c.owner = by;
+  setOwner(st, c, by);
   c.siege = undefined;
   c.queue = [];
   if (c.governor) c.governor = undefined;
@@ -278,6 +265,7 @@ export function eliminate(st: GameState, f: FacId, by: FacId) {
   const F = st.facs[f];
   if (!F || !F.alive) return;
   F.alive = false;
+  homeFall(st, f, by);
   for (const a of st.armies.filter((x) => x.fac === f)) destroyArmy(st, a, by);
   for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = 'none'; ch.status = 'free'; }
   for (const k of Object.keys(st.rels)) if (k.split('|').includes(f)) { st.rels[k].war = false; st.rels[k].ally = false; }
@@ -338,13 +326,6 @@ export function resolveMilitary(st: GameState, tac = false): BattleReport[] {
   return rep;
 }
 
-/** 征兵：在自己的郡征一营 */
-export function recruitCost(st: GameState, f: FacId, u: UnitType) {
-  const F = st.facs[f];
-  const d = UNITS[u];
-  return { coin: Math.round(d.coin * Math.max(0.3, 1 + mod(st, F, 'recruit'))), man: 1, iron: d.iron, horse: d.horse };
-}
-export function recruitLimit(c: County) { return R.recruitPerCounty + (c.blds.barracks ?? 0); }
 export function canRecruit(st: GameState, f: FacId, cid: string, u: UnitType): string | null {
   const c = county(st, cid);
   const F = st.facs[f];
@@ -352,10 +333,10 @@ export function canRecruit(st: GameState, f: FacId, cid: string, u: UnitType): s
   if ((c.rec ?? 0) >= recruitLimit(c)) return '本郡本季已征满';
   if (c.siege && c.siege.p > 0) return '被围攻中';
   const k = recruitCost(st, f, u);
-  if (F.coin < k.coin) return '钱不够';
-  if (F.manpower < k.man) return '兵源不够';
-  if (F.iron < k.iron) return '铁不够';
-  if (F.horse < k.horse) return '马不够';
+  if (F.coin < k.coin) return '钱不足';
+  if (F.manpower < k.man) return '兵源不足';
+  if (F.iron < k.iron) return '铁不足';
+  if (F.horse < k.horse) return '马不足';
   return null;
 }
 export function recruit(st: GameState, f: FacId, cid: string, u: UnitType, armyId?: string): Army | null {
@@ -365,8 +346,8 @@ export function recruit(st: GameState, f: FacId, cid: string, u: UnitType, armyI
   const k = recruitCost(st, f, u);
   F.coin -= k.coin; F.manpower -= k.man; F.iron -= k.iron; F.horse -= k.horse;
   c.rec = (c.rec ?? 0) + 1;
-  let a = armyId ? st.armies.find((x) => x.id === armyId && x.loc === cid && x.fac === f) : undefined;
-  a ??= st.armies.find((x) => x.loc === cid && x.fac === f && !x.aux);
+  let a = armyId ? st.armies.find((x) => x.id === armyId && x.loc === cid && x.fac === f && !onRoad(x)) : undefined;
+  a ??= st.armies.find((x) => x.loc === cid && x.fac === f && !x.aux && !onRoad(x));
   const fresh = 55 + (c.blds.barracks ? 10 : 0);
   if (!a) {
     a = { id: 'a' + st.nextId++, fac: f, inf: 0, cav: 0, arc: 0, morale: fresh, loc: cid, order: { k: 'hold' } };
@@ -380,9 +361,10 @@ export function recruit(st: GameState, f: FacId, cid: string, u: UnitType, armyI
 
 export function mergeArmies(st: GameState, into: Army, from: Army) {
   if (into.loc !== from.loc || into.fac !== from.fac || into === from || into.aux?.of !== from.aux?.of) return; // 借来的番兵自成一营
+  if ((onRoad(into) || onRoad(from)) && (into.leg?.to !== from.leg?.to || into.leg?.p !== from.leg?.p)) return; // 一个在城里、一个在路上，合不到一处
   const n0 = size(into), n1 = size(from);
   into.morale = (into.morale * n0 + from.morale * n1) / (n0 + n1 || 1);
-  into.inf += from.inf; into.cav += from.cav; into.arc += from.arc;
+  into.inf += from.inf; into.cav += from.cav; into.arc += from.arc; joinCorps(into, from);
   if (!into.gen && from.gen) into.gen = from.gen;
   st.armies = st.armies.filter((x) => x !== from);
 }
@@ -390,16 +372,18 @@ export function splitArmy(st: GameState, a: Army): Army | null {
   if (size(a) < 2) return null;
   const b: Army = { id: 'a' + st.nextId++, fac: a.fac, inf: a.inf / 2, cav: a.cav / 2, arc: a.arc / 2, morale: a.morale, loc: a.loc, order: { k: 'hold' } };
   if (a.aux) b.aux = { ...a.aux };
-  a.inf /= 2; a.cav /= 2; a.arc /= 2;
+  if (a.leg) { b.leg = { ...a.leg }; b.order = { ...a.order }; }
+  scaleArmy(a, 0.5);
+  if (a.corps) b.corps = a.corps.map((x) => ({ ...x }));
   st.armies.push(b);
   return b;
 }
 
 /** 估算某郡的防御力（给 AI 和界面预览用） */
 export function defenseEstimate(st: GameState, c: County, attFac: FacId): number {
-  const defenders = armiesAt(st, c.id).filter((a) => a.fac === c.owner || allied(st, a.fac, c.owner));
+  const defenders = armiesAt(st, c.id).filter((a) => (a.fac === c.owner || allied(st, a.fac, c.owner)) && !onRoad(a));
   const D = force(st, c.owner, defenders, garrison(st, c));
-  let E = strength(st, D, 'def', c).E * R.defenseBonus * (1 + TERRAIN[c.terrain].def);
+  let E = strength(st, D, 'def', c).E * corpsEdge(defenders, D.n, 'def', c, { n: 0, cav: 0 }).k * R.defenseBonus * (1 + TERRAIN[c.terrain].def);
   const walls = c.blds.walls ?? 0;
   if (walls) E *= 1 + walls * R.wallBonus * Math.max(0, 1 - mod(st, st.facs[attFac], 'wallPierce'));
   return E * siteDef(c) * (1 + mod(st, st.facs[c.owner], 'def'));
@@ -407,7 +391,7 @@ export function defenseEstimate(st: GameState, c: County, attFac: FacId): number
 export function attackEstimate(st: GameState, armies: Army[], c: County): number {
   if (!armies.length) return 0;
   const A = force(st, armies[0].fac, armies);
-  let E = strength(st, A, 'att', c).E * (1 + mod(st, st.facs[armies[0].fac], 'att'));
+  let E = strength(st, A, 'att', c).E * corpsEdge(armies, A.n, 'att', c, { n: 0, cav: 0 }).k * (1 + mod(st, st.facs[armies[0].fac], 'att'));
   const cr = armies.map((a) => crossing(a.loc, c.id)).find((x) => x);
   if (cr) E *= (cr === '海' ? R.sea : cr === '河' || cr === '江' ? R.riverMajor : R.riverMinor) * (1 + mod(st, st.facs[armies[0].fac], 'river'));
   return E;

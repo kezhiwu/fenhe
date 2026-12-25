@@ -1,15 +1,20 @@
 // 《分合》开始界面：水墨长卷标题页 + 挂轴选势力页
+import { VERSION } from '../version';
 import { men, q } from '../engine/units';
 import { useMemo, useState } from 'preact/hooks';
 import { newGame } from '../engine/game';
-import type { GameState } from '../engine/types';
+import type { GameState, Level } from '../engine/types';
+import { keepLevel, lastLevel, LevelCtl } from './Prefs';
 import { SCENARIOS, scenarioById, seatsIn } from '../data/scenarios';
 import { char } from '../engine/util';
+import { TRIBE } from '../data/tribes';
+import { TRAITS } from '../data/abroad/traits';
+import type { Sphere } from '../data/abroad/kit';
 import { Portrait } from './Face';
 import { EN } from '../i18n/lang';
+import { tr } from '../i18n/tr';
 
 export const GAME_NAME = '分合';
-export const VERSION = 'v2.4';
 const W = 844, H = 390;
 
 // —— 山水：几层远近山、雾、江、帆、雁、松，一次算好 ——
@@ -119,14 +124,14 @@ export function TitleMark() {
   );
 }
 
-export function TitleScreen(p: { saved: GameState | null; onContinue: () => void; onLoad?: () => void; onNew: () => void; onTutorial: () => void; onBook: () => void; onSettings: () => void }) {
+export function TitleScreen(p: { saved: GameState | null; onContinue: () => void; onLoad?: () => void; onNew: () => void; onTutorial?: () => void; onBook: () => void; onSettings: () => void }) {
   const can = !!p.saved && !p.saved.over;
   const sv = p.saved;
   const items: { k: string; label: string; sub?: string; on: () => void }[] = [
     ...(can ? [{ k: 'continue', label: '继续棋局', sub: `${scenarioById(sv!.scenario).title.replace(/（.*）/, '')} · ${sv!.facs[sv!.player]?.name ?? ''} · 第 ${sv!.turn - sv!.t0 + 1} 季`, on: p.onContinue }] : []),
     { k: 'new', label: '新开一局', on: p.onNew },
     ...(p.onLoad ? [{ k: 'load', label: '读取存档', on: p.onLoad }] : []),
-    { k: 'tutorial', label: '新手教程', sub: can ? undefined : '中平元年 · 扮演刘备', on: p.onTutorial },
+    ...(p.onTutorial ? [{ k: 'tutorial', label: '新手教程', sub: can ? undefined : '中平元年 · 扮演刘备', on: p.onTutorial }] : []),
     { k: 'book', label: '典籍', on: p.onBook },
     { k: 'settings', label: '设置', on: p.onSettings },
   ];
@@ -140,14 +145,24 @@ export function TitleScreen(p: { saved: GameState | null; onContinue: () => void
           </button>
         ))}
       </nav>
-      <div class="ts-foot">公元一八四 — 二八〇 · 灰盒 {VERSION}</div>
+      <div class="ts-foot">公元一八四 — 二八〇 · {VERSION}</div>
     </div>
   );
 }
 
-/** 难度：184 年各家都没有郡，按起点另定；其余按开局实力在本剧本可选势力里的排位（前三成易、后三成难） */
+/** 起步难易（这位主公的家底，和“难度”三档不是一回事）：184 年各家都没有郡，按起点另定；其余按开局实力在本剧本可选势力里的排位（前三成易、后三成难） */
 const DIFF_184: Record<string, number> = { liubei: 1, cao: 2, sunce: 2, dong: 2, gongsunzan: 2, huangjin: 3 };
 const DIFF_NAME = ['', '易', '中', '难'];
+/** 选国：汉地之外还有五片天下（海东、南海在别处另有所指，英文在这里单写） */
+const WORLDS: { id: Sphere; name: string; desc: string }[] = [
+  { id: 'han', name: '汉地', desc: '' },
+  { id: 'hai', name: EN ? 'Eastern Sea' : '海东', desc: '倭地诸国共立女王，狗奴国不服；三韩诸国相互兼并；高句丽与夫余据守北方山林。' },
+  { id: 'xi', name: '西域', desc: '乌孙、康居逐水草而居，西域三十六国各据绿洲，东西商队往来其间。' },
+  { id: 'nan', name: EN ? 'Southern Sea' : '南海', desc: '扶南造船长八九丈，林邑新近自象林县自立，顿逊市集每日聚集万余人。' },
+  { id: 'zhu', name: '天竺', desc: '贵霜国势渐衰，塞种与百乘争夺德干，泰米尔三王交战不断。' },
+  { id: 'west', name: '西海', desc: '日耳曼诸部威胁罗马边境，法尔斯的祭司家族渐成安息之患，红海两岸诸王争雄。' },
+];
+const YEAR_WEST: Record<string, string> = { 184: '康茂德在位，亲自入竞技场斗兽，元老院与皇帝不和。', 190: '康茂德施政日益失常，诸行省统帅各拥重兵。', 200: '塞维鲁攻陷泰西封，设美索不达米亚行省。' };
 const previews = new Map<string, GameState>();
 function preview(id: string): GameState {
   let st = previews.get(id);
@@ -155,22 +170,32 @@ function preview(id: string): GameState {
   return st;
 }
 
-export function PickScreen(p: { onBack: () => void; onStart: (fac: string, sc: string) => void; initial?: string }) {
+/** 卷轴上的名字：英文里“Cao Cao's Host”太长，画的就是主公，只写人名 */
+const cardName = (shown: string, lord?: string) => (EN && lord && shown === lord + '军' ? lord : shown);
+const nameSize = (s: string) => { const n = tr(s).length; return EN ? (n > 15 ? 10.5 : n > 11 ? 12 : 14.5) : n > 4 ? 13 : n > 3 ? 15 : 17; };
+
+export function PickScreen(p: { onBack: () => void; onStart: (fac: string, sc: string, lv: Level) => void; initial?: string }) {
   const [scId, setScId] = useState(p.initial ?? '200');
+  const [world, setWorld] = useState<Sphere>('han');
   const sc = scenarioById(scId);
   const st = useMemo(() => preview(scId), [scId]);
   const picks = useMemo(() => {
-    const ps = sc.playable.map((id) => sc.facs.find((f) => f.id === id)!).filter(Boolean).map((f) => {
+    const ids = world === 'han' ? sc.playable : sc.facs.filter((f) => TRIBE[f.id]?.sphere === world).map((f) => f.id);
+    const ps = ids.map((id) => sc.facs.find((f) => f.id === id)!).filter(Boolean).map((f) => {
       const sites = st.counties.filter((c) => c.owner === f.id).length;
-      return { ...f, n: seatsIn(sc, f.id), sites, shown: st.facs[f.id]?.name ?? f.name, power: f.manpower * 3 + sites * 2 + f.grain / 100 + f.coin / 50 + f.horse, diff: 2 };
+      return { ...f, n: seatsIn(sc, f.id), sites, shown: (EN && TRIBE[f.id]?.native) || (st.facs[f.id]?.name ?? f.name), power: f.manpower * 3 + sites * 2 + f.grain / 100 + f.coin / 50 + f.horse, diff: 2 };
     });
     const order = [...ps].sort((a, b) => b.power - a.power);
     for (const f of ps) { const r = order.indexOf(f) / Math.max(1, ps.length - 1); f.diff = (sc.id === '184' && DIFF_184[f.id]) || (r < 0.3 ? 1 : r < 0.65 ? 2 : 3); }
-    return ps;
-  }, [scId]);
+    return world === 'han' ? ps : order;
+  }, [scId, world]);
   const [sel, setSel] = useState<string>(picks[0]?.id);
   const cur = picks.find((f) => f.id === sel) ?? picks[0];
-  const pick = (id: string) => { setScId(id); const s2 = scenarioById(id); setSel(s2.playable[0]); };
+  const pick = (id: string) => { setScId(id); const s2 = scenarioById(id); if (world === 'han') setSel(s2.playable[0]); };
+  const sail = (w: Sphere) => { setWorld(w); setSel(w === 'han' ? sc.playable[0] : ''); };
+  const W = WORLDS.find((w) => w.id === world)!;
+  const [level, setLevel] = useState<Level>(lastLevel);
+  const go = (f: string) => { keepLevel(level); p.onStart(f, sc.id, level); };
   return (
     <div class="pick-scr">
       <InkScene dim />
@@ -183,28 +208,34 @@ export function PickScreen(p: { onBack: () => void; onStart: (fac: string, sc: s
           </button>
         ))}
       </div>
-      <div class="ps-desc">{sc.desc}</div>
-      <div class="ps-row">
+      <div class="ps-worlds">{WORLDS.map((w) => <button key={w.id} class={w.id === world ? 'on' : ''} data-world={w.id} data-sfx="choose" onClick={() => sail(w.id)}>{w.name}</button>)}</div>
+      <div class="ps-desc">{world === 'han' ? sc.desc : W.desc + (world === 'west' ? YEAR_WEST[sc.id] : '')}</div>
+      <div class="ps-row" key={world}>
         {picks.map((f) => {
           const ch = char(st, f.ruler);
           return (
-            <button key={f.id} class={'scroll-card' + (f.id === cur?.id ? ' on' : '')} data-fac={f.id} data-sfx="choose" onClick={() => setSel(f.id)} onDblClick={() => p.onStart(f.id, sc.id)}>
+            <button key={f.id} class={'scroll-card' + (f.id === cur?.id ? ' on' : '')} data-fac={f.id} data-sfx="choose" onClick={() => setSel(f.id)} onDblClick={() => go(f.id)}>
               <i class="rod t" />
               {ch ? <Portrait st={st} ch={ch} cls="sc-img" /> : <div class="sc-noimg" />}
-              <b class="sc-nm" style={{ fontSize: `${f.shown.length > 4 ? 13 : f.shown.length > 3 ? 15 : 17}px` }}>{f.shown}</b>
-              <span class="sc-n">{f.n} 郡 · {DIFF_NAME[f.diff]}</span>
+              <b class="sc-nm" style={{ fontSize: `${nameSize(cardName(f.shown, ch?.name))}px` }}>{cardName(f.shown, ch?.name)}</b>
+              <span class="sc-n">{world === 'han' && !EN ? `${f.n} 郡` : `${f.sites} 城`} · {DIFF_NAME[f.diff]}</span>
               <i class="rod b" />
               {f.id === cur?.id && <b class="sc-pick">选</b>}
             </button>
           );
         })}
       </div>
+      <LevelCtl cls="ps-level" level={level} onPick={setLevel} />
       {cur && (
         <div class="ps-detail">
           <b class="ps-dn" style={{ color: cur.color }}>{cur.shown}</b>
-          <span class="ps-note">{cur.note}{cur.n === 0 ? (sc.id === '184' ? '。朝廷属下的将领，靠讨贼立功受封' : cur.sites ? '' : '。寄人篱下，暂无城池') : ''}</span>
-          <span class="ps-stats">郡 {cur.n}　城 {cur.sites}　兵 {men(st.armies.filter((x) => x.fac === cur.id).reduce((t, x) => t + x.inf + x.cav + x.arc, 0))}　粮 {q('grain', cur.grain)}　钱 {q('coin', cur.coin)}　难度 {DIFF_NAME[cur.diff]}</span>
-          <button class="ps-go" data-go onClick={() => p.onStart(cur.id, sc.id)} data-sfx="choose">开局 ›</button>
+          <span class={'ps-note' + (TRAITS[cur.id] ? ' two' : '')}>{cur.note}{cur.n === 0 ? (sc.id === '184' ? '。朝廷将领，以讨贼立功受封' : cur.sites ? '' : '。依附他人，暂无城池') : ''}{TRAITS[cur.id] && <span class="ps-trait"><b>{TRAITS[cur.id].name}</b>{TRAITS[cur.id].text}。志在{TRAITS[cur.id].dream}。</span>}</span>
+          <span class="ps-stats">
+            {world === 'han' && <span>郡 {cur.n}</span>}<span>城 {cur.sites}</span>
+            <span>兵 {men(st.armies.filter((x) => x.fac === cur.id).reduce((t, x) => t + x.inf + x.cav + x.arc, 0))}</span>
+            <span>粮 {q('grain', cur.grain)}</span><span>钱 {q('coin', cur.coin)}</span><span>起步 {DIFF_NAME[cur.diff]}</span>
+          </span>
+          <button class="ps-go" data-go onClick={() => go(cur.id)} data-sfx="choose">开局 ›</button>
         </div>
       )}
     </div>

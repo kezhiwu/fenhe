@@ -46,10 +46,10 @@ export const HISTORY190: EventDef[] = [
       const ps = postable(st, f).slice(0, 3).map((j) => ({ j, ids: junOf(st, j, ['none']).slice(0, n) }));
       return {
         title: '讨董论功', portrait: '袁绍', data: Object.fromEntries(ps.map((p, i) => ['p' + i, p.ids.join(',')])),
-        body: `酸枣的酒喝了一年，真正见过血的没有几家。盟主袁绍升帐论功，你有胜仗${F.wins}场、攻下${F.caps}处，诸侯不好意思不认。眼下几个郡没了长官，袁绍愿表你一处，由你自己挑。这样的好事只有一回：散了盟，往后就是各凭本事。`,
+        body: `酸枣会盟一年，出战者寥寥，盟主袁绍升帐论功。本军胜仗${F.wins}场，攻取${F.caps}处，诸侯均无异议。数郡长官空缺，袁绍愿表奏一处，任由选择。此为联军解散前最后一次授官。`,
         options: [
           ...ps.map((p, i) => ({ id: 'p' + i, label: `请表奏为${postName(st, p.ids)}`, effects: [`得${p.ids.map((id) => county(st, id).name).join('、')}`, '名望 +5'] })),
-          { id: 'no', label: '不受私相授受，请诸君再进兵', effects: ['名望 +18，大义 +10', '主力加兵 2 营，全军士气 +10'] },
+          { id: 'no', label: '辞谢，请诸侯再度进兵', effects: ['名望 +18，大义 +10', '主力加兵 2 营，全军士气 +10'] },
         ],
       };
     },
@@ -73,10 +73,10 @@ export const HISTORY190: EventDef[] = [
       const p = Math.round(Math.max(0.35, Math.min(0.85, 0.4 + ((w?.wit ?? 12) - 12) * 0.035 + (st.facs[f].prestige - 40) * 0.003)) * 10);
       return {
         title: '图冀州', portrait: w?.name, data: { p },
-        body: `${w?.name ?? '谋士'}屏退左右，说：“韩馥坐拥冀州，带甲百万，人却怯懦。若暗中约公孙瓒南下，他必定害怕；再派能言善辩之人去讲明利害，邺城可不战而得。只是冀州九郡，各有守将，邺城到手，不等于冀州到手。”`,
+        body: `${w?.name ?? '谋士'}屏退左右进言：韩馥据有冀州，兵力虽众而性怯；若密约公孙瓒南下，再遣辩士陈说利害，邺城可不战而得。冀州九郡各有守将，得邺城不等于得冀州。`,
         options: [
-          { id: 'take', label: '约公孙瓒南下，遣说客入邺', effects: [`${cheng(p / 10)}把握：韩馥让出邺城，沮授、田丰一班人随城来归`, '冀州其余各城各自为守：宣称其地，三年内招抚更易成', '落空则韩馥戒备，好感 −30'] },
-          { id: 'war', label: '不弄诡计，堂堂正正发兵', effects: ['与韩馥开战', '两年内围城 +20%，全军士气 +10', '大义 −5'] },
+          { id: 'take', label: '约公孙瓒南下，遣说客入邺', effects: [`${cheng(p / 10)}把握：韩馥让出邺城，沮授、田丰等人随城来归`, '冀州其余各城自守：宣称其地，三年内招抚更易成', '若失败，韩馥有所戒备，好感 −30'] },
+          { id: 'war', label: '弃用此计，公开出兵', effects: ['与韩馥开战', '两年内围城 +20%，全军士气 +10', '大义 −5'] },
           { id: 'ally', label: '与韩馥结盟，合力讨董', effects: ['与韩馥同盟，好感 +40', '大义 +8，粮 +120'] },
         ],
       };
@@ -86,7 +86,7 @@ export const HISTORY190: EventDef[] = [
       const JI = ['weijun', 'julu', 'changshan', 'zhongshan', 'hejian', 'anping', 'qinghe', 'zhaoguo'];
       if (opt === 'ally') { const r = rel(st, f, 'hanfu'); r.ally = true; r.opinion = Math.max(r.opinion + 40, 50); legit(st, f, 8); F.grain += 120; log(st, `${F.name}与韩馥结盟`); return; }
       if (opt === 'war') { makeWar(st, f, 'hanfu'); addBuff(st, F, 'x_jizhou', '兵向冀州', { siege: 0.2 }, 8); for (const a of armiesOf(st, f)) a.morale = Math.min(100, a.morale + 10); legit(st, f, -5); claim(st, f, JI.slice(0, 3)); return; }
-      if (f === st.player && rand(st) >= Number(ev.data?.p ?? 6) / 10) { rel(st, f, 'hanfu').opinion -= 30; log(st, `${F.name}遣人说韩馥，韩馥不从`); return; }
+      if (f === st.player && rand(st) >= Number(ev.data?.p ?? 6) / 10) { rel(st, f, 'hanfu').opinion -= 30; log(st, `${F.name}遣使游说韩馥，未获允从`); return; }
       const hf = char(st, 'hanfu');
       const keep = ['zhaoguo'].filter((id) => county(st, id).owner === 'hanfu');
       const n = batt(st, 'hanfu');
@@ -95,8 +95,8 @@ export const HISTORY190: EventDef[] = [
       claim(st, f, JI); anfu(st, f, '冀州', 12);
       if (f !== 'yuan' && alive(st, 'yuan')) rel(st, f, 'yuan').opinion -= 40;
       F.prestige += 8;
-      log(st, `韩馥让邺城与${F.name}，冀州诸郡各自观望`);
-      if (f !== st.player) tellWorld(st, '韩馥让冀州', '袁绍用逢纪之计，逼韩馥让出邺城，自领冀州牧。耿武、闵纯拔刀阻拦也来不及。冀州其余各郡闭门观望，谁也不肯先低头。', '袁绍', [], borders(st, st.player, f));
+      log(st, `韩馥让邺城与${F.name}，冀州诸郡观望未附`);
+      if (f !== st.player) tellWorld(st, '韩馥让冀州', '袁绍用逢纪之计，迫使韩馥让出邺城，自领冀州牧，耿武、闵纯拔刀阻拦未果。冀州其余各郡闭门观望，尚未归附。', '袁绍', [], borders(st, st.player, f));
     },
     ai: () => 'take',
   },
@@ -107,11 +107,11 @@ export const HISTORY190: EventDef[] = [
     when: (st) => early(st) && st.turn >= T(191, 2) && st.turn <= T(192, 0) && alive(st, 'qiaomao') && st.player !== 'qiaomao' && !atWar(st, 'cao', 'qiaomao'),
     make: () => ({
       title: '东郡告急', portrait: '曹操',
-      body: '刘岱与桥瑁不和，杀了桥瑁，让王肱接管东郡。黑山于毒、白绕等十余万人趁乱进犯，王肱抵挡不住，濮阳城下烽火连日。东郡的父老派人来求救。袁绍也捎话来：你若能退敌，他便上表举你为东郡太守。',
+      body: '刘岱杀桥瑁，以王肱代领东郡。黑山于毒、白绕等率十余万众乘机进犯，王肱无力抵御，濮阳告急。东郡父老遣使求援，袁绍亦承诺：能退敌者，上表举为东郡太守。',
       options: [
-        { id: 'ok', label: '领兵入东郡，在濮阳迎击白绕', effects: ['主力折损一成，击退黑山', '濮阳开城迎你；东郡其余县城各自观望（宣称其地）', '名望 +5'] },
-        { id: 'yao', label: '以精兵抄黑山老巢，围魏救赵', effects: ['主力折损两成，与张燕结怨', '名望 +14，得黑山辎重：粮 +100、马 4', '宣称东郡'] },
-        { id: 'no', label: '不蹚这浑水，屯田养兵', effects: ['粮 +100', '桥瑁旧部自守东郡'] },
+        { id: 'ok', label: '领兵入东郡，在濮阳迎击白绕', effects: ['主力折损一成，击退黑山', '濮阳开城归附；东郡其余县城观望未附（宣称其地）', '名望 +5'] },
+        { id: 'yao', label: '以精兵袭击黑山后方，迫其撤围', effects: ['主力折损两成，与张燕结怨', '名望 +14，获黑山辎重：粮 +100、马 4', '宣称东郡'] },
+        { id: 'no', label: '不予介入，屯田养兵', effects: ['粮 +100', '桥瑁旧部自守东郡'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -127,7 +127,7 @@ export const HISTORY190: EventDef[] = [
         if (opt === 'yao') { F.grain += 100; F.horse += 4; if (alive(st, 'zhangyan')) rel(st, f, 'zhangyan').opinion -= 40; }
         else { const a = largest(st, f); if (a && county(st, 'dongjun').owner === f) { a.loc = 'dongjun'; a.order = { k: 'hold' }; a.dest = undefined; } }
       }
-      if (f !== st.player) tellWorld(st, '曹操领东郡', '刘岱杀了东郡太守桥瑁。黑山军进犯东郡，曹操领兵在濮阳击破白绕，袁绍上表举他为东郡太守。', '曹操', [], borders(st, st.player, f));
+      if (f !== st.player) tellWorld(st, '曹操领东郡', '刘岱杀东郡太守桥瑁，黑山军随即进犯东郡。曹操领兵在濮阳击破白绕，袁绍上表举其为东郡太守。', '曹操', [], borders(st, st.player, f));
     },
   },
   // —— 初平三年：刘岱死于黄巾，兖州无主 ——
@@ -137,11 +137,11 @@ export const HISTORY190: EventDef[] = [
     when: (st) => early(st) && st.turn >= T(192, 1) && st.turn <= T(193, 3),
     make: (st, f) => ({
       title: '兖州无主', portrait: '陈宫',
-      body: `青州黄巾号称百万，涌入兖州。刺史刘岱不听鲍信劝阻，轻率出战，兵败身死。陈宫连夜来见你：“州中无主，黄巾塞路。明府若肯来，宫愿去说服州中官员，迎你为兖州牧。只是各郡守将各怀心思，肯不肯听，就看你能不能打退黄巾。”${f === 'cao' ? '济北相鲍信也派人来，愿与你并力。' : ''}`,
+      body: `青州黄巾号称百万，涌入兖州。刺史刘岱不听鲍信劝阻，仓促出战，兵败身死。陈宫求见，愿说服州中官员迎立新任州牧；各郡守将是否听命，取决于能否击退黄巾。${f === 'cao' ? '济北相鲍信亦遣使前来，愿合力作战。' : ''}`,
       options: [
-        { id: 'take', label: '受迎领州，先入刺史治所', effects: ['刘岱的治所归你，陈宫来投', '兖州各城各自为守：宣称其地，三年内招抚更易成', ...(alive(st, 'huangjin') && st.player !== 'huangjin' ? ['与青州黄巾开战'] : [])] },
-        { id: 'fight', label: '名位不急，先破黄巾', effects: ['主力折损一成，名望 +12，大义 +5', '陈宫来投；宣称兖州', ...(alive(st, 'huangjin') && st.player !== 'huangjin' ? ['与青州黄巾开战'] : [])] },
-        { id: 'no', label: '不趁人之危', effects: ['大义 +8', '兖州诸郡各自为政'] },
+        { id: 'take', label: '受迎领州，先入刺史治所', effects: ['刘岱治所归属本方，陈宫来归', '兖州各城自守：宣称其地，三年内招抚更易成', ...(alive(st, 'huangjin') && st.player !== 'huangjin' ? ['与青州黄巾开战'] : [])] },
+        { id: 'fight', label: '暂不领州，先破黄巾', effects: ['主力折损一成，名望 +12，大义 +5', '陈宫来投；宣称兖州', ...(alive(st, 'huangjin') && st.player !== 'huangjin' ? ['与青州黄巾开战'] : [])] },
+        { id: 'no', label: '不予介入', effects: ['大义 +8', '兖州诸郡各自为政'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -158,7 +158,7 @@ export const HISTORY190: EventDef[] = [
       if (alive(st, 'huangjin') && st.player !== 'huangjin' && st.facs.huangjin.minor) makeWar(st, f, 'huangjin');
       if (f === 'cao' && alive(st, 'baoxin') && st.player !== 'baoxin') { const r = rel(st, f, 'baoxin'); r.ally = true; r.opinion = Math.max(r.opinion, 60); if (alive(st, 'huangjin') && st.facs.huangjin.minor && st.player !== 'huangjin') makeWar(st, 'baoxin', 'huangjin'); }
       log(st, opt === 'take' ? `陈宫迎${F.name}入主兖州` : `刘岱败死，${F.name}进讨黄巾`);
-      if (f !== st.player) tellWorld(st, '曹操入主兖州', '刘岱死于青州黄巾之手，陈宫、鲍信迎曹操出任兖州牧。州中诸郡有的开门，有的闭城，曹操只好一面打黄巾，一面收人心。', '曹操', [], borders(st, st.player, f));
+      if (f !== st.player) tellWorld(st, '曹操入主兖州', '刘岱死于青州黄巾之手，陈宫、鲍信迎曹操领兖州牧。州中诸郡或附或拒，曹操一面征讨黄巾，一面安抚州郡。', '曹操', [], borders(st, st.player, f));
     },
     ai: () => 'take',
   },
@@ -173,11 +173,11 @@ export const HISTORY190: EventDef[] = [
     when: (st, f) => early(st) && st.turn >= T(192, 3) && st.turn <= T(196, 0) && (f !== st.player || countiesOf(st, 'huangjin').length <= 3 || batt(st, 'huangjin') < 3),
     make: (st) => ({
       title: '青州兵', portrait: char(st, st.facs.huangjin.ruler)?.name ?? '管亥',
-      body: '黄巾被你逼到绝处，冬天又到了。他们拖家带口，男女百余万口，能打仗的有三十万。营门外来了个头裹黄巾的老者，递上一封书信：“昔在济南，毁坏神坛，其道乃与中黄太乙同，似若知道，今更迷惑……”他们想降，又怕你像皇甫嵩那样坑杀降卒。',
+      body: '入冬以来，青州黄巾处境窘迫，男女百余万口随军，其中能战者三十万。黄巾致书营中，提及曹操昔年在济南毁坏神坛、与中黄太乙之道相合。其众有意归降，但恐遭坑杀。',
       options: [
-        { id: 'jing', label: '择其精锐，编为青州兵', effects: ['主力加步卒 6 营，此后军饷 +8%（六年）', '黄巾散去，其地无主', '兵员 +4 营'] },
-        { id: 'tun', label: '全数受降，给田安置', effects: ['所据诸城人口各 +1，粮 −120', '大义 +10，名望 +8', '黄巾散去，其地无主'] },
-        { id: 'san', label: '给粮遣散，不留后患', effects: ['粮 −60，大义 +5', '主力加兵 1 营', '黄巾散去，其地无主'] },
+        { id: 'jing', label: '择其精锐，编为青州兵', effects: ['主力加步卒 6 营，此后六年军饷 +8%', '黄巾散去，其地无主', '兵员 +4 营'] },
+        { id: 'tun', label: '全数受降，授田安置', effects: ['所据诸城人口各 +1，粮 −120', '大义 +10，名望 +8', '黄巾散去，其地无主'] },
+        { id: 'san', label: '给粮遣散', effects: ['粮 −60，大义 +5', '主力加兵 1 营', '黄巾散去，其地无主'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -193,7 +193,7 @@ export const HISTORY190: EventDef[] = [
       else if (opt === 'tun') { F.grain = Math.max(0, F.grain - 120); legit(st, f, 10); F.prestige += 8; for (const c of countiesOf(st, f)) c.pop += 1; }
       else { F.grain = Math.max(0, F.grain - 60); legit(st, f, 5); const a = largest(st, f); if (a) a.inf += 1; }
       log(st, `青州黄巾降于${F.name}`);
-      if (f !== st.player) tellWorld(st, '青州兵', '曹操追击黄巾到济北，收降卒三十余万，挑出精锐编为“青州兵”。', '曹操');
+      if (f !== st.player) tellWorld(st, '青州兵', '曹操追击黄巾至济北，收降卒三十余万，选其精锐编为“青州兵”。', '曹操');
     },
     ai: () => 'jing',
   },

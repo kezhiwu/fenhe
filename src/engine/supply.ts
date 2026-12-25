@@ -1,16 +1,16 @@
 // 粮道补给：治所、郡治、粮仓是粮源，沿本方和盟友的地界往外送，每隔一处打折；
 // 一处驻军超过当地能供养的营数就缺粮，逃散、掉士气，打仗也没力气。被围的城、被劫的粮道不通。
 import { neighbors } from './map';
+import { memoBy, stale } from './memo';
 import { mod } from './mods';
 import { SUPPLY as S } from './rules';
 import type { Army, County, FacId, GameState } from './types';
-import { allied, atWar, canPass, county, countiesOf, enemiesOf, log, size, wandering } from './util';
+import { allied, atWar, canPass, county, countiesOf, enemiesOf, log, scaleArmy, size, wandering } from './util';
 import { FAR_SITE } from '../data/sites';
-import { isFar } from '../data/tribes';
+import { isFar, TRIBE } from '../data/tribes';
+import { sameWorld } from './spheres';
 
 export interface SupplyCell { cap: number; local: number; flow: number; hops: number }
-
-const memo = new WeakMap<GameState, Map<string, Map<string, SupplyCell>>>();
 
 export function depotCap(st: GameState, f: FacId, c: County) {
   if (c.owner !== f) return 0;
@@ -21,7 +21,7 @@ export function depotCap(st: GameState, f: FacId, c: County) {
   return v;
 }
 /** 汉地的兵到了外国：水土不服，粮道也难接 */
-export const alienAt = (f: FacId, loc: string) => FAR_SITE.has(loc) && !isFar(f);
+export const alienAt = (f: FacId, loc: string) => (isFar(f) ? !sameWorld(f, loc) && !TRIBE[f].want?.includes(loc) : FAR_SITE.has(loc) && !sameWorld(f, loc));
 export function decayOf(st: GameState, f: FacId) {
   return Math.min(0.88, S.decay + 0.3 * Math.max(0, -mod(st, st.facs[f], 'abroad')));
 }
@@ -38,12 +38,7 @@ function index(st: GameState) {
 }
 
 /** 一家在各处能供养的营数 */
-export function supplyMap(st: GameState, f: FacId): Map<string, SupplyCell> {
-  let byF = memo.get(st);
-  if (!byF) { byF = new Map(); memo.set(st, byF); }
-  const key = f + '@' + st.turn;
-  const hit = byF.get(key);
-  if (hit) return hit;
+export const supplyMap = memoBy((st, f: FacId): Map<string, SupplyCell> => {
   const I = index(st);
   const N = st.counties.length;
   const dec = decayOf(st, f);
@@ -93,18 +88,16 @@ export function supplyMap(st: GameState, f: FacId): Map<string, SupplyCell> {
       const t = q; q = nq; nq = t; qn = nn;
     }
   }
-  const far = !isFar(f);
   const out = new Map<string, SupplyCell>();
   for (let i = 0; i < N; i++) {
     if (!friendly[i]) continue;
     // 被围的城：外面的粮送不进来；漕运有上限
     const fl = flow[i] > S.soft ? S.soft + (flow[i] - S.soft) * S.softRate : flow[i];
-    const k = far && FAR_SITE.has(I.ids[i]) ? S.alien : 1; // 异国他乡，就食、转运都只剩一小半
+    const k = alienAt(f, I.ids[i]) ? S.alien : 1; // 异国他乡，就食、转运都只剩一小半
     out.set(I.ids[i], { cap: (local[i] + (cut[i] ? 0 : fl)) * k, local: local[i], flow: flow[i], hops: hops[i] });
   }
-  byF.set(key, out);
   return out;
-}
+});
 
 /** 某处本家驻军要吃的营数 */
 export function demandAt(st: GameState, f: FacId, loc: string) {
@@ -128,7 +121,7 @@ export function repatriate(st: GameState) {
     const home = nearestOwn(st, a.fac, a.loc);
     if (!home) continue;
     a.loc = home; a.order = { k: 'hold' }; a.morale = Math.max(0, a.morale - 10);
-    if (a.fac === st.player) log(st, `${c.name}已非友方地界，驻军撤回${county(st, home).name}`);
+    if (a.fac === st.player) log(st, `${c.name}已非友方疆域，驻军撤回${county(st, home).name}`);
   }
 }
 /** 最近的本方郡县（按相邻步数） */
@@ -151,13 +144,13 @@ export function nearestOwn(st: GameState, f: FacId, from: string): string | unde
 /** 跑局统计：各家累计因缺粮逃散的营数 */
 export const SUPPLY_LOSS: Record<string, number> = {};
 
-/** 每季结算：缺粮的军团逃散、掉士气，记下补给率供下季打仗用 */
-export function supplyTick(st: GameState) {
-  memo.delete(st); // 本季攻城易手后重算
+/** 每季结算：缺粮的军团逃散、掉士气，记下补给率供下季打仗用。日历制按月结，k 取三分之一 */
+export function supplyTick(st: GameState, k = 1) {
+  stale(st); // 打过仗，地盘和兵力都变了
   repatriate(st);
   const facs = new Set(st.armies.map((a) => a.fac));
   for (const f of facs) {
-    if (isFar(f) && !enemiesOf(st, f).length) { for (const a of st.armies) if (a.fac === f) a.supply = 1; continue; } // 远方外国太平无事，自有仓廪
+    if (isFar(f) && f !== st.player && !enemiesOf(st, f).length) { for (const a of st.armies) if (a.fac === f) a.supply = 1; continue; } // 远方外国太平无事，自有仓廪
     const M = supplyMap(st, f);
     const byLoc = new Map<string, Army[]>();
     for (const a of st.armies) if (a.fac === f) { const arr = byLoc.get(a.loc) ?? []; arr.push(a); byLoc.set(a.loc, arr); }
@@ -166,21 +159,21 @@ export function supplyTick(st: GameState) {
       const dem = arr.reduce((s, a) => s + size(a), 0);
       const cap = M.get(loc)?.cap ?? 0;
       const r = dem > 0 ? Math.min(1.5, cap / dem) : 1;
-      const sick = alienAt(f, loc) ? S.sick : 0; // 疾疫
-      if (sick) { ill = true; for (const a of arr) for (const k of ['inf', 'cav', 'arc'] as const) a[k] *= 1 - sick; }
+      const sick = alienAt(f, loc) ? S.sick * k : 0; // 疾疫
+      if (sick) { ill = true; for (const a of arr) scaleArmy(a, 1 - sick); }
       for (const a of arr) {
         a.supply = Math.round(r * 100) / 100;
         if (r < 1) {
           const sh = 1 - r;
-          SUPPLY_LOSS[f] = (SUPPLY_LOSS[f] ?? 0) + size(a) * sh * S.loss;
-          for (const k of ['inf', 'cav', 'arc'] as const) a[k] *= 1 - sh * S.loss;
-          a.morale = Math.max(0, a.morale - sh * S.morale);
+          SUPPLY_LOSS[f] = (SUPPLY_LOSS[f] ?? 0) + size(a) * sh * S.loss * k;
+          scaleArmy(a, 1 - sh * S.loss * k);
+          a.morale = Math.max(0, a.morale - sh * S.morale * k);
         }
       }
       if (r < worst) { worst = r; where = loc; }
     }
-    if (ill && f === st.player) log(st, '远征之军水土不服，疾疫流行，士卒多有死者');
-    if (f === st.player && worst < 0.8) log(st, `${county(st, where).name}驻军缺粮（补给 ${Math.round(worst * 100)}%）：逃散、士气下降`);
+    if (ill && f === st.player) log(st, '远征军水土不服，疾疫流行，士卒多有死者');
+    if (f === st.player && worst < 0.8) log(st, `${county(st, where).name}驻军缺粮（补给 ${Math.round(worst * 100)}%）：士卒逃散、士气下降`);
   }
 }
 

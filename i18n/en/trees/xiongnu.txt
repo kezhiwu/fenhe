@@ -1,0 +1,152 @@
+# Huchuquan lives between Hedong and Xihe with little left of the chanyu but the name. The third volume has three exclusive routes by where he goes: to stay at Ye as a vassal, to return to the southern court, or to follow Han on the throne. The fourth covers the land south of the river, Bing, the northern desert and the empire.
+M Hearts of the Tribes | How far the tribes of the Southern Xiongnu stand by the chanyu. Above 50, Manpower and cavalry gain by it; below 50, both suffer.
+A The Dragon Sacrifice | Sacrifice to Heaven on a wu day, gather the tribes and race horses.
+A Raid the Border | Send riders into the border counties for grain and silk.
+A Border Market | Drive horses and cattle to the passes and trade them for silk and grain.
+O Wise King of the Left | The chanyu's second and heir, usually his eldest son.
+O Luli King | Each leads ten thousand horse and has his own pastures.
+O Gudu Marquis | A noble of another clan who assists the chanyu and judges suits.
+== The Southern Court | From Modu to Qiangqu, how the chanyu rose and fell | before 200
+* a0 Chanyu Huchuquan
+" Huchuquan was the younger brother of Yufuluo and followed him as chanyu in 195. “Since his brother had been driven out he could not go home, and he was often raided by the Xianbei.” His people are scattered between Hedong and Xihe.
+* a1 All Who Draw the Bow
+" Modu destroyed the Eastern Hu, drove off the Yuezhi, and had more than three hundred thousand archers. He wrote to Emperor Wen of Han: “All the people who draw the bow are now one family.” His land ran from the Liao to the Western Regions.
++ All Who Draw the Bow
+* a2 Sworn as Brothers
+" Modu's best riders held Emperor Gaozu of Han at Baideng for seven days. Han then sent Liu Jing with a princess for his wife, “swore to be brothers, and made peace by marriage.” From this the chanyu's line called themselves sister's sons of Han.
++ The Oath of Brothers
+* a3 We Have Lost Mount Yanzhi
+" Huo Qubing marched from Longxi and took the Yanzhi and Qilian mountains. The Xiongnu sang: “They have taken our Qilian Mountains, and our herds no longer multiply; we have lost our Mount Yanzhi, and our brides have no color for their cheeks.”
++ Song of the Qilian
+* a4 The Southern Court at Meiji
+" In 48 Bi, the Rizhu King, made himself Chanyu Huhanye and “wished to be a fence forever and hold off the northern caitiffs.” Han settled him at Meiji in Xihe with yearly silk, cattle, sheep and millet, and the Xiongnu were divided into north and south.
++ A Fence for Han
+* a5 The Gathering at the Dragon Shrine
+" “By custom the Xiongnu have three dragon sacrifices a year and worship Heaven on the wu days of the first, fifth and ninth months.” The southern chanyu “also sacrificed to the Han emperors, and so gathered the tribes, discussed affairs of state, and raced horses and camels for pleasure.”
++ The Tribes in Council
+* a6 Not Received at Home
+" In 188 the people killed Chanyu Qiangqu and set up the Xubu Gudu Marquis. Yufuluo went to plead at the Han court, but Emperor Ling died. He joined the White Waves in raiding Henei and other places, and “wished again to go home, but his people would not receive him, so he stayed in Hedong.”
++ Exiles in Hedong
+== Pingyang | Between the Yuan, Cao and the Xianbei
+* b1 Qubei Guards the Emperor
+" When Emperor Xian came east from Chang'an, the Wise King of the Right, Qubei, and Han Xian of the White Waves “guarded the Son of Heaven and beat off Li Jue and Guo Si.” When the court had gone to Luoyang and then to Xu, he went home.
+1 Give Qubei the troops | Li Jue and Guo Si Beaten Off
+2 Ask the court for gifts of silk | Yearly Gifts
+* b2 Cai Yan among the Hu
+" Cai Yan, daughter of Cai Yong, “fell to the Wise King of the Left of the Southern Xiongnu, was among the Hu for twelve years, and bore two sons.” Cao Cao had been a friend of Cai Yong, grieved that he had no heir, and sent an envoy with gold and jade to ransom her.
+1 Take the ransom and send her home | Gold and Jade
+2 Keep her at court to teach the princes | The Hu Reed Pipe
+* b3 Trade at the Passes
+" The southern chanyu once had silk and millet from Han every year, and since the troubles the gifts have stopped. The tribes live by their herds and take horses, cattle and hides to the passes of Yanmen and Shangdang for grain and silk.
++ Trade at the Passes
+* b4 The Tuge Stand Highest
+" Nineteen kinds of Hu have come inside the passes, the Tuge, Xianzhi, Koutou, Jie, Lijie and others. “Each has its own tribe and they do not mix. The Tuge are the noblest, and so they are chanyu and lead all the rest.”
++ Over All the Tribes
+* b5 The Siege of Pingyang
+" In 202 Huchuquan rose at Pingyang for Yuan Shang, and Zhong Yao besieged him. Yuan Shang sent Guo Yuan to help. Ma Chao sent Pang De, who attacked across the Fen and killed him, and Huchuquan submitted.
++ Held on the Fen
+- Defeat at Pingyang
+! A neighboring state sends an army
+* b6 Liu Bao, Wise King of the Left
+" Yufuluo's son Liu Bao is Wise King of the Left. By old Xiongnu rule “the heir is always the Tuqi King of the Left.” The nobles remember that his father died in exile and wish the son to carry on the line of the chanyu.
++ The Heir Named
+* b7 Raided by the Xianbei
+" Tanshihuai “held all the old land of the Xiongnu, more than fourteen thousand li from east to west.” His tribes have since divided, but still come into Yunzhong and Wuyuan every year, and the southern chanyu's people “are often raided by the Xianbei.”
++ Watch on the Border
+- Pastures Lost
+! A neighboring state sends an army
+* b8 The Great Kings Bow
+" As Inspector of Bing, Liang Xi “persuaded and drew them in,” invited the strong men with courtesy, and took their young men as volunteers. The history says: “The chanyu was respectful, the great kings bowed to the ground, and their followers served like registered households.”
+1 Serve like registered households | Like Registered Households
+2 Let each king keep his people and enter no staff | The Kings Do Not Attend
+* b9 The Council at Lishi
+" In 216 Huchuquan came to court, and Cao Cao “kept him at Ye and sent Qubei back to oversee his state.” Before the chanyu sets out, the kings meet at Lishi to decide whether he should go.
++ The Council at Lishi
+== The Name of Chanyu | Three exclusive routes: a vassal at Ye, the southern court restored, or heirs of Han
+* c1 A Vassal at Ye
+" The chanyu comes to court and stays at Ye. “Every year he is given floss, silk, coin and grain like a marquis, and his sons and grandsons inherit the title.” His state is not abolished, and Qubei oversees it.
++ Kept like a Marquis
+* c2 Five Divisions
+" “His people were divided into five divisions, each with one of its nobles as commander and a Han major to oversee him.” The Left lived at Zishi, the Right at Qi, the South at Puzi, the North at Xinxing and the Center at Daling.
++ The Five Divisions
+* c3 The Sons of Qubei
+" Deng Ai advised: “Qubei's merit was known to the last dynasty, yet his son has not followed him. His son should be given a high title and settled at Yanmen. To divide their state and weaken the raiders, and to record old service, is a long plan for the border.”
+1 Settle them at Yanmen to lead the north | At Yanmen
+2 Join the five under the Wise King of the Left | The Five Made One
+* c4 Plans to Leave the Passes
+" The five divisions are burdened with service, and many long for the land beyond the passes. Later the Wise King of the Right, Liu Meng, rebelled and camped at Kongxie. He Zhen “secretly led Meng's officer Li Ke to kill him,” and it was over.
++ The Five Divisions Settled
+- People Gone beyond the Passes
+* z1 Commandants of the Five Divisions
+" The five divisions live between the Fen and Jin, farming and herding among the Han. The sons of their kings enter the academy and the guards. The chanyu has no court but the title goes on, and in the empire's wars the five divisions ride in the van.
++ Commandants of the Five Divisions
+* d1 Back to the Southern Court
+" The kings say that once the chanyu enters Ye he will not come back. They ask him to cross the river north, set up his court at Meiji again, gather the people of Yunzhong and the land south of the river, follow water and grass, and guard the passes for Han no longer.
++ The Southern Court Restored
+* d2 The Twenty-Four Chiefs
+" The Xiongnu “set up Wise Kings, Luli Kings, great generals, great commandants, great danghu and Gudu Marquises of left and right,” twenty-four chiefs in all. “Each has his own land and moves with the water and grass.”
++ Each with His Own Land
+* d3 The Whistling Arrow
+" Modu made whistling arrows to drill his riders and ordered: “Whoever does not shoot where the whistling arrow is shot will be beheaded.” The young men of the tribes are taught the same way, a thousand riders shooting together at the sound.
++ The Whistling Arrow
+* d4 Enemies North and South
+" Han troops come out by Yanmen to punish the revolt, and the Xianbei come from the southern desert for the pastures. The court lies between them. The horses find no old grass, and the men never take off their armor.
++ The Court Does Not Move
+- The Court Abandoned
+! A neighboring state sends an army
+* z2 The Court of the Great Chanyu
+" Huchuquan gathers the tribes at the dragon shrine and is again “Great Chanyu of the Xiongnu, set up by Heaven.” The Hu south of the desert send their sons to attend him. By the old law no Han envoy may enter the tent unless he puts down his staff and lets his face be inked.
++ The Great Chanyu
+* e1 Sister's Son of Han
+" Later, when Liu Yuan took the title of King of Han, he said: “I am also a sister's son of Han, and we were sworn as brothers. When the elder is gone the younger follows; is that not right?” The chanyu's sons already use the surname Liu, and his men ask to put this to the people of Bing now.
++ Sister's Son of Han
+* e2 Pupils of the Scholars
+" Liu Yuan was a pupil of Cui You of Shangdang, “studied the Mao Odes, Jing's Changes and Ma's Documents, and loved best the Zuo Commentary and the arts of war of Sun and Wu.” He used to say that he “despised Sui and Lu for having no arms, and Jiang and Guan for having no letters.”
++ Letters and Arms
+* e3 Hu and Han Ruled Apart
+" Liu Cong set up colonels of left and right, each over more than two hundred thousand households, and “chanyu's assistants of left and right, each over a hundred thousand tents of the six tribes.” Provinces and commanderies rule the Han, the chanyu's terrace rules the Hu, and each keeps its customs.
++ The Chanyu's Terrace
+* e4 Barbarian or Chinese
+" The lords of the empire hold that a chanyu is not of the house of Han and may not carry on its sacrifices, and send proclamations against him. Some of the great clans of Bing shut their forts and will not take his offices.
++ Gentry and People Come Over
+- The Forts Will Not Join
+! A neighboring state sends an army
+* z3 After Han, Han
+" The chanyu takes the title of King of Han at Pingyang and “sets up the tablets of the three founders and five ancestors from Emperor Gaozu of Han and sacrifices to them.” Hu and Han officers stand to left and right, and the line of Liu Bao will follow him.
++ The Three Founders and Five Ancestors
+== Inside and Outside the Passes | The land south of the river, Bing, the northern desert, Hexi and the central plain
+* f1 The Land South of the River
+" Qin and Han fought the Xiongnu for the land south of the river and “made the river their wall.” Late in Han the commanderies of Shuofang, Wuyuan, Yunzhong and Shang were moved inland. Their towns stand empty, the grass is rich, and the tribes pass north and south.
++ The Land South of the River
+* f2 Between the Fen and Jin
+" Taiyuan has “mountains and rivers inside and out,” with Shangdang to its east and Yanmen to its north. The Hu who have come in live scattered there. Jiang Tong said of the Hu of Bing that “the five divisions number tens of thousands of households.”
++ Between the Fen and Jin
+* f3 The Old Land of Dragon City
+" The Xiongnu “in the fifth month met at Dragon City and sacrificed to their ancestors, Heaven, Earth and the spirits. In autumn, when the horses were fat, they met at Dailin and counted people and herds.” The Xianbei live on that land now.
++ When the Horses Are Fat
+* f4 The Salt Lake of Hedong
+" The salt lake of Hedong is “fifty-one li long, seven wide and a hundred and sixteen around,” and the people of the central plain depend on it. From Hedong one looks west on Guanzhong and south on Luoyang.
++ The Salt Lake
+* f5 Grass and Water of the Qilian
+" The “Old Tales of Xihe” says of the Qilian: “Fine water and thick grass, warm in winter and cool in summer, good for cattle and sheep.” The four commanderies of Hexi once belonged to the Xiutu and Hunye kings.
++ Fine Water and Thick Grass
+* f6 South to the Yi and Luo
+" In 311 the troops of Liu Cong entered Luoyang, and the central plain fell into disorder. Luoyang and Chang'an are where the Southern Xiongnu have brought tribute since Huhanye, and many of their nobles have been there.
++ In the Two Capitals
+* f7 Talk of Moving the Rong
+" Jiang Tong wrote “On Moving the Rong,” saying “those not of our kind must be of another mind,” and asked that the Hu be sent beyond the passes. The people of the inner commanderies quarrel with the tribes over fields and water, and suits run for years.
++ Hu and Han at Peace
+- Quarrels over Field and Water
+* z8 One House of Bow and Cap
+" Emperor Wen of Han wrote to the chanyu that north of the Long Wall lay the land of the drawn bow, and south of it the houses of cap and sash. Now the chanyu has both, the wall divides nothing, and the world is one.
+? Hold the number of commanderies required for unification
++ Bow and Cap
+* z9 Peace by Marriage
+" A tile from the Han border reads: “Peace by marriage with the chanyu; a thousand autumns, ten thousand years; joy without end.” The southern court and the central states renew the old bond, the markets stay open, herds cover the plain, and for three generations no beacon is lit.
++ The Southern Xiongnu keep the border quiet by marriage and trade and make no more war
++ Joy without End
+V Cai Yan went home to Han, married Dong Si, and wrote two “Poems of Grief and Anger.”
+V Cai Yan stayed at the court and taught the princes to read.
+V The chanyu stayed at Ye, and his people lived in five divisions between the Fen and Jin.
+V Huchuquan went back north to Meiji and was Great Chanyu again.
+V The chanyu was King of Han at Pingyang and kept the sacrifices of the house of Han.

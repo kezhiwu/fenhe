@@ -63,3 +63,11 @@
 =每季	per season
 =/年	/year
 =原属{0}	formerly of {0}
+=余{0}日	{0} days left
+=进攻{0}	Attack {0}
+=正攻{0}	Storming {0}
+=今日攻城	assault today
+=正攻{0}，今日攻城	Storming {0}, assault today
+=正攻{0}，{1}日后再攻	Storming {0}, next assault in {1} days
+=进攻{0}，余{1}日	Attack {0}, {1} days left
+=移往{0}，余{1}日	Move to {0}, {1} days left

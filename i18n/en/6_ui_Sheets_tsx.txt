@@ -1,0 +1,10 @@
+20c07a3d	Household
+2f3a8872	Without a principal wife, a marriage should be arranged first; children can be given a tutor from the age of six.
+7a3bee7c	/mo
+82c13ee8	Grain left each month after the population has eaten; see [[grain|grain]].
+5793e099	Great Design ·
+57ce0903	{0} places make up the Great Design. Hold {1} of them, rise to {2}, and it is done.
+6fe2314c	Still lacking: {0}
+8ccc4152	Title · {0}
+ccfe735a	Rank · {0}
+b6720cff	Rise to {0}{1}

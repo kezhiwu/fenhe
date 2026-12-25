@@ -1,0 +1,160 @@
+# The capital of Hadramawt is Shabwa on the edge of the desert, and its ports are Qana and Sumhuram. Most of the world's frankincense comes from here, and both Saba and Himyar want it. The third volume has three exclusive routes: the title given at the rock, the price of incense, or the winter harbor. The fourth covers Marib, Aden, Zafar and the ports of the eastern sea.
+M Faith in the Tithe | How far the incense families and the camel drivers pay their tenth to the temple of Sayin and keep to the road. Above 50, trade and support gain by it; below 50, both suffer.
+A The Royal Hunt | The king hunts at Uqla and gives the game to Sayin. Tribal lords and foreign envoys ride with him.
+A One Ship More | One more shipload of incense is sold than the quota allows, and the temple complains.
+A A New Canal | Men are called up to build sluices and cut a canal at the mouth of Wadi Irma, and the king feeds them. | Water in the New Canal
+O Priest of Sayin | Keeps the temple of Sayin, takes the tenth and gives the public feasts.
+O Overseer of Incense | Keeps the list of the groves and the seals of the storehouses.
+O Captain of Qana | Holds the port of Qana and the fort on the rock above it.
+== The Land of Frankincense | A city of sixty temples, groves of three thousand families, two ports and an island | before 184
+* a0 Hadramawt
+" The capital of Hadramawt is Shabwa, with the desert to the west, the great valley to the east and two ports in the south. Most frankincense grows in its eastern lands, and its people call themselves children of Sayin. It has lately shared out Qataban with Himyar and is at its height.
+* a1 A City of Sixty Temples
+" Pliny says that there are sixty temples inside the walls of Shabwa. The wall follows the hills on three sides for more than two and a half miles and has ten gates in all. The fields outside live on the floods of Wadi Irma, led by stone weirs over nearly four thousand acres.
++ Hills on Three Sides
+* a2 Three Thousand Families
+" Pliny says that the right to the incense trees belongs by inheritance to fewer than three thousand families. They are called sacred, and while they cut the trees they may not meet women or funerals. There are two harvests. The autumn gum is white, and the spring gum is red and sells for less.
++ The Sacred Groves
+* a3 The Port of Qana
+" The Periplus says that all the frankincense of the country is brought to Qana by camel to be stored, and some comes by boat or on rafts floated on inflated skins. A black rock stands over the harbor with a fort on top and cisterns cut in the stone for rain.
++ Rafts on Skins
+* a4 One Gate and One Tenth
+" Camels loaded with incense may enter Shabwa by one gate only, and leaving the road is punished by death. The priests take a tenth for Sayin, by measure and not by weight, and nothing may be sold before that. It pays for public feasts, where guests are fed for several days and asked for nothing.
++ By Measure, Not by Weight
+* a5 Sumhuram
+" More than four hundred years ago the king ordered a town built on the shore of the incense country and sent people from Shabwa to live in it. This is carved in the stones of the gate. The town stands by an inlet of the sea. Incense goes west from here by ship to Qana, and then by camel to the capital.
++ Settlers from Shabwa
+* a6 Dioscorida
+" It is a large, marshy island out at sea with few people, a mixture of Arabs, Indians and Greeks. It gives tortoiseshell, and a red gum that drips from trees. The Periplus says that it belongs to the king of the incense country, who has leased it out and keeps a garrison there.
++ Tortoiseshell and Dragon's Blood
+* a7 Shabwa Rebuilt
+" Yadail Bayyin rebuilt Shabwa, with a palace of timber frames on a stone base. When it was done he hunted at Uqla, took panthers, gazelles and ibex, and had it carved on the rock. Later kings have done the same.
++ The Rock of Uqla
+== The Palace of Shaqir | A wife from Saba, a sluice in the valley, and thirty men in the palace
+* b1 The Wall in the Valley
+" On the road from Qana to Shabwa a stone wall closes the valley from side to side. It has a single gate, with the builders' names beside it. Horsemen from Himyar have lately been seen below it. The guards want it higher, and the merchants want the toll lower.
+1 Raise the wall | Across the Valley
+2 Lower the toll and widen the gate | Market at the Gate
+* b2 The Mint of Shaqir
+" The king's mint is in the palace of Shaqir. The old coins copied Athens and later ones Rome. They now have the bull of Sayin on one side and the name of the palace on the other. The overseer of incense wants dues paid in coin, and the temple would sooner have the gum.
++ Named for the Palace
+* b3 Black Stone Warehouses
+" The houses and storehouses of Qana are built of black volcanic stone. Twelve more are now added for incense. The gum is packed in baskets of matting under the king's seal, set out by color and by grove, and sent off with the monsoon. In the rains the doors stay shut.
++ Twelve Storehouses
+* b5 Handfuls of Incense
+" Pliny tells how the boy Alexander threw incense on the altar by the handful, and his teacher Leonides said that he might do so once he had conquered the country it came from. Later Alexander laid hands on the incense of Arabia and sent his teacher a shipload.
++ A Shipload for a Teacher
+* b6 A Wife from Saba
+" Marib offers the king's sister Malikhalik as a wife, and wants help against Himyar. Some at court say that Saba is thinking of the incense road. The priests say that an alliance will keep the caravans safe. An envoy from Himyar is in the city too.
+1 Marry her | Queen in Shaqir
+2 Refuse, and make terms with Himyar | Terms on the Southern Road
+* b8 The Valley Sluice
+" Wadi Irma floods twice a year. Iliazz builds a stone sluice at the head of a new canal and has the year and his name carved on it. It works with wooden boards. In a great flood all are lifted and the water runs into the desert; in a small one the fields west of the city drink first.
++ His Name on the Sluice
+* b4 Thirty Men in the Palace
+" The king has marched west to meet Saba at Dhat Ghaylim. Behind him the Sabaean officer Farium gets into Shabwa with thirty men and holds the palace of Shaqir for fifteen days, waiting for his army. There is no water inside. The garrison of four thousand cannot get them out.
++ The Palace Gate Shut Again
+- The Palace Burned
+! A neighboring state sends an army
+* b7 Forty-Seven Ships
+" Another party of Sabaeans raided Qana and burned or sank forty-seven ships in the harbor. Now that the fighting is over, the merchants want the ships built first, and the priests the palace and the temples. There is money for one or the other.
+1 The ships first | Forty-Seven More
+2 The palace and temples first | Shaqir Repaired
+== Rock, Gum and Sea | Three exclusive routes: the title at the rock, the price of incense, or the winter harbor
+* c1 The Title at the Rock
+" A king of Hadramawt must go to the rock of Anwadum at Uqla to take his title. The king does so once more, and two envoys each have come from Palmyra, from the Chaldaeans and from India to watch. Nobody has come from Saba.
++ Six Envoys Look On
+* c2 Men of Sadaf
+" The tribes of Sadaf live in the great valley, with towns under the cliffs and fields on the floor. An inscription gives them two thousand foot soldiers. They used to defend only their own towns. They now serve one year in three, are fed in the field, and pay no tax on their palms when they come home.
++ One Year in Three
+* c3 Camel Riders
+" West of Shabwa are moving sands with few wells and no clear road. The desert tribes ride two to a camel, one to drive and one to shoot, and can go ten days without water. Camel troops are now kept at the wells, and Shabwa knows when an enemy leaves Marib.
++ One to Drive, One to Shoot
+* c4 The Armies of Two Kings
+" Saba and Himyar have long fought over one title. Now that Shabwa has raised its own again, they agree to attack together: the first to arrive gets the city, and the other gets the port. Their vanguard already holds the wells in the desert.
++ Victory in the Sands
+- The Wells Lost
+! A neighboring state sends an army
+* z1 The World Comes to Watch
+" The king hunts at Uqla with two thousand men, and envoys come from Rome, Persia and India. The count of the game is cut in the rock. Beside it are the names of envoys from Marib and Zafar, each with his own king's title written below the king's.
++ The Hunt at Uqla
+* d1 The Quota
+" The price of incense goes up and down with the supply. The overseer asks for a fixed yearly quota. In a rich year the rest stays in store, and in a poor year the store makes up the difference, so that merchants from Alexandria and Ctesiphon cannot beat the price down.
++ A Fixed Amount Each Year
+* d2 Labor in the Groves
+" The Periplus says that the incense is gathered by the king's slaves and by men sent there for punishment, in a misty and unhealthy country where many die. They are now replaced by hired hands with wheat and medicine. The sick are moved to high ground, and the sacred families teach them how to cut.
++ Hired Hands
+* d3 Seals by Grade
+" Pliny tells how the incense shops of Alexandria guard against thieves: the workmen's aprons are sealed, their heads are covered with a net, and they strip before they leave. The gum is now sorted into four grades at Shabwa itself, each under its own seal, with nothing poor mixed in.
++ Four Grades
+* d4 Unsold Incense
+" Rome has been fighting itself for years. Its cities hold fewer sacrifices, and the followers of the new faith burn no incense. Two years of gum lie unsold at Alexandria, and ships come back to Qana with nothing. The camel drivers earn nothing, and some are selling on the side.
++ Sold in the East Instead
+- Selling on the Side
+* z2 The Price Is Set Here
+" The incense burned in the temples of Rome, the palaces of Persia and the stupas of India all comes from the stores of Shabwa, and each year the overseer writes the price on the temple door. Pliny counted 688 denarii of costs on every camel load, and half of that now stays in Hadramawt.
++ The Price on the Temple Door
+* e1 The Winter Harbor
+" The Periplus says that ships from Damirica and Barygaza that are late in the season winter at Moscha, and trade cotton cloth, wheat and sesame oil with the king's officers for frankincense. Not one grain may be loaded without the king's leave.
++ Ships in Winter
+* e2 The Island Garrison
+" Dioscorida used to be leased to merchants who paid the rent and were left alone. The king now takes it back and puts two hundred men and four wells there. Ships that call are given water and pay a duty, and the red gum the islanders gather is bought by the king.
++ Four Wells on the Island
+* e3 The Bronze from India
+" Sumhuram has a small bronze dancer made in India, potsherds with Tamil letters, and beads from the southern sea. Indian merchants may now live in a quarter of their own and worship as they do at home, and their suits are heard together with the king's officer.
++ A Quarter in the Town
+* e4 The Sandbar
+" Gales have blown for months, and sand has piled up into a bar across the mouth of the inlet. Large ships cannot get in, and those anchored outside are broken by the waves. The water in the inlet has gone salt and foul, there is sickness in the town, and some merchants have packed up and left.
++ Dredged Every Year
+- No Large Ships
+* z3 Between Two Monsoons
+" The July wind takes ships to India and the winter wind brings them home, and both ways they call at the two ports of Hadramawt. They carry ivory from Aksum, wine from Rome and pepper from India. The king's officers take the duty and pay in incense.
++ A Call Both Ways
+== West of the Sands and the Eastern Sea | Marib and Zafar to the west, Aden to the south, Omana to the east, and Muziris across the sea
+* f1 Marib
+" Marib is on the west of the sands, seven days from Shabwa, and the incense road must pass it. Its kings and those of Shabwa have been now in-laws and now enemies. Some inscriptions call the other king brother, and some call him slave.
+? Hold Marib, or bring relations with Saba to 40
++ West of the Sands
+* f2 Aden
+" Aden lies west of Qana. The goods of India and Egypt once met there, until a king of Himyar destroyed it. Its harbor is better than Qana's. With it, the whole coast from the strait to the incense groves would have one king.
+? Hold Aden, or bring relations with Himyar to 40
++ One King's Coast
+* f3 Omana
+" East and then north of the incense country the coast runs on to Omana. The Periplus says that it belongs to Persia. It builds sewn boats, and sends pearls, purple cloth, wine and dates to Arabia.
+? Hold Omana, or reach 500 Prestige
++ Boats Sewn from Planks
+* f4 Zafar
+" Zafar is up on the plateau, more than ten days from Shabwa, with the valley of Bayhan in between. The king of Himyar lives in the palace of Raydan. He already calls himself King of Saba, and would like to add Hadramawt after it.
+? Hold Zafar, or reach 700 Prestige
++ Wheat from the Plateau
+* f5 Muziris
+" Muziris, on the southwest coast of India, is the great market for pepper. With the monsoon it is forty days from Qana. Roman ships come with gold and ships of Hadramawt with incense, and both go home full of pepper.
+? Hold Muziris, or bring relations with the Chera to 40
++ Incense for Pepper
+* f6 Houses of Many Floors
+" The rich families of Shabwa build houses of many floors, with mud brick in timber frames on a stone base. Goods are kept below and people live above, and from the desert they look like a forest. Travelers took them all for temples. Whoever builds in the city must now leave a way for floodwater.
++ Timber on Stone
+* f7 A Hundred Names on the Rock
+" There are about a hundred inscriptions on the rock of Uqla, cut by men who hunted with the kings: their names, their clans and their offices. Scribes now copy them all for the palace of Shaqir, and those who serve the king well may put their names on the east face.
++ Names on the East Face
+* f8 Herds of Camels
+" Incense that goes by land goes by camel. One carries more than four hundred pounds and walks twenty miles a day, and from Shabwa to Gaza there are sixty-five stages. Pastures are now set aside in the valley and along the desert, and the best animals carry the king's brand.
++ The King's Brand
+* f9 Both Roads Cut
+" Saba holds the wells in the sands and ships from Himyar close the mouth of Qana, and no incense has gone out for a season. The incense families ask the king to feed them from the tithe in the temple, and the priests say that what belongs to the god may not be touched.
++ Both Roads Open
+- Gum Left in Store
+! A neighboring state sends an army
+* z8 One King of the Incense Lands
+" From the strait to the groves, and from the sands to the plateau, all have a child of Sayin for king. The incense dues of Marib and Zafar go to Shabwa. Two temples have been added to the sixty, for the images of Almaqah and the sun goddess.
++ Sixty-Two Temples
+* z9 Several Days of Feasting
+" This year the tithe is the largest on record. The temple of Sayin gives a public feast, and whoever comes is fed, whatever his country. The canals of Wadi Irma are full. The wall in the valley has had no guards for years, and somebody sells melons beside the gate.
++ The temple of Sayin feasts for days, and all who come are fed
++ All Who Come Are Fed
+V Hadramawt raised the wall in the valley against Himyar.
+V Malikhalik, sister of the king of Saba, was queen of Hadramawt.
+V Forty-seven ships were built again at Qana.
+V Envoys of many countries watched the king hunt at Uqla and carved their names on the rock.
+V The price of incense was written each year on a temple door at Shabwa.
+V Ships to and from India called at the two ports of Hadramawt.

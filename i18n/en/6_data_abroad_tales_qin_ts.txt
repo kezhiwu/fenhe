@@ -1,0 +1,127 @@
+8e1284e8	The Deputation from Britain
+2c39cc0c	The legions of Britain have sent fifteen hundred men to the outskirts of Rome. They accuse the praetorian prefect Perennis of planning to make his son emperor, show coins with the son's portrait as proof, and ask to see {0}.
+20ce989f	Hand Perennis over to them
+3985af24	The favorite Cleander gains by it
+ac1001ea	Pay them and send them back
+469f10b1	Bring all parties together for a hearing
+ab8c9eab	The Revolt of Maternus
+1d83bda0	The deserter Maternus gathered several thousand followers in Gaul and Spain, broke open prisons and attacked towns. When the army closed in, the band slipped into Rome in small groups, planning to kill {0} at the festival of the Great Mother, but an informer gave them away.
+00a0e898	Execute them in public and hold the festival as planned
+d02ce10d	Tight Security
+c33a38c8	Pardon the followers and enroll them in the legions
+b7e09378	Appear less in public
+5190a26c	Withdrawn to the Palace
+38a80ec9	The Return of the Antonine Plague
+b4e96d7c	The plague has returned. Dio records that as many as two thousand people died in Rome in a single day. People believe that scents give protection, and the price of perfumes has risen sharply.
+3b79ce0d	Open the granaries and hire men to bury the dead
+1d66d602	Put Galen in charge of treatment
+75bfdaeb	{0} moves to the country
+56991d8a	Cleander and the Grain Shortage
+c925316e	The price of grain in Rome has tripled, and the prefect of the grain supply says that Cleander is hoarding it. A crowd has marched from the circus to the villa of {0}, demanding Cleander's death.
+9d649fb0	Execute Cleander to calm the crowd
+5d9b0e40	Send cavalry to disperse them
+91701c3f	Appear in person and open the granaries
+725e283c	The Emperor in the Arena
+6ee8047e	{0} claims to be Hercules and has entered the arena in a lion skin, shooting a hundred bears in one day and holding up the head of an ostrich before the senators. Dio records that the senators chewed laurel leaves to hide their laughter. {1} also plans to rename Rome the City of Commodus.
+b190b5a6	Rename the city and the months
+3c23f20c	Yield to Marcia's entreaties
+00f59735	Give money to the spectators
+32ddf067	Galen's Demonstration
+46251dc1	Galen has dissected a live pig in public. When the recurrent laryngeal nerve was tied the animal fell silent, and when the thread was loosened its voice came back. This shows that the voice is governed by the brain and not by the heart.
+03f07a67	Provide a house and twenty copyists
+40d16cce	Engage Galen to train army doctors
+4566788b	Army Doctors
+f1122530	Ask Galen to lead the fight against the plague
+9452d849	The British Expedition
+6286e927	{0} is over sixty and suffers from gout, but has traveled to Britain by litter to direct the war. The Caledonians have sent envoys to ask for peace.
+f5265a5e	Refuse and advance to the north of the island
+700909a7	Caledonia
+666ad5a4	Accept their submission and repair the wall
+46625a9f	Repaired Wall
+bbe361dd	Return to Rome
+4b283553	Caracalla and Geta
+cb4cedf9	The two brothers rule together but are at odds. They have walled the palace in two, and it has been proposed to divide the empire between Europe and Asia. Their mother, Domna, is opposed.
+a6e68d83	Caracalla kills Geta under cover of peace talks
+633df80b	Geta dies in his mother's arms
+23be04f2	Make peace, as their mother wishes
+53a0c151	Divide the empire
+b8d95cf1	Two Courts
+98eb0b15	The Antonine Constitution
+88c12be2	{0} plans an edict granting Roman citizenship to all free inhabitants of the empire. According to Dio, the purpose is to bring more people under the inheritance tax.
+1e142af0	Proclaim it throughout the empire
+f2f2eab2	Edict of Citizenship
+1cbae2dc	Grant it only to veterans and town councilors
+eb587baf	Do not issue it
+be85ac66	The Inscription on the Arch
+3be0bac5	All three rivals are defeated and dead. Twenty-nine senators corresponded with them, and {0} now holds the letters. The inscription for the triumphal arch has still to be written; by custom no triumph is held for victory in a civil war.
+bc8e84c9	Record only the victory over Parthia
+23e62bc9	Triumphal Arch
+b528df11	Burn the letters in public
+1ec3a4f3	Prosecute those named in the letters
+964fb9e2	Purge of the Senate
+65a75572	Edessa Chooses a Side
+6c0df8dc	Several Roman generals have proclaimed themselves emperor. Niger in Syria demands the support of Edessa. Severus on the Danube, with a larger army, has also sent envoys.
+dd00022b	Support Niger
+2b3d7235	Support Severus
+47722655	Shut the gates and seize Nisibis in the confusion
+2c331c9d	The Laws of the Countries
+8c9cbe7e	Discussing fate with his disciples, Bardaisan argues that the Seres, Indians and Persians live under the same stars but follow different customs. What people do therefore depends on their laws and free will and not on the stars.
+7b77bdbb	Have it copied and circulated
+efbc7fbe	Appoint Bardaisan tutor to the crown prince
+1562b4da	Forbid the teaching to satisfy the astrologers
+57e4f9fb	Two Peoples, One City
+4ce47930	Inscriptions show that half of the city's officials have Greek names and half Iranian ones. The two peoples have long intermarried, and their customs are merging.
+0e46503c	Join in the worship of the Highest God
+9f11a23e	Divide the defense of the walls by people
+cf3fb3d3	Divided Watch
+34e31f89	Tax the two separately
+e219a72f	The Taurian Pirates
+6b6b8364	Taurian pirates have seized five merchant ships bound for Bithynia. Rome is caught up in a struggle for the throne and cannot police the sea, and the city's grain lies unsold.
+c0c5388e	Build a fleet and deal with them
+d248c43f	Sea Cleared of Pirates
+fb6c61fa	Sell the grain to the steppe tribes
+c19a8f36	Feed it to the horses
+23e5d32d	The Danube Treaty
+89ce9353	Rome has concluded a peace with the Marcomanni. They must return captives and may hold only one assembly a month, with a Roman centurion present. Opinion among the people is divided.
+8392d122	Comply in form and meet in secret
+f33a81d0	Secret Assemblies
+468436c4	Keep the treaty and restore the farms
+c7a38615	Tear up the treaty
+a686d1dd	The Amber Trade
+fbbe9556	Traders from the northern coast have brought a piece of amber with a gnat inside. A merchant from Aquileia offers two oxen for it.
+fa4ccc8d	Sell it
+fbc672ef	Give it to the Roman governor's wife
+ca2f446a	Keep it for the dowry of the daughter of {0}
+51d34be4	The Duke's Command
+81b901c3	By custom the tribes choose a duke to command them in war, and the command ends with the war. The fighting is over, but the duke has not yet given it up.
+da0ad811	Extend the command for a year
+08562b0a	Duke in Command
+743f89df	Require it to be returned in public
+9372562e	Let the duke form a retinue
+705b3d98	A Gap in the Limes
+94cddc47	A veteran of twenty-five years in the Roman auxiliaries has come home and reports that the wall is patched with rotten timber along the marsh and that only eight men guard it.
+d48d7a72	Attack at once
+ea6d62a4	Have the veteran teach Roman formations
+9c89633d	Roman Formations
+d41619c3	Seek work on the Roman side
+b1bb76c9	The Name of the Gepids
+1b6df89c	Jordanes relates that the Goths crossed the sea with Berig in three ships. One arrived late, and its people were called Gepids, from a word for slow. The Gepids live nearby and resent the story.
+3fda6c9d	Entertain them and drop the story
+1f69fca0	Sing it in public
+91c3dacc	Change the meaning to “steady”
+4e13cbff	Oium
+4041e7ec	{0} has led the whole people south to a fertile land called Oium. While they were crossing a river the bridge broke, leaving part of the people on each bank with no way to rejoin.
+20a4efad	Go on south with those who have crossed
+b2b255df	March South
+6864896e	Stop and repair the bridge
+fd17637b	Send men to find a way around the marsh
+e2abe444	Armor of Horse Hoof
+f0c854bf	Pausanias records that the Sarmatians collect horses' hooves, split and pierce them, and sew them with sinew into scale armor. A single coat takes a long time to make.
+98613f16	One coat from every household
+8c819b64	Supply the vanguard first
+bd8becc5	Sell them to the Germans
+843e4c8e	The Horsemen in Britain
+3ee78bd8	Ten years ago our people gave Rome eight thousand horsemen, of whom fifty-five hundred were sent to garrison Britain. A letter this year says that they may not come home even after completing their service.
+7e8e6039	Write to demand their return
+e07ca71e	Send more in exchange for gold
+4b2fd0a7	Compose a song to keep their memory alive

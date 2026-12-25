@@ -1,119 +1,86 @@
-d9d105d9	The spear-king of Beidi, with Jia Xu as his chief strategist
+a81bb148	The spear-king of Beidi, advised by Jia Xu
 04720dce	Lü Bu Takes Yan Province
-882eb6bf	{0}together with Zhang Miao, Administrator of Chenliu{1}, rebels and welcomes Lü Bu as Governor of Yan Province, and county after county answers. Only Xun Yu and Cheng Yu hold Juancheng, with Fan and Dong'e, three cities in all, waiting for relief. Lü Bu camps at Puyang, and all Yan Province shakes.
-19d60e89	While you were campaigning in the east, Chen Gong, left to hold Dongjun, 
-d340d0a2	While you were campaigning in the east, 
 5f6a6d00	 and Chen Gong
 6e133a16	March back to Yan Province
-6ae9ba3c	All of Yan Province but the capital and two cities goes to Lü Bu, and Lü Bu goes to war with you
 5b98ef15	Peace with Tao Qian (truce for 8 seasons)
 23f1a279	Chen Gong leaves with Lü Bu
-2a462e3c	Never mind Yan Province; finish Xu Province first
-21fb462e	The war of vengeance goes on
-e28f1f18	Zhang Miao and Chen Gong rebel and welcome Lü Bu; the counties of Yan Province all answer
-2ce2a375	While Cao Cao campaigns east against Xu Province, Chen Gong and Zhang Miao rebel and welcome Lü Bu as Governor of Yan Province, and county after county answers. Only Xun Yu and Cheng Yu hold out, in Juancheng, Fan and Dong'e.
+74ec6c3b	Set Yan aside and finish the war in Xu
 3d478e1b	The Battle of Dingtao
-8dedf69f	Locusts descend, the people starve, and you and Lü Bu face each other at Puyang for more than a hundred days before both withdraw. The next year, when the wheat ripens, you march again and camp at Dingtao and Juye. Lü Bu comes with ten thousand men. You hide picked troops behind the dike and show only weakness in front of it, and Lü Bu, scorning you, presses rashly forward…
 91fd8760	Set the ambush and fight it out
-7ced201d	About {0} in 10: Lü Bu is crushed and Yan Province recovered (Lü Bu keeps one city and flees east to Xu Province)
-4a7f11cf	If it fails, the main body loses 20%
-00c5e84a	Hold fast at Juancheng
+4a7f11cf	On failure the main body loses 20%
 1be1fe7f	Cao Cao fights Lü Bu at Dingtao and fares badly
-76218724	Cao Cao crushes Lü Bu at Dingtao and Juye and recovers Yan Province
-33703020	Cao Cao hides troops behind the dike, lures Lü Bu into a rash advance, and crushes him at Dingtao and Juye. Lü Bu flees east that very night to take refuge with Liu Bei, and Yan Province is pacified.
 d0b5ae95	Thrice Refusing Xu Province
-edaf6d75	Gravely ill, Tao Qian tells his Attendant Officer Mi Zhu: "No one but Liu Bei can keep Xu Province safe." After Tao Qian dies, Mi Zhu leads the officials and people of the province to welcome you. You decline again and again: "Yuan Shu is at Shouchun; his house has given five Excellencies in four generations, and the realm looks to him. Give Xu Province to him." Chen Deng replies: "Yuan Shu is arrogant and overbearing, no lord to set the age to rights. We will raise you a hundred thousand foot and horse: at best to uphold the Son of Heaven and rescue the people, at the least to hold this land and keep its people safe." {0}
-322274b3	Kong Rong, Chancellor of Beihai, urges too: "Is Yuan Shu a man who forgets his own house for the sake of the realm? He is dry bones in a tomb. Why give him a thought?"
-7a726508	Accept the governorship of Xu Province
-2276467a	Tao Qian's lands, troops and officers join ours; the capital moves to Xiapi
-c1619f0a	Mi Zhu, Chen Deng and others come to you
-5bf7f81c	Yuan Shu Favor −30 (he covets Xu Province too)
 366c7038	Refuse three times and do not accept
-7b6ebc26	Tao Qian's old followers hold Xu Province themselves
-af13b609	Tao Qian dies; Liu Bei becomes Governor of Xu Province
-f97df058	Gravely ill, Tao Qian leaves his last words: "No one but Liu Bei can keep Xu Province safe." After his death, Mi Zhu and Chen Deng lead the officials and people to welcome Liu Bei; he declines again and again, and at last becomes Governor of Xu Province.
+7b6ebc26	Tao Qian's followers hold Xu Province
 025b2141	Sun Ce Borrows Troops
-491fd7b2	After your father's death you went to your uncle Wu Jing and your cousin Sun Ben, drifting between the Yangtze and the Huai, and then went to see Yuan Shu. Weeping, you said: "My late father marched north from Changsha against Dong Zhuo and swore alliance with you at Nanyang; he died before his work was done…" Yuan Shu thinks highly of you but will not return your father's old troops. Zhu Zhi urges you to go back to Jiangdong and build something great there. {0}
-0c6531ce	And you still hold the Imperial Seal your father found.
+4b542fcd	After Sun Jian's death, Sun Ce stayed with his uncle Wu Jing in the region between the Yangtze and the Huai, then called on Yuan Shu at Shouchun to ask for his father's former troops. Yuan Shu thought highly of him but did not agree. Zhu Zhi advises him to return to Jiangdong and build a base of his own. {0}
+cd107439	Sun Ce holds the Imperial Seal that his father found.
 ce46b82e	Pledge the seal and borrow troops to cross the Yangtze
-3a4e1aea	Yuan Shu gains the Imperial Seal (and may one day dream of the throne)
+bb25c349	Yuan Shu gains the Imperial Seal (and may later claim the throne)
 3350e42e	Gain 4 foot and 1 horse; Zhou Yu comes with his troops
 9a8c5331	Claim Danyang, Wu and Kuaiji
-b4205695	Ask for your father's old troops
-b6a2e29c	Gain 2 foot and 1 horse; Zhou Yu joins you
+3505455c	Ask for his father's former troops
+b6a2e29c	Gain 2 foot and 1 horse; Zhou Yu joins the army
 bcfa671a	Sun Ce borrows troops from Yuan Shu and crosses the Yangtze to conquer the east
 83603715	Sun Ce Crosses the Yangtze
-c763b847	{0}Sun Ce wins back from Yuan Shu a thousand of his father's old soldiers, crosses the Yangtze and campaigns eastward, and Zhou Yu brings troops to join him. Wherever he goes, nothing stands; none dare oppose him, and men call him the "Little Conqueror."
-890de9a9	Pledging the Imperial Seal, 
+32b7ebfb	{0}Sun Ce recovered a thousand of his father's former troops from Yuan Shu, crossed the Yangtze and advanced east, joined by Zhou Yu. He won every battle, and people came to call him “Young Master Sun.”
+890de9a9	Pledging the Imperial Seal,
 6560cace	The Strife of Li and Guo
-2dbfa995	Li Jue and Guo Si turn on each other. Li Jue seizes the Son of Heaven into his camp and burns the palaces and offices; Guo Si holds the ministers hostage. Months of fighting leave tens of thousands dead and bones piled high in Chang'an. Yang Feng and Dong Cheng escort the Son of Heaven east, across the Yellow River to Anyi, and by winding roads back to Luoyang.
-9a3a3399	Let the Son of Heaven go east
-aecd3292	The Son of Heaven returns east to Luoyang (whoever holds Luoyang holds the Son of Heaven)
+4ec1584d	Li Jue and Guo Si are at war. Li Jue took the emperor into his camp and burned the palaces, and Guo Si holds the ministers hostage. Months of fighting have killed tens of thousands. Yang Feng, Dong Cheng and others ask to escort the emperor east by way of Anyi to Luoyang.
+ee94a8e7	Allow the emperor to go east
+41471aaf	The emperor returns to Luoyang (whoever holds Luoyang holds the emperor)
 302a3888	Morale −10 in every army
-bec51fd4	Send troops after the Son of Heaven (fantasy)
-f62bd667	The Son of Heaven stays in your hands
+351954aa	Send troops to bring the emperor back (alternate history)
+d211cd9b	The emperor remains with us
 ba906f10	Legitimacy −15, every house's Favor −15
 45b8d040	Every army loses 15%, morale −15
 66cd3875	The Son of Heaven returns east to Luoyang
 ecb14633	The Son of Heaven Returns East
-5172e528	Li Jue and Guo Si turn on each other and Chang'an falls into chaos. Yang Feng and Dong Cheng escort the Son of Heaven east, pursued every step of the way; many ministers die before they at last reach Luoyang. The palaces of Luoyang are ashes, and the officials shelter among broken walls and brambles. {0}
-c648f381	Luoyang is now in the hands of {0}.
-a1568492	Whoever holds Luoyang holds the Son of Heaven.
+ad87f7e8	Li Jue and Guo Si fought each other, and Chang'an fell into disorder. Yang Feng and Dong Cheng escorted the emperor east. Pursued along the way, many ministers died before the party reached Luoyang. The palaces there are in ruins, and the officials shelter among broken walls and thorns. {0}
+6ce6860c	Luoyang is currently held by {0}.
+3e0a53ef	Whoever holds Luoyang controls the emperor.
 2a982789	Pacifying Yu Province
-fd2b1604	{0}The Yellow Turbans of Runan and Yingchuan, He Yi, Liu Pi, Huang Shao, He Man and others, each with tens of thousands, first answered Yuan Shu and then attached themselves to Sun Jian. You march against them, slay Huang Shao and others, and He Yi surrenders with his followers.
-6ad1c226	Since the death of Kong Zhou, Inspector of Yu Province, the province has had no master, and {0} cannot control it. 
-30d7505a	March on Yingchuan and Runan
-5157f31e	The lands and troops of {0} join ours
-24700c5d	Yingchuan becomes yours
-d8b5736b	Xu Chu brings his clan to join you
-55d5bbd5	Surrendered Yellow Turbans: Manpower +6
-c315c235	Cao Cao breaks the Yellow Turbans of Runan and Yingchuan and pacifies Yu Province
-1eb36817	Cao Cao Pacifies Yu Province
-799b2736	Cao Cao marches on Runan and Yingchuan, slays the Yellow Turban leader Huang Shao and others, and He Yi surrenders with his followers. Most of Yu Province's counties go over to Cao Cao, and Xu Chu of Qiao brings his clan to join him.
+0f23db82	Xu Chu joins with his clan
 6855d3eb	Receiving the Son of Heaven
-8fbc91c0	The Son of Heaven has returned east to Luoyang, but the palaces are ashes and the officials shelter among broken walls. The provinces hoard their troops and send neither money nor grain, and officials below the rank of Gentleman of the Secretariat must dig for wild greens. Xun Yu counsels you: "When Duke Wen of Jin restored King Xiang of Zhou, the lords flocked to follow; when the founder of Han mourned the Righteous Emperor, the realm gave him its heart… To receive the Son of Heaven now, following the people's wish, is great accord; to act with justice so the heroes bow, is great strategy; to uphold the right and gather talent, is great virtue."
-18e4af8e	Receive the Son of Heaven and move the court to Xu
-a48f0d27	The Son of Heaven moves to Xu in your Yingchuan (or to your capital, if you do not hold Yingchuan)
-c26f58d9	Unlocks "Upholding the Son of Heaven against the disloyal"
-f3e20a4c	The Son of Heaven is a burden; leave him
+98b7a271	The emperor has returned to Luoyang, but the palaces are burned, officials shelter among broken walls, and those below the rank of secretarial gentleman gather wild plants for food. The provinces keep strong armies and send no tribute. Xun Yu advises: “To receive the sovereign in keeping with the hopes of the people is the greatest accord; to act with full impartiality and win over the powerful is the greatest strategy; to uphold what is right and attract men of talent is the greatest virtue.”
+18e4af8e	Receive the emperor and move the court to Xu
+e6e93dea	The emperor moves to Xu in Yingchuan (or to our capital if Yingchuan is not held)
+c26f58d9	Unlocks “Upholding the Son of Heaven against the disloyal”
+aa185c71	Do not receive the emperor
 83867246	Cao Cao receives the Son of Heaven and makes Xu the capital
 51d35ade	Receive the Emperor; Capital at Xu
-0347ab8c	Following Xun Yu's counsel, Cao Cao receives the Son of Heaven, moves the capital to Xu, makes himself General-in-Chief, and "upholds the Son of Heaven to punish the disloyal."
+d18c25a2	On Xun Yu's advice, Cao Cao received the emperor, moved the capital to Xu, made himself General-in-Chief, and now campaigns against the disloyal in the emperor's name.
 2f6c4d4f	Ju Shou Urges Receiving the Emperor
-5cda880a	Ju Shou advises: "General, your house has served the Han for generations, loyalty handed down from father to son. Now the Son of Heaven wanders homeless and the ancestral temples lie in ruins. Bring the Son of Heaven to Ye and settle him there; hold the Emperor to command the lords, raise troops to punish the disloyal, and who could stand against you?" But Guo Tu and Chunyu Qiong say: "With the Emperor here, every matter must be memorialized for his approval. Obey him and your power shrinks; disobey and you defy his command. It is no good plan."
-a8f4eafe	Follow Ju Shou and receive the Emperor at Ye
-1a8818a0	The Son of Heaven moves to your capital
+49eb9c61	Ju Shou advises: “Receive the emperor, install the court at Ye, command the lords in his name and raise troops against those who do not submit. Who could resist?” Guo Tu and Chunyu Qiong object: “With the emperor close at hand, every act must be reported to him. To obey is to lose authority and to disobey is to defy the throne. It is not a good plan.”
+a8f4eafe	Follow Ju Shou and receive the emperor at Ye
+b6373305	The emperor moves to our capital
 00c5a00f	Legitimacy +10, Prestige +5
-c9e5d247	Follow Guo Tu and leave him
+c9e5d247	Follow Guo Tu and do not receive him
 b36ba24b	Ju Shou Loyalty −5
 ffdc4de8	Yuan Shao receives the Son of Heaven at Ye
 57768d1e	Yuan Shao Receives the Emperor
 5344f416	Following Ju Shou's counsel, Yuan Shao receives the Son of Heaven at Ye.
-a6c2a87d	Lü Bu Comes to You
-7f3339ae	Beaten by Cao Cao, Lü Bu comes east to Xu Province to take refuge with you. He is deferential in the extreme: "You and I are both men of the frontier…" He invites you into his inner tent, seats you on his wife's bed, has her bow to you, and calls you his younger brother. Zhang Fei is furious: "Lü Bu is a tiger and a wolf. We must not keep him!"
-9d7214c1	Take Lü Bu in and station him at Xiaopei
-0ab4ca07	Lü Bu gives up what's left of Yan Province (to Cao Cao) and moves to Xiaopei
+a6c2a87d	Lü Bu Seeks Shelter
+d768fe21	Defeated by Cao Cao, Lü Bu has fled east to Liu Bei in Xu Province. He is very respectful, saying “You and I are both men of the frontier.” He invited Liu Bei into his tent, had his wife bow to him and called him younger brother. Zhang Fei considers Lü Bu treacherous and advises against taking him in.
+9d7214c1	Take him in and station him at Xiaopei
 a82e3e34	Lü Bu Favor +20
-d797881d	Trouble may come of it one day
+a1b935ce	May lead to trouble later
 ce8a741d	Turn him away
 aa5c5d58	Lü Bu Favor −30
 41518f1a	Lü Bu flees east; Liu Bei stations him at Xiaopei
 ebcb6728	Lü Bu Joins Liu Bei
-c0ae5272	Beaten by Cao Cao, Lü Bu comes east to Xu Province. Liu Bei takes him in and stations him at Xiaopei.
+c5f7a1ac	Defeated by Cao Cao, Lü Bu fled east to Xu Province. Liu Bei took him in and stationed him at Xiaopei.
 fae4af3b	Trouble at Xiapi
-61634b4e	{0}you leave {1} to hold Xiapi. Cao Bao, Chancellor of Xiapi, quarrels with Zhang Fei, who kills him, and the city falls into chaos. Yuan Shu writes to Lü Bu urging him to seize Xiapi by surprise, promising grain for his army.
-ae05cffd	Yuan Shu attacks, and as you march out to meet him at Xuyi and Huaiyin, 
-815e9a0f	As you march out on campaign, 
+fc84a004	{0}{1} has been left to guard Xiapi. Cao Bao, Chancellor of Xiapi, quarreled with Zhang Fei and was killed, and the city is in turmoil. Yuan Shu has written to Lü Bu, urging him to seize Xiapi and promising him grain.
+97fa4962	Yuan Shu has attacked, and Liu Bei is facing him at Xuyi and Huaiyin. 
+ad943671	Liu Bei is away on campaign. 
 57db2925	a lieutenant
-bdb83a87	Trust Zhang Fei
-52c77259	7 in 10: Lü Bu seizes Xiapi and you move to Xiaopei
-25c436bd	Send troops back to hold Xiapi (fantasy)
-25346491	Lü Bu does not dare to act
-6faca240	Morale −15 in your largest frontline army
+79b2f2ae	Send troops back to Xiapi (alternate history)
+49b41cd8	Lü Bu abandons the attempt
+6faca240	Morale −15 in the largest army at the front
 fcd27405	Lü Bu seizes Xiapi; Liu Bei falls back to Xiaopei
-8edd1a5b	Lü Bu Takes Xu Province
-4aa2d145	While Liu Bei holds off Yuan Shu along the Huai, Zhang Fei guards Xiapi and feuds with its Chancellor, Cao Bao. Lü Bu seizes the empty city and captures Liu Bei's wife and children. Liu Bei falls back to Xiaopei and makes peace with Lü Bu.
+e151dadb	While Liu Bei was holding off Yuan Shu along the Huai, Zhang Fei quarreled at Xiapi with its chancellor, Cao Bao. Lü Bu seized the city and captured Liu Bei's wife and children. Liu Bei withdrew to Xiaopei and made peace with Lü Bu.
 69de1786	Shooting the Halberd at the Camp Gate
 f9fc9d2d	Lü Bu shoots the halberd at the camp gate and lifts the siege of Liu Bei
-605ea982	Yuan Shu sends Ji Ling and others with thirty thousand foot and horse against Liu Bei at Xiaopei. Lü Bu, camped southwest of Xiaopei, invites Ji Ling and Liu Bei to drink with him, has a halberd planted at the camp gate, and says: "Watch me shoot the small blade of that halberd. If I hit it with one arrow, you will each withdraw; if I miss, go and fight it out." The arrow strikes the small blade square, and the generals gasp: "General, you have the might of Heaven!" The next day they feast together again, and then each withdraws.
+a64bb6de	Yuan Shu sent Ji Ling and others with thirty thousand foot and horse against Liu Bei at Xiaopei. Lü Bu mediated. He planted a halberd at the camp gate and said: “Watch me shoot at the small blade of the halberd. If I hit it with one arrow, withdraw; if I miss, stay and fight.” He hit it, the generals declared “The general has the might of Heaven,” and both sides withdrew the next day.
 a00de607	Yuan Shu and Liu Bei make peace (truce for 8 seasons)

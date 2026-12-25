@@ -7,7 +7,7 @@ import { attackEstimate, defenseEstimate } from './war';
 
 /** 停下来的缘由（界面显示） */
 export const HALT: Record<NonNullable<Army['halt']>, string> = {
-  weak: '前面的守军太强，停下待援', tired: '士气低落，停下休整', hungry: '粮草不继，停下就食',
+  weak: '前方守军较强，停止前进待援', tired: '士气低落，停止前进休整', hungry: '粮草不继，停止前进就地补给',
 };
 const ODDS = 1.1; // 沿途攻城，战力要占一成优势
 const passable = (st: GameState, f: FacId, id: string) => canPass(st, f, county(st, id).owner);
@@ -64,7 +64,7 @@ function step(st: GameState, group: Army[]) {
   for (const a of group) {
     const p = route(st, a, a.dest!);
     if (!p) { // 前路断了：就地驻扎
-      if (a.fac === st.player) log(st, `${char(st, a.gen)?.name ?? '一支军团'}前往${county(st, a.dest!).name}的路不通，就地驻扎`);
+      if (a.fac === st.player) log(st, `${char(st, a.gen)?.name ?? '一支军团'}前往${county(st, a.dest!).name}的道路不通，就地驻扎`);
       a.dest = undefined; a.halt = undefined; a.order = { k: 'hold' };
       continue;
     }
@@ -88,6 +88,13 @@ function step(st: GameState, group: Army[]) {
       else { a.halt = 'weak'; a.order = { k: 'hold' }; }
     }
   }
+}
+
+/** 日历制：城里没动身的几支，各走各的下一程 */
+export function nextLegs(st: GameState, f: FacId) {
+  const by = new Map<string, Army[]>();
+  for (const a of st.armies) if (a.fac === f && a.dest && !a.leg && a.loc !== a.dest && a.order.k === 'hold') by.set(a.loc + '>' + a.dest, [...(by.get(a.loc + '>' + a.dest) ?? []), a]);
+  for (const g of by.values()) step(st, g);
 }
 
 /** 每季末替某家正在远行的军团下令；到了地方就停 */

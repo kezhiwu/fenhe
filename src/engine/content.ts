@@ -18,30 +18,32 @@ export const TERRAIN: Record<Terrain, { name: string; y: Yield; def: number; wid
 export const CENTER_YIELD: Yield = { F: 2, P: 2, C: 3, S: 1 };
 
 export const IMPS: Record<ImpId, { name: string; per: Yield; max: number; cost: number[]; tech?: string; note: string }> = {
-  farm: { name: '农田', per: { F: 2 }, max: 3, cost: [18, 30, 45], note: '开垦与水利，养活更多人口' },
-  pasture: { name: '牧场', per: { F: 1, horse: 1 }, max: 2, cost: [20, 34], note: '出马匹，骑兵要用' },
-  mine: { name: '矿冶', per: { P: 2, iron: 1 }, max: 3, cost: [22, 36, 50], note: '出铁和工，弓弩要用' },
-  lumber: { name: '林场', per: { P: 2 }, max: 2, cost: [16, 28], note: '伐木，加快建设' },
-  fishery: { name: '渔盐', per: { F: 1, C: 2 }, max: 2, cost: [18, 30], note: '渔业和盐场，出钱' },
-  town: { name: '市镇', per: { C: 3 }, max: 3, cost: [24, 38, 52], note: '商旅聚集，出钱' },
-  colony: { name: '军屯', per: { F: 2, man: 0.15 }, max: 2, cost: [20, 34], tech: 'tuntian', note: '兵农合一，出粮和兵源' },
+  farm: { name: '农田', per: { F: 2 }, max: 3, cost: [10, 24, 46], note: '开垦与水利，提高粮产' },
+  pasture: { name: '牧场', per: { F: 1, horse: 1 }, max: 2, cost: [11, 30], note: '出产马匹，供骑兵使用' },
+  mine: { name: '矿冶', per: { P: 2, iron: 1 }, max: 3, cost: [12, 30, 50], note: '出产铁与工，供弓弩手使用' },
+  lumber: { name: '林场', per: { P: 2 }, max: 2, cost: [8, 24], note: '出产木材，加快建设' },
+  fishery: { name: '渔盐', per: { F: 1, C: 2 }, max: 2, cost: [10, 26], note: '渔业与盐场，增加钱收入' },
+  town: { name: '市镇', per: { C: 3 }, max: 3, cost: [13, 32, 54], note: '商旅聚集，增加钱收入' },
+  colony: { name: '军屯', per: { F: 2, man: 0.15 }, max: 2, cost: [11, 30], tech: 'tuntian', note: '兵农合一，出产粮与兵源' },
 };
 
 export const BLDS: Record<BldId, { name: string; max: number; cost: number[]; note: string; tech?: string }> = {
-  walls: { name: '城墙', max: 3, cost: [26, 40, 56], note: '每级守方战力 +12%，守备 +1 营（县城最多 2 级）' },
-  barracks: { name: '军营', max: 2, cost: [30, 48], note: '每级每季兵源 +400 人，本郡每季可多征 1 营，新兵士气 +10' },
-  market: { name: '市坊', max: 2, cost: [30, 48], note: '每级钱 +4' },
-  granary: { name: '粮仓', max: 2, cost: [26, 40], note: '每级粮 +2，人口上限 +2' },
-  academy: { name: '学宫', max: 2, cost: [34, 52], note: '每级学 +2，民心 +3', tech: 'chaju' },
-  office: { name: '官署', max: 1, cost: [36], note: '民心 +10，太守的加成提高一半' },
+  walls: { name: '城墙', max: 3, cost: [18, 38, 58], note: '每级守方战力 +12%，守备 +1 营（县城最多 2 级）' },
+  barracks: { name: '军营', max: 2, cost: [18, 44], note: '每级每季兵源 +400 人，本郡每季可多征 1 营，新兵士气 +10' },
+  market: { name: '市坊', max: 2, cost: [18, 44], note: '每级钱 +4' },
+  granary: { name: '粮仓', max: 2, cost: [16, 36], note: '每级粮 +2，人口上限 +2' },
+  academy: { name: '学宫', max: 2, cost: [20, 48], note: '每级学 +2，民心 +3', tech: 'chaju' },
+  office: { name: '官署', max: 1, cost: [24], note: '民心 +10，太守加成提高五成' },
 };
 
 export const UNITS: Record<UnitType, { name: string; atk: number; def: number; coin: number; iron: number; horse: number; note: string }> = {
   inf: { name: '步', atk: 1.0, def: 1.15, coin: 8, iron: 0, horse: 0, note: '步卒，攻守平均' },
-  cav: { name: '骑', atk: 1.4, def: 0.9, coin: 14, iron: 0, horse: 2, note: '平原和草原上冲击力最强，山林泽地里减弱' },
+  cav: { name: '骑', atk: 1.4, def: 0.9, coin: 14, iron: 0, horse: 2, note: '于平原与草原冲击力最强，于山林泽地减弱' },
   arc: { name: '弓', atk: 0.8, def: 1.35, coin: 10, iron: 1, horse: 0, note: '弓弩手，守城最强' },
 };
 export const OPEN_TERRAIN = new Set<Terrain>(['plain', 'steppe', 'desert', 'river']);
+/** 山岳、丘陵、林地：习于山地的兵在这里占便宜 */
+export const HILLY = new Set<Terrain>(['mountain', 'hills', 'forest']);
 
 // —— 方略（科技树）：三支各十二级，每级对应一个年份，从 184 排到 266。提前研究越早越贵，落后了会便宜些 ——
 export type Branch = 'agri' | 'mil' | 'civ';
@@ -54,7 +56,7 @@ const T = (branch: Branch, tier: number, id: string, name: string, mods: Mods | 
 export const TECHS: TechDef[] = [
   T('agri', 1, 'daitian', '代田', { grain: 0.05 }, '拥有 2 处农田'),
   T('agri', 2, 'tuntian', '屯田', { man: 0.05 }, '拥有 5 处农田', { imp: 'colony', note: '可建军屯' }),
-  T('agri', 3, 'shuili', '陂塘水利', { riverF: 1 }, '在河谷上开垦农田'),
+  T('agri', 3, 'shuili', '陂塘水利', { riverF: 1 }, '于河谷开垦农田'),
   T('agri', 4, 'hudiao', '户调', { coin: 0.08 }, '总人口达到 60'),
   T('agri', 5, 'changping', '常平仓', { housing: 1, growth: 0.1 }, '建成 3 座粮仓'),
   T('agri', 6, 'yantie', '盐铁官营', { tradeC: 1, iron: 1 }, '拥有 3 处矿冶'),
@@ -64,7 +66,7 @@ export const TECHS: TechDef[] = [
   T('agri', 10, 'mintun', '民屯', { grain: 0.08, man: 0.1 }, '拥有 6 处军屯'),
   T('agri', 11, 'zhantian', '占田', { housing: 1, growth: 0.15 }, '总人口达到 300'),
   T('agri', 12, 'ketian', '课田', { grain: 0.1, coin: 0.1 }),
-  T('mil', 1, 'lianbing', '练兵', { moraleRegen: 5 }, '打赢一场战斗'),
+  T('mil', 1, 'lianbing', '练兵', { moraleRegen: 5 }, '赢得一场战斗'),
   T('mil', 2, 'nuzhen', '强弩', { arc: 0.12 }, '拥有 6 营弓兵'),
   T('mil', 3, 'qishe', '骑射', { cav: 0.12 }, '拥有 2 处牧场'),
   T('mil', 4, 'gongcheng', '攻城器械', { siege: 0.3, wallPierce: 0.25 }, '攻下一座有城墙的城'),
@@ -81,7 +83,7 @@ export const TECHS: TechDef[] = [
   T('civ', 3, 'yizhan', '驿传', { abroad: -0.5, vision: 1 }, '累计攻下 3 座城'),
   T('civ', 4, 'wenjiao', '文教', { sci: 0.15 }, '建成 2 座学宫'),
   T('civ', 5, 'mufu', '开府', { loyalty: 5, charCost: -0.15 }, '进位为公'),
-  T('civ', 6, 'kelin', '科令', { order: 3, exhaustion: -0.15 }, '各郡民心平均到 60'),
+  T('civ', 6, 'kelin', '科令', { order: 3, exhaustion: -0.15 }, '各郡平均民心达到 60'),
   T('civ', 7, 'lizhi', '礼制', { prestige: 1 }, '名望达到 100'),
   T('civ', 8, 'jiupin', '九品官人', { charCost: -0.25, loyalty: 5 }, '麾下人物达到 20 位'),
   T('civ', 9, 'taixue', '太学', { sci: 0.15 }, '建成 6 座学宫'),
@@ -111,9 +113,9 @@ export const IDEA_GROUPS: IdeaGroup[] = [
     ideas: [I('奇袭', { att: 0.05 }), I('校阅', { moraleRegen: 3 }), I('将略', { flank: 0.1 }), I('攻具', { siege: 0.2 }), I('重赏', { loot: 40 })] },
   { id: 'shouyu', name: '守御', cat: 'mil', icon: 'shield', desc: '深沟高垒，以逸待劳', done: { def: 0.05, forceLimit: 0.1 },
     ideas: [I('深沟', { def: 0.05 }), I('高垒', { garrison: 0.2 }), I('强弩', { arc: 0.1 }), I('坚壁', { def: 0.05 }), I('戍卒', { upkeep: -0.1 })] },
-  { id: 'qishe', name: '骑射', cat: 'mil', icon: 'horse', desc: '驰射如飞，来去如风', done: { cav: 0.05, moraleRegen: 3 },
+  { id: 'qishe', name: '骑射', cat: 'mil', icon: 'horse', desc: '驰射突击，进退迅速', done: { cav: 0.05, moraleRegen: 3 },
     ideas: [I('马政', { horse: 1 }), I('突骑', { cav: 0.1 }), I('游骑', { vision: 1 }), I('胡骑', { tribe: 0.2 }), I('骑射', { cav: 0.1 })] },
-  { id: 'zhoushi', name: '舟师', cat: 'mil', icon: 'fishery', desc: '楼船斗舰，江河为池', done: { river: 0.15, def: 0.05 },
+  { id: 'zhoushi', name: '舟师', cat: 'mil', icon: 'fishery', desc: '楼船斗舰，据守江河', done: { river: 0.15, def: 0.05 },
     ideas: [I('楼船', { river: 0.15 }), I('漕挽', { abroad: -0.25 }), I('渔盐', { tradeC: 1 }), I('斗舰', { river: 0.2 }), I('水寨', { def: 0.05 })] },
   { id: 'mouluo', name: '谋略', cat: 'civ', icon: 'scheme', desc: '用间设伏，伐谋伐交', done: { scheme: 0.1, vision: 1 },
     ideas: [I('间谍', { vision: 1 }), I('反间', { scheme: 0.1 }), I('伏兵', { def: 0.05 }), I('离间', { scheme: 0.1 }), I('奇谋', { att: 0.05 })] },

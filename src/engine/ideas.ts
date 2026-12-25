@@ -16,7 +16,7 @@ export function whyNotPick(st: GameState, F: Faction, g: string): string | null 
   if (!IDEA_GROUP[g]) return '无效';
   if (F.groups.includes(g)) return '已选';
   const open = slotsOpen(F);
-  if (F.groups.length >= open) return open < SLOT_AT.length ? `下一个理念槽要 ${SLOT_AT[open]} 项方略` : '理念槽已满';
+  if (F.groups.length >= open) return open < SLOT_AT.length ? `下一个理念槽需 ${SLOT_AT[open]} 项方略` : '理念槽已满';
   return null;
 }
 export function pickGroup(st: GameState, F: Faction, g: string): boolean {
@@ -31,10 +31,10 @@ export function dropGroup(st: GameState, F: Faction, g: string) {
   delete F.ideas[g];
 }
 export function whyNotBuy(st: GameState, F: Faction, g: string): string | null {
-  if (!F.groups.includes(g)) return '先把这组放进理念槽';
+  if (!F.groups.includes(g)) return '须先将该组放入理念槽';
   if (groupDone(F, g)) return '已学满';
   const k = ideaCost(st, F);
-  if (F.sci < k) return `学不够（要 ${k}）`;
+  if (F.sci < k) return `学不足（需 ${k}）`;
   return null;
 }
 export function buyIdea(st: GameState, F: Faction, g: string): boolean {

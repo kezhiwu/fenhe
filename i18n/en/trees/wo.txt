@@ -1,0 +1,169 @@
+# The hundred states of Wa fought one another and chose Himiko as their queen. The third volume has three exclusive routes by succession and policy: a kinswoman on the throne and envoys to the central states, a great king of Wa who conquers east and west, or a crossing to Byeonjin. The fourth covers Tsukushi, Izumo, Keno, the lands west of the sea, and the empire.
+M Faith of the States | How far the states of Wa believe in the queen's rites and obey her orders. Above 50, Support and Loyalty gain by it; below 50, both suffer.
+A Divining by Burnt Bone | Bones are burned, the cracks are read, and the answer is told to the states.
+A Gift of Mirrors | Bronze mirrors are cast and given to the kings to set in their shrines.
+A Envoys over the Sea | A grandee follows the coast to Daifang with captives and patterned cloth.
+O Chief Inspector | Sits at Ito and inspects the states, and the states fear him.
+O Overseer of Markets | Every state has a market, and the Overseer watches the trade.
+O Grandee | Goes to the capital and Daifang with tribute and brings back the gifts.
+== A Queen Chosen by All | From a hundred states to one queen | before 184
+* a0 Queen Himiko
+" Himiko “served the way of spirits and could move the people. She was grown and had no husband,” and lived at Yamatai. “After she became queen few saw her, and a thousand maids attended her.” The people let her divination settle what they do.
+* a1 A Hundred States
+" The “Book of Han” says: “In the sea beyond Lelang are the people of Wa, divided into more than a hundred states, who come with tribute in their season.” By the time of the Three Kingdoms “thirty states were in touch by envoy and interpreter,” each with its king and titles.
++ Thirty States
+* a2 The King of Na
+" In 57 “the state of Na in Wa brought tribute, and its envoy called himself a grandee,” and “Emperor Guangwu gave him seal and ribbon.” More than seventeen centuries later a gold seal came out of the ground on Shika Island. It reads “King of Na of Wa of Han.”
++ The Old Seal
+* a3 A Hundred and Sixty Captives
+" In 107 “Suishō, king of the state of Wa, and others offered a hundred and sixty captives and asked for an audience.” The sea road runs from Matsuro and Ito up the west coast of the Han lands, and there and back takes a year.
++ Along the Coast
+* a4 Years without a Lord
+" “In the time of Huan and Ling the state of Wa was in great disorder. They attacked one another, and for years there was no lord.” Stockades stand on the high ground, arrowheads of iron and stone lie on the hills, and the households of the states have dwindled.
++ Forts on the Heights
+* a5 One Woman, Chosen by All
+" “This state also had men for kings at first. After seventy or eighty years Wa fell into disorder, and they fought for years. Then together they set up a woman as ruler, and her name was Himiko.” With this the states laid down their arms.
++ Chosen by All
+* a6 A Brother Who Governs
+" The queen “has a younger brother who helps her rule the state,” and only one man “serves her food and carries her words in and out.” The offices are Ikima, Mimashō, Mimagushi and Nakato, who divide the affairs of state.
+1 Leave the state to her brother | Her Brother Governs
+2 Let the four offices share it, with the brother to carry words | Four Offices
+* a7 Stockades and Watchtowers
+" The queen “lives in a palace with towers and strict stockades, and there are always men with weapons on guard.” The states send labor to build it: three rings of moat, and a tower to the east that looks out on the great road.
++ Strict Stockades
+== The States in Awe | The Chief Inspector, the Overseer of Markets, and envoys over the sea
+* b1 The Chief Inspector
+" “North of the queen's state a Chief Inspector was set up to inspect the states, and the states feared him. He always sat at Ito, and in the land he was like a provincial inspector.” The letters and gifts of every envoy are opened and checked at the landing.
++ The States Inspected
+* b2 A Market in Every State
+" “They collect taxes and have storehouses. Every state has a market where they trade what they have for what they lack, and the Overseer watches it.” Taxes come into the storehouses in rice and cloth, and go out again in bad years.
++ The Storehouses
+* b3 Buying Grain North and South
+" Tsushima “has no good fields, lives on what the sea gives, and goes by boat north and south to buy grain.” Iki “has some fields, but they do not feed it, and it too buys grain north and south.” All that passes between the Han lands and Wa goes by the boats of these two islands.
++ Boats of Tsushima and Iki
+* b4 Fifty Thousand Households
+" “South to the state of Toma, twenty days by water. Its officers are the mimi and the miminari, and it has about fifty thousand households.” It lies in the middle of the Inland Sea, and no other state has so much from boats and salt.
++ Boats of the Inland Sea
+* b5 Rice, Mulberry and Silk
+" The land “grows rice and ramie, raises silkworms, spins and weaves, and yields fine ramie and silk,” and “has no cattle, horses, tigers, leopards, sheep or magpies.” The hoes are wood, now given iron edges, and new paddies are opened along the rivers.
++ Rice and Ramie
+* b6 Reading the Cracks
+" “By custom, whenever they set out or undertake a thing, they burn bones and divine good or ill. They first say what is asked, in words like those for the tortoise shell, and read the cracks the fire has made.” War, sowing and appointments are all settled this way.
++ Signs in the Fire
+* b7 The Iron of Byeonjin
+" Byeonjin “yields iron, and the Han, Ye and Wa all come for it. In every market they buy with iron, as the central states use coin.” Wa has little iron, and its swords, arrowheads and hoe blades all depend on the bars from west of the sea.
++ Iron Bars from the West
+* b8 The Keeper of Abstinence
+" When they cross the sea to the central states they always have one man who “does not comb his hair, does not rid himself of lice, lets his clothes grow dirty, eats no meat and comes near no woman, like one in mourning. If the voyage goes well they give him captives and goods; if there is sickness or harm, they want to kill him.”
+1 Keep the old custom | A Lucky Voyage
+2 End it and put a good pilot in command | Good Pilots
+* b9 Never at Peace
+" “To the south is the state of Kuna, where a man is king and the officer is Kukochihiku. It does not belong to the queen.” Himiko and its king Himikuko “had never been at peace,” and their troops attack each other every year.
++ Ready to Hold
+- The States Wait and See
+! A neighboring state sends an army
+* b10 Queen of Wa, Friend of Wei
+" The queen of Wa sent Nashime to Daifang and asked to bring tribute to the Son of Heaven: ten captives and two pieces of patterned cloth. The edict read: “We now make you Queen of Wa, Friend of Wei, and grant you the gold seal and purple ribbon.” A hundred bronze mirrors and two five-foot swords came with it.
+1 Accept the seal and the calendar | Gold Seal, Purple Ribbon
+2 Take the gifts but do not call ourselves subjects | No Subject of Theirs
+* b11 A Hundred Mirrors
+" The edict said of the gifts: “Show them all to the people of your state, so that they know Our state cares for you.” The mirrors are shared among the kings and many copies are cast. Mirrors with triangular rims, gods and beasts are later found in the tombs of those kings.
++ Shown to All the State
+* b12 The Yellow Banner
+" In 247 Sashi and Uetsu of Wa went to the commandery and “described how they were attacking each other.” Daifang sent the border clerk Zhang Zheng with “an edict and a yellow banner, gave them to Nashime, and by a proclamation told them to stop.”
+1 Raise the banner before the army and march on Kuna | The Yellow Banner
+2 Proclaim peace and stop the war with Kuna | By Proclamation
+* b13 No Heir Named
+" The queen is old and has no child. Some wish to set up a kinswoman, keep the rites and send envoys to the central states; some to make her brother's line great kings who wear armor themselves; and some to cross the sea with the whole strength of the state and take the iron of Byeonjin.
++ The States in Council
+== The Throne of Wa | Three exclusive routes: a kinswoman, the Great King of Wa, or the lands north of the sea
+* c1 A Kinswoman on the Throne
+" “They then set up Iyo, a kinswoman of Himiko, who was thirteen, as ruler, and the state was settled.” The council holds that the states will not obey a man. A kinswoman shall keep the rites, and the brother's line shall assist her.
++ A Kinswoman Rules
+* c2 The State Will Not Obey
+" When Himiko died “a king was set up, but the state would not obey. They killed one another, and more than a thousand died.” The brother's line will not be content to assist. They have gathered the troops of several states to take the throne.
++ The State Settled
+- They Killed One Another
+* c3 Seeing the Envoys Home
+" Iyo sent Yayako and twenty others to see Zhang Zheng home. “They went on to the court and offered thirty captives, five thousand white pearls, two great curved beads of blue jade and twenty bolts of brocade in strange patterns.”
++ Brocade in Strange Patterns
+* c4 Through Many Interpreters
+" The “Book of Jin” records that the Wa “early in the Taishi years sent envoys through many interpreters with tribute.” They come home with books, measures and craftsmen, and the state begins to work by the calendar and documents of the central states.
++ Calendar and Documents
+* z1 The State Settled at Last
+" The queen's throne passes through three reigns unbroken. Thirty states meet at Yamatai every year, hear the divination, take their mirrors, and no longer attack one another. Envoys come and go to the central states, and the sea road is open.
++ The Age of Queens
+* d1 The Great King of Wa
+" The “Book of Later Han” says that “the Great King of Wa lives in the state of Yamatai.” The brother's line holds that the rites can calm the people but cannot drive off an enemy. They ask for a man as great king, to lead the troops of all the states.
++ The Great King of Wa
+* d2 A Hundred Paces Across
+" Himiko's mound was “more than a hundred paces across.” The kings of Yamato raise great mounds as well, square in front and round behind, faced with stone and lined with clay cylinders. The “Nihon Shoki” says of Hashihaka: “This tomb was made by men in the day and by gods in the night.”
++ Men by Day, Gods by Night
+* d3 Helping to Rule All under Heaven
+" The inscription on the Inariyama sword names eight generations of the house of Wowake. “In every age they have been head of the sword-bearers and served until now.” It goes on: “I helped to rule all under Heaven, and had this fine blade forged a hundred times.”
++ The Sword-Bearers
+* d4 In Armor Themselves
+" King Bu of Wa wrote in his memorial: “From of old my forefathers have put on armor themselves, crossed mountains and rivers, and had no time to rest.” Now that there is a great king, some states of east and west refuse his orders and some wait, and the fighting goes on year after year.
++ No Time to Rest
+- The States Refuse
+! A neighboring state sends an army
+* z2 Great King Who Rules All under Heaven
+" The memorial of King Bu speaks of “fifty-five states of the hairy people conquered in the east and sixty-six of the barbarians brought to obey in the west.” The Great King of Wa sits in Yamato, and the kings of the states serve as governors and heads of guilds, each with his own people.
++ He Rules All under Heaven
+* e1 North over the Sea
+" The memorial of King Bu speaks of “ninety-five states north of the sea brought to order.” All the states contend for the iron of Byeonjin. The council asks to cross from Tsushima and set officers on the shore of Gaya, to have it alone.
++ An Army over the Sea
+* e2 The Shore of Gaya
+" The “Records of the Three Kingdoms” says that from the commandery to Wa one “comes to its northern shore, the Han state of Guya, after more than seven thousand li,” as if people of Wa lived there. A hall is set up at the landing to trade cloth, rice and beads for iron.
++ The Northern Shore
+* e3 Two Good Horses
+" The “Nihon Shoki” records that the king of Baekje sent Achiki “with a gift of two good horses,” which were kept in a stable on the slope of Karu. Wani was then called for, and taught the heir from the books. From this Wa began to raise horses.
++ Achiki's Horses
+* e4 Ships Burned at Sado
+" The “Samguk Sagi” records that in the fourth year of King Jobun of Silla “Uro fought the Wa at Sado, set fire to their ships with the wind, and the enemy went into the water and all died.” The footing north of the sea is not yet firm, and everything hangs on the ships.
++ Ships That Did Not Burn
+- The Ships All Burned
+* z3 The States North of the Sea
+" The king of Wa holds the title of “commander of all military affairs” and has officers between Byeonjin and Mahan. Iron, horses and craftsmen come to the harbor of Naniwa every year. The states west of the sea send their sons as pledges, and Baekje swears to stand with him.
++ Ninety-Five States
+== The States on Every Side | Tsukushi, the Inland Sea, Izumo, Keno, the lands west of the sea, and the empire
+* f1 The States of Tsukushi
+" Ito “has had kings in every age, all under the queen's state, and envoys from the commandery always stop there.” Na has more than twenty thousand households, and Fumi more than a thousand. Tsukushi faces the lands west of the sea, and iron and mirrors all come in by it.
++ The Harbors of Tsukushi
+* f2 The Great Land Master
+" Izumo has mounds with four jutting corners, and three hundred and fifty-eight bronze swords were buried there. In the “Nihon Shoki” the god of Heaven tells Ōnamuchi: “The visible things you rule should be ruled by my grandson. You may rule the affairs of the gods.”
++ The Visible Things
+* f3 Shields, Spears and Long Bows
+" The people of Wa “fight with spears, shields and wooden bows. The bows are short below and long above, and the bamboo arrows have heads of iron or bone.” Every state makes them to its own length. A measure is now fixed, and each storehouse keeps a number.
++ Short Below, Long Above
+* f4 Kumaso
+" South of Tsukushi lie Hi, Hyūga and Kumaso, whose people use long shields and hold the mountains. The kings of Yamato marched against them many times. The “Kojiki” tells how Yamato Takeru entered their land as a youth and stabbed their chiefs.
++ Men of the Long Shields
+* f5 Song of Longing for Home
+" The “Kojiki” tells how Yamato Takeru, coming back from the east, fell mortally ill at Nobono and made a song of longing for home. It says that Yamato is the best part of the land, folded in green fences of hills and hidden among the mountains.
++ Green Fences of Hills
+* f6 Mina and Owari
+" East of Yamato the mounds of Mina and Owari are square at both ends, not like those of Yamato. The land is flat and well watered, and beyond it to the east are the states of Shinano and Keno.
++ The Waters of the Kiso
+* f7 The Han West of the Sea
+" Mahan has more than fifty states, Jinhan and Byeonhan twelve each, and “in the south they touch Wa.” To hold one of them is to depend on no one for iron, horses and craftsmen, and to have Daifang and Lelang in sight.
++ Land West of the Sea
+* f8 The Hairy People
+" East of the Usui pass is Keno, a plain of a thousand li, and Shinano is mountains and yields obsidian. The people there did not know the name of Yamato. After some generations they sent tribute, and great mounds rose in their land as well.
++ The Host of the East
+* f9 Half the People Dead
+" The “Nihon Shoki” records that in the fifth year of Sujin “there was much pestilence in the land, and more than half the people died.” Then Ōtataneko was set to worship the god Ōmononushi, “the sickness began to stop, and the land slowly grew quiet.”
++ The Land Grows Quiet
+- The Sickness Goes On
+* z8 Where the Sun Comes Out
+" The kings of Wa cross the sea to the west, take the Han lands and enter the central states. Their envoys once “called themselves grandees” at the palace gate. Now the commanderies west of the sea bring them tribute, and the capital is still in the eastern sea.
++ Where the Sun Comes Out
+* z9 Thirty States at Peace
+" Thirty states serve one queen. Taxes go into the storehouses, the Overseer watches the markets, suits are few and thieves are rare. Envoys come from west of the sea every year, and for seventy years Wa sees no war.
++ The Queen's State lives in peace with the others by divination and trade and makes no more war
++ Few Suits
+V Himiko took the gold seal and purple ribbon and was Queen of Wa, Friend of Wei.
+V Nashime raised the yellow banner and marched on Kuna.
+V The kinswoman Iyo followed on the throne, and the state was settled.
+V The Great King of Wa sat in Yamato and conquered east and west.
+V The king of Wa set officers in Byeonjin and held land north of the sea.

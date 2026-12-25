@@ -1,0 +1,160 @@
+# The Chera fly a banner with a bow and hold both sides of the western hills. Vanji is their capital, and Muziris on the west coast trades pepper for Roman gold. The third volume has three exclusive routes: a stone from the snow mountains, pepper and gold, or the country of the hills. The fourth covers Uraiyur, Madurai, Banavasi, Kanchi and the incense of the Red Sea.
+M The Hill Chiefs | How far the chiefs of the western hills follow the king. Above 50, archers and hill fighting gain by it; below 50, both suffer.
+A A Share of the Pepper | A tenth of the pepper dues goes to the chiefs every year, by the number of vines on their hills.
+A The King's Price | All the pepper of the hills is bought at the king's price, and none may be sold to the Greeks in private.
+A The Rite of Kannagi | Offerings are made at Kannagi's temple every year, and foreign kings send theirs too. | The Rite of Kannagi
+O Captain of the Passes | Holds the passes of the western hills with hill men and their long bows.
+O Master of the Pepper Market | Lives at Muziris, tests the pepper for damp, and weighs the gold.
+O The King's Brother the Monk | Ilango gave up his claim and became a monk. He lives outside the east gate, and the king goes to him when he is in doubt.
+== Land of the Bow | A bow cut on the snow mountains, Greeks who come with gold, and a king's brother who gives up the throne | before 184
+* a0 The Chera
+" The Chera hold both sides of the western hills. West of the hills there is much rain, and pepper. East of them it is dry, and there is iron and beryl. Vanji, their capital, stands to the east of the pass and Muziris, their harbor, to the west, with one road between them.
+* a1 The Bow on the Snow Mountains
+" The “Ten Tens” praises an earlier king, Nedum Cheralathan. He reigned fifty-eight years and cut his bow on the snow mountains. He also took some Greeks, tied their hands behind them, poured oil on their heads, and let them go for diamonds and fine vessels.
++ Fifty-Eight Years
+* a2 Kannagi
+" Kannagi was a woman of Puhar whose husband was put to death by mistake in Madurai. She set the city on fire and walked west for fourteen days into the Chera hills. The hill people saw her standing under a tree when a chariot came down from the sky and took her away, and they ran to tell the king.
++ What the Hill People Saw
+* a3 Muziris
+" A poem says of Muziris that “the fine ships of the Greeks come churning white foam on the great river, arriving with gold and leaving with pepper.” Pliny calls it the first market of India, and an old Roman map shows a temple of Augustus beside it.
++ Leaving with Pepper
+* a4 Asleep on the Drum's Seat
+" The royal drum had been carried out for its bath. A poet, very tired, saw its seat spread with flowers, took it for a bed and fell asleep. By law anyone who touched that seat was cut in two. The king came back and saw him. He put up his sword, took a fan, and stood there fanning him until he woke.
++ The King with the Fan
+* a5 The Brother Who Stood Aside
+" A fortune-teller came to court, looked at Ilango's face, and said that it was the younger brother who would be king. Ilango was angry. He had his head shaved the same day and became a monk, so that his brother need never doubt him, and lived by the east gate of Vanji with his poetry.
++ No Cause for Doubt
+* a6 The Hermapollon
+" A papyrus tells of a ship, the Hermapollon, that sailed home from Muziris with Gangetic nard, ivory and fine cloth. The part of the cargo it lists was worth close to nine million sesterces, enough to buy a very large estate in Egypt.
++ Nine Million in One Ship
+* a7 The King Who Drove Back the Sea
+" Senguttuvan beat the Kadambu people at sea with his fleet, and the poets say that he threw his spear at the water and the water went back. In a single day he broke nine Chola princes and set his mother's kinsman on their throne. All three kingdoms feared him.
++ A Spear at the Sea
+== Senguttuvan | A stone for Kannagi, a Chola siege of Vanji, and an old king who must choose his heir
+* b1 Which Stone
+" The queen asks that Kannagi be worshiped as a goddess. The stone for her image, the ministers say, may come from Mount Pothiyil in the south and be bathed in the Kaveri, or from the snow mountains and be bathed in the Ganges. The first would take a month. The second means crossing ten kingdoms.
+1 From the snow mountains | Thirty-Two Months on the Road
+2 From the near hills | The Stone of Pothiyil
+* b2 Pepper Gardens
+" On the western slopes pepper vines are planted under jackfruit trees, one vine to each tree, and need no watering after the rains. Whoever plants new ones pays no tax for five years. The pepper goes down the rivers on bamboo rafts and rice and salt come back, and for the first time the hills have food to spare.
++ A Vine to Every Tree
+* b3 Bows of the Hill People
+" The people of the western hills have bows of bamboo strung with deer sinew, and can shoot at a sound in the forest. The strong men are formed into companies under their own chiefs. In war they hold the passes, in peace they shoot wild pigs in the pepper gardens, and they are paid in salt.
++ Shooting at a Sound
+* b4 The Chola Besiege Vanji
+" The Chola king Killivalavan surrounds Vanji with his elephants and cuts down the groves outside. The sound of the axes is heard in the palace, and the Chera army is away at sea. A poet goes to the Chola camp and says that there is shame even in victory over men who do not come out.
++ The Sound of Axes
+- The Groves Gone
+! A neighboring state sends an army
+* b5 The Anklet
+" Ilango hears what the hill people say and writes a long poem in three books, one for Puhar, one for Madurai and one for Vanji. A king who fails in justice is killed by justice, it says. All men worship a faithful wife. What was done in an earlier life comes home.
++ A Poem of Three Capitals
+* b6 The Kadambu Pirates
+" The people of the northern islands hold the kadambu tree for their guardian and plunder Roman ships. It was because of them that Pliny advised sailors not to stop at Muziris. Now their chief sends word that for a yearly payment his men would guard the ships instead.
+1 Burn the island and make a drum of the tree | A Drum of Kadambu Wood
+2 Pay them in rice and cloth and let them guard the ships | Pirates for Escort
+* b7 After Fifty-Five Years
+" Senguttuvan has reigned for fifty-five years and is old. His son Kuttuvan has studied with the poet Paranar since childhood and does not care for bow or horse. His kinsman Irumporai is a good soldier who once lost to the Pandya. The hill chiefs and the pepper merchants each have their man.
+1 The prince, with the poet beside him | The Poet's Pupil
+2 Irumporai, with the hill chiefs behind him | The King with Elephant Eyes
+* b8 Kannagi's Temple
+" The temple is finished on the western hills and the king himself makes the first offering. The “Anklet” says that King Gajabahu of the Lion Country and the king of Malava were there and asked the goddess to come to their lands too. Each country then built her a shrine, and the Lion Country worships her still.
++ A Shrine in Every Country
+== Stone, Pepper and Hills | Three exclusive routes: a stone from the snow mountains, pepper and gold, or the country of the hills
+* c1 North Once More
+" When Senguttuvan went north for the stone, two northern kings, Kanaka and Vijaya, made fun of the Tamils. He took them both and had them carry the stone home to Vanji on their heads. The Satavahana generals are laughing about it again, and the captains ask to march.
++ The Stone on Their Heads
+* c2 Elephants Through the Pass
+" There is only one gap in the western hills, some fifty li wide, and both wind and armies go through it. North of the gap the king has hill men take elephants. A family that brings one in is free of service for three years. Forty are trained, all able to carry siege gear up to the plateau.
++ The Wind in the Gap
+* c3 The Hundred Boats
+" When Senguttuvan went north the Satavahana had boats ready for him at the great river, for there was a treaty. It is now renewed. Great lords who are old friends of the house supply ferries and food, and will be paid after the war out of the dues of one western harbor.
++ Boats Made Ready
+* c4 The Laughter on the Plateau
+" The Satavahana generals put together fifty thousand men in the forests of Banavasi and send to ask whether it is a stone the Chera have come for this time or heads. The rains begin as the army climbs. The bowstrings go slack, and the elephants will not move.
++ Victory in the Rain
+- Slack Bowstrings
+! A neighboring state sends an army
+* z1 The Bow on the Mountain
+" A Chera army comes to the snow mountains again and finds a few lines of old letters under the bow, which wind and rain have not quite worn away. Everyone who laughed has to carry a stone home. The stones are piled at the east gate of Vanji, as high as the wall.
++ Stones at the East Gate
+* d1 Pepper and Gold
+" A poem says that sacks of pepper are heaped from the houses to the market, that the gold from the ships comes in on small boats across the lagoon, and that the king gives his guests the goods of mountain and sea “as if they were water.” The pepper merchants ask him to leave the north alone and look after the harbor and the river.
++ Goods of Mountain and Sea
+* d2 The Teak Wharf
+" The river mouth at Muziris silts up every year, and foreign ships cannot come close. A long wharf is built on teak posts with brick stores beside it. The floors are laid with lime so that pepper does not mold in the rains, and shipowners can borrow against what they have stored.
++ Pepper for a Pledge
+* d3 People from the West
+" There is a Greek quarter at Muziris and a Jewish one, and people who honor the cross are said to have had their first teacher, Thomas, from a ship. The king gives each quarter a copper plate. They may choose their own heads, but taxes and lawsuits go to the pepper market.
++ Copper Plates for the Quarters
+* d4 No Ships from Rome
+" There is less silver in the Roman coins every year, their generals fight for the throne, and only three ships come from Alexandria this season. The stores are full and the price has fallen by half. The chiefs bring pepper to trade for rice, the market cannot take it all, and there is grumbling in the hills.
++ Pepper Goes East
+- The Stores Full
+* z2 The Sea of Pepper
+" Pepper goes west to Rome, north to Persia and east to China, all by the Chera measure. The wharf at Muziris is busy through the night. In the temple the king keeps a jar in which every new country drops one of its coins, and there are now forty kinds in it.
++ Forty Coins in the Jar
+* e1 The Country of the Hills
+" There are more than ten chiefs in the western hills with drums and poets of their own. One gave his chariot to a jasmine vine, another put his cloak on a peacock, and all are known for giving. The king makes a pact with them to leave the old wars of the three kings and make one country of the hills.
++ One Country of the Hills
+* e2 Steel of Kodumanal
+" At Kodumanal east of the hills smiths seal iron and charcoal in a crucible and heat it until it comes out as steel with a pattern like water. The Romans say that the best iron comes from the east. In the same village others grind beryl and rock crystal.
++ A Pattern Like Water
+* e3 The Meeting of Ten Hills
+" At the end of the rains the chiefs meet at Kannagi's temple with their drums and without their bows. They listen to poems, then share out the pepper dues, then settle quarrels over forests and springs. The king sits among them, no higher than the rest.
++ No Higher Than the Rest
+* e4 The Hill of the Jasmine
+" The three kings once surrounded the hill of the chief Pari. It had bamboo rice, wild roots, honey and springs, and they could not take it in three years, so they killed him by a trick. Now the Chola and the Pandya have surrounded another chief, and his drum is heard in Vanji at night.
++ They Went When They Heard the Drum
+- They Heard the Drum and Stayed
+! A neighboring state sends an army
+* z3 Lord of the Hills
+" From Comorin to Banavasi there is a drum at every pass, and when one is beaten ten hills answer. The kings of the plain no longer come up. They send people to trade rice for steel and pepper, and the hill folk know that they have a country and have never heard of a tax.
++ One Drum, Ten Hills
+== East and West of the Hills | Uraiyur and Madurai in the east, Banavasi in the north, and the incense of Qana across the sea
+* f1 Uraiyur
+" Senguttuvan himself put the lord of the Chola on his throne, and the treaty has since been broken. Uraiyur is on the lower Kaveri and Vanji on the upper. When the water is stopped above there is hunger below, and when there is anger below there is fire above.
+? Hold Uraiyur, or bring relations with the Chola to 40
++ Two Cities on One River
+* f2 Madurai
+" Madurai put Kannagi's husband to death by mistake. The king died on his throne and the city burned. A later king offered a thousand goldsmiths to her, and then it rained. When people of the Chera come to the city they ask about the anklet first.
+? Hold Madurai, or bring relations with the Pandya to 40
++ The Question of the Anklet
+* f3 Banavasi
+" Banavasi lies north along the western hills, held by the Satavahana general of the Chutu family. Forest surrounds it, with sandalwood and elephants. The road goes on north to Pratishthana, and a few days down to the west is the pirates' coast.
+? Hold Banavasi, or reach 800 Prestige
++ Sandalwood and Elephants
+* f4 Kanchi
+" Kanchi is on the east coast, twelve hundred li from Vanji. With it in hand, pepper can go overland from the western sea to the eastern without rounding Cape Comorin, and ships of the southern seas can load it there.
+? Hold Kanchi, or reach 900 Prestige
++ Pepper to the Eastern Sea
+* f5 Incense of Qana
+" Qana is the harbor on the south coast of Arabia where all the frankincense goes to sea. With the southwest wind a ship reaches Muziris in forty days, bringing incense and dates for pepper and rice. Its king would like a few Chera elephants.
+? Hold Qana, or bring relations with Hadramawt to 40
++ Forty Days of Wind
+* f6 The King of the Lion Country Comes
+" The “Anklet” says that King Gajabahu of the Lion Country came to Vanji to see the image finished, built a shrine at home, and had rain in its season. Following this, a ship is sent every year for his envoy, with a small stone image and a hundred sacks of pepper for a gift.
++ Rain in Its Season
+* f7 Stations in the Gap
+" More Roman gold and silver is found near Vanji than anywhere, left by traders who crossed the hills from the western harbor. Seven stations are now set up in the gap, each with a well, guards and scales. Merchants can turn gold into cloth there and need not go to Muziris in the rain.
++ Scales at Seven Stations
+* f8 Fields in the Hills
+" There is plenty of rain in the western hills and little flat ground. The people burn the forest, plant, and move on after three years. They are now shown how to build stone terraces, lead in the springs and grow rice, and are given an ox when a field is done. They begin to settle, and the chiefs have granaries to guard.
++ Terraces of Stone
+* f9 The Chiefs Break the Pact
+" Chola envoys go round the chiefs with cloth and rice and say that the Chera king has not shared the pepper fairly. Four hills shut their passes. No pepper comes out and no iron comes down, and some of the king's archers go home at night with their bows.
++ A Book for the Pepper Shares
+- Four Hills Shut
+* z8 Bow, Fish and Tiger
+" The “Ten Tens” says that an old king wore a collar melted from seven crowns. The king now melts the crowns of Uraiyur and Madurai into one ring and hangs it in Kannagi's temple. The envoys of the three countries come every year to weigh it, and none dares to say that it has grown lighter.
++ Crowns Made into a Ring
+* z9 Hills and Sea at Peace
+" Pepper from the western hills, rice from the eastern plain and pearls from the southern sea meet on one wharf. The poets of the three kings come to Vanji every year to argue which of the three capitals in the “Anklet” is best. They argue all day without an end, and the king gives them pepper wine and sees them home.
++ Which of the three capitals is best is argued all day without an end
++ The Pepper Wine Meeting
+V Kannagi's image was cut from a stone of the snow mountains and bathed in the Ganges.
+V The kadambu tree was made into a war drum.
+V A pupil of the poet Paranar came to the Chera throne.
+V Everyone who had laughed carried a stone home to Vanji.
+V The coins of forty countries lay in one jar.
+V One drum was beaten and ten hills answered.

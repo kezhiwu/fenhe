@@ -6,30 +6,23 @@ bf95dd76	, aged {0}
 cb5d1301	sworn brother
 d73a31e0	beloved son
 45201f09	late father
-aaf8f902	{0} hears that {1} {2} died at the hands of {3}, and swears revenge
+14ee9ca6	{0} has sworn revenge on {3} for the death of {1} {2}
 bf89fa23	Blood Feud
-4faf8f0a	{0} {1} has died at the hands of {2}. {3} is stricken with grief and swears revenge.
-5917e784	We shall not live under the same sky
-1d076af0	War on {0} has the cause "Vengeance" and costs no Legitimacy
-355cc008	In a war of vengeance, the army's morale does not easily falter
-40b7d19e	comes of age and enters service beside the father
-83a7de0f	comes to offer service
+2cf5e466	{0} {1} was killed by {2}, and {3} has sworn revenge.
+c98a9c6d	Swear revenge
+8d60ba4b	“Revenge” is a valid cause for war on {0}, at no cost in Legitimacy
+921ffe54	Morale falls more slowly in a war of revenge
 b93c376d	The notable {0} is out of office and may be summoned
 d47b7319	The Han emperor has died, and the line of Han is ended
 d5756478	young kinsman
 b9f26767	distant kinsman
 68ed256b	Child Ruler
-4863aa02	{0} {1}; {3}{2} succeeds
-43c5da87	chosen by acclaim, 
+4863aa02	{0} {1}; {2} {3}has succeeded
+f904b847	was chosen by the officers and 
 ca63e894	Carry on the great enterprise
 24870efe	Legitimacy −{0}
-02c0fad3	Prestige −15, officers' Loyalty −15
-10a65871	Officers' Loyalty −6
-b8438276	{0} {1} without heir; the followers of {2} bring their province over to {3}
-b67f21e0	{0} joins us
-ead6f8ec	{0} {1}, leaving no one to succeed. After taking counsel, the generals and officials bring the seals and the registers to us and offer their province into our keeping.
-3a5167d6	Accept the province and treat the old retainers well
-716cc10d	The lands, troops and officers of {0} join ours
+b67f21e0	{0} Submits
+716cc10d	The land, troops and officers of {0} pass to us
 651e489d	{0} has no successor, and the house falls apart
 9dc7e08d	Wei
 27bfa7e7	Wu
@@ -51,84 +44,79 @@ ed183b2b	Kinsmen
 e686fb45	Recommended by the commandery
 68a3e282	The commandery recommends {0} (CMD {1} VAL {2} WIT {3} POL {4})
 c2523719	Son of {0}
-81618be5	{0} is blessed with a son, named {1}
 f0a82d12	Hold {0} commanderies (now {1})
 1f37dfbc	Prestige {0} (now {1})
 337ea6ed	Legitimacy {0}{1} (now {2})
-1fccd058	 (without an imperial edict, {0} more)
-42fc7458	The Han emperor is still with another house: proclaiming yourself emperor will bring the whole realm against you (Legitimacy −{0}, every house's Favor −25)
-354cc59d	The Han emperor abdicates; {0} ascends the throne, naming the dynasty {1}
-6aa46728	{0} usurps the imperial title and names the dynasty {1}; the realm is in uproar
-ff073860	{0} rises to {2} of {1}
-e207acfa	The Son of Heaven falls into the hands of {0}
-56fdbe34	{0} turns on {1} and rises to stand alone
+8452e83b	 (without an edict of the Son of Heaven, {0} more)
+ef24bb49	The Han emperor is held by another power: claiming the title will bring war from all sides (Legitimacy −{0}, Favor −25 with all)
+354cc59d	The Han emperor has abdicated; {0} has taken the throne and named the dynasty {1}
+6ecd15a4	{0} has assumed the imperial title and named the dynasty {1}; no other power recognizes it
+ff073860	{0} has been raised to {2} of {1}
+e207acfa	The Son of Heaven has fallen into the hands of {0}
+56fdbe34	{0} has broken with {1} and declared independence
 e38d82e6	Already has an overlord
-cfbd4f23	You are a vassal yourself
 e7c31937	Player
-797f5b75	You are a minor house yourself
-22712c5b	Already a duke or king; will bow to no one
-001bb11d	{0} aims for the whole realm and will bow to no one
-7485780f	Your lands must be {0} times theirs (now under {1} times)
-d935a3b6	War score must reach 20 (now {0})
-55f1ff50	Favor must reach 30 (now {0})
-ac363c76	With our army at the gates, willing to submit
+97c36d69	We are too small a power
+9682f5bc	Already styled duke or king, and unwilling to submit
+b9f396b3	{0} has imperial ambitions and is unwilling to submit
+4826f7ba	Requires {0} times their territory (now less than {1} times)
+97a8aa26	Requires War Score 20 (now {0})
+fb58a8a7	Requires Favor 30 (now {0})
+373042ae	With our army at the walls, they are willing to submit
 3e23fb6c	Willing to submit
 f49c00bc	{0} submits to {1}
-1aaba88f	Not your vassal
-3b53d8b2	Can be annexed only after 12 seasons as vassal ({0} to go)
-7c05da87	Favor must reach 40 (now {0})
+530695db	Not our vassal
 c3c264b2	Not enough Prestige ({0})
 51968f79	{0} annexes {1}
-29e49df5	Discord Among the Generals
-ffaa0db6	{0} and {1} have never got along. Lately they quarreled in the hall, and their retainers took sides until it nearly came to blows.
-d4fd67ea	Make peace between them
+f1e452cf	Officers at Odds
+4d381295	{0} and {1} have long been at odds and recently quarreled in council, with their followers taking sides.
+8087361a	Mediate
 ef01580a	Coin −50
-9118b29d	The two are reconciled: Loyalty +5 each, and no more grievance over this
-0c7ed193	Side with {0}
+9118b29d	They are reconciled: Loyalty +5 for both, no further resentment
+78cf36a7	Side with {0}
 843fd14f	{0} Loyalty +10
 b49f0431	{0} Loyalty −20
 7db05924	{0} and {1} are reconciled
-7455341f	A Hero Asks for Honors
-54ceaae6	{0} has won battle after battle. The generals jointly petition that he be raised in office and rank as reward.
-97a05175	Make him a general
-dc8af9b0	Prestige −{0} (only half the usual)
-225d9ca9	{0} is promoted: Loyalty +15, lasting +15
-5ca1f891	His merits are still slight; wait
+7455341f	A Request for Promotion
+2aac34de	{0} has distinguished service in several campaigns, and the officers have jointly petitioned for a higher rank.
+97a05175	Appoint as general
+3acfe87f	{0} is promoted: Loyalty +15, lasting +15
+52a2c2bc	Postpone the promotion
 d7bc07e1	{0} Loyalty −{1}
-a158ffb2	Entrusting the Orphan
-df6b28f5	{0} is advanced in years, and the heir {1} is only {2}. It would be wise to choose a trusted minister now and entrust him with what comes after.
-b7e590b0	{0} is entrusted with the orphan: lasting Loyalty +30 while guiding {1}
-663c354d	When our lord's successor takes the throne, he will not waver
-7c005092	My son can bear it himself
-621d18c7	{0} is entrusted with the orphan
-953dbaec	Our Lord Falls Ill
-649169f1	{0} caught a chill in the night and cannot rise from bed; the physicians are at a loss. Those around him beg to seek out famous doctors.
-ab2cbe8f	Pay handsomely for physicians
-aa69998f	7 in 10 to recover fully; 3 in 10 to be left weakened (lifespan −2 years)
-cc4c49af	Rest and recuperate
+a158ffb2	Naming a Regent
+bd807a05	{0} is advanced in years, and the heir, {1}, is only {2}. The ministers advise naming a trusted officer to assist the succession.
+3cf997ce	{0} is named regent: lasting Loyalty +30 while assisting {1}
+d9a6684a	The regent will not defect when the heir succeeds
+7c83c47e	Name no regent
+14daa31d	{0} has been named regent
+72fa195b	The Ruler Falls Ill
+af1b377f	{0} has caught a severe chill and is confined to bed. Attendants advise sending for a famous physician.
+517b08a4	Pay for the best physicians
+368391e4	70% chance of full recovery; 30% chance of lasting weakness (Lifespan −2 years)
+d6820076	Rest without treatment
 12ecb78b	Lifespan −2 years
-36b12e5c	{0} recovers
-0e394354	{0} is left weakened
-1f650cd1	A Youth Seeks Learning
-a0f6745e	Young {0} loves learning and asks to study for some months under a noted scholar.
-b27f7ff2	Pay the tutor's fee
+aee9ae67	{0} has recovered
+18413157	{0} has been left weakened
+d89daa35	A Young Officer's Studies
+0af25c91	{0}, young and studious, asks for several months of leave to study under a well-known scholar.
+44462e5b	Pay for the studies
 12c55c78	{0}: WIT +1, POL +1, Loyalty +5
-cc56e89c	Too much military business; refuse
+1765b6d6	Refuse because of military duties
 37413f4e	A Full Treasury
 9afec429	Treasury
-441b00a1	The treasury holds {0} Coin, and the ministers all have ideas: some would build palaces for majesty, some would found an academy to raise talent, some would repair the defenses against the unforeseen.
+837baa60	The treasury holds {0} Coin. The ministers propose three uses: palaces to display authority, an academy to train talent, or repairs to the city defenses.
 31918212	Build palaces
 69c2822e	Prestige +{0}, Legitimacy +3
-f9748a01	Found an academy
+d0e0a719	Found an academy
 dcd4537d	Learning +{0}
-22c04aa1	Three young officers WIT +1
+eccc34da	WIT +1 for three young characters
 4a49dc4a	Repair the defenses
-0537a4f6	Walls +1 at the capital and three frontline commandery towns (county towns at most level 2)
-f18f7b98	Spend within our means; keep it for the army
+0537a4f6	Walls +1 at the capital and three frontier seats (county towns: level 2 at most)
+1c08db0f	Keep the money for the army
 dac020e2	{0} Sends to Ask for a Marriage
-85ed64bd	Envoys from {0} arrive bearing gifts, hoping to join our houses by marriage.
-c770403c	Grant the match
-c4b9bf61	Declaring war on them later will mean betraying in-laws (Legitimacy −10)
+3abf8b2d	{0} has sent an envoy with gifts to propose a marriage between the two houses.
+51612f3e	Accept
+fdd09ece	Declaring war on it later means breaking the marriage tie (Legitimacy −10)
 e279df5b	Marriage alliance with {0}
 b4d2a335	{0} restores {1}
 26f51e76	{0} completes {1}

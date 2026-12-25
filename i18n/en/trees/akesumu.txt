@@ -1,0 +1,160 @@
+# Aksum is on the highlands, with Adulis as its port, and sells ivory, tortoiseshell and rhinoceros horn to Egypt, Arabia and India. The peoples around it keep their own kings and pay tribute. The third volume has three exclusive routes: king across the sea, the gold of Sasu, or coins and stelae. The fourth covers both shores of the Red Sea and the upper Nile.
+M Tribute of the Kings | How far the kings of the subject peoples still send tribute in season. The inscription on the throne says that the lands were conquered and given back, so that each people should keep its own and pay. Above 50, revenue and manpower gain by it; below 50, both suffer.
+A Cloth and Wine | Egyptian cloth, wine from Laodicea and copper vessels are given to the kings.
+A Demand Ivory | Every people must send more ivory, whether or not there are elephants in its country.
+A The Fleet Crosses | Ships gather at Adulis, wait for the wind, and reach the east shore in a day and a night. | The Fleet at Sea
+O Governor of Adulis | In charge of customs and shipping at the port, and of merchants from far away.
+O Governor of the Agau | Holds the country of the peoples beyond the Takazze and guards the road to the gold.
+O Greek Secretary | Writes letters and inscriptions in Greek, so that foreign merchants can read them.
+== Highland and Harbor | Zoscales holds the port. Later kings subdue the north, open a road to Egypt, and cross snowy mountains in the south | before 184
+* a0 Aksum
+" Aksum is high on the plateau, where it is cool and rains well. Below the cliffs to the east is the hot coast. The road from the port to the capital takes eight days. Ivory, hides and tortoiseshell go down it, and cloth, wine and copper vessels come up.
+* a1 Zoscales
+" The Periplus says that Zoscales ruled everything from the Calf-Eaters to Berbera. He was mean with money and always wanted more, but was otherwise upright, and knew Greek. Egyptian merchants brought him gold and silver plate and clothing.
++ Mean but Upright
+* a2 Anchored off Mountain Island
+" Adulis is a port established by law at the inner end of a bay. Ships used to anchor at an island close to the shore, where natives could wade out and attack them. They now anchor off Mountain Island outside the bay, and small boats carry the cargo in.
++ A Port by Law
+* a3 The Ivory Road
+" Three days inland from Adulis is Coloe, the first market for ivory, and Aksum is five days farther. All the ivory from beyond the Nile is brought there first and then goes down to the port. Elephants and rhinoceroses live inland, and are sometimes seen on the coast.
++ Ivory Comes to the Capital
+* a4 Half of All They Had
+" The inscription on the throne at Adulis says that when the king had grown strong he first made the nearest nations keep the peace, and then fought the Gaze, the Agame and the Sigyene. He beat them all, and took half of what they had and of their people.
++ Taking Half
+* a5 Winter All Year
+" The inscription goes on that the king crossed the Nile and subdued the Aua, Zingabene, Athagaoi and Samene. The Samene live on snowy mountains that are hard to climb, where the whole year is winter and men sink into the snow to their knees. These are the Simien Mountains.
++ An Army in the Snow
+* a6 A Road to Egypt
+" The king then subdued the Atalmo, the Bega and the Tangaitae in the north, as far as the borders of Egypt, and made a road there from his own country. Merchants can reach Coptos without going by sea, though there is little water on the way and there are many robbers.
++ The Road North
+* a7 Terraces and Plows
+" Fields on the plateau are cut in steps, with walls of stone and dams for the rains. People plow with oxen and grow teff, barley, wheat and finger millet. The coins of later kings have an ear of wheat on each side of the king's head.
++ Two Ears of Wheat
+== Across the Red Sea | An alliance with Saba, a prince in Zafar, and Himyarite ships in return
+* b1 The Treaty of Gadarat
+" Around 200 Gadarat made a treaty with Alhan king of Saba. The inscription says that the two would be together in war and peace against Himyar. Envoys from Arabia often come to Aksum. Some ask the king to deal with Himyar instead and have its trade to himself.
+1 Stand with Saba | Together in War and Peace
+2 Trade with Himyar | The Market at Muza
+* b2 Words on a Bronze Scepter
+" A bronze object shaped like a bent scepter was found at Addi Galamo with the name of Gadarat and the title king of Aksum on it. It is the oldest royal inscription in Ge'ez. The king's name is now to be cut on all ritual vessels and seals.
++ Written in Ge'ez
+* b3 Elephant Country
+" A stone at Adulis says that Ptolemy III and his father caught elephants here and in the land of the Troglodytes, and shipped them to Egypt to be trained for war. The old pens and jetties are now repaired. Elephants are to be caught and used, and no longer killed only for their tusks.
++ Elephant Pens
+* b5 The Throne at Adulis
+" Outside Adulis stands a throne of white marble with Greek writing on the back. It records what a king had done by his twenty-seventh year and more than twenty peoples he had subdued, and ends with his sacrifice to Zeus, Ares and Poseidon at the port. His name is lost. Cosmas copied the text in the 520s.
++ Peoples Named on the Throne
+* b6 Beygat in Zafar
+" Beygat son of Gadarat has crossed the sea and entered Zafar, the capital of Himyar, and holds the citadel. A Sabaean inscription says that they fought in the city at night, that four hundred men of Aksum died, and that they left when the food was gone. Some officers ask for more troops, others would take tribute and come home.
+1 Send more troops | Holding the Citadel
+2 Take tribute and leave | Tribute from over the Sea
+* b8 Sewn Boats
+" Boats on this sea are not nailed. The planks are sewn together with cord, so that they do not easily break on a reef and are easily mended. At its narrowest the strait can be crossed in a day. Cord and planks are now stored at Adulis, and all fishermen and merchant ships are listed for service.
++ Planks and Cord
+* b4 Ships from Himyar
+" Himyar and Saba have made peace and are driving the highland troops out of the Tihama. Their ships have been seen off Adulis, and the Bega in the north have heard of it and stopped their tribute. Half the state's income is from the port, and without it there is nothing to give the kings.
++ The Port Held
+- Trouble at the Port
+! A neighboring state sends an army
+* b7 Kings of the Peoples
+" The inscription says that the lands were given back in return for tribute. Later kings sent their brothers out with armies to hold the provinces, and called themselves king of kings. The kings of the peoples are now in the capital, and the court is debating whether to keep them or put the king's brothers in their place.
+1 Lands for tribute | Each Keeps His Own
+2 The king's brothers | Armies of the King's Brothers
+== Sea, Gold and Stone | Three exclusive routes: king across the sea, the gold of Sasu, or coins and stelae
+* c1 Safe by Land and Sea
+" The inscription on the throne says that the king sent a fleet and an army across the sea against the Arabitae and Kinaidokolpitae. He made their kings pay for their land and let people travel safely by land and sea, and fought from Leuke Kome to the country of the Sabaeans.
++ Travelers in Peace
+* c2 Camp on the East Shore
+" The Tihama is hot and has little water, and men from the highlands suffer there. A camp is now built on the coast around its wells. Men of the local tribes of Akk and Ashar are hired to serve beside the highlanders, who are relieved every three months.
++ The Tihama Camp
+* c3 The Men of Najran
+" In the middle of the third century the people of Najran left Saba for Aksum, and the king put a governor in the town. A Sabaean army besieged it for two months without taking it. Terms are now agreed with the elders: they pay tribute, keep their gods, and send word by camel when there is danger.
++ They Keep Their Gods
+* c4 Ilsharah Gathers His Army
+" Ilsharah king of Saba and his brother have called up the tribes. They are driving the son of the king of Aksum out of the Tihama, burning the settlements on the coast and taking the women and children. Some chiefs on the east shore have already sent hostages to Marib, and the wind at sea is about to change.
++ Fighting with the Wind
+- The Camp Abandoned
+! A neighboring state sends an army
+* z1 King of Both Shores
+" Later kings listed Aksum, Himyar, Raydan, Saba and Salhen in one line of titles. The king is now crowned east of the sea. The decree is written in Ge'ez and in Sabaic on the two sides of one stone, which is set up on the coast.
++ Two Sides of One Stone
+* d1 The Gold of Sasu
+" Cosmas says that every other year the king sent agents through the governor of the Agau to trade for gold in Sasu, and more than five hundred merchants went with them. They made a camp inside a hedge of thorns, slaughtered oxen, and laid pieces of meat with salt and iron on the thorns.
++ Behind the Thorns
+* d2 Nuggets like Peas
+" The people there speak no common language with the merchants. They put gold nuggets like peas next to the meat or salt they want, and step back. If the merchant is content he takes the gold. If he leaves it, they add more or take it away. It is over in five days, and the whole journey takes six months.
++ Trade without Words
+* d3 Ahead of the Rains
+" The way out is slow because of the cattle. The way back is fast, to get ahead of the summer rains, when every river swells and pours into the Nile. Some tribes on the road rob merchants of their gold, so everyone goes armed. Rope bridges and stores are now set up at the crossings and guarded by the Agau.
++ Stores at the Crossings
+* d4 Exiles and Bega
+" Men condemned by the king are sent to the snows of Semien. The exiles have now joined some of the Agau, cut the gold road and taken the cattle. The Bega have come down on the northern road and seized the camels for Egypt. No gold has been seen in the capital for two years.
++ Exiles Pardoned
+- The Gold Road Cut
+* z2 Where the Gold Comes From
+" The journey from Adulis to Sasu and back takes six months, and there are no robbers on the road. Merchants from Meroe leave the Nile and come this way to the sea. Each king sends his tribute in gold nuggets, in an ivory box with the name of his people on the lid.
++ Boxes of Ivory
+* e1 Gold Coins
+" Around 270 Endubis struck the first coins of Aksum in gold, silver and bronze, to the Roman standard of weight. The king is shown from the side in a headcloth, between two ears of wheat, with a crescent and disc above and his title in Greek. A first issue is now struck to this pattern.
++ Crescent and Disc
+* e2 Raising the Stones
+" Single blocks of stone stand over the tombs of the kings, carved like houses of many stories with doors and windows. The largest is about a hundred feet long and weighs more than five hundred tons. It was brought from a hill west of the city, probably on wooden rollers, and may have fallen as it went up. A smaller one is now to be raised first.
++ Houses of Stone
+* e3 Ships from India
+" The Periplus says that iron, steel and cotton come from Ariaca in India, and are paid for with ivory and tortoiseshell. More than a hundred Kushan gold coins were later found at the monastery of Debre Damo. Indian ships may now spend the winter in the port.
++ Steel from India
+* e4 Drought on the Highlands
+" The summer rains have failed for two years. The terraces are dry, and locusts have come from the north. Many of the men who were raising the stones have run home, and the kings have no grain to send. There is Indian grain in the port at ten times the price, and the merchants want gold coin for it.
++ Gold for Grain
+- Dry Terraces
+* z3 One of Four Great Kingdoms
+" At the end of the third century the followers of Mani wrote down a saying of their teacher. There are four great kingdoms in the world: Babylon and Persia, Rome, Aksum, and Silis, which may be China. All four struck their own coins.
++ Third of the Four
+== Red Sea and Nile | The ports of Arabia to the east, Meroe to the west, Berenice and Coptos to the north
+* f1 Muza
+" The Periplus says that Muza has no harbor but a good anchorage. Its people are all Arab shipowners and sailors, who trade in their own ships with the coast across the water and with Barygaza. Myrrh grows there, and the duties go to the king at Zafar.
+? Hold Muza, or bring relations with Himyar to 40
++ The Port Opposite
+* f2 Meroe
+" Meroe lies between the Nile and the Atbara, with great heaps of iron slag and many pyramids. The inscription on the throne says that the king's land reached Ethiopia in the west, and this is the country it means. Around 330 the army of Ezana came down the Atbara and entered it.
+? Hold Meroe, or bring relations with Meroe to 40
++ Down the Atbara
+* f3 Berenice
+" Berenice is the southernmost port of Egypt, built by the Ptolemies to bring in elephants. It is twelve days by camel to Coptos, with wells and guard posts on the way. Ivory from the south and pepper from India are landed here.
+? Hold Berenice, or bring relations with Rome to 40
++ The Elephant Port
+* f4 Aden
+" The Periplus calls Aden Arabia the Blest. In the old days ships from India and from Egypt both stopped here and exchanged their goods. Later a king destroyed it, and it is a village, though the anchorage and the water are better than at Ocelis.
+? Hold Aden, or reach 800 Prestige
++ Sweet Water at Aden
+* f5 Coptos
+" Coptos is on the Nile, and camels from the Red Sea ports come here to change to boats. Rome has a customs post and a garrison of archers. The rates for every kind of traveler are cut on a stone, with different sums for shipowners, sailors and women.
+? Hold Coptos, or reach 700 Prestige
++ Where Camels Meet Boats
+* f6 Greek Merchants
+" Greeks live at Adulis and in the capital. They sell glass, wine and sheets of copper, and write letters for the king. They may now choose a head of their own, who hears cases with the governor of Adulis, and their sons may join the king's secretaries.
++ Two Judges
+* f7 Bars of Salt
+" East of the plateau is a depression below the level of the sea, where salt is cut in bars and brought up by donkey and camel. The peoples of the mountains use it as money, and it is worth more the farther west it goes. The size is now fixed and the king's mark burned on, and iron and cloth are priced in salt.
++ Salt with a Seal
+* f8 Fields in Steps
+" The highland soil is deep and the rains come on time, but the slopes are steep and the soil washes away. Terraces are now built in the old way with ponds on the hilltops. Each people does it by its own custom and pays nothing for three years. Men back from over the sea have first choice of the land.
++ Ponds on the Hilltops
+* f9 Attacked from East and West
+" Himyar has sent its ships again, and Meroe, which has lost its trade, is coming up the Atbara. The kings of the peoples have envoys in both armies and are waiting to see who wins. There are five passes onto the plateau, and the king has troops for three.
++ All Five Passes
+- The Kings Wait and See
+! A neighboring state sends an army
+* z8 One Sea and One River
+" The ports on both shores of the Red Sea and the cities on the upper Nile use one coinage. Iron from Meroe, myrrh from Muza and ivory from Aksum go north in the same ships. Egyptian merchants wait for them at Coptos and trust the king's seal.
++ One Coin from Sea to River
+* z9 The Kings Come to Court
+" Every year when the rains stop, the kings of the peoples come to the capital with what their lands produce, and eat together among the stelae. Men who have crossed the sea, gone down the gold road or learned Greek tell what they have seen. Secretaries write it in Ge'ez and keep it under the throne.
++ When the rains stop, the kings eat together among the stelae
++ A Meal among the Stelae
+V Aksum stood with Saba in war and peace against Himyar.
+V Beygat held the citadel of Zafar, and highland troops stayed east of the sea.
+V The kings of the peoples kept their lands and paid tribute in season.
+V The king of Aksum ruled both shores of the Red Sea, and cut his decree on two sides of one stone.
+V The gold of Sasu reached the capital every year, and there were no robbers on the road.
+V Aksum was named with Persia, Rome and China as one of four great kingdoms.

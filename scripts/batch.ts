@@ -1,8 +1,9 @@
-// 批量跑局：电脑接管所有势力。N=局数 S=剧本(184/190/200) P=挂名玩家（184 年天下分裂和部分史实事件会跳过玩家，要量哪一家就别填哪一家） T=最多回合（绝对回合，184 春=1） V=打印第一局
+// 批量跑局：电脑接管所有势力。N=局数 S=剧本(184/190/200) P=挂名玩家（184 年天下分裂和部分史实事件会跳过玩家，要量哪一家就别填哪一家） T=最多回合（一回合是一季，从 184 年春起数） V=打印第一局
 import { blocSeats, endTurn, newGame } from '../src/engine/game';
-import { countiesOf, dateOf, size } from '../src/engine/util';
-import { seats } from '../src/engine/life';
+import { dateOf, size } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
+import { isTribe, seats } from '../src/engine/facts';
+import { isFar } from '../src/data/tribes';
 
 const N = Number(process.env.N ?? 10);
 const S = process.env.S ?? '200';
@@ -29,7 +30,7 @@ for (let i = 0; i < N; i++) {
   if (VERBOSE && i === 0) for (const l of st.log.slice(0, 40).reverse()) console.log('   ', dateOf(l.turn).year, l.text);
   const title = st.over?.title ?? '未完';
   res[title] = (res[title] ?? 0) + 1;
-  const top = Object.keys(st.facs).filter((f) => st.facs[f].alive && !st.facs[f].overlord).sort((a, b) => blocSeats(st, b) - blocSeats(st, a))[0];
+  const top = Object.keys(st.facs).filter((f) => st.facs[f].alive && !st.facs[f].overlord && !isTribe(f) && !isFar(f)).sort((a, b) => blocSeats(st, b) - blocSeats(st, a))[0];
   winners[st.facs[top].name + '(' + top + ')'] = (winners[st.facs[top].name + '(' + top + ')'] ?? 0) + 1;
   for (const f of Object.keys(st.facs)) (own[f] ??= []).push(seats(st, f) - (s0[f] ?? 0));
   for (const k of ['wuchao', 'split', 'guanyuLeft', 'zhangheDefect', 'xuyou', 'emperor']) if (st.flags[k]) flags[k + ':' + st.flags[k]] = (flags[k + ':' + st.flags[k]] ?? 0) + 1;
@@ -39,7 +40,7 @@ for (let i = 0; i < N; i++) {
 }
 console.log(`剧本 ${S}，扮演 ${P}，${N} 局，用时 ${((Date.now() - t0) / 1000).toFixed(1)} 秒`);
 console.log('结局', res);
-console.log('最大势力', winners);
+console.log('中原最大势力', winners);
 console.log('平均回合', (flags.turns / N).toFixed(1), '平均存活势力', (flags.alive / N).toFixed(1), '平均爵位总和', (flags.ranks / N).toFixed(1));
 delete flags.turns; delete flags.alive; delete flags.ranks;
 console.log('事件', flags);

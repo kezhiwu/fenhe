@@ -1,91 +1,86 @@
-625aedd3	Guo Tu's Slander
-b3d4b5ca	With Wuchao lost, Guo Tu, ashamed that his counsel failed, slanders Zhang He to Yuan Shao instead: "When Zhang He heard of our defeat he rejoiced in secret and spoke with insolence." Fearing for their lives, Zhang He and Gao Lan burn their siege engines and go over to Cao.
+e1ad9451	Guo Tu Accuses Zhang He
+bc326f29	Wuchao has fallen. Guo Tu, whose advice proved wrong, has accused Zhang He before Yuan Shao of rejoicing at the defeat and speaking insolently. Zhang He and Gao Lan fear punishment and are considering defection to Cao Cao.
 270aca65	Rebuke Guo Tu and reassure Zhang He
 ca814993	Zhang He and Gao Lan stay; Loyalty +15
 6d273013	Believe Guo Tu
-44eb88f6	Zhang He and Gao Lan take their troops over to Cao Cao
+3a77cfde	Zhang He and Gao Lan go over to Cao Cao with their troops
 72842c98	Yuan Shao Dies
-5fba1d6b	After his defeat, Yuan Shao coughs blood in grief and rage and dies at Ye without having named an heir. Shen Pei and Pang Ji raise up his youngest son, Yuan Shang; Xin Ping and Guo Tu side with the eldest, Yuan Tan. Each faction has its own troops, and Ji Province is gripped by fear.
+e6cc7f8c	Yuan Shao fell ill after his defeat and has died at Ye without naming an heir. Shen Pei and Pang Ji want to install his youngest son, Yuan Shang. Xin Ping and Guo Tu support the eldest, Yuan Tan. Both sides have troops, and Ji Province is uneasy.
 a7893b3c	Raise the youngest son, Yuan Shang
 2ab1022f	Yuan Shang succeeds
-ed209a19	Chance Yuan Tan seizes Qing Province for himself: {0} (the provinces south of the river follow him)
-2c3e8e20	6 in 10
-0971c5ac	8.5 in 10
+2db9bd93	Chance that Yuan Tan declares independence in Qing Province: {0} (the provinces south of the river follow him)
+2c3e8e20	60%
+0971c5ac	85%
 7aa85508	Raise the eldest son, Yuan Tan
 c51b4f6c	Yuan Tan succeeds; Shen Pei's faction is displeased, Support −5
-ff9fdfaf	Chance Yuan Shang seizes Qing Province for himself: {0} (the provinces south of the river follow him)
-7f8f7b6e	3 in 10
-fbc192e1	4 in 10
+52408f67	Chance that Yuan Shang declares independence in Qing Province: {0} (the provinces south of the river follow him)
+7f8f7b6e	30%
+fbc192e1	40%
 6c915fbf	The Yuan
 e2c48861	Yuan Shao dies; {0} succeeds
 29189580	a son of the Yuan
-33f58d96	Xin Pi Asks for Aid
-599e14b8	Under attack by {1}, {0} sends Xin Pi to Cao's camp to offer submission and beg for help. Most say Jing Province should be settled first, but Xun You says: "North of the river, brother fights brother. If we wait until they are reconciled, they will be hard to handle. Take them amid the chaos, and the realm can be settled."
-152b4427	Agree, and form an alliance
+33f58d96	Xin Pi Asks for Help
+6a18ec55	{0} is under attack from {1} and has sent Xin Pi to Cao Cao to offer submission and ask for help. Most commanders want to settle Jing Province first. Xun You argues that the brothers' quarrel should be exploited now, since they would be hard to defeat once reconciled.
+69c8bb9e	Accept and form an alliance
 2ab3f1ff	Alliance with {0}
-9dce114b	They will pin down the Yuan in the north
-231b56dd	Wait and watch
-952b7916	No alliance; later we can strike them one by one amid the chaos
+2bc678d3	Ties down the House of Yuan in the north
+eb1f0022	Wait on events
+99b8a403	No alliance; each can be defeated separately later
 f9e0afd4	Three Visits to the Thatched Cottage
-ad417440	At Longzhong in Nanyang there is a "Sleeping Dragon" who tills the fields, loves to chant the Song of Liangfu, and often likens himself to Guan Zhong and Yue Yi. Xu Shu says: "You must go to him. He cannot be summoned."
-74bb0ae8	Go in person, and on the third visit meet him
+c802868c	Zhuge Liang lives in seclusion at Longzhong in Nanyang and farms for his living. He is fond of the Song of Liangfu, compares himself to Guan Zhong and Yue Yi, and is known as the Sleeping Dragon. Xu Shu advises that he can be visited but not summoned.
+e42bddec	Visit him in person, three times
 ca62a861	Prestige −10, Coin −40
-c6242510	Zhuge Liang leaves his retreat to serve (CMD 15 VAL 5 WIT 20 POL 20)
-3414dd1c	A mere farmer; what is he worth?
-c8aa7c5b	Zhuge Liang stays out of office; others may summon him
-27171e39	Zhuge Liang leaves his retreat to serve {0}
+7bd53c3b	Zhuge Liang joins us (CMD 15 VAL 5 WIT 20 POL 20)
+41bad93e	Take no interest
+b89454e2	Zhuge Liang remains unattached, and others may recruit him
+dae70bef	Zhuge Liang enters the service of {0}
 b488bb35	Locusts
 ff3c7ad9	Locust Swarm
-660d72c4	In {0}, locusts blot out the sun; the crops are stripped bare and the hungry scatter.
+7ee6738f	Locusts have struck {0}. Crops are badly damaged, and some of the hungry have left their homes.
 ce30dc42	Open the granaries for relief
 b65dc465	Grain −60
 13867bb7	{0} Support +10
-5b54e02f	Let each commandery fend for itself
-7c62f1c6	{0} Support −15; population growth falls to nothing
+3834dc0c	Leave it to the local authorities
 4fd2d0d4	A Bountiful Harvest
 dd12a9f6	Good Year
-905857d0	This autumn the winds and rains came in season, and grain is cheap.
-c9b0fa51	Buy at fair prices for the granaries
-c6c409f9	Grain +80
-9ae112a5	Let the people sell freely
-75ffba5f	Coin +40, Support +3 in every commandery
-e67189e2	A Notable Pays a Visit
-638f97ce	{0} (CMD {1} VAL {2} WIT {3} POL {4}){5} has come, drawn by our reputation, to see what we are made of.
-dac76c8b	Receive them with courtesy and offer a post
+cf07426b	The autumn harvest was plentiful, and the price of grain has fallen.
+01061a31	Buy at a fair price for the granaries
+2aab2e7a	Let the people sell freely
+114d0d35	A Notable Asks for an Audience
+d7dbd014	Receive the visitor with courtesy and offer a post
 646f0a6d	Prestige −8
 d493b658	{0} joins us
-80eafceb	Decline politely
 4573a5d4	Nothing happens
-cb9705f6	Thoughts of Leaving
-9a062104	{0} has been gloomy and frustrated of late (Loyalty {1}), {2}.
-f6b4a6e7	and has been in secret contact with envoys from {0}
-4c0bcaa5	and wishes to hang up the cap and go
+92e31c74	A Discontented Officer
+d11b7c78	{0} is discontented (Loyalty {1}) and {2}.
+f6b4a6e7	has been in private contact with envoys of {0}
+fd1d2f74	is thinking of resigning
 b3f8db4d	Bestow gold and silk generously
 37a5cd5a	Coin −80
 aef28e9d	{0} Loyalty +25
-4ae015ba	Let them go or stay as they will
+44ccce26	Let the officer decide
 b93abe80	{0} leaves{1}
-6d5aff08	 for {0} (taking their army, if they command one)
+6d5aff08	 to join {0} (taking the army along if in command of one)
 9a20db3b	{0} Sues for Peace
-36810aa9	Beaten time and again, {0} sends envoys with a letter seeking peace: {1}.
-c03dcfca	Grant peace
+922c3d9d	{0} has fared badly in the war and has sent an envoy to ask for peace on these terms: {1}.
+1b698a3b	Accept
 6093d7eb	Truce with {0} for 8 seasons
-a14e679d	Refuse
-00861c16	Fight on, or draft your own treaty from the realm panel
+03e210a6	Refuse
+3af66d89	The war goes on; terms can also be proposed from the faction panel
 61f9482c	{0} Demands Land for Peace
-6ababbcc	Flush with victory, {0} sends envoys demanding: {1}. Agree and they will lay down arms; refuse and the war goes on.
-61654f56	Swallow the shame and agree
-e1bfdd69	Behead the envoy and refuse
+854d113b	{0} has the upper hand and has sent an envoy with these demands: {1}. Acceptance ends the war; refusal continues it.
+261cf04a	Accept the terms
+24211499	Refuse and execute the envoy
 ff7fceae	Fight on
 9ae26b7e	{0} Seeks Friendship
-00a4122c	{0} shares our enemies and sends envoys offering alliance, to punish the disloyal together.
+4d0faf39	{0} shares an enemy with us and has sent an envoy to propose an alliance.
 6df00559	Ally
-c270fad4	Alliance with {0}; when they are attacked, we must join the war
+2da7c015	Alliance with {0}; we must join the war if it is attacked
 5bb1fd90	Decline politely
 319c91c2	Favor −10
-d664dfa1	{0} seizes Qing Province for himself and takes up arms against {1}
+21360668	{0} declares independence in Qing Province and is at war with {1}
 6402eb0d	Wuchao Burned
-e2f359f6	Cao Cao strikes Wuchao by night and burns all the Yuan grain
-d45b61f0	Cao's night attack on Wuchao fails
-8240ab3c	{0} (CMD {1} VAL {2} WIT {3} POL {4}), {5}, has come, drawn by our reputation, to see what we are made of.
-83657f44	{0} (CMD {1} VAL {2} WIT {3} POL {4}) has come, drawn by our reputation, to see what we are made of.
+6f55438b	Cao Cao raids Wuchao by night and burns the Yuan army's grain
+abee9ada	Cao Cao's night raid on Wuchao fails
+c20d543a	{0} (CMD {1} VAL {2} WIT {3} POL {4}), {5}, has asked for an audience and is willing to serve.
+6f35c3a0	{0} (CMD {1} VAL {2} WIT {3} POL {4}) has asked for an audience and is willing to serve.

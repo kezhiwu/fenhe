@@ -1,0 +1,155 @@
+# Tadun rules the Wuhuan of three commanderies from Liucheng and stands with the Yuan. The third volume has three exclusive routes: to submit and be the finest horse in the realm, to help the Yuan fight for Ji, or to join the old tribes of the Eastern Hu. The fourth covers Liaodong, Shanggu, the pine desert, Hebei and the empire.
+M Command of the Tribes | How far Nanlou, Supuyan, Wuyan and their people obey Tadun's orders. Above 50, Manpower and cavalry gain by it; below 50, both suffer.
+A The Kings' Hunt | Call the chiefs to hunt by notched wood. Those who come late pay in cattle and sheep.
+A Song and Dance for the Dead | Bury those who fell in battle, and send a dog, a horse and their clothes with their spirits to the Red Mountain.
+A Market at Ningcheng | Take cattle, horses and sable to Ningcheng in Shanggu for silk, rice and millet.
+O King Who Leads the People | Each leads the tribes of one commandery and holds a king's seal.
+O Lesser Chief | Every settlement has its lesser chief, and hundreds or thousands of tents make a division.
+O Wuhuan Commander | Judges quarrels and manages the markets.
+== The Wuhuan Mountains | A remnant of the Eastern Hu, from their mountain refuge to five commanderies | before 200
+* a0 Tadun Leads Three Divisions
+" When Qiuliju died, “his son Louban was young, and his nephew Tadun, who had a gift for war, took his place, led the three kings' divisions, and all obeyed his orders.” The old men of the border compared him to Modu, since he trusted to distance and dared to take in outlaws.
+* a1 Refuge in the Mountains
+" “The Wuhuan were originally the Eastern Hu. Early in Han, Modu of the Xiongnu destroyed their state, and those who were left held out on Mount Wuhuan and took its name. By custom they are good at riding and shooting, live by hunting, follow water and grass with their herds, and have no fixed dwelling.”
++ Good at Riding and Shooting
+* a2 Notched Wood
+" “One who is brave and strong and can judge quarrels is chosen chief, and the place is not handed down.” When a chief calls his people “he notches wood as a token, and though they have no writing, none dares disobey.”
++ None Dares Disobey
+* a3 Outside Five Commanderies
+" When Huo Qubing broke the left wing of the Xiongnu, Han “moved the Wuhuan to the land outside the five commanderies of Shanggu, Yuyang, Youbeiping, Liaoxi and Liaodong, to watch the Xiongnu for Han,” and set up a Colonel Protector of the Wuhuan.
++ Scouts beyond the Passes
+* a4 The Chanyus' Tombs Opened
+" In the time of Emperor Zhao “the Wuhuan grew strong, and opened the tombs of the Xiongnu chanyus to repay the wrong of Modu.” The Xiongnu were furious and marched east, and the Wuhuan were then broken by Fan Mingyou, whom Huo Guang had sent.
++ The Wrong of Modu Repaid
+* a5 Tribute at the Palace
+" In 49 Haodan and 921 others brought tribute to the palace. Eighty-one of their leaders were made marquises, kings and lords and settled inside the passes. A colonel was again placed at Ningcheng in Shanggu, “and there was a market every year in its season.”
++ Markets in Season
+* a6 Four Tribes, Four Kings
+" Early in Emperor Ling's reign Nanlou of Shanggu had more than nine thousand tents and Qiuliju of Liaoxi more than five thousand, and both called themselves king. Supuyan of Liaodong was King Qiao and Wuyan of Youbeiping King Hanlu. “All were brave and strong and full of plans.”
++ The Four Tribes
+* a7 The Heaven-Filling King
+" In 187 Zhang Chun, former chancellor of Zhongshan, rebelled and joined Qiuliju's people. He “called himself the Heaven-Filling King of Peace,” led the Wuhuan of the commanderies, and raided Qing, Xu, You and Ji. Liu Yu put a price on his head, and the north was quiet.
++ Raids on Four Provinces
+* a8 Chanyus by Forged Edict
+" Yuan Shao and Gongsun Zan were locked in war. Tadun “sent to Shao for a marriage bond, helped him attack Zan, and broke him. By a forged edict Shao gave Tadun, King Qiao and King Hanlu seals and ribbons and made them all chanyu.”
++ The Chanyu's Seal
+== Liucheng | Three sides offer the seal, and Cao's army comes out
+* b1 Louban Comes of Age
+" “Later, when Louban was grown, King Qiao led his people to make Louban chanyu, with Tadun as king. Yet Tadun still made most of the plans.” The kings meet at Liucheng to settle who shall be chanyu.
+1 Make Louban chanyu, with Tadun to plan | The Old Line Honored
+2 Let Tadun be great chanyu himself | Tadun's Gift for War
+* b2 Three Seals
+" Cao Cao sent Qian Zhao to Liucheng, and the Gongsun sent a seal as well. King Qiao asked: “Lord Yuan said he had the Son of Heaven's command and made me chanyu. Now Lord Cao says he will ask again and make me a true chanyu. And Liaodong brings a seal too. Which of them is right?”
+1 Take the court's command and send the Liaodong envoy home | The True Chanyu
+2 Lord Yuan's command cannot be betrayed | Faith with Lord Yuan
+3 Take the seal from Liaodong | Tied to Xiangping
+* b3 A Hundred Thousand Households
+" In the troubles of Hebei “more than a hundred thousand households of officials and people from You and Ji fled to the Wuhuan.” There were craftsmen and clerks among them, and families that had run from the taxes, living around Liucheng.
++ Refugees of You and Ji
+* b4 Metal Forged for War
+" The chiefs “can make bows, arrows, saddles and bridles, and forge metal into weapons,” and the women “can embroider on leather and weave felt.” With so many craftsmen come over, forges are set up at Liucheng.
++ Bows, Arrows, Saddles and Bridles
+* b5 Sowing by the Cuckoo
+" By custom they “sow when the cuckoo calls, and the soil suits green millet and dongqiang.” They can make white wine, “but not leaven, and depend on the central states for rice.” The land near Liucheng can be plowed, so that not all grain need come from inside the passes.
++ When the Cuckoo Calls
+* b6 White Wolf Mountain
+" In 207 Cao Cao marched on the Wuhuan with Tian Chou as guide. He “led the army out by Lulong Pass,” “cut through hills and filled valleys for five hundred li,” and turned east on Liucheng. In the eighth month the armies met at White Wolf Mountain, and Tadun was killed in the line.
++ Holding the Lulong Road
+- The Great Kings Dead
+! A neighboring state sends an army
+* b7 The Kings Meet at Liucheng
+" When the fighting eases the kings of three commanderies meet at Liucheng. Some ask to submit, move inside the passes and serve as horsemen; some to restore the Yuan in Ji; and some say that they come from the Eastern Hu, and should be one state with the eastern Xianbei.
++ The Meeting of Three Commanderies
+== Where the Wuhuan Go | Three exclusive routes: the finest horse in the realm, the Yuan in Ji, or the Eastern Hu
+* c1 Submission at the Passes
+" When Liucheng fell “the rest who had scattered all submitted. They and the ten thousand tents of Wuhuan under Yan Rou in You and Bing were all moved with their kin to live in the central states.” The kings ask to put their people under orders and take the titles of marquis and king.
++ Submission at the Passes
+* c2 Kings and Chiefs on Campaign
+" “Their marquises, kings and chiefs led their people and went on campaign, and from this the Wuhuan of three commanderies became the famous horse of the realm.” They ride to Guanzhong, Jiangling and Hanzhong, with silk and cloth for the men and grain and beans for the horses.
++ On Campaign with the Army
+* c3 Settled inside the Passes
+" The ten thousand tents that have moved are spread over the commanderies of You and Bing. Some ask that they keep their tribes and herds; others that they be given fields and registers, with the same taxes and service as the Han.
+1 Keep them in their tribes | Tribes as Before
+2 Give them fields and registers like the Han | Fields and Registers
+* c4 Revolt in Dai
+" In 218 the Wuhuan of Dai under Nengchendi rebelled. Cao Zhang marched north, “caught up with them after a day and a night,” chased them to the Sanggan and routed them. The tribes that have submitted are afraid, and many run away beyond the passes.
++ No Part in the Revolt
+- Flight beyond the Passes
+* z1 The Finest Horse in the Realm
+" The horse of the three commanderies stand among the guards, the kings' sons serve at the palace, and there are gifts every year. When there is war in the north the Wuhuan shock cavalry ride in the van, and the name “famous horse of the realm” is handed down for generations.
++ The Finest Horse in the Realm
+* d1 The Bond with the Yuan
+" The Yuan brothers “hoped to use their strength and try again for the central states.” Tadun and his house have been well treated by the Yuan, and the kings discuss sending the horse of three commanderies to take Hebei with them.
++ The Bond with the Yuan
+* d2 Yuan Shang Takes Refuge
+" “Shang and Xi fled to Tadun,” and many who had served the Yuan came with them. The kings think that a son of Yuan can rally the gentry and people of Ji, though after defeat he has few men left.
+1 Receive Yuan Shang in the army to rally Ji | Yuan Shang joins us | Men of the Yuan
+2 Provide for his house but keep him from command | No Part in Command
+* d3 Grain over the Pass Road
+" Tian Chou said that “the seat of old Beiping was at Pinggang, and the road went out by Lulong to Liucheng.” It has been broken for almost two hundred years. The road is mended, and grain is carried from Youbeiping to feed the army.
++ The Lulong Road
+* d4 Three Commanderies Ride South
+" The Wuhuan horse ride south by Lulong, and Hebei is shaken. Ye sends generals to hold Yuyang and Youbeiping against them. Liaodong holds its army and watches, and Liucheng must look behind it.
++ Hebei Shaken
+- A Long War and Nothing Won
+! A neighboring state sends an army
+* z2 South of Lulong
+" The Wuhuan of three commanderies hold the land between You and Ji. Tadun sets up the great chanyu's court at Ji, with old officers of the Yuan to rule the counties and the kings to lead the tribes. The great clans of Ji send their sons as pledges.
++ The Great Chanyu's Court
+* e1 From the Eastern Hu
+" “The Xianbei are also a branch of the Eastern Hu. They held out on Mount Xianbei and took its name. Their speech and customs are the same as the Wuhuan's.” The kings ask to swear brotherhood with the eastern Xianbei and restore the state that stood before Modu.
++ Heirs of the Eastern Hu
+* e2 The Raole as the Border
+" The Xianbei hold their great gathering on the Raole in the last month of spring. The Wuhuan kings go to it and kill a white horse for the oath: to hunt the pine desert together, to marry with one another, and that a horse thief shall pay ninefold.
++ The White Horse Oath
+* e3 Rites of the Red Mountain
+" “By custom they honor death in battle.” They see the dead off with song and dance, and a dog guards the spirit “home to the Red Mountain. It is several thousand li northwest of Liaodong, as the souls of the dead in the central states go to Mount Dai.” The tribes sacrifice there together every year.
++ Death in Battle Honored
+* e4 Which Tribe Is First
+" The Xianbei have more people than the Wuhuan, and their chiefs will not take the lower seat. The Xiongnu in the west and the generals on the border do not want the Eastern Hu made one again, and send gold and silk to divide them.
++ Proof against Spies
+- The Tribes at Odds
+! A neighboring state sends an army
+* z3 King of the Eastern Hu
+" The histories say that late in Qin “the Eastern Hu were strong and the Yuezhi at their height,” and that Modu destroyed them. Now the tribes make Tadun King of the Eastern Hu, with his court on the Raole, and all from west of the Yemaek to Shanggu take his orders.
++ King of the Eastern Hu
+== Inside and Outside the Passes | Liaodong, Shanggu, the pine desert, Hebei and the empire
+* f1 Liaodong and Its Dependency
+" Supuyan lives in the Dependent State of Liaodong, with Xiangping to his east. The Gongsun hold Liaodong, “attack Goguryeo in the east and strike the Wuhuan in the west,” and fight the Wuhuan for Changli and the dependency.
++ East to Xiangping
+* f2 The Camp at Ningcheng
+" The Colonel Protector of the Wuhuan sat at Ningcheng in Shanggu, “opened his headquarters, had charge of the Xianbei as well, gave gifts and took pledges, and held the yearly market.” With Shanggu and Dai the Wuhuan would own the office that was set over them.
++ The Camp at Ningcheng
+* f3 The Pine Desert
+" North of Liucheng pine woods and sand lie side by side. Later ages called it the pine desert, and the Kumo Xi and Khitan lived there. The grass and water suit horses, and sable and fox furs go down to the passes every year.
++ The Pine Desert
+* f4 The Commanderies of You
+" You runs from Lelang in the east to Dai in the west and is “pressed by the Wuhuan in the north.” Yuyang has salt and iron, and Zhuo many great clans. If the Wuhuan hold it, the gains of both sides of the wall belong to one court.
++ The Wealth of You
+* f5 Ye
+" Ye is the capital of Hebei, and the Yuan and Cao have held it in turn. It is more than a thousand li from Liucheng, and the Wuhuan horse can reach it in ten days.
++ Horses Watered in the Zhang
+* f6 Chanyu Kouloudun
+" In 237 Guanqiu Jian marched on Liaodong. Kouloudun, chanyu of the Wuhuan of Youbeiping, “came over with more than five thousand people” and sent his brother to court with tribute. “More than thirty of their leaders were made kings, with carriages, horses and colored silk.”
+1 Send tribute and take the titles and gifts | Thirty Kings
+2 Take in the five thousand and enroll them ourselves | Enrolled as Our Own
+* f7 The Mixed Hu
+" Later “people of every kind who came to join were all called Wuhuan, and took the name of chief or elder by how many they led.” The name came to cover every mixed Hu, and the old tribes and the newcomers fight over pastures and rank.
++ All Called Wuhuan
+- Quarrels over Pasture and Rank
+* z8 From Five Commanderies to the Four Seas
+" Once the Wuhuan lived outside five commanderies and were scouts for Han. Now their lord holds the central plain, and the commanderies of the nine provinces and the tribes beyond the passes serve one court. The colonel's camp is gone, and the markets are open to all.
+? Hold the number of commanderies required for unification
++ One Court for Every Commandery
+* z9 Tents Open to the Sun
+" The Wuhuan “live in round tents that open east to the sun.” The tribes keep their herds between the pine desert and Liucheng and do not raid the south. The commanderies hold their markets in season, the two marry with one another, and for thirty years there is no war.
++ The Wuhuan keep the border quiet by trade and marriage and make no more war
++ Tents Open to the Sun
+V The tribes made Louban chanyu, with Tadun as king.
+V Tadun was great chanyu himself, at Liucheng.
+V The Wuhuan of three commanderies submitted and became the finest horse in the realm.
+V Tadun set up the great chanyu's court at Ji.
+V The tribes made Tadun King of the Eastern Hu, with his court on the Raole.
+V King Qiao took the court's command and was a true chanyu.
+V The Wuhuan did not betray their bond with the Yuan.
+V The Wuhuan took the seal of Liaodong and were tied to Xiangping.

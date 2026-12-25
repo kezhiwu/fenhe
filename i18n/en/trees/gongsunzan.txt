@@ -1,0 +1,164 @@
+# Gongsun Zan rose in Liaoxi with his White Horse Followers and fought Liu Yu for You Province and Yuan Shao for Hebei. The third volume has three exclusive routes by the fate of You: the towers of Yijing, the state of Yan, or loyalty to Liu Yu. The fourth covers the lands beyond the wall and the campaigns beyond.
+M Standing in You | How far the scholars and people of You Province trust Gongsun Zan. Above 50, support and taxes gain by it; below 50, both suffer.
+A Ride Beyond the Wall | Take the white horses beyond the wall and drive off the Xianbei and Wuhuan who come near.
+A Merchants for Brothers | Swear brotherhood with the diviner Liu Weitai, the silk dealer Li Yizi and the merchant Yue Hedang, and draw on their wealth.
+A Till the Fields and Store Grain | Rest the troops, open farms along the Yi River, and store grain until times change.
+O Chief Clerk of the Liaodong Dependency | Seated at Changli over the Wuhuan who had submitted. Gongsun Zan's first command.
+O Inspector of Ji | Named by Gongsun Zan, who gave the post to Yan Gang.
+O Inspector of Qing | Named by Gongsun Zan, who gave the post to Tian Kai to fight the Yuan for Qing.
+O Chief Clerk of Yijing | In charge of works, granaries and papers. Guan Jing held the post.
+== Liaoxi | From commandery clerk to general, with a name for white horses along the wall
+* a0 A Clerk of Liaoxi
+" Gongsun Zan, styled Bogui, came from Lingzhi in Liaoxi, of a family of governors, but was a petty clerk because his mother was of low birth. “He was handsome, had a great voice, and spoke with wit and judgment.” The Administrator admired him and gave him his daughter.
+* a1 Study Under Lu Zhi
+" The Administrator sent him to Lu Zhi of Zhuo to read the classics in the Goushi hills, where Liu Bei was a fellow student. Liu Bei, who was younger, treated him as an elder brother, and they became close friends.
++ Fellow Students at Goushi
+* a2 The Cart to Rinan
+" The Administrator Liu was sent for in a cage cart. Gongsun Zan passed himself off as a servant and drove him to Luoyang. When Liu was banished to Rinan, Gongsun Zan sacrificed to his ancestors on Mount Mang to take leave of them and go with him, and then a pardon came.
++ Faithful to His Lord
+* a3 The Empty Post
+" Riding along the wall with a few dozen men he met several hundred Xianbei and drew back into an empty post. “If we do not charge them now, we shall all die,” he told his men. He took a two-bladed spear, rode out, killed and wounded dozens, and got away.
++ The Two-Bladed Spear
+* a4 White Horse Followers
+" Gongsun Zan “kept with him some dozens of good archers, all on white horses, as his right and left wings, and called them the ‘White Horse Followers’.” The Wuhuan told one another to keep away from the chief clerk of the white horses.
++ Chief Clerk of the White Horses
+* a5 The Battle of Shimen
+" In 187 Zhang Chun and Zhang Ju rebelled with Qiuliju of the Wuhuan and raided four provinces. Gongsun Zan pursued them, won a great battle at Shimen in the dependency, and recovered all the people they had carried off.
++ Victory at Shimen
+* a6 The Siege of Guanzi
+" Gongsun Zan went in deep without support and was surrounded by Qiuliju at Guanzi in Liaoxi. “When the grain was gone they ate the horses, and when the horses were gone they boiled bows and shields.” After more than two hundred days they broke up and went home, and many died in the snow.
++ The Defense of Guanzi
+- Lost in the Snow
+* a7 Peace or War
+" The court made Liu Yu Governor of You. He sent envoys to show the tribes where their interest lay. The Wuhuan and Xianbei were glad and came in, and Zhang Chun was killed by his own retainer. Gongsun Zan resented this success, and the quarrel began.
+1 War: ask for more troops and pursue | The Case for War
+2 Peace: follow the Governor's orders | The Governor's Orders
+* a8 Camp at Youbeiping
+" An edict made Gongsun Zan Colonel Who Subdues the Caitiffs and Marquis of a chief village. He “commanded the war horses and faced the raiders of the border,” with ten thousand men camped at Youbeiping, under the orders of Liu Yu.
++ Colonel Who Subdues the Caitiffs
+== Hebei | Against the Yellow Turbans, then for Ji and Qing against Yuan Shao and Liu Yu
+* b1 Victory at Dongguang
+" In 191 three hundred thousand Yellow Turbans of Qing and Xu entered Bohai to join the Black Mountain. Gongsun Zan met them south of Dongguang with twenty thousand men and won a great victory, taking over thirty thousand heads and seventy thousand prisoners.
++ A Name Feared by All
+* b2 The Death of Gongsun Yue
+" Gongsun Zan sent his cousin Gongsun Yue with over a thousand horse to Yuan Shu, to help Sun Jian attack Zhou Ang at Yangcheng, and a stray arrow killed him. “My brother is dead,” said Gongsun Zan in anger, “and it was Shao who brought it about.”
+1 Camp on the Pan River and demand an answer | The Letter of Charges
+2 Accept Bohai and stand down | Bohai Accepted
+* b3 Ten Crimes of Yuan Shao
+" Gongsun Zan sent up a memorial with ten crimes of Yuan Shao: he “planted the root of disorder,” brought in Dong Zhuo, forged imperial orders, and forced Han Fu out of his province. Many cities of Ji left Yuan Shao for him.
++ The Ten Charges
+* b4 Inspectors of Three Provinces
+" Gongsun Zan made Yan Gang Inspector of Ji, Tian Kai Inspector of Qing and Shan Jing Inspector of Yan, and appointed officers to the commanderies and counties. Many in Hebei answered him.
++ Inspectors of Three Provinces
+* b5 The Chancellor of Pingyuan
+" Liu Bei came to Gongsun Zan, who made him major of a detached force and sent him with Tian Kai to hold off Yuan Shao. He won several fights, was tried as magistrate of Pingyuan and then made Chancellor. Zhao Yun was also in the army at the time.
++ Help from a Fellow Student
+* b6 Jieqiao
+" In 192 Gongsun Zan drew up thirty thousand foot in a square with horse on the wings, “more than five thousand on each side, with the White Horse Followers in the center,” and fought Yuan Shao at Jieqiao. Qu Yi broke him with a thousand crossbows and killed Yan Gang.
++ Victory at Jieqiao
+- The Loss of Yan Gang
+* b7 The Juma River
+" Yuan Shao sent Cui Juye to besiege Gu'an. He failed and withdrew. Gongsun Zan pursued with thirty thousand men to the Juma River, won a great victory with seven or eight thousand killed, and pushed south to Pingyuan.
++ Victory on the Juma
+* b8 The Struggle for Qing
+" Tian Kai held Qing and fought Yuan Shao for two years. “The food was gone on both sides, the men were worn out, both plundered the people, and no green thing was left in the fields.” The court sent Zhao Qi to make peace in the east, and the two houses stood down.
++ The Army of Qing
+* b9 The Small Fort at Ji
+" Gongsun Zan built a small fort southeast of Ji and lived there. Liu Yu asked again and again to meet him, and he pleaded illness. Fearing that he would rebel in the end, Liu Yu attacked with a hundred thousand men and ordered them to “hurt no one else; kill only Bogui.”
+1 Make ready for him | The Fort Made Ready
+2 Go to the meeting and apologize | The Apology
+== You Province | Three exclusive routes: the towers of Yijing, the state of Yan, or loyalty to Liu Yu
+* c1 Liu Yu Put to Death
+" Gongsun Zan broke Liu Yu and took him at Juyong. When Duan Xun came from the court to add to Liu Yu's fief, Gongsun Zan accused him of plotting with Yuan Shao to take the throne and forced Duan Xun to have him beheaded in the market of Ji. The people of the north all mourned him.
++ Liu Yu is killed, and his seat passes to Gongsun Zan
++ Master of You
+* c2 South of Yan, North of Zhao
+" A children's rhyme went: “South edge of Yan, north border of Zhao, between them a gap no wider than a whetstone; only there can one hide from the world.” Gongsun Zan took it to mean Yi, moved there, and built dozens of rings of walls and towers above the Yi River.
+? Hold Hejian or Zhuo
++ A Thousand Towers
+* c3 Three Million Hu
+" At Yijing Gongsun Zan “opened farms and could more or less feed himself,” and stored three million hu of grain. “The Art of War says that a hundred towers are not attacked,” he said. “Now I have a thousand, and by the time this grain is eaten we shall know how the world has gone.”
++ The Grain of Yijing
+* c4 The Battle of Baoqiu
+" Liu Yu's officer Xianyu Fu and others joined to avenge him and made Yan Rou Major of the Wuhuan. He gathered tens of thousands of Hu and Han, and with the Wuhuan king and Liu He they beat Gongsun Zan at Baoqiu and took over twenty thousand heads.
++ Baoqiu Held
+- The Commanderies Revolt
+* c5 An Officer in Danger
+" When an officer of his was surrounded Gongsun Zan would not send help. “If I save one man,” he said, “the rest will count on it and not fight hard.” When Yuan Shao came, the camps on the southern border knew they could not hold. Some killed their commanders, and some surrendered or scattered.
+1 Send help | Camps That Help One Another
+2 Send none, as a lesson to the rest | Each Fights for Himself
+* z1 Lord of Yijing
+" Ten moats and a thousand towers stand at Yijing, and years of attack do not take it. The lords of Hebei judge that it cannot be broken, and draw the border with Gongsun Zan along the Yi River.
++ A Hundred Towers Are Not Attacked
+* d1 The Contest for the South
+" Tian Chou said that if Gongsun Zan destroyed a blameless lord and hated his loyal men, the scholars of Yan and Zhao would all walk into the eastern sea. His generals ask him to leave the quarrel at Ji, take the province of Ji first, and settle Liu Yu by proclamation.
++ Ji Province First
+* d2 The Granaries of Ye
+" Ji had a million men under arms and grain for ten years, and Yuan Shao got it because Han Fu gave it up. You lived on more than two hundred million cash a year from Qing and Ji, and could not stand alone without Ji.
++ The Plenty of Ji
+* d3 The Scholars of Yan and Zhao
+" Gongsun Zan had always kept down the sons of good families, saying that “they all think office their due and thank no one for it.” Now he does the opposite, invites the scholars of Yan and Zhao, and gives them commanderies and counties.
++ Gowns of Yan and Zhao
+* d4 White Horses Across the River
+" With Hebei settled the white horses drink from the great river. Envoys from the lords of Henan follow one another, some to ask for help and some to ask for the river as a border, and the central plain begins to fear the horsemen of You.
++ White Horses at the River
+* z2 The State of Yan
+" Gongsun Zan holds You, Ji and Qing and founds a state named Yan with its capital at Ji. Yan was the fief of the Duke of Shao and ended under Qin. Han gave it to princes of the house, and now it is a lord's state again.
++ The State of Yan
+* e1 Liu Yu for Lord
+" Liu Yu governed gently, and more than a million people fled to him from Qing and Xu. Yuan Shao and others wished to make him emperor, and he refused. Some of the officers ask that civil affairs be left to Liu Yu and the army to Gongsun Zan.
++ Governor and General
+* e2 The Market at Shanggu
+" Liu Yu “opened the profits of the Shanggu border market and the riches of the salt and iron of Yuyang.” The people were content, the harvests good, and grain cost thirty cash a picul. You had once spent heavily on the lands beyond, and could now pay its own way.
++ The Market at Shanggu
+* e3 The Quarrel Buried
+" Yan Rou was carried off young by the Wuhuan and Xianbei and came to be trusted among them. Xianyu Fu and Qi Zhou were old officers of Liu Yu. They now share camp and table with the captains of the white horses, to lay old grudges to rest.
++ One Camp
+* e4 The Mission to Chang'an
+" Liu Yu sent Tian Chou and Xianyu Yin by back roads to Chang'an. Emperor Xian longed to return east and had Liu Yu's son Liu He slip out to ask for troops to fetch him, but Yuan Shu detained him on the way.
++ The Mission by Back Roads
+- The Mission Fails
+* z3 Bulwark of the North
+" Liu Yu governs You as elder of the imperial house, and Gongsun Zan serves him with the army. Hu and Han live in peace and there is no alarm on the northern border. When the court has need, the horsemen of You ride before the Son of Heaven.
++ Bulwark of the North
+== Along the Wall | The tribes beyond, Liaodong and the four quarters
+* f1 The Wuhuan of the Dependency
+" Qiuliju of the Liaoxi Wuhuan died with his son Louban still young. His nephew Tadun, able in war, took his place and led the three kings. All the Wuhuan of the commanderies obeyed him, and power in the north turned on which side he took.
+1 Offer trade if they stay away from the Yuan | The Wuhuan Compact
+2 Send troops to Liucheng behind them | Troops at Liucheng
+* f2 The Salt and Iron of Yuyang
+" Yuyang had salt and iron of old, and Han kept offices for both. The border commanderies drew most of their supplies from it. Since the troubles the officers have fled, and many furnaces and salt pans stand idle.
++ The Salt and Iron of Yuyang
+* f3 A Gap in Liaodong
+" Gongsun Du, once a petty clerk of Xuantu, holds Liaodong and calls himself its king. He shares the surname and not the clan. Liaodong is cut off in a corner of the sea, with horses, iron and people, and its army is not yet firm.
++ The Wealth of the Liao Coast
+* f4 The Merchants
+" Those whom Gongsun Zan favored “were mostly traders and common fellows.” He swore brotherhood with Liu Weitai, Li Yizi and Yue Hedang. Their fortunes ran to hundreds of millions, and he compared them to the old friends of kings.
+1 Swear brotherhood with them | The Merchants' Wealth
+2 Punish the lawless and fix fair prices | Fair Prices
+* f5 Help from the Black Mountain
+" Gongsun Zan sent his son Gongsun Xu to the chiefs of the Black Mountain for help and fixed a signal: a fire in the northern marsh with five thousand iron horse. Yuan Shao's scouts took the letter and lit the fire on the day. Gongsun Zan came out to fight and was beaten.
++ Help from the Black Mountain
+* f6 The Xianbei
+" After Tanshihuai died the Xianbei broke up. Budugen and Kebineng each had tens of thousands of horsemen, and those near the wall raided every year. Their horses and men could be put to use, and could also be a danger.
+? Win ten battles
++ Riders from Beyond the Wall
+* f7 South to Yan and Yu
+" The horsemen of You do best on the open plain and badly among rivers and marsh. Once across the river they should hold the fords with foot, cut supply roads with horse, and give the enemy no rest.
++ Their Supply Cut
+* f8 Long in Memory of Wrongs
+" Gongsun Zan “remembered faults and forgot merits, repaid every angry look, and used the law to destroy any good man of the province whose name stood above his own.” As his land grows, the scholars are afraid, and more leave every day.
++ Trust in Those Employed
+- The Scholars Leave
+* z8 White Horses Under Heaven
+" Gongsun Zan settles the empire with the horsemen of You. The historians note that he began as a clerk and drove a cart for his lord. The old people of Liaoxi can still tell of the white horses going out beyond the wall.
+? Hold the number of commanderies required for unification
++ White Horses Under Heaven
+* z9 Guardian of You and Yan
+" The Gongsun guard You and Yan for generations, keep the Wuhuan and Xianbei content, feed their own people, and do not contend with the central plain. For more than fifty years there is no great alarm on the wall, and herds of horses cover Liaoxi.
++ The Gongsun guard You and Yan and go south no more
++ Guardian of You and Yan
+V Gongsun Zan made his name fighting the tribes, and those beyond the wall never came over to him.
+V Gongsun Zan founded the state of Yan with its capital at Ji.
+V The thousand towers of Yijing were never taken, and the border was drawn along the Yi River.
+V Gongsun Zan and Liu Yu were of one mind, and You Province alone was at peace.

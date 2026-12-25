@@ -36,7 +36,7 @@ a622846e	@skip
 e2ee3a14	@skip
 7a2de430	@skip
 00dba513	@skip
-4a732775	@skip
+b7dfc6e8	Horn Scale Armor
 4dd707ff	@skip
 b552f34c	@skip
 53f3578c	@skip
@@ -58,3 +58,4 @@ a0be21be	@skip
 1637ef55	@skip
 7f660726	@skip
 3cbfd93f	@skip
+4a732775	@skip

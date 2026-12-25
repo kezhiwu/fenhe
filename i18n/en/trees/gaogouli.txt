@@ -1,0 +1,285 @@
+# Goguryeo lies in the mountains east of Liaodong. It was formed from five districts, and the power of its kings is limited by the great kaa who lead them. The first two volumes settle the succession and the defense of the capital. The third divides into three exclusive routes, south, west and north. The fourth covers the institutions of the enlarged kingdom and the raising of the stele.
+M Royal Power | The king's hold over the Five Districts. Above 50, more men can be levied and edicts cost less; below 50, both suffer. The final ending requires 70.
+A Progress Through the Districts | The king and the great kaa tour the Five Districts, receive their tribute and make the royal will known.
+A Levy on a District | One district is told to provide money, grain and men, brought in under royal envoys.
+A Tribute Mission | Envoys travel west with sable furs and small horses and receive gifts from the courts they visit.
+O Middle Oeo-daebu | Takes part in affairs of state below the great kaa, and is chosen by the king alone.
+O Go-chu-ga | The title of royal kinsmen and of the chief of the Jeolno district, each of whom leads his own followers.
+S Inscriptions | Some missions grant a line of an inscription. When the stele is raised in the fourth volume, its text is made up of the lines collected, in order.
+== Gungnae | The royal house and the nobles of the Five Districts
+* g0 Jumong Founds the Kingdom
+" Jumong, the first ancestor of Goguryeo, came out of Buyeo, crossed a great river to the south and founded his state in a valley of the Yalu. The royal house later made its capital at Gungnae and ruled together with the nobles of the Five Districts.
+& Of old, when the first ancestor King Chumo laid the foundation, he came forth from Northern Buyeo.
+* g1 The Nobles of the Five Districts
+" The Five Districts are Yeonno, Jeolno, Sunno, Gwanno and Gyeru. The royal house came from Gyeru, and Jeolno gave it queens for generations. Every great kaa kept envoys and black-robed retainers of his own and led his own people.
++ A new measure: “Royal Power”
++ Soldiers of the Five Districts
+* g2 The Household Granaries
+" The Records of the Three Kingdoms say that the country “has no great storehouses; every family keeps a small one of its own, called a bugyeong.” If the custom is spread further, less is lost in bad years.
++ Household Granaries
+* g12 The Son-in-Law's House
+" By the marriage custom of Goguryeo the bride's family built a small house behind the main one, called the son-in-law's house. The husband lived there, and took his wife home only when their children had grown.
++ The Son-in-Law's House
+* g3 The Maek Bow
+" A branch of the people lived along the Little River and were called the Maek of the Little River. They made the fine bows known in the Han histories as Maek bows.
++ The Maek Bow
+* g4 The Dongmaeng Festival
+" In the tenth month the whole nation gathered at the capital to sacrifice to Heaven, in the festival called Dongmaeng. The king attended with the great kaa of the Five Districts and received the spirit of the cave east of the city.
++ The Dongmaeng Assembly
+* g5 The Revolt of Jwa Garyeo
+" Jwa Garyeo and other kinsmen of the queen held power, and their sons and brothers seized people's children, fields and houses. When the king resolved to punish them, Jwa Garyeo raised the four Yeonna and attacked the capital.
++ The Queen's Kin Restrained
+& The queen's kin rose in revolt, and the king's army put them down.
+* g14 Those Who Eat Without Work
+" The Records of the Three Kingdoms say: “The great families do not farm. More than ten thousand eat without labor, and the lower households carry grain, fish and salt to them from afar.”
+1 Bring supplies into the state storehouse first | A Common Treasury
+2 Keep the old custom | The Great Kaa Provide
+* g6 The Battle of Jwawon
+" In 184 the Han Administrator of Liaodong attacked, and Prince Gyesu could not hold him. The late chief minister Myeongnim Dapbu had once advised deep ditches, high walls and empty fields, so that an enemy without food would withdraw.
+1 Strengthen the walls and clear the fields | Empty Fields
+2 The king leads his best cavalry to Jwawon | Victory at Jwawon
+* g13 They Walk at a Run
+" The Records of the Three Kingdoms say that the land has “many great mountains and deep valleys and no plains or marshes.” Its people are strong and used to war and “walk everywhere at a run,” and are at home on mountain marches.
++ They Walk at a Run
+* g7 The Rise of Eul Paso
+" The king told each of the four districts to recommend a man of worth. An Ryu of the Eastern District proposed instead Eul Paso, a farmer of Jwamul village. Offered the post of Middle Oeo-daebu, Eul Paso thought it too low to govern from and asked the king to choose another.
+1 Make him chief minister, and punish the clans of any who disobey | The Chief Minister
+2 Keep him as Middle Oeo-daebu
+& The king raised a plowman to be chief minister, and none in the Five Districts dared speak.
+* g8 The Grain Loan Law
+" Out hunting, the king met a poor man who could find no work in a bad year and could not feed his mother. He ordered that government grain be lent out every year from the third month to the seventh and returned in the tenth.
++ The Grain Loan Law
+& Lent in spring and returned in winter, and no face in the land was pale with hunger.
+* g9 The Succession
+" King Gogukcheon died without an heir. Queen U kept his death secret and went by night to his brother Balgi, who rebuked her for walking out after dark. She then went to Yeonu, who received her with courtesy.
+1 Crown Yeonu | The Aid of Queen U
+2 Crown Balgi | The Friendship of Liaodong
+3 Crown a child under the queen dowager's regency | The Five Districts in Council
+* g10 Balgi's War
+" Balgi borrowed thirty thousand soldiers from Gongsun Du of Liaodong and attacked, but was beaten by the king's brother Gyesu. When Gyesu overtook him, Balgi said: “Can you bear to harm your elder brother?”
+1 Let him go | The Bond of Brothers
+2 Bring him back to the capital
+& Brothers fought within the walls; the king gathered his bones and buried him with honor.
+* g11 The Queen Dowager's Regency
+" A child is on the throne and the queen dowager presides at court. The great kaa of the Five Districts deliberate together, and for a time royal power is exercised by her family.
++ Behind the Screen
+== Hwando | The mountain fortress, Wei and Wu, and the war with Guanqiu Jian
+* h0 The Fortress of Hwando
+" In the second year of King Sansang the fortress of Hwando was built in the mountains northwest of Gungnae. The court lived at Gungnae in peace and withdrew to Hwando in war, and the two cities supported each other.
++ Twin Capitals
+& He built his walls at Hwando, with mountain and river for its strength.
+* h1 The Order of Offices
+" The offices of Goguryeo were sangga, daero, paeja, go-chu-ga, jubu, utae, saja and the black-robed seonin, and every rank had its place.
++ High and Low in Order
+* h2 Fruit-Tree Horses
+" The Records of the Three Kingdoms say that the horses of the country “are all small and good at climbing mountains.” The fruit-tree horses of Ye stood some three feet high, could pass beneath a fruit tree and were well suited to the hills.
++ Mountain Horse Breeding
+* h3 Eastern Okjeo Submits
+" Eastern Okjeo was a small country between great ones and became subject to Goguryeo. A great kaa oversaw its taxes, and cloth, fish, salt and food from the sea were carried in on men's backs for a thousand li.
++ The Taxes of Okjeo
+& East to the great sea, and Okjeo brought fish and salt each year.
+* h4 The Pig of the Suburban Rite
+" In the twelfth year of King Sansang a pig meant for sacrifice escaped to Jutong village and was caught by a girl. The king took her as a lesser queen, and the next year she bore a son called Gyoche, the later King Dongcheon.
++ An Heir to the Kingdom
+* h5 Xia Yao Comes Over
+" In the twenty-first year of King Sansang, Xia Yao of Ping Province came over with more than a thousand families. They were skilled farmers and some of them could keep written records.
+1 Settle them together at Chaekseong | Han Households of Chaekseong
+2 Divide them among the Five Districts | Divided Among the Districts
+& A thousand families of Han came to him, and the king settled them at Chaekseong.
+* h6 Envoys from Wu
+" In 233 the Wu envoys Qin Dan and Zhang Qun were held by Gongsun Yuan. They climbed the walls of Xuantu by night, escaped to Goguryeo and read out Sun Quan's edict.
+1 Escort them home with a thousand sable furs | The Sea Road to Wu
+2 Hand them over to Wei | Iron from Wei
+* h7 With Wei Against Liaodong
+" In 238 the Wei Grand Commandant Sima Yi attacked Gongsun Yuan. Goguryeo sent a jubu and a great kaa with several thousand men to help. When the house of Gongsun was gone, the two states shared a border.
++ Allied with Wei
+- Yearly Tribute to Wei
+* h8 With Wu Against Wei
+" Sun Quan sent Xie Hong and Chen Xun across the sea to name the king of Goguryeo a chanyu. They brought robes and treasures and proposed to master Liaodong together.
+? The envoys of Wu were once escorted home
++ Chanyu of Wu
+* h9 Envoys to Both
+" The king accepts titles from both Wei and Wu. Their envoys are lodged in separate halls, and neither knows of the other.
++ Envoys to Both
+* h10 The Raid on Xi'anping
+" In his sixteenth year King Dongcheon sent a general to raid Xi'anping in Liaodong. The city commands the mouth of the Yalu, and whoever holds it cuts the land road between Liaodong and Lelang.
+? Hold one of Pingguo, Xuantu, Daifang and Lelang, cutting Liaodong off from Lelang
++ River-Mouth Tolls
+- Relations with the master of Liaodong −40
+& The king took Xi'anping and cut the road of Liaodong.
+* h11 Deungnae's Warning
+" The paeja Deungnae warned the king many times not to raid Liaodong, and the king would not listen. Deungnae sighed: “Soon we shall see wormwood growing on this ground.” He refused all food in protest.
+1 Take his advice and end the war in the west | Relations with the master of Liaodong +40 | Counsel Accepted
+2 Set his advice aside | Deungnae starves himself to death | Designs on the West
+* h12 The War of Hwando
+" In 244 Guanqiu Jian marched from Xuantu with ten thousand foot and horse and routed the army of Goguryeo at Liangkou. The men of Wei tied up their horses, slung their carts, climbed Hwando and took the capital.
++ War in the Mountains
+! The master of Liaodong sends ten thousand foot and horse against us
+& The army of Wei entered Hwando, and the king crossed into Southern Okjeo.
+* h13 Miru's Last Stand
+" The king fled toward Southern Okjeo with the enemy close behind. Miru of the Eastern District called for men ready to die and held the rear. Yu Okgu found him on the field and carried him back, and he lay with his head on the king's knee for a long while before he woke.
++ Guards Sworn to Die
+& Miru fought to the death; the king let him rest upon his knee, and after a long while he woke.
+* h14 Nyuyu's Feigned Surrender
+" The men of Wei would not give up the chase. Nyuyu of the Eastern District offered to enter their camp under a feigned surrender, with a blade hidden in a food vessel, and to strike when he could.
+1 Let him go | Nyuyu dies for the kingdom | Enemy troops −15% | The Honor of Nyuyu
+2 Forbid it and fall back to Southern Okjeo | Back to the Seacoast
+& Nyuyu hid a blade in a vessel and struck down the general of Wei, and the kingdom was restored.
+* h15 Peace on the Western Border
+" With the western border at peace, Guanqiu Jian has no reason to march. Deungnae remains paeja, Hwando has been spared, and its people increase.
++ Peace on the Western Border
+* h16 The Move to Pyongyang
+" In his twenty-first year King Dongcheon built the walls of Pyongyang and moved the people, the ancestral temple and the altars there. The land around it is level and yields more than the mountains.
++ The capital moves to Pyongyang if Lelang is held
++ Pyongyang
+* h17 Hwando Rebuilt
+" The mountains and rivers around Hwando make it strong, and it is the home of the Five Districts. Its walls are raised higher on the old site and the capital stays where it is.
++ Hwando
+== The Realm Enlarged | Three routes: south, west and north
+* t0 King Micheon Takes the Throne
+" King Bongsang put his brother Dolgo to death. Dolgo's son Eulbul fled, worked for hire and then peddled salt. The chief minister Chang Jori resolved to depose the king and found Eulbul in a boat on the Biryu River.
+1 Set Eulbul on the throne | He Knows the People's Hardship
+2 Grant him land and leave the king in place | A Clan at Peace
+& In youth the king worked for hire and peddled salt, and he knew the hardship of the people.
+* s0 The Southward Advance
+" The commanderies of Lelang and Daifang stand alone on the peninsula, with Mahan, Jinhan and Byeonhan to their south. The land there is level, with rice fields and good harbors.
++ The missions of the southern route
++ The Southward Advance
+* s1 Lelang Taken
+" In his fourteenth year King Micheon invaded Lelang and carried off more than two thousand people. The commandery had been founded by Emperor Wu of Han in 108 BCE and had stood for four hundred and twenty years.
++ The People of Lelang
+& Four hundred years was Lelang, and now it came to the king.
+* s2 Daifang Taken
+" In his fifteenth year King Micheon marched south against Daifang. Zhang Tong, who held the two commanderies, had fought Goguryeo for years; he finally led a thousand families north to join Murong Hui.
++ The Harbors of Daifang
+* s3 The Capital Laid Out
+" The capital is planned on the model of the cities of Han, with walled wards, straight streets and a single gauge for carts.
++ The Ward System
+* s4 Baekje Submits
+" In the sixth year of Yeongnak the king led his navy against Baekje, crossed the Ari River and pressed on to its capital. The king of Baekje offered a thousand men and women and a thousand bolts of cloth, and swore to be his servant.
+? Baekje destroyed or made a vassal, or its capital taken
++ The Fifty-Eight Fortresses
+& The king of Baekje was hard pressed; he knelt and swore to be the king's servant forever.
+* s5 Silla Calls for Help
+" In the ninth year of Yeongnak envoys from Silla reported that the Wa filled their country and were breaking down its walls. The next year the king sent fifty thousand foot and horse to its relief.
+1 Send fifty thousand men | The Vassal Relieved
+2 Send weapons but no soldiers | Generous Gifts
+& The Wa filled the land, and the king sent fifty thousand foot and horse to save it.
+* s6 Envoys to Wa
+" The Records of the Three Kingdoms say that thirty lands of Wa exchanged envoys and together made a woman, Himiko, their ruler. The road runs by sea from Guya Han by way of Tsushima and Iki.
++ The Sea Road
+* z1 Lord East of the Sea
+" Every state of the peninsula honors Goguryeo as its overlord. The king is styled Great King, no longer keeps the calendar of the central plain and rules a world of his own.
++ The ruler is styled Great King and the realm rises to a kingdom
++ The World East of the Sea
+* w0 The Westward Advance
+" Liaodong is rich in iron and salt and thickly peopled, and the dynasties of the central plain have long held the northeast from it. To advance west brings great profit, and also war with those dynasties.
++ The missions of the western route
++ The Westward Advance
+* w1 The Iron Cavalry
+" The murals of Goguryeo show heavy cavalry, man and horse alike in iron armor, charging the enemy with long lances.
++ Armored Horsemen
+* w2 The Gongsun Propose a Marriage
+" When Gongsun Du held Liaodong he gave a kinswoman in marriage to the king of Buyeo. The house of Gongsun has since declined, and its envoys now ask for a marriage to preserve its lands.
+1 Agree to the marriage | The house of Gongsun submits with all its lands | Kin in Liaodong
+2 Refuse | Liaodong by Our Own Hand
+* w3 Liaodong Taken
+" Xiangping is the seat of Liaodong. Its great families have lasted for generations, and every Administrator has had to rely on them. In the reign of King Gwanggaeto all Liaodong came to Goguryeo.
++ Salt and Iron of Liaodong
+& The king toured Liaodong, and the elders came out to meet him.
+* w4 Into Liaoxi
+" Liaoxi has mountains to the northwest and the Bohai Sea to the south. It is the road between Liaodong and You Province, and Liucheng stands at its center.
++ The Liaoxi Corridor
+* w5 Governing You Province
+" Most of the people of You Province are Han and live under commanderies and counties, unlike the Five Districts. They need a government of their own.
+1 Keep the commanderies and employ Han officials | Commanderies and Counties
+2 Grant the land to the great kaa | Lands for the Great Kaa
+* w6 Ji Taken
+" Ji is the capital of You Province. It watches the tribes beyond the frontier to the north and looks over the plain of Ji Province to the south. Whoever holds it has a foothold inside the passes.
++ Stronghold of You Province
+* z2 Lord of the Central Plain
+" Goguryeo holds the lands of You and Ji and rules both Han and the Five Districts. The dynasty of the central plain is either overthrown or sends envoys to recognize it.
+? Hold Luoyang, or 8 commanderies in You and Ji provinces together
++ Goguryeo is counted among the dynasties of the central plain, and the realm rises to an empire
++ Ruler of Two Peoples
+* n0 The Northward Advance
+" Buyeo is the land from which Jumong came, with the Yilou to its east and the Xianbei to its west. The north is cold and thinly peopled, but it breeds fine horses and sables.
++ The missions of the northern route
++ The Northward Advance
+* n1 The Yilou Won Over
+" The Yilou live in the old land of Sushen. They are fine archers whose arrowheads of green stone are dipped in poison, and whoever is struck dies. Their sable furs are known in every country.
++ Yilou Sables
+* n2 Envoys from the Xianbei
+" The Xianbei hold the steppe beyond the frontier. They have horses in plenty but lack bows and iron, and send envoys to ask for trade.
+1 Open a market for horses | The Horse Market
+2 Conclude an alliance | The Xianbei Alliance
+* n3 Buyeo Submits
+" Buyeo has “the broadest and most level land of the Eastern Yi, good for the five grains.” Raided again and again by the Xianbei, it grew weaker and finally submitted to Goguryeo with all its people.
+? Buyeo destroyed or made a vassal, or its capital taken
++ The Grain of Buyeo
+& Buyeo came to submit with all its people.
+* n4 The Campaign Against Paeryeo
+" In the fifth year of Yeongnak the king himself marched against the Paeryeo. He passed Mount Bu, reached the Salt River and destroyed six or seven hundred camps of three tribes, taking cattle, horses and sheep beyond number.
+? Hold one of Eastern Xianbei, Shanggu Wuhuan, Youbeiping Wuhuan and Liaoxi Wuhuan, or win 25 battles in all
++ Victory on the Salt River
+& The king led his army in person and broke six or seven hundred camps of three tribes; the cattle, horses and sheep could not be counted.
+* n5 The Shrine of the First Mother
+" Yuhwa, mother of the first ancestor, died in Eastern Buyeo, where the king buried her as a queen dowager and built her a shrine. King Taejo once went to Buyeo in person to sacrifice there.
++ The Shrine of the First Mother
+& The king came to Buyeo and sacrificed to the mother of the first ancestor.
+* z3 The Old Homeland Recovered
+" All the old lands of Buyeo belong to Goguryeo, and the country the first ancestor left is one with the kingdom. The Yemaek, the Yilou and the Khitan all honor its king.
++ The northern tribes honor the king of Goguryeo as their common lord, and the realm rises to a kingdom
++ Common Lord of the Yemaek
+== Yeongnak | Institutions, and the stele that records them | After a route ending
+* y0 The Yeongnak Era
+" Damdeok takes the throne as King Gwanggaeto and proclaims the era Yeongnak. The era names of the central plain are no longer used.
++ Yeongnak
+& His grace reached to august Heaven, and his might to the four seas.
+* y1 The Code of Laws
+" In his third year King Sosurim issued the first code of laws. Until then each district judged its own cases, some harshly and some lightly; from then on punishment and reward belonged to the king.
++ The Code of Laws
+* y2 The National Academy
+" In his second year King Sosurim founded the National Academy to teach the sons of the nobles and prepare them for office.
++ The National Academy
+* y3 Buddhism Arrives
+" In the second year of King Sosurim, Fu Jian of Former Qin sent the monk Sundo with images and scriptures. Temples were later built to house the monks.
++ The Law of the Buddha
+* y4 Worship of the Sun
+" The murals of Goguryeo paint a three-legged crow in the disc of the sun, and epitaphs call the first ancestor “child of the sun and moon.” The worship of the sun and of the first ancestor binds the Five Districts together.
++ Children of the Sun and Moon
+* y5 The Painted Tombs
+" Kings and nobles built stone chambers beneath earthen mounds and painted the walls with feasts, music, hunting and wrestling, a faithful record of the customs of the time.
++ The Painted Tombs
+* y6 Titles from North and South
+" Throughout his reign King Jangsu sent envoys to the courts of both north and south, and received titles from Liu Song, Northern Wei and others.
++ Envoys North and South
+* y7 Campaigns Year After Year
+" The kingdom has grown strong. Plans once laid aside can be taken up again, and armies sent in the other directions.
++ Campaigns Year After Year
+* y8 The Tomb Keepers
+" The stele records that the king feared his own people would grow weak, and had newly conquered Han and Ye guard the royal tombs, three hundred and thirty households in all. None of them might be bought or sold.
+1 Register the households and forbid their sale | The Tomb Keepers
+2 Hire guards and free them from tax | Hired Tomb Guards
+& Three hundred and thirty households keep the tombs, and none may be bought or sold.
+* z4 Gwanggaeto, Broad Expander
+" In his second year King Jangsu raised a stele to King Gwanggaeto east of Gungnae. It stands more than six meters high and bears over one thousand seven hundred characters on four sides, on the first ancestor, the campaigns of the reign and the keeping of the tombs.
++ A stele is raised east of Gungnae, its text made up of the lines collected
++ Broad Expander of the Realm
+V Eul Paso was chief minister for twelve years and died in office, mourned by the whole nation.
+V Balgi was buried at Baeryeong with the rites of a king.
+V The young king took up the government when he came of age, and the queen dowager returned power to him.
+V The Han households of Chaekseong farmed as they had at home, and the Eastern District came to feed itself.
+V From then on the sea road between Wu and Goguryeo was closed.
+V The western border knew ten years of peace, and Deungnae grew old in the office of paeja.
+V After Guanqiu Jian entered Hwando he forbade any harm to Deungnae's tomb and released his wife and children.
+V Nyuyu was given the posthumous rank of Gusaja, and his son Daou was made Daesaja.
+V Nyuyu returned to the capital with the king and served as envoy of the Eastern District.
+V Eulbul took the throne as King Micheon and reigned for thirty-one years.
+V The house of Gongsun held Liaodong for generations as kin by marriage.
+V You Province kept its commanderies and counties, and most of their clerks were local men.
+V The alliance with the Xianbei lasted for two generations.
+V The names of all three hundred and thirty households of tomb keepers are recorded on the stele.
+V The states east of the sea brought tribute every year and used the era names of Goguryeo.
+V You and Ji and the old lands of the Five Districts were governed under two systems side by side.
+V Walls and governors were set over the old lands of Buyeo, and sacrifices were made each year at the shrine of the first ancestor.

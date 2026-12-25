@@ -1,0 +1,11 @@
+54bf9a69	{0} · {1} a month
+52368da4	{0} works finished.
+8ae21394	Grain for only {0} months
+e1f2c876	{0} in store, {1} a month. Reduce [[relief|relief]], cut garrisons or [[trade_grain|buy]] grain.
+c13e550f	{0} cities idle, nothing building
+44e7d0b5	Tap to assign work, or entrust it to the Administrator in the city view.
+efb7ea69	Dealings
+aa0fb722	{0} matters waiting
+911fc049	, about
+b2e083d0	Early {0}
+d492ed25	Loads the autosave from the first day of last season.

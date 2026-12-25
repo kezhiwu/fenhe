@@ -1,21 +1,24 @@
 // 收局：遣使招降、传檄天下、三种提前收官（大势已定、鼎足会盟、归命）。
 import { note, tally } from './annals';
-import { borders, power } from './diplo';
 import { alive, mergeInto } from './evkit';
 import { makeVassal, PROUD } from './life';
 import { RULES as R } from './rules';
-import { isTribe } from './tribe';
 import { isFar } from '../data/tribes';
+import { grandHave, grandNeed, grandOf, hanSeat, realmy } from './spheres';
+import { levelOf } from './level';
 import type { EndKind, FacId, GameState } from './types';
 import { atWar, char, countiesOf, facName, log, rand, rel, scoreOf, yearOf } from './util';
 import { popOf } from './works';
+import { borders, power, isTribe, rankTitle } from './facts';
 
-/** 一家及其附庸据有的郡（不含塞外部族） */
+/** 一家及其附庸据有的郡（不含塞外部族）；海外之国算它大业里的城 */
 export function blocSeats(st: GameState, f: FacId) {
-  return st.counties.filter((c) => c.kind === 'seat' && (c.owner === f || st.facs[c.owner]?.overlord === f)).length;
+  if (realmy(f)) return grandHave(st, f);
+  return st.counties.filter((c) => hanSeat(c) && (c.owner === f || st.facs[c.owner]?.overlord === f)).length;
 }
-export const totalSeats = (st: GameState) => st.counties.filter((c) => c.kind === 'seat').length;
-export const shareOf = (st: GameState, f: FacId) => blocSeats(st, f) / totalSeats(st);
+/** 天下有几郡；海外之国问的是自己那份大业 */
+export const totalSeats = (st: GameState, f?: FacId) => (realmy(f) ? grandOf(f!).size : st.counties.filter(hanSeat).length);
+export const shareOf = (st: GameState, f: FacId) => blocSeats(st, f) / totalSeats(st, f);
 /** 除我之外、不依附于我的各家，按郡数从大到小（含其附庸；不算部族外国） */
 export function rivals(st: GameState, me: FacId): { f: FacId; n: number }[] {
   return Object.values(st.facs).filter((o) => o.alive && o.id !== me && !o.overlord && !isTribe(o.id) && !isFar(o.id)).map((o) => ({ f: o.id, n: blocSeats(st, o.id) })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n);
@@ -31,18 +34,18 @@ const coolKey = (f: FacId, t: FacId) => `sumc_${f}_${t}`;
 export function whySummon(st: GameState, f: FacId, t: FacId, bribe = false): string | null {
   const F = st.facs[f], B = st.facs[t];
   if (!F?.alive || !B?.alive || f === t) return '无效';
-  if (isTribe(t) || isFar(t)) return '部族自有抚夷之法';
+  if (isTribe(t) || isFar(t)) return '部族须以招抚方式处理';
   if (B.court) return '朝廷不受招降';
-  if (F.overlord) return '你自己也依附于人';
-  if (B.overlord === f) return '已是你的附庸';
+  if (F.overlord) return '本方亦为附庸';
+  if (B.overlord === f) return '已为本方附庸';
   if (B.overlord && alive(st, B.overlord)) return `有${facName(st, B.overlord)}为其宗主`;
   const mine = blocSeats(st, f), his = Math.max(1, blocSeats(st, t));
   if (mine < his * SUMMON.ratio) return `疆域须是对方的 ${SUMMON.ratio} 倍（现 ${mine} 对 ${his}）`;
-  if (power(st, f) < power(st, t) * SUMMON.power) return '兵势还压不住对方';
-  if (!borders(st, f, t) && !atWar(st, f, t)) return '地界不相接';
+  if (power(st, f) < power(st, t) * SUMMON.power) return '兵力优势不足';
+  if (!borders(st, f, t) && !atWar(st, f, t)) return '疆界不相接';
   const left = Number(st.flags[coolKey(f, t)] ?? 0) - st.turn;
-  if (left > 0) return `前番使者被拒，${left} 季后再去`;
-  if (F.summon && F.summon.to !== t) return '本季使者已往别处';
+  if (left > 0) return `前次使者被拒，${left} 季后可再遣`;
+  if (F.summon && F.summon.to !== t) return '本季已向他方遣使';
   if (F.coin < summonCost(st, f, t, bribe)) return '钱不足';
   return null;
 }
@@ -52,16 +55,16 @@ export function summonOdds(st: GameState, f: FacId, t: FacId, bribe = false): { 
   const add = (label: string, v: number) => { if (Math.abs(v) >= 0.005) parts.push({ label, v }); };
   const ratio = blocSeats(st, f) / Math.max(1, blocSeats(st, t)), k = power(st, f) / Math.max(1, power(st, t));
   add('疆域悬殊', Math.min(0.35, 0.05 + (ratio - 4) * 0.025));
-  add('兵势相压', Math.min(0.25, (k - 2.5) * 0.03));
-  add('天下大势', Math.max(0, shareOf(st, f) - 0.45) * 0.7);
-  add('平日交情', Math.max(-0.15, Math.min(0.15, rel(st, f, t).opinion / 400)));
+  add('兵力对比', Math.min(0.25, (k - 2.5) * 0.03));
+  add('天下形势', Math.max(0, shareOf(st, f) - 0.45) * 0.7);
+  add('双方关系', Math.max(-0.15, Math.min(0.15, rel(st, f, t).opinion / 400)));
   if (atWar(st, f, t)) add('兵临城下', Math.max(-0.05, Math.min(0.2, scoreOf(st, f, t) / 200)));
   add('大义', Math.max(-0.12, Math.min(0.12, (F.legit - 50) / 300)));
-  if (bribe) add('重赂其左右', SUMMON.bribe);
+  if (bribe) add('厚赠其左右', SUMMON.bribe);
   if (PROUD.has(B.ruler)) add('其主志在天下', -0.2);
   if (B.rank) add('已称公称王', -0.08 * B.rank);
-  if (st.flags[`xiang_kill_${f}`]) add('杀降之名在外', -0.2);
-  if (st.flags[`xiang_hou_${f}`]) add('厚待降人之名', 0.08);
+  if (st.flags[`xiang_kill_${f}`]) add('本方曾杀降者', -0.2);
+  if (st.flags[`xiang_hou_${f}`]) add('本方善待降者', 0.08);
   return { p: Math.max(0.03, Math.min(0.9, parts.reduce((s, x) => s + x.v, 0))), parts };
 }
 /** 举国来降：地盘、兵马、人物尽归；玩家另有一张卡片，议如何安置其主 */
@@ -99,8 +102,8 @@ export function aiSummon(st: GameState, f: FacId) {
 export const PROCLAIM = { prestige: 30, cooldown: 12, share: 0.55 };
 export function whyProclaim(st: GameState, f: FacId): string | null {
   const F = st.facs[f];
-  if (F.overlord) return '依附于人，不能传檄';
-  if (shareOf(st, f) < PROCLAIM.share) return `据有天下过半（${Math.ceil(totalSeats(st) * PROCLAIM.share)} 郡）才有人听`;
+  if (F.overlord) return '附庸不能传檄';
+  if (shareOf(st, f) < PROCLAIM.share) return `须据有天下过半（${Math.ceil(totalSeats(st, f) * PROCLAIM.share)} 郡）`;
   const left = Number(st.flags[`chuanxi_${f}`] ?? 0) - st.turn;
   if (left > 0) return `前檄方下，${left} 季后再议`;
   if (F.prestige < PROCLAIM.prestige) return '名望不足';
@@ -134,23 +137,23 @@ export const SETTLE = { share: 0.65, rival: 0.25 }, TRIPOD = { year: 230, seats:
 /** 鼎足会盟的另外一家或两家 */
 export const tripodWith = (st: GameState, me: FacId) => rivals(st, me).filter((x) => x.n >= TRIPOD.other).slice(0, 2);
 export function closings(st: GameState): Closing[] {
-  const me = st.player, F = st.facs[me], all = totalSeats(st), mine = blocSeats(st, me), rv = rivals(st, me), top = rv[0];
+  const me = st.player, F = st.facs[me], all = totalSeats(st, me), mine = blocSeats(st, me), rv = rivals(st, me), top = rv[0];
   const free: Req[] = F.overlord ? [{ ok: false, label: `不依附于${facName(st, F.overlord)}` }] : [];
   const need = Math.ceil(all * SETTLE.share);
   const tw = tripodWith(st, me), foes = tw.filter((x) => atWar(st, me, x.f));
   const out: Omit<Closing, 'ok'>[] = [
     {
-      id: 'settle', name: '大势已定', note: '不待尽取，天下已知所归。就此收官，青史自有论断。',
-      reqs: [...free, { ok: mine >= need, label: `据有 ${need} 郡（现 ${mine}）` }, { ok: !top || top.n <= mine * SETTLE.rival, label: top ? `最强之敌不及我四分之一（${facName(st, top.f)} ${top.n} 郡）` : '四海之内已无敌手' }],
+      id: 'settle', name: '大势已定', note: '各方实力均已远不及本方，可就此宣告大业完成，由史录作出评定。',
+      reqs: [...free, { ok: mine >= need, label: `据有 ${need} 郡（现 ${mine}）` }, { ok: !top || top.n <= mine * SETTLE.rival, label: top ? `最强对手不及本方四分之一（${facName(st, top.f)} ${top.n} 郡）` : '已无敌手' }],
     },
     {
-      id: 'tripod', name: '鼎足会盟', note: '与并立之国分疆立约，息兵养民，各传子孙。',
-      reqs: [...free, { ok: yearOf(st.turn) >= TRIPOD.year, label: `到 ${TRIPOD.year} 年，天下厌兵` }, { ok: mine >= TRIPOD.seats, label: `据有 ${TRIPOD.seats} 郡（现 ${mine}）` },
-        { ok: tw.length > 0 && Math.max(mine, tw[0]?.n ?? 0) < all * TRIPOD.cap, label: tw.length ? `与${tw.map((x) => facName(st, x.f)).join('、')}并立，谁也吞不下谁` : '另有一两家与我并立' },
-        { ok: tw.length > 0 && !foes.length, label: foes.length ? `先与${foes.map((x) => facName(st, x.f)).join('、')}罢兵` : '与并立之国没有战事' }, { ok: F.prestige >= TRIPOD.prestige, label: `名望到 ${TRIPOD.prestige}（现 ${Math.round(F.prestige)}）` }],
+      id: 'tripod', name: '三国会盟', note: '与并立之国分疆立约，停战休养，各传子孙。',
+      reqs: [...free, { ok: yearOf(st.turn) >= TRIPOD.year, label: `${TRIPOD.year} 年之后方可提出` }, { ok: mine >= TRIPOD.seats, label: `据有 ${TRIPOD.seats} 郡（现 ${mine}）` },
+        { ok: tw.length > 0 && Math.max(mine, tw[0]?.n ?? 0) < all * TRIPOD.cap, label: tw.length ? `与${tw.map((x) => facName(st, x.f)).join('、')}实力相当，互不能兼并` : '另有一至两国并立' },
+        { ok: tw.length > 0 && !foes.length, label: foes.length ? `须先与${foes.map((x) => facName(st, x.f)).join('、')}停战` : '与并立之国没有战事' }, { ok: F.prestige >= TRIPOD.prestige, label: `名望须达 ${TRIPOD.prestige}（现 ${Math.round(F.prestige)}）` }],
     },
     {
-      id: 'submit', name: '归命', note: '大势已去，存宗庙不如存百姓。奉图籍出降。',
+      id: 'submit', name: '归降', note: '败局已定，可奉图籍出降，保全境内百姓。',
       reqs: [{ ok: mine <= SUBMIT.seats, label: `疆域不过 ${SUBMIT.seats} 郡（现 ${mine}）` }, { ok: !!top && top.n >= all * SUBMIT.share, label: top ? `有人据天下之半（${facName(st, top.f)} ${top.n} 郡）` : '有人据天下之半' }],
     },
   ];
@@ -160,19 +163,28 @@ export function closings(st: GameState): Closing[] {
 export function closeGame(st: GameState, id: Closing['id'], force = false) {
   const c = closings(st).find((x) => x.id === id);
   if (!c || (!c.ok && !force) || st.over) return;
-  const me = st.player, F = st.facs[me], y = yearOf(st.turn), n = blocSeats(st, me), all = totalSeats(st), rv = rivals(st, me);
+  const me = st.player, F = st.facs[me], y = yearOf(st.turn), n = blocSeats(st, me), all = totalSeats(st, me), rv = rivals(st, me);
   if (id === 'settle') {
     const left = rv.slice(0, 3).map((x) => facName(st, x.f)).join('、');
-    end(st, 'settle', true, '大势已定', left ? `公元 ${y} 年，${F.name}据有天下 ${n} 郡（共 ${all} 郡），余者只剩${left}，朝不保夕。` : `公元 ${y} 年，${F.name}据有天下 ${n} 郡（共 ${all} 郡），四海之内再无敌手。`);
+    end(st, 'settle', true, '大势已定', left ? `公元 ${y} 年，${F.name}据有天下 ${n} 郡（共 ${all} 郡），其余仅存${left}，已不足为敌。` : `公元 ${y} 年，${F.name}据有天下 ${n} 郡（共 ${all} 郡），已无敌手。`);
   } else if (id === 'tripod') {
     F.prestige -= TRIPOD.prestige;
     const w = tripodWith(st, me).map((x) => facName(st, x.f)).join('、');
-    end(st, 'tripod', true, '鼎足而立', `公元 ${y} 年，${F.name}据有 ${n} 郡，与${w}会盟于界上，分疆立约，各守其土，天下暂得息兵。`);
+    end(st, 'tripod', true, '鼎足而立', `公元 ${y} 年，${F.name}据有 ${n} 郡，与${w}会盟，分疆立约，各守其土，天下停战。`);
   } else {
     const t = rv[0];
-    end(st, 'submit', false, '归命', `公元 ${y} 年，${F.name}奉图籍降于${t ? facName(st, t.f) : '新朝'}。${char(st, F.ruler)?.name ?? '主公'}面缚舆榇，百姓免于刀兵。`);
+    end(st, 'submit', false, '归降', `公元 ${y} 年，${F.name}奉图籍归降${t ? facName(st, t.f) : '新朝'}。${char(st, F.ruler)?.name ?? '主公'}出城请降，境内百姓得以保全。`);
   }
 }
 export function end(st: GameState, kind: EndKind, win: boolean, title: string, text: string) { st.over = { win, title, text, kind }; }
-export const unifyNeed = (st: GameState) => Math.ceil(totalSeats(st) * R.unifyShare);
+/** 得胜之后不想停：撤下结局，接着经营 */
+export function goOn(st: GameState) { if (st.over?.win) st.over = undefined; }
+/** 一统天下，或海外之国的大业已成 */
+export function unifyEnd(st: GameState) {
+  const me = st.player, F = st.facs[me], all = totalSeats(st, me), n = blocSeats(st, me), y = yearOf(st.turn - 1), used = `用时 ${st.turn - st.t0} 季。`;
+  if (realmy(me)) end(st, 'unify', true, '大业告成', `公元 ${y} 年，${F.name}称${rankTitle(me, 3)}，大业之地 ${all} 处已据有 ${n} 处，四邻宾服。${used}`);
+  else end(st, 'unify', true, '一统天下', `公元 ${y} 年，${F.name}据有天下 ${n} 郡（共 ${all} 郡），天下归于一统。${used}`);
+}
+/** 我要据有几处才算收局（随难度变） */
+export const unifyNeed = (st: GameState) => (realmy(st.player) ? grandNeed(st.player, levelOf(st).share) : Math.ceil(totalSeats(st) * levelOf(st).share));
 export const popShare = (st: GameState, f: FacId) => countiesOf(st, f).reduce((s, c) => s + c.pop, 0) / Math.max(1, st.counties.reduce((s, c) => s + c.pop, 0));

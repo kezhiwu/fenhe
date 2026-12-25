@@ -1,12 +1,13 @@
 // 人物互动（参考十字军之王的人际交互）：结义、联姻、义子、劝学、放逐、赐死、宴饮、俘虏处置；
 // 两家联姻；将相不和。数值都放在 COURT 里，界面和电脑共用。
 import { tally } from './annals';
-import { RIVALS } from '../data/people';
 import { bloodFeud, kill, succession, vacate } from './life';
-import { APART, apart } from './diplo';
-import { destined } from './war';
 import type { Character, FacId, GameState } from './types';
 import { ageOf, atWar, char, facName, hasTrait, log, rand, rel, tale } from './util';
+import { giveKin, matchHouses } from './home';
+import { bothFeel, feel, liking, mourn } from './ties';
+import { APART, apart, destined } from './facts';
+import { isF, wivesOf } from './family';
 
 export const COURT = {
   swear: { prestige: 25, minLoy: 70, max: 3 },
@@ -39,10 +40,10 @@ export function whySwear(st: GameState, id: string): string | null {
   const r = rulerOf(st, ch)!;
   const F = st.facs[ch.fac];
   if (ch.sworn === r) return '已经结义';
-  if (isBlood(st, ch, r)) return '已是骨肉至亲';
+  if (isBlood(st, ch, r)) return '已为血亲';
   if (ch.loyalty < COURT.swear.minLoy) return `忠诚要到 ${COURT.swear.minLoy}`;
   if (swornOf(st, r).length >= COURT.swear.max) return `结义最多 ${COURT.swear.max} 人`;
-  if (F.prestige < COURT.swear.prestige) return '名望不够';
+  if (F.prestige < COURT.swear.prestige) return '名望不足';
   return null;
 }
 export function swear(st: GameState, id: string) {
@@ -51,6 +52,7 @@ export function swear(st: GameState, id: string) {
   const F = st.facs[ch.fac];
   F.prestige -= COURT.swear.prestige;
   ch.sworn = F.ruler;
+  bothFeel(st, ch, char(st, F.ruler), 20, '焚香结义', true);
   ch.loyalty = Math.min(100, ch.loyalty + 15);
   tale(st, ch, `与${char(st, F.ruler)?.name}焚香结义`);
   log(st, `${char(st, F.ruler)?.name}与${ch.name}焚香结义，誓同生死`);
@@ -61,8 +63,10 @@ export function whyMarry(st: GameState, id: string): string | null {
   const r = rulerOf(st, ch)!;
   if (ch.inlaw === r) return '已是姻亲';
   if (isBlood(st, ch, r)) return '同宗不婚';
+  if (isF(ch)) return '女子的婚事须在议婚中办理';
+  if (wivesOf(st, ch.id).length >= 3) return '已有三位妻室';
   if (ch.loyalty < COURT.marry.minLoy) return `忠诚要到 ${COURT.marry.minLoy}`;
-  if (st.facs[ch.fac].coin < COURT.marry.coin) return '钱不够';
+  if (st.facs[ch.fac].coin < COURT.marry.coin) return '钱不足';
   return null;
 }
 export function marry(st: GameState, id: string) {
@@ -71,6 +75,8 @@ export function marry(st: GameState, id: string) {
   const F = st.facs[ch.fac];
   F.coin -= COURT.marry.coin;
   ch.inlaw = F.ruler;
+  giveKin(st, F.id, ch);
+  feel(st, ch, F.ruler, 20, '以宗室女相许', true);
   ch.loyalty = Math.min(100, ch.loyalty + COURT.marry.loy);
   tale(st, ch, `与${char(st, F.ruler)?.name}家联姻`);
   log(st, `${char(st, F.ruler)?.name}以宗女妻${ch.name}，结为姻亲`);
@@ -80,12 +86,12 @@ export function whyAdopt(st: GameState, id: string): string | null {
   if (!ch || !mineOk(st, ch)) return '无效';
   const r = rulerOf(st, ch)!;
   if (ch.adopted === r) return '已是义子';
-  if (isBlood(st, ch, r)) return '已是骨肉至亲';
+  if (isBlood(st, ch, r)) return '已为血亲';
   const fa = char(st, ch.father);
   if (fa && fa.status === 'active') return '生父尚在';
   if (ageOf(st, ch) > COURT.adopt.maxAge) return `年过 ${COURT.adopt.maxAge}`;
   if (ch.loyalty < COURT.adopt.minLoy) return `忠诚要到 ${COURT.adopt.minLoy}`;
-  if (st.facs[ch.fac].prestige < COURT.adopt.prestige) return '名望不够';
+  if (st.facs[ch.fac].prestige < COURT.adopt.prestige) return '名望不足';
   return null;
 }
 export function adopt(st: GameState, id: string) {
@@ -94,6 +100,7 @@ export function adopt(st: GameState, id: string) {
   const F = st.facs[ch.fac];
   F.prestige -= COURT.adopt.prestige;
   ch.adopted = F.ruler;
+  bothFeel(st, ch, char(st, F.ruler), 15, '收为义子', true);
   ch.loyalty = Math.min(100, ch.loyalty + COURT.adopt.loy);
   tale(st, ch, `拜${char(st, F.ruler)?.name}为义父`);
   log(st, `${char(st, F.ruler)?.name}收${ch.name}为义子`);
@@ -101,10 +108,10 @@ export function adopt(st: GameState, id: string) {
 export function whyStudy(st: GameState, id: string): string | null {
   const ch = char(st, id);
   if (!ch || ch.status !== 'active' || ch.fac !== st.player) return '无效';
-  if (ageOf(st, ch) > COURT.study.maxAge) return `年过 ${COURT.study.maxAge}，学不进了`;
+  if (ageOf(st, ch) > COURT.study.maxAge) return `年过 ${COURT.study.maxAge}，不能再受教`;
   if (ch.studied !== undefined && st.turn - ch.studied < COURT.study.cd) return `${COURT.study.cd - (st.turn - ch.studied)} 季后可再学`;
-  if (ch.wit >= 20 && ch.pol >= 20 && ch.lead >= 20) return '已学无可学';
-  if (st.facs[ch.fac].coin < COURT.study.coin) return '钱不够';
+  if (ch.wit >= 20 && ch.pol >= 20 && ch.lead >= 20) return '能力已达上限';
+  if (st.facs[ch.fac].coin < COURT.study.coin) return '钱不足';
   return null;
 }
 /** 劝学：谋 +1，统或政 +1；谋到 16 有机会学成“奇谋” */
@@ -132,6 +139,8 @@ export function exile(st: GameState, id: string) {
   const ch = char(st, id)!;
   const F = st.facs[ch.fac];
   F.legit = Math.max(0, F.legit - COURT.exile.legit);
+  for (const c of st.chars) if (c.status === 'active' && c.fac === ch.fac && c.id !== id && c.id !== F.ruler && liking(st, c, ch) >= 40) { c.loyalty = Math.max(0, c.loyalty - 8); feel(st, c, F.ruler, -15, `放逐${ch.name}`); }
+  feel(st, ch, F.ruler, -45, '曾遭放逐', true);
   vacate(st, id);
   ch.loc = F.capital; ch.fac = 'none'; ch.status = 'free'; ch.sworn = undefined; ch.adopted = undefined; ch.inlaw = undefined;
   log(st, `${ch.name}被放逐，流落${st.counties.find((c) => c.id === F.capital)?.name ?? '民间'}`);
@@ -139,7 +148,7 @@ export function exile(st: GameState, id: string) {
 export function whyExecute(st: GameState, id: string): string | null {
   const ch = char(st, id);
   if (!ch || !mineOk(st, ch)) return '无效';
-  if (st.facs[ch.fac].legit < COURT.execute.legit) return '大义不够';
+  if (st.facs[ch.fac].legit < COURT.execute.legit) return '大义不足';
   return null;
 }
 export function execute(st: GameState, id: string) {
@@ -148,14 +157,15 @@ export function execute(st: GameState, id: string) {
   const f = ch.fac;
   const F = st.facs[f];
   F.legit -= COURT.execute.legit;
+  mourn(st, ch, char(st, F.ruler), `赐死${ch.name}`);
   kill(st, ch, '被赐死', false);
   if (f === st.player) tally(st, 'nujian');
   for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== F.ruler) c.loyalty = Math.max(0, c.loyalty - COURT.execute.loy);
 }
 export function whyFeast(st: GameState, f: FacId): string | null {
   const F = st.facs[f];
-  if (F.feast !== undefined && st.turn - F.feast < COURT.feast.cd) return `${COURT.feast.cd - (st.turn - F.feast)} 季后可再宴`;
-  if (F.coin < feastCost(st, f)) return '钱不够';
+  if (F.feast !== undefined && st.turn - F.feast < COURT.feast.cd) return `${COURT.feast.cd - (st.turn - F.feast)} 季后可再次宴饮`;
+  if (F.coin < feastCost(st, f)) return '钱不足';
   return null;
 }
 export const feastCost = (st: GameState, f: FacId) => COURT.feast.coin + COURT.feast.per * st.chars.filter((c) => c.status === 'active' && c.fac === f).length;
@@ -165,7 +175,7 @@ export function feast(st: GameState, f: FacId) {
   F.coin -= feastCost(st, f);
   F.feast = st.turn;
   for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== F.ruler) c.loyalty = Math.min(100, c.loyalty + COURT.feast.loy);
-  if (f === st.player) log(st, `${char(st, F.ruler)?.name}大宴群臣，众人尽欢`);
+  if (f === st.player) log(st, `${char(st, F.ruler)?.name}宴饮群臣，忠诚上升`);
 }
 
 // —— 俘虏 ——
@@ -179,6 +189,9 @@ export function persuadeChance(st: GameState, f: FacId, id: string): number {
   if (old?.alive && (ch.sworn === old.ruler || isBlood(st, ch, old.ruler) || old.ruler === ch.id)) p -= 0.5;
   if (!old?.alive) p += 0.2;
   if (hasTrait(char(st, F.ruler), '仁德')) p += 0.1;
+  const R0 = char(st, F.ruler);
+  if (R0) p += liking(st, ch, R0) / 250; // 他怎么看你
+  if (st.chars.some((c) => c.status === 'active' && c.fac === f && c.id !== F.ruler && liking(st, ch, c) >= 40)) p += 0.12; // 有知交在你帐下
   return Math.max(0.02, Math.min(0.95, p));
 }
 /** 俘虏归降。降的若是一家之主，原来那家另立新主（不然两家会是同一个主公） */
@@ -206,6 +219,7 @@ export function release(st: GameState, f: FacId, id: string) {
   if (!ch || ch.status !== 'captive' || ch.captor !== f) return;
   const old = st.facs[ch.fac];
   ch.captor = undefined;
+  feel(st, ch, st.facs[f].ruler, 35, '不杀之恩', true);
   st.facs[f].prestige += COURT.release.prestige;
   if (f === st.player) tally(st, 'ren');
   if (old?.alive) { ch.status = 'active'; rel(st, f, old.id).opinion += COURT.release.opinion; }
@@ -231,7 +245,7 @@ export function kinAcceptance(st: GameState, ai: FacId, other: FacId): { ok: boo
   const A = st.facs[ai], B = st.facs[other];
   const common = Object.keys(st.facs).some((e) => atWar(st, ai, e) && atWar(st, other, e));
   const v = r.opinion + (r.ally ? 20 : 0) + (common ? 10 : 0) + (B.prestige - A.prestige) * 0.15 + (B.rank - A.rank) * 8;
-  return { ok: v >= COURT.kin.need, why: v >= COURT.kin.need ? '愿结秦晋之好' : `意愿 ${Math.round(v)}，需 ${COURT.kin.need}` };
+  return { ok: v >= COURT.kin.need, why: v >= COURT.kin.need ? '愿意联姻' : `意愿 ${Math.round(v)}，需 ${COURT.kin.need}` };
 }
 export function marryHouses(st: GameState, a: FacId, b: FacId) {
   const A = st.facs[a];
@@ -240,31 +254,11 @@ export function marryHouses(st: GameState, a: FacId, b: FacId) {
   const r = rel(st, a, b);
   r.kin = true;
   r.opinion = Math.min(100, r.opinion + COURT.kin.opinion);
-  log(st, `${facName(st, a)}与${facName(st, b)}联姻，结为秦晋之好`);
+  const m = matchHouses(st, a, b);
+  log(st, m ? `${facName(st, m[0].fac)}${m[0].name}娶${m[1].name}，两家结为姻亲` : `${facName(st, a)}与${facName(st, b)}联姻，结为姻亲`);
 }
 
 // —— 将相不和 ——
-/** 与同僚不和：返回同在一家、史上不和的人 */
-export function rivalsOf(st: GameState, ch: Character): Character[] {
-  const out: Character[] = [];
-  for (const [a, b] of RIVALS) {
-    const o = a === ch.id ? b : b === ch.id ? a : null;
-    if (!o || st.flags[`reconciled_${[a, b].sort().join('_')}`]) continue;
-    const x = char(st, o);
-    if (x && x.status === 'active' && x.fac === ch.fac && ch.fac !== 'none') out.push(x);
-  }
-  return out;
-}
-const hasPost = (st: GameState, id: string) => st.armies.some((a) => a.gen === id) || st.counties.some((c) => c.governor === id) || Object.values(st.facs).some((F) => F.advisor === id || F.steward === id || F.ruler === id);
-/** 不和的两人里，没有官职或才能较低的一方心怀不满 */
-export function rivalPenalty(st: GameState, ch: Character): { who: string; v: number } | null {
-  for (const x of rivalsOf(st, ch)) {
-    const me = hasPost(st, ch.id), him = hasPost(st, x.id);
-    const low = me !== him ? !me : ch.lead + ch.war + ch.wit + ch.pol < x.lead + x.war + x.wit + x.pol;
-    if (low) return { who: x.name, v: -8 };
-  }
-  return null;
-}
 
 // —— 每季：电脑处置俘虏；血仇的对象没了就作罢 ——
 export function courtTick(st: GameState) {
@@ -276,7 +270,7 @@ export function courtTick(st: GameState) {
     const held = st.turn - ch.capturedAt;
     if (by === st.player) {
       // 关久了可能逃回去
-      if (held > 12 && rand(st) < 0.08 && st.facs[ch.fac]?.alive) { ch.status = 'active'; ch.captor = undefined; log(st, `${ch.name}趁守卫不备，逃回${facName(st, ch.fac)}`); }
+      if (held > 12 && rand(st) < 0.08 && st.facs[ch.fac]?.alive) { ch.status = 'active'; ch.captor = undefined; log(st, `${ch.name}趁守卫松懈，逃归${facName(st, ch.fac)}`); }
       continue;
     }
     if (held < 1) continue;

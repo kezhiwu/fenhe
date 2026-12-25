@@ -9,6 +9,7 @@ import { PEOPLE_TALES } from '../src/engine/people_tales';
 import type { GameState } from '../src/engine/types';
 import { armiesOf, char, countiesOf, county } from '../src/engine/util';
 import { revive } from '../src/ui/saves';
+import { setOwner } from '../src/engine/land';
 
 const def = (id: string) => [...PEOPLE_CHAINS, ...PEOPLE_TALES].find((d) => d.id === id)!;
 /** 把某个事件当场摆到玩家面前并选一项（不管随机与冷却） */
@@ -40,7 +41,7 @@ describe('献策：一兵一民', () => {
   });
   it('钱不够就不能采纳，也不扣钱', () => {
     const st = mutate(quiet('cao', '200', 3), (s) => { s.facs.cao.coin = 10; s.counsels = [{ by: 'xunyu', k: 'calm', t: s.facs.cao.capital, cost: 60, turn: s.turn }]; });
-    expect(counselText(st)!.why).toBe('钱不够');
+    expect(counselText(st)!.why).toBe('钱不足');
     const after = mutate(st, (s) => adoptCounsel(s));
     expect(after.facs.cao.coin).toBe(10);
     expect(after.counsels).toHaveLength(1);
@@ -93,17 +94,17 @@ describe('人物事件链续篇', () => {
     expect(char(s2, id)!.sworn).toBe('caocao');
     expect(char(s2, id)!.tales!.length).toBeGreaterThanOrEqual(2);
   });
-  it('廷前争策：从速战之议而拓地，主战者其言果验；失地则悔不听言', () => {
+  it('廷前争策：从速战之议而拓地，主战者献策得验；失地则未纳谏言', () => {
     const st = mutate(quiet('cao', '200', 5), (s) => { s.rels['cao|yuan'].war = true; });
     const s1 = play(st, 'tz_zheng', 'a');
     const [, , a, b] = String(s1.flags.tz_open).split(':');
     const later = (n: number) => mutate(s1, (s) => {
       s.turn += 6;
       const own = countiesOf(s, 'cao'), other = s.counties.filter((c) => c.owner === 'yuan');
-      if (n > 0) other[0].owner = 'cao'; else own.find((c) => c.id !== s.facs.cao.capital)!.owner = 'yuan';
+      if (n > 0) setOwner(s, other[0], 'cao'); else setOwner(s, own.find((c) => c.id !== s.facs.cao.capital)!, 'yuan');
     });
-    expect(def('tz_yan').make(later(1), 'cao')).toMatchObject({ title: '其言果验', data: { c: a } });
-    expect(def('tz_yan').make(later(-1), 'cao')).toMatchObject({ title: '悔不听言', data: { c: b } });
+    expect(def('tz_yan').make(later(1), 'cao')).toMatchObject({ title: '献策得验', data: { c: a } });
+    expect(def('tz_yan').make(later(-1), 'cao')).toMatchObject({ title: '未纳谏言', data: { c: b } });
     const jailed = play(later(-1), 'tz_yan', 'anger');
     expect(jailed.armies.some((x) => x.gen === b) || jailed.counties.some((x) => x.governor === b) || jailed.facs.cao.advisor === b).toBe(false);
     expect(jailed.flags.tz_open).toBeUndefined();

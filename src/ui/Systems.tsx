@@ -1,19 +1,23 @@
-// 方略、理念、任务书、征兵编制四张页签
+// 方略、理念、征兵编制三张页签
+import { EN } from '../i18n/lang';
+import { tr } from '../i18n/tr';
+import { CorpsSheet } from './Corps';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { BRANCH_NAME, COMBOS, IDEA_CAT, IDEA_GROUP, IDEA_GROUPS, SLOT_AT, TECH, TECHS, TIER_YEAR, UNITS, type Branch, type TechDef } from '../engine/content';
-import { canResearch, ledger, techCost, techCostParts, techGap, total } from '../engine/econ';
+import { ledger, techCost, techCostParts, techGap } from '../engine/econ';
 import { buyIdea, dropGroup, ideaCost, pickGroup, slotsOpen, whyNotBuy, whyNotPick } from '../engine/ideas';
-import { cancelMission, MISSION, MISSIONS, missionStatus, rewardLines, startMission, treesOf, whyNotStart, type MissionDef, type MStatus } from '../engine/missions';
 import { groupDone, modsText } from '../engine/mods';
 import { canMusterAt, fill, muster, musterPoint, planFill, planMuster, tplSize, UNIT_ORDER } from '../engine/muster';
 import { neighbors } from '../engine/map';
 import type { GameState, Template, UnitType } from '../engine/types';
-import { armiesOf, atWar, char, countiesOf, county, isFree, size, yearOf } from '../engine/util';
+import { armiesOf, atWar, char, countiesOf, county, canLead, size, yearOf } from '../engine/util';
 import { Act, Bar, Ledger, Pips } from './common';
 import { dq, hz, joinSp, men, q, troop, tx } from '../engine/units';
 import { tip } from './tip';
+import { troopArt, unitStyle } from './unitart';
 import { I, RES_COLOR } from './icons';
 import type { ActFn } from './Panels';
+import { canResearch, total } from '../engine/facts';
 
 const BR_ICON: Record<Branch, string> = { agri: 'grain', mil: 'swords', civ: 'sci' };
 const techEffect = (t: TechDef) => [t.note, t.mods && modsText(t.mods)].filter(Boolean).join('；');
@@ -37,7 +41,7 @@ export function TechSheet({ st, act }: { st: GameState; act: ActFn }) {
     <div>
       <div class="cur">
         <I n="sci" s={16} c={RES_COLOR.sci} />
-        {cur ? <>研究「<b class="brush">{cur.name}</b>」 <Bar v={F.sci} max={techCost(st, F, cur.id)} tone="#3E5F7A" w={110} /> {q('sci', F.sci)}/{q('sci', techCost(st, F, cur.id))} · 每季 {dq('sci', sIn)} · 约{hz(Math.max(1, Math.ceil((techCost(st, F, cur.id) - F.sci) / Math.max(0.1, sIn))))}季</> : <span class="bad" {...tip('tech')}>方略未定，学在积累</span>}
+        {cur ? <>研究「<b class="brush">{cur.name}</b>」 <Bar v={F.sci} max={techCost(st, F, cur.id)} tone="#3E5F7A" w={110} /> {q('sci', F.sci)}/{q('sci', techCost(st, F, cur.id))} · 每季 {dq('sci', sIn)} · 约{hz(Math.max(1, Math.ceil((techCost(st, F, cur.id) - F.sci) / Math.max(0.1, sIn) * 3)))}个月</> : <span class="bad" {...tip('tech')}>方略未定，学正在积累</span>}
       </div>
       <div class="tech-wrap" ref={box}>
         <div class="tgrid">
@@ -81,6 +85,7 @@ export function IdeaSheet({ st, act }: { st: GameState; act: ActFn }) {
   const open = slotsOpen(F);
   const k = ideaCost(st, F);
   const free = IDEA_GROUPS.filter((g) => !F.groups.includes(g.id));
+  const [sure, setSure] = useState<string | null>(null); // 撤下要点两次
   return (
     <div>
       <div class="cur">
@@ -99,7 +104,7 @@ export function IdeaSheet({ st, act }: { st: GameState; act: ActFn }) {
               {g.ideas.map((d, j) => <div key={j} class={'is-i' + (j < n ? ' got' : '')}>{j < n ? <I n="check" s={9} /> : <span class="dot" />}{d.name}<small>{modsText(d.mods)}</small></div>)}
               <div class={'is-d' + (groupDone(F, gid) ? ' got' : '')}>学成：{modsText(g.done)}</div>
               {!groupDone(F, gid) && <button class="mini" disabled={!!why} onClick={() => act((s) => { buyIdea(s, s.facs[me], gid); })} {...tip({ h: g.ideas[n].name, s: modsText(g.ideas[n].mods), why: why ? [why] : undefined })}>学「{g.ideas[n].name}」<I n="sci" s={9} />{q('sci', k)}</button>}
-              <button class="mini ghost" onClick={() => { if (n === 0 || confirmDrop(g.name)) act((s) => dropGroup(s, s.facs[me], gid)); }} {...tip({ h: '撤下', b: '这一组已学的理念作废。' })}>撤下</button>
+              <button class="mini ghost" onClick={() => { if (n === 0 || sure === gid) act((s) => dropGroup(s, s.facs[me], gid)); setSure(n === 0 || sure === gid ? null : gid); }} {...tip({ h: '撤下', b: '该组已学理念作废。' })}>{sure === gid ? '确认撤下' : '撤下'}</button>
             </div>
           );
         })}
@@ -131,79 +136,6 @@ export function IdeaSheet({ st, act }: { st: GameState; act: ActFn }) {
     </div>
   );
 }
-const confirmDrop = (name: string) => typeof window === 'undefined' || window.confirm(`撤下「${name}」？这一组已学的理念将作废。`);
-
-// —— 任务书 ——
-const CW = 96, CH = 58, GX = 8, GY = 16;
-const ST_NAME: Record<MStatus, string> = { done: '已成', active: '推行中', open: '可推行', locked: '前置未成', excluded: '已择他途', unavail: '时机未到' };
-export function MissionSheet({ st, act }: { st: GameState; act: ActFn }) {
-  const me = st.player;
-  const F = st.facs[me];
-  const trees = treesOf(me);
-  const [tree, setTree] = useState(trees[0]);
-  const [sel, setSel] = useState<string | null>(F.mission?.id ?? null);
-  const ms = MISSIONS.filter((m) => m.tree === tree);
-  const W = Math.max(...ms.map((m) => m.x)) + 1, H = Math.max(...ms.map((m) => m.y)) + 1;
-  const cx = (m: MissionDef) => m.x * (CW + GX) + CW / 2, cy = (m: MissionDef) => m.y * (CH + GY);
-  const cur = F.mission ? MISSION[F.mission.id] : null;
-  const pick = sel && MISSION[sel] && MISSION[sel].tree === tree ? MISSION[sel] : null;
-  const lines: { x1: number; y1: number; x2: number; y2: number; k: 'req' | 'any' | 'excl' }[] = [];
-  for (const m of ms) {
-    for (const r of m.req ?? []) { const p = MISSION[r]; if (p?.tree === tree) lines.push({ x1: cx(p), y1: cy(p) + CH, x2: cx(m), y2: cy(m), k: 'req' }); }
-    for (const r of m.reqAny ?? []) { const p = MISSION[r]; if (p?.tree === tree) lines.push({ x1: cx(p), y1: cy(p) + CH, x2: cx(m), y2: cy(m), k: 'any' }); }
-  }
-  return (
-    <div>
-      <div class="cur">
-        <I n="mission" s={16} />
-        {cur && F.mission ? <>推行「<b class="brush">{cur.name}</b>」 <Bar v={cur.turns - F.mission.left} max={cur.turns} tone="#A8322A" w={90} /> {F.mission.left > 0 ? `尚需${hz(F.mission.left)}季` : '时日已满'}
-          {cur.goal && <span class={cur.goal.test(st, me) ? 'good' : 'bad'}> · 目标：{tx(cur.goal.text)}{cur.goal.prog ? `（${cur.goal.prog(st, me).join('/')}）` : ''}{cur.goal.test(st, me) ? ' ✓' : ''}</span>}
-          {cur.avail && <span class={cur.avail.test(st, me) ? 'good' : 'bad'}> · 前提：{tx(cur.avail.text)}{cur.avail.test(st, me) ? ' ✓' : '，季末作罢'}</span>}
-          <button class="mini ghost" onClick={() => act((s) => cancelMission(s, me))}>作罢</button></>
-          : <span class="bad" {...tip('mission')}>尚无任务在行</span>}
-      </div>
-      <div class="mtabs">
-        {trees.map((t) => <button key={t} class={t === tree ? 'on' : ''} onClick={() => setTree(t)} {...tip('mission')}>{t === '*' ? '天下之志' : t === 'wai' ? '异域之志' : `${F.name}之志`}</button>)}
-      </div>
-      <div class="mwrap">
-        <div class="mtree" style={{ width: `${W * (CW + GX)}px`, height: `${H * (CH + GY)}px` }}>
-          <svg class="mlines" width={W * (CW + GX)} height={H * (CH + GY)}>
-            {lines.map((l, i) => l.k === 'excl'
-              ? <g key={i}><line x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} class="ml-x" /><text x={(l.x1 + l.x2) / 2} y={(l.y1 + l.y2) / 2 + 4} class="ml-xt">✕</text></g>
-              : <path key={i} d={`M${l.x1},${l.y1} C${l.x1},${l.y1 + GY} ${l.x2},${l.y2 - GY} ${l.x2},${l.y2}`} class={l.k === 'any' ? 'ml-any' : 'ml-req'} />)}
-          </svg>
-          {ms.map((m) => {
-            const s = missionStatus(st, me, m.id);
-            const met = m.goal ? m.goal.test(st, me) : true;
-            return (
-              <button key={m.id} class={'mnode ' + s + (sel === m.id ? ' sel' : '') + (m.fantasy || m.excl ? ' tagged' : '')} style={{ left: `${m.x * (CW + GX)}px`, top: `${m.y * (CH + GY)}px`, width: `${CW}px`, height: `${CH}px` }} onClick={() => setSel(m.id)}>
-                <span class="mn-h">{s === 'done' ? <I n="check" s={11} /> : s === 'locked' || s === 'unavail' ? <I n="lock" s={10} /> : null}{m.name}</span>
-                {(m.fantasy || m.excl) && <span class="mn-tags">{m.fantasy && <i class="fan" {...tip('fantasy')}>幻</i>}{m.excl && <i class="xor" {...tip({ h: '二选一', b: '这一项与另一项只能择其一：推行了这项，另一项便作罢。' })}>择一</i>}</span>}
-                <span class="mn-s"><I n="hourglass" s={9} />{hz(m.turns)}季{m.goal ? <span class={met ? 'good' : ''}> · {met ? '目标已达' : '有目标'}</span> : null}</span>
-                <span class="mn-r">{tx(rewardLines(m.reward)[0] ?? '')}</span>
-              </button>
-            );
-          })}
-        </div>
-        {pick ? (
-          <div class="mdetail">
-            <div class="md-h"><b>{pick.name}</b>{pick.fantasy && <i class="fan" {...tip('fantasy')}>幻想</i>}<span class="muted">{ST_NAME[missionStatus(st, me, pick.id)]}</span></div>
-            <p>{tx(pick.desc)}</p>
-            <div><I n="hourglass" s={10} />需时{hz(pick.turns)}季</div>
-            {!!pick.req?.length && <div class="muted">{`前置：${pick.req.map((r) => MISSION[r].name).join('、')}`}</div>}
-            {!!pick.reqAny?.length && <div class="muted">{`前置（成其一）：${pick.reqAny.map((r) => MISSION[r].name).join('、')}`}</div>}
-            {pick.excl && <div class="bad">互斥：{pick.excl.map((r) => MISSION[r].name).join('、')}</div>}
-            {pick.minYear && <div class="muted">{pick.minYear} 年后可行</div>}
-            {pick.avail && <div class={pick.avail.test(st, me) ? 'good' : 'bad'} {...tip({ h: '前提', b: '推行期间须一直满足，否则季末作罢。' })}>前提：{tx(pick.avail.text)}</div>}
-            {pick.goal && <div class={pick.goal.test(st, me) ? 'good' : 'bad'}>目标：{tx(pick.goal.text)}{pick.goal.prog ? `（${pick.goal.prog(st, me).join('/')}）` : ''}</div>}
-            <div class="md-r"><I n="gift" s={11} />奖励{rewardLines(pick.reward).map((l, i) => <div key={i}>· {tx(l)}</div>)}</div>
-            <Act icon="mission" sfx="choose" label="推行" why={whyNotStart(st, me, pick.id)} tip="mission" onClick={() => act((s) => { startMission(s, me, pick.id); })} />
-          </div>
-        ) : <div class="mdetail muted">未择任务</div>}
-      </div>
-    </div>
-  );
-}
 
 // —— 征兵编制 ——
 export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; onArmy: (id: string) => void }) {
@@ -217,10 +149,11 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
   const enemies = new Set(Object.keys(st.facs).filter((o) => atWar(st, me, o)));
   const front = (id: string) => neighbors(id).some((n) => enemies.has(county(st, n).owner));
   const spots = countiesOf(st, me).filter((c) => canMusterAt(st, me, c.id)).sort((a, b) => (b.id === F.capital ? 2 : front(b.id) ? 1 : 0) - (a.id === F.capital ? 2 : front(a.id) ? 1 : 0) || a.name.localeCompare(b.name, 'zh'));
-  const gens = st.chars.filter((x) => x.fac === me && x.status === 'active' && (isFree(st, x.id) || (x.id === F.ruler && !st.armies.some((a) => a.gen === x.id)))).sort((a, b) => b.lead - a.lead);
+  const gens = st.chars.filter((x) => x.fac === me && x.status === 'active' && (canLead(st, x.id) || (x.id === F.ruler && !st.armies.some((a) => a.gen === x.id)))).sort((a, b) => b.lead - a.lead);
   const setT = (fn: (x: Template) => void) => act((s) => { const x = s.facs[me].templates.find((y) => y.id === t.id); if (x) fn(x); });
   const short = (have: number, need: number) => (have < need ? 'bad' : '');
   return (
+    <>
     <div class="muster">
       <div class="mu-l">
         <div class="sub-h" {...tip('template')}>编制</div>
@@ -236,16 +169,24 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
       {t && plan && (
         <div class="mu-r">
           <div class="tpl-edit">
-            <input value={t.name} maxLength={8} onInput={(e) => { const v = (e.target as HTMLInputElement).value; setT((x) => { x.name = v || x.name; }); }} />
-            {UNIT_ORDER.map((u: UnitType) => (
-              <span key={u} class="stepper" {...tip(u)}>
-                <I n={u} s={14} />{UNITS[u].name}
-                <button class="mini" disabled={t[u] <= 0} onClick={() => setT((x) => { x[u] = Math.max(0, x[u] - 1); })}><I n="minus" s={10} /></button>
-                <b>{men(t[u])}</b>
-                <button class="mini" disabled={t[u] >= 30} onClick={() => setT((x) => { x[u] = Math.min(30, x[u] + 1); })}><I n="plus" s={10} /></button>
-              </span>
-            ))}
+            <input value={EN ? tr(t.name) : t.name} maxLength={EN ? 16 : 8} onInput={(e) => { const v = (e.target as HTMLInputElement).value; setT((x) => { x.name = v || x.name; }); }} />
             {F.templates.length > 1 && <button class="mini ghost" onClick={() => { act((s) => { s.facs[me].templates = s.facs[me].templates.filter((y) => y.id !== t.id); }); setTid(''); }}>删除</button>}
+          </div>
+          <div class="mu-u">
+            {UNIT_ORDER.map((u: UnitType) => {
+              const pic = troopArt(me, u);
+              return (
+                <div key={u} class="mu-c" {...tip(u)}>
+                  {pic ? <i class="u-pic" style={unitStyle(pic)} /> : <span class="u-pic none"><I n={u} s={26} /></span>}
+                  <span class="stepper">
+                    <b class="mu-n"><I n={u} s={13} />{UNITS[u].name}</b>
+                    <button class="mini" disabled={t[u] <= 0} onClick={() => setT((x) => { x[u] = Math.max(0, x[u] - 1); })} aria-label="减"><I n="minus" s={10} /></button>
+                    <b>{men(t[u])}</b>
+                    <button class="mini" disabled={t[u] >= 30} onClick={() => setT((x) => { x[u] = Math.min(30, x[u] + 1); })} aria-label="加"><I n="plus" s={10} /></button>
+                  </span>
+                </div>
+              );
+            })}
           </div>
           <div class="govrow">
             <span class="lbl"><I n="home" s={12} />集结地</span>
@@ -283,5 +224,7 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
         </div>
       )}
     </div>
+    <CorpsSheet st={st} act={act} onArmy={onArmy} />
+    </>
   );
 }

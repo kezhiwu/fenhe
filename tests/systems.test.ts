@@ -4,8 +4,11 @@ import { newGame, endTurn } from '../src/engine/game';
 import { COMBOS, IDEA_GROUPS, SLOT_AT, TECHS } from '../src/engine/content';
 import { techCost, techGap } from '../src/engine/econ';
 import { buyIdea, ideaCost, pickGroup, slotsOpen } from '../src/engine/ideas';
-import { MISSION, MISSIONS, missionStatus, missionTick, rewardLines, startMission, whyNotStart } from '../src/engine/missions';
-import { hasBuff, mod, modsOf } from '../src/engine/mods';
+import { MISSIONS, rewardLines } from '../src/engine/missions';
+import { mod, modsOf } from '../src/engine/mods';
+import { casusBelli } from '../src/engine/diplo';
+import { startNode, treeState, view, whyStart } from '../src/engine/tree/run';
+import { treeOf } from '../src/engine/tree';
 import { muster, planMuster } from '../src/engine/muster';
 import { visibleSet } from '../src/engine/fog';
 import { SITE_BY_ID } from '../src/data/sites';
@@ -66,10 +69,11 @@ describe('理念', () => {
 });
 
 describe('任务书', () => {
-  it('前置、互斥、人物、地名都对得上', () => {
+  it('通用任务的前置、互斥、人物、地名都对得上', () => {
     const chars = new Set(buildChars(scenarioById('200')).map((c) => c.id).concat(buildChars(scenarioById('184')).map((c) => c.id)));
+    const by = new Map(MISSIONS.map((m) => [m.id, m]));
     for (const m of MISSIONS) {
-      for (const r of [...(m.req ?? []), ...(m.reqAny ?? []), ...(m.excl ?? [])]) expect(MISSION[r], `${m.id}→${r}`).toBeTruthy();
+      for (const r of [...(m.req ?? []), ...(m.reqAny ?? []), ...(m.excl ?? [])]) expect(by.has(r), `${m.id}→${r}`).toBe(true);
       for (const c of m.reward.chars ?? []) expect(chars.has(c), `${m.id} 人物 ${c}`).toBe(true);
       if (m.reward.army?.gen) expect(chars.has(m.reward.army.gen), `${m.id} 将 ${m.reward.army.gen}`).toBe(true);
       for (const id of [...(m.reward.claims ?? []), ...(m.reward.land ?? [])]) expect(SITE_BY_ID.has(id), `${m.id} 地 ${id}`).toBe(true);
@@ -78,22 +82,22 @@ describe('任务书', () => {
       expect(rewardLines(m.reward).length, m.id).toBeGreaterThan(0);
     }
   });
-  it('推行、期满完成、得到增益；互斥的另一支随即关闭', () => {
-    const st = newGame({ player: 'cao', scenario: '190', seed: 3 });
-    expect(startMission(st, 'cao', 'g_nong')).toBe(true);
-    expect(whyNotStart(st, 'cao', 'g_bing')).toBe('一次只能推行一项任务');
-    for (let i = 0; i < 4; i++) missionTick(st);
-    expect(st.facs.cao.missions).toContain('g_nong');
-    expect(mod(st, st.facs.cao, 'grain')).toBeGreaterThan(0.1);
-    // 互斥
-    st.facs.cao.missions.push('cc_yanzhou');
-    st.facs.cao.mission = { id: 'cc_tianzi', left: 1, since: st.turn };
-    expect(missionStatus(st, 'cao', 'cc_ziqu')).toBe('excluded');
+  it('按季走的局：推行、期满完成、得到永久修正；一次只推行一项', () => {
+    let st = newGame({ player: 'songjian', scenario: '190', seed: 3 });
+    st.pending = [];
+    expect(treeOf('songjian').plain).toBe(true);
+    expect(startNode(st, 'songjian', 'g_nong')).toBe(true);
+    const v = view(st, 'songjian'); expect(whyStart(v, v.T.by.g_bing)).toBe('正在推行「劝课农桑」');
+    for (let i = 0; i < 6 && !('g_nong' in treeState(st, 'songjian').done); i++) { st = endTurn(st); st.pending = []; }
+    expect(treeState(st, 'songjian').done.g_nong).toBe(-1);
+    expect(mod(st, st.facs.songjian, 'grain')).toBeGreaterThan(0.1);
   });
-  it('200 年开局：曹操已奉天子，宣战有名', () => {
+  it('200 年开局：曹操已奉天子，宣战有名；自取天下那一支随即关闭', () => {
     const st = newGame({ player: 'cao', scenario: '200', seed: 1 });
-    expect(hasBuff(st, st.facs.cao, 'fengtianzi')).toBe(true);
-    expect(st.facs.cao.missions).toContain('cc_tianzi');
+    expect(casusBelli(st, 'cao', 'liubiao')).toBe('奉天子以讨不臣');
+    const v = view(st, 'cao');
+    expect(v.status.b1).toBe('done'); expect(v.status.c1).toBe('out');
+    expect(st.facs.cao.buffs.some((b) => b.label === '奉天子以令不臣')).toBe(true);
   });
 });
 
@@ -125,7 +129,7 @@ describe('征兵编制与迷雾', () => {
     for (let i = 0; i < 40 && !st.over; i++) st = endTurn(st, { aiAll: true });
     const big = Object.values(st.facs).filter((f) => f.alive && !f.court).sort((a, b) => countiesOf(st, b.id).length - countiesOf(st, a.id).length)[0];
     expect(big.techs.length).toBeGreaterThan(5);
-    expect(big.missions.length).toBeGreaterThan(1);
+    expect(treeState(st, big.id).order.length).toBeGreaterThan(1);
     expect(big.groups.length).toBeGreaterThan(0);
   });
 });

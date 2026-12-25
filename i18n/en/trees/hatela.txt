@@ -1,0 +1,163 @@
+# Hatra is a round city in the desert. It worships the Sun, its king is called King of the Arabs, and it lies between Parthia and Rome. The third volume has three exclusive routes: king of the desert tribes, ally of Rome, or treasury of the Sun. The fourth covers Arbela, Nisibis, Nehardea, Dura and Ctesiphon.
+M Covenant of the Standards | How well the Arab tribes and the elders of the city keep the covenant made before the holy standards. Above 50, defense and trade gain by it; below 50, both suffer.
+A Feast in the Great Temple | On a feast day the tribes eat in the courts of the great temple, elders and herdsmen at one table.
+A Tax on Water and Grass | The tax on desert wells and grazing goes up by a tenth, and the tribes resent it.
+A The Standards Go Round | Priests carry the standards to all four gates and back, and the men on the walls are blessed. | The Standards Go Round
+O Captain of Archers | Commands the archers and the engines on the towers.
+O Steward of the Temple | Keeps the treasury of the great temple, the tolls of the four gates and the temple servants.
+O Priest of the Standards | Carries the holy standards, and hears oaths and lawsuits before them.
+== The City of the Sun | A round city in the desert that Trajan could not take, and whose lords became kings of the Arabs | before 184
+* a0 Hatra
+" Hatra stands in the desert west of the Tigris. The city is nearly round, fourteen li about, with four gates and almost two hundred towers great and small. It worships the Sun, and its coins call it Hatra of the Sun. It lies between two great powers, Parthia and Rome.
+* a1 No Water and No Grass
+" Dio says that the city is neither large nor rich and that the country round it is mostly desert. There is little water and it tastes bad, no wood to cut and no grass to mow, and a great army cannot stay long. The people live on wells and stored spring rain, and their farthest pastures are several days away.
++ No Place for an Army
+* a2 A Shot at a Gray Head
+" More than sixty years ago Trajan himself attacked the city. Every assault met with thunder, lightning and hail, and at meals flies settled on the food and drink. The men on the wall saw his gray head, shot at it, and hit a horseman beside him. Trajan gave up the siege and died the same year.
++ Hail and Flies
+* a3 Market at Four Gates
+" The city is on the road south from Nisibis, and merchants going between Ctesiphon and Syria rest here. Goods of every country are valued and taxed at the gate, and contracts are written in Aramaic, which merchants of every country can read.
++ Valued at the Gate
+* a4 The Temple of the Triad
+" The great temple stands at the center of the city. Its vaulted halls of stone are over a hundred feet high, with faces and scrolls carved on the lintels. Three gods are worshipped here, whom the people simply call Our Lord, Our Lady and the Son of Our Lords, and the Sun is chief of all the gods.
++ Worship of the Triad
+* a5 The Holy Standards
+" Holy standards stand before the temple, tall poles with rings and crescents and an eagle on top, and the people worship them like gods. Treaties, marches and lawsuits all begin in front of them, and whoever breaks his word there is guilty of sacrilege.
++ Justice before the Standards
+* a6 Statues with Raised Hands
+" Hundreds of stone statues of kings and nobles stand in the city. They all face forward in Parthian coat and trousers, with the right hand raised in worship. The base gives the name, the date and whoever set the statue up, in Aramaic.
++ Hundreds of Statues
+* a7 King of the Arabs
+" The first rulers were only called lord. Some decades ago Vologases took the title King of the Arabs, and Sanatruq after him had his victory carved in stone. The present king, Abdsamiya, is his son, and his name is on eight inscriptions in the city.
++ King of the Arabs
+== Between Two Powers | A law in stone, archers for Niger, two sieges by Severus, and a great battle at Nisibis
+* b1 The Law on Theft
+" A law is cut in stone here: whoever steals inside the outer wall dies. The elders, the people of the city and the Arab tribes made it together. A foreign merchant has now stolen silver from the temple, and his country offers gold for his life. The elders and the tribal chiefs dispute before the standards.
+1 Put him to death by the law | A Law in Stone
+2 Take the gold | Redeemed with Gold
+* b2 The Temple of Allat
+" Sanatruq and his son built a temple for the goddess Allat. Over the door she arrives on a camel and the Sun takes her right hand. All the desert tribes worship her. More courts are now added, so that those who bring camels and sheep every year have somewhere to stay.
++ The Goddess on a Camel
+* b3 Engines on the Towers
+" The people are good archers. Dio says that they shoot very far, and that their engines throw two arrows at once. More engines are now set on the great towers. Each has ten men who train in turn, with naphtha in clay jars below.
++ Two Arrows at Once
+* b5 The Curse on a Statue
+" There is a statue of a woman in the city. The words on its base say that she was killed, and ask the gods to curse whoever did it. Her family set it up, and passers-by stop to read it. The killer is not named.
++ Read by Passers-By
+* b6 Niger Asks for Archers
+" Niger has been hailed emperor in Syria and is at odds with Severus. He asks the kings beyond the Euphrates for help. The tribal chiefs are willing to send archers. The elders say that nobody has won yet, and the city should not show whom it favors.
+1 Send archers to Niger | Archers of the East
+2 Shut the gates and stay out | No Favorites
+* b8 The Procession
+" On the feast of the Sun the priests carry the standards out of the great temple, round the four gates and back, and the tribes ride behind. They used to go in order of size and quarreled every year. Now they go in order of what each did that year for the walls.
++ In Order of Service
+* b4 The Siege of Severus
+" Severus took Ctesiphon and turned on Hatra. His engines were burned and he went away, but he is back with food and new engines. The Romans are camped all round the city and hold every well outside it, and the outer wall is down in one place.
++ Rebuilt Overnight
+- The Outer Wall Down
+! The Romans are camped round the city
+* b7 Three Days at Nisibis
+" Artabanus and the Parthians are fighting Macrinus outside Nisibis. After three days nothing is decided and the plain is covered with dead. Both armies are short of arrows and water, and both have sent to Hatra with great promises.
+1 Help Artabanus | Help for Parthia
+2 Help Macrinus | Help for Rome
+== Desert, Rome and Sun | Three exclusive routes: king of the desert tribes, ally of Rome, or treasury of the Sun
+* c1 King of the Desert Tribes
+" The king is called King of the Arabs, but every desert tribe has its own chief. They graze by Mount Sinjar in summer and along the Euphrates in winter. The king now sends word to all of them that whoever follows the holy standards shares water and grass with the people of the city.
++ Water and Grass for All
+* c2 Riders on the Supply Road
+" Dio says that the men Severus sent out for forage were caught again and again by Arab horsemen, who came and went too fast to follow. The riders of the tribes are now formed into troops whose task is the enemy's supply road, and each tribe keeps what it takes.
++ Cutting the Supply Road
+* c3 The Wells of Sinjar
+" There are dozens of wells south of Mount Sinjar that every caravan and herdsman must use. A small fort is built at each, with twenty archers. Nobody who draws water is asked his tribe, but he may not bring weapons inside.
++ No Tribe Asked
+* c4 The Siege of Ardashir
+" Ardashir has broken Parthia and wants Hatra as a base against the Romans. His army has crossed the Tigris from Arbela, dug a trench all round the city, and is raising a mound as high as the wall.
++ The Mound Burned by Night
+- The Enemy beyond the Trench
+! A neighboring state sends an army
+* z1 Lord of All the Desert
+" From the Euphrates to the Tigris the chiefs of the tribes come and swear before the standards. Former officers of Parthia and commanders on the Roman border send to ask whether the desert road is open, and the king gives each of them an arrow as his token.
++ An Arrow for a Token
+* d1 A Roman Garrison
+" Parthia is gone and Persian armies come every year. The king proposes an alliance with Rome, the old enemy: Hatra will ask for a garrison, feed it, and be given arms. The elders say that the stones Severus threw still lie under the wall.
++ Alliance with an Old Enemy
+* d2 Dedications in Latin
+" There are three Latin inscriptions in the city, set up by Roman officers and dedicated to the Sun and to Hercules. Barracks are now built inside the east gate, and the soldiers may marry and trade with the townspeople.
++ Gifts of the Garrison
+* d3 The Road to Nisibis
+" Nisibis is six days from Hatra, and only camel trains could make the journey. The Romans and the people of Hatra now each build a part of the road, with a cistern and a watchtower for every day's march, and eastern goods go straight through to Antioch.
++ Six Days' March
+* d4 The Coming of Shapur
+" The followers of Mani record that Hatra fell in the year Shapur was crowned. Father and son have now come together and cut the road to Nisibis. No help has arrived from Rome, and the garrison commander wants to give up the outer wall and hold the inner one.
++ Inner and Outer Walls
+- Cut Off
+! A neighboring state sends an army
+* z2 Shield of the East
+" Rome and Persia make peace with Hatra as the border, and their envoys meet every year in the great temple. Orders in the city are written in Aramaic, Greek and Latin, and the king's name stands first among the allies of Rome.
+? Bring relations with Rome to 40, or reach 900 Prestige
++ Where Two Powers Meet
+* e1 The Treasury of the Sun
+" Dio says that the temple holds many gifts to the Sun and a great deal of money, and that the Romans coveted it. The priests ask the king to have the accounts made clear and to lend from the treasury to merchants, and to feed the men on the walls with the small interest.
++ Clear Accounts
+* e2 No Shoes in the Temple
+" An inscription in the city forbids shoes in a temple. The rule is now kept in all of them. Whoever comes leaves his weapons and his shoes outside, and Arabs, Jews and Persians alike may sleep in the temple courts and be fed for three days.
++ Weapons and Shoes Outside
+* e3 The Carvers' Yard
+" The carvers of the city are skilled. Faces, pairs of fish and figures of Victory look out from the lintels, and horsemen hunt on the palace walls. Carvers and painters are now gathered in one yard, free of other service, and people from anywhere may come and order the image of a god.
++ Images for All Comers
+* e4 Three Years without Rain
+" There has been no rain in the desert for three years. The wells outside the city are dry and more than half the camels and sheep are dead. The tribes have come to the four gates with their old people and children. The elders say that there is only enough water for the city for half a year, and want the gates shut.
++ The Gates Not Shut
+- The Shut Gates Remembered
+* z3 Hatra of the Sun
+" On the feast day people of every country meet in the great temple, and the light of sunrise comes through the east gate straight into the hall. The coins bear the head of the Sun and the words Hatra of the Sun, and every market from Antioch to Ctesiphon takes them.
++ Sunrise in the Hall
+== Between Two Rivers | Arbela to the east, Nisibis to the north, Dura to the west, Nehardea and Ctesiphon to the south
+* f1 Arbela
+" Arbela lies east of the Tigris and is the capital of Adiabene. The city stands on a high mound, and people are said to have lived there without a break for thousands of years. Its royal house took up the Jewish faith more than a century ago.
+? Hold Arbela, or bring relations with Parthia to 40
++ The City on the Mound
+* f2 Nisibis
+" Nisibis is six days north of Hatra and commands the road across upper Mesopotamia. Armenia, Parthia and Rome have fought over it time and again. It has strong walls and a great market, and goods from east and west pass through its gates.
+? Hold Nisibis, or bring relations with Rome to 40
++ Goods through the Gate
+* f3 Nehardea
+" Nehardea stands in a bend of the Euphrates with water all round it. Jews have lived there for generations, and its school is known for the study of the law. Two brothers, weavers by trade, once turned robbers nearby. The Parthian king could not put them down, and made them lords of the district.
+? Hold Nehardea, or reach 700 Prestige
++ The School of Law
+* f4 The City on the Cliff
+" Dura stands on a cliff on the west bank of the Euphrates. Macedonians built it, the Parthians had it after them, and then the Romans. Temples of many gods face each other in its streets. People from Hatra have set up stones there too, written in both Greek and Aramaic.
+? Hold Dura-Europos, or reach 800 Prestige
++ The Cliff above the River
+* f5 Ctesiphon
+" Ctesiphon and Seleucia face each other across the Tigris, and the Parthian king spends the winter there. Roman armies have entered the city under Trajan and again since. Hatra is a single city on their way home, and has never been taken.
+? Hold Ctesiphon, or reach 800 Prestige
++ Never Taken
+* f6 Stored Spring Rain
+" A great pool in the city catches the spring rain. It is now made larger and fenced with stone, and a cistern is dug inside each gate. They fill in winter and spring. In summer every household has its measure, and the animals have a trough of their own.
++ Four Cisterns
+* f7 Prices at the North Gate
+" In spring the desert tribes bring camels and horses to the north gate. There was no fixed price, and buyers and sellers went to law. The temple steward now runs the market. He sets a price every three days and writes it on the gate, and takes a tenth in tax, half of it for the temple.
++ A Price Every Three Days
+* f8 Fields on the Tharthar
+" The Tharthar runs east of the city in spring, and twenty li of its banks can be plowed. It used to be grazing land. Farmers and herdsmen now take turns: wheat is reaped by summer, and then the flocks come back and manure the fields.
++ Plow and Flock by Turns
+* f9 The Girl on the Wall
+" The Arabs of later times say that when the Persian king besieged Hatra, the king's daughter Nadira saw him from the wall and fell in love. She told him the charm on which the city depended, and it fell. The enemy's envoys come often now, and people in the city say that a daughter of the king has been writing to them.
++ The Charm Not Told
+- Suspected Letters
+! A neighboring state sends an army
+* z8 Wherever the Sun Shines
+" From beyond the Tigris to the Syrian desert every city follows the standard of the Sun. The city that Trajan and Severus could not enter now sends governors to their old provinces, and half the treasure of the great temple goes to the poor of Mesopotamia.
++ The Standard of the Sun
+* z9 Birds Nest in the Towers
+" The engines on the towers have not been drawn for three years, and birds nest in them. Persian and Roman merchants share the inn at the east gate, and the sons of the desert tribes learn to write in the temple. The king has a stone cut for each gate. It lists the years of the sieges, and ends with this year of peace.
++ A stone at each gate lists the years of the sieges
++ Three Years Undrawn
+V The temple thief was redeemed with gold.
+V Hatra sent archers to help Niger.
+V At Nisibis Hatra helped Artabanus.
+V At Nisibis Hatra helped Macrinus.
+V All the tribes between the rivers swore before the holy standards.
+V Rome and Persia agreed on Hatra as their border.
+V The coins of Hatra of the Sun were good in the markets of both powers.

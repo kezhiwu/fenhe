@@ -5,8 +5,9 @@
 import { isFar } from '../data/tribes';
 import { GOOD_IDS, GOOD_SITES, GOODS, WONDER, WONDERS, type GoodId, type WonderDef } from './tradedata';
 import { neighbors } from './map';
+import { memo, stale } from './memo';
 import { dropMods, mod } from './mods';
-import type { County, FacId, Faction, GameState, Ledger, Route } from './types';
+import type { County, FacId, GameState, Ledger, Route } from './types';
 import { armiesAt, atWar, countiesOf, county, log, rel, yearOf } from './util';
 
 // —— 开局 ——
@@ -21,10 +22,7 @@ export function ensureTrade(st: GameState) {
 }
 
 // —— 物产 ——
-const PRICE_CACHE = new WeakMap<GameState, { turn: number; p: Record<GoodId, number>; held: Map<FacId, Set<GoodId>>; size: Map<FacId, number> }>();
-function market(st: GameState) {
-  const hit = PRICE_CACHE.get(st);
-  if (hit && hit.turn === st.turn) return hit;
+const market = memo((st) => {
   const held = new Map<FacId, Set<GoodId>>();
   const S: Record<GoodId, number> = { salt: 0, iron: 0, horse: 0, silk: 0, copper: 0 };
   const size = new Map<FacId, number>();
@@ -40,21 +38,14 @@ function market(st: GameState) {
   const N = [...size.values()].filter((n) => n >= 3).length;
   const p = {} as Record<GoodId, number>;
   for (const g of GOOD_IDS) p[g] = Math.round(GOODS[g].base * Math.max(0.5, Math.min(2.5, (N + 4) / (S[g] + 4))) * 10) / 10;
-  const v = { turn: st.turn, p, held, size };
-  PRICE_CACHE.set(st, v);
-  return v;
-}
+  return { p, held, size };
+});
 export const priceOf = (st: GameState, g: GoodId) => market(st).p[g];
 export const goodsOf = (st: GameState, f: FacId): Set<GoodId> => market(st).held.get(f) ?? new Set();
 /** 一家有几处郡县（本季） */
 export const facSize = (st: GameState, f: FacId) => market(st).size.get(f) ?? 0;
-const GC = new WeakMap<GameState, County[]>();
-/** 有特产的郡县（开局定下，不会变） */
-export function goodCounties(st: GameState): County[] {
-  let l = GC.get(st);
-  if (!l) GC.set(st, (l = st.counties.filter((c) => c.good)));
-  return l;
-}
+/** 有特产的郡县 */
+export const goodCounties = memo((st): County[] => st.counties.filter((c) => c.good));
 /** 一处产地每季入钱：价钱 × 0.25 ×（1 + 市坊等级） */
 export const goodIncome = (st: GameState, c: County) => (c.good ? priceOf(st, c.good) * 0.25 * (1 + (c.blds.market ?? 0)) : 0);
 
@@ -130,21 +121,23 @@ export function whyOpen(st: GameState, f: FacId, from: string, to: string): stri
   const F = st.facs[f];
   const rs = F.routes ?? [];
   if (rs.length >= routeSlots(st, f)) return `商路已满（${routeSlots(st, f)} 条）`;
-  if (rs.some((r) => r.from === from && r.to === to)) return '已有这条商路';
+  if (rs.some((r) => r.from === from && r.to === to)) return '该商路已开通';
   if (rs.some((r) => r.to === to)) return '已有商路通往此地';
   const a = county(st, from);
-  if (a && rs.filter((r) => r.from === from).length >= (a.blds.market ?? 0)) return '这里的市坊已有商路（每级一条）';
+  if (a && rs.filter((r) => r.from === from).length >= (a.blds.market ?? 0)) return '此地市坊的商路已满（每级一条）';
   return routeBlock(st, f, from, to);
 }
 export function openRoute(st: GameState, f: FacId, from: string, to: string): boolean {
   if (whyOpen(st, f, from, to)) return false;
   (st.facs[f].routes ??= []).push({ from, to, since: st.turn });
+  stale(st);
   if (f === st.player) log(st, `开通商路：${county(st, from).name} → ${county(st, to).name}`);
   return true;
 }
 export function closeRoute(st: GameState, f: FacId, i: number) {
   const F = st.facs[f];
   if (F.routes) F.routes.splice(i, 1);
+  stale(st);
 }
 /** 从本方各市坊出发、能开的商路，按收益排序 */
 export function routeCandidates(st: GameState, f: FacId, limit = 8): { from: string; to: string; val: RouteValue }[] {
@@ -177,22 +170,16 @@ export function routeCandidates(st: GameState, f: FacId, limit = 8): { from: str
 }
 
 /** 各地驻军（算商路是否被兵临城下用） */
-function armyLocs(st: GameState): Map<string, FacId[]> {
+const armyLocs = memo((st): Map<string, FacId[]> => {
   const m = new Map<string, FacId[]>();
   for (const a of st.armies) { const l = m.get(a.loc); if (l) l.push(a.fac); else m.set(a.loc, [a.fac]); }
   return m;
-}
+});
 const raidedBy = (st: GameState, locs: Map<string, FacId[]>, f: FacId, r: Route) =>
   [r.from, r.to].some((id) => locs.get(id)?.some((o) => o !== f && atWar(st, o, f)));
 /** 别家商路给终点那一家带来的外邦商旅（每季算一次） */
-const PARTNER = new WeakMap<GameState, { key: string; m: Map<FacId, number> }>();
-function partnerIncome(st: GameState, locs: Map<string, FacId[]>): Map<FacId, number> {
-  let n = 0;
-  for (const O of Object.values(st.facs)) n += O.routes?.length ?? 0;
-  const key = `${st.turn}|${n}`;
-  const e = PARTNER.get(st);
-  if (e && e.key === key) return e.m;
-  const m = new Map<FacId, number>();
+const partnerIncome = memo((st): Map<FacId, number> => {
+  const locs = armyLocs(st), m = new Map<FacId, number>();
   for (const O of Object.values(st.facs)) {
     if (!O.alive || !O.routes?.length) continue;
     const k = 1 + mod(st, O, 'routeC');
@@ -203,9 +190,8 @@ function partnerIncome(st: GameState, locs: Map<string, FacId[]>): Map<FacId, nu
       m.set(b.owner, (m.get(b.owner) ?? 0) + v.partner);
     }
   }
-  PARTNER.set(st, { key, m });
   return m;
-}
+});
 /** 记账：物产、商路、外邦商旅 */
 export function tradeLedger(st: GameState, f: FacId): Ledger[] {
   const lines: Ledger[] = [];
@@ -224,7 +210,7 @@ export function tradeLedger(st: GameState, f: FacId): Ledger[] {
     }
     if (r) lines.push({ label: '商路', v: r });
   }
-  const p = partnerIncome(st, locs).get(f) ?? 0;
+  const p = partnerIncome(st).get(f) ?? 0;
   if (p) lines.push({ label: '外邦商旅', v: p });
   return lines;
 }
@@ -264,7 +250,7 @@ export function whyWonder(st: GameState, c: County, W: WonderDef): string | null
   if (W.year && yearOf(st.turn) < W.year) return `${W.year} 年后可建`;
   if (W.rank && F.rank < W.rank) return '要先称帝';
   if (c.queue.some((q) => q.target.kind === 'wonder' && q.target.w === W.id)) return '已在队列';
-  if (F.coin < W.coin) return `钱不够（要 ${W.coin}）`;
+  if (F.coin < W.coin) return `钱不足（需 ${W.coin}）`;
   return null;
 }
 /** 这座城能营造的奇观（含不能的，带原因），供建设面板用 */
@@ -289,7 +275,7 @@ export function finishWonder(st: GameState, c: County, w: string) {
     const q = o.queue[i];
     o.queue.splice(i, 1);
     const O = st.facs[o.owner];
-    if (O) { O.coin += W.coin + Math.round(q.done); if (O.id === st.player) log(st, `${W.name}已被${F?.name ?? '他人'}抢先建成，退还 ${W.coin + Math.round(q.done)} 钱`); }
+    if (O) { O.coin += W.coin + Math.round(q.done); if (O.id === st.player) log(st, `${W.name}已由${F?.name ?? '他人'}率先建成，退还 ${W.coin + Math.round(q.done)} 钱`); }
   }
 }
 export function wonderLevelOf(st: GameState, f: FacId): { W: WonderDef; lv: number; c: County }[] {

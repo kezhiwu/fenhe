@@ -47,6 +47,6 @@ export const WONDERS: WonderDef[] = [
   { id: 'shitou', name: '石头城', site: 'moling', year: 211, cost: 220, coin: 200, lv: [{ def: 0.06, river: 0.1, garrison: 0.2 }], note: '因山为城，因江为池，扼建业西门' },
   { id: 'hefeixin', name: '合肥新城', site: 'hefei', year: 230, cost: 200, coin: 180, lv: [{ garrison: 0.25, siege: 0.1 }], note: '移城据险，引敌离水' },
   { id: 'guangcao', name: '广漕渠', site: 'yingchuan', year: 240, cost: 240, coin: 220, lv: [{ grain: 0.06, abroad: -0.2 }], note: '穿渠三百余里，溉田二万顷，淮颍漕运相通' },
-  { id: 'lingyun', name: '陵云台', site: '@capital', rank: 3, cost: 320, coin: 500, lv: [{ prestige: 1, legit: 0.3, order: -2 }], note: '台高二十三丈，楼观精巧，劳民伤财' },
+  { id: 'lingyun', name: '陵云台', site: '@capital', rank: 3, cost: 320, coin: 500, lv: [{ prestige: 1, legit: 0.3, order: -2 }], note: '台高二十三丈，楼观精巧，工程耗费甚巨' },
 ];
 export const WONDER: Record<string, WonderDef> = Object.fromEntries(WONDERS.map((w) => [w.id, w]));

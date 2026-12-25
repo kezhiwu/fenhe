@@ -1,0 +1,14 @@
+cb1b72cf	a force of {0}
+3be5445b	{0} leads the host in person
+2acf3893	{0} is marching on {1}, about {2} days away
+f1924f45	{0} is at the gates of {1}
+3fd8146e	{0} and {1} meet between {2} and {3}; {4} is beaten back
+cf112d60	{0} has no Morale left and has lifted the siege
+627610ba	{0} is lost; {1} walks in
+fb33b90b	{0} is taken
+27e4026a	level
+7e421895	{0} finishes {1}
+78f2a391	{0} finishes {1} and more
+0c777e3c	{0} grows into a {1}: yields +{2}%, Support +{3}
+823a0767	“{0}” has been completed; the next statecraft can be chosen
+181c2fa2	{0} has halted at {1}: {2}

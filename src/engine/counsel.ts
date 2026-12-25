@@ -2,13 +2,15 @@
 // 采纳当即见效，献策者忠诚上升；驳回则忠诚下降，接连驳回三次，他会心灰意冷、几季不再开口。
 // 只给玩家；不采纳也不驳回，到季末作罢，不罚。
 import { COURT, feast, feastCost, kinAcceptance } from './court';
-import { allyAcceptance, borders, casusBelli, makeAlliance, makePeace, peaceAcceptance, power, schemeChance, setGovernor, defect } from './diplo';
-import { buildOptions, enqueue, hegemon } from './econ';
+import { allyAcceptance, casusBelli, makeAlliance, makePeace, peaceAcceptance, schemeChance } from './diplo';
+import { buildOptions, enqueue } from './econ';
 import { addBuff } from './mods';
 import { RULES as R } from './rules';
 import type { Character, Counsel, CounselKind, FacId, GameState } from './types';
 import { neighbors } from './map';
 import { armiesAt, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, isFree, log, postOf, rand, rel, scoreOf, size, tale } from './util';
+import { borders, power, hegemon } from './facts';
+import { setGovernor, defect } from './posts';
 
 export const COUNSEL = {
   adoptLoy: 4, // 采纳：献策者忠诚
@@ -277,77 +279,77 @@ export function counselText(st: GameState, i = 0) {
   const F = st.facs[st.player];
   const role = F.advisor === by.id ? '军师' : F.steward === by.id ? '长史' : '谋士';
   const rejLoy = COUNSEL.rejectLoy * (hasTrait(by, '骄傲') || hasTrait(by, '野心') ? 2 : 1);
-  const rej = [`${by.name}忠诚 −${rejLoy}`, ...(Number(st.flags[`rej_${by.id}`] ?? 0) + 1 >= COUNSEL.sulkAfter ? [`接连不纳其言，${by.name}心灰意冷，几季不再献策`] : [])];
+  const rej = [`${by.name}忠诚 −${rejLoy}`, ...(Number(st.flags[`rej_${by.id}`] ?? 0) + 1 >= COUNSEL.sulkAfter ? [`连续未获采纳，${by.name}数季内不再献策`] : [])];
   const up = `${by.name}忠诚 +${COUNSEL.adoptLoy}`;
   const need = c.k === 'recruit' ? recruitHalf(st) : { coin: c.cost ?? 0, prestige: 0 };
-  const why = F.coin < need.coin ? '钱不够' : F.prestige < need.prestige ? '名望不够' : undefined; // 先采纳了另一策，可能就不够了
+  const why = F.coin < need.coin ? '钱不足' : F.prestige < need.prestige ? '名望不足' : undefined; // 先采纳了另一策，可能就不够了
   let say = '';
   let adopt: string[] = [];
   if (c.k === 'take') {
     const n = county(st, c.t).name;
-    say = `“${n}守备空虚，我军近在咫尺，可一鼓而下。愿主公速发兵，迟则敌援至矣。”`;
+    say = `${n}守备空虚，距本军甚近。建议立即出兵，在敌方援军到达之前攻取。`;
     adopt = [`立下军令：${COUNSEL.decreeTurns} 季内攻下${n}，名望 +10，${by.name}忠诚再 +6；逾期名望 −5`, '邻近诸军士气 +10', up];
   } else if (c.k === 'lijian') {
     const t = char(st, c.t)!;
     const p = Math.round(Math.min(0.9, schemeChance(st, st.player, 'lijian', t.id) + 0.15) * 10);
-    say = `“${t.name}在${facName(st, t.fac)}郁郁不得志。遣一辩士携金帛往说之，${t.name}可为我用。”`;
-    adopt = [`钱 −${c.cost}`, `胜算${p}成：${t.name}忠诚 −25，低于 20 多半来投`, up];
+    say = `${t.name}在${facName(st, t.fac)}不受重用。建议遣使携金帛前往游说，招${t.name}来归。`;
+    adopt = [`钱 −${c.cost}`, `胜算${p}成：${t.name}忠诚 −25，低于 20 时可能来投`, up];
   } else if (c.k === 'ally') {
-    say = `“${facName(st, c.t)}与我同仇，共拒${facName(st, c.x!)}。遣使厚赠，结为唇齿，则彼此无后顾之忧。”`;
-    adopt = [`钱 −${c.cost}，${facName(st, c.t)}好感 +25`, '好感足够即当场结盟', up];
+    say = `${facName(st, c.t)}与本方同与${facName(st, c.x!)}为敌。建议遣使厚赠，结为同盟，相互支援。`;
+    adopt = [`钱 −${c.cost}，${facName(st, c.t)}好感 +25`, '好感足够时立即结盟', up];
   } else if (c.k === 'peace') {
-    say = `“连年征战，士卒疲敝。${facName(st, c.t)}亦有罢兵之意，不如暂且言和，休养生息，再图后举。”`;
+    say = `连年征战，士卒疲敝，${facName(st, c.t)}亦有意罢兵。建议暂且议和，休养生息。`;
     adopt = [`与${facName(st, c.t)}议和，不割地不赔款`, up];
   } else if (c.k === 'calm') {
     const n = county(st, c.t).name;
-    say = `“${n}民心浮动，恐生变乱。宜遣良吏抚慰，免其一年赋役。”`;
+    say = `${n}民心浮动，有生乱之虞。建议遣官抚慰，并免除一年赋役。`;
     adopt = [`钱 −${c.cost}`, `${n}民心 +20`, up];
   } else if (c.k === 'farm') {
-    say = '“仓廪不实，军无宿粮。宜劝课农桑，广开屯田，足食然后足兵。”';
+    say = '仓储不足，军中缺乏储备。建议劝课农桑，扩大屯田。';
     adopt = [`钱 −${c.cost}`, '粮 +15%（8 季）', up];
   } else if (c.k === 'build') {
     const b = { academy: '学宫', granary: '粮仓', walls: '城墙' }[c.x as 'academy' | 'granary' | 'walls'];
-    say = `“府库尚丰，治所却缺一座${b}。愿主公早定此事，臣请督工。”`;
-    adopt = [`治所开工${b}，先成一半工程（建造费照付）`, up];
+    say = `府库尚丰，治所尚无${b}。建议即行营造。`;
+    adopt = [`于治所兴建${b}，开工即完成一半工程（建造费照付）`, up];
   } else if (c.k === 'drill') {
-    say = '“兵不练则不精。如今诸军久戍，锐气渐消，宜择日校阅，申明号令。”';
+    say = '诸军久戍，训练渐疏。建议择日校阅，重申军令。';
     adopt = [`钱 −${c.cost}`, '各军士气 +15', '新兵士气 +10（8 季）', up];
   } else if (c.k === 'rest') {
-    say = '“兵连数岁，丁男荷戈，田畴半荒。宜宽徭薄赋，与民休息，则怨气自平，户口可复。”';
+    say = '连年用兵，丁壮多在军中，田地荒芜。建议减轻徭役与赋税，与民休息。';
     adopt = [`钱 −${c.cost}`, '厌战 −6，各郡民心 +3、人口增长 +20%（6 季）', up];
   } else if (c.k === 'thrift') {
-    say = '“府库空虚，用度不足。宜省冗费、罢工役，量入为出，以待丰年。”';
+    say = '府库空虚，入不敷出。建议节省开支，暂停工役。';
     adopt = ['军饷 −10%、建设速度 −15%（6 季）', up];
   } else if (c.k === 'strike') {
     const n = county(st, c.t);
-    say = `“四境无事，正是有为之时。${facName(st, n.owner)}兵弱民离，${n.name}与我犬牙相错，得之则门户自固。臣请先正其名，再图进取。”`;
-    adopt = [`钱 −${c.cost}`, `得“宣称其地”的名义：日后向${facName(st, n.owner)}宣战不耗大义`, '征兵花钱 −15%（8 季）', up];
+    say = `四境无事，可图进取。${facName(st, n.owner)}兵力较弱、民心不附，${n.name}与本方疆界相错，取之则边境可固。建议先宣告其地归属，再行出兵。`;
+    adopt = [`钱 −${c.cost}`, `获得名义“宣称其地”：日后向${facName(st, n.owner)}宣战不损大义`, '征兵花钱 −15%（8 季）', up];
   } else if (c.k === 'works') {
-    say = '“府库之钱，朽贯而不可校。藏于府库，不若藏于百姓。请开渠筑陂、修治道路，数年之后，其利十倍。”';
+    say = '府库充盈，存钱甚多。建议兴修水利、修治道路，以利民生。';
     adopt = [`钱 −${c.cost}`, '各郡民心 +4、人口增长 +20%、钱 +10%（12 季）', up];
   } else if (c.k === 'feast') {
-    say = '“群臣各守其职，久未同席。主公若置酒高会，叙旧论功，则上下之情可通，人心可固。”';
+    say = '群臣各守其职，久未会聚。建议设宴款待，论功叙旧，以固上下之情。';
     adopt = [`钱 −${c.cost}（平时的一半）`, `宴请群臣，众人忠诚 +${COURT.feast.loy}`, up];
   } else if (c.k === 'guard') {
     const n = county(st, c.t).name;
-    say = `“${facName(st, c.x!)}大军压境，${n}兵微将寡，旦夕可危。宜急发丁壮，缮城积粟，勿使敌人乘虚而入。”`;
+    say = `${facName(st, c.x!)}大军压境，${n}守备薄弱，有失守之危。建议征发丁壮，缮城积粟。`;
     adopt = [`钱 −${c.cost}，兵源 −${COUNSEL.guardMen}`, `${n}增兵 ${COUNSEL.guardMen} 营，民心 +5`, up];
   } else if (c.k === 'kin') {
-    say = `“${facName(st, c.t)}可为援而不可图。若以宗女许之，结为姻亲，缓急之间便有依靠。”`;
+    say = `${facName(st, c.t)}势强，可引为外援。建议以宗女许婚，结为姻亲。`;
     adopt = [`钱 −${c.cost}`, `与${facName(st, c.t)}结为姻亲，好感大增`, up];
   } else if (c.k === 'appoint') {
     const t = char(st, c.t)!;
     const n = county(st, c.x!).name;
-    say = `“${n}太守出缺已久，吏民无所依归。${t.name}才堪牧民，如今却赋闲在家，臣愿以身家保举。”`;
+    say = `${n}太守出缺已久，政务无人主持。${t.name}有治民之才，现无职务，建议出任。`;
     adopt = [`${t.name}出任${n}太守，忠诚 +5`, `${n}民心 +5`, up];
   } else if (c.k === 'reward') {
     const t = char(st, c.t)!;
-    say = `“${t.name}久任在外，劳苦功高，近来却颇有怨言。人心一失，悔之无及，宜遣使厚赐，温言抚慰。”`;
+    say = `${t.name}久任在外，劳苦有功，近来颇有怨言。建议遣使厚赐，加以抚慰。`;
     adopt = [`钱 −${c.cost}（平时要钱 ${R.rewardCoin}）`, `${t.name}忠诚 +${R.rewardLoyalty}`, up];
   } else if (c.k === 'recruit') {
     const t = char(st, c.t)!;
     const k = recruitHalf(st);
-    say = `“${t.name}隐居${t.loc ? county(st, t.loc).name : '乡里'}，有经世之才。臣与之有旧，愿为主公致意。”`;
+    say = `${t.name}隐居于${t.loc ? county(st, t.loc).name : '乡里'}，有治世之才。献策者与之有旧，愿代为致意。`;
     adopt = [`名望 −${k.prestige}，钱 −${k.coin}（征辟只花一半）`, `${t.name}来投，忠诚 60`, up];
   }
   return { by, role, say, adopt, reject: rej, why };
@@ -379,8 +381,8 @@ export function adoptCounsel(st: GameState, i = 0) {
     if (rand(st) < Math.min(0.9, schemeChance(st, f, 'lijian', t.id) + 0.15)) {
       t.loyalty -= 25;
       if (t.loyalty < R.defectBelow && rand(st) < 0.7) defect(st, t.id, f);
-      else log(st, `${by.name}遣人离间${t.name}得手`);
-    } else log(st, `${by.name}遣人离间${t.name}，未成`);
+      else log(st, `${by.name}遣人离间${t.name}，已见成效`);
+    } else log(st, `${by.name}遣人离间${t.name}，未见成效`);
   } else if (c.k === 'ally') {
     F.coin -= c.cost ?? 0;
     const r = rel(st, f, c.t);
@@ -417,7 +419,7 @@ export function adoptCounsel(st: GameState, i = 0) {
     F.coin -= c.cost ?? 0;
     if (!(F.claims ??= []).includes(k.jun)) F.claims.push(k.jun);
     addBuff(st, F, 'counsel_strike', '整军经武', { recruit: -0.15 }, 8);
-    log(st, `采纳${by.name}之策，声言${k.name}本为我土`);
+    log(st, `采纳${by.name}之策，宣称${k.name}本为本方故土`);
   } else if (c.k === 'works') {
     F.coin -= c.cost ?? 0;
     addBuff(st, F, 'counsel_works', '开渠修路', { order: 4, growth: 0.2, coin: 0.1 }, 12);
@@ -441,7 +443,7 @@ export function adoptCounsel(st: GameState, i = 0) {
     if (!kinAcceptance(st, c.t, f).ok) { log(st, `遣使厚赠${facName(st, c.t)}，结亲未成`); return; }
     r.kin = true;
     r.opinion = Math.min(100, r.opinion + COUNSEL.kinOpinion);
-    log(st, `${F.name}与${facName(st, c.t)}联姻，结为秦晋之好`);
+    log(st, `${F.name}与${facName(st, c.t)}联姻，结为姻亲`);
   } else if (c.k === 'appoint') {
     const t = char(st, c.t);
     const k = county(st, c.x!);
@@ -478,7 +480,7 @@ export function rejectCounsel(st: GameState, i = 0) {
   if (n >= COUNSEL.sulkAfter) {
     st.flags[`sulk_${by.id}`] = st.turn + COUNSEL.sulkTurns;
     st.flags[`rej_${by.id}`] = 0;
-    log(st, `${by.name}屡献策不用，心灰意冷`);
+    log(st, `${by.name}屡次献策未获采纳，不再进言`);
   }
 }
 

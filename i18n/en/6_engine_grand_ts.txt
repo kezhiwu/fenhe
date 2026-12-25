@@ -1,0 +1,58 @@
+37016fba	Already {0}
+06b47497	The army must rest for {0} more seasons
+00288032	The realm is too small to raise a great army
+e0b55f45	The two do not share a border
+e961e347	marching south
+78761229	marching west
+6b2e2a97	grand host {0}{1}
+266243eb	A Great Campaign
+6bf65197	{0} has launched {1} battalions against {3} in {4} columns from {5} ({2})
+ffe99ee0	one two three four
+da1f520c	several
+6b8dd0ca	{0} has drawn on years of savings to send a great army against {2} ({1}), advancing from {3}. {4}It is far larger than any earlier campaign.
+2bf8a2b3	{0} commands the center.
+263d868a	the enemy
+9416aaee	Prestige +20, Legitimacy +5
+c4fa94cf	Prestige +5, War weariness +6
+c07200a1	Prestige −15, Legitimacy −4, War weariness +14
+7e17214b	Loyalty −5 for all officers, Support −4 everywhere
+d40908fb	{0} is no more.
+a51b3157	{0} cities were taken.
+fdafb1fd	{0} cities were taken and {1} lost, a roughly even result.
+9b6a3248	{0} cities were taken and {1} lost, a poor return for the cost.
+ba321933	No city was taken.
+b30c5a96	{0}{1} calls the army home: {2}
+23b4d194	{0} Recalls the Army
+73a4dee9	After {0} in the field the army has returned. {1}{2}
+563a1928	two years
+e287096a	a few seasons
+071b38ab	People along the road brought food and wine for the troops.
+495bd3b3	The officers want to continue the war. The officials in charge of supplies do not agree.
+235fcc8d	The treasury is empty and losses are heavy. The court has begun to look for those responsible, and neighboring states are watching.
+7bed9754	Rest for now
+f2f4333b	{0}{1} calls the army home
+85c1d760	{0}{1}{2}, and now the army goes home. {3}{4}
+079b7abd	Complaints are growing at home, and several frontier commanders refuse to answer a summons.
+e55f2dc4	{0} has taken the opportunity to attack in support of {1}
+7baaf66e	was deposed by {0}
+b39c8ff0	deposed {0} and took the realm
+64466d29	{0} has deposed {1} and taken power in {2}
+3b34a0dd	its lord
+19abb46f	{0} Seizes the Realm
+f42f32ea	{0} reigned but could not control the ministers. {1} first secured the palace guard and the army and has now taken the seal. {2}
+14f43e6a	{0} has raised troops at {1} against the usurper.
+fc60201f	No one at court has openly objected.
+47807fba	{0} holds {1} and splits the realm with {2}
+ddb52664	{0}, Two Lords
+844cceb0	{0} Breaks Away at {1}
+358f8815	{0} holds the capital, while {1} has received the homage of the officials at {2}. Each side uses its own era name and denies the other's claim.
+600793e0	the new lord
+1df3714c	{0} has long commanded at {1}, with grain and troops of its own, and in recent years had stopped answering letters from the capital. Now it has declared independence. {2} has lost {3} cities.
+6c83cf06	The old house of {0}
+b437c1ce	{0} restores {2} at {1}
+29195326	rises
+f895657e	{0} Rises Again
+2db4d5b0	{0} has held {1} for years, but the people remained attached to their old state. {2} entered the city by night and has restored {3}, and officials of several nearby cities have joined.
+25e7620f	Through the Open Door
+e07c88e3	{0} has taken advantage of the distraction of {1} to attack {2}
+3029fdce	its border cities

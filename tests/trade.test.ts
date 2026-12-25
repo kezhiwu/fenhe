@@ -7,6 +7,7 @@ import { goodCounties, openRoute, priceOf, routeCandidates, routeSlots, tradeTic
 import { GOOD_IDS, GOOD_SITES, GOODS, WONDER, WONDERS } from '../src/engine/tradedata';
 import { county, rel, turnOf } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
+import { setOwner } from '../src/engine/land';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 5 }); st.pending = []; return st; };
 const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = endTurn(st); st.pending = []; } return st; };
@@ -48,7 +49,7 @@ describe('商路', () => {
     // 条数有限
     while ((st.facs.cao.routes?.length ?? 0) < routeSlots(st, 'cao')) { const y = routeCandidates(st, 'cao')[0]; if (!y || !openRoute(st, 'cao', y.from, y.to)) break; }
     const z = routeCandidates(st, 'cao')[0];
-    if (z) expect(whyOpen(st, 'cao', z.from, z.to)).toMatch(/商路已满|市坊已有商路/);
+    if (z) expect(whyOpen(st, 'cao', z.from, z.to)).toMatch(/商路已满/);
     // 没有市坊的地方不能当起点
     const bare = st.counties.find((c) => c.owner === 'cao' && !c.blds.market)!;
     expect(whyOpen(st, 'cao', bare.id, x.to)).toBeTruthy();
@@ -69,7 +70,7 @@ describe('奇观', () => {
   it('铜雀台：208 年后占邺才可建', () => {
     const st = fresh();
     const c = county(st, 'weijun');
-    c.owner = 'cao';
+    setOwner(st, c, 'cao');
     st.facs.cao.coin = 2000;
     expect(whyWonder(st, c, WONDER.tongquetai)).toMatch(/208/);
     st.turn = turnOf(208);
@@ -97,7 +98,8 @@ describe('奇观', () => {
     let s2 = s1;
     for (let i = 0; i < 40 && !county(s2, 'xiangyang').wonders?.jingxue; i++) s2 = step(s2);
     expect(county(s2, 'xiangyang').wonders?.jingxue).toBe(1);
-    expect(modParts(s2, s2.facs.liubiao, 'sci').some((p) => p.label === '奇观「荆州学宫」')).toBe(true);
+    const own = county(s2, 'xiangyang').owner; // 盖好以后城归谁，好处归谁
+    expect(modParts(s2, s2.facs[own], 'sci').some((p) => p.label === '奇观「荆州学宫」')).toBe(true);
     expect(buildOptions(s2, county(s2, 'xiangyang'), 0).some((o) => o.target.kind === 'wonder' && (o.target as { w: string }).w === 'jingxue')).toBe(false);
   });
   it('陵云台：两家都称帝抢建，一家建成，另一家作罢退钱', () => {
@@ -114,7 +116,7 @@ describe('奇观', () => {
     const s2 = step(st);
     expect(county(s2, A.capital).wonders?.lingyun).toBe(1);
     expect(county(s2, B.capital).queue.some((q) => q.target.kind === 'wonder')).toBe(false);
-    expect(s2.facs.yuan.coin).toBeGreaterThan(B.coin + 500 - 200); // 退了开工钱和已用的工（扣掉这一季的花销仍明显多了）
+    expect(s2.facs.yuan.coin).toBeGreaterThan(B.coin + 100); // 退了开工钱和已用的工（扣掉军饷、聘礼这些花销，仍明显多了）
     expect(modsOf(s2, s2.facs.cao).order ?? 0).toBeLessThan(modsOf(st, A).order ?? 0 + 0.001);
   });
   it('古迹可修缮一次，修缮后加成变大', () => {

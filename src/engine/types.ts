@@ -1,9 +1,12 @@
 // 《分合》的状态类型。存档就是 GameState 的 JSON。
+import type { TreeState } from './tree/model';
 import type { Buff } from './mods';
 import type { EstId, PolCat } from './estdata';
 import type { GoodId } from './tradedata';
 import type { TacId } from './tactics';
 import type { Annal, HistRow, Mark } from './annals';
+import type { Cand } from './home';
+import type { House } from '../data/houses';
 
 export type FacId = string;
 export type Terrain = 'plain' | 'river' | 'hills' | 'mountain' | 'forest' | 'marsh' | 'coast' | 'steppe' | 'desert';
@@ -15,6 +18,8 @@ export type SchemeId = 'jieliang' | 'lijian' | 'liuyan' | 'zhaoxiang';
 
 export interface Tile { t: Terrain; imp?: ImpId; lvl: number }
 export type BuildTarget = { kind: 'imp'; tile: number; imp: ImpId } | { kind: 'bld'; b: BldId } | { kind: 'wonder'; w: string };
+/** 一样落成的营建。gain 是每季净多的产出，tier 是城因此升到的等第 */
+export interface Built { county: string; name: string; lvl?: number; tile?: number; gain?: Partial<Record<'F' | 'P' | 'C' | 'S' | 'iron' | 'horse' | 'man', number>>; tier?: number }
 export interface QueueItem { target: BuildTarget; cost: number; done: number }
 
 export type SiteKind = 'seat' | 'xian' | 'pass' | 'fort' | 'tribe';
@@ -29,7 +34,7 @@ export interface County {
   note?: string;
   lon: number;
   lat: number;
-  owner: FacId; // 'none' 表示无主
+  readonly owner: FacId; // 'none' 表示无主。改归属只走 land.ts 的 setOwner
   core: FacId; // 开局归属，用来算“故地”
   pop: number;
   growth: number;
@@ -48,10 +53,13 @@ export interface County {
   settled?: number; // 上次募民的回合
   good?: GoodId; // 特产
   wonders?: Record<string, number>; // 奇观、古迹及其等级
+  tend?: 'even' | 'grain' | 'coin' | 'war' | 'learn'; // 营建托付给太守，偏重哪一样
 }
 
 export type Order = { k: 'hold' } | { k: 'move'; to: string } | { k: 'attack'; to: string };
 export interface Template { id: string; name: string; inf: number; cav: number; arc: number }
+/** 在路上（日历制）：从 from 往 to，走了 p 天，全程 need 天；t0 是哪一天启程的 */
+export interface Leg { from: string; to: string; p: number; need: number; t0: number; said?: boolean } // said：动身时已向玩家报过信
 export interface Army {
   id: string;
   fac: FacId;
@@ -66,6 +74,8 @@ export interface Army {
   dest?: string; // 远行的去处，每季自己走一程
   halt?: 'weak' | 'tired' | 'hungry'; // 途中停下的缘由
   aux?: { of: FacId; until: number }; // 借来的番兵：哪一族的、到哪一季为止
+  leg?: Leg; // 日历制：正走在哪段路上
+  corps?: { id: string; n: number }[]; // 编在军中的精兵：哪一支、几营（算在步骑弓的营数里）
 }
 
 export interface Faction {
@@ -92,13 +102,14 @@ export interface Faction {
   groups: string[]; // 理念槽里选定的理念组，按槽位顺序
   ideas: Record<string, number>; // 每个理念组已学几条
   buffs: Buff[]; // 任务书等给的增益（限时或永久）
-  mission: { id: string; left: number; since: number } | null; // 进行中的任务
-  missions: string[]; // 已完成的任务
+  missions: string[]; // 旧任务书里做过的（开局以前的、旧存档的），起步时折算进任务树
+  tree?: TreeState; // 任务树推行到哪里（tree/run.ts）；上面两样只给旧存档留着
   templates: Template[]; // 征兵编制
   muster?: string; // 默认集结地
   claims: string[]; // 宣称的郡（郡治 id），据此宣战不耗大义
   advisor?: string; // 军师
   steward?: string; // 长史
+  offices?: Record<string, string>; // 各国自己的官职：哪一职、谁在任
   startCounties: number;
   caps: number; // 累计攻下的郡
   wins: number; // 累计胜仗
@@ -126,9 +137,19 @@ export interface Faction {
   income?: { coin: number; grain: number; sci: number };
   work?: { id: string; coin: number; grain: number; turns: number; done: number; pace: 1 | 2 }; // 正在兴办的国之大役
   works?: string[]; // 办成的大役
+  grade?: Record<string, number>; // 办成以后又往下修的：修到第几期
   summon?: { to: FacId; bribe: boolean }; // 本季遣使招降谁（季末揭晓）
   routes?: Route[]; // 商路 // 上季各郡赋入（不计开支），按它定赏赐、政令的花费
+  deeds?: { open?: Deed; dark?: Deed }; // 主公正在办的私事
+  suits?: Suit[]; // 正在说的媒
+  spurn?: Record<string, number>; // 说媒被拒：人选 → 到哪一季才好再提
+  campaign?: Campaign; // 正在倾国出征
+  camped?: number; // 上次倾国出征收兵的回合
+  house?: House; // 从别国分出来的：国名、本土（读档时据此登记）
 }
+
+/** 倾国出征：把府库和兵源押上去，几路大军同打一家，到期见分晓 */
+export interface Campaign { foe: FacId; name: string; goals: string[]; own: number; since: number; until: number; camps: number }
 
 /** 使团：往返都要时日。b 是途中遭际添减的胜算 */
 export interface Trip { to: FacId; ch?: string; at: number; until: number; path: string[]; b?: number; met?: boolean }
@@ -136,8 +157,8 @@ export interface Trip { to: FacId; ch?: string; at: number; until: number; path:
 /** 客军：投奔某家，借城屯驻，替他办差 */
 export interface Guest { host: FacId; since: number; site?: string; trust: number; done: number; next: number }
 
-/** 天下事：与玩家不相干的大事，只进季报，不弹卡片 */
-export interface News { t: number; h: string; b: string; p?: string; e?: string[]; l?: string[] }
+/** 天下事：与玩家不相干的大事，当天报一声，进季报，不弹卡片。h 标题 b 原委 p 画像 e 后果 l 流水里的同一句 d 哪一天 */
+export interface News { t: number; h: string; b: string; p?: string; e?: string[]; l?: string[]; d?: number }
 
 /** 商路：从本方有市坊的郡县通往本国或友邦的郡县 */
 export interface Route { from: string; to: string; since: number }
@@ -183,7 +204,7 @@ export interface Character {
   pol: number;
   loyalty: number;
   loyMod: number;
-  status: 'active' | 'dead' | 'captive' | 'free' | 'unborn';
+  status: 'active' | 'dead' | 'captive' | 'free' | 'unborn' | 'home'; // home：内眷，不任官职
   born: number;
   dies: number; // 若善终的大约卒年
   father?: string;
@@ -206,7 +227,36 @@ export interface Character {
   yy?: number; // 演义知名度 0–5
   retired?: boolean; // 乞骸骨归田（不再出仕）
   art?: string; // 无名之辈分到的通用立绘（genface.ts）
+  // —— 家室（home.ts）——
+  sex?: 'f'; // 不写就是男子
+  mother?: string;
+  spouse?: string; // 女子的夫君（人物 id）；男子的妻妾反过来查
+  rank?: 'wife' | 'con'; // 正室、侧室
+  wedAt?: number; // 成婚的回合
+  wedTo?: string; // 夫君不在名册上时，只记名字
+  house?: string; // 娘家：“颍川荀氏”
+  kinOf?: string; // 娘家在朝的父兄（人物 id）
+  kinFac?: FacId; // 出自哪家诸侯、哪一部族
+  tutor?: string; // 授业的师傅
+  // —— 性情与交情（ties.ts）——
+  temper?: TemperId;
+  ties?: Tie[]; // 我对别人的看法，一条一个缘由
+  owes?: Debt[]; // 我欠谁的人情
+  known?: boolean; // 玩家已摸清这人的性情
+  grip?: Grip; // 有把柄落在谁手里
+  clean?: boolean; // 查过，并无把柄
 }
+
+export type TemperId = 'hao' | 'jing' | 'gang' | 'yuan' | 'ming' | 'tan' | 'ji' | 'yi';
+/** 一条看法：对谁、因为什么、多少；keep 为真的终身不忘，别的六年里慢慢淡去 */
+export interface Tie { to: string; v: number; why: string; t: number; keep?: boolean }
+export interface Debt { to: string; why: string; t: number }
+/** 把柄：k 是哪一桩，by 是捏着它的那一家 */
+export interface Grip { by: FacId; k: string; t: number }
+/** 正在办的私事：明里来往、暗中动作各一件；d0、due 是起止的日子（absDay） */
+export interface Deed { k: string; to: string; x?: string; g?: string; d0: number; due: number; p: number }
+/** 正在说的媒：谁、哪位、名分、聘礼 */
+export interface Suit { who: string; key: string; c: Cand; rank: 'wife' | 'con'; gift: 0 | 1 | 2; d0: number; due: number; p: number }
 
 export interface EventOption {
   id: string;
@@ -223,7 +273,12 @@ export interface GameEvent {
   with?: string; // 事关两人时的另一位（人物名），与 portrait 并列
   options: EventOption[];
   data?: Record<string, string | number>;
+  at?: number; // 日历制：哪一天送到案前（absDay）
+  soon?: boolean; // 等不得的事（主公去世之类），不往后排
+  on?: number; // 旧存档：本季第几天
 }
+/** 事件的节奏（pace.ts）：last 上一件事是哪天看的；due 攒了几件的份；seen 哪件事哪一季来过；turn、tried 这一季问过、不必再问的；skip 这一季整个不问（开局时问过了）；ready 已经报过“可以推行”的任务 */
+export interface Pace { last: number; due: number; seen: Record<string, number>; turn: number; tried: string[]; skip?: number }
 
 export interface Side {
   fac: FacId;
@@ -265,12 +320,13 @@ export interface TurnReport {
   battles: BattleReport[];
   notes: string[];
   facs: Record<FacId, FacReport>;
-  built?: { county: string; name: string }[]; // 本季玩家落成的营建
+  built?: Built[]; // 本季玩家落成的营建
 }
 
 /** 终局。kind：一统、大势已定、鼎足会盟、归命、覆灭、天下归人、岁月已尽 */
-export type EndKind = 'unify' | 'settle' | 'tripod' | 'submit' | 'fall' | 'other' | 'time';
-export interface GameResult { win: boolean; title: string; text: string; kind?: EndKind }
+export type EndKind = 'tree' | 'unify' | 'settle' | 'tripod' | 'submit' | 'fall' | 'other' | 'time';
+/** node：由任务树的哪一项最终结局收场 */
+export interface GameResult { win: boolean; title: string; text: string; kind?: EndKind; node?: string }
 
 export interface Flags {
   xuyou?: 'cao' | 'yuan';
@@ -287,6 +343,8 @@ export interface Flags {
 export type CounselKind = 'take' | 'strike' | 'guard' | 'lijian' | 'ally' | 'kin' | 'peace' | 'drill' | 'calm' | 'farm' | 'build' | 'recruit' | 'appoint' | 'reward' | 'rest' | 'feast' | 'works' | 'thrift';
 export interface Counsel { by: string; k: CounselKind; t: string; x?: string; cost?: number; turn: number }
 
+/** 难度：从容、寻常、艰难（见 level.ts） */
+export type Level = 'easy' | 'mid' | 'hard';
 export interface GameState {
   version: 6;
   scenario: string; // 剧本 id
@@ -294,6 +352,7 @@ export interface GameState {
   tactics?: Record<string, TacId>; // 本季各处大仗玩家定下的打法，打完清空
   tacLog?: [number, FacId, FacId, TacId][]; // 哪一季、谁、对谁、用了什么打法
   tutorial?: number; // 新手教程进行到第几步，未开或已完为 undefined
+  level?: Level; // 难度；不写就是寻常
   seed: number;
   rngState: number;
   turn: number;
@@ -319,4 +378,12 @@ export interface GameState {
   tally?: Record<string, number>; // 行事的分寸：恤民几次、大战多大……
   mark?: Mark; // 上季的爵位、主公、治所，比出变化来记事
   auto?: boolean; // 玩家各郡自动建设
+  day?: number; // 日历制：本季第几天（0–89）；按季走的局没有这一项
+  asked?: number; // 日历制：哪一天的军议已经问过
+  books?: Record<FacId, FacReport>; // 日历制：本季前两个月的账，季末并进季报
+  built?: Built[]; // 本季玩家已落成的营建
+  told?: number; // 其中前几件已经报过
+  summed?: number; // 其中前几件已经并进月底那一条
+  pace?: Pace; // 日历制：事件的节奏
+  fights?: BattleReport[]; // 日历制：本季打过的仗，同一处并成一条
 }

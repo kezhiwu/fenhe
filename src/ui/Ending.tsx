@@ -2,26 +2,40 @@
 import { EN } from '../i18n/lang';
 import { chronicle } from '../engine/annals';
 import { blocSeats, totalSeats } from '../engine/closing';
+import { levelOf } from '../engine/level';
 import type { GameState } from '../engine/types';
 import { char, dateOf, facName } from '../engine/util';
 import { verdict } from '../engine/verdict';
 import { scenarioById } from '../data/scenarios';
+import { TRIBE } from '../data/tribes';
 import { useMemo, useRef, useState } from 'preact/hooks';
 import { InkScene } from './Title';
 import { CityBack } from './City';
 import { capitalOf, cityArt } from './cityart';
 import { Portrait } from './Face';
+import { Grand, TreeRecord } from './tree/Card';
 
-type Tab = 'shi' | 'nian' | 'ji';
-export function Ending({ st, onMenu, onLook }: { st: GameState; onMenu: () => void; onLook: () => void }) {
-  const [tab, setTab] = useState<Tab>('shi');
+type Tab = 'ren' | 'shi' | 'nian' | 'ji';
+export function Ending({ st, onMenu, onLook, onGo }: { st: GameState; onMenu: () => void; onLook: () => void; /** 接着经营 */ onGo?: () => void }) {
+  const own = st.over?.kind === 'tree';
+  const [tab, setTab] = useState<Tab>(own ? 'ren' : 'shi'), [seen, setSeen] = useState(false);
   const v = useMemo(() => verdict(st), [st]);
   const ev = useMemo(() => chronicle(st, 22), [st]);
   const o = st.over!, d = dateOf(st.turn, st.flags.emperor === 'gone'), F = st.facs[st.player], R = char(st, F.ruler), seat = capitalOf(st, st.player);
+  // 得了天下的，背后是登极那一幕；三分的是江上立鼎，亡了国的是空城瘦马；海东、南海的王是海边那一幕；别国照旧是自家都城
+  const far = TRIBE[F.id]?.cult, big = !TRIBE[F.id] && o.kind === 'tripod' ? 'ui/end_tripod.webp' : !TRIBE[F.id] && (o.kind === 'fall' || o.kind === 'submit') ? 'ui/end_fall.webp' : o.win && o.kind === 'unify' ? (!TRIBE[F.id] ? 'ui/end_unify.webp' : far === 'kor' || far === 'wa' || far === 'nan' ? 'ui/end_west.webp' : undefined) : undefined;
+  if (own && !seen) return <Grand st={st} onRecord={() => setSeen(true)} onGo={onGo} />;
+  // 有结局图的先看整幅图，点一下才翻到史评
+  if (big && !seen) return (
+    <button class="pause ending end-first" data-sfx="page" onClick={() => setSeen(true)}>
+      <img src={big} alt="" draggable={false} onError={() => setSeen(true)} />
+      <span class="ef-t"><b>{o.title}</b><i>{o.text}</i><small>点击查看史官评语</small></span>
+    </button>
+  );
   return (
     <div class="pause ending">
       <InkScene dim />
-      {seat && <CityBack id={cityArt(st, seat)} />}
+      {big ? <CityBack src={big} /> : seat && <CityBack id={cityArt(st, seat)} />}
       <div class="end-card">
         <div class="end-l">
           {R ? <Portrait st={st} ch={R} /> : null}
@@ -31,22 +45,24 @@ export function Ending({ st, onMenu, onLook }: { st: GameState; onMenu: () => vo
         <div class="end-r">
           <div class="end-h">
             <h2>{o.title}</h2>
-            <small>{`${scenarioById(st.scenario).name} · 共 ${st.turn - st.t0 + 1} 季 · 终据 ${blocSeats(st, st.player)} / ${totalSeats(st)} 郡`}</small>
+            <small>{`${scenarioById(st.scenario).name} · ${levelOf(st).name} · 共 ${st.turn - st.t0 + 1} 季 · 终据 ${blocSeats(st, st.player)} / ${totalSeats(st, st.player)} 郡`}</small>
           </div>
           <div class="end-tabs">
-            {([['shi', '史评'], ['nian', '历年疆域'], ['ji', '大事记']] as [Tab, string][]).map(([id, n]) => <button key={id} class={tab === id ? 'on' : ''} data-sfx="page" onClick={() => setTab(id)}>{n}</button>)}
+            {([['ren', '任务'], ['shi', '史评'], ['nian', '历年疆域'], ['ji', '大事记']] as [Tab, string][]).map(([id, n]) => <button key={id} class={tab === id ? 'on' : ''} data-sfx="page" onClick={() => setTab(id)}>{n}</button>)}
             <span class="end-date">{d.era}{d.season}</span>
           </div>
           <div class="end-b" key={tab}>
+            {tab === 'ren' && <TreeRecord st={st} />}
             {tab === 'shi' && <>
               <p class="end-text">{o.text}</p>
               {v.paras.map((p) => <p key={p.h} class="end-p"><b>{p.h}</b><span>{p.t.map((s, i) => <span key={i}>{s}{EN ? ' ' : ''}</span>)}</span></p>)}
             </>}
             {tab === 'nian' && <Realms st={st} />}
-            {tab === 'ji' && (ev.length ? <ol class="end-ji">{ev.map((e, i) => <li key={i} class={'k-' + e.k}><time>{e.when}</time><span>{e.text}</span></li>)}</ol> : <p class="muted">这一局开始得早，没有留下起居注。</p>)}
+            {tab === 'ji' && (ev.length ? <ol class="end-ji">{ev.map((e, i) => <li key={i} class={'k-' + e.k}><time>{e.when}</time><span>{e.text}</span></li>)}</ol> : <p class="muted">本局开始于旧版本，无历年记录。</p>)}
           </div>
           <div class="end-acts">
-            <button class="mini" onClick={onLook}>再看一眼地图</button>
+            <button class="mini" onClick={onLook}>查看地图</button>
+            {onGo && <button class="mini" onClick={onGo}>继续经营</button>}
             <button class="ps-go" onClick={onMenu}>回到主菜单</button>
           </div>
         </div>
@@ -60,7 +76,7 @@ function Realms({ st }: { st: GameState }) {
   const H = st.hist ?? [], me = st.player;
   const [at, setAt] = useState<number | null>(null);
   const box = useRef<SVGSVGElement>(null);
-  if (H.length < 3) return <p class="muted">年头太短，画不成图。</p>;
+  if (H.length < 3) return <p class="muted">年数不足，无法绘图。</p>;
   const W = 600, Ht = 186, L = 26, Rr = 92, T = 8, B = 20, y0 = H[0].y, y1 = H[H.length - 1].y;
   // 曾经最强的几家：按历年最高郡数取前五
   const peak = new Map<string, number>();
@@ -101,7 +117,7 @@ function Realms({ st }: { st: GameState }) {
         {labels.map((e) => <text key={e.f} x={W - Rr + 6} y={e.y} class={'lb' + (e.f === me ? ' me' : '')}>{facName(st, e.f)}<tspan dx="3">{e.n}</tspan></text>)}
         {row && <><line x1={X(row.y)} x2={X(row.y)} y1={T} y2={Ht - B} class="cx" />{[me, ...others].map((f) => { const n = val(at!, f); return n ? <circle key={f} cx={X(row.y)} cy={Y(n)} r={f === me ? 4 : 3} class={'pt' + (f === me ? ' me' : '')} /> : null; })}</>}
       </svg>
-      <div class="end-cap">{row ? <><b>{`公元 ${row.y} 年`}</b>{row.n.slice(0, 7).map(([f, n]) => <span key={f} class={f === me ? 'own' : ''}>{`${facName(st, f)} ${n} 郡`}</span>)}</> : <span class="muted">纵轴是郡数。按住图上任意一年，可看当年各家疆域。</span>}</div>
+      <div class="end-cap">{row ? <><b>{`公元 ${row.y} 年`}</b>{row.n.slice(0, 7).map(([f, n]) => <span key={f} class={f === me ? 'own' : ''}>{`${facName(st, f)} ${n} 郡`}</span>)}</> : <span class="muted">纵轴为郡数。按住任一年份可查看当年各方疆域。</span>}</div>
     </div>
   );
 }

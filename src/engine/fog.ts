@@ -9,6 +9,7 @@ import { allied } from './util';
 export const friendly = (st: GameState, f: FacId, o: FacId) => allied(st, f, o);
 /** 视野：友方的地点与友军所在，外加一圈（谋略、骑射等理念可再加） */
 export function visibleSet(st: GameState, f: FacId): Set<string> {
+  if (st.flags[`nofog_${f}`]) return new Set(st.counties.map((c) => c.id));
   const vis = new Set<string>();
   let frontier: string[] = [];
   for (const c of st.counties) if (c.owner !== 'none' && friendly(st, f, c.owner)) { vis.add(c.id); frontier.push(c.id); }

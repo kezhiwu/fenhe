@@ -1,0 +1,160 @@
+# The capital of Osrhoene is Edessa, with the river Daisan running round it. Its kings are Arabs, its people write Syriac, and it lies between Rome and Parthia. The third volume has three exclusive routes: independence between the powers, the first Christian kingdom, or the school of the Daisan. The fourth covers Zeugma, Nisibis, Tigranocerta, Antioch and Melitene.
+M Peace of the Faiths | How well the old gods, the Jews and the Christians of Edessa live together. Above 50, learning and support gain by it; below 50, both suffer.
+A Bread for the Sacred Fish | Wheat cakes are thrown into the sacred pools every year, and people of every faith come to watch the fish.
+A Pawning Temple Silver | Gold and silver from the temples is pledged to merchants, and the faithful resent it.
+A Debate at Court | Learned men of every faith argue before the king, and scribes write it down. | A Year of Debate
+O Captain of the King's Bows | Leads the archers of Osrhoene, whom the Romans hire as well.
+O Keeper of the Archives | Keeps the archives of Edessa, with a copy of every order and contract.
+O Philosopher at Court | Discusses things with the king, and writes down the laws and customs of other countries.
+== North of the Rivers | The springs and the sacred fish, a letter from King Abgar, and a king who left and came back | before 184
+* a0 Edessa
+" Edessa, which its own people call Orhai, stands against a hill above its springs, with the river Daisan running round it. Macedonians once settled here, and then Arabs founded a kingdom that is now more than three hundred years old. Its kings used to serve Parthia and now serve Rome, one city between two great powers.
+* a1 The Sacred Fish
+" Springs rise under the palace and fill two pools. The fish in them are huge and nobody dares to eat them. The people say that they belong to the goddess Atargatis. They throw them wheat cakes every year, and the sick wash in the water.
++ The Fish Nobody Eats
+* a2 King Abgar's Letter
+" Old papers in the city say that a King Abgar, a hundred and fifty years ago, had long been ill and wrote a letter to Jesus in Jerusalem. Jesus answered and promised to send a disciple. Later the apostle Addai came to Edessa, and the king was cured.
++ The Two Letters
+* a3 Daughter of the Parthians
+" Edessa is called the Daughter of the Parthians. Its titles, its dress and its mounted archery are much like theirs. In the market people speak Syriac and Greek, and the names of the royal house are mostly Arab.
++ Three Languages
+* a4 Syriac Letters
+" The people of Edessa write in a script of their own. Contracts, gravestones and pavements of colored stone all use it. Towns on both sides of the Euphrates are taking it up, and merchants like it because it is simple. It is now called Syriac.
++ The Script of Orhai
+* a5 The Return of Manu
+" Some twenty years ago the Parthians made Wael king, and the old king Manu fled to the Romans. When the Roman army crossed the river the townspeople killed the Parthian garrison and opened the gates. Manu was king again, and on his coins he called himself a friend of Rome.
++ They Opened the Gates Themselves
+* a6 Where the Roads Meet
+" The road from Antioch crosses the Euphrates, reaches Edessa, and goes on to Nisibis and the Tigris. Much of the silk of the Seres and the goods of India passes through on its way west, and the city has inns and weighing houses for it.
++ On the Silk Road
+* a7 King Abgar
+" The present king, Abgar, is the son of Manu and has reigned for some years. He went to school with Bardaisan and brought him to court when he became king. His coins have the Roman emperor on one side, and on the other his own head in a tall tiara.
++ Schoolfellows
+== The Age of the Great King | Severus crosses the river, the Daisan destroys the palace, and Caracalla sends for the king
+* b1 The Rite of Taratha
+" By old custom some men of the city mutilate themselves for the goddess Taratha. The king wants a law against it, and whoever breaks it will lose a hand. The priests of the goddess say that the custom is very old, that a ban may anger her, and that it should be left alone.
+1 Forbid it by law | The Law of the Hand
+2 Leave the custom alone | Old Rites Left Alone
+* b2 The Royal Archives
+" Edessa keeps archives. Copies of contracts, royal orders and foreign letters are all stored there under two prefects. A stone house is now built for them on high ground. Contracts from the villages must be sent in too, and a list is made at the end of every year.
++ Copies in Store
+* b3 The Bridge of Boats
+" The name of Zeugma means a joining. Boats were once tied together there to make a bridge, and Roman and Parthian merchants both cross at that place. By a pact with the city, goods of this country now pay half the toll, and four post houses are set up along the road.
++ Half Toll at the Bridge
+* b5 A Portrait on a Shield
+" The Roman Africanus was a guest at this court and wrote down what he saw. Bardaisan was a fine archer. He had a boy stand holding a shield, and shot arrow after arrow into it until the marks joined and made the boy's face. Everyone there was amazed.
++ Drawn with Arrows
+* b6 Severus Crosses the River
+" Niger is beaten, and Severus has crossed the Euphrates to call the kings who helped him to account. Some at court would send the king's sons as hostages and offer archers by way of apology. Others would fall back on the mountains of Armenia and wait for the Parthians.
+1 Send hostages and archers | Archers for the Legions
+2 Hold the mountains and wait | Forts in the Mountains
+* b8 The Laws of the Countries
+" The pupils of Bardaisan have made a book of what he taught. The Seres have a law against killing, it says, and in Hatra whoever steals the smallest thing is stoned. The same stars are over all, but every country has its own ways, and so what men do is not all fate.
++ Under the Same Stars
+* b4 The Flood of the Daisan
+" That winter the spring in the palace runs over. Heavy rain falls in the night, the Daisan rises out of season, and the water comes above the walls. The king goes up the Tower of the Persians and orders the eight sluices of the western wall opened. The wall gives way and the palace falls. More than two thousand people are dead, and the church of the Christians is under water.
++ Five Years without Tax
+- Rebuilding the Bank
+* b7 Caracalla's Invitation
+" Caracalla means to march east and has written a very warm letter asking the king to his camp. Dio says that the king of Osrhoene went as a friend and was put under arrest, and that his country then passed to Rome. Some at court would say that the king is ill and shut the gates. Others would send his brother.
+1 Plead illness and shut the gates | The King Who Was Ill
+2 Send his brother | The King's Brother
+== Independence, Faith and Learning | Three exclusive routes: independence between the powers, the first Christian kingdom, or the school of the Daisan
+* c1 No Tribute to Either
+" In more than three hundred years Orhai has served Parthia or served Rome and never been its own master. Persia is new now, and Rome keeps changing emperors. The king proposes to pay neither of them, and to take the emperor's head off the coins and leave only his own.
++ Only the King's Head
+* c2 The Citadel
+" The hill on the south side stands high above the roofs, and the king moved up there after the flood. An inner fortress is now built on the top, with a moat cut in the rock, and granaries and cisterns that will keep three thousand men for a year.
++ A Moat Cut in the Rock
+* c3 The King's Archers
+" The archers of Osrhoene are famous in Rome, and every emperor since Severus has hired them. They must now serve their own country first. Every autumn there is a trial on the banks of the Daisan, and whoever hits a target at three hundred paces frees his family from a year's tax.
++ Their Own Country First
+* c4 Two Armies under the Walls
+" In his own inscription Shapur says that on his third march west he laid siege to Carrhae and Edessa, and that the Roman emperor came against him with seventy thousand men. The two armies are now camped on either side of the city. Both have sent in to demand grain, and both promise a rich reward when they win.
++ Between Two Camps
+- Earthworks All Round
+! A neighboring state sends an army
+* z1 Between the Two
+" Rome and Persia have each set up boundary stones, with the fields of Orhai between them, and neither may send soldiers in. Every year the king sends out two envoys, one west and one east, with equal gifts. When they come back each writes what he saw for the archives.
++ Equal Gifts
+* d1 The King Is Baptized
+" Syriac books say that a King Abgar once took the faith of Christ. The Christians of the city have a church and a bishop now, and most of them are weavers and merchants. The king proposes to join them and have Sunday kept in the whole country, without pulling down a single temple.
++ Sunday
+* d2 Four Books in One
+" Tatian made the four gospels into one book, and all the Syriac towns read it. Workshops now copy it in numbers for the cities east of the river. A school opens beside every church, where children first learn their letters and then read.
++ Schools East of the River
+* d3 Sickhouses at Four Gates
+" After the flood the church set up a chest for widows and orphans, and the rich put in what they could spare each month. The king now adds money from the palace. A sickhouse opens at each of the four gates, and whoever comes is given medicine and porridge and not asked which god he serves.
++ No Questions about Gods
+* d4 The Image over the Gate
+" The Syrians say that Jesus wiped his face with a cloth, that his likeness stayed on it, and that the king keeps it in Edessa, so that the city cannot be taken. An enemy is coming now. The followers of the old gods say that the new faith has brought this on them, and want to pull the church down.
++ The Cloth over the Gate
+- The Church Pulled Down
+! A neighboring state sends an army
+* z2 First of the Christian Kingdoms
+" The faithful come from every side to see King Abgar's letter, and there are shelters along the road for a hundred li. The bishop of Rome and the king of Armenia both send to ask how things are done here. The temples of the old gods are still standing, and nobody takes the fish from the pools.
++ Pilgrims from Every Side
+* e1 The School of the Daisan
+" Bardaisan was born beside the Daisan and is named after it. He taught that the world is a mixture of light, darkness and the elements, and that men are bound by nature and the stars and are still free. His pupils want to found a school for him, and the king gives them the ground of the old palace.
++ The School on the Palace Ground
+* e2 The Song of the Pearl
+" People at Edessa sing of a prince of the East. His parents send him down to Egypt for a pearl that a serpent guards. He eats the food of the country and forgets where he came from. They write him a letter, and it flies to him like an eagle and wakes him, and he takes the pearl and goes home.
++ A Letter Like an Eagle
+* e3 Questions for Indian Envoys
+" Indian envoys on their way to the Roman emperor passed between the rivers. Bardaisan went to them, asked how the holy men of their country live, and wrote a book about it. Every foreign envoy who comes through is now asked to stay ten days, and his country's mountains, products and laws are written down.
++ Ten Days with an Envoy
+* e4 What the Stargazers Say
+" The planets have met in an evil sign, and the stargazers say that the kingdom will fall. Rich merchants are moving to Antioch one after another, and some of the pupils have left the school. The head of every faith blames another, and the price of grain has doubled in three days.
++ Not All by the Stars
+- The Merchants Go West
+* z3 The King in the Last Row
+" The school keeps books on the laws of every country, with chapters on the Seres, the Indians and the Germans. Roman lawyers, Persian priests and Jewish teachers come here to speak, and the king sits in the last row and listens without a word.
++ A School of All Countries
+== Both Banks of the Euphrates | Zeugma and Antioch to the west, Nisibis to the east, Melitene and Tigranocerta to the north
+* f1 Zeugma
+" Zeugma lies on the west bank of the Euphrates, with a Roman legion in it, and the distances of the Parthian Stations are counted from here. Rich merchants have houses on the slope, with pictures in colored stone on every floor.
+? Hold Zeugma, or bring relations with Rome to 40
++ Where the Stations Begin
+* f2 Nisibis
+" Nisibis lies east of Edessa in the plain of upper Mesopotamia. Armenia, Parthia and Rome have fought over it time and again. The land is good for wheat and the walls are strong, and goods from the east part ways here on their road west.
+? Hold Nisibis, or reach 700 Prestige
++ Where the Roads Part
+* f3 The City of Tigranes
+" Tigranocerta was built by King Tigranes of Armenia, who moved the Greeks of twelve cities there to fill it. Before it was finished the Roman Lucullus took it, and the people went back to their homes. Only one range of hills lies between it and Edessa.
+? Hold Tigranocerta, or bring relations with Armenia to 40
++ The People of Twelve Cities
+* f4 Antioch
+" Antioch is the first city of Syria, and only Rome and Alexandria are greater in the empire. Its main street has columns for miles. The bishop of Edessa is ordained by the bishop there, and weavers and scribes go back and forth between the two cities.
+? Hold Antioch, or reach 800 Prestige
++ The Street of Columns
+* f5 Melitene
+" Melitene lies near the upper Euphrates. The Twelfth Legion is stationed there and is called the Thundering. The country is planted all over with fruit trees. It opens on Cappadocia to the west and Armenia to the east, and every army has to pass through.
+? Hold Melitene, or reach 800 Prestige
++ The Thundering Legion
+* f6 The Moon of Harran
+" Harran is a hundred li south of Edessa. Its people have always worshipped the Moon, and the priests of its temple are known in many countries for watching the stars. By a new pact both cities share a market on the Moon's feast day, and check their calendars against each other.
++ A Shared Market
+* f7 Pictures in Colored Stone
+" The people of Edessa cut tombs in the rock and lay the floors with pictures of the whole family in colored stone. Parents and children stand side by side, with their names beside them in Syriac. The craftsmen now have a royal workshop, make pictures for nobles of other countries, and bring in money every year.
++ The Whole Family
+* f8 The Fair at Batnae
+" Batnae is not far from the Euphrates and was founded by Macedonians. Early every September there is a great fair. People come from all sides for the goods of India and the Seres, and for everything else that comes by land and water.
++ The September Fair
+* f9 Two Envoys on One Day
+" Envoys from Rome and from Persia enter the city on the same day. Each wants the king's brother as a hostage, and each says that an army will follow if he is refused. The friends of Rome and the friends of Persia at court call each other spies, and at night somebody has been at the lock of the west gate.
++ Both Envoys Sent Home
+- Two Parties at Court
+! A neighboring state sends an army
+* z8 Both Banks
+" The king of Orhai rules both Antioch and Nisibis, and Syriac is written on both banks of the Euphrates. Those who once took his tribute now send gifts. The archives have moved three times, and there is still no room for all the letters.
++ Archives Moved Three Times
+* z9 The Fish Are Still There
+" The dikes of the Daisan have held for many years. The springs of the old palace still fill two pools, and the fish are as big as ever and nobody takes them. The feasts of all the faiths are written in one calendar. Five watchmen still walk the west wall at night, and the children of the city have never heard of the flood.
++ The feasts of all the faiths are in one calendar
++ One Calendar
+V Edessa made the law of the hand against the rite of Taratha.
+V Abgar gave Severus his sons as hostages and sent him archers.
+V Caracalla sent for the king, and the king was ill.
+V Rome and Persia set up their boundary stones with Orhai between them.
+V Osrhoene was the first of the Christian kingdoms.
+V The laws of every country were kept in the school of the Daisan.

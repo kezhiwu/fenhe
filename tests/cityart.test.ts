@@ -51,7 +51,7 @@ describe('城市图', () => {
   });
 
   it('事件标题都真有其事', () => {
-    const src = readdirSync('src/engine').map((f) => readFileSync('src/engine/' + f, 'utf8')).join('\n');
+    const src = readdirSync('src/engine').filter((f) => f.endsWith('.ts')).map((f) => readFileSync('src/engine/' + f, 'utf8')).join('\n');
     expect(Object.keys(PLACE).filter((t) => !src.includes(`'${t}'`))).toEqual([]);
   });
 

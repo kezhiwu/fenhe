@@ -14,7 +14,8 @@ function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
     const p = path.join(dir, d.name);
     if (d.isDirectory()) return walk(p);
-    return /\.(ts|tsx)$/.test(d.name) && !/\.test\./.test(d.name) && !/i18n[\\/]/.test(p) ? [p] : [];
+    // 任务树（data/trees）另有一套，见 tree-en.cjs
+    return /\.(ts|tsx)$/.test(d.name) && !/\.test\./.test(d.name) && !/i18n[\\/]|data[\\/]trees[\\/]/.test(p) ? [p] : [];
   });
 }
 
@@ -39,6 +40,22 @@ function jsxText(s) {
   }).filter((t) => t).join(' ');
 }
 
+/** 好处代号里的名目：+名目:加成、~名目:加成、A军名:步,骑,弓、N年纪:来历 */
+const inCode = (code, at) => { for (const t of code.split(/\s+/)) { const m = /^[+~A]([^:]*[㐀-鿿][^:]*):/.exec(t) ?? /^N\d*:(.+)$/.exec(t); if (m) add(m[1], at); } };
+const hole = (t) => { let i = 0; return t.replace(/\{[王都城将邻]\}/g, () => `{${i++}}`); };
+/** 海外的大事和任务树写成一整段，按显示出来的样子拆开：标题、正文、选项、附言、名目 */
+function dsl(text, at, tree) {
+  if (tree) {
+    for (const line of text.trim().split('\n')) { const [head, gain, desc] = line.split('|').map((x) => x.trim()); if (!desc) continue; add(head.split(/\s+/)[1], at); inCode(gain, at); add(desc, at); }
+    return;
+  }
+  for (const seg of text.trim().split(/\n\s*\n/)) {
+    const [head, ...rest] = seg.trim().split('\n');
+    add(head.split(' | ')[1].trim(), at); add(hole(rest.filter((l) => !l.startsWith('>')).join('')), at);
+    for (const l of rest.filter((x) => x.startsWith('>'))) { const [label, code = '', note = ''] = l.slice(1).split('|').map((x) => x.trim()); add(hole(label), at); inCode(code, at); if (note) add(note, at); }
+  }
+}
+
 for (const file of walk(path.join(ROOT, 'src'))) {
   const rel = path.relative(ROOT, file).replace(/\\/g, '/');
   const src = fs.readFileSync(file, 'utf8');
@@ -49,6 +66,19 @@ for (const file of walk(path.join(ROOT, 'src'))) {
   const visit = (node) => {
     if (ts.isImportDeclaration(node) || ts.isExportDeclaration(node)) return;
     if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) {
+      const t = node.text, D = /data\/(?:abroad\/)?(tales|trees)\//.exec(rel);
+      if (/data\/abroad\/visits/.test(rel)) { // 见 visits.ts 开头：一行一国，竖线分栏
+        for (const ln of t.split('\n')) {
+          const x = ln.split('|').map((y) => y.trim());
+          if (x.length < 6) continue;
+          const plain = (y) => y.replace(/\b[hi]?[\d.]+\b|\bL\b/g, ' ').trim();
+          for (const y of [plain(x[1]), x[2].split(':')[0], plain(x[3]), x[4].split(':')[0], x[5]]) if (y) add(y, at(node));
+        }
+        return;
+      }
+      if (D && t.includes(' | ')) { dsl(t, at(node), D[1] === 'trees'); return; }
+      if (/data\/cultures/.test(rel) && t.split(' ').length > 5 && !/[，。]/.test(t)) { for (const w of t.split(' ')) add(w, at(node)); return; } // 方略名、人名：一格一个
+      if (/^[a-zA-Z]\d*:/.test(t)) return; // 条件代号
       // 对象的中文键名当作数据，不译
       if (!(ts.isPropertyAssignment(node.parent) && node.parent.name === node)) add(node.text, at(node));
       return;

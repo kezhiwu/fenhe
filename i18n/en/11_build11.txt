@@ -1,0 +1,402 @@
+93dc5c8d	Two Villages, One Channel
+d4f7297a	After two months of drought, the channel shared by two villages outside {0} no longer carries enough water. The upper village dams it by night and the lower village breaks the dam, and there has been fighting. The two have intermarried for generations, and local officials cannot settle the dispute.
+80e513f1	Survey the channel in person and divide the water by households
+0b0ad763	The shares were fixed the same day
+6a87045d	Award the channel to the village that dug it
+6caf6239	Order the villages to settle it between themselves
+6368fca0	No agreement was reached by nightfall
+4f67a7cc	The Water Agreement
+39afea15	A stone now stands beside the channel outside {0}, listing the days on which each village may open its gate and signed “By order of {1}.” The villages have stopped fighting over the water and have jointly sent a basket of fish in thanks.
+961ef4ca	Accept the fish and send a jar of wine in return
+af5bdb12	Extend the arrangement to other districts
+7f035237	The Water Dispute Continues
+ac762854	The villages outside {0} failed to agree on how to share the water. Last night they clashed again and a man guarding the dam drowned. Both villages say it was too dark to see what happened.
+346b3b89	Station an official at the channel to divide the water daily
+ce5b110c	Give the ringleaders on each side twenty strokes
+25fa87d6	Winter Clothing
+36b1a6e2	Snow has fallen for five days, and people in {0} are freezing to death daily. The storehouse holds a stock of cloth set aside for new army uniforms in the spring.
+2639e252	Release the cloth to the people for the winter
+d20238fe	Open soup kitchens and leave the army's cloth alone
+6453c105	Military supplies are not to be diverted
+8b15bf75	Fire at Midnight
+c3ef9896	Fire broke out in {0} at midnight. It began in a bakery and, driven by the wind, had destroyed two streets by daybreak. The homeless are sleeping in the open and have asked the government for relief.
+e46618b0	Fund the rebuilding and widen the streets
+3c5385df	Widened streets
+53eb80d3	Open the granary to feed the homeless
+16a3404d	Exempt both streets from taxes for a year
+33dfca95	A Veteran's Petition
+689ff9cd	A veteran who lost a hand in the wars has walked eleven days to {0}. He asks for neither money nor land, only that the names of the fallen men of his company be put on record. There were thirty-one of them, and one name escapes him.
+734741f1	Carve the names in stone and leave one space
+e3ffb5ed	Keep him in camp to train recruits
+091fd916	Recruits trained by veterans
+5f72ce62	Give him money and send him home
+2ef48861	The Last Name
+8447b494	The one-handed veteran has returned to {0} with the last name. The mason has filled the empty space, and all thirty-one names are now on the stone.
+99647062	Receive him with wine
+06168040	Order the whole army to visit the stone
+9811657c	A Child at the Granary
+e3f187fd	The granary keeper of {0} has presented a seven-year-old child who, listening to the tally at the gate, pointed out that twelve sacks were missing. Three recounts proved the child right.
+48c18ab8	Pay for the child's schooling
+b32b2d8c	Reward the child with sweets and trace the missing grain
+fe4fbceb	Keep the child at the granary to help with the count
+decdf5e3	The Young Reckoner Returns
+ec768354	The child who once found twelve sacks missing at {0} is now grown, has finished school, and asks for an audience. After a look at the granary, the visitor estimates that it could hold forty more sacks.
+599e27ad	Retain for personal service
+8690baba	As a child, found a granary twelve sacks short
+87dadd3b	Send back to {0} to teach arithmetic
+228e7fbe	A Tiger at the Hunt
+d3a7592d	Late in the day's hunt a tiger sprang from the trees at {0}'s horse. {1}, the nearest, met it at once with only a bow in hand. The tiger was killed and no one was hurt.
+2a0a92d7	Present the lord's own sword before the company
+4929f8ca	Grant a reward and hunt less often
+030e7a0f	Remark that the tiger was already old
+322b79b3	A Caravan Robbed
+90efb8dc	A caravan was robbed outside {0}. Its goods are gone, only two men survived, and the wheel tracks lead into {1}. The garrison warns that pursuit across the border may cause an incident, while inaction will drive merchants from the road.
+b0ce55ce	Pursue them across the border
+7b5b38b9	Write to our neighbors and ask that the robbers be handed over
+2f29f676	Compensate the merchants and add patrols
+e4a48b08	Patrolled roads
+7a4d155d	Refugees from Across the Border
+9e6ec50d	Before dawn, more than three hundred people arrived outside {1} from {0}, bringing their elderly and their children, and asked to be taken in. Their leader says that taxes were collected there three times this year and that they left their homes for this reason.
+2c5b029f	Admit them and grant land and seed
+cb3b1977	Let them rest three days, then send them on with food
+3a7117cf	Return them to their place of origin
+e06540a5	A Claimant to Kinship
+d6ca780c	A man at the gate claims to be the long-lost younger brother of {0}'s father. He can state the number of steps at the old house and the name of the family dog. No one in the family remembers him, and no one can prove him false.
+13d108de	Acknowledge him as kin and grant him a house
+15e19375	Ask him the color of the dog
+2683a964	He gave no answer for some time
+24d4c171	Give him travel money and send him away
+2d0b89ce	The Kinsman Departs
+4d3840b9	The acknowledged kinsman left last night, and half the household silver is gone. His rooms were left in order, with a note on the table: “The old house has six steps. I did count them.”
+ab739299	Send men in pursuit
+eedf685c	Only two silver spoons were recovered
+1375c8c3	Have the steps of the old house checked
+af608dbb	There are indeed six
+c1be90da	A Gift Refused
+acdcbaf3	A cartload of valuables was sent to {0} by someone who hoped to obtain land outside the city. The gift was declined, and the cart was returned the next day with a pair of straw sandals added for the driver.
+00158b3d	Publicly commend the conduct
+7d014531	Identify the sender and impose a fine
+2a9e7edb	Send a larger gift of our own
+826f3f12	A Request to Travel
+d6914e46	A young person from {0} asks permission to travel and study how other lands defend their cities and work their fields. No date of return is given, and the roads are unfamiliar.
+c3638323	Provide a horse and a bag of provisions
+6110ca0f	Enlist the petitioner in the city garrison
+ee6b3efc	The Traveler Returns
+7413615f	The young traveler who left {0} years ago has returned with a scroll of drawings of foreign city walls and a bag of seeds unknown here. The horse died on the way, and four pairs of shoes were worn out.
+b0576ed6	Has traveled widely
+ce101808	Have the drawings of the walls copied first
+76817df9	Designs of foreign walls
+69322230	A Guest Star in the South
+a123c5e6	A new star has appeared in the southern sky, brighter than all others and strong enough to cast a shadow. The observers find no precedent in their records, and rumors of good and bad fortune are spreading in the city.
+a00e266e	Declare it a good omen
+e9e016a7	Order a nightly record
+8893a522	Forbid discussion of it
+a9ccd899	The Well Turns
+06978800	The oldest well in {0} has begun to taste of rust. No one who drank from it has fallen ill, but the residents have abandoned it and walk to the river for water every day. Rumors are spreading.
+f0dd2cfe	Dig a new well
+2f9a6287	Drink a bowl of it in public
+2004ea92	The taste was indeed poor
+693b304b	Send someone down to inspect it
+589c733d	An old suit of armor was recovered
+81319a33	A Children's Rhyme
+3bda2e34	The children of {0} have taken up a rhyme that mocks the official in charge of the city. Inquiries into its author have produced no name.
+e05b65b4	Replace the official
+feead7b3	Record the words and verify each charge
+0258ed78	Ban the rhyme
+65f99362	A Predecessor's Debt
+c795134b	A merchant has presented a deed for a large debt. The borrower was a former ruler of this land, and his thumbprint is still legible. The treasurer holds that the debt died with the debtor. The merchant answers that the granary pledged as security is still in government hands.
+7c8c168f	Repay the principal and interest in full
+939145b3	Creditworthy
+5f691f7c	Repay the principal only
+913d7cee	Refuse to recognize the debt
+f58be90e	An Untamed Horse
+c1b35e77	A man has brought a fine horse of a single color that has already thrown and injured four riders. He asks no payment and will give it to whoever can ride it. After watching it for some time, {0} asks to try.
+e8b1c989	Allow {0} to ride it
+8f4bd376	Thrown twice, successful on the third attempt
+fff79aec	Release it into the hills
+2287d406	Keep it for breeding
+489fde35	A Woman Physician
+e45e9f1e	A woman in {0} is skilled in childbirth and bone-setting and has cured more patients than all the city's physicians combined. The physicians have jointly accused her of having no recognized master and of testing her remedies by examining the dead.
+65d74970	Permit her to take students
+48488af1	Order the physicians to study under her
+852dbc0c	Forbid practice without a recognized master
+ad822f28	The Physician's Students
+926dd75c	The woman physician of {0} now has twelve students in various districts. Fever broke out in several places this year, but deaths were half those of earlier years. Residents propose a statue in her honor. She recommends repairing the well covers first.
+2439d382	Repair the well covers
+629a4743	Covered wells
+4b79fc40	Erect the statue
+dfcddc59	A Misdirected Envoy
+4a253429	An envoy has arrived in full dress with rich gifts and is reading a long address of congratulation. Partway through, the interpreter realizes that the country he was sent to lies another month's journey away.
+f2b12f70	Keep half the gifts and provide an escort
+2ee9d1a7	Accept the gifts and send rich ones in return
+1175e764	Entertain him and send everything onward
+53c066b8	A Divided Household
+b8db19b8	Two brothers in {0} are dividing their household. Everything has been settled except one plow ox. The case has gone on for three years and has been appealed level by level to {1}.
+4b98c8d1	Award the ox to the brother who fed it
+1580c2b5	Have the households keep it in alternate months
+114d0b49	Buy the ox and divide the money equally
+a5cb240b	The next day the brothers jointly bought another
+18b2f27f	Finds Beneath the Wall
+3825839f	Repairs to the walls of {0} have uncovered a mass of arrowheads rusted together. Beneath them lie many skeletons, all facing the same way. Neither the date nor the sides in the battle can be established.
+2693b7a4	Bury the remains properly
+761ab106	Melt down the arrowheads for reuse
+5327da6d	Refill the ground and continue the work
+50690b2e	A Birthday Without Gifts
+1046cde6	{0} is holding a birthday banquet and has announced that no gifts will be accepted. Each guest is asked only for one story of the past, with no mention of war or office. Many have come.
+8837d149	Attend in person and tell a story from childhood
+c56bd70a	Send a jar of wine
+89b8657d	Fail to attend
+f4cafa6f	Night Rounds
+07c41c4e	On a night inspection of the wall, {0} found a sentry asleep and {1} standing beside him, holding his spear. The man is said to have a newborn at home and not to have slept for three days.
+f8ad1b1b	Let him sleep
+91b8ba6f	Wake him and apply military law
+2c278944	Send a chicken to his home the next day
+9c153c5b	Undeliverable Letters
+2de78f80	More than a hundred letters have accumulated in camp, addressed to soldiers who have since been killed. The clerk asks whether they should be returned or burned, and notes that one mother still writes every month.
+2a3a251e	Send men to inform each family
+0a22967d	Reply to the mother in her son's name
+95a2db5c	Completed after three drafts
+ede6acf6	Burn them all
+b81257bb	New Wine
+9364aeef	{0} has sent this year's new wine, said to be the best in a decade. The jar arrived half empty, which the driver attributes to the state of the road.
+143e5226	Share it among the court
+37505b00	Inquire into the shortfall
+c071b7ca	Send a cartload of cloth in return
+c0c58cee	The Plank Across the Ditch
+6040ce22	A ditch separates the villages of {0} from those of {1}, and someone has laid a plank across it. In three years twelve families have intermarried over it, and the tax officers of both sides have taken no notice.
+25a24495	Replace it with a bridge
+ba674a85	Collect a toll
+b562071a	Remove the plank
+c2ea365d	The Mapmaker
+153050ff	A man caught drawing maps at {0} claims to be painting landscapes. His hills and rivers are accurate, and even a missing brick in the city wall is marked. His accent is that of {1}.
+5d736f12	Employ him as a mapmaker
+dcda19bf	Repair the wall and release him
+2429bd9b	Detain him and write to our neighbors
+f067e864	A Shortfall in the Granary
+4f3aad40	The granary of {0} is a tenth short, which the keeper attributes to rats. An inspection did find rats, all of them unusually thin.
+a90e3764	Dismiss the keeper and order repayment
+940c7886	Rebuild the granary
+0eefdf42	Rebuilt granary
+a6082fa0	Keep cats to catch the rats
+3abc7390	A season later the cats were thin as well
+a9ddfde3	A Collapsed Bridge
+f058eba0	The bridge outside {0} has collapsed again. Three villages take turns repairing it, and each claims to have done so last time. People going to market walk five miles around and have worn a new path across the fields.
+8918d93f	Fund a stone bridge
+cdd0e839	Stone bridge
+02153a5a	Require ten men from each village
+e34119a4	Adopt the new path
+3cc9bc02	The Ferry Disaster
+ba09db05	The ferry at {0} capsized and twenty-seven people drowned. The boat was meant for fifteen, but it was nearly dark and passengers had crowded aboard. The ferryman survived and awaits judgment.
+2d305fda	Build more ferries and enforce the limit
+2ccc1e3e	Take over the ferries and charge per passenger
+89fed0b0	Compensate the victims' families
+8fa58dd5	Debased Coinage
+59df6854	The coins circulating in {0} grow lighter by the day, and new ones float for a moment before they sink. Some traders now refuse them.
+9dbe6703	Recall and recast the coins
+65ec29fb	Full-weight coinage
+dd710d16	Hunt down the counterfeiters
+ffe99e77	Reduce the weight of official coins as well
+c5bc2943	A Leaking School
+7174da9e	The school at {0} leaks, and the teacher has moved the lessons under a tree. Woodcutters and herders stop to listen and now outnumber the enrolled students.
+78d5efad	Repair the school and continue the open-air lessons
+0457e34b	Build a larger school
+16229ecf	Exclude those who are not enrolled
+41222ae5	A Listener Under the Tree
+c6775f4c	A young visitor claims to have listened to the lessons under the tree at {0} while herding goats as a child, and can still recite the first three chapters. The rest was missed when the goats strayed.
+507ebbd2	Retain, and provide for the rest of the schooling
+d01c24fc	Attended lessons under a tree as a child
+1e819ee7	Send back to {0} to teach
+a550f8e5	The Masons Stop Work
+1f49d0c9	Work has stopped at the building site in {0}. The masons say that they have not been paid for three months, while the overseer says that the money was released long ago. It passed through the hands of four men.
+62e8e7b7	Pay the masons and investigate the four
+e65e664f	Promise payment at the end of the year
+6a4d0850	Halt the project and save the money
+2ce3706c	A Satirical Play
+3bd37917	A new troupe in {0} is performing a play about a foolish ruler whose walk and manner of speech resemble those of {1}, who is in the audience. The spectators are laughing.
+49d20d5a	Ask for changes to the role
+3917d105	Close the theater
+0e47de94	Abandoned Farmland
+62e2212c	A stretch of good farmland outside {0} has lain fallow since its owners fled four years ago. A wealthy neighbor asks to rent it, and discharged soldiers ask to be settled on it.
+98a5d726	Grant it to the veterans
+7e50bc24	Rent it to the wealthy neighbor
+bdeb86b2	Hold it another year for the owners
+609d989b	Shifting Boundary Stones
+5ca30342	The household that rents government land outside {0} holds more of it every year. Its boundary stones keep moving outward, which it blames on frost. The surveyor sent to measure the land was entertained there and came back drunk, without a register.
+aed7041f	Survey again under military escort
+15493ca3	Order payment of the back rent
+9a187662	Set the matter aside
+30cecd93	Assault on a Tax Collector
+aa0d6b54	A tax collector in {0} has been beaten and his grain measure smashed. It proved to have a false bottom that took a fifth too much each time. The eleven men involved have turned themselves in.
+bc398935	Release the eleven and arrest the collector
+c903f99e	Punish both sides
+6517b525	Apply the law on assaulting officials
+9bff540c	The Forgotten Prisoner
+6c0e9434	An old man has been held in the prison of {0} for so long that no one knows the charge. Insects have destroyed the case file, and he no longer remembers it himself.
+481a367b	Outside the gate he asked for directions
+4d11c196	Employ him as a prison keeper
+e9f501f7	Review every case on file
+83e0d122	Lights in an Empty House
+6d2bc57e	Lights are often seen at night in an empty house in {0}, and the residents believe it haunted. A search found only a scholar who had been using the desk to copy books for three years.
+bbfdb518	Give him the house and the desk
+000882ed	Ask what he is copying
+65d35224	He answered that he would know when it was done
+3f810828	Evict him and seal the house
+c6b9f549	Moving the Market
+2a6674d6	The market of {0} is too crowded for carts to pass. Residents of the east and west sides each want it moved to their quarter, and the fishmongers want it near the water. The dispute has gone on for a month.
+31ccd7b0	Establish two markets
+4ab30a37	Two markets
+0e4c0a98	Decide by lot
+69d8b94d	Move it to the waterside
+7e643ae0	A Leak in the Palace
+25dfcf25	The palace at {0} leaks. After three days of inspection, the master of works reports that the whole roof must be replaced and recommends repairing the front hall and the connecting gallery as well.
+6d9af2a0	Approve all of the repairs
+7718ee23	Repair the leak only
+6634e56c	Move the bed
+daa31de3	Government offices elsewhere economized in turn
+42107bc0	A Vigil for Rain
+1c1b16c4	{0} has had no rain for more than forty days. Its magistrate has been sitting in the open sun, vowing not to rise until it rains. On the evening of the third day, clouds began to gather.
+89af9c04	Have a parasol sent to him
+ac8f4e14	Dig irrigation channels
+26622a0f	Remit one season's rent
+c2c5c6a0	The Portrait
+f59153c2	A painter has completed a portrait of {0} so faithful that it includes the signs of fatigue. No one present ventures an opinion, and the painter asks whether it should be altered.
+9f3bfab6	Hang it as it is
+ec138460	Commission a more majestic version
+cbde5b3c	Store it for posterity
+ef17ad0a	The Gate Closed Early
+42f76602	The gate of {0} was closed earlier than usual, shutting out carters and firewood sellers, and a woman gave birth in the gateway. The gatekeeper cites the standing rule that the gate closes at sunset.
+6cd9f3be	Give the child a name
+079ec5e3	Keep the rule and add a small side gate
+0f455fa6	Punish the gatekeeper
+7035a055	An Old Tree in the Road
+3bc3e4b5	A highway is planned through {0}, and an old tree, said to predate the city, stands on its center line. The builders ask to fell it and the residents ask to keep it.
+17a07b65	Route the road around it
+420e7500	Fell it and keep the road straight
+59ea81b8	Straightened road
+f139e8ba	End the road at the tree
+1c836124	The Village Sacrifice
+1492dbc5	After the sacrifice to the god of the soil at {0}, the meat is divided, which usually leads to quarrels. This year a young person did the cutting, so evenly that no household objected, and the elders consider the youth fit for greater duties.
+a7c90e2d	Summon the youth
+a356bc8f	Once divided the meat at the village sacrifice
+f3337912	Send wine and join the celebration
+5513c1f3	Appoint the youth to manage the county granary
+b6262a28	Vengeance at the Post Station
+6264d5be	A woman of {0} lost her father to a murderer and her three brothers to illness, and the killer held a feast to celebrate. She kept a blade in her cart for more than ten years, killed him in front of the post station, and surrendered at the county office. The magistrate offered to abandon his post and flee with her, but she refused.
+13c3689a	Pardon her and honor her with a stone tablet
+63a4cc4d	Commute the death sentence according to law
+daaa10de	Replace the magistrate
+e874e335	Anonymous Placards
+91a74f18	Overnight, placards appeared at the county office, the market and the gates of {0}, listing cases in which the registrar took bribes and altered judgments. The handwriting is excellent. The registrar read them and has reported sick.
+fdc7104f	Investigate each charge
+4e869221	Trace the writer
+7b52b3db	Remove and burn them all
+7325f0b3	Return to the Registers
+f93dce29	{0} reports that more than three hundred households have come down from the hills and asked to be registered again. They evaded levies for nine years, and their first question is whether nine years of rent will be collected.
+2ee6b7ce	Cancel the arrears and exempt them for two more years
+a49b9793	Tax them as new households
+f4c28326	Collect half of the arrears first
+419c9948	An Elixir Presented
+b4037778	An alchemist who claims to be one hundred and sixty years old and to have met Emperor Guangwu presents a pill that he says prevents aging. {0} points out that most of the man's teeth are gone.
+88c0d63c	Take the pill
+afc4dfa8	Have the alchemist take it first
+060b00ef	The next day the alchemist was gone
+dd558a83	Employ him to smelt iron
+e0ba15de	Elixir Poisoning
+6bb6c02e	{0} has recently suffered from a dry mouth, trembling hands and sleeplessness. The physician examined the remaining powder, found mercury in it, and advises stopping at once.
+d353236b	Stop the elixir and rest for a season
+7699c3a4	The ruler convalesces
+95b2f4d2	Have the alchemist arrested
+ba7cbe61	Another man was brought in, who also claimed to be one hundred and sixty
+ead68689	A Sword from the Well
+f84a308c	A sword without a trace of rust was found while digging a well in {0}. Seven characters are inscribed along the blade, and three are still legible. Experts judge the sword excellent and the inscription auspicious.
+f3cf0705	Buy it and wear it
+f094ca8a	Buy it for {0}
+af2b409b	Decline to buy it
+4592e94c	A Game Before Departure
+b51ad4f3	The army is about to depart when a guest calls on {0} for a game of go. The carriages are waiting, yet the host plays calmly and without a change of expression. The guest breaks off the game and declares that the campaign will succeed.
+991d2f97	Let the story be told
+041bd2af	Forbid games before a campaign
+331df556	Ask the guest to finish the game
+7c95e46f	It ended in a draw
+c20f463f	Recovering Lost Books
+4f27e176	During the wars, the city's bamboo books were burned as fuel and its silk scrolls cut up for tents. A collector has been buying surviving texts from the people, most of them incomplete.
+7172a70f	Fund a wide search for books
+4916f7bb	Have three copies made and kept in separate places
+d9e45028	Postpone it until the wars are over
+f0125f5c	A Magistrate Detained
+1f1a06d1	The magistrate of {0} has completed his term, but the people have blocked his carriage and lain down in the road to keep him. The messenger with the transfer order awaits a decision.
+f4807e27	Let him stay with a higher salary
+d226e815	Bring him into the lord's own staff
+1d0eadb6	The people blocked the road to keep this magistrate
+26d52154	Order his successor to come and see
+c6eae9df	The Fallen Return
+881dc01b	Four carts have brought the dead back from the front. The roll shows seven who cannot be identified. The people of {0} came out to meet the carts and walked beside them.
+7a34a7dd	Pay to have each man brought home
+4b4e93f9	Bury the unidentified together with seasonal rites
+a7d73570	The war comes first; keep it simple
+aba007f6	Trampled Wheat
+3bf43383	As {0}'s troops passed {1}, the commander's own horse took fright and trampled a wide stretch of wheat. A standing order makes this a capital offense.
+add6e455	Accept a cut lock of hair in place of the head
+d19a4963	Carry out a public punishment under the order
+f02b8af0	Compensate the farmers threefold
+29ef0b90	A Note in the Register
+3d2201bb	The officials sent to survey land at {0} have reported back. Inside the neat register is a slip of paper: “Others may be questioned. These households may not.” It appears to have been meant for their colleagues.
+e338da7a	Investigate the households named
+6d49c2cb	Keep the register and return the note
+a1c8900c	Send other officials to survey again
+2b76435c	The River God's Bride
+3ae222e7	The shamans of {0} claim that the River God will take a bride this year. They have collected money from every household and chosen a young woman, who is being kept in a new house by the river. Most of the money goes to the shamans and the village elders.
+82d16910	Order the shaman into the river to announce it
+634d90bd	None came back, and the elders were sent to hurry them
+af688607	Free the woman and make the usual offerings
+aa9b7c6a	Let it proceed
+9cc08b3f	The Monthly Appraisal
+09e0261e	A noted scholar appraises men of the day on the first of each month, and his verdicts make or break reputations. This month he gave {0} only four words, and the literati are debating whether they were praise.
+8ebdc038	Ask what the verdict was
+d28b020c	“May yet improve, perhaps”
+b47e678e	Invite him to appraise the ruler as well
+c206f4fe	Forbid such appraisals
+c9f47c64	A Diplomatic Translation
+b9b2fff0	A neighboring envoy spoke insultingly, and the interpreter rendered his words as a greeting. Those present who knew both languages said nothing. After the envoy left, the interpreter disclosed the original and explained that a faithful translation might have led to war.
+b14c8ed8	Reward the interpreter
+2364ac15	Have the original words recorded
+3f1357b8	Sealed and shown to no one
+69e2b8b4	Employ an interpreter who translates faithfully
+e5bbe612	@skip
+16fb9ddd	{0} Support {1}
+c3fc9158	{0} Loyalty {1}
+9d036ac1	{0} has entered our service (Com {1}, Mar {2}, Int {3}, Gov {4})
+400dcde6	{0} enters our service: {1}
+a34801ad	@skip
+8e56f2e1	@skip
+e994e9db	@skip
+d51dd8d1	@skip
+4170cd50	@skip
+7258cbce	{0} begins. {1}See the report
+f44ed769	A mission can be begun
+b25a509d	Locked
+f009e6ba	Events from history and the Romance depend on where people are, whether they are alive and who is at war. If someone is absent or a place has changed hands, an event does not occur or takes a different form. Dated events come at their historical time; ordinary events are spread evenly over the whole game. The consequences are listed under each option.
+dd1af89e	{0} has reached {1}; first assault in {2} days
+90a4a9fa	{0} is advancing on us from {1} directions: {2}{3}. The nearest force is {4} days away
+7619e37b	Built this month: {0}
+0393f674	{0} works finished this month: {1}{2}
+d35a7e21	Time advances day by day and can be paused at any moment. Sieges make one assault every ten days, Coin and Grain are settled at month's end, and matters of people at the end of each [[season|season]]. The codex holds every entry.
+77395d29	Siege {0}%, {1}
+99beba6d	next assault in {0} days
+17214aeb	assault today
+28c8beb9	assaulting {0}, {1}
+0e819224	{0}: {1}. Lost {2}, killed {3}
+3b677f1c	An army before the walls attacks once every ten days, on a different day for each city. When the attacker prevails, siege progress accumulates, and the city falls when it is full. With twice the defenders' numbers, progress advances a little at every attack even without success.
+89f0eaf4	Time passes day by day and can be paused or changed in speed at the lower right; orders can be given while it is paused. Armies march by distance, about thirty li a day for a large one. Sieges make one attack every ten days, on a different day for each city. Grain, coin and pay are settled at the end of each month; construction, population and statecraft on a fixed day of the month for each city and realm; schemes, overtures and appointments at the end of the season. One third of any figure given “per season” is applied each month.
+0f961826	The highest stage has been reached
+9a8f1d27	{0} begins stage {2} of {1}
+19a79290	{0} (stage {1})
+c43436c4	{0} completes stage {2} of a great work: {1}
+6dbaf2e6	Stage {1} of {0} has been completed after several years of work. {2}
+d2fcea8f	{0}, stage {1}
+3e96f0a7	Only one can be under way at a time. Coin and Grain are paid season by season, and work stops when they run short. The effect of a finished work is permanent, and further stages can be added.
+6ab46a26	Stage {0} done
+50afb503	When finished: {0}
+7303c724	Go further
+af3dffd0	With fifteen commanderies, great works may be undertaken: canals, coinage, the Long Wall, the state history. One at a time, paid for each season in coin and grain according to [[pop|Population]]; if payment fails, work stops. [[order|Support]] falls while work is under way, and the effects are permanent once it is finished. A finished work can be extended through four stages, each costing more and adding more.
+0fd31314	Departed at dawn the next day

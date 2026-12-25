@@ -1,4 +1,5 @@
 // 起居注：一局之中的大事、历年疆域、行事的分寸。终局时据此写史评、上谥号。旧存档没有这些，写不出的就略去。
+import { hanSeat } from './spheres';
 import type { BattleReport, FacId, GameState } from './types';
 import { char, countiesOf, dateOf, facName, yearOf } from './util';
 
@@ -22,7 +23,7 @@ export const tallyOf = (st: GameState, k: TallyKey) => st.tally?.[k] ?? 0;
 const seatsBy = (st: GameState) => {
   const n = new Map<FacId, number>();
   // 附庸的郡算在宗主名下
-  for (const c of st.counties) if (c.kind === 'seat' && c.owner !== 'none') { const o = st.facs[c.owner]?.overlord, f = o && st.facs[o]?.alive ? o : c.owner; n.set(f, (n.get(f) ?? 0) + 1); }
+  for (const c of st.counties) if (hanSeat(c) && c.owner !== 'none') { const o = st.facs[c.owner]?.overlord, f = o && st.facs[o]?.alive ? o : c.owner; n.set(f, (n.get(f) ?? 0) + 1); }
   return n;
 };
 export const avgOrder = (st: GameState, f: FacId) => { const cs = countiesOf(st, f); return cs.length ? cs.reduce((s, c) => s + c.order, 0) / cs.length : 50; };

@@ -30,7 +30,7 @@ ae4baa7b	New City of Hefei
 9e1a0fbe	Grand Transport Canal
 43b59a38	Three hundred li of canal watering twenty thousand qing, linking the Huai and Ying for grain barges
 04365671	Lingyun Terrace
-aa18170a	Twenty-three zhang high, its towers exquisite; a drain on the people and the treasury
+7467b405	Twenty-three zhang high, with elaborate towers; built at very great expense
 # traits
 4f81005f	Valiant
 c784bf6c	As general: attack strength +8%
@@ -57,23 +57,23 @@ dfe1ec92	Proud
 c607e600	Ambitious
 1d7ba4b3	Loyalty −10
 # people notes
-c17597d8	Of the Han imperial clan; beaten again and again, he always rises
+c17597d8	Of the Han imperial clan; recovered from repeated defeats
 aa2e92d4	Close as a brother to Liu Bei and Guan Yu
 8508e893	Spent his family fortune to back Liu Bei
 dd47c74e	Liu Bei's adopted son
 ef3564ce	Lives in seclusion at Longzhong, likening himself to Guan Zhong and Yue Yi
 d29c349f	The Fledgling Phoenix
-35c8bd48	Of the five brilliant Ma brothers, White Brows was the best
+35c8bd48	Of the five Ma brothers, “White Brows” was judged the best
 108ace7d	Of Ji County in Tianshui
 822b8064	A chieftain of Nanzhong
 b8499c2d	Cao Cao's adopted son
 00576164	The Yellow-Bearded Boy
 71da499f	Talent of eight measures in ten
-13b22910	A stammerer of great vision
+13b22910	A stammerer with a gift for strategy
 b75d6a90	After three days apart, look at him anew
 f0ed44e9	Sun Ce's younger brother
 7b0c2255	Of the Lu clan of Wu
-e4a51c1d	Served Huang Zu, who never gave him his due
+6a62784e	Served under Huang Zu, who did not value him
 5638ac8d	Liu Biao's eldest son
 103ab4ce	Liu Biao's second son, born of Lady Cai
 39f0b009	Zhang Lu's younger brother

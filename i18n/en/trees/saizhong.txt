@@ -1,0 +1,165 @@
+# The realm of the Western Satraps was founded by Shakas, with its capital at Ujjain and its harbor at Barygaza. Its ruler is called Great Satrap, and his coins give the year and his father's name. The third volume has three exclusive routes: lord of the western sea, the southern road once more, or a realm of polished speech. The fourth covers Pratishthana, Malava, Barbaricum, Tagara and the Persian Gulf.
+M Peace in the House | How well the Great Satrap agrees with the satraps, his brothers, uncles and nephews. Above 50, succession and service gain by it; below 50, both suffer.
+A The Year's New Coins | At the new year silver is struck with the date, the names of the Great Satrap and the satrap, and the names of their fathers.
+A Tithe on the Ships | Foreign ships at Barygaza give a tenth. Half of it goes to the Great Satrap, and the satraps have no share.
+A Repair of Lake Sudarshana | Clear the lake and mend the dam out of the treasury, with no new tax and no forced labor. | The Lake Is Full
+O Satrap | A brother or son of the Great Satrap, next in line for his seat.
+O Minister of the Lake | Suvishakha, a Pahlava who governed Anarta, repaired the dam and took no bribe.
+O Master of the Pilots | Fishermen in the king's service go out in big boats and bring foreign ships in through the shoals.
+== Lords of the Shakas | They beat the king of the southern road twice, mended a lake alone, and put dates on their coins | before 184
+* a0 The Western Satraps
+" The Shakas came from the north and first held the southwest for the Kushans. Later they stood alone and still called themselves satraps. They were at their height under Rudradaman, who said that he had won the title of Great Satrap himself and had it from no one.
+* a1 The King of the South Beaten Twice
+" The rock at Girnar says that Rudradaman twice beat the Satavahana lord of the southern road “in fair fight, and on account of the nearness of their connection did not destroy him.” His daughter was married to a Satavahana prince. The two countries have gone on quarreling over Nashik ever since.
++ Won in Fair Fight
+* a2 Lake Sudarshana
+" Lake Sudarshana lies below Mount Girnar and was built under the Mauryas. In the year 72 a storm tore a breach of four hundred and twenty cubits in the dam, and all the ministers said that it could not be mended. Rudradaman paid for it himself, with no new tax or labor, and made it three times as strong as before.
++ Three Times as Strong
+* a3 Barygaza
+" A Greek book of sailing says that the gulf of Barygaza is full of shoals and that the tide comes in with a noise like an army heard from far off. The king pays fishermen to meet ships at the mouth in big boats. They take them in tow, go up with the flood, and lie at anchor through the ebb.
++ Up with the Flood
+* a4 Great Satrap and Satrap
+" The ruler is called Great Satrap and his heir satrap. Each strikes his own coins and puts his father's name on them. The seat usually goes to a brother, and when there are no more brothers, back to the eldest one's son, so that several men may hold it in one generation.
++ One Ruler and One Heir
+* a5 Words on the Rock
+" The inscription at Girnar is in Sanskrit, the first long royal text in that language on stone. It says that Rudradaman knew grammar, music and logic, and that he vowed to take no man's life as long as he lived, except in battle.
++ No Killing Except in Battle
+* a6 Interest from the Weavers
+" A cave at Nashik records that Ushavadata put three thousand coins with the guilds of weavers, two thousand at one percent a month and one thousand at three quarters of one percent, and that the interest clothes the monks. He also set boats on the rivers and let travelers cross for nothing.
++ One Percent a Month
+* a7 The Shaka Era
+" Jivadaman was the first to put the date on the back of the silver coins. The era begins with the rule of the Shakas, a little more than a hundred years ago. No history of the country has come down, and later ages know its line of rulers, more than three hundred years of it, only from the dates on the coins.
++ The Year on the Back
+== Uncle and Nephew | Rudrasimha and Jivadaman dispute the seat, the army of the south returns, and Ishvaradatta starts a new count of years
+* b1 Uncle or Nephew
+" Rudrasimha has taken the place of his nephew Jivadaman as Great Satrap, and Jivadaman has gone back to being satrap. The names on the coins keep changing. The commanders ask for a rule. The seat may pass from brother to brother and then back to the eldest line, or from now on from father to son.
+1 Brother to brother, then the eldest line | Back to the Eldest Line
+2 Father to son, and the brothers to the provinces | Brothers in the Provinces
+* b2 The Pilot Boats
+" There are two kinds of pilot boats, both broad and with many oars. They are now raised to forty in number, lie at three places by the mouth of the gulf, and carry lights at night. When a foreign ship is lost on the shoals the king pays half, and so the Roman traders are glad to come the extra distance.
++ Lights at Night
+* b3 Abhira Generals
+" In the year 103 the Abhira general Rudrabhuti, son of a general, had a well dug at the village of Rasopadra for the good of all creatures. The Abhira were herdsmen and ride well, and the satraps' armies are coming to be made up mostly of them.
++ Herdsmen on Horseback
+* b4 The Army of the Southern Road
+" The Satavahana king Yajna Sri means to win back the coast that his fathers lost. He marches north, takes the hill passes, and closes in on Nashik. In the caves his men cut new inscriptions over the words of the old satrap's son-in-law.
++ The Old Words in the Cave
+- The Coast Is Lost
+! A neighboring state sends an army
+* b5 Coins with Greek Letters
+" The book of sailing says that old coins are still in use at Barygaza, with Greek letters and the heads of kings who came after Alexander. The satraps' coins copy them. There are Greek letters all round the king's head, but the men who make the dies have long been unable to read them and keep only the shapes.
++ Only the Shapes
+* b6 Wine on the Ships
+" Ships from the Roman world bring Italian wine, silver vessels, coral and singing boys, and much of it is marked as a gift for the king. The satraps say that all the profit of the harbor goes to Ujjain, and ask to share these things with the Great Satrap.
+1 Share by the names on the coins | Shared by Name
+2 Turn it all into silver for the lake | The Treasury of the Lake
+* b7 The Seal of Prabhudama
+" A seal found at Vaishali reads: great queen Prabhudama, daughter of the Great Satrap Rudrasimha, sister of the Great Satrap Rudrasena. Her husband's name is not known. Suitors have now come to Ujjain, and it must be settled where she goes.
+1 To the kingdom on the Ganges | The Seal at Vaishali
+2 To the kingdom of the southern road | A Second Marriage in the South
+* b8 Sluices of the Lake
+" The lake used to have one outlet, which ran over in wet years and dried up in dry ones. Three gates are now cut in the rock and opened by the marks on a stone post below the hill. The keepers hold their work from father to son, and send the record of the water to Ujjain at the end of the year.
++ Three Gates
+* b9 Year One of Ishvaradatta
+" Ishvaradatta, an Abhira general, seizes the mint at Ujjain and calls himself Great Satrap. He puts no Shaka year on his coins but “year one” and “year two.” Scholars do not agree when this was. They know only that no coin of a third year has been found.
++ No Coin of Year Three
+- Another Count of Years
+== Sea, Hills and Letters | Three exclusive routes: lord of the western sea, the southern road once more, or a realm of polished speech
+* c1 Lord of the Western Sea
+" The Kushans have lost their west, and there are few troops at Barbaricum on the mouth of the Indus. The merchants of Barygaza say that whoever has both harbors will have every ship from Rome and Persia on the satraps' coast, whatever the wind.
++ Both Harbors
+* c2 The Shallow Sea of Kachchha
+" Between Barygaza and the Indus lies a shallow sea, water at the spring tides and salt flat in the summer drought, where no big ship can go. A hundred flat boats are built to carry troops in the rains, and in the dry season horsemen ride across the salt. Both ways are used.
++ Two Ways Across
+* c3 Five Grades of Cotton
+" Cotton does well on the black soil, and there are weavers in every village between Ujjain and Barygaza. The guilds sort cloth into five grades and weave a mark at the head of each piece, so that Roman and Persian traders know the price from the mark and need not unroll it.
++ The Price by the Mark
+* c4 Battle at the Mouths of the Indus
+" The Kushans send an army down the river from Multan and make Patala their base. They burn the cotton stores at the coast and send horsemen round the north of the shallow sea toward Girnar. The keepers of the sluices are the first to see the dust.
++ The Shallow Sea as a Moat
+- The Cotton Stores Burned
+! A neighboring state sends an army
+* z1 Master of Two Harbors
+" Lights burn every night along the coast from Barygaza to Barbaricum, and foreign ships no longer need a pilot. The silver of the Great Satrap is taken at the mouths of both rivers, and the traders of Persia and Arabia keep their books by its years.
++ The Mouths of Two Rivers
+* d1 The Southern Road Once More
+" The Satavahana line is dying out. Its generals each hold a piece of the country, some as kings and some with coins of their own. The men of Ujjain say that it was spared for the sake of kinship, that the kinship is now at an end, and that the south should be taken before others take it.
++ The Kinship at an End
+* d2 The Naneghat Pass
+" There are only a few ways up from the coast to the plateau, and Naneghat is the chief of them. The rock beside it lists the cattle and gold given by a Satavahana queen. Posts are now set on the pass and steps cut in the rock, so that oxen with cotton and elephants with corn can both get up.
++ Steps in the Rock
+* d3 Terms for the Generals
+" Of the old Satavahana generals the Abhira hold the country east of Nashik, the Ikshvaku Dhanyakataka, and the Chutu Banavasi. Envoys offer each the title of satrap. He may keep his land and pay half of what it yields, and whoever refuses will have all the others against him.
++ The Offer of a Title
+* d4 Battle on the Plateau
+" The generals of the south hate one another, but when they hear that Shaka horsemen are over the hills they all bring their elephants to Pratishthana. There is little water on the plateau. The horses have not drunk for three days, and the elephants stand along the river and wait.
++ The South Beaten a Third Time
+- No Water for the Horses
+! A neighboring state sends an army
+* z2 Lord of the Southern Road
+" From Ujjain down to the Krishna every barrier on the road carries the Shaka year. The old words of the Satavahana and those of the satraps both remain in the cave at Nashik. The Great Satrap orders that neither may be cut over again, and has the news of this year added at the end.
++ Every Barrier on the Road
+* e1 A Realm of Polished Speech
+" The Brahmans' books of law count the Shakas among warriors who have lost their rites. Since Rudradaman the satraps have studied Sanskrit and taken their place among the kings by letters. The scholars of Ujjain ask for more schools, so that rulers from abroad may become the home of the polished tongue.
++ A Place Won by Letters
+* e2 The Greek Book of Stars
+" It is said that in the year 71 a man called Lord of the Greeks put the star book of his country into Sanskrit, and that another later turned it into four thousand verses. The twelve signs and the names of the seven planets came to India in this way, and the calendar makers of Ujjain use them.
++ Four Thousand Verses
+* e3 The City of Noon
+" The astronomers of India count their longitudes from the line that runs north and south through Ujjain. Noon at this city is the standard, and other places add or take away. A gnomon is now set up north of the town. A conch is blown every day at noon, and the market stops to rest.
++ The Conch at Noon
+* e4 The Taunt of Lost Rites
+" A Brahman recites the law books in the market: Shakas, Greeks and Parthians have all lost their rites and should not be anointed. The satraps are angry and want him seized. Most of the teachers in the schools are his pupils, and they shut their doors and stop teaching.
++ The Man Left Alone
+- The Schools Shut
+* z3 Lord of the Polished Tongue
+" One after another the kingdoms give up the common tongue on their stones and write Sanskrit, and most of them take the rock at Girnar as a model. From the Krishna to the snow mountains, scholars who cannot follow each other's speech use it to talk, and all of them know that it was a Shaka king who began this.
++ The Rock as a Model
+== Harbors and Passes | Pratishthana and Tagara in the south, Malava in the north, Barbaricum and the Persian Gulf across the water
+* f1 Pratishthana
+" Pratishthana, on the Godavari, is the old capital of the Satavahana. The book of sailing puts it twenty days south of Barygaza, and says that carnelian comes down from there by wagon, through great tracts without roads, to the sea.
+? Hold Pratishthana, or bring relations with the Satavahana to 40
++ Twenty Days' Journey
+* f2 Malava
+" The Malava and the Yaudheya have no king and hold the road north of Ujjain. The rock says that Rudradaman broke the Yaudheya by force, but he never held their land, and merchants going north and south still pay toll to both peoples.
+? Hold Malava, or reach 800 Prestige
++ Tolls of the Northern Road
+* f3 Barbaricum
+" Barbaricum stands at the middle mouth of the Indus, with a small island before it and the old Shaka capital behind. When the book of sailing was written it belonged to Parthian princes who were always driving each other out. Now it is the harbor of the Kushans.
+? Hold Barbaricum, or bring relations with the Kushans to 40
++ Old Land of the Shakas
+* f4 Tagara
+" Tagara lies ten days east of Pratishthana, and plain cloth and muslin are both gathered there. The town has carvers of ivory. Their figures of women have gone as far as Italy, and one was left in the city that was buried under the ashes of a volcano.
+? Hold Tagara, or reach 900 Prestige
++ Carvers of Ivory
+* f5 The Persian Gulf
+" Ships that sail west from Barygaza along the coast come to Omana and the Persian Gulf. They take copper, sandalwood and teak, and bring back pearls, purple, wine, dates and slaves. The king of Persia sends men here too, to buy and sell horses.
+? Hold Omana, or bring relations with Persia or Parthia to 40
++ Teak and Pearls
+* f6 The Agate Pits
+" Agate is dug between Ujjain and Barygaza and baked in fire until it turns red. Craftsmen grind it into beads and cups for which Roman nobles pay a great deal. The families at the pits are now put on a list, freed from service in the army, and asked for a hundred finished pieces a year.
++ Stone Baked Red
+* f7 Rest-Houses
+" Ushavadata built square rest-houses with food and lodging at Barygaza, Dashapura, Govardhana and Shurparaka, and gave a stem of thirty-two thousand coconut palms. Half of the houses have fallen in. Each satrap is now to repair one.
++ Four Square Houses
+* f8 Horses of Kachchha
+" North of the shallow sea is Kachchha, grass and salt together, where the horses are small and bear thirst well. The Shakas used to bury horses with their dead, and after a hundred years in the south the satraps' coins still show a man on horseback. The towns along the coast are now to keep horses against the day they are needed.
++ Horses That Bear Thirst
+* f9 The Abhira Take a Crown
+" A cave at Nashik has an inscription of the ninth year of King Ishvarasena, the Abhira, son of Shivadatta, and his heirs began an era of their own. Most of the satraps' soldiers are of his people, and now they leave in companies for the new king.
++ The Abhira Return
+- Half the Army Gone
+* z8 The Western Half of India
+" The lands named on the rock, Avanti, Anupa, Anarta, Surashtra and Sindhu, are again under one master, and the border has gone south over the Godavari and east to the land between the rivers. The coins of the Great Satrap still do not call him king. They give the year and his father's name.
++ Still No King on the Coins
+* z9 Three Hundred Years of Coins
+" The mint of Ujjain strikes its coins every year, and the names of fathers, sons and brothers follow one another without a gap. The water book of the lake, the ship book of Barygaza and the years on the coins all agree. For thirty years no uncle has quarreled with a nephew.
++ The water book, the ship book and the coins all agree
++ Not a Year Missing
+V The seat of Great Satrap went from brother to brother and back to the eldest line.
+V The profit of the harbor was shared by the names on the coins.
+V Prabhudama was married into the kingdom on the Ganges.
+V Prabhudama was married into the kingdom of the southern road.
+V Lights burned every night at Barygaza and Barbaricum.
+V Every barrier on the southern road carried the Shaka year.
+V The kingdoms took the rock at Girnar as the model for their stones.

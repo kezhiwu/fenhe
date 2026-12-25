@@ -1,0 +1,77 @@
+29603446	The finest cavalry of the Cao army. Vacancies are filled from among the captains of a hundred. At Changban they pursued the enemy more than three hundred li in a day and a night.
+b3e56163	Picked troops of Liu Bei who wear plumes of white yak tail. Zhuge Liang called them the best soldiers of the west.
+8a658a2b	The Trap-Breakers
+10d55703	Gao Shun's command, some seven hundred men and called a thousand. Their armor and weapons are kept in perfect order, and nothing they attack holds.
+a055fa8d	The White Horse Volunteers
+d80927a2	Picked archers, all mounted on white horses and drawn up on both wings. The Wuhuan warned one another to keep clear of the Chief Clerk on the White Horse.
+006fadf4	The First-to-Die
+9ac5861a	They lie still beneath their shields until the enemy horse are a few dozen paces off, then rise together and shoot with powerful crossbows.
+eb8e8e61	Known for the great horses of Liang. Qiang and Han serve side by side, and in that country even the women can fight with the bow.
+3af94014	Danyang Foot
+cf3331b6	Danyang is a land of steep hills and tough people. Cao Cao, Liu Bei and Tao Qian all recruited here.
+fa5d0785	Yellow Turbans who surrendered and were kept together as an army of their own. They obey only the one who took them in.
+487adab8	The Matchless Flying Army
+e563248f	More than ten thousand households of tough Qiang from Nanzhong, moved to Shu and formed into five corps. Nothing could stand before them, and they were called the Flying Army.
+4c407958	The Grand Repeating Crossbows
+f73bca29	A repeating crossbow made by Zhuge Liang. It shoots ten bolts at once, each of iron and eight inches long.
+29c255c0	Picked troops of Wu, named for relieving their lord's cares in times of danger.
+ce6d0c63	The Dongzhou Troops
+5e61335f	Tens of thousands of households fled from Nanyang and the capital region into Yi Province, and its governor enrolled them as soldiers. They are on bad terms with the great clans of the province.
+bd0f3794	Bing Riders
+18fc75c8	Bing Province has long been at war with the Xiongnu, and its people learn to ride and shoot from childhood.
+b974c9af	The Tiger and Feathered Guards
+82c25aab	The guard of the Son of Heaven. The orphans of the fallen are brought up by the guard and trained in the five weapons; they are called the Orphans of the Feathered Forest.
+9dfbd324	Picked fighters of the Yellow Turbans who drink charmed water and firmly believe that it protects them from weapons.
+6a0e1230	The Rattan Armor
+27cfd602	Their armor is of rattan steeped in oil. Blades and arrows hardly pierce it, and it floats, but it cannot resist fire. (From the Romance of the Three Kingdoms)
+87dfa5ee	The Praetorian Guard
+324d8933	Stationed just outside Rome and paid three times as much as legionaries. They guard the emperor, and have more than once deposed or chosen one.
+4e10d19f	The Danube Veterans
+c1c7a4e2	Legionaries who have long guarded the frontier rivers and can fight in formation on the ice.
+7065e378	The Dalmatian Horse
+52edc8d6	Gallienus gathered the cavalry of every army into a single force stationed at Milan, ready to ride wherever it was needed.
+3a59465b	Armored Camels
+1b43dc62	Rider and camel both wear scale armor. Horses cannot bear the smell of camels and often take fright.
+521fc7f5	Desert Archers
+18ae5aa5	Archers of Palmyra and Osrhoene in Roman service, who guard the wall in Britain and the edge of the Sahara.
+be45d6f9	Ten thousand men. Losses are made good at once, so that the number never changes. The name goes back to the time of Cyrus.
+f075c6d2	The Cataphracts
+8633bb72	Man and horse are covered in armor with only the eyes showing. A Roman historian compared them to statues of bronze.
+4790c16f	Kushan War Elephants
+33766f47	A wooden tower on the elephant's back carries two archers. Kushan coins also show the king riding an elephant.
+e9548c29	The Yuezhi Lancers
+8445dcf0	Their ancestors moved west from Dunhuang to the Oxus. They have been skilled horse breeders and mounted archers for generations.
+fdc830c3	The Royal Elephant Stables
+ba2e3a3f	The Arthashastra says that a king's victory depends above all on elephants. They are used to break lines, trample camps and batter gates.
+217c2b84	The Guild Companies
+98f2fe0e	Armed companies kept by the guilds of weavers, oil merchants and goldsmiths. In peace they escort caravans, and in war they are hired by the king.
+e0281a48	The King's Champions
+0c09050c	Before a campaign the king gives them flowers of war. A warrior wounded in the back holds it a disgrace and starves to death facing north.
+484632fe	The Queen's Spearmen
+eed3a6b6	The queen's halls and towers are strongly fenced with palisades, and armed men are always on guard.
+fa400c82	The Iron Arrowheads
+dce2112a	Their wooden bows are short below and long above, and their bamboo arrows are tipped with bone or with iron from Byeonjin.
+3f35d82a	The Iron Horsemen
+689fc482	Man and horse wear armor of iron plates. They are pictured in the wall paintings of Goguryeo tombs.
+a954d366	The Sandalwood Bows
+a0d30db4	The sandalwood bows of Lelang come from here. The people fight well on foot with spears thirty feet long, sometimes several to one spear.
+e5a1a32a	The Great Ships of Funan
+b680dd3b	Each boat carries a hundred men. The paddlers sit along both sides and pull together on command.
+da492e8f	The Elephant Line
+71a43be5	They ride elephants in battle, with men carrying rattan shields before and behind to protect the animals' feet.
+7008f079	The Eagle Shooters
+edd0b3e0	Xiongnu bowmen skilled enough to shoot eagles. Three of them, met by Li Guang, shot down dozens of Han horsemen.
+beaba134	Riders of the Blood-Sweating Horse
+bc4953d7	They ride the fine Ershi horses of Dayuan, for which Emperor Wu of Han fought for four years.
+3176a6c8	The Wolfskins
+df248ae2	They wear no armor but a wolf skin and charge shouting. They are said to feel no pain.
+ad143f54	The Long Lances
+0f4a07fe	Their lances are so long that they must be held in both hands, and they guide their horses with their knees.
+1da237f3	The Bedouin Camel Corps
+fc27412a	Two men ride each camel, one to drive and one to shoot. The inscriptions of South Arabia call them the king's Arabs.
+60864ae2	The Spears from Across the Sea
+95b1fe1d	They embark at Adulis to fight across the sea. The tribes they have conquered are listed on the king's stone throne.
+14ee770e	The Nubian Bowmen
+ede5f7a8	The ancient Egyptians called this country the Land of the Bow. The archers wear stone rings on their thumbs.
+e3d8cfbe	Men-at-Arms of the Buddha's Land
+da92967c	They wear iron armor with a high collar and two round plates on the breast. They are pictured in the cave paintings of Kucha.

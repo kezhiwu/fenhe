@@ -2,12 +2,14 @@
 import { describe, expect, it } from 'vitest';
 import { endTurn, newGame } from '../src/engine/game';
 import { EST_IDS, ORIGIN, POLICIES } from '../src/engine/estdata';
-import { ask, canConcede, crisisCandidate, curb, estateOf, estateTarget, gift, giftCost, policyCost, polOf, refuse, setPolicy, whyGift, whyPolicy } from '../src/engine/estates';
-import { granaryCap, ledger, total } from '../src/engine/econ';
+import { ask, canConcede, crisisCandidate, curb, estateTarget, gift, giftCost, policyCost, polOf, refuse, setPolicy, whyGift, whyPolicy } from '../src/engine/estates';
+import { granaryCap, ledger } from '../src/engine/econ';
 import { checkEvents } from '../src/engine/events';
-import { mod, modParts } from '../src/engine/mods';
+import { dropMods, mod, modParts } from '../src/engine/mods';
 import { char, countiesOf, turnOf } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
+import { estateOf } from '../src/engine/posts';
+import { total } from '../src/engine/facts';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 5 }); st.pending = []; return st; };
 const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = endTurn(st); st.pending = []; } return st; };
@@ -92,7 +94,7 @@ describe('赏赐、借重、抑制、闹事', () => {
     const st = fresh();
     const F = st.facs.cao;
     F.estates!.haoqiang!.app = 80;
-    st.turn += 1000; // 绕开加成缓存
+    for (const F of Object.values(st.facs)) dropMods(F); // 加成重算
     expect(modParts(st, F, 'grain').some((p) => p.label === '豪强拥戴')).toBe(true);
     F.estates!.haoqiang!.app = -90;
     F.estates!.haoqiang!.sh = 0.3;
@@ -131,10 +133,10 @@ describe('史实事件与钱粮出路', () => {
     const F = st.facs.cao;
     const cap = granaryCap(st, 'cao');
     F.grain = cap + 10000;
-    const line = ledger(st, 'cao').rep.grain.find((l) => l.label.startsWith('陈粮腐坏'))!;
+    const line = ledger(st, 'cao').rep.grain.find((l) => l.label.startsWith('存粮腐坏'))!;
     expect(line.v).toBeLessThan(-1000);
     F.grain = cap - 10;
-    expect(ledger(st, 'cao').rep.grain.some((l) => l.label.startsWith('陈粮腐坏'))).toBe(false);
+    expect(ledger(st, 'cao').rep.grain.some((l) => l.label.startsWith('存粮腐坏'))).toBe(false);
     expect(total(ledger(st, 'cao').rep.grain)).toBeGreaterThan(-1000);
   });
 });

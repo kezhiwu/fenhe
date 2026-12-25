@@ -1,0 +1,159 @@
+# Iberia lies south of the Caucasus. From Mtskheta it holds the gorge of Darial against the Alans, and to the west the mouth of the Phasis opens on the Black Sea. The third volume has three exclusive routes: master of the mountain gate, the land between two seas, or the country of the Just. The fourth covers Artaxata, the Alan pastures, Kabala, Satala and Ganzak.
+M Peace of the Dukes | How well the dukes agree with the king. Above 50, defense and manpower gain by it; below 50, both suffer.
+A The Feast of New Wine | The jars are opened in spring. The king and the dukes drink together, and one man at the table is chosen to lead the toasts.
+A Open the Gate | For a price the gate of Darial is opened, and nobody asks the Alans where they are going.
+A Sacrifice to Armazi | Oxen and sheep are offered every year on the top of the mountain, and dukes and hill men come together. | The Sacrifice on the Mountain
+O The Spaspet | The first of the dukes, who answers to the king alone and commands the whole army.
+O The Pitiakhsh | The viceroy, who lives at Armazi. His family is buried at the foot of the hill with their portraits cut on their rings.
+O Keeper of the Gate | Holds the gorge of Darial, opens and shuts the gate, and collects the toll.
+== The Country of the Gate | A deer hunt that finds gold, a bronze man on the mountain, and gold cloaks for Hadrian | before 184
+* a0 Iberia
+" Iberia lies south of the Caucasus, and the Kura and the Aragvi meet below the walls of Mtskheta. Strabo says that most of its houses have tiled roofs, that the people of the plain farm and those of the mountains fight, and that only four passes lead into the country.
+* a1 The Deer of Parnavaz
+" The chronicle says that Parnavaz dreamed he was shut in a very narrow house and could not get out. Later he hunted in the ravine of Tbilisi and shot a deer, which fell into a hollow of the rock. He went after it and found a great cave full of gold and silver. With this he raised an army, drove out the tyrant Azon, and became king.
++ Gold in the Rock
+* a2 The Idol of Armazi
+" Parnavaz set up a god named Armazi on the mountain across the river from Mtskheta. He was a man of bronze in golden mail and a strong helmet, with emeralds and beryls for eyes and a sword that turned in his hand like lightning. Every new king bows to him first.
++ A Sword like Lightning
+* a3 Gold in the Fleece
+" Strabo says that the mountain torrents carry gold and that the people catch it in troughs with holes and in fleecy skins, and that this may be where the story of the golden fleece comes from. The mouth of the Phasis, where Jason's ship came in, is now the harbor of Iberia.
++ Gold in the Wool
+* a4 Four Orders of People
+" Strabo counts four orders. From the first come the kings, the eldest reigning and the next judging and leading the army. The second are the priests, who also settle quarrels with neighbors. The third are soldiers and farmers. The fourth are the common people, who belong to the king and do all the work.
++ The Second Leads the Army
+* a5 Vespasian's Wall
+" In 75 the emperor Vespasian built a wall at Armazi for King Mithridates of Iberia. The Greek inscription calls the king a friend of Caesar and of the Romans. The wall closes the southern end of the gorge of Darial against the Alans.
++ A Friend of Caesar
+* a6 The Gold-Embroidered Cloaks
+" Hadrian gave Pharasmanes the Second an elephant and a band of fifty men. When he was invited he did not come, and only sent cloaks embroidered with gold in return. Hadrian was angry, and dressed three hundred condemned criminals in gold-embroidered cloaks for the arena.
++ He Did Not Come
+* a7 The Statue in Bellona's Temple
+" When Antoninus was emperor Pharasmanes came to Rome with his wife and son. He was allowed to sacrifice on the Capitol and showed his horsemanship on the Field of Mars. The emperor put his statue on horseback in the temple of Bellona and added to his lands. The throne has since come to Amazasp.
++ The King on Horseback
+== Amazasp and Rev | Thirty thousand archers beat the Alans, the dukes bring in a nephew, and children are no longer sacrificed
+* b1 The Alan War
+" The Alans come through the gorge of Darial and make for Mtskheta. Amazasp meets them with sixteen thousand horse and thirty thousand foot and fights from afar with arrows. The Alan king is killed and the rest run back to the northern mountains. The captains ask to follow them through the gorge.
+1 Go through the gorge into their country | Through the Gorge
+2 Shut the gate and make terms | Terms at the Gate
+* b2 Wine in the Jar
+" The people make wine by filling great clay jars with grape juice and burying them in the ground, sealed with stone and mud until the spring. Only the wine of the king and the temples could be sold abroad. Now every farmer may sell what he does not need, with the mark of his village burned on the jar.
++ The Mark on the Jar
+* b3 Thirty Thousand Archers
+" The people of the plain like peace. Those of the mountains live like Scythians and Sarmatians, and when there is an alarm tens of thousands of them gather at once. They are now to practice with the bow for a month every year between the two rivers. The king gives the bows, and in war they serve as archers on foot.
++ Between the Two Rivers
+* b4 The Dukes Rebel
+" After his victory over the Alans Amazasp grew proud and broke with Armenia. Most of the dukes have turned against him and asked for his nephew Rev as king. Armenia and the Alans have both sent soldiers, and the king's own guards hold only a corner of the capital.
++ The Dukes Come Back
+- A New King
+* b5 The Stone in Two Tongues
+" There is a stone at Armazi in Greek and in the country's own writing, set up for Serapit, daughter of a viceroy. It tells of her father's victories for the king. She died in her twenty-first year, it says, and nobody was her equal in goodness and beauty.
++ Twenty-One Years
+* b6 The Queen's Goddess
+" Rev has married Sephelia, daughter of a Greek nobleman. In her dowry is a statue of Aphrodite, and she asks to have it set up in Mtskheta. The priests say that Armazi will not have another god beside him. The merchants say that it will bring Greek ships.
+1 Set it up in the marketplace | A Greek Goddess
+2 Keep it in the queen's rooms | Armazi Stays
+* b7 The Sacrifice of Children
+" By old custom children are given to the gods every year. King Rev is a merciful man and an avenger of the oppressed, and wants to end it and offer oxen and sheep. The priests say that there has been much hail this year and the gods are angry, and the dukes too ask him to wait.
+1 End it today | The Just
+2 Oxen and sheep, on the old days | Oxen and Sheep Instead
+* b8 Two Castles in Sight
+" The castle of Armazi is on the Kura and that of Seusamora on the Aragvi, both on rocks some seven li apart, and whoever comes from Armenia has to pass below them. The walls are now raised, a bridge of boats is laid between them, and at night they answer each other with fires.
++ Two Castles in Sight
+== Gate, Seas and Justice | Three exclusive routes: master of the mountain gate, the land between two seas, or the country of the Just
+* c1 Master of the Mountain Gate
+" There are several passes in the Caucasus, and Darial is the greatest, with only a few paces between the rocks. Rome fears the Alans and so does the master of the east, and both must listen to whoever keeps the gate. The king asks them to share the cost of keeping it.
++ The Cost of the Gate
+* c2 The Iron-Bound Gate
+" Josephus says that Alexander once put iron gates in the pass. Following this, a gate of wood bound with iron is built at the narrowest point, with a foul torrent running under it and a fort beside it. Three hundred men are on guard and are relieved every half year.
++ Relieved Every Half Year
+* c3 A Chief for Every Valley
+" The mountain people all speak differently. Each valley has its own chief, and in winter they come down to rob. The strong men are now enrolled as guards of the mountains and given salt and wheat. Their sons learn soldiering at Mtskheta and go back after five years to lead their own people.
++ Guards of the Mountains
+* c4 The Tribes at the Gate
+" The Alans are pushed by peoples from farther east and have moved south with all their families. Their wagons fill the north end of the gorge. They ask to pass, are refused, and ram the gate with tree trunks. Others have come down by a path in the western hills and are seen on the plain of the Phasis.
++ The Gate Never Opened
+- The Year the Gate Broke
+! A neighboring state sends an army
+* z1 The Lock of the Caucasus
+" From the Black Sea to the Caspian every pass has an Iberian castle, and fires carry news along them at night. Rome and the master of the east each send the money for the gate every year. Their envoys dismount when they enter Mtskheta, for it is there that the gate is opened or shut.
++ Opened or Shut Here
+* d1 Between Two Seas
+" Strabo says that boats go up the Phasis as far as Sarapana, that it is four days from there by wagon to the Kura, and that the Kura runs down to the Caspian. Goods from India once came this way to the Black Sea. The merchants ask the king to mend the road and protect them on it.
++ Four Days by Wagon
+* d2 A Hundred and Twenty Bridges
+" The Phasis is swift and winding, and the mountain road crosses it by a hundred and twenty bridges, which floods carry away every year. The piers are now built of stone. A family lives at each bridge, free of tax, and keeps it in repair, and wagons need not wait for the water to fall.
++ No Waiting for the Water
+* d3 A Hundred and Thirty Interpreters
+" Pliny says that three hundred peoples with different languages come to the market on the eastern Black Sea, and that the Romans did business there through a hundred and thirty interpreters. A house of interpreters is now opened at Phasis. Whoever knows three languages is paid by the month, and every contract is written twice.
++ Every Contract Twice
+* d4 Raiders from the Northern Sea
+" People from the north shore of the sea come in flat-bottomed boats, plunder the towns along the coast, and anchor at the mouth of the Phasis to take the temple of the goddess. They are tall and yellow-haired and call themselves Goths. The merchants carry their goods into the hills, and no ship dares to leave.
++ The Temple Still Stands
+- The Harbor in Ruins
+* z2 Four Days on the Road
+" Indian cotton and Chinese silk cross the Caspian, go up the Kura, and after four days on wagons come down the Phasis without passing a Roman or an eastern customs post. Two hundred Black Sea ships come every year, and the first thing they ask is the price of silk at Mtskheta.
++ Past Neither Customs Post
+* e1 The Country of the Just
+" Rev was called the Just, and people keep to his judgments although they were never written down. The king now calls the dukes, the priests and the people of both rivers to Mtskheta to settle field borders, marriages and the price of revenge. Blood feud is the great evil of the country.
++ The Price of Revenge
+* e2 Two Lines on the Stone
+" The people write their own language in letters that come from Aramaic but have a shape of their own. Parnavaz is said to have made the country's writing. The sons of the dukes are now sent to school, and the new law is cut in stone, one line in Greek and one in the language of the country.
++ One Line in Our Own Tongue
+* e3 The Quarter of the Synagogue
+" The chronicle says that after the fall of Jerusalem Jews came to live at Mtskheta and were given land for a yearly payment. They are good weavers and traders and speak several languages. The limits of their quarter are now fixed, and they may build a synagogue and choose their own head.
++ Their Own Head
+* e4 Hail Breaks the Bronze Man
+" A woman has come from Cappadocia with a cross of vine branches tied with her own hair, and prays for the sick. On the day of the sacrifice there is a great hailstorm, and the statue of Armazi is broken on the mountaintop. The priests say that she did it, and her followers and theirs fight on the bridge.
++ The Cross of Vine
+- The Fight on the Bridge
+* z3 Twenty Years Without a Feud
+" For twenty years no blood feud has been heard of in the valleys, and herdsmen sleep on another clan's land without a guard. Neighbors who cannot settle a quarrel bring it to Mtskheta, where the king hears it with a priest and a farmer beside him.
++ Three on One Bench
+== Inside and Outside the Gate | Artaxata and Ganzak to the south, the Alan pastures to the north, Kabala to the east, and a Roman camp at Satala
+* f1 Artaxata
+" An Iberian prince, Rhadamistus, once tricked and killed his uncle and made himself king of Armenia. When the people drove him out he left his pregnant wife Zenobia in the Araxes. Shepherds pulled her out, and both countries still tell the story.
+? Hold Artaxata, or bring relations with Armenia to 40
++ The Woman in the Araxes
+* f2 The Alan Pastures
+" The Alans live north of the gorge, follow grass and water, and have no towns. A man is ashamed to die in his bed. When the gate is open their horsemen plunder Armenia and Media, and they have fought for Iberia too. Horses and riders are both paid for in gold.
+? Hold the Alan pastures, or bring relations with the Alans to 40
++ Horses Paid For in Gold
+* f3 Kabala
+" Kabala, north of the lower Kura, is the capital of the Albanians. They worship the moon in a temple near the Iberian border with many temple slaves. One who is possessed by the god is kept for a year, anointed, and sacrificed.
+? Hold Kabala, or reach 700 Prestige
++ The Moon's Border
+* f4 Satala
+" Satala is on the upper Euphrates, where the Fifteenth Legion lies in the northernmost great camp of the east. It is nine days over the mountains to the Black Sea, from where its corn comes, and when snow closes the road the camp is alone.
+? Hold Satala, or bring relations with Rome to 40
++ Legion Drill
+* f5 Ganzak
+" Ganzak is an old capital of Media, where the kings of Atropatene live. The Alans once came out of the Iberian gate, plundered the country, carried off the king's wife, and left it burning. The Medes still speak of the mountain gate with anger.
+? Hold Ganzak, or reach 800 Prestige
++ Median Pastures
+* f6 Goods from Beyond the Mountains
+" The Alans bring horses, furs, wax and slaves and want wine, iron and cloth. Trade used to be done in the gorge at whatever price the guards liked. A market is now opened three li south of the gate with the duties posted, and whoever sells his own countrymen is fined.
++ The Market by the Gate
+* f7 The Castle of the Hot Springs
+" There are hot springs in the ravine of Tbilisi, where Parnavaz hunted his deer. It lies some forty li south of Mtskheta on the road from the east. A castle is built on the cliff, with a bathhouse and an inn by the springs, and post horses are changed there.
++ The Post by the Springs
+* f8 Iron of the Chalybes
+" The Greeks say that iron began with the Chalybes on the Black Sea coast, who neither farm nor herd but dig the hills, smelt, and trade the iron for food. Their descendants are now settled at the mines, free of tax and service, for a fixed amount of iron a year.
++ Neither Farm nor Herd
+* f9 Two Empires Want the Gate
+" The Roman envoy says that a legion should hold the gate. The envoy of the east says that it belongs to the king of all peoples. Both send soldiers to the Kura, both say that they have only come to guard the pass, and Mtskheta lies between them.
++ Our Own Gate
+- Strangers at the Gate
+! A neighboring state sends an army
+* z8 Lord of Two Seas
+" All the land from the mouth of the Phasis to the shore of the Caspian belongs to Iberia. The crowns of Armenia and Albania hang on the mountain of Armazi. Rome once put up a statue to his ancestor. Now a Roman envoy asks leave to put up one of the emperor here.
++ All Between Two Seas
+* z9 The Spring of New Wine
+" The gate of Darial is open by day and shut at night. Alans come through it leading horses and go home leading oxen. In spring the jars are opened, and the people of mountain and plain drink together where the two rivers meet. The one chosen to lead the toasts this year is an Alan chief.
++ An Alan chief leads the toasts this year
++ Open by Day, Shut at Night
+V Amazasp chased the Alans through the gorge of Darial.
+V A statue of Aphrodite stood in the marketplace of Mtskheta.
+V Rev ended the sacrifice of children, and the people called him the Just.
+V Every pass of the Caucasus was opened and shut by Iberia.
+V Chinese silk came to the Black Sea after four days on wagons.
+V There was no blood feud in the valleys for twenty years.

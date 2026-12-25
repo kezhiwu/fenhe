@@ -1,0 +1,159 @@
+# Kangju moves with its herds, winters at Yueyueni and summers at Fannei. Five lesser kings hold its cities, and Sogdia, Yancai and Yan once belonged to it. The third volume has three exclusive routes: the king settled at Suxie, Yancai brought back, or the merchants of the long road. The fourth covers the Wusun, Dayuan, the Kushans and Parthia.
+M The Five Lesser Kings | How far the kings of Suxie, Fumo, Yuni, Ji and Aojian follow the court. Above 50, cavalry and taxes gain by it; below 50, both suffer.
+A The Five Kings Meet | In summer the five lesser kings come to Fannei, are feasted, and report on their lands.
+A The Fur Tribute of Yan | Envoys go north to Yan for furs, which are sold on in Sogdia.
+A A Son Sent to Court | A prince goes to serve at the court of China, and merchants go with him.
+O Viceroy of Kangju | The “Book of Han” tells of “Baotian, viceroy of Kangju,” who raided east of Chigu with some thousands of riders.
+O Yabgu of Kangju | The king of Kangju took counsel with his yabgus, says the “Book of Han.”
+O General of Chach | The bricks of Kultobe tell how the leader of the army of Chach built a city.
+== A Moving State with Five Kings | One home for winter and one for summer, five lesser kings, and no bow to the Han envoys | before 184
+* a0 Winter Home and Summer Home
+" The king of Kangju “spends the winter in the land of Yueyueni” and the summer at Fannei. With a hundred and twenty thousand households and as many soldiers it has the same customs as the Great Yuezhi and moves with its herds. It once “served the Yuezhi in the south and the Xiongnu in the east.”
+* a1 The Five Lesser Kings
+" “Kangju has five lesser kings,” those of Suxie, Fumo, Yuni, Ji and Aojian, each with a walled city. Their people live in towns, farm and trade. The court takes their taxes and leaves them to govern themselves.
++ Left to Govern Themselves
+* a2 The Wine of Sogdia
+" Sogdia belongs to Kangju. The “Book of the Later Han” says that it “yields famous horses, cattle, sheep, grapes and many other fruits, and since its water is good its wine has a special name.” Marakanda, its chief city, stands where all the roads cross, and most of the merchants come from there.
++ Good Water, Famous Wine
+* a3 The Tribute of Yan
+" “The state of Yan lies north of Yancai. It belongs to Kangju, and pays its tribute in furs.” Some of the sable and other furs go through Sogdia to Parthia, and some go north of the Heavenly Mountains to China. Kangju gains from far countries without leaving its pastures.
++ Paid in Furs
+* a4 Zhizhi Invited
+" In the time of Emperor Yuan the king of Kangju was “hard pressed by the Wusun many times.” He took counsel with his yabgus and invited the chanyu Zhizhi to his eastern border, “to join forces, take the Wusun and settle him there.” Zhizhi won, grew proud, and killed a daughter of the king and several hundred nobles.
++ Counsel of the Yabgus
+* a5 The City on the Dulai
+" Zhizhi made the people build him a city on the Dulai River, “five hundred men a day, and two years before it was done,” with a double palisade outside the earth wall. In 36 BC Gan Yanshou and Chen Tang came with men of many states, burned the palisade and killed him.
++ The Double Palisade
+* a6 No Bow to the Envoys
+" In the time of Emperor Cheng a son was sent to serve at the Han court, but the Protector General Guo Shun wrote that Kangju was “proud and sly, and to this day will not bow to an envoy.” Han officers were seated below those of the Wusun and fed only after the king and nobles had done, to impress the neighbors.
++ Never a Bow
+* a7 Help for Zhong of Kashgar
+" In the time of Emperor Zhang, King Zhong of Kashgar turned against Ban Chao and held the town of Wuji. “Kangju sent picked troops to help him, and Chao could not take it.” The Yuezhi had just married into Kangju. Ban Chao sent them rich gifts, they spoke to Kangju, and it took Zhong and went home.
++ Picked Troops
+== The Cities of Sogdia | Yancai is gone, the lesser kings grow rich, and the Yuezhi and Parthia lie to the south
+* b1 The Meeting at Fannei
+" The five lesser kings meet at Fannei in summer. The Sogdian cities grow richer and the king's own herds smaller. The king of Suxie asks for lower taxes and the king of Aojian for no service, while the yabgus hold that all the soldiers of the lesser kings should be the king's.
+1 A treaty every year, taxes and service as before | The Yearly Meeting
+2 Lower the taxes and take the soldiers | Soldiers of the Lesser Kings
+* b2 Canals That Share the Water
+" The cities of Sogdia all live by one river, which runs west from the mountains past Marakanda to Ji and dies in the sand. Its water is led off in canals, and each canal has a master for repairs and for the days of each user. The old canals are now cleared and two new ones dug.
++ Days of Water
+* b3 The General of Chach
+" Bricks found at Kultobe say in Sogdian that the leader of the army of Chach built a city on the border, that the lords of Samarkand and other cities had a share in it, and that people of the town and people of the tents both lived there. Another city of this kind is now built north of the Jaxartes.
++ Town and Tent
+* b4 Riders of the Alans
+" The “Weilüe” says that Yancai is “also called Alan,” and that “in former times it was attached to Kangju, but now it is not.” With the pastures west of the great marsh in their hands, its light riders come east every year, raid the fields of Aojian, and cut the road by which the furs of Yan arrive.
++ The Fur Road
+- The Road Cut at Aojian
+! A neighboring state sends an army
+* b5 Kang Mengxiang Translates
+" The “Lives of Eminent Monks” says that Kang Ju and Kang Mengxiang, men of Kangju, translated sutras in Luoyang under Emperors Ling and Xian. Dao'an wrote that Mengxiang's work “flows bright and easy, and lifts the reader to the deep meaning.” The family of Kang Senghui also came from Kangju, and his father moved to Jiaozhi as a merchant.
++ Bright and Easy
+* b6 For the Sake of Trade
+" Guo Shun once wrote that Kangju sent a son to court because it “wanted to trade, and its fine words were false.” The merchants of Sogdia now ask to cross the frontier as envoys of the king, though all the goods are their own. The Han officers mostly know it, but like the prices, and seldom ask.
+1 Give them the staff of envoys and take half the profit | Merchants with Staffs
+2 Send envoys and merchants apart, each under its own name | Envoys Are Not Merchants
+* b7 A Marriage with the Yuezhi
+" In Ban Chao's time the Yuezhi married into Kangju and the two were close. Now the Kushans grow weak and a new king rises in Persia. Some of the yabgus want the old marriage renewed, to hold off Persia together, and others want to take the land north of the Oxus while the Kushans are weak.
+1 Renew the marriage | Married to the Yuezhi
+2 Take the land north of the Oxus | No Longer in Their Service
+* b8 Sogdian Letters
+" Sogdian writing comes from Aramaic and runs from right to left. The lords of the cities use it on their bricks and the merchants in letters home. The king orders the offices of all five lesser kings to keep their taxes in it, and interpreters no longer carry the figures in their heads.
++ Taxes in Writing
+== Between the Rivers and on the Steppe | Three exclusive routes: the king at Suxie, Yancai brought back, or the merchants of the long road
+* c1 The King at Suxie
+" The “Book of Jin” says of Kangju that “its king lives in the city of Suxie” and that its “customs, looks and clothes are much like those of Dayuan.” The king means to bring his court from the steppe into Sogdia, live behind walls, and pay his soldiers with the taxes of the lesser kings.
++ A King Behind Walls
+* c2 The Palace at Suxie
+" A palace is built on the mound north of Suxie. On the walls of its hall the lords of the four quarters are painted coming together: envoys of China in the east, kings of India and the Yuezhi in the south, Parthians in the west, chiefs of the steppe in the north. The king greets them every morning before he sits.
++ Lords on Four Walls
+* c3 Taxes of the Five Kings
+" The five lesser kings used to pay in horses and wine, as much as they liked. The sum is now set by the households of each city and its days of water, and comes to Suxie four times a year. In return the king keeps foot soldiers in the cities and riders outside them, and the lesser kings may raise none.
++ Taxed by the Water
+* c4 The Army at the Mountains of Chach
+" The inscription of Shapur, king of Persia, says that his land reaches Sogdia and the mountains of Chach. The general on Persia's eastern border hears that the king of Kangju has left the steppe for a city, thinks that he can be taken, and marches from Merv across the Oxus straight for Suxie.
++ The Mountains of Chach
+- Broken Canals, Dry Fields
+! A neighboring state sends an army
+* z1 King Between the Rivers
+" The land between the Oxus and the Jaxartes used to belong to the five lesser kings, to Dayuan and to the Yuezhi. Now all its cities follow the king at Suxie, whose crown bears both the bow of the steppe and the wall of the city, and the five lesser kings are called lords of their towns.
++ King Between the Rivers
+* d1 Yancai Brought Back
+" Yancai once belonged to Kangju and left it not long ago. With it, one state would hold all the pasture from the Jaxartes to the far side of the great marsh, and the sable of the north and the horses of the western sea would come by its road. The yabgus ask to gather every bow and ride west from Aojian.
++ A Hundred and Twenty Thousand Bows
+* d2 Granaries on the Northern Sea
+" West of Aojian there are twenty days of sand and salt marsh without grain before Yancai. Millet from the lower Oxus is now stored at Aojian, five hundred great wagons are built, and ten wells with stores are set up along the shore of the northern sea.
++ The Northern Shore
+* d3 The Viceroy's Riders
+" A viceroy of Kangju once raided east of Chigu with some thousands of riders, then fell on Chen Tang's army from behind and took its baggage. His force is raised again. Every man has three horses, and their work is to strike by night and cut supplies, not to fight for cities.
++ From Behind
+* d4 The Year of the North Wind
+" In the year the army marches the north wind blows from winter until spring, the snow reaches the horses' bellies, and more than half of the herds die. The five lesser kings say that the time was wrong and lead their riders home, while the Alans burn the grass east of the great marsh and wait.
++ Snow to the Horses' Bellies
+- Half the Herds Dead
+* z2 Between the Two Seas
+" From the northern sea to the western sea the whole steppe follows the court at Beitian. The chiefs of Yancai send a son every year, and the furs of Yan and the horses of the western sea are paid to Kangju. There is not one fort along the road, and merchants travel by night without a bow.
+? Hold Yancai, or have the Alans as a subject
++ Between the Two Seas
+* e1 Merchants of the Long Road
+" The “Old Book of Tang” writes of their descendants that they “are good at trade and fight over a hair's weight of profit. When a man is twenty he goes far off to other countries.” The king finds that the Sogdians are scattered everywhere with no one over them. They should have masters and a treaty, so that the profit comes home.
++ Far Off to Other Countries
+* e2 Masters of the Caravans
+" A Sogdian caravan chooses one man as its master. He decides when to march and halt, judges quarrels, and sends a dead man's goods home to his family. The king now gives these masters a seal. Sogdians living together abroad obey them, and they write to Marakanda at the end of the year.
++ One Master, One Caravan
+* e3 The Marquis at Guzang
+" An edict of 227 in the works of Zhuge Liang says that “the kings of the states in Liang Province have each sent Zhi Fu, Kang Zhi and others, some twenty marquises of the Yuezhi and Kangju, to receive orders.” There are men of Kangju with the rank of marquis at Guzang, and they become hosts on the eastern road.
++ Hosts on the Eastern Road
+* e4 The Great Houses Bar the Road
+" The “Records of the Three Kingdoms” says that when people of the west wished to go to China, at Dunhuang “the great houses often stopped them on the road, and when they did trade, cheated and insulted them, and matters were seldom made clear.” The merchants are bitter, and goods pile up in Khotan and Kashgar.
++ Fair Prices and Passes
+- Goods Stranded on the Road
+* z3 Wherever There Is Profit
+" The “Old Book of Tang” says of the Sogdians that “wherever there is profit they will go.” From Bactra to Guzang every city has a quarter of them, with its own master, its own letters and its own law. Kangju has not sent out one rider, and every state knows its name.
++ There Is Nowhere They Do Not Go
+== The Neighbors | The Wusun in the east, Dayuan in the southeast, the Kushans in the south, Parthia in the southwest
+* f1 West of the Warm Lake
+" Kangju and the Wusun fought for generations, and it was for this that Zhizhi was brought in. Beiyuanzhi of the Wusun once took over eighty thousand people north to Kangju and meant to borrow soldiers and swallow both Kunmi. Their pastures meet west of the Warm Lake, and there are fights over grass every year.
+? Hold West of the Warm Lake, or bring relations with the Wusun to 40
++ The Border at the Warm Lake
+* f2 The Horses of Guishan
+" Fergana, which the Han call Dayuan, lies to the southeast. When Emperor Wu attacked it Kangju “watched the Han army, and since the Han were still strong did not dare to come.” When Yarkand made Qiaosaiti king there, Kangju attacked him again and again. The best horses are kept at Ershi.
+? Hold Guishan, or bring relations with Fergana to 40
++ Riders Who Watch
+* f3 The Crossing of the Oxus
+" Kangju once “served the Yuezhi in the south.” The Yuezhi had their capital north of the Oxus, and later crossed over to Bactra. Termez is the crossing. All the goods of Sogdia bound for India pass there, and whoever holds it takes a tenth.
+? Hold Termez, or bring relations with the Kushans to 40
++ One Tenth at the Crossing
+* f4 The Valley of the Ili
+" The “Book of Jin” says that Kangju “borders on Sogdia and Ili.” The valley of the Ili has long grass and many springs. Chen Tang's army came west through it, and the Wusun, the Xiongnu and Kangju have all grazed there. Whoever holds it holds the road north of the Heavenly Mountains.
+? Hold Ili, or reach 600 Prestige
++ Long Grass and Many Springs
+* f5 Little Parthia
+" On the eastern border of Parthia “is the city of Merv, called Little Parthia, twenty thousand li from Luoyang.” It has two rings of walls, and soldiers taken from Rome were once settled there. From Ji it lies to the southwest, across the Oxus and some days through the sand.
+? Hold Merv, or reach 700 Prestige
++ A City in the Sand
+* f6 Strike When It Pays
+" Guo Shun wrote of the Xiongnu, the Wusun and Kangju that they “send each other gifts and visit as before, but also spy on one another and strike when it pays.” The old way is taken up again. Envoys with presents go to every neighbor each year, and look over the soldiers and the grass.
++ Spying on One Another
+* f7 The Temple Feast of the Sixth Month
+" The “Book of Sui” writes of their descendants that “the state has a temple of the ancestors, where offerings are made in the sixth month, and all the states come to help.” The law is kept in the shrine and taken out to give judgment. The temple is now founded, and the five lesser kings come every year.
++ All the States Come to Help
+* f8 The Horses of Nabi
+" The “Book of Jin” says that “in the Taishi years their king Nabi sent envoys with a sealed letter and gave good horses.” The “Records of the Three Kingdoms” also tells of famous horses from Kangju in 265. Nabi is a son of the royal house, and is now sent out as an envoy.
++ Envoy to the Four Quarters
+* f9 Which of the Five Is First
+" The kings of Suxie and Yuni quarrel over their places at the summer meeting. Each takes his soldiers home and pays no more. The kings of Aojian, Ji and Fumo wait to see, caravans halt outside the cities, and the yabgus ask the king to decide quickly.
++ The Five in Order
+- Each with His Own Soldiers
+* z8 Both Banks of the Jaxartes
+" When the Xiongnu were strong in the east and the Yuezhi in the south, Kangju lay between and served both. Now the cities between the Oxus and the Jaxartes and the pastures west of the Heavenly Mountains all belong to it, and envoys of every land come to Beitian before they go anywhere else.
++ The State That Served Both
+* z9 Bowing to No One
+" The Protector General of Han called Kangju proud, and so did the Xiongnu and the Yuezhi. Now envoys from every side sit in a ring at its court and drink, and none goes first. Neither the king nor the envoys bow to each other, and the neighbors come to think of it as the usual custom.
++ Envoys sit in a ring and drink, and none bows to another
++ Seated in a Ring
+V The five lesser kings met every year at Fannei, with taxes and service as before.
+V The old marriage with the Kushans was renewed.
+V The king left the steppe and lived at Suxie.
+V Yancai came back, and one court ruled between the two seas.
+V Caravan masters were appointed, and Sogdians went to every state.

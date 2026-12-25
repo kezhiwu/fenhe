@@ -1,0 +1,37 @@
+ed4e73ef	Pastures of the Lesser Kunmi
+61253721	West of the Warm Lake
+2be534d4	The valleys that Wusun and Kangju fight over
+7e2d6ba4	Wutanzili
+4a477dbe	A small land west of Beiting
+54668a60	Yueyueni
+32aeccc0	The king of Kangju's summer quarters, Fannei, are north of here
+83d21aaf	Sogdia
+919d0202	Marakanda
+a08c6bdc	Suxie
+8fffa193	Seat of one of the five lesser kings
+db05598f	Ji
+7386f13e	Seat of one of the five lesser kings, on the lower Oxus
+8848dbd9	North of the passes of the Caucasus; its horsemen are often hired to fight in the south
+3d5f99dc	The Don Steppe
+2d941a84	Winter pasture of the Alans
+5b9d96d0	Xiuxun
+75428c11	A small land in the passes west of the Pamirs
+c04e6362	Hunyu
+71f43182	A small land west of the Dingling, which once obeyed Modu
+46fdd12b	Copper, iron and orpiment. Belongs to Kucha
+31140f44	Wensu
+7d62cfe8	Its soil and goods are like those of Shanshan and the rest. Belongs to Kucha
+c4beee90	Wulei
+0e6dbd8a	The old seat of the Han Protector, in the middle of the Western Regions
+b6dccef2	Pishan
+279e7071	It lies ten thousand and fifty li from Chang'an on the road to Jibin and Wuyi Shanli
+a58a8af9	Jingjue
+6d1a6359	A narrow strip of land where wooden tablets in Kharosthi script were later found
+4470eea5	Puli
+1ba65021	They borrow their fields from Yarkand. The stone city stands on the Pamirs
+ee3388d1	The Greater Kunmi. The histories do not give his name
+a0713df7	The Lesser Kunmi
+44ac8ae4	Wusun has two Kunmis, a greater and a lesser, and each would like to swallow the other. The histories do not give his name
+889021da	King of Suxie
+d37dad32	One of the five lesser kings of Kangju. The histories do not give his name
+c248fcc9	Red hair and green eyes; those with black eyes say they are descended from Li Ling. The histories do not give his name

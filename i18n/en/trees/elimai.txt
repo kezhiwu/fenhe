@@ -1,0 +1,160 @@
+# Elymais holds both the Zagros Mountains and the plain of Susa. The hill people are archers and the plain is full of wheat. Its king serves Parthia but strikes his own coins. The third volume has three exclusive routes: Elam restored, the granary of Susa, or the country of the mountain temples. The fourth covers Charax, Ecbatana, Gor, Babylon and Aspadana.
+M Hill and Plain | How well the hill tribes and the people of Susa live together. Above 50, archers and support gain by it; below 50, both suffer.
+A Gifts to the Temple | Wheat and oil from the plain are offered to Bel every year, and after the sacrifice they are shared among the tribes.
+A Bronze for Silver | New coins are struck with less silver and more bronze. The king's head, the anchor and the star stay as they were.
+A The Shooting in the Valley | After the harvest the tribes meet to shoot in the valley, and whoever hits the mark wins a horse. | A Shooting Year
+O Chief of the Hill Archers | Chosen by the great families of the hills to lead their bowmen.
+O Satrap of Susa | Governs Susa and the canals of the three rivers. His seal shows the king handing him a ring.
+O High Priest of Bel | Keeps the mountain temple and its treasure, and judges quarrels between the tribes.
+== Hill and City | A stone carried home from Babylon, two kings who came to rob a temple, and a face that fades on its own coins | before 184
+* a0 Elymais
+" Elymais lies along the south of the Zagros Mountains. The people of the hills are archers, and Susa is the capital of the plain. The two are some three hundred li apart and quite unlike. The king serves Parthia, but strikes his own coins and guards his own temples.
+* a1 The Stone Brought Home
+" More than thirteen hundred years ago a king of Elam marched into Babylonia and carried home to Susa the stone of Hammurabi and the statues of its gods. Later the king of Assyria broke Elam. He laid its provinces waste, he wrote, and sowed salt on the land, and the palaces became mounds.
++ Under the Mounds
+* a2 The King Who Came to Rob
+" Antiochus the Great, beaten by Rome and deep in debt, came into the hills by night to take the gold in the temple of Bel. The people of the place gathered without help from anyone and killed him. Kings from the west have been careful of these mountains since.
++ Without Help from Anyone
+* a3 A Country of Archers
+" Strabo says that the mountains here are a nursery of soldiers, mostly bowmen, and that the king trusted in their number and would not obey the Parthian king when the others did. He has since submitted, but his bows are not kept in the arsenal at Ctesiphon.
++ Bows of the Hills
+* a4 Snakes at Noon
+" Susa is terribly hot in summer. Strabo says that snakes and lizards crossing the street at noon are burned to death before they reach the other side, and that barley spread in the sun jumps as if in a pan. People put two cubits of earth on their roofs against the heat.
++ Two Cubits of Earth
+* a5 The Temple of Azara
+" Later a Parthian king heard how rich the temples were. He had learned from what went before and came with a great army. He took the temples of Athena and Artemis, and ten thousand talents with them. The people of the country call the temple of Artemis Azara.
++ Ten Thousand Talents
+* a6 Anchor and Star
+" When the Parthians fell to fighting among themselves the king of Elymais came back to Susa and struck silver coins with his head, an anchor, a star and a crescent. Since then there has been less silver every year and more bronze, and the king's face has turned into a row of dashes. The market still takes them.
++ The Fading Face
+* a7 The King on the Rock
+" In the valley of cypresses kings are carved on the rock, with the name of Orodes beside them. On one face the king lies on a couch with the ring of power in his hand, and below him a man strangles a lion and a rider spears a boar. On another two armored horsemen fight while others throw stones and draw bows.
++ The Man Who Strangled a Lion
+== Orodes | Ctesiphon calls for archers, Fars changes masters, and the King of Kings hands a ring to a satrap of Susa
+* b1 Ctesiphon Calls for Archers
+" An envoy from Ctesiphon says that there will be trouble in the west, and orders Elymais to send three thousand archers with their own food. The hill tribes say that the harvest is not in. The merchants of Susa say that if nobody goes the customs will be raised.
+1 Send three thousand archers | Bows for Ctesiphon
+2 Pay silver instead | Silver for Soldiers
+* b2 The Valley of Cypresses
+" Great rocks stand up among the cypresses in the valley, the tallest nearly forty feet high. Masons now carve the king at the altar, handing out rings and riding to hunt. The chiefs of the tribes are written beside him, so that all who come to the mountain will see their names.
++ The Names of the Tribes
+* b3 Springs of Naphtha
+" There are springs of naphtha in the land of Susa. Poseidonius says that the white kind leaps to a flame and the black burns in lamps instead of oil. It is now stored in clay jars on the walls and used to coat boats and sluices, and the rest is sold in Babylon.
++ Fire in Clay Jars
+* b4 Provinces in Revolt
+" In the year that Severus takes Ctesiphon, Media and Fars both rise. Several thousand beaten soldiers scatter into the Zagros, rob caravans and hold the springs, and two of the hill tribes are already in league with them.
++ No Robbers in the Hills
+- No Caravans
+* b5 The Statue of Zamaspes
+" There is a Greek poem cut in stone at Susa for the governor Zamaspes. He brought the river back to the fields of the garrison, it says, and those who farm them set up his statue in thanks. The verse is Homer's, and the name is Persian.
++ In Homer's Verse
+* b6 Fars Changes Masters
+" Papak, a priest in Fars, has killed King Gochihr and taken his place. He sends to offer a daughter for the king's son, and asks for the use of the mountain road to Media. The hill tribes say that he is not to be trusted.
+1 Refuse, and block the road | The Road Blocked
+2 Agree, and take the gifts | A Bride from Fars
+* b7 The Stone of Khwasak
+" Artabanus is King of Kings now and has made Khwasak satrap of Susa. A stone shows the king seated and handing him the ring, with the date. The king of Elymais has withdrawn to the hills. Some would accept it, and others want a man of the country in his place.
+1 Accept the satrap and stay in the hills | The Stone with the Ring
+2 Appoint a man of the country | Susa Has Its Own Lord
+* b8 A Ring for a Target
+" By old custom the tribes meet in the valley after the harvest and shoot at a ring hung a hundred paces off, and whoever hits it wins a horse. The king now holds the meeting himself on the feast day of Bel, and people of the plain may shoot too.
++ The Ring at a Hundred Paces
+== Elam, Susa and the Temples | Three exclusive routes: Elam restored, the granary of Susa, or the country of the mountain temples
+* c1 King of Anzan and Susa
+" The old lords of Elam called themselves kings of Anzan and Susa, of the hills and the plain. Parthia is failing. The king proposes to take the old title again, strike new coins with a bow in place of the anchor, and have the tribes and the people of Susa swear at one altar.
++ The Old Title
+* c2 The Tower of Untash
+" Seventy li southeast of Susa stands a great tower whose bricks are all stamped with a king's name. Untash of Elam built it for the god Inshushinak, and it has been deserted for more than a thousand years. The altar is cleared and priests live there again, and a new king goes there first.
++ A Name on Every Brick
+* c3 The Cossaean Pact
+" Strabo says that thirteen thousand Cossaeans once fought for Elymais against Babylon. They live deep in the mountains on acorns and mushrooms and come out in winter to rob. By a new pact they are given wheat every year, and bring all the bows of the tribe when there is war.
++ Thirteen Thousand
+* c4 The Fight for Sorraq
+" Tabari says that Artabanus told the king of this country to deal with Ardashir, that the king marched and was beaten, and that Ardashir took his great city Sorraq. His horsemen have come through the mountains from Fars, riding by night and hiding by day, and are at the river.
++ Held at the River
+- The Loss of Sorraq
+! A neighboring state sends an army
+* z1 Elam Restored
+" The hills of Anzan and the plain of Susa have one king, crowned at the foot of the old tower. The priests of Babylon look through their records. The name of Elam has not been written for more than eight hundred years, they say, and they take a fresh tablet of clay and go on from there.
++ The New Tablet
+* d1 A Hundredfold
+" Strabo says that in the land of Susa wheat and barley give a hundredfold and sometimes two hundred, so that the furrows must not be too close. Three rivers run through it, and half the old canals are blocked. The people of the plain ask the king to live at Susa and have the mountains for a wall.
++ Sow One, Reap a Hundred
+* d2 Water in Silver Jars
+" The Choaspes flows past Susa. Herodotus says that the Persian king drank no other water on his journeys, and that it was boiled and carried after him in silver jars. A weir is now built upstream and four old canals are cleared, so that the higher fields have water too.
++ Four Old Canals
+* d3 West of the Old Palace
+" Susa was a king's city, and weavers, dyers and goldsmiths have lived here for generations. Craftsmen who have fled from Babylonia and Syria are now taken in too, and weaving sheds are opened west of the old palace. Silk comes up from Charax and goes back overseas as brocade.
++ Out Again as Brocade
+* d4 The Year of Hot Wind
+" This summer is twice as hot as usual, the river is low and dirty, and a hundred people a day fall ill in the city. The weavers run to the hills and ripe wheat stands in the fields. The doctors want the sick moved to high ground, but the tribes have shut their valleys to the people of the plain.
++ The Valleys Opened
+- No One to Reap
+* z2 The Granary of Susa
+" The granaries of Susa hold enough for three years. Babylon buys here when it is hungry, and ships at Charax send their goods here first. Greeks, Jews and Persians each have their quarter, and on feast days they all climb the terrace of the old palace to look at the three rivers.
++ Enough for Three Years
+* e1 The Temple Treasuries
+" The mountain temples have gifts from every country, and gold and silver lie in their vaults. More than one king has had his eye on them. The priests ask the king to guard the temples and use them as a second treasury, and to let the temples give the notes for all loans to merchants.
++ Notes from the Temple
+* e2 The Deeds of Nanaia
+" At Susa there is a temple of the goddess Nanaia. A slave who is given to her becomes free and belongs to the temple, and the old master may not claim him again. The deeds are cut in stone in Greek. The custom is now restored, and whoever flees to the temple is safe.
++ No Claim Any More
+* e3 Bows Left at the Pass
+" The road from Susa to the temple of Bel is steep and has little water. Steps are cut in the rock and there is a shelter every thirty li, with water in summer and food on feast days. Whoever comes leaves his bow at the pass and gets it back when he goes.
++ Returned on Leaving
+* e4 A King Who Says He Will Pray
+" Another great king with an empty treasury has heard about the temples. He says that he is coming to sacrifice, and stands at the pass with twenty thousand men whom he wants to bring in with him. The priests ask that the valley be shut as before, and the hill people are already on both cliffs.
++ Bows on Both Cliffs
+- The Vaults Emptied
+! A neighboring state sends an army
+* z3 The Stones of Three Kings
+" Three stones stand before the temple of Bel with the names of three kings who came to rob it and did not go home. Merchants of every country leave their gold here and travel with a note, and from Palmyra to Charax every market takes the seal.
++ Only a Note to Carry
+== Beyond the Mountains | Charax and the sea to the south, Media to the north, Fars to the east, Babylon to the west
+* f1 Charax
+" Charax stands where the rivers meet the sea. Alexander built it, floods destroyed it more than once, and Hyspaosines made it safe with a long dike. The goods of Susa go to sea from here. The Chinese envoy Gan Ying came this far, asked about the crossing, heard what the sailors said, and turned back.
+? Hold Charax, or reach 600 Prestige
++ The Dike by the Sea
+* f2 Ecbatana
+" Ecbatana is the old capital of Media. Herodotus says that it had seven walls, each of a different color. The Persian kings spent the winter at Susa and the summer here, more than ten days away over the mountains. The Parthian king still comes for the cool air, and the palace at Susa has long been empty.
+? Hold Ecbatana, or bring relations with Parthia to 40
++ Winter and Summer Capitals
+* f3 Gor
+" Mountain roads join Fars and Elymais. Gor is a plain with hills all round it. It used to lie under water, and where the water has gone the fields are rich. Herdsmen cross it every year. The people of the two countries understand each other's speech and pray to different gods.
+? Hold Gor, or bring relations with Persia to 40
++ Hills All Round
+* f4 Babylon
+" Elam marched into Babylon many times and took its stones and its gods, and Babylon as often marched to Susa and took them back. The city is half empty now that Seleucia and Ctesiphon have its trade. Only a few families of priests still write down the stars in wedge-shaped letters.
+? Hold Babylon, or reach 800 Prestige
++ The Star Writers
+* f5 Aspadana
+" Aspadana lies in the middle of the plateau, on a river that never reaches the sea and is lost in a salt marsh. The Paraetaceni live there. Strabo says that they trust in their rough mountains and live by robbery, and they have often fought the archers of Elymais.
+? Hold Aspadana, or reach 800 Prestige
++ The River of the Plateau
+* f6 The Bridge Set in Lead
+" The great ravine in the hills is hundreds of feet deep. People used to cross it by a rope, and oxen and horses could not. An arch of stone is built over it with lead run into the joints and a toll house at each end, and the way from Susa to the plateau is four days shorter.
++ Four Days Shorter
+* f7 The Macedonian Vine
+" There were no vines at Susa until the Macedonians planted them. The ground is so hot and cracked that they dug no holes, but drove in stakes with iron points and put the vine in as they pulled them out. The same is now done along the foot of the hills, and the wine goes to Babylon for dates.
++ Iron-Pointed Stakes
+* f8 One Gives the Ox
+" There is rain at the foot of the hills but no canal, and people sow in spring and move on in autumn. The people of Susa and the hill tribes may now clear it together. One side gives the oxen and the other the labor, each has half, and the priest of Bel hears any quarrel.
++ Half Each
+* f9 Enemies on Both Sides
+" Ctesiphon demands to know why its old lands have been taken, and the lord of Fars says that the mountain road is his. One army comes from the west and one from the east. Some of the tribes have taken their silver and light fires at night to show them the way.
++ The Night Fires Put Out
+- Both Roads Shut
+! A neighboring state sends an army
+* z8 Forty Tribes of Bowmen
+" The stone of Hammurabi stood at Susa, and Babylon asked for it many times in vain. Babylon now belongs to the same king. He has the writing copied and gives them the copy, and the stone stays where it is. From the mountains of Media to the sea forty tribes send him a bow every year.
++ A Bow Every Year
+* z9 Winter City, Summer Hills
+" The king spends the winter at Susa and the summer in the hills, and half of those who go with him are archers and half are farmers. Another face is carved in the valley of cypresses. There is no fighting on it, only the king, a priest and the chiefs of the tribes sitting together, with water running below.
++ There is no fighting on the new carving in the valley
++ The New Carving
+V Three thousand archers of Elymais marched with the Parthian army.
+V Papak asked for the mountain road and was refused.
+V Khwasak took the ring from Artabanus and governed Susa.
+V The name of Elam was written again in the records of Babylon.
+V The granaries of Susa held enough for three years.
+V Merchants of every country left their gold in the temple of Bel.

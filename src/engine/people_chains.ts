@@ -4,12 +4,15 @@
 // 托孤：幼主即位 → 权臣辅政 → 还政或专权。
 // 联姻：姻亲求援、姻亲添丁。报恩在 people_tales.ts。
 // 子嗣：择师 → 历练 → 储位之争。学成、萧墙之祸在 people_tales.ts。
-import { defect, setGeneral, borders, power } from './diplo';
+import { setOwner } from './land';
 import { alive, makeWar, type EventDef } from './evkit';
-import { heirCandidates, kill } from './life';
+import { kill } from './life';
 import { addBuff } from './mods';
 import type { Character, FacId, GameState } from './types';
 import { ageOf, armiesOf, atWar, char, countiesOf, county, elapsed, facName, hasTrait, log, rand, rel, scoreOf, size, tale } from './util';
+import { defect, setGeneral } from './posts';
+import { borders, power } from './facts';
+import { heirCandidates } from './family';
 
 export const mine = (st: GameState, f: FacId) => st.chars.filter((c) => c.status === 'active' && c.fac === f && st.facs[f].ruler !== c.id);
 export const loy = (c: Character, v: number) => { c.loyalty = Math.max(0, Math.min(100, c.loyalty + v)); };
@@ -67,12 +70,12 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const o = c.captor!;
       const fee = 120 + sum(c) * 2;
       return {
-        title: elder(st, f, c) ? '义兄蒙难' : '义弟蒙难', portrait: c.name, data: { c: c.id, o, fee, at: c.capturedAt ?? st.turn },
-        body: `${c.name}兵败，为${facName(st, o)}所擒，囚在营中。当年焚香结义，誓同生死，如今兄弟身陷敌手，帐下诸将都在看主公如何处置。`,
+        title: elder(st, f, c) ? '义兄被俘' : '义弟被俘', portrait: c.name, data: { c: c.id, o, fee, at: c.capturedAt ?? st.turn },
+        body: `${c.name}兵败，被${facName(st, o)}俘获。其与主公为结义兄弟，部下诸将关注主公的处置。`,
         options: [
-          { id: 'ransom', label: '遣使赎回', effects: [`钱 −${fee}`, `七成：${facName(st, o)}放人，${c.name}忠诚 +15`], disabled: st.facs[f].coin < fee ? '钱不够' : undefined },
-          { id: 'war', label: '誓言救回兄弟', effects: [...(atWar(st, f, o) ? [] : [`与${facName(st, o)}开战`]), '进攻 +10%（6 季）', '结义诸将忠诚 +5'] },
-          { id: 'leave', label: '大局为重，暂且忍耐', effects: ['其余结义兄弟忠诚 −15', '大义 −5', `${c.name}若能归来，心结难解`] },
+          { id: 'ransom', label: '遣使赎回', effects: [`钱 −${fee}`, `七成可能：${facName(st, o)}释放，${c.name}忠诚 +15`], disabled: st.facs[f].coin < fee ? '钱不足' : undefined },
+          { id: 'war', label: '起兵营救', effects: [...(atWar(st, f, o) ? [] : [`与${facName(st, o)}开战`]), '进攻 +10%（6 季）', '结义诸将忠诚 +5'] },
+          { id: 'leave', label: '以大局为重，暂不行动', effects: ['其余结义兄弟忠诚 −15', '大义 −5', `${c.name}日后归来时将心存不满`] },
         ],
       };
     },
@@ -87,20 +90,20 @@ export const PEOPLE_CHAINS: EventDef[] = [
         F.coin -= Number(ev.data!.fee);
         if (c.status === 'captive' && rand(st) < 0.7) {
           c.status = 'active'; c.fac = f; c.captor = undefined; loy(c, 15);
-          tale(st, c, `兵败被擒，${char(st, F.ruler)?.name}以重金赎回`);
+          tale(st, c, `兵败被俘，${char(st, F.ruler)?.name}以重金赎回`);
           log(st, `${F.name}以重金赎回${c.name}`);
-        } else log(st, `${facName(st, o)}不肯放还${c.name}`);
+        } else log(st, `${facName(st, o)}拒绝释放${c.name}`);
       } else if (opt === 'war') {
         if (!atWar(st, f, o)) makeWar(st, f, o);
-        addBuff(st, F, 'yi_jiu', '誓救兄弟', { att: 0.1 }, 6);
+        addBuff(st, F, 'yi_jiu', '营救义兄弟', { att: 0.1 }, 6);
         for (const x of sworn) loy(x, 5);
-        tale(st, c, `被擒，${char(st, F.ruler)?.name}誓师相救`);
-        log(st, `${F.name}誓救${c.name}，与${facName(st, o)}兵戎相见`);
+        tale(st, c, `被俘，${char(st, F.ruler)?.name}起兵营救`);
+        log(st, `${F.name}为营救${c.name}，与${facName(st, o)}开战`);
       } else {
         for (const x of sworn) loy(x, -15);
         loy(c, -30);
         st.flags[`yl_${c.id}`] = st.turn; // 他日归来，兄弟之间难免有话要说
-        tale(st, c, `被擒于${facName(st, o)}，${char(st, F.ruler)?.name}未曾相救`);
+        tale(st, c, `被${facName(st, o)}俘获，${char(st, F.ruler)?.name}未予营救`);
         F.legit = Math.max(0, F.legit - 5);
       }
     },
@@ -114,10 +117,10 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const c = swornAtFront(st, f)!;
       return {
         title: elder(st, f, c) ? '义兄请战' : '义弟请战', portrait: c.name, data: { c: c.id },
-        body: elder(st, f, c) ? `${c.name}披甲入帐，抱拳道：“愚兄痴长几岁，刀马尚未生疏。愿领本部人马为先锋，替贤弟踏破此阵！”` : `${c.name}披甲入帐，抱拳道：“兄长待我恩重如山，无以为报。愿领本部人马为先锋，不破敌阵，誓不回营！”`,
+        body: elder(st, f, c) ? `${c.name}请求率本部兵马担任先锋。` : `${c.name}请求率本部兵马担任先锋，以报知遇。`,
         options: [
-          { id: 'yes', label: '把盏壮行', effects: [`${c.name}所部士气 +20`, '进攻 +10%（4 季）', `${c.name}忠诚 +5；一成可能负伤（寿数 −2 年）`] },
-          { id: 'no', label: '且慢，时机未到', effects: [`${c.name}忠诚 −5`] },
+          { id: 'yes', label: '准其所请，设酒饯行', effects: [`${c.name}所部士气 +20`, '进攻 +10%（4 季）', `${c.name}忠诚 +5；一成可能负伤（寿数 −2 年）`] },
+          { id: 'no', label: '时机未到，不予批准', effects: [`${c.name}忠诚 −5`] },
         ],
       };
     },
@@ -128,10 +131,10 @@ export const PEOPLE_CHAINS: EventDef[] = [
       if (opt !== 'yes') { loy(c, -5); return; }
       const a = st.armies.find((x) => x.gen === c.id);
       if (a) a.morale = Math.min(100, a.morale + 20);
-      tale(st, c, '自请先锋，把盏壮行');
-      addBuff(st, st.facs[f], 'yi_qing', `${c.name}请为先锋`, { att: 0.1 }, 4);
+      tale(st, c, '请任先锋，主公设酒饯行');
+      addBuff(st, st.facs[f], 'yi_qing', `${c.name}出任先锋`, { att: 0.1 }, 4);
       loy(c, 5);
-      if (rand(st) < 0.1) { c.dies -= 2; log(st, `${c.name}冲锋陷阵，身负重伤`); }
+      if (rand(st) < 0.1) { c.dies -= 2; log(st, `${c.name}作战时身负重伤`); }
     },
     ai: () => 'yes',
   },
@@ -146,12 +149,12 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const o = lure(st, f)!;
       return {
         title: '密告', portrait: c.name, data: { c: c.id, o },
-        body: `有人深夜叩门密告：${c.name}近来与${facName(st, o)}书信往来，言辞闪烁，恐有异心。${c.name}手握${st.armies.some((a) => a.gen === c.id) ? '兵马' : '一郡'}，若真反了，祸不在小。`,
+        body: `有人密告，${c.name}近来与${facName(st, o)}通信，可能有异心。${c.name}掌握${st.armies.some((a) => a.gen === c.id) ? '兵马' : '一郡'}，一旦反叛，危害甚大。`,
         options: [
-          { id: 'reward', label: '厚赏安抚，以恩结之', effects: ['钱 −80', `${c.name}忠诚 +20，此事作罢`] },
-          { id: 'watch', label: '佯作不知，暗中监视', effects: ['数季之后可能截获密信，人赃并获'] },
-          { id: 'strip', label: '夺其兵权，调回中枢', effects: [`${c.name}卸去兵权与郡守之职`, `${c.name}忠诚 −10`] },
-          { id: 'trust', label: '不信谗言，待之如初', effects: [`${c.name}忠诚 +5`, '若他真有异心，迟早要反'] },
+          { id: 'reward', label: '厚加赏赐，以示信任', effects: ['钱 −80', `${c.name}忠诚 +20，不再追查`] },
+          { id: 'watch', label: '暂不声张，暗中监视', effects: ['数季后可能截获密信，取得确证'] },
+          { id: 'strip', label: '解除兵权，调回中枢', effects: [`${c.name}解除兵权与郡守之职`, `${c.name}忠诚 −10`] },
+          { id: 'trust', label: '不予采信', effects: [`${c.name}忠诚 +5`, '如确有异心，日后将会反叛'] },
         ],
       };
     },
@@ -175,18 +178,18 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const f = st.player;
       if (how === 'watch') return {
         title: '截获密信', portrait: c.name, data: { c: c.id, o, how },
-        body: `巡哨截住一名信使，搜出${c.name}写给${facName(st, o)}的密信，约定献城为内应。人证物证俱在。`,
+        body: `巡逻部队截获一名信使，搜出${c.name}致${facName(st, o)}的密信，内容为献城内应的约定，证据确凿。`,
         options: [
-          { id: 'kill', label: '先发制人，收而斩之', effects: [`${c.name}伏诛`, '大义 −3', '部下诸将忠诚 −3'] },
-          { id: 'burn', label: '当众焚信，不究既往', effects: [`${c.name}忠诚 +30`, '名望 +5，部下诸将忠诚 +3'] },
+          { id: 'kill', label: '立即逮捕处决', effects: [`${c.name}被处决`, '大义 −3', '部下诸将忠诚 −3'] },
+          { id: 'burn', label: '当众焚毁信件，不予追究', effects: [`${c.name}忠诚 +30`, '名望 +5，部下诸将忠诚 +3'] },
         ],
       };
       return {
-        title: '反目', portrait: c.name, data: { c: c.id, o, how },
-        body: `${c.name}终究反了，${st.armies.some((a) => a.gen === c.id) ? '带着本部兵马' : '弃了印绶'}，连夜投奔${facName(st, o)}。主公当初不信谗言，如今悔之晚矣。`,
+        title: '部下反叛', portrait: c.name, data: { c: c.id, o, how },
+        body: `${c.name}反叛，${st.armies.some((a) => a.gen === c.id) ? '带走本部兵马' : '弃职而去'}，连夜投奔${facName(st, o)}。此前有人密告，主公未予采信。`,
         options: [
           { id: 'chase', label: '发兵讨伐', effects: [...(atWar(st, f, o) ? [] : [`与${facName(st, o)}开战`]), '进攻 +10%（4 季）'] },
-          { id: 'let', label: '由他去吧', effects: ['名望 −5'] },
+          { id: 'let', label: '不予追究', effects: ['名望 −5'] },
         ],
       };
     },
@@ -197,14 +200,14 @@ export const PEOPLE_CHAINS: EventDef[] = [
       st.flags[`fm_${c.id}`] = 'done';
       const F = st.facs[f];
       if (ev.data!.how === 'watch') {
-        if (opt === 'kill') { kill(st, c, '谋叛伏诛'); F.legit = Math.max(0, F.legit - 3); for (const x of mine(st, f)) loy(x, -3); }
-        else { loy(c, 30); tale(st, c, '密信事发，主公当众焚信，不究既往'); F.prestige += 5; for (const x of mine(st, f)) loy(x, 3); log(st, `${F.name}当众焚毁${c.name}的密信`); }
+        if (opt === 'kill') { kill(st, c, '因谋反被处决'); F.legit = Math.max(0, F.legit - 3); for (const x of mine(st, f)) loy(x, -3); }
+        else { loy(c, 30); tale(st, c, '密信败露，主公当众焚毁信件，不予追究'); F.prestige += 5; for (const x of mine(st, f)) loy(x, 3); log(st, `${F.name}当众焚毁${c.name}的密信`); }
         return;
       }
       if (c.status === 'active' && c.fac === f && alive(st, o)) {
         const gov = st.counties.find((x) => x.governor === c.id && x.owner === f && x.id !== F.capital && st.counties.some((n) => n.owner === o && Math.hypot(n.lon - x.lon, n.lat - x.lat) < 2.2));
         defect(st, c.id, o);
-        if (gov) { gov.owner = o; gov.queue = []; gov.siege = undefined; gov.captured = st.turn; gov.governor = c.id; log(st, `${gov.name}随${c.name}易帜`); }
+        if (gov) { setOwner(st, gov, o); gov.queue = []; gov.siege = undefined; gov.captured = st.turn; gov.governor = c.id; log(st, `${gov.name}随${c.name}一同倒戈`); }
       }
       if (opt === 'chase') { if (!atWar(st, f, o)) makeWar(st, f, o); addBuff(st, F, 'fm_fan', '讨叛', { att: 0.1 }, 4); }
       else F.prestige = Math.max(0, F.prestige - 5);
@@ -227,11 +230,11 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const g = regentOf(st, f)!;
       const R0 = char(st, st.facs[f].ruler)!;
       return {
-        title: '权臣辅政', portrait: g.name, with: R0.name, data: { g: g.id },
-        body: `${R0.name}年方${ageOf(st, R0)}岁，军国大事都由受托孤之重的${g.name}裁决。朝中有人说：“政由${g.name}出，主公只是祭祀而已。”也有人说：“非${g.name}不足以安社稷。”`,
+        title: '辅政大臣掌权', portrait: g.name, with: R0.name, data: { g: g.id },
+        body: `${R0.name}年方${ageOf(st, R0)}岁，军国大事均由受命辅政的${g.name}裁决。朝中有人批评政令皆出于${g.name}，亦有人认为非${g.name}不能安定局势。`,
         options: [
-          { id: 'trust', label: '委以国政，事无巨细', effects: [`${g.name}忠诚 +10`, '各郡民心 +3（8 季）', '大义 −2'] },
-          { id: 'split', label: '分其权柄，亲览庶务', effects: [`${g.name}忠诚 −15`, `${R0.name}政 +1、谋 +1`] },
+          { id: 'trust', label: '继续委以国政', effects: [`${g.name}忠诚 +10`, '各郡民心 +3（8 季）', '大义 −2'] },
+          { id: 'split', label: '收回部分权力，亲自理政', effects: [`${g.name}忠诚 −15`, `${R0.name}政 +1、谋 +1`] },
         ],
       };
     },
@@ -241,7 +244,7 @@ export const PEOPLE_CHAINS: EventDef[] = [
       st.flags[`tgq_${g.id}`] = opt;
       const F = st.facs[f];
       const R0 = char(st, F.ruler)!;
-      tale(st, g, opt === 'trust' ? `${R0.name}委以国政` : `${R0.name}分其权柄，亲览庶务`);
+      tale(st, g, opt === 'trust' ? `${R0.name}委以国政` : `${R0.name}收回部分权力，亲自理政`);
       if (opt === 'trust') { loy(g, 10); addBuff(st, F, 'tg_quan', `${g.name}辅政`, { order: 3 }, 8); F.legit = Math.max(0, F.legit - 2); }
       else { loy(g, -15); R0.pol = Math.min(20, R0.pol + 1); R0.wit = Math.min(20, R0.wit + 1); }
     },
@@ -260,18 +263,18 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const R0 = char(st, st.facs[f].ruler)!;
       const good = g.loyalty >= 60 || hasTrait(g, '忠义');
       return good ? {
-        title: '还政', portrait: g.name, data: { g: g.id, good: 1 },
-        body: `${R0.name}已经${ageOf(st, R0)}岁。${g.name}上表说：“先主托孤之时，臣不敢不竭股肱之力。今主上春秋鼎盛，臣请归还政事，退居一隅。”`,
+        title: '归还政权', portrait: g.name, data: { g: g.id, good: 1 },
+        body: `${R0.name}已满${ageOf(st, R0)}岁。${g.name}上表，请求归还政权，退居闲职。`,
         options: [
           { id: 'accept', label: '准其所请，亲政', effects: ['大义 +5，名望 +10', `${g.name}忠诚 +10，不再辅政`] },
-          { id: 'keep', label: '相父仍须辅我', effects: [`${g.name}忠诚 +5，继续辅政`] },
+          { id: 'keep', label: '挽留，请其继续辅政', effects: [`${g.name}忠诚 +5，继续辅政`] },
         ],
       } : {
-        title: '专权', portrait: g.name, data: { g: g.id, good: 0 },
-        body: `${R0.name}已经${ageOf(st, R0)}岁，${g.name}却迟迟不肯还政，党羽遍布朝中，奏章先送他的府邸，再送主公案头。`,
+        title: '辅政大臣不归政', portrait: g.name, data: { g: g.id, good: 0 },
+        body: `${R0.name}已满${ageOf(st, R0)}岁，${g.name}仍未归还政权，其党羽遍布朝中，奏章须先送其府邸审阅。`,
         options: [
-          { id: 'seize', label: '密召心腹，收回大权', effects: [`六成：大权收回，${g.name}卸去所有职务，忠诚 −30`, `四成：事泄，${g.name}出走，各郡民心 −10`] },
-          { id: 'yield', label: '隐忍待时', effects: ['名望 −10，大义 −5', `${g.name}继续掌权`] },
+          { id: 'seize', label: '密召亲信，收回政权', effects: [`六成可能：收回政权，${g.name}解除全部职务，忠诚 −30`, `四成可能：事情败露，${g.name}出走，各郡民心 −10`] },
+          { id: 'yield', label: '暂且容忍', effects: ['名望 −10，大义 −5', `${g.name}继续掌权`] },
         ],
       };
     },
@@ -281,19 +284,19 @@ export const PEOPLE_CHAINS: EventDef[] = [
       st.flags[`tgh_${g.id}`] = opt;
       const F = st.facs[f];
       if (ev.data!.good) {
-        if (opt === 'accept') { F.legit = Math.min(100, F.legit + 5); F.prestige += 10; loy(g, 10); g.regent = undefined; tale(st, g, `上表还政于${char(st, F.ruler)?.name}`); log(st, `${g.name}还政于${char(st, F.ruler)?.name}`); }
+        if (opt === 'accept') { F.legit = Math.min(100, F.legit + 5); F.prestige += 10; loy(g, 10); g.regent = undefined; tale(st, g, `上表归还政权予${char(st, F.ruler)?.name}`); log(st, `${g.name}归还政权予${char(st, F.ruler)?.name}`); }
         else loy(g, 5);
         return;
       }
       if (opt === 'yield') { F.prestige = Math.max(0, F.prestige - 10); F.legit = Math.max(0, F.legit - 5); return; }
       g.regent = undefined;
-      if (rand(st) < 0.6) { strip(st, g.id); if (F.advisor === g.id) F.advisor = undefined; if (F.steward === g.id) F.steward = undefined; loy(g, -30); log(st, `${char(st, F.ruler)?.name}收回大权，${g.name}罢归`); }
+      if (rand(st) < 0.6) { strip(st, g.id); if (F.advisor === g.id) F.advisor = undefined; if (F.steward === g.id) F.steward = undefined; loy(g, -30); log(st, `${char(st, F.ruler)?.name}收回政权，${g.name}免职`); }
       else {
         strip(st, g.id);
         if (F.advisor === g.id) F.advisor = undefined; if (F.steward === g.id) F.steward = undefined;
         g.status = 'free'; g.fac = 'none'; g.loc = F.capital;
         for (const c of countiesOf(st, f)) c.order = Math.max(0, c.order - 10);
-        log(st, `夺权事泄，${g.name}出走`);
+        log(st, `夺权计划败露，${g.name}出走`);
       }
     },
     ai: () => 'accept',
@@ -308,11 +311,11 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const { o, e } = kinInNeed(st, f)!;
       return {
         title: '姻亲求援', portrait: st.facs[o].name, data: { o, e },
-        body: `${facName(st, o)}为${facName(st, e)}所困，遣使星夜赶来，泣拜于阶下：“两家既为姻亲，休戚与共。唇亡则齿寒，望速发救兵！”`,
+        body: `${facName(st, o)}遭${facName(st, e)}围攻，派使者前来，以两家姻亲之谊请求出兵救援。`,
         options: [
-          { id: 'help', label: '发兵相救', effects: [...(atWar(st, f, e) ? [] : [`与${facName(st, e)}开战`]), `${facName(st, o)}好感 +30`, '名望 +5'] },
-          { id: 'grain', label: '只资粮草', effects: ['粮 −150', `${facName(st, o)}好感 +10`], disabled: st.facs[f].grain < 150 ? '粮不够' : undefined },
-          { id: 'no', label: '坐观成败', effects: ['姻亲之好断绝：好感 −40', '大义 −3'] },
+          { id: 'help', label: '出兵救援', effects: [...(atWar(st, f, e) ? [] : [`与${facName(st, e)}开战`]), `${facName(st, o)}好感 +30`, '名望 +5'] },
+          { id: 'grain', label: '仅提供粮草', effects: ['粮 −150', `${facName(st, o)}好感 +10`], disabled: st.facs[f].grain < 150 ? '粮不足' : undefined },
+          { id: 'no', label: '不予援助', effects: ['姻亲关系破裂：好感 −40', '大义 −3'] },
         ],
       };
     },
@@ -325,7 +328,7 @@ export const PEOPLE_CHAINS: EventDef[] = [
       if (opt !== 'no') st.flags[`yq_help_${o}`] = st.turn; // 日后报恩
       if (opt === 'help') { if (alive(st, e) && !atWar(st, f, e)) makeWar(st, f, e); r.opinion = Math.min(100, r.opinion + 30); F.prestige += 5; log(st, `${F.name}发兵救援姻亲${facName(st, o)}`); }
       else if (opt === 'grain') { F.grain -= 150; st.facs[o].grain += 150; r.opinion = Math.min(100, r.opinion + 10); }
-      else { r.kin = false; r.opinion -= 40; F.legit = Math.max(0, F.legit - 3); log(st, `${F.name}坐视${facName(st, o)}危难，姻亲之好断绝`); }
+      else { r.kin = false; r.opinion -= 40; F.legit = Math.max(0, F.legit - 3); log(st, `${F.name}未援助${facName(st, o)}，两家姻亲关系破裂`); }
     },
     ai: () => 'help',
   },
@@ -336,11 +339,11 @@ export const PEOPLE_CHAINS: EventDef[] = [
     make: (st, f) => {
       const o = kinOf(st, f)!;
       return {
-        title: '姻亲添丁', portrait: st.facs[o].name, data: { o },
-        body: `${facName(st, o)}遣使报喜：两家联姻所出的孩儿已经降生，${facName(st, o)}举家欢庆，请主公赐名。`,
+        title: '姻亲得子', portrait: st.facs[o].name, data: { o },
+        body: `${facName(st, o)}遣使告知，两家联姻所生之子已经出生，${facName(st, o)}请主公赐名。`,
         options: [
-          { id: 'gift', label: '赐名并厚礼相贺', effects: ['钱 −50', `${facName(st, o)}好感 +20`] },
-          { id: 'ok', label: '修书致贺', effects: [`${facName(st, o)}好感 +5`] },
+          { id: 'gift', label: '赐名，并赠厚礼', effects: ['钱 −50', `${facName(st, o)}好感 +20`] },
+          { id: 'ok', label: '致信祝贺', effects: [`${facName(st, o)}好感 +5`] },
         ],
       };
     },
@@ -365,11 +368,11 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const R0 = char(st, st.facs[f].ruler)!;
       return {
         title: '择师', portrait: R0.name, data: { h: h.id, w: w?.id ?? '', l: l?.id ?? '' },
-        body: `${h.name}年方${ageOf(st, h)}岁，聪敏好学。${R0.name}想为他择一良师，教以经史兵法。`,
+        body: `${h.name}现年${ageOf(st, h)}岁，聪敏好学。${R0.name}拟为其选择老师，教授经史与兵法。`,
         options: [
-          ...(w ? [{ id: 'w', label: `拜${w.name}为师，习经史`, effects: [`${h.name}谋 +2、政 +1`, `${w.name}忠诚 +10`] }] : []),
-          ...(l && l.id !== w?.id ? [{ id: 'l', label: `拜${l.name}为师，习弓马`, effects: [`${h.name}统 +2、武 +1`, `${l.name}忠诚 +10`] }] : []),
-          { id: 'self', label: '亲自教导', effects: [`${h.name}统 +1、谋 +1`, '日后对你更加敬重'] },
+          ...(w ? [{ id: 'w', label: `拜${w.name}为师，学习经史`, effects: [`${h.name}谋 +2、政 +1`, `${w.name}忠诚 +10`] }] : []),
+          ...(l && l.id !== w?.id ? [{ id: 'l', label: `拜${l.name}为师，学习弓马`, effects: [`${h.name}统 +2、武 +1`, `${l.name}忠诚 +10`] }] : []),
+          { id: 'self', label: '亲自教导', effects: [`${h.name}统 +1、谋 +1`, '日后忠诚更高'] },
         ],
       };
     },
@@ -381,8 +384,8 @@ export const PEOPLE_CHAINS: EventDef[] = [
       if (opt === 'w') { h.wit = Math.min(20, h.wit + 2); h.pol = Math.min(20, h.pol + 1); if (t) loy(t, 10); }
       else if (opt === 'l') { h.lead = Math.min(20, h.lead + 2); h.war = Math.min(20, h.war + 1); if (t) loy(t, 10); }
       else { h.lead = Math.min(20, h.lead + 1); h.wit = Math.min(20, h.wit + 1); h.loyMod = (h.loyMod ?? 0) + 5; }
-      tale(st, h, opt === 'self' ? '幼承庭训，由父亲亲自教导' : `拜${t?.name ?? '名师'}为师`);
-      if (t) tale(st, t, `受命教导${h.name}`);
+      tale(st, h, opt === 'self' ? '自幼由父亲亲自教导' : `拜${t?.name ?? '名师'}为师`);
+      if (t) { h.tutor = t.id; tale(st, t, `受命教导${h.name}`); }
       log(st, opt === 'self' ? `${h.name}由父亲亲自教导` : `${h.name}拜${t?.name ?? '名师'}为师`);
     },
     ai: () => 'self',
@@ -396,12 +399,12 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const a = armiesOf(st, f).filter((x) => !x.gen || x.gen !== st.facs[f].ruler).sort((x, y) => size(x) - size(y))[0];
       const c = countiesOf(st, f).filter((x) => x.kind === 'seat' && x.id !== st.facs[f].capital).sort((x, y) => (x.governor ? 1 : 0) - (y.governor ? 1 : 0) || x.order - y.order)[0];
       return {
-        title: '历练', portrait: h.name, data: { h: h.id, a: a?.id ?? '', c: c?.id ?? '' },
-        body: `${h.name}已经长大成人，请求外出历练：“儿不愿老死于深宫妇人之手。”`,
+        title: '外出历练', portrait: h.name, data: { h: h.id, a: a?.id ?? '', c: c?.id ?? '' },
+        body: `${h.name}已经成年，请求外出历练。`,
         options: [
-          ...(a ? [{ id: 'army', label: '领一军出征', effects: [`${h.name}任一支军团的主将`, `${h.name}统 +2、武 +1；一成可能负伤`] }] : []),
+          ...(a ? [{ id: 'army', label: '领军出征', effects: [`${h.name}出任一支军团的主将`, `${h.name}统 +2，武 +1；一成可能负伤`] }] : []),
           ...(c ? [{ id: 'gov', label: `出任${c.name}太守`, effects: [`${h.name}政 +2`, `${c.name}民心 +5`] }] : []),
-          { id: 'stay', label: '留侍左右', effects: [`${h.name}谋 +1，忠诚 +10`] },
+          { id: 'stay', label: '留在主公身边', effects: [`${h.name}谋 +1，忠诚 +10`] },
         ],
       };
     },
@@ -410,7 +413,7 @@ export const PEOPLE_CHAINS: EventDef[] = [
       if (!h || h.status !== 'active') return;
       st.flags[`zsl_${h.id}`] = opt;
       st.flags[`zslt_${h.id}`] = st.turn;
-      tale(st, h, opt === 'army' ? '初次领军出征' : opt === 'gov' ? '初次出任太守' : '留侍父亲左右');
+      tale(st, h, opt === 'army' ? '初次领军出征' : opt === 'gov' ? '初次出任太守' : '留在父亲身边');
       if (opt === 'army') {
         const a = st.armies.find((x) => x.id === String(ev.data!.a) && x.fac === f);
         if (a) setGeneral(st, a.id, h.id);
@@ -439,11 +442,11 @@ export const PEOPLE_CHAINS: EventDef[] = [
       const y = s.filter((x) => x.id !== h.id).sort((a, b) => sum(b) - sum(a))[0];
       return {
         title: '储位之争', portrait: y.name, with: h.name, data: { h: h.id, y: y.id },
-        body: `${h.name}名分在前，${y.name}亦有才名，门下宾客各为其主，在朝中明争暗斗。有人劝主公“立嫡以长”，也有人说“立子以贤”。`,
+        body: `${h.name}名分在先，${y.name}亦有才名，两人的门客在朝中相互争斗。群臣或主张立嫡以长，或主张择贤而立。`,
         options: [
-          { id: 'elder', label: `立长：${h.name}为储`, effects: [`${y.name}忠诚 −20`, '大义 +3'] },
-          { id: 'able', label: `立贤：改立${y.name}`, effects: [`${h.name}忠诚 −25`, '大义 −5'] },
-          { id: 'fief', label: '各予封邑，以安其心', effects: ['钱 −100', `两人忠诚各 +5，储位暂且不动`] },
+          { id: 'elder', label: `立长：${h.name}为储君`, effects: [`${y.name}忠诚 −20`, '大义 +3'] },
+          { id: 'able', label: `立贤：改立${y.name}为储君`, effects: [`${h.name}忠诚 −25`, '大义 −5'] },
+          { id: 'fief', label: '分别授予封邑', effects: ['钱 −100', `两人忠诚各 +5，储位暂不变动`] },
         ],
       };
     },
@@ -459,7 +462,7 @@ export const PEOPLE_CHAINS: EventDef[] = [
         const [win, lose] = opt === 'elder' ? [h, y] : [y, h];
         st.flags.zs_lose = `${lose.id}:${win.id}:${st.turn}`; // 失意的一方，几季后还有下文
         tale(st, win, '立为储君');
-        tale(st, lose, `争储失意，${win.name}得立`);
+        tale(st, lose, `争储失利，${win.name}得立`);
       }
     },
     ai: () => 'elder',

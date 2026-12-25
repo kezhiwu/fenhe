@@ -69,6 +69,15 @@ export function dq(k: Qty, v: number, unit = false): string {
   if (s === '0') return '±0';
   return (v > 0 ? '+' : '−') + s + (unit ? (EN ? (UNIT_EN[k] ? ' ' + UNIT_EN[k] : '') : UNIT[k].u) : '');
 }
+/** 一季的数折成一月的，只留两位有效数字：每季 2 粮 → 6千7百斛写成 6700 */
+export function perMonth(k: Qty, v: number): number {
+  const a = (v / 3) * UNIT[k].k, m = Math.abs(a);
+  const step = m >= 1000 ? 100 : m >= 100 ? 10 : 1;
+  return (Math.round(a / step) * step) / UNIT[k].k;
+}
+/** 带正负号的每月增减 */
+export const dqm = (k: Qty, v: number, unit = false) => dq(k, perMonth(k, v), unit);
+export const qm = (k: Qty, v: number, unit = false) => q(k, perMonth(k, v), unit);
 /** 营数折成人数 */
 export const men = (ying: number) => big(ying * 1000);
 /** 普通整数（民心、忠诚、好感等本来就是整数刻度的） */

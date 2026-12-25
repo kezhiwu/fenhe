@@ -7,6 +7,8 @@ import { withTribes } from './tribes';
 export interface FacSpec extends FactionDef {
   court?: boolean; // 汉室朝廷：只讨伐叛逆，不吞并附庸
   rebel?: boolean; // 叛军：不议和
+  rank?: number; // 开局的位号，不写是 0
+  claims?: string[]; // 开局就宣称的郡
 }
 export type ArmyRow = [fac: string, gen: string, loc: string, inf: number, cav: number, arc: number];
 export interface Scenario {
@@ -48,7 +50,7 @@ const tribeOrNone = (s: Site) => (s.kind === 'tribe' ? 'none' : 'han');
 // ———————————————————— 184 黄巾之乱 ————————————————————
 const S184: Scenario = {
   id: '184', year: 184, name: '黄巾之乱', title: '中平元年（184）',
-  desc: '张角以太平道聚众数十万，三十六方同日而起，八州皆应。朝廷以何进为大将军，皇甫嵩、朱儁、卢植分讨。草莽之间，涿郡刘备、骑都尉曹操、下邳孙坚各引兵从征。',
+  desc: '张角以太平道聚众数十万，三十六方同日而起，八州皆应。朝廷以何进为大将军，皇甫嵩、朱儁、卢植分兵征讨。涿郡刘备、骑都尉曹操、下邳丞孙坚各引兵从征。',
   facs: [
     F('han', '汉室', 'lingdi', '#8F2F3A', 'henan', [3000, 1500, 60, 40, 30, 60, 80], '天下名义之所归，然宦官专权、卖官鬻爵', { court: true }),
     F('huangjin', '黄巾', 'zhangjiao', '#C9A227', 'julu', [900, 120, 40, 4, 2, 30, 10], '苍天已死，黄天当立', { rebel: true }),
@@ -109,7 +111,7 @@ const S184: Scenario = {
 // ———————————————————— 190 群雄讨董 ————————————————————
 const S190: Scenario = {
   id: '190', year: 190, name: '群雄讨董', title: '初平元年（190）',
-  desc: '董卓入洛阳，废少帝、立献帝，专擅朝政。关东州郡同时起兵，推袁绍为盟主，屯于酸枣、河内、鲁阳。董卓挟天子西迁长安，焚洛阳宫室。',
+  desc: '董卓入洛阳，废少帝、立献帝，专擅朝政。关东州郡同时起兵，推袁绍为盟主，屯于酸枣、河内、鲁阳。董卓挟天子西迁长安，焚毁洛阳宫室。',
   facs: [
     F('dong', '董卓', 'dongzhuo', '#5A3E36', 'henan', [1500, 600, 30, 20, 25, 45, 50], '挟天子，据司隶，拥西凉精骑'),
     F('yuan', '袁绍', 'yuanshao', '#A8322A', 'bohai', [400, 200, 10, 5, 4, 45, 55], '关东盟主，渤海太守'),
@@ -260,7 +262,6 @@ const S190: Scenario = {
   emperor: 'dong', emperorAt: 'jingzhao',
   playable: ['cao', 'liubei', 'sunce', 'yuan', 'dong', 'yuanshu', 'gongsunzan', 'liubiao', 'liuzhang', 'taoqian', 'hanfu', 'liuyu', 'mateng', 'hansui', 'gongsundu', 'kongrong'],
   tech: { dong: ['lianbing'], yuan: ['chaju'], hanfu: ['tuntian'], liubiao: ['chaju'], sunce: ['lianbing'], liuzhang: [], taoqian: ['chaju'] },
-  done: { yuan: ['ys_mengzhu'], dong: ['dz_jinjing', 'dz_feili'], cao: ['cc_qibing'], liubei: ['lb_taoyuan'], sunce: ['sc_yuxi'] },
 };
 
 // ———————————————————— 200 官渡之战（原有剧本） ————————————————————
@@ -295,10 +296,6 @@ const S200: Scenario = {
   emperor: 'cao',
   playable: ['cao', 'yuan', 'liubei', 'sunce', 'liubiao', 'liuzhang', 'mateng', 'hansui', 'zhanglu', 'gongsundu', 'shixie', 'zangba', 'zhangyan', 'wuhuan', 'xiongnu', 'xianbei', 'nanman'],
   tech: { cao: ['tuntian'], yuan: ['chaju'], liubiao: ['chaju'], sunce: ['lianbing'], liuzhang: [], shixie: ['chaju'], liubei: ['lianbing'] },
-  done: {
-    cao: ['cc_qibing', 'cc_yanzhou', 'cc_tianzi', 'cc_tuntian'], yuan: ['ys_mengzhu', 'ys_jizhou', 'ys_yijing'],
-    liubei: ['lb_taoyuan', 'lb_yiyong', 'lb_xuzhou'], sunce: ['sc_yuxi', 'sc_jiangdong'],
-  },
 };
 
 export const SCENARIOS: Scenario[] = [S184, S190, S200].map(withTribes);

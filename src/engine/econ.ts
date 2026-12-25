@@ -1,16 +1,18 @@
 // 经济：地块产出、郡的产出、人口增长、建设队列、民心、科技与鼓舞、每季结算
-import { isFar, TRIBE } from '../data/tribes';
-import { isTribe, martOf, martsOf } from './tribe';
-import { atWar as atWarF, yearOf } from './util';
-import { BLDS, CENTER_YIELD, IMPS, TECH, TECHS, TERRAIN, TIER_COST, techReq, type Yield } from './content';
+import { isFar, strange } from '../data/tribes';
+import { atWar as atWarF, yearOf, rk } from './util';
+import { BLDS, CENTER_YIELD, IMPS, TECH, TECHS, TERRAIN, TIER_COST, type Yield } from './content';
 import { expireBuffs, mod, modsOf } from './mods';
 import { RULES as R } from './rules';
+import { q } from './units';
 import { finishWonder, tradeLedger, WONDER_HELP, WONDER_RUSH, wonderName, wonderOptions } from './trade';
 import { WONDER } from './tradedata';
+import { tierOf, TIERS } from './tier';
 import { tally } from './annals';
 import { stateShare, WORK, workGoing, workPay, workTick, WORK_ORDER, WORK_ORDER_FAST } from './works';
 import type { BldId, BuildTarget, County, FacId, Faction, FacReport, GameState, ImpId, Ledger } from './types';
-import { armiesOf, char, countiesOf, county, govOf, hasTrait, log, size, wholeJun } from './util';
+import { armiesOf, char, countiesOf, county, govOf, hasTrait, log, scaleArmy, size, wholeJun } from './util';
+import { isTribe, martOf, martsOf, seatCount, total, canResearch, incomeFrom } from './facts';
 
 /** 郡城地块的产出：郡治最多，县城次之，关隘、营垒、部族更少 */
 export const CENTER_BY_KIND: Record<County['kind'], Yield> = {
@@ -20,26 +22,30 @@ export const CENTER_BY_KIND: Record<County['kind'], Yield> = {
 export const has = (f: Faction | undefined, tech: string) => !!f && f.techs.includes(tech);
 export const SEASON_HARVEST = [0.9, 1.0, 1.3, 0.8];
 
-const add = (a: Required<Yield>, b: Yield, k = 1) => {
-  a.F += (b.F ?? 0) * k; a.P += (b.P ?? 0) * k; a.C += (b.C ?? 0) * k; a.S += (b.S ?? 0) * k;
-  a.iron += (b.iron ?? 0) * k; a.horse += (b.horse ?? 0) * k; a.man += (b.man ?? 0) * k;
+type Full = Required<Yield>;
+const add = (a: Full, b: Full, k = 1) => {
+  a.F += b.F * k; a.P += b.P * k; a.C += b.C * k; a.S += b.S * k; a.iron += b.iron * k; a.horse += b.horse * k; a.man += b.man * k;
 };
-const zero = (): Required<Yield> => ({ F: 0, P: 0, C: 0, S: 0, iron: 0, horse: 0, man: 0 });
+const zero = (): Full => ({ F: 0, P: 0, C: 0, S: 0, iron: 0, horse: 0, man: 0 });
+/** 七项补齐（表里只写有的），算产出时不必逐项判空 */
+const full = (y: Yield): Full => ({ ...zero(), ...y });
+const fullOf = <K extends string, T>(m: Record<K, T>, get: (x: T) => Yield) => Object.fromEntries(Object.entries(m).map(([k, x]) => [k, full(get(x as T))])) as Record<K, Full>;
+const CENTER_Y = fullOf(CENTER_BY_KIND, (y) => y), CENTER0 = full(CENTER_YIELD), TERRAIN_Y = fullOf(TERRAIN, (x) => x.y), IMP_Y = fullOf(IMPS, (x) => x.per);
 
 export function tileYield(st: GameState, c: County, i: number): Required<Yield> {
   const t = c.tiles[i];
   const f = st.facs[c.owner];
   const y = zero();
-  if (i === 0) { add(y, CENTER_BY_KIND[c.kind] ?? CENTER_YIELD); return y; }
-  add(y, TERRAIN[t.t].y);
+  if (i === 0) { add(y, CENTER_Y[c.kind] ?? CENTER0); return y; }
+  add(y, TERRAIN_Y[t.t]);
   const M = modsOf(st, f);
-  if (t.t === 'river') y.F += M.riverF ?? 0;
+  if (t.t === 'river') { y.F += M.riverF ?? 0; if (M.waterP) y.F *= 1 + M.waterP; }
   if (t.imp && t.lvl > 0) {
-    add(y, IMPS[t.imp].per, t.lvl);
+    add(y, IMP_Y[t.imp], t.lvl);
     if (t.imp === 'farm') y.F += (M.farmF ?? 0) * t.lvl;
-    if (t.imp === 'colony') y.F += (M.colonyF ?? 0) * t.lvl;
-    if (t.imp === 'town') y.C += (M.townC ?? 0) * t.lvl;
-    if (t.imp === 'mine' || t.imp === 'fishery') y.C += M.tradeC ?? 0;
+    if (t.imp === 'colony') { y.F += (M.colonyF ?? 0) * t.lvl; if (M.colonyP) y.F *= 1 + M.colonyP; }
+    if (t.imp === 'town') { y.C += (M.townC ?? 0) * t.lvl; if (M.townP) y.C *= 1 + M.townP; }
+    if (t.imp === 'mine' || t.imp === 'fishery') { y.C += M.tradeC ?? 0; if (M.mineP) y.C *= 1 + M.mineP; }
   }
   return y;
 }
@@ -49,26 +55,6 @@ export function housingOf(st: GameState, c: County) {
   return c.housing + (c.blds.granary ?? 0) * 2 + Math.round(mod(st, st.facs[c.owner], 'housing'));
 }
 
-const SEATS_CACHE = new WeakMap<GameState, { turn: number; n: Record<string, number> }>();
-/** 各家郡数（每季缓存一次） */
-export function seatCount(st: GameState, f: string): number {
-  let e = SEATS_CACHE.get(st);
-  if (!e || e.turn !== st.turn) {
-    const n: Record<string, number> = {};
-    for (const c of st.counties) if (c.kind === 'seat') n[c.owner] = (n[c.owner] ?? 0) + 1;
-    e = { turn: st.turn, n };
-    SEATS_CACHE.set(st, e);
-  }
-  return e.n[f] ?? 0;
-}
-/** 天下最强的一家（至少 24 郡、且是第二名的 1.5 倍）：各家畏其强盛，容易合纵相抗 */
-export function hegemon(st: GameState): string | null {
-  seatCount(st, '');
-  const n = SEATS_CACHE.get(st)!.n;
-  const list = Object.entries(n).filter(([f]) => st.facs[f]?.alive && !st.facs[f].court).sort((a, b) => b[1] - a[1]);
-  if (!list.length || list[0][1] < 24 || list[0][1] < 1.5 * (list[1]?.[1] ?? 0)) return null;
-  return list[0][0];
-}
 export function orderTarget(st: GameState, c: County): { v: number; parts: Ledger[] } {
   const f = st.facs[c.owner];
   const parts: Ledger[] = [{ label: '基础', v: R.orderBase }];
@@ -77,6 +63,8 @@ export function orderTarget(st: GameState, c: County): { v: number; parts: Ledge
   const gov = govOf(st, c);
   if (gov) parts.push({ label: `太守${gov.name}`, v: Math.round((gov.pol - 10) * 0.8 * (c.blds.office ? 1.5 : 1)) + (hasTrait(gov, '仁德') ? 4 : 0) });
   if (wholeJun(st, c)) parts.push({ label: '全郡归一', v: R.wholeJunOrder });
+  const tier = TIERS[tierOf(c)];
+  if (tier.order) parts.push({ label: tier.name, v: tier.order });
   if (f) {
     if (f.rank) parts.push({ label: '爵位', v: f.rank * 2 });
     if (hasTrait(char(st, f.ruler), '仁德')) parts.push({ label: '主公仁德', v: 3 });
@@ -137,7 +125,7 @@ export function countyOut(st: GameState, c: County): CountyOut {
   const order = 0.55 + 0.45 * (c.order / 100);
   const gov = govOf(st, c);
   const govM = gov ? 1 + 0.02 * (gov.pol - 10) * (c.blds.office ? 1.5 : 1) : 1;
-  const mult = order * govM * (wholeJun(st, c) ? 1 + R.wholeJunOut : 1);
+  const mult = order * govM * (wholeJun(st, c) ? 1 + R.wholeJunOut : 1) * (1 + TIERS[tierOf(c)].out);
   let cm = 1, sm = 1, fm = 1, mm = 1;
   if (f) {
     const M = modsOf(st, f);
@@ -186,7 +174,7 @@ export function buildOptions(st: GameState, c: County, tile: number): BuildOpt[]
     const lvl = cur + queued(target);
     const d = IMPS[imp];
     const other = c.queue.some((q) => q.target.kind === 'imp' && q.target.tile === tile && q.target.imp !== imp);
-    const why = t.imp && t.imp !== imp ? `已有${IMPS[t.imp].name}` : other ? '队列里已有别的改良' : lvl >= impMax(c, tile, imp) ? (queued(target) ? '已在队列' : '已满级') : d.tech && !has(f, d.tech) ? `需方略「${TECH[d.tech].name}」` : undefined;
+    const why = t.imp && t.imp !== imp ? `已有${IMPS[t.imp].name}` : other ? '营建队列中已有其他改良' : lvl >= impMax(c, tile, imp) ? (queued(target) ? '已在队列' : '已满级') : d.tech && !has(f, d.tech) ? `需方略「${TECH[d.tech].name}」` : undefined;
     return { target, name: d.name, lvl: lvl + 1, cost: impCost(imp, lvl), ok: !why, why };
   });
 }
@@ -207,19 +195,22 @@ export function dequeue(st: GameState, c: County, i: number) {
   if (q.target.kind === 'wonder' && st.facs[c.owner]) st.facs[c.owner].coin += WONDER[q.target.w]?.coin ?? 0;
 }
 export const rushCost = (c: County) => (c.queue[0] ? Math.ceil((c.queue[0].cost - c.queue[0].done) * R.rushCoinPerProd * (c.queue[0].target.kind === 'wonder' ? WONDER_RUSH : 1)) : 0);
-/** 本季玩家落成的营建（季报用），endTurn 取走 */
-let BUILT: { county: string; name: string }[] = [];
-export function takeBuilt() { const b = BUILT; BUILT = []; return b; }
 function complete(st: GameState, c: County) {
-  const q = c.queue.shift()!;
-  if (c.owner === st.player) BUILT.push({ county: c.id, name: qName(q.target, c) });
-  if (q.target.kind === 'bld') c.blds[q.target.b] = (c.blds[q.target.b] ?? 0) + 1;
+  const q = c.queue.shift()!, mine = c.owner === st.player;
+  const name = qName(q.target, c), o0 = mine ? countyOut(st, c) : null, t0 = tierOf(c);
+  let lvl = 1;
+  if (q.target.kind === 'bld') lvl = c.blds[q.target.b] = (c.blds[q.target.b] ?? 0) + 1;
   else if (q.target.kind === 'wonder') finishWonder(st, c, q.target.w);
   else {
     const t = c.tiles[q.target.tile];
     if (t.imp !== q.target.imp) { t.imp = q.target.imp; t.lvl = 0; }
-    t.lvl += 1;
+    lvl = t.lvl += 1;
   }
+  if (!mine || !o0) return;
+  const o1 = countyOut(st, c), t1 = tierOf(c);
+  const gain = { F: o1.surplus - o0.surplus, P: o1.P - o0.P, C: o1.C - o0.C, S: o1.S - o0.S, iron: o1.iron - o0.iron, horse: o1.horse - o0.horse, man: o1.man - o0.man };
+  (st.built ??= []).push({ county: c.id, name, lvl, tile: q.target.kind === 'imp' ? q.target.tile : 0, gain, tier: t1 > t0 ? t1 : undefined });
+  if (t1 > t0) log(st, `${c.name}市井渐盛，升为${TIERS[t1].name}`);
 }
 export function rush(st: GameState, c: County): boolean {
   const f = st.facs[c.owner];
@@ -245,7 +236,7 @@ export function techCostParts(st: GameState, f: Faction, id: string): { v: numbe
   push(`疆域 ${seats} 郡`, 1 + SIZE_PER_SEAT * seats);
   const gap = t.year - yearOf(st.turn);
   if (gap > 0) push(`超前 ${gap} 年`, aheadMult(gap));
-  else if (gap < 0) push(`落后 ${-gap} 年，有前人可循`, Math.max(0.5, 1 + BEHIND_PER_YEAR * gap));
+  else if (gap < 0) push(`落后 ${-gap} 年，可循前人成法`, Math.max(0.5, 1 + BEHIND_PER_YEAR * gap));
   if (f.boosts.includes(id)) push('鼓舞', 1 - BOOST_OFF);
   const m = mod(st, f, 'tech');
   if (m) push('方略花费', 1 + m);
@@ -254,7 +245,6 @@ export function techCostParts(st: GameState, f: Faction, id: string): { v: numbe
 export const techCost = (st: GameState, f: Faction, id: string) => techCostParts(st, f, id).v;
 /** 超前几年（负数是落后） */
 export const techGap = (st: GameState, id: string) => TECH[id].year - yearOf(st.turn);
-export function canResearch(f: Faction, id: string) { const t = TECH[id]; const r = techReq(t); return !f.techs.includes(id) && (!r || f.techs.includes(r.id)); }
 export function boost(st: GameState, fid: FacId, id: string) {
   const f = st.facs[fid];
   if (!f || !TECH[id] || f.boosts.includes(id) || f.techs.includes(id)) return;
@@ -344,7 +334,7 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
   let gUse = 0, gAbroad = 0;
   for (const a of arms) {
     const c = county(st, a.loc);
-    const home = c && (c.owner === fid || (c.owner !== 'none' && (st.rels[[fid, c.owner].sort().join('|')]?.ally || f.overlord === c.owner || st.facs[c.owner]?.overlord === fid)));
+    const home = c && (c.owner === fid || (c.owner !== 'none' && (st.rels[rk(fid, c.owner)]?.ally || f.overlord === c.owner || st.facs[c.owner]?.overlord === fid)));
     const k = home ? 1 : 1 + Math.max(0, (R.grainAbroad - 1) * (1 + mod(st, f, 'abroad')));
     gUse += size(a) * R.grainPerBatt;
     gAbroad += size(a) * R.grainPerBatt * (k - 1);
@@ -355,17 +345,17 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
   if (battAll > fl) rep.grain.push({ label: `超出兵额（${Math.round(battAll)}/${Math.round(fl)}）`, v: -(battAll - fl) * R.grainPerBatt });
   if (gAbroad) rep.grain.push({ label: '境外转运', v: -gAbroad });
   const cap = granaryCap(st, fid);
-  if (f.grain > cap) rep.grain.push({ label: `陈粮腐坏（仓储上限 ${cap}）`, v: -spoil(f.grain, cap) });
+  if (f.grain > cap) rep.grain.push({ label: `存粮腐坏（仓储上限 ${q('grain', cap)}）`, v: -spoil(f.grain, cap) });
   rep.coin.push({ label: '各郡赋税商旅', v: cIn });
   rep.coin.push(...tradeLedger(st, fid));
-  if (idle) rep.coin.push({ label: '闲置的工折钱', v: idle });
-  const mts = isTribe(fid) ? [] : martsOf(st, fid), marts = mts.map(martOf);
-  const mc = (far: boolean) => mts.reduce((s, t, i) => s + (isFar(t) === far ? marts[i].coin : 0), 0);
+  if (idle) rep.coin.push({ label: '闲置之工折钱', v: idle });
+  const mts = isTribe(fid) && !isFar(fid) ? [] : martsOf(st, fid), marts = mts.map(martOf);
+  const mc = (far: boolean) => mts.reduce((s, t, i) => s + (strange(fid, t) === far ? marts[i].coin : 0), 0);
   if (mc(false)) rep.coin.push({ label: '与部族互市', v: mc(false) });
   if (mc(true)) rep.coin.push({ label: '与外国互市', v: mc(true) });
   const batt = arms.reduce((s, a) => s + size(a), 0);
   const us = upkeepScale(st, f);
-  rep.coin.push({ label: us.k > 1.05 ? (us.k < 2 ? `军饷（军制加 ${Math.round((us.k - 1) * 100)}%）` : `军饷（军制 ×${Math.round(us.k)}）`) : '军饷', v: -batt * coinPerBatt(st, f) });
+  rep.coin.push({ label: us.k > 1.05 ? (us.k < 2 ? `军饷（军制增加 ${Math.round((us.k - 1) * 100)}%）` : `军饷（军制 ×${Math.round(us.k)}）`) : '军饷', v: -batt * coinPerBatt(st, f) });
   if (batt > fl) rep.coin.push({ label: '超出兵额', v: -(batt - fl) * R.coinPerBatt * us.k });
   const govs = cs.filter((c) => c.governor && (c.kind === 'seat' || c.kind === 'tribe')).length;
   // 附庸纳贡
@@ -386,7 +376,7 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
     if (short > 0) { rep.grain.push({ label: '朝廷拨粮', v: short * R.grainPerBatt * k }); rep.coin.push({ label: '朝廷军饷', v: short * R.coinPerBatt * k }); }
   }
   if (govs) rep.coin.push({ label: '太守俸禄', v: -govs * R.govSalary });
-  const share = isTribe(fid) ? 0 : stateShare(st, f, cs.length);
+  const share = isTribe(fid) && !isFar(fid) ? 0 : stateShare(st, f, cs.length);
   if (share > 0) rep.coin.push({ label: `国用：官吏、驿传、转运（赋税的 ${Math.round(share * 100)}%）`, v: -cIn * share });
   const wp = workGoing(f) ? workPay(f) : null;
   if (wp) { rep.coin.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.coin }); rep.grain.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.grain }); }
@@ -396,9 +386,11 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
   const mi = marts.reduce((s, m) => s + (m.iron ?? 0), 0), mh = marts.reduce((s, m) => s + (m.horse ?? 0), 0);
   if (mi) rep.iron.push({ label: '与部族互市', v: mi });
   if (M.iron) rep.iron.push({ label: '方略理念', v: M.iron });
+  if (M.ironP && iIn) rep.iron.push({ label: '任务修正', v: iIn * M.ironP });
   rep.horse.push({ label: '牧场', v: hIn });
   if (mh) rep.horse.push({ label: '与部族互市', v: mh });
   if (M.horse) rep.horse.push({ label: '方略理念', v: M.horse });
+  if (M.horseP && hIn) rep.horse.push({ label: '任务修正', v: hIn * M.horseP });
   rep.sci.push({ label: '各郡', v: sIn });
   const rl = char(st, f.ruler), ad = char(st, f.advisor);
   const think = 1 + (rl ? rl.wit * 0.1 : 0) + (ad ? ad.wit * 0.05 : 0);
@@ -410,10 +402,9 @@ export function ledger(st: GameState, fid: FacId): Ledgers {
   if (f.rank) rep.prestige.push({ label: '爵位', v: 0.25 * f.rank });
   if (f.legit > 60) rep.legit.push({ label: '大义回落', v: -(f.legit - 60) * 0.05 });
   const pc = prestigeCap(f);
-  if (f.prestige > pc) rep.prestige.push({ label: `盛名难久（${pc} 以上每季消退 ${PRESTIGE_FADE * 100}%）`, v: -(f.prestige - pc) * PRESTIGE_FADE });
+  if (f.prestige > pc) rep.prestige.push({ label: `名望消退（${pc} 以上每季 ${PRESTIGE_FADE * 100}%）`, v: -(f.prestige - pc) * PRESTIGE_FADE });
   return { rep, outs };
 }
-export const total = (l: Ledger[]) => l.reduce((s, x) => s + x.v, 0);
 
 /** 名望：超过“够用”的部分每季消退（爵位越高，够用的越多） */
 export const PRESTIGE_FADE = 0.03;
@@ -428,67 +419,87 @@ export function upkeepScale(st: GameState, f: Faction): { k: number; era: number
 /** 每营每季的军饷（含方略理念的增减） */
 export const coinPerBatt = (st: GameState, f: Faction) => R.coinPerBatt * upkeepScale(st, f).k * Math.max(0.3, 1 + mod(st, f, 'upkeep'));
 
-/** 每季进项（只算收入、不计开支）：赏赐、政令的花费按它算 */
-export function incomeFrom(rep: FacReport) {
-  const pos = (l: Ledger[]) => l.reduce((a, x) => a + Math.max(0, x.v), 0);
-  return { coin: pos(rep.coin), grain: pos(rep.grain), sci: total(rep.sci) };
+/** 账目按成数折算（一个月是一季的三分之一） */
+const part = (r: FacReport, k: number): FacReport => (k === 1 ? r : Object.fromEntries(Object.entries(r).map(([n, l]) => [n, (l as Ledger[]).map((x) => ({ label: x.label, v: x.v * k }))])) as unknown as FacReport);
+/** 两本账合成一本，同名的条目加在一起 */
+export function joinReports(a: FacReport | undefined, b: FacReport): FacReport {
+  if (!a) return b;
+  for (const n of Object.keys(b) as (keyof FacReport)[]) for (const x of b[n]) { const o = a[n].find((y) => y.label === x.label); if (o) o.v += x.v; else a[n].push(x); }
+  return a;
 }
-export function applyEconomy(st: GameState, fid: FacId): FacReport {
+/** 入账、养军、营建、增丁。k 是这一回算一季的几成（日历制逢月底算三分之一），last 表示一季到头，按季算的事一并了结；towns=false 时只算钱粮，各城和方略另有日子 */
+export function applyEconomy(st: GameState, fid: FacId, k = 1, last = true, towns = true): FacReport {
   const f = st.facs[fid];
   const working = workGoing(f);
   const { rep, outs } = ledger(st, fid);
-  if (f.work) workTick(st, fid, working);
+  if (f.work && last) workTick(st, fid, working);
   f.income = incomeFrom(rep);
-  f.grain += total(rep.grain);
-  f.coin += total(rep.coin);
-  f.manpower += total(rep.manpower);
-  f.iron += total(rep.iron);
-  f.horse += total(rep.horse);
-  f.sci += total(rep.sci);
-  f.prestige += total(rep.prestige);
-  f.legit = Math.max(0, Math.min(100, f.legit + total(rep.legit)));
+  f.grain += total(rep.grain) * k;
+  f.coin += total(rep.coin) * k;
+  f.manpower += total(rep.manpower) * k;
+  f.iron += total(rep.iron) * k;
+  f.horse += total(rep.horse) * k;
+  f.sci += total(rep.sci) * k;
+  f.prestige += total(rep.prestige) * k;
+  f.legit = Math.max(0, Math.min(100, f.legit + total(rep.legit) * k));
   const cs = countiesOf(st, fid);
   const popTotal = cs.reduce((s, c) => s + c.pop, 0);
   f.manpower = Math.min(f.manpower, Math.max(10, popTotal * R.manCapPerPop));
   if (f.grain < 0) {
     f.grain = 0;
     for (const a of armiesOf(st, fid)) {
-      a.morale = Math.max(0, a.morale - R.starveMorale);
-      for (const k of ['inf', 'cav', 'arc'] as const) a[k] *= 1 - R.starveAttrition;
+      a.morale = Math.max(0, a.morale - R.starveMorale * k);
+      scaleArmy(a, 1 - R.starveAttrition * k);
     }
-    if (fid === st.player) log(st, '粮尽：各军士气大跌，逃散一成');
+    if (fid === st.player) log(st, k === 1 ? '粮尽：各军士气大跌，逃散一成' : '粮尽：各军士气大跌，士卒逃散');
   }
   if (f.coin < 0) {
     f.coin = 0;
-    for (const a of armiesOf(st, fid)) a.morale = Math.max(0, a.morale - 10);
-    if (fid === st.player) log(st, '府库空虚，欠饷：各军士气 −10');
+    for (const a of armiesOf(st, fid)) a.morale = Math.max(0, a.morale - 10 * k);
+    if (fid === st.player) log(st, k === 1 ? '府库空虚，欠饷：各军士气 −10' : '府库空虚，欠饷：各军士气下降');
   }
-  // 各郡：建设、人口、民心
-  let allP = 0;
-  for (const o of outs.values()) allP += o.P;
-  for (const c of cs) {
-    const o = outs.get(c.id)!;
-    if (c.queue.length) {
-      // 营造奇观：各郡民夫来助
-      const help = c.queue[0].target.kind === 'wonder' ? WONDER_HELP * Math.max(0, allP - o.P) : 0;
-      c.queue[0].done += (o.P + help) * (1 + mod(st, f, 'build'));
-      while (c.queue.length && c.queue[0].done >= c.queue[0].cost) {
-        const over = c.queue[0].done - c.queue[0].cost;
-        complete(st, c);
-        if (c.queue[0]) c.queue[0].done += over;
-      }
+  if (towns) {
+    let allP = 0;
+    for (const o of outs.values()) allP += o.P;
+    for (const c of cs) townTick(st, c, k, outs.get(c.id)!, allP);
+    study(st, fid);
+  }
+  if (last) for (const c of cs) c.rec = 0;
+  if (!last) return part(rep, k);
+  // 厌战
+  const war = Object.keys(st.facs).some((o) => o !== fid && st.rels[rk(fid, o)]?.war);
+  f.exhaustion = Math.max(0, Math.min(100, f.exhaustion + (war ? 0.4 * Math.max(0.2, 1 + mod(st, f, 'exhaustion')) : -1.5)));
+  // 临时效果
+  if (f.mods) { for (const m of f.mods) m.turns--; f.mods = f.mods.filter((m) => m.turns > 0); }
+  expireBuffs(st, f);
+  return part(rep, k);
+}
+/** 一座城的营建、人口、民心，过 k 季。日历制下每座城每月有自己的日子 */
+export function townTick(st: GameState, c: County, k = 1, o = countyOut(st, c), allP?: number) {
+  const f = st.facs[c.owner];
+  if (!f) return;
+  if (c.queue.length) {
+    // 营造奇观：各郡民夫来助
+    const help = c.queue[0].target.kind === 'wonder' ? WONDER_HELP * Math.max(0, (allP ?? countiesOf(st, c.owner).reduce((s, x) => s + countyOut(st, x).P, 0)) - o.P) : 0;
+    c.queue[0].done += (o.P + help) * (1 + mod(st, f, 'build')) * k;
+    while (c.queue.length && c.queue[0].done >= c.queue[0].cost) {
+      const over = c.queue[0].done - c.queue[0].cost;
+      complete(st, c);
+      if (c.queue[0]) c.queue[0].done += over;
     }
-    const grow = o.surplus > 0 ? o.surplus * (1 - R.grainTax) * (1 + mod(st, f, 'growth')) : o.surplus;
-    c.growth += grow;
-    const need = R.growthBase + R.growthPerPop * c.pop;
-    if (c.growth >= need) {
-      if (c.pop < o.housing) { c.pop += 1; c.growth = 0; } else c.growth = need;
-    } else if (c.growth < -8) { c.pop = Math.max(1, c.pop - 1); c.growth = 0; }
-    const tgt = orderTarget(st, c).v;
-    c.order += (tgt - c.order) * R.orderDrift;
-    c.rec = 0;
   }
-  // 研究
+  const grow = o.surplus > 0 ? o.surplus * (1 - R.grainTax) * (1 + mod(st, f, 'growth')) : o.surplus;
+  c.growth += grow * k;
+  const need = R.growthBase + R.growthPerPop * c.pop;
+  if (c.growth >= need) {
+    if (c.pop < o.housing) { c.pop += 1; c.growth = 0; } else c.growth = need;
+  } else if (c.growth < -8) { c.pop = Math.max(1, c.pop - 1); c.growth = 0; }
+  const tgt = orderTarget(st, c).v;
+  c.order += (tgt - c.order) * (k === 1 ? R.orderDrift : 1 - (1 - R.orderDrift) ** k);
+}
+/** 方略：学分攒够了就成 */
+export function study(st: GameState, fid: FacId) {
+  const f = st.facs[fid];
   if (f.research && f.techs.includes(f.research)) f.research = null;
   if (f.research) {
     const cost = techCost(st, f, f.research);
@@ -500,13 +511,6 @@ export function applyEconomy(st: GameState, fid: FacId): FacReport {
     }
   }
   checkBoosts(st, f);
-  // 厌战
-  const war = Object.keys(st.facs).some((o) => o !== fid && st.rels[[fid, o].sort().join('|')]?.war);
-  f.exhaustion = Math.max(0, Math.min(100, f.exhaustion + (war ? 0.4 * (1 + mod(st, f, 'exhaustion')) : -1.5)));
-  // 临时效果
-  if (f.mods) { for (const m of f.mods) m.turns--; f.mods = f.mods.filter((m) => m.turns > 0); }
-  expireBuffs(st, f);
-  return rep;
 }
 
 export function nextTechs(f: Faction) { return TECHS.filter((t) => canResearch(f, t.id)); }
@@ -516,7 +520,7 @@ export function canRelief(st: GameState, c: County): string | null {
   const f = st.facs[c.owner];
   if (!f) return '无主';
   if (c.relief === st.turn) return '本季已赈济';
-  if (f.grain < R.reliefGrain) return '粮不够';
+  if (f.grain < R.reliefGrain) return '粮不足';
   if (c.order >= 95) return '民心已满';
   return null;
 }
@@ -530,10 +534,10 @@ export function relief(st: GameState, c: County) {
 export function canSettle(st: GameState, c: County): string | null {
   const f = st.facs[c.owner];
   if (!f) return '无主';
-  if (c.settled !== undefined && st.turn - c.settled < R.settleCooldown) return `${R.settleCooldown - (st.turn - c.settled)} 季后可再募`;
-  if (c.pop >= housingOf(st, c)) return '人口已到上限（建粮仓可提高）';
-  if (f.grain < R.settleGrain) return '粮不够';
-  if (f.coin < R.settleCoin) return '钱不够';
+  if (c.settled !== undefined && st.turn - c.settled < R.settleCooldown) return `${R.settleCooldown - (st.turn - c.settled)} 季后可再次募民`;
+  if (c.pop >= housingOf(st, c)) return '人口已达上限（修建粮仓可提高）';
+  if (f.grain < R.settleGrain) return '粮不足';
+  if (f.coin < R.settleCoin) return '钱不足';
   return null;
 }
 export function settle(st: GameState, c: County) {

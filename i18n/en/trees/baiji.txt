@@ -1,0 +1,147 @@
+# Baekje comes from Buyeo and holds the south bank of the Han River, with the commanderies and the Malgal to the north and Silla to the east. The third volume has three exclusive routes: the realm of six ministers, king of the Three Han, or a great state east of the sea. The fourth covers Mahan, Daifang, the Nakdong River and the land of Wa.
+M Hearts of the Five Districts | How far the great clans of the five districts stand by the king. Above 50, manpower and support gain by it; below 50, both suffer.
+A Visit to the Temple of Dongmyeong | In the first month the king visits the temple of the founder and frees those held for small crimes.
+A The Hunt at Han Mountain | The districts gather west of Han Mountain and hunt for ten days.
+A Envoys across the Sea | Iron, cloth, swords and mirrors are sent to the states of Wa.
+O General of the Left | Commands the troops within and without.
+O Minister of the Treasury | One of the six ministers. Keeps the storehouses.
+O Minister of the Guard | One of the six ministers. Commands the palace guard.
+== South of the Han River | From Ten Crossings to a Hundred, with the Malgal held off in the north and hill forts fought for in the east | before 184
+* a0 The People Came Gladly
+" The “Records of the Three Kingdoms” of Korea says that Onjo came south with ten followers, set his capital at Wirye south of the river, and called his state Ten Crossings. Since the people had come gladly he renamed it Baekje, a Hundred. Its line came from Buyeo, as Goguryeo's did, so the kings took Buyeo as their surname.
+* a1 The Temple of Dongmyeong
+" In his first year Onjo built a temple to King Dongmyeong. Buyeo and Goguryeo worship him too. The three come from one ancestor and each claims to be the true line. A new king of Baekje visits the temple before all else.
++ The Surname Buyeo
+* a2 The First Rice Fields
+" In his sixth year King Daru ordered the districts of the south to make rice fields for the first time. South of the Han the land is flat and rich and can be watered from streams. Later King Goi had the people open fields in the southern marsh.
++ Rice Fields
+* a3 The Earthen Walls of Wirye
+" Wirye stands on the south bank of the Han. Its wall is rammed earth, laid layer on layer, more than ten zhang wide at the foot and over four high. Inside are large houses, wells and kilns, and much pottery from China has been found there.
++ The Earthen Walls of Wirye
+* a4 The Palisade at Byeongsan
+" In the eighth year of Onjo three thousand Malgal besieged Wirye. The king kept his gates shut until their food ran out, then chased them. That year he built Masu fort and a palisade at Byeongsan to close the northern road.
++ The Palisade at Byeongsan
+* a5 The Raid on Silla's West
+" In his second year King Chogo took two forts on the western border of Silla and carried off a thousand people. Silla sent twenty thousand men, and its king came along the Han with eight thousand horse. Baekje gave the people back and asked for peace.
++ War for the Hill Forts
+== Chogo and Gusu | Hill forts fought for with Silla, and Daifang for a neighbor
+* b1 The Feigned Retreat at Wasan
+" In 190 Baekje raided Wonsan and besieged Bugok. Gudo of Silla came with five hundred picked horsemen. The men of Baekje feigned a retreat, drew him to Wasan, turned, and broke him.
+1 Draw him out with a feigned retreat | Flee and Turn
+2 Hold the siege of Bugok | The Long Siege
+* b2 A New Commandery at Daifang
+" Between 196 and 220 Gongsun Kang made the empty land south of Tunyou into Daifang commandery and sent Gongsun Mo and Zhang Chang to gather the scattered people and attack the Han and the Ye. It borders on the Han River, and Wa and Han were placed under it.
+1 Bind the two by marriage | Uncle and Nephew
+2 Take in its runaways and hold the ridge | Posts on the Northern Ridge
+* b3 Yogeo Fort
+" In 204 Baekje took Yogeo from Silla and killed its warden Seolbu. King Naehae was angry and sent his son Ieum with picked men of the six districts, who broke Sahyeon fort and went home.
++ Yogeo Won
+- Sahyeon Lost
+! Silla sends an army
+* b4 Jeokhyeon and Sado
+" In 210 the forts of Jeokhyeon and Sado were built and filled with households from the eastern district. The Malgal attacked Sado, could not take it, burned its gate and left. Later two palisades were set beside it, ten li apart.
++ Two Forts and Two Palisades
+* b5 Seokmun Fort
+" In 214 Jin Gwa of the northern district was sent with a thousand men and took Seokmun from the Malgal. That winter the Malgal came with their best horse as far as Sulcheon. King Chogo died the same year.
++ Men of the Northern District
+* b6 Gusu Takes the Throne
+" Gusu was Chogo's eldest son, seven feet tall and of striking bearing. He once chased the Malgal below Sado with eight hundred horse. Some heads of the districts think that he loves war too much and would rather have someone younger and steadier.
+1 Name Gusu heir | Eight Hundred Horse
+2 Let the five districts decide, and bind the king by law | The Five Districts in Council
+* b7 Dikes and Fields
+" In the spring of 222 the king had the dikes repaired, and in the third month he called the people to the fields. The Han had flooded again and again and washed farmland away. Drought and locusts followed, and some of the hungry went north into Daifang.
++ Dikes on the Han
+== The Shape of Baekje | Three exclusive routes: six ministers, king of the Three Han, or a great state east of the sea
+* c1 The Six Ministers
+" In 260 six ministers were set up: for proclamations, the treasury, rites, the palace guard, prisons, and the armies outside. Below them were sixteen ranks in all.
++ The Six Ministers
+* c2 Robes of Three Colors
+" In the second month of that year it was ordered that the sixth rank and above wear purple with silver flowers on their caps, the eleventh and above scarlet, and the sixteenth and above blue. The king wore a purple robe with wide sleeves and heard affairs in the southern hall.
++ Caps with Silver Flowers
+* c3 Three Times the Bribe
+" In 262 it was ordered that any official who took bribes or stole must repay three times the sum and be barred from office for life. Each district had judged by its own custom before. Now there was one law for the whole state.
++ Three Times the Bribe
+* c4 The Hae and the Jin
+" The Hae and the Jin have long been the great clans, taking turns with the army and with the queen's seat. Now that there are ministers they fight over who shall hold the proclamations and the troops, each with districts behind it, and their men come to blows in the market.
++ Two Clans in Turn
+- Hae against Jin
+* z1 The Realm of Six Ministers
+" The order of Baekje is now complete. Later histories of China list its ministers and ranks and the duties of its offices, and say that its people know writing and reckoning. Many states east of the sea take it as their model.
++ Caps and Robes of Sixteen Ranks
+* d1 Under Color of a Hunt
+" Onjo once said of Mahan that it was weakening, “with high and low at odds, and could not last long.” He gave out that he was going hunting, marched in secret, and took its capital. Only the forts of Wonsan and Geumhyeon held out.
++ Under Color of a Hunt
+* d2 Settlers for the North
+" When Mahan had fallen its people were moved north of Han Mountain, and Daedusan fort was built for them. The king also divided the households of the realm into a southern and a northern district. East and west were added later, and so there came to be five.
++ South, North, East, West, Center
+* d3 The Rites of the Lord of Heaven
+" Each state of Mahan has one man to sacrifice to the god of heaven, called the Lord of Heaven. There are also places apart called sodo, with a great pole hung with bells and drums, and whoever flees there is not given up. The custom is kept, but the king now sends the priest.
++ The Lord of Heaven
+* d4 The Chiefs of the South
+" South of Mahan there are still more than twenty states among the hills and along the sea that have never submitted. Their chiefs put the state of Sinmi at their head and send envoys over the sea to China to ask for seals of their own.
++ The Damno Districts
+- The South Stands Apart
+* z2 King of the Three Han
+" The King of Jin once ruled from Mokji, and twelve states of Jinhan and Byeonhan were under him, yet “the King of Jin could not make himself king.” The king of Baekje now holds his land and takes his title, and every state of the Han sends a son to court.
++ The Title of the King of Jin
+* e1 The Seven-Branched Sword
+" The shrine of Isonokami keeps a sword from Baekje with three branches on each side and an inscription in gold. It says that the sword was made of iron a hundred times refined, that it “turns aside a hundred weapons,” and that it was made for the king of Wa to be shown to later ages.
++ Iron a Hundred Times Refined
+* e2 The Scholars
+" In the time of King Geunchogo the scholar Go Heung wrote the “Documentary Records,” and Baekje began to set down its history. The old books of Japan say that Baekje sent Ajikgi and Wang In across the sea with the “Analects” and the “Thousand Characters.”
++ The Scholars
+* e3 Lands in Liaoxi
+" The “Book of Song” says that Baekje and Goguryeo both lay east of Liaodong, and that “later Goguryeo took Liaodong and Baekje took Liaoxi. The seat of Baekje there was called Jinping county of Jinping commandery.”
++ A Host by Sea
+* e4 The Arrow at Pyongyang
+" In 371 King Geunchogo and the crown prince took thirty thousand picked men against Pyongyang. King Gogugwon of Goguryeo came out to fight and was killed by a stray arrow. Baekje led its army home and moved the capital to Hansan.
++ Thirty Thousand Picked Men
+- The Capital Moved
+! Goguryeo sends an army
+* z3 A Great State East of the Sea
+" The ships of Baekje reach Liaoxi in the north and Wa in the south, trading rice, iron and letters. Its king sends envoys to China to say that Baekje and Goguryeo both “come from Buyeo,” and asks to be ranked as a great state beside it.
++ A Great State East of the Sea
+== The Neighbors | Mahan, the commanderies, the Nakdong River and the land of Wa
+* f1 Fifty-Four States of Mahan
+" Mahan lies in the west, with more than fifty states, the large of over ten thousand households, the small of a few thousand, over a hundred thousand in all. The state of Baekje is on the list too and once served the King of Jin at Mokji.
++ Fields of Mahan
+* f2 Sabeol and Somun
+" Sabeol lies on the upper Nakdong and Somun to its east, both old states of Jinhan. With these two held, the passes between the Han and the Nakdong are Baekje's, and Silla cannot come west.
++ Forts on the Passes
+* f3 Islands of the South
+" The “Records of the Three Kingdoms” says that the Juho live on a great island in the sea west of Mahan and “come and go by ship to trade among the Han.” Later it was called Tamna. It brought its goods to Baekje, and the king gave its envoy a rank.
++ Tribute of Tamna
+* f4 Daifang and Lelang
+" In 246, while Guanqiu Jian and the governors of Lelang and Daifang were at war with Goguryeo, King Goi sent Jin Chung to seize people on the border of Lelang. Then, fearing an attack, he gave them back.
++ People of the Two Commanderies
+* f5 The Mouth of the Nakdong
+" Byeonjin yields iron. The Han, the Ye and the Wa all take it there, and it supplies the two commanderies. Guya holds the mouth of the Nakdong, where every ship to and from Wa puts in, and Baekje has long wanted its market.
++ Iron of Byeonjin
+* f6 Over to Tsushima
+" From Guya it is over a thousand li across the sea to Tsushima, then south to Iki, Matsura and Ito. Tsushima has no good fields. Its people live on what the sea gives and go by ship north and south to buy grain.
+? Hold 1 of Tsushima, Iki, Ito, or exchange envoys with Wa
++ The Crossing at Tsushima
+* f7 The Han Mountain Province
+" King Geunchogo reviewed his army south of the Han, with yellow banners throughout. More than twenty forts stand along the river, and grain from north and south comes by water and reaches Wirye in three days.
++ Banners All of Yellow
+* f8 Seorabeol
+" Seorabeol lies in the southeast corner with hills on three sides, and the Wa have often come to its walls. Baekje and Silla have fought for a hundred years with gains and losses on both sides, all for little forts like Yogeo and Bugok.
+? Hold Wolseong, or have Silla as a subject or an ally
++ East and West at Peace
+* f9 Goguryeo Comes South
+" Goguryeo and Baekje both come from Buyeo, and both want the old land of Daifang. Its king comes south by several roads with forty thousand horse and foot, takes Gwanmi and other forts, and reaches the north bank of the Han.
++ The Line of the Han
+- A Hostage to Goguryeo
+! Goguryeo sends an army
+* z8 The Three Han as One
+" From the sea of Liao to the land of Wa, all the states of Mahan, Jinhan and Byeonhan belong to Baekje. The temple of Dongmyeong, the rites of the Lord of Heaven and the shrine of Silla's founder are kept together through the year by one calendar.
++ The Three Han as One
+* z9 The League East of the Sea
+" In 366 Baekje sent envoys to Silla to make the two states brothers. The pact is now widened to Gaya and Wa. The states along the sea trade with each other, light beacons when raiders come, and send help.
++ Baekje and the states east of the sea are bound as brothers and make no more war
++ Beacon Answers Beacon
+V Baekje feigned a retreat and broke Silla at Wasan.
+V Gusu followed on the throne.
+V Six ministers and sixteen ranks ruled the realm.
+V The king of Baekje took the title of the King of Jin.
+V Baekje was counted a great state east of the sea.

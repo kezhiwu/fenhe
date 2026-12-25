@@ -1,0 +1,139 @@
+bb2c6ade	Italia
+03dfcb75	Gaul
+8c308373	Britannia
+b332b9e3	Hispania
+0d764b06	The Danube
+a7284acc	Greece
+b121bcba	Asia Minor
+6038c86d	Syria
+4a9524a5	Egypt
+3e746de5	The Queen's Country
+9b116ffb	Grandee of Wa
+e35461d0	King of Ito
+fb06e5f3	Semoku of Ito
+d9587dd1	It has always had kings, and Han envoys stay here on their journeys. It controls the ships for the crossing and the supply of iron
+8316c1a9	Mimi of Toma
+5aa6e18a	Miminari
+fe22828c	More than fifty thousand households command the inland sea, and clay cylinders are set up on their burial mounds
+f8f71305	King of Kuna
+899a7873	Officer of Kuna
+6ecb45d7	A man is king here and does not obey the queen. More iron arrowheads are made here than in any other land
+99ea97c1	Priest of Izumo
+a86e22a8	A land on the Sea of Japan known for its rites, bronze swords, bronze bells and curved jewels
+eadcf65e	Chosen king of Jin by the fifty-odd lands of Mahan. The title ranks above all the Three Han, but the king has few troops
+9536610e	Baekje
+1b83995e	King of Baekje
+3f44d962	Good Leader of Baekje
+0749729b	A branch of Buyeo with its walls beside the Han River, Lelang to the north and Saro to the east
+6452d46d	Saro
+58d982ab	Seorabeol
+b263a4d1	Isageum
+4cd76688	Grandee of Saro
+77481e60	Three houses share the kingship. Small lands lie on every side, and Wa ships raid the coast
+b7c6eefa	Garak
+0f279ef3	King of Garak
+4817b167	Chief of the Nine of Garak
+59452a56	Byeonhan produces iron, which is used for every purchase in the markets as coin is used in China
+95035e82	Fergana
+f8a9c77a	One of the Five Lesser Kings of Kangju
+3ba12db3	A nomadic country with eighty or ninety thousand archers. Sogdia is subject to it, and five lesser kings govern the cities
+b5ab7c7d	Alania
+8f7c3cee	King of Yancai
+2ad20d8a	Lesser King of Yancai
+7eab9f5b	It lies by the great sea. The people follow grass and water, and often cross the Caucasus to raid Armenia
+5ca8a648	Chief of the Jiankun
+4894094f	Captain of the Jiankun
+c8618e68	Champa
+c1c9f21a	King of Dunsun
+934c4685	Lesser King of Dunsun
+65db74fc	The city is ten li from the sea and has five kings. In the east it trades with Jiaozhou, in the west with India and Parthia, and every kind of rare goods is found here
+72eb6a4e	Pyu
+2b9aee5d	Lord of a Pyu City
+516ad300	Yaudheya Warrior
+360b47bd	A country of warriors without a king, held down by the Kushans for a hundred years
+f4724a03	King of Kaushambi
+ea77d1ca	Lesser King of Kaushambi
+67145d30	The kings of the Magha house hold the Yamuna, between the Kushans and central India
+75158133	Magadha
+83ed2b62	They fight on elephants and follow the way of the Buddha, hold the old capital on the Ganges, and exchange envoys with Funan
+2fa2ff4e	Western Satraps
+6d830dc6	Great Satrap
+4a88cadc	Shaka Satrap
+ddbad91b	The great satraps of the Shakas, whose coins bear the date and the father's name. They have fought Andhra for a hundred years
+ffa6a4f6	Satavahana
+5dca8152	King of the Satavahanas
+676e232c	Governor in Andhra
+916ded2e	Chola King
+56eb7210	Chola Chief
+38fc9d66	Pandya King
+cd07bdf7	Pandya Chief
+179eba39	Its banner is a fish. It holds the southern end of the peninsula, with its capital at Madurai
+5f4c8e18	King of the Cheras
+9a5e7a16	Chera Chief
+96403c2a	Its banner is a bow. It holds the west coast and the hills, with its capital at Vanji
+1cd9b192	King of the Lion Country
+68e69318	General of the Lion Country
+a8982471	It is several thousand li across, with several hundred small cities. Seven great houses each command their own troops, and the king is the first among them
+661f2241	Mesopotamia
+616e052c	Osrhoene
+93e3682a	King of Persis
+53f7c259	Commander in Persis
+37ea29ed	The homeland of Cyrus and Darius. A priestly family that keeps the sacred fire has designs on the throne
+847d3a43	King of Elymais
+47c3e9d6	General of Elymais
+739fcd88	A kingdom founded by descendants of the Elamites and subject to Parthia
+c6f22c78	King of the Arabs
+397c17ac	General of Hatra
+67e6a9b0	A round city in the desert with a double wall, defended with naphtha and mounted archers
+5c0696bd	King of Armenia
+57dc7a8e	Prince of Armenia
+7cffac11	The king comes from the royal house of Parthia and is crowned by Rome
+ef2b4976	King of Iberia
+3dfd0f09	General of Iberia
+4b794178	It holds the passes of the Caucasus and is by turns at peace and at war with the Alans
+e273d844	King of Sakastan
+a79373cd	General of Sakastan
+237712db	It is so remote that Han envoys seldom reach it. Its coins show a man's head on one side and a horseman on the other
+89fb8206	Rome
+4c4c29bf	King of Osrhoene
+ffa98e70	General of Osrhoene
+a14df922	Marcomanni
+d80883bc	King of the Marcomanni
+fd89240d	Chief of the Marcomanni
+bedc4fbf	A strong neighbor north of the Danube that fought Marcus Aurelius for fourteen years
+a3930203	The Germans
+182cb752	Suebi
+88b86fa7	King of the Suebi
+02f6d71f	German Chief
+8e918649	Several dozen tribes in the forests east of the Rhine are gradually forming leagues
+b594d54b	Goths
+224806b3	King of the Goths
+03c928cd	Gothic Chief
+84fff7b6	A people from across the Baltic, now moving south with their wagons
+d3d2214f	Sarmatia
+07156dd1	Iazyges
+c5aa6be0	King of the Iazyges
+ac63f0b7	Sarmatian Chief
+dd2be8c9	A people of horsemen who live on both sides of Rome's Danube provinces
+aa35c7ae	Bosporus
+30c83a67	King of the Bosporus
+7318c46b	General of the Bosporus
+dde0d7de	A Greek kingdom on both sides of the strait. Its king is styled friend of Caesar and friend of the Romans
+448b55fa	King of Saba
+aa82ca1b	Chief of Saba
+1c2001c8	King of Himyar
+24e88779	Chief of Himyar
+56c2edfe	It holds the highlands and the mouth of the Red Sea. Its ruler is styled King of Saba and Dhu Raydan
+5fbdee40	King of Hadramawt
+eb87e70d	Chief of Hadramawt
+edc96ba2	The land of frankincense, which supplies most of what is burned in the temples of Rome
+9382f0e8	King of Aksum
+e36d7665	General of Aksum
+96a7057d	King of Kush
+a921d496	General of Kush
+5fc7d172	Severus's Army
+df8b3d2b	Niger's Army
+3ca01b70	Albinus's Army
+d0bd8da9	Roman General
+40bc0b6f	Roman Legate
+6da5de05	An emperor proclaimed by the legions who claims to be the rightful ruler of Rome

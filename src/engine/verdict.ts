@@ -3,12 +3,12 @@
 import { avgOrder, tallyOf } from './annals';
 import { blocSeats, popShare, rivals, totalSeats } from './closing';
 import { isFar } from '../data/tribes';
-import { isTribe } from './tribe';
-import { char, countiesOf, facName, hasTrait, yearOf } from './util';
+import { char, countiesOf, facName, hasTrait, yearOf, rk } from './util';
 import { WORK } from './works';
 import { hz } from './units';
 import { scenarioById } from '../data/scenarios';
 import type { GameState } from './types';
+import { isTribe } from './facts';
 
 export interface Verdict { shi: { id: string; ch: string; en: string; gloss: string }; who: string; paras: { h: string; t: string[] }[] }
 /** 谥与谥法原文（《逸周书·谥法解》） */
@@ -41,9 +41,9 @@ function facts(st: GameState): Facts {
   const mine = st.chars.filter((c) => c.fac === me && c.status === 'active' && c.id !== F.ruler);
   return {
     win: T('win'), lose: T('lose'), take: T('take'), drop: T('drop'), loss: T('lossMe'), kill: T('lossFoe'), ren: T('ren'), bao: T('bao'), relief: T('relief'), xiang: T('xiang'), jian: T('jian'), nujian: T('nujian'), tac: T('tac'), rulers: T('rulers'),
-    order: avgOrder(st, me), works: F.works?.length ?? 0, techs: F.techs.length, legit: F.legit, prestige: F.prestige, seats: blocSeats(st, me), all: totalSeats(st), years: yearOf(st.turn) - yearOf(st.t0),
+    order: avgOrder(st, me), works: F.works?.length ?? 0, techs: F.techs.length, legit: F.legit, prestige: F.prestige, seats: blocSeats(st, me), all: totalSeats(st, me), years: yearOf(st.turn) - yearOf(st.t0),
     tribes: Object.values(st.facs).filter((o) => o.alive && isTribe(o.id) && !isFar(o.id) && o.overlord === me).length,
-    far: Object.values(st.facs).filter((o) => o.alive && isFar(o.id) && (st.flags[`feng_${o.id}`] === me || st.rels[[me, o.id].sort().join('|')]?.envoy !== undefined)).length,
+    far: Object.values(st.facs).filter((o) => o.alive && isFar(o.id) && (st.flags[`feng_${o.id}`] === me || st.rels[rk(me, o.id)]?.envoy !== undefined)).length,
     share: popShare(st, me), age: R ? yearOf(st.turn) - R.born : 40, start: F.startCounties, men: mine.length, mighty: mine.filter((c) => c.lead + c.war + c.wit + c.pol >= 60).length,
   };
 }
@@ -58,7 +58,7 @@ function pickShi(st: GameState, x: Facts): string {
     return x.win > x.lose && x.win >= 10 ? 'zhuang' : 'min';
   }
   const s: [string, number][] = [
-    ['wu', x.win / 45 + x.take / 60 + (k === 'unify' ? 0.6 : 0)],
+    ['wu', x.win / 45 + x.take / 60 + (k === 'unify' ? 0.6 : k === 'tree' ? 0.3 : 0)],
     ['huan', x.tribes * 0.28 + x.far * 0.22 + x.take / 120],
     ['wen', Math.max(0, x.techs - 18) * 0.09 + (st.facs[st.player].works?.some((w) => ['shijing', 'guoshi', 'yutu'].includes(w)) ? 0.4 : 0)],
     ['cheng', Math.max(0, x.order - 58) * 0.06 + x.works * 0.12],
@@ -83,73 +83,74 @@ export function verdict(st: GameState): Verdict {
 
   // 起家
   add('起家',
-    x.start <= 0 ? `${A}起于漂泊，无尺土之封，所恃者数人而已。`
-      : x.start <= 3 ? `${A}起于微末，初有${x.start}城，四面皆强敌。`
-        : x.start <= 25 ? `${A}初据${x.start}城，在群雄之中不算最强，也不算最弱。`
-          : `${A}初起便据${x.start}城，带甲之众为一时之冠，天下以为大事可以立就。`,
-    x.rulers === 0 ? (x.years >= 30 ? `前后${x.years}年，自少及老，终始其事者一人而已。` : `前后${x.years}年，皆及身而见其成败。`)
-      : x.rulers === 1 ? `前后${x.years}年，传位于${B}，父兄之业赖以不坠。` : `前后${x.years}年，历${x.rulers + 1}主，至${B}而有此局。`);
+    x.start <= 0 ? `${A}起于流寓，初无封地，部属仅数人。`
+      : x.start <= 3 ? `${A}初据${x.start}城，势力微弱，四面皆为强敌。`
+        : x.start <= 25 ? `${A}初据${x.start}城，实力居群雄之中。`
+          : `${A}初据${x.start}城，兵力为一时之冠。`,
+    x.rulers === 0 ? (x.years >= 30 ? `前后${x.years}年，始终由一人主政。` : `前后${x.years}年，其间未曾易主。`)
+      : x.rulers === 1 ? `前后${x.years}年，其后由${B}继位，基业得以延续。` : `前后${x.years}年，历${x.rulers + 1}主，末主为${B}。`);
 
   // 用兵
   const fights = x.win + x.lose, big = [...(st.annals ?? [])].reverse().find((a) => a.k === 'win'), bad = [...(st.annals ?? [])].reverse().find((a) => a.k === 'loss');
   add('用兵',
     !fights ? null
-      : fights < 12 ? `其用兵也少，大小不过${fights}战，得地多不以力。`
-        : x.win >= x.lose * 3 ? `大小${fights}战，胜者${x.win}，几于战无不克。`
-          : x.win >= x.lose ? `大小${fights}战，胜者${x.win}，胜负相参而终能自立。`
-            : `大小${fights}战，败多而胜少，屡蹶屡起，其志可称，其术可议。`,
-    big && `${big.a}一役破${big.b}，天下始知其不可当。`,
-    bad && x.win >= x.lose && `${bad.a}之败，折伤甚众，终身以为戒。`,
-    fights >= 12 && x.kill > x.loss * 1.6 ? '能以寡取众，不肯把士卒的性命轻掷。' : fights >= 12 && x.loss > x.kill * 1.3 ? '然而一将功成，枯骨盈野，民间至今有不忍闻其战事者。' : null,
-    x.tac >= 8 && '临阵多奇，夜袭、断粮、诱敌、用火，敌将往往堕其计中而不自知。',
-    x.xiang >= 3 ? '晚年遣一介之使而下人之国，不战而屈人之兵，善之善者也。' : x.xiang >= 1 ? '间亦以辞命下城，不专恃兵。' : null);
+      : fights < 12 ? `用兵较少，前后仅${fights}战，扩展多不依赖武力。`
+        : x.win >= x.lose * 3 ? `大小${fights}战，胜${x.win}战，鲜有败绩。`
+          : x.win >= x.lose ? `大小${fights}战，胜${x.win}战，互有胜负。`
+            : `大小${fights}战，败多胜少，仍屡次重整。`,
+    big && `${big.a}一役击败${big.b}，声势由此大振。`,
+    bad && x.win >= x.lose && `${bad.a}之败，伤亡甚众。`,
+    fights >= 12 && x.kill > x.loss * 1.6 ? '用兵能以寡敌众，注重减少伤亡。' : fights >= 12 && x.loss > x.kill * 1.3 ? '历次战事伤亡甚重，民间负担沉重。' : null,
+    x.tac >= 8 && '作战多用奇策，常以夜袭、断粮、诱敌、火攻取胜。',
+    x.xiang >= 3 ? '后期多以使节招降他国，不战而得其地。' : x.xiang >= 1 ? '亦曾以交涉取得城池，不专恃武力。' : null);
 
   // 治民
   const W = (F.works ?? []).map((w) => WORK[w]?.name).filter(Boolean).slice(0, 4).join('、');
   add('治民',
     !countiesOf(st, me).length ? null
-      : x.order >= 70 ? '其治民也宽，郡县晏然，路有遗物而人不拾。'
-        : x.order >= 55 ? '其治民也，不扰不弛，百姓虽未富，亦不思乱。'
-          : x.order >= 42 ? '四境初定而民未安枕，赋役之重，父老时有怨言。'
-            : '民心始终不附，每下一城，后方必有一城思叛。',
-    x.relief >= 4 ? '水旱疾疫，必先赈而后问罪，活人以万计。' : null,
-    W && `所兴大役，有${W}，费虽巨万，后世赖之。`,
-    x.bao > x.ren * 1.3 && x.bao >= 6 ? '然而遇事多取其利而轻其义，民敬之而不亲。' : x.ren > x.bao * 1.6 && x.ren >= 8 ? '遇事常舍利而取义，当时或笑其迂，久而人皆信之。' : null);
+      : x.order >= 70 ? '治民宽简，郡县安定，盗贼罕见。'
+        : x.order >= 55 ? '治民不扰不弛，百姓虽未富足，亦无变乱。'
+          : x.order >= 42 ? '境内初定而赋役较重，民间时有怨言。'
+            : '民心始终未附，后方屡有叛乱。',
+    x.relief >= 4 ? '遇水旱疾疫，先行赈济，存活者以万计。' : null,
+    W && `所兴大役有${W}，耗费甚巨，后世沿用。`,
+    x.bao > x.ren * 1.3 && x.bao >= 6 ? '处事重利轻义，百姓敬畏而不亲附。' : x.ren > x.bao * 1.6 && x.ren >= 8 ? '处事重义轻利，久而为各方所信。' : null);
 
   // 用人
   add('用人',
-    x.men >= 40 ? '其得人之盛，一时无两，谋臣如雨，猛将如云。' : x.men >= 15 ? '左右多一时之选，各当其任。' : x.men >= 5 ? '人才不多，而能尽其用。' : countiesOf(st, me).length ? '晚岁左右寥落，能与谋事者屈指可数。' : null,
-    x.nujian >= 1 ? '独不能容直言，有以谏而得罪者，识者惜之。' : null,
-    x.jian >= 1 ? '又尝杀已降之人，由是远者疑惧，此其大失。' : x.xiang >= 1 && st.flags[`xiang_hou_${me}`] ? '待亡国之君以礼，来者如归。' : null,
-    hasTrait(first, '仁德') && x.ren >= x.bao && `${A}以仁厚著称，士之从者，有历患难而不去者。`);
+    x.men >= 40 ? '所得人才为一时之冠，谋臣武将皆备。' : x.men >= 15 ? '左右多为一时之选，各任其职。' : x.men >= 5 ? '人才不多，而能各尽其用。' : countiesOf(st, me).length ? '晚期人才凋零，可与谋事者甚少。' : null,
+    x.nujian >= 1 ? '不能容纳直言，有因进谏而获罪者。' : null,
+    x.jian >= 1 ? '曾诛杀降者，远方因此疑惧。' : x.xiang >= 1 && st.flags[`xiang_hou_${me}`] ? '以礼待亡国之君，归附者日众。' : null,
+    hasTrait(first, '仁德') && x.ren >= x.bao && `${A}以仁厚著称，部属虽历患难而不离去。`);
 
   // 名分
   const emp = String(st.flags.emperor ?? '');
   add('名分',
-    F.rank >= 3 ? (x.legit >= 60 ? '及其登极，天下以为当然。' : '及其登极，海内有腹诽而无敢言者。')
-      : emp === me ? '奉天子以令不臣，终其世不自称帝，或以为忠，或以为有待。'
-        : F.rank === 2 ? '位止于王，去帝一间而不逾，后人论其心迹，各执一词。'
-          : F.rank === 1 ? '爵为公而权倾一方，名器之际，尚知有所止。'
-            : '始终不受公王之号，以一州牧守终。',
-    x.legit < 30 ? '大义有亏，讨之者未尝无辞。' : null);
+    F.rank >= 3 ? (x.legit >= 60 ? '称帝之时，各方多无异议。' : '称帝之时，海内有异议而未敢公开。')
+      : emp === me ? '奉天子以令不臣，始终未称帝，后世对其本意评价不一。'
+        : F.rank === 2 ? '位止于王，未曾称帝，后世对其本意评价不一。'
+          : F.rank === 1 ? '爵至公，权倾一方，未再进号。'
+            : '始终不受公王之号，以州牧终其事。',
+    x.legit < 30 ? '大义有亏，屡为他方讨伐之名。' : null);
 
   // 远略
   add('远略',
-    x.tribes >= 4 ? '四夷君长，稽颡于阙下者数部，边郡数十年不闻鸣镝。' : x.tribes >= 1 ? '塞外之众，亦有受其印绶者。' : null,
-    x.far >= 5 ? '使节西越葱岭，东浮大海，重译而至者，史不绝书。' : x.far >= 1 ? '尝遣使绝域，中国之名闻于海外。' : null,
-    st.flags.fx_dan !== undefined && '亶洲之遇，近于志怪，而使者言之凿凿，姑存其说。');
+    x.tribes >= 4 ? '四夷君长入朝归附者数部，边郡数十年无战事。' : x.tribes >= 1 ? '塞外部众亦有受其印绶者。' : null,
+    x.far >= 5 ? '使节西越葱岭，东渡大海，远方遣使来朝者见于史册。' : x.far >= 1 ? '曾遣使远国，声名闻于海外。' : null,
+    st.flags.fx_dan !== undefined && '使者所报亶洲之事近于传说，姑录以备考。');
 
   // 得失
   const top = rivals(st, me)[0], foe = top ? facName(st, top.f) : '';
   add('得失',
-    k === 'unify' ? `合九州于一，自黄巾之乱以来，至${name}而兵戈始息。合之难，守之尤难，此后之事，非本篇所及。`
-      : k === 'settle' ? `天下十分，已有其${hz(Math.min(9, Math.round((x.seats / x.all) * 10)))}，知止而不穷兵，使余民得免于锋镝，其识过于拓地者远矣。`
-        : k === 'tripod' ? '会盟分疆，论者或讥其不能一统。然数十年间耕者有其田，戍者得还其家，未可以成败论也。'
-          : k === 'submit' ? `奉图籍而降，宗庙虽屈，百姓得全。昔人有言：以一人之辱易万户之命，仁者为之。`
-            : k === 'fall' ? (x.years <= 6 ? `兴也勃焉，亡也忽焉。以${name}之众，而${x.years}年之间城邑尽失，非独天命，亦人谋之不臧。` : `据地${x.years}年，一旦而失，方其盛时，岂知有今日。后之有国者，可以鉴矣。`)
-              : k === 'other' ? `天下终归于${foe || '他人'}。${name}虽不得其全，而当鼎沸之时，能保一方、存其礼乐，亦可谓不辱。`
-                : x.seats >= x.all * 0.4 ? '享国最久，拓地最广，而终未能一。岂天命犹有所待，抑筋力已衰而不自知欤？' : '保境数十年，不为天下先，亦不为天下弃。守成之主，史家往往略之，百姓却记得。',
-    st.flags.lt_shi === 'zhi' ? '其生前尝见史稿，知史官直书己过，命一字勿改。今所论者，多据此稿。' : st.flags.lt_shi === 'hui' ? '国史多所讳饰，今参以别家记载，仍不能尽信。' : st.flags.lt_shi === 'sha' ? '国史尝经焚毁，更其史官，今从野老遗闻中掇拾如上，读者当自辨之。' : null,
-    x.share > 0.5 && k !== 'fall' && '计其户口，海内过半归之。');
+    k === 'unify' ? `自黄巾起事以来，至${name}始合九州于一，战事平息。此后之事不在本篇之内。`
+      : k === 'tree' ? `至「${st.over!.title}」而大业告成，始末见前录。`
+      : k === 'settle' ? `据有天下十分之${hz(Math.min(9, Math.round((x.seats / x.all) * 10)))}，不再扩张，百姓免于战事。`
+        : k === 'tripod' ? '会盟分疆，虽未一统，其后数十年间农耕得以恢复，戍卒得以还乡。'
+          : k === 'submit' ? `奉图籍归降，宗庙虽废，百姓得以保全。`
+            : k === 'fall' ? (x.years <= 6 ? `${name}兴起迅速，败亡亦速，${x.years}年之间城邑尽失。` : `据地${x.years}年，终至全部失守。`)
+              : k === 'other' ? `天下终归于${foe || '他人'}。${name}虽未能一统，仍得保有一方。`
+                : x.seats >= x.all * 0.4 ? '享国最久，拓地最广，而终未完成统一。' : '保境数十年，未争天下，境内得以安定。',
+    st.flags.lt_shi === 'zhi' ? '生前曾阅史稿，见有直书己过之处，命勿改动。本篇多据此稿。' : st.flags.lt_shi === 'hui' ? '国史多有讳饰，本篇参以别家记载。' : st.flags.lt_shi === 'sha' ? '国史曾遭焚毁，史官亦被更换，本篇据民间记载编成。' : null,
+    x.share > 0.5 && k !== 'fall' && '计其户口，过海内之半。');
   return { shi: { id, ...SHI[id] }, who: B, paras };
 }

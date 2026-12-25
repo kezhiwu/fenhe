@@ -1,0 +1,160 @@
+# Sakastan lies at the southeast of the plateau, where the Helmand ends in Lake Hamun. Saka riders and the house of Suren share the land, with the Kushans to the east and Parthia to the west. The third volume has three exclusive routes: the king crowns himself, the realm of Gondophares, or the holy lake. The fourth covers Aria, Kabul, Carmania, Taxila and Patala.
+M The Riders' Oath | How firmly the Saka and Suren horsemen hold to their oath to the king. Above 50, cavalry and loyalty gain by it; below 50, both suffer.
+A Onager Hunt | The riders are called together every year to hunt wild asses in the desert west of the lake, and the meat is shared out among them.
+A Horses for the West | Merchants from Ctesiphon may choose the best horses for themselves, and the riders grumble.
+A Muster by the Lake | In spring the riders of both houses are mustered by the lake. They gallop, turn and shoot, and whoever hits is rewarded. | A Muster Year
+O The Suren | Head of the house of Suren, who has always led the heavy horse of Sakastan.
+O Master of River and Lake | Keeps the weirs of the Helmand and the tax on the reed boats of the lake.
+O Priest of the Fire | Tends the fire on the hill in the lake, and presides at oaths, weddings and funerals.
+== The Country of the Saka | The Saka come south, the Suren crown kings, and Gondophares rules the east | before 184
+* a0 Sakastan
+" Sakastan lies at the southeast of the plateau, where the Helmand comes down from the mountains and ends in Lake Hamun. The land is flat and windy. The Saka came from the north to live here and gave it their name. Their king serves Parthia and has the Kushans for neighbors in the east.
+* a1 The Saka Come South
+" More than three hundred years ago the Saka, pressed by the Yuezhi, came down from the north. Two Parthian kings in turn died fighting the peoples from the east. The Suren held them off with heavy horse, and in the end the Saka settled in Drangiana, which has been called Sakastan ever since.
++ Saka Horsemen
+* a2 The House That Crowns
+" Plutarch says that the house of Suren has an old right: its head is the first to set the crown on a new Parthian king. He stands next to the king in rank. When he travels a thousand camels carry his baggage, a thousand mailed riders guard him, and his horsemen and servants are ten thousand at least.
++ First to Set the Crown
+* a3 Carrhae
+" The Roman general Crassus marched into Mesopotamia with seven legions. The Suren had his light horsemen shoot from all sides while camels brought up more arrows, so that it never stopped all day, and the Romans were destroyed. The king grew jealous and soon had him killed, but his house still holds the eastern border.
++ Arrows by Camel
+* a4 White India
+" The Parthian Stations say that Arachosia lies beyond Sakastan and that the Parthians call it White India. It has a Greek city named Alexandropolis on the river Arachotus, and there the Parthian road ends.
++ Where the Road Ends
+* a5 Gondophares
+" More than a hundred and sixty years ago Gondophares, of the house of Suren, made himself a king. He held Kabul and Taxila too and called himself great king on his coins. A Christian book says that the apostle Thomas came to his court and was employed as a carpenter.
++ Coins of the Great King
+* a6 The Road to Paichi
+" The Han call this country Wuyishanli, and later Paichi. The Book of the Later Han says that it is more than sixty days away by way of Jibin, and that Tiaozhi is more than a hundred days' ride beyond to the southwest. Few Han envoys have come this far. Those who went home said that it was hot and flat.
++ End of the Southern Road
+* a7 The Court of the Saka
+" The kings of the Saka live at Sigal, which is already named in the Parthian Stations. Some twenty years ago what was left of the realm of Gondophares was divided into Turan and Sakastan. The present king has the western part and is called the Sakastan Shah, and the riders of both the Saka and the Suren come to his court.
++ Riders of Two Houses
+== The Sakastan Shah | Kushan envoys, hot wind over the canals, and two kings in Parthia at once
+* b1 Envoys of the Kushans
+" An envoy of the Kushans has come from Kabul. He asks for the road through Arachosia to be opened to their merchants, and offers Indian elephants for the horses of Sakastan. An envoy from Ctesiphon is in the guest house as well, and says that where merchants can pass an army can too.
+1 Open the road and trade horses for elephants | Horses for Elephants
+2 Listen to Ctesiphon and close it | The Eastern Road Closed
+* b2 Margianian Steel
+" Plutarch says that at Carrhae the heavy horsemen threw off their covers and their helmets and coats shone like fire. They were of Margianian steel, and the horses wore bronze and steel too. The same metal is now bought, and smiths hammer it into scales for the riders of both houses.
++ Horses in Armor
+* b3 Reed Boats
+" Lake Hamun is shallow and full of reeds. When the spring floods come it is several hundred li across, and in a dry year it breaks up into ponds. People tie reeds into boats and push them along with poles, catch fish and wildfowl, and graze cattle among the reeds. Markets are set up on the shore, with a tax on fish and feathers.
++ Boats of Bundled Reeds
+* b4 Wind of a Hundred and Twenty Days
+" Every year a north wind rises in early summer, blows for a hundred and twenty days and fills the air with sand. This year it is twice as strong. More than half the lower canals of the Helmand are buried and the herds have no water. The villages by the lake ask to move, and the riders of the two houses are fighting over the wells upstream.
++ Canals Cleared after the Wind
+- Canals under Sand
+* b5 The Song of Rustam
+" The people of Sakastan love to sing of Rustam. His father Zal was born with white hair, left on a mountain, and brought up by the bird Simurgh. His mother Rudaba was a daughter of the king of Kabul. When Rustam looked for a horse, Rakhsh was the only one in all the herds that could carry him.
++ The Herd of Rakhsh
+* b6 Ctesiphon Calls for Horsemen
+" Severus has crossed the Euphrates, and the Parthian king calls for the horsemen of the eastern countries. The Suren wants to lead his mailed riders west as his forefathers did. The Saka chiefs say that the Kushans are next door and the border cannot be left empty.
+1 Lead the mailed riders west | Mailed Riders of the East
+2 Keep them to guard the east | The East Not Left Empty
+* b7 Two Kings Ask for a Crown
+" Parthia has two kings at once. Vologases holds Ctesiphon and his brother Artabanus holds Media, and each has sent to Sigal to ask that the Suren set the crown on his head. The riders of the two houses quarrel about it in the hall and leave it to the king.
+1 Crown Artabanus | A Debt for a Crown
+2 Go to neither | Neither Court
+* b8 The Parthian Shot
+" Parthian riders pretend to run and turn in the saddle to shoot at whoever follows, and the Romans have written much about it. The riders of both houses now meet by the lake every spring. Boys of ten and over may try the shot too, and the king himself gives the prizes.
++ Turning to Shoot
+== Crown, India and the Lake | Three exclusive routes: the king crowns himself, the realm of Gondophares, or the holy lake
+* c1 A Crown for Himself
+" The Suren have always set the crown on someone else's head. The two Parthian kings are at war and the realm is ending. The chiefs propose that the king put it on himself and be called King of the East, with the heads of the Saka and the Suren on either side to hold it.
++ Two Hands on the Crown
+* c2 Roll of Ten Thousand Horse
+" The Suren of old could raise ten thousand men on horseback from his own people. The country is now divided into a hundred districts. Each sends ten mailed riders and ninety light ones, and when a horse dies the king pays half. The roll is kept in the temple at Sigal and checked every year.
++ A Hundred Districts
+* c3 The Pact with Turan
+" Turan lies in the mountains to the southeast, and the two countries were once one inheritance. Its lord is afraid of the Kushans and short of grain. By the new pact he is given dates and wheat every year. In danger fires are lit on the hills, and the horsemen of both set out on the same day.
++ On the Same Day
+* c4 Ardashir Comes East
+" Tabari says that when Ardashir had broken Parthia he turned east and took Sakastan first, and then Gurgan and Margiana. His army has passed Carmania and is coming on from spring to spring across the desert, and he has sent to tell the king to come out and meet him.
++ Springs of the Desert
+- Waiting by the Roadside
+! A neighboring state sends an army
+* z1 The Crowner Is King
+" A crown hangs in the temple at Sigal. It was set on the heads of more than ten Parthian kings, and now it stays in Sakastan. The princes of the east come here to be crowned by the Suren, and the new lord of Ctesiphon has sent to ask how it used to be done.
++ The Princes Ask for Crowns
+* d1 The Realm of Gondophares
+" Gondophares set out from Sakastan, took Kabul, crossed the Indus and made Taxila his capital. The Kushans are not what they were. The Greeks of Kabul and the old Saka families there have sent to say that they would like to serve the heirs of their former lord.
++ Heirs of the Former Lord
+* d2 A Palace Given Away
+" The Acts of Thomas say that the king gave Thomas a great sum to build a palace. He gave it all to the poor and the sick, and said that he had built one in heaven. The king was angry and put him in prison, but later understood and followed his teaching. Money set aside for a palace now pays for sickhouses in the cities.
++ The Palace in Heaven
+* d3 Coins in Two Scripts
+" The coins of Gondophares had Greek on one side and an Indian script on the other, so that they could be read in any market from Sakastan to the mouth of the Indus. They are now struck again, at the same weight as Kushan coins, and are good at every customs house.
++ Read on Either Side
+* d4 The Kushans March from Kabul
+" The Kushan king says that Sakastan is sheltering rebels. He has sent foot, horse and elephants out of Kabul and down the river of Arachosia. The people of the old Greek city have shut their gates and say that they will open them to whoever wins.
++ Round the Elephants
+- The Old City Shuts Its Gates
+! A neighboring state sends an army
+* z2 Great King Once More
+" The king spends the winter at Sigal and the summer at Kabul, with thirty post houses between them. The descendants of the Greeks, the Saka and the Indians each write in their own script, and every order of the king is made out three times. The title of Great King is on the coins again.
++ Every Order in Three Scripts
+* e1 The Holy Lake
+" The followers of Zoroaster believe that the prophet's seed is kept in this lake and watched over by spirits. Three maidens will bathe here, each in her time, and each bear a savior, and the last of them will raise the dead. The faithful come to the lake every year, and the priests ask the king to take charge.
++ The Promise of the Lake
+* e2 The Black Hill
+" A flat hill of black stone stands in Lake Hamun and is an island when the water is high. There is an old palace on it and a fire temple, with Greek gods and Parthian nobles painted on the walls. The walls are now repaired, the fire is kept in day and night, and pilgrims come by reed boat.
++ Fire on the Island
+* e3 The Dividing Weir
+" The Helmand changes its bed from year to year and the old weirs keep breaking. A great weir is now built at the bend, of tamarisk baskets filled with stone. It sends the water into five canals. The villages use it on their own days, and each sends men to watch its own stretch.
++ Five Canals by Turns
+* e4 The River Moves, the Lake Dries
+" In a single night the Helmand turns aside into the southern desert. Within three months the lake is gone, the fish are dead and the reeds are dry. The priests say that the lake of the savior ought not to dry up, and whole families are already moving east.
++ The River Led Back
+- Dust on the Lake Bed
+* z3 Lamps on the Lake
+" On the night of the spring equinox the faithful from every side go out on the lake in reed boats with a lamp at each bow, and from the black hill the water is all fire. The Saka, the Suren and the fishermen worship together, and for three days the riders of both houses unstring their bows.
++ The Night of the Equinox
+== On Every Side | Aria to the north, Kabul and Taxila to the east, Carmania to the southwest, and the mouth of the Indus to the south
+* f1 Aria
+" Aria lies north of Sakastan. A river waters its plain, and wheat and vines do well there. Alexander built a city in it, and the Saka passed through on their way south. It belongs to Parthia now, and the armies of the east draw their grain from it.
+? Hold Aria, or reach 600 Prestige
++ Granary of the East
+* f2 Kabul
+" Kabul is the gate from Sakastan to India. In the old songs Rustam's mother comes from its royal house, and the two countries have long married and long quarreled. It belongs to the Kushans now, and sends blue lapis to the markets of Sakastan every year.
+? Hold Kabul, or bring relations with the Kushans to 40
++ Married for Generations
+* f3 Carmania
+" Carmania lies southwest of the great desert. Strabo says that its grapes grow in clusters as much as two cubits long, that the people have few horses and ride asses even to war, and that no one marries before he has brought the king an enemy's head.
+? Hold Carmania, or bring relations with Parthia to 40
++ Two-Cubit Grapes
+* f4 The Old Capital at Taxila
+" Taxila lies east of the Indus, and Gondophares had his capital there. Its streets are straight, one of its stupas is carved with a two-headed eagle, and Greek, Persian and Indian craftsmen live side by side. Rich houses still have gold and silver of Parthian times under the floor.
+? Hold Taxila, or reach 700 Prestige
++ The Two-Headed Eagle
+* f5 Patala
+" The Indus divides at Patala and runs to the sea. The Periplus of the Red Sea says that this was Scythian country, ruled by Parthian princes who were always driving each other out. Ships anchor at Barbaricum, and all the goods go up the river to the king's city.
+? Hold Patala, or reach 700 Prestige
++ Goods Going Upriver
+* f6 Fences of Reed
+" Blown sand buries the fields and ditches every year. People by the lake set up fences of woven reed north of their villages, and the sand piles up there instead. The king now provides the reeds. The fences run a hundred li from Sigal to the river bend, with tamarisk planted behind them.
++ A Hundred Li of Reeds
+* f7 The Stone of Ashoka
+" On a rock by the old city of Arachosia is an edict of the Indian king Ashoka, in Greek above and Aramaic below. It says that the king does not kill living things, that hunters and fishermen have given up their trade, and that children should obey their parents. The earth is now cleared away, the letters are painted in, and a roof is built over it.
++ The Old Edict
+* f8 Pastures at the Bend
+" The Median grass called lucerne makes horses strong, and the Parthians plant it wherever they go. It is now sown on the wet ground at the river bend. The pastures are divided between the Saka and the Suren, and each house brands its own foals.
++ Horses of the Bend
+* f9 Pits in the Hunting Ground
+" The old song says that Rustam's brother Shaghad plotted with the king of Kabul. They dug pits in the hunting ground and set spears in them, and Rustam and Rakhsh died there. The present king's brother also has a wife from Kabul. He has asked the king to hunt, and at one place the horse will not go on.
++ The Horse That Would Not Go On
+- Brothers in Doubt
+! A neighboring state sends an army
+* z8 Three Crowns in One Temple
+" From the Indus to the desert of Carmania all obey the king of Sakastan. In the old song Rustam goes through seven labors to reach the far north, and the king's horsemen have been farther. The crowns of three realms, Saka, Parthian and Kushan, are kept in one temple at Sigal.
++ Crowns of Three Realms
+* z9 Three Ponds, One Lake
+" The snow water comes down in plenty this year and the three ponds of Hamun run together into one lake, so that a reed boat can go straight from the black hill to Sigal. The young people of the Saka and the Suren graze their herds together on the shore. Kushan and Persian merchants leave their camels here, and the city gate is not shut at night.
++ The three ponds of Hamun become one lake
++ The Water of One Lake
+V Sakastan gave the Kushans horses and was given elephants.
+V The Suren took the mailed riders of the east to help Parthia against Severus.
+V The Suren set the crown on the head of Artabanus.
+V The princes of the east came to Sakastan to be crowned.
+V The coins of Gondophares were good in Kabul again.
+V Every year boats with lamps met on Lake Hamun.

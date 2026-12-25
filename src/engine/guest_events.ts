@@ -2,6 +2,7 @@
 import { neighbors } from './map';
 import { active, alive, claim, type EventDef, hurtPct } from './evkit';
 import { transfer } from './factions';
+import { outsider } from './spheres';
 import { addTrust, hostWill, joinHost, lendable, scatter } from './guest';
 import type { Character, FacId, GameState } from './types';
 import { armiesOf, atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, wandering } from './util';
@@ -39,11 +40,11 @@ export const GUEST_EVENTS: EventDef[] = [
       const lost = st.facs[f].adrift !== undefined && st.turn - st.facs[f].adrift! <= 1;
       const r = rulerOf(st, f);
       return {
-        title: '无家可归', portrait: r?.name, data: Object.fromEntries(hs.map((x, i) => ['h' + i, x.h])),
-        body: `${lost ? '城池尽失，' : ''}你带着${Math.max(1, Math.round(batt(st, f) * 1000 / 100) * 100)}人马，天下之大，竟没有一座城肯写你的名字。左右劝道：与其漂泊，不如先寄身一家诸侯，借一座小城养兵，再看时势。${hs.length ? '眼下肯收留你的，有这几家：' : '只是派出去的使者，没有一家给准话。'}`,
+        title: '失去据点', portrait: r?.name, data: Object.fromEntries(hs.map((x, i) => ['h' + i, x.h])),
+        body: `${lost ? '城池尽失，' : ''}本方现有兵马${Math.max(1, Math.round(batt(st, f) * 1000 / 100) * 100)}人，未据有任何城邑。左右建议暂时依附一方诸侯，借城养兵，等待时机。${hs.length ? '下列势力愿意收留：' : '目前尚无势力愿意收留。'}`,
         options: [
-          ...hs.map((x, i) => ({ id: 'h' + i, label: `投奔${st.facs[x.h].name}`, effects: [x.w.why, (() => { const c = lendable(st, x.h, f); return c ? `借你${c.name}屯驻` : '随军安置，暂不借城'; })(), `从此依附于他，替他办差`] })),
-          { id: 'no', label: '不依人，自去寻一座城', effects: ['沿途可借道就食', '攻下或招抚一处无主之城，便可立足', '一年后再问'] },
+          ...hs.map((x, i) => ({ id: 'h' + i, label: `投奔${st.facs[x.h].name}`, effects: [x.w.why, (() => { const c = lendable(st, x.h, f); return c ? `借予${c.name}屯驻` : '随军安置，暂不借城'; })(), `依附该势力，承担其委派的任务`] })),
+          { id: 'no', label: '不依附他人，自行夺取城邑', effects: ['行军途中可借道并就地取粮', '攻下或招抚一处无主之城，即可立足', '一年后可重新决定'] },
         ],
       };
     },
@@ -61,11 +62,11 @@ export const GUEST_EVENTS: EventDef[] = [
     when: (st, f) => st.turn > st.t0 + 2 && st.turn >= Number(st.flags.kj_xiang_at ?? 0) && batt(st, f) < 8,
     make: (st, f) => ({
       title: '乡里募兵', portrait: rulerOf(st, f)?.name,
-      body: `你手里还没有一座城，兵也只有${Math.max(1, Math.round(batt(st, f)))}营。乡里的后生听说你立过军功，蹲在营门外不肯走；两个贩马的商人路过，愿意听听你的打算；旧日同窗也来了信，问你过得怎样。`,
+      body: `本方尚无城邑，兵力仅${Math.max(1, Math.round(batt(st, f)))}营。乡里青年有意从军，两名贩马商人愿意商谈资助，旧日同窗亦来信问候。`,
       options: [
-        { id: 'mu', label: '散尽家财，招募乡勇', effects: ['钱 −40，主力加步卒 2 营', '士气 +10'], disabled: st.facs[f].coin < 40 ? '钱不够' : undefined },
-        { id: 'shang', label: '请贩马的商人资助', effects: ['钱 +90，马 +3，骑兵半营', '欠下人情：名望 −2'] },
-        { id: 'you', label: '拜访名士旧友，广结人望', effects: ['名望 +6，大义 +3，粮 +50', '也许有人愿意随你'] },
+        { id: 'mu', label: '出资招募乡勇', effects: ['钱 −40，主力加步卒 2 营', '士气 +10'], disabled: st.facs[f].coin < 40 ? '钱不足' : undefined },
+        { id: 'shang', label: '请马商资助', effects: ['钱 +90，马 +3，骑兵半营', '欠下人情：名望 −2'] },
+        { id: 'you', label: '拜访名士旧友', effects: ['名望 +6，大义 +3，粮 +50', '可能有人前来投效'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -75,8 +76,8 @@ export const GUEST_EVENTS: EventDef[] = [
       if (opt === 'mu') { F.coin -= 40; if (a) { a.inf += 2; a.morale = Math.min(100, a.morale + 10); } return; }
       if (opt === 'shang') { F.coin += 90; F.horse += 3; F.prestige = Math.max(0, F.prestige - 2); if (a) a.cav += 0.5; return; }
       F.prestige += 6; F.legit = Math.min(100, F.legit + 3); F.grain += 50;
-      const c = st.chars.filter((x) => x.status === 'free' && x.lead + x.war + x.wit + x.pol < 46).sort((x, y) => y.pol + y.wit - x.pol - x.wit)[Math.floor(rand(st) * 6)];
-      if (c && rand(st) < 0.45) { c.status = 'active'; c.fac = f; c.loyalty = 72; c.loc = undefined; log(st, `${c.name}慕名来投${F.name}`); }
+      const c = st.chars.filter((x) => x.status === 'free' && !outsider(f, x) && x.lead + x.war + x.wit + x.pol < 46).sort((x, y) => y.pol + y.wit - x.pol - x.wit)[Math.floor(rand(st) * 6)];
+      if (c && rand(st) < 0.45) { c.status = 'active'; c.fac = f; c.loyalty = 72; c.loc = undefined; log(st, `${c.name}前来投效${F.name}`); }
     },
   },
   // —— 主人派来的差事 ——
@@ -90,55 +91,55 @@ export const GUEST_EVENTS: EventDef[] = [
       const data = { k, h };
       const w = best(st, f, 'war')?.name ?? '部将', o = best(st, f, 'pol')?.name ?? '属吏';
       if (k === 'zei') return {
-        title: '讨贼的差事', portrait: hr, data,
-        body: `境内有山贼聚众数千，劫掠商旅，烧了两处乡亭。${hr}想起你来：“客军闲着也是闲着，何不替我走一趟？”`,
+        title: '委派：讨伐山贼', portrait: hr, data,
+        body: `${hr}境内有山贼数千，劫掠商旅，焚毁两处乡亭，委派本方出兵讨伐。`,
         options: [
-          { id: 'a', label: `令${w}领兵进剿`, effects: ['兵马略有折损', '得贼赃：钱粮各一份，名望 +6', '宾主之谊 +10'] },
-          { id: 'b', label: '先讨粮饷再出兵', effects: ['主人拨粮 60、钱 40', '名望 +4', '宾主之谊 +3'] },
-          { id: 'c', label: '招降贼首，收为己用', effects: ['大义 −3，兵员 +2 营', '宾主之谊 −5'] },
-          { id: 'd', label: '称兵少，不去', effects: ['宾主之谊 −12'] },
+          { id: 'a', label: `派${w}领兵进剿`, effects: ['兵力略有损失', '缴获钱粮各一份，名望 +6', '宾主之谊 +10'] },
+          { id: 'b', label: '先取得粮饷再出兵', effects: ['主人拨给粮 60、钱 40', '名望 +4', '宾主之谊 +3'] },
+          { id: 'c', label: '招降贼首，编入本部', effects: ['大义 −3，兵员 +2 营', '宾主之谊 −5'] },
+          { id: 'd', label: '以兵少为由推辞', effects: ['宾主之谊 −12'] },
         ],
       };
       if (k === 'liang') return {
-        title: '催粮的差事', portrait: hr, data,
-        body: `${hr}军中乏粮，托你就近筹措一批，秋后还你。乡里大户推说收成不好，仓里却满着。`,
+        title: '委派：筹措军粮', portrait: hr, data,
+        body: `${hr}军中缺粮，委派本方就近筹措，约定秋后归还。当地大户以歉收为由推托，实际仍有存粮。`,
         options: [
-          { id: 'a', label: `令${o}挨家劝募`, effects: ['主人与你各得粮一份', '宾主之谊 +8'] },
-          { id: 'b', label: '开自家的仓，送去', effects: ['粮 −60', '宾主之谊 +16，名望 +3'] },
-          { id: 'c', label: '派兵强征', effects: ['粮 +90 归你，宾主之谊 +4', '大义 −5，驻地民心 −12'] },
+          { id: 'a', label: `派${o}逐户劝募`, effects: ['主人与本方各得粮一份', '宾主之谊 +8'] },
+          { id: 'b', label: '由本方存粮支应', effects: ['粮 −60', '宾主之谊 +16，名望 +3'] },
+          { id: 'c', label: '派兵强征', effects: ['本方得粮 90，宾主之谊 +4', '大义 −5，驻地民心 −12'] },
         ],
       };
       if (k === 'shou') return {
-        title: '守边的差事', portrait: hr, data,
-        body: `${facName(st, enemiesOf(st, h)[0] ?? 'none')}的游骑连日出没，${hr}请你移营到最前面去：“有将军在，我睡得着。”话说得好听，谁都明白这是拿客军挡刀。`,
+        title: '委派：戍守边境', portrait: hr, data,
+        body: `${facName(st, enemiesOf(st, h)[0] ?? 'none')}的骑兵连日袭扰，${hr}委派本方移驻最前沿，以客军承担防御。`,
         options: [
-          { id: 'a', label: '移营当前，立木为信', effects: ['兵马折损一成', '名望 +8，宾主之谊 +12', '全军士气 +5'] },
-          { id: 'b', label: '守城不出，趁机练兵', effects: ['全军士气 +15', '宾主之谊 −3'] },
-          { id: 'c', label: '劝他遣使求和', effects: ['谋政出众者有四成把握说动两家罢兵', '说不动时宾主之谊 −8'] },
+          { id: 'a', label: '移驻前沿，立栅固守', effects: ['兵力损失一成', '名望 +8，宾主之谊 +12', '全军士气 +5'] },
+          { id: 'b', label: '据城防守，整训士卒', effects: ['全军士气 +15', '宾主之谊 −3'] },
+          { id: 'c', label: '建议主人遣使求和', effects: ['四成可能：两方停战（须有谋或政出众的部下）', '若失败，宾主之谊 −8'] },
         ],
       };
       if (k === 'shi') {
         const n = neighborOf(st, h, f);
         const nm = n ? facName(st, n) : '邻郡';
         return {
-          title: '出使的差事', portrait: hr, data: { ...data, n: n ?? '' },
-          body: `${hr}想与${nm}修好，身边找不出会说话的人，便请你代为走一趟，礼物都备好了。`,
+          title: '委派：出使邻国', portrait: hr, data: { ...data, n: n ?? '' },
+          body: `${hr}有意与${nm}修好，委派本方代为出使，礼物已经备妥。`,
           options: [
-            { id: 'a', label: '尽心替主人说合', effects: [`主人与${nm}好感 +20`, '宾主之谊 +8，名望 +3'] },
-            { id: 'b', label: '席间多说自己几句', effects: [`你与${nm}好感 +25`, '宾主之谊 −2'] },
-            { id: 'c', label: '推辞不去', effects: ['宾主之谊 −8'] },
+            { id: 'a', label: '全力促成主人与该国修好', effects: [`主人与${nm}好感 +20`, '宾主之谊 +8，名望 +3'] },
+            { id: 'b', label: '借机为本方结交该国', effects: [`本方与${nm}好感 +25`, '宾主之谊 −2'] },
+            { id: 'c', label: '推辞', effects: ['宾主之谊 −8'] },
           ],
         };
       }
       const slander = best(st, h, 'pol');
-      const sn = slander && slander.id !== H.ruler ? slander.name : '帐下旧人';
+      const sn = slander && slander.id !== H.ruler ? slander.name : '部将';
       return {
-        title: '枕边谗言', portrait: hr, with: slander && slander.id !== H.ruler ? slander.name : undefined, data: { ...data, s: slander?.id ?? '' },
-        body: `你待士卒宽厚，附近的豪杰渐渐往你营里走。${sn}对${hr}说：“客军得人心，不是好事，宜早作打算。”这话传到了你耳朵里。`,
+        title: '主人起疑', portrait: hr, with: slander && slander.id !== H.ruler ? slander.name : undefined, data: { ...data, s: slander?.id ?? '' },
+        body: `本方军中待遇宽厚，附近豪杰陆续前来投效。${sn}向${hr}进言，称客军深得人心，应早作防备。`,
         options: [
-          { id: 'a', label: '登门剖白，自请减兵', effects: ['兵马 −1 营', '宾主之谊 +12'] },
-          { id: 'b', label: '备厚礼，请他多美言', effects: ['钱 −60', '宾主之谊 +7'] },
-          { id: 'c', label: '暗中结交城里不得志的人', effects: ['埋下内应：日后反客为主胜算 +15%', '宾主之谊 −8'] },
+          { id: 'a', label: '当面说明，主动裁减兵力', effects: ['兵马 −1 营', '宾主之谊 +12'] },
+          { id: 'b', label: '厚赠进言者', effects: ['钱 −60', '宾主之谊 +7'] },
+          { id: 'c', label: '暗中结交城中失意官员', effects: ['安置内应：日后夺取主人基业的胜算 +15%', '宾主之谊 −8'] },
         ],
       };
     },
@@ -146,11 +147,11 @@ export const GUEST_EVENTS: EventDef[] = [
       const F = st.facs[f], g = F.guest;
       if (!g || !alive(st, g.host)) return;
       const h = g.host, H = st.facs[h];
-      g.done += 1; g.next = st.turn + 3 + Math.floor(rand(st) * 2);
+      g.done += 1; g.next = st.turn + 4 + Math.floor(rand(st) * 3);
       const big = armiesOf(st, f).sort((a, b) => size(b) - size(a))[0];
       const k = String(ev.data?.k) as Chai;
       if (k === 'zei') {
-        if (opt === 'a') { hurtPct(big, 0.08); F.grain += 50; F.coin += 50; F.prestige += 6; addTrust(st, f, 10); log(st, `${F.name}替${H.name}剿平山贼`); }
+        if (opt === 'a') { hurtPct(big, 0.08); F.grain += 50; F.coin += 50; F.prestige += 6; addTrust(st, f, 10); log(st, `${F.name}为${H.name}平定山贼`); }
         else if (opt === 'b') { hurtPct(big, 0.05); F.grain += 60; F.coin += 40; H.grain = Math.max(0, H.grain - 60); F.prestige += 4; addTrust(st, f, 3); }
         else if (opt === 'c') { if (big) big.inf += 2; F.legit = Math.max(0, F.legit - 3); addTrust(st, f, -5); }
         else addTrust(st, f, -12);
@@ -166,7 +167,7 @@ export const GUEST_EVENTS: EventDef[] = [
           const wit = Math.max(best(st, f, 'wit')?.wit ?? 0, best(st, f, 'pol')?.pol ?? 0);
           if (e && !st.facs[e].rebel && rand(st) < 0.4 + (wit - 14) * 0.03) {
             for (const [a, b] of [[h, e], [f, e]] as const) { const r = rel(st, a, b); r.war = false; r.score = 0; r.truce = 6; }
-            F.prestige += 6; addTrust(st, f, 6); log(st, `${F.name}从中说合，${H.name}与${facName(st, e)}罢兵`);
+            F.prestige += 6; addTrust(st, f, 6); log(st, `${F.name}居中斡旋，${H.name}与${facName(st, e)}停战`);
           } else addTrust(st, f, -8);
         }
       } else if (k === 'shi') {
@@ -194,11 +195,11 @@ export const GUEST_EVENTS: EventDef[] = [
       const h = host(st, f)!, hr = rulerOf(st, h)?.name ?? '';
       return {
         title: '托以州事', portrait: hr, data: { h },
-        body: `${hr}卧病，屏退左右，握着你的手说：“我诸子不才，守不住这份家业。这几年你做的事，我都看在眼里。我死之后，这里的事，你替我看着。”帐外，他的旧部神色各异。`,
+        body: `${hr}病重，表示诸子难以守住基业，希望本方在其身后代理政务。其旧部对此反应不一。`,
         options: [
-          { id: 'a', label: '泣拜辞谢，愿辅其子', effects: ['名望 +15，大义 +10', '宾主之谊 +20，主人增拨两营兵马'] },
-          { id: 'b', label: '受命权领近郊诸城', effects: ['你驻地所在的郡，城池都归你管', '其余诸城仍归他的儿子，部分旧部不服'] },
-          { id: 'c', label: '请他立字为据，日后再议', effects: ['宣称其治所所在的郡', '宾主之谊 −10'] },
+          { id: 'a', label: '辞谢，愿辅佐其子', effects: ['名望 +15，大义 +10', '宾主之谊 +20，主人增拨兵力两营'] },
+          { id: 'b', label: '接受委托，代理附近诸城', effects: ['获得驻地所在郡的全部城邑', '其余城邑由其子继承，部分旧部不服'] },
+          { id: 'c', label: '要求立下文书，日后再议', effects: ['获得其治所所在郡的宣称', '宾主之谊 −10'] },
         ],
       };
     },
@@ -224,12 +225,12 @@ export const GUEST_EVENTS: EventDef[] = [
       const c = lendable(st, f, o);
       return {
         title: `${r?.name ?? O.name}来投`, portrait: r?.name, data: { o, c: c?.id ?? '' },
-        body: `${r?.name ?? O.name}失了城池，带着${Math.max(1, Math.round(batt(st, o) * 10)) * 100}人来到界上，愿托身门下。左右议论不一：有人说穷鸟入怀，不可不救；有人说此人非久居人下者，留着是祸。`,
+        body: `${r?.name ?? O.name}失去全部城邑，率${Math.max(1, Math.round(batt(st, o) * 10)) * 100}人抵达边境，请求依附。群臣意见不一：或主张收留以示仁义，或认为其人不会久居人下，收留将成后患。`,
         options: [
-          { id: 'a', label: c ? `借他${c.name}屯驻` : '收为客军', effects: [c ? `${c.name}暂借给他，他替你守边` : '随军安置', '他成为你的附庸，随你征战', '大义 +4'] },
-          { id: 'b', label: '留在身边，不给城池', effects: ['他成为你的附庸，难免怏怏：好感 −10', '大义 +1'] },
-          { id: 'c', label: '赠些钱粮，请他另寻去处', effects: ['粮 −40，钱 −40', '与他好感 +10'] },
-          { id: 'd', label: '趁他势穷，缴了他的械', effects: ['得他一半兵马', '大义 −12，他从此散伙'] },
+          { id: 'a', label: c ? `借予${c.name}屯驻` : '收为客军', effects: [c ? `${c.name}暂借予其屯驻，由其协防边境` : '随军安置', '对方成为附庸，随本方作战', '大义 +4'] },
+          { id: 'b', label: '随军安置，不授城邑', effects: ['对方成为附庸，但有所不满：好感 −10', '大义 +1'] },
+          { id: 'c', label: '资助钱粮，请其另投他方', effects: ['粮 −40，钱 −40', '对方好感 +10'] },
+          { id: 'd', label: '乘其势弱，收缴兵器', effects: ['获得其半数兵力', '大义 −12，其势力就此解散'] },
         ],
       };
     },

@@ -1,0 +1,230 @@
+99004a79	A Merchant from Afar
+173f01f8	A caravan has reached {0} after more than a year on the road. The merchant who leads it has passed through many countries and knows of changes of ruler, the safety of the roads and the price of goods.
+cfee3f3e	Offer lodging and ask for a full account
+9947710c	Waive the tax and invite regular visits
+b1048270	Traders speak well of us
+c6cc3c96	Collect the usual tax
+657a09ec	An Old Minister Pleads Illness
+0a185eb9	An old minister of the late ruler has missed several councils, pleading illness. A visitor reports that the minister is in good health but believes that no one takes advice from the old any longer.
+e1b2bc65	{0} pays a visit in person
+3640ef88	Send medicine and clothing
+04a99d12	Take no action
+ea5b45c4	The Boundary Stone
+c3dc33bc	Two villages on the border have fought over a boundary stone that was moved, and three people have died. Each side accuses the other of moving it.
+8da725e2	Settle the boundary in person and reset the stone
+8441ca35	Fine both sides and confiscate the disputed land
+7098fbf6	Let each side name a champion, by old custom
+2a6d20b3	The losing side moves away
+cb999873	Grain Prices in Rome
+a6dc4924	The price of wheat in Rome has doubled, and crowds in the amphitheater are shouting for bread. The prefect of the grain supply asks for immediate action.
+d2bb6a5a	Open the imperial stores and sell at a fair price
+9cf6bbab	Punish the merchants who are hoarding grain
+16a421e4	Add ten days of games
+ec34f8c4	Discontent subsides for a time
+1c4a6cab	A Legion Demands a Donative
+4fbd4d6f	A legion on the Danube has shut its gates and demands to speak with the governor. The soldiers complain of sand in the bread and of men kept on after twenty-five years of service, and say that the last donative was three years ago.
+b95489b2	Pay the donative
+12446a96	Discharge the veterans with grants of land
+8f78b6eb	Decimate the legion
+7f8876d2	Strict Discipline
+b151bd7f	A Cold Reception in the Senate
+1ab8120a	{0} presented this year's expenditure to the Senate. The senators neither approved nor objected. Advisers believe that resentment toward the emperor is growing.
+dd656391	Invite several senators to dinner
+888f6589	Grant senators some posts of honor
+7f54ed37	Investigate the discontented in secret
+6923cc93	Network of Informers
+f7dac29a	Those Who Refuse to Sacrifice
+fa7aefbd	A governor reports that a number of Christians refuse to burn incense before the emperor's image. They pay their taxes and have committed no other crime, but they are numerous, and the governor asks how to proceed.
+fc3e12dd	Do not seek them out; try only those who are denounced
+8cfefa5d	Punish all who refuse to sacrifice
+1508d671	Leave it to the cities
+3b7a933e	The Protest of the Seven Houses
+7616b7e5	The heads of the seven great houses have come to the palace to protest against royal tax collectors on their estates. By old custom these families hold many privileges, including the right to ride into the palace on horseback.
+a8bd01c0	Blame the collectors and return the money
+6df9dc15	Confirm that the tax was ordered by the king
+7e6d70c0	Give a banquet and leave the matter for another day
+960cb8c1	The Royal Hunt
+fc872ed4	By custom {0} shoots first at the royal hunt. A young noble has loosed an arrow ahead of the king, in breach of etiquette.
+0aec8467	Praise the shot
+f2b6cbba	Have the arrow broken in public
+6744f229	Present the noble with the royal bow
+e9a42b3b	The Sacred Fire Burns Low
+cf0f3335	The priests report that the sacred fire has weakened. They say that the wood is not to blame and that it should be taken as a warning from the god. The decision rests with {0}.
+bd12f4c5	Offer a hundred loads of sandalwood
+c74c0571	Hold a great sacrifice and feast with the people
+142b8e6a	Have craftsmen inspect the flue
+f07e133d	The flue proves to be blocked
+fa8fe5a4	The Design of the New Coins
+ad1cb7d7	The mint has submitted designs for the new coins. The front bears the portrait of {0}, and a deity must be chosen for the back. Many faiths are followed in the realm, and opinions differ.
+0932b5cc	Choose Shiva with the bull
+37cc6e38	Choose the Buddha
+a0a5366f	Choose the sun god and the moon god
+ca489b56	Strike all the designs
+e370f5ee	Coins of Many Gods
+53b13fd5	The Yabghus Ask for Relief
+b71872b4	The yabghus of Daxia have sent gifts and a letter saying that heavy snow has done great damage this year. They ask for their tribute to be reduced.
+3c1364b9	Waive this year's tribute
+76130ea9	Accept the gifts and collect the tribute as usual
+7850781f	Send someone to verify the damage
+c501695d	Tribute Audited
+0ca235c6	The Debate of the Schools
+88925369	Masters of the Sarvastivada and the Mahayana have debated in public for seven days without a result and ask {0} to judge.
+f6e192ea	Attend the debate and give alms to both
+dbfac7d5	Give no ruling and let each teach its own doctrine
+d511dd20	Rule in favor of the Mahayana
+04097836	The Great Almsgiving on the Ganges
+97fdf901	By custom the king holds a great almsgiving every few years where the two rivers meet. Gifts go to monks, Brahmans and the poor in turn until everything set aside for it is gone.
+a7c7eb55	Give everything
+7b076c90	Give half
+4622f077	Hold none this year
+189c634c	A War Elephant Runs Loose
+0fc921fd	A war elephant broke its chains and ran into the market, wrecking more than ten shops. No one was killed.
+fe55af5f	Make it the lead elephant for ceremonies
+c0d26b60	Compensate the shops and replace the elephant master
+213e8181	Assign it to the war elephants
+b9c90558	Elephant troops
+a4965cbe	The Late Monsoon
+857f2139	The rains are forty days late, and the fields have cracked. The Brahmans advise a sacrifice to Indra; the merchants propose paying for canals.
+d1aa4c46	Hold the sacrifice
+0db73543	Dig Canals
+73dbf646	Reduce the rents
+0538ecff	A Visiting Poet
+1bf487a6	A poor poet has come to court and offers to sing in praise of {0}. Sangam literature describes how poets traveled from king to king and how kings won fame by the generosity of their gifts.
+b2d1635f	Hear the poem and give an elephant
+ecfcdd81	Hear the poem and give a cartload of rice
+7c7dc18a	Refuse to receive the poet
+151d05c1	The poet leaves and writes a satire
+91cf8ab9	The Cattle Raid
+5cf5390b	By Tamil custom a war begins with the seizure of the enemy's cattle. Last night the herds of a border village were driven off, and flowers were left at the pen as a declaration of war.
+a063e47a	Go and take them back
+9e83a7e7	Send word to fix a day for battle
+df32ddea	Battle by Appointment
+08e68f0b	Let it pass and buy new cattle
+35b5b2a5	Ships from the West
+3ab9284f	Ships from the west have arrived and are exchanging gold coins for pepper, pearls and fine cloth. The customs officer reports a fifth more ships than last year and recommends raising the lighthouse.
+f653e4f6	Raise the lighthouse
+a868cfdf	Lighthouse
+a3ac1a75	Hire their men to guard the gates
+01b74747	Western Guards
+4f631a1d	Raise the duty by a tenth
+03596a7e	Divination by Bone
+0d1a7440	A shrine maiden has read the cracks in a heated deer bone. She finds that the voyage is favored, though not at the new moon, and that someone at court is lying.
+9c85817c	Follow the reading and delay the voyage
+394f8508	Find out who is lying
+6a708f81	Sail today
+5b3c1c29	The Abstainer
+07727594	By custom one man on every ship that crosses the sea must leave himself unwashed, eat no meat and keep from women. He is richly rewarded after a safe voyage and put to death for negligence after a disaster. This time the ships have come back with half their people lost.
+30616224	Put him to death by custom
+d6d7a688	Grant a pardon
+4dcfda39	Abolish the custom
+12bd7f77	Reading the Weather
+1dfc16f0	Burying the Bronze Bells
+43c2198c	The bronze bells that the villages have used in worship for generations are seldom needed now that the chiefdoms honor a single ruler. The elders ask to bury them in the hillside with due rites.
+769815c1	Allow it, with wine for the rite from {0}
+f18cff35	Melt them down for arrowheads
+e04edf49	Keep one for display in the palace
+5d57f7ec	The Festival of Heaven
+dae48536	The great festival of Heaven is held in the tenth month, with days of drinking, song and dance. Two chiefs have quarreled over precedence and nearly come to blows.
+e8a17d08	Give precedence to the elder
+8815c8e9	Give precedence to the one with military merit
+ac251e5a	{0} leads the rites in person and fixes no order
+ceff53d7	Iron for Trade
+372e7efc	Ships from Wa have come to exchange pearls for iron ingots and are offering a high price.
+c5fc5f34	Make the exchange
+fb6cf292	Exchange, and ask for laborers as well
+6627d431	Refuse and keep the iron for the army
+50da6e93	New Blades
+5eacb7ed	Refugees from the Commanderies
+011c8281	There is unrest around Lelang and Daifang, and several hundred people have crossed the mountains. Among them are men who can read and write, brickmakers and deserters.
+8c3518db	Take them all in and give them land
+4fc08aad	Take only those with skills
+ea6cadf8	Persuade them to go home
+865d1c8a	The White Elephant
+4836dabd	Hunters have trapped more than twenty wild elephants in the hills, one of them white. The Brahmans call it a good omen, while the trainers say that it is dangerous.
+3a941504	Present it to the temple
+6c84fc8a	Ride it in procession
+dc29405b	Trade it for ship timber and iron
+4b23eeaa	A Brahman from across the Sea
+31c1f644	A Brahman has come by sea with palm-leaf scriptures. Versed in astronomy and the calendar, the visitor offers to compose a royal title in Sanskrit.
+df81a6d2	Ask for the royal title
+ada3ebb0	Ask for instruction in the scriptures
+f552734e	Ask for advice on irrigating the rice fields
+630c0e62	Brahman Irrigation
+700b38e5	The Late Turn of the Monsoon
+eab7d83b	The monsoon is two weeks late in turning, and more than a hundred ships are held up in the harbor. Fights have broken out among the crews, and some owners are selling their cargo cheaply.
+627efff9	Buy up the cargo
+da48d085	Stockpiled Goods
+c3beadd9	Provide food and keep order
+30c187bb	A Port of Good Repute
+15e2fb54	Charge mooring fees
+12f9ba1d	The White Disaster
+8ef95af0	Heavy snow has covered the pastures and frozen over, so that the animals cannot reach the grass, and sheep are dying in great numbers. The people of the steppe call such a winter a white disaster.
+ec76f043	Slaughter sheep, share the meat and stay for the winter
+39a47c45	Move south
+bcfa2eec	Southward Migration
+bad410f8	Winter on a neighboring tribe's pastures
+4704cccb	Resentful Neighbors
+11f9aa8d	The Tribal Horse Race
+a98f07fb	The tribes have held a thirty-li race for young riders. The winner is an orphan on a horse that no one valued.
+aaaaf26e	Adopt the winner
+ca1249a5	Keep the horse for breeding
+d3479268	A Good Breeding Line
+791c8a13	Reward the chiefs of all the tribes
+87346294	A Caravan in Transit
+19805937	A caravan of two hundred camels asks to cross the steppe. By custom it has first sent silk and salt, and it asks {0} what the toll will be this year.
+8a4b879b	Take a fifth and provide an escort
+f5b92c42	Caravan Escort
+d11ad837	Take a tenth and invite them back next year
+c5744b32	Seize everything
+a5559fd2	Caravans Avoid the Steppe
+cbc0d55c	The Tribal Assembly
+503ad232	According to Tacitus, the Germans meet in assembly at the new or full moon, clash their spears to approve and murmur to reject. {0} presides over this assembly, and the question is whether to go to war or work the land.
+fda40a9a	Side with those who want war
+0b5f776d	Persuade them to farm first
+72e0df2d	Propose a compromise
+ef742ce6	Supporting the Retinue
+7c856fad	A chief supports a retinue with feasts and gifts, and the retinue is sworn to follow him to the death. More warriors than usual have come this winter, and the stores are running out.
+79163745	Take them all in and open the stores
+6e15a4d9	The companions
+8abde359	Keep only the best fighters
+7209fd75	Lead them on a raid
+ee170e90	The Runes
+19241204	An elder knows how to carve runes, which a god is said to have won by hanging on a tree for nine nights. Warriors often ask to have them carved on their spear shafts for protection.
+9653b697	Have every spear in the army carved
+095b426d	Rune-carved Spears
+88546238	Have the runes taught to the young
+61b1fb95	Forbid the practice
+c5db3215	A Leaking Dam
+8e3003bb	The keepers of the dam report by night that it is leaking and that the flow is growing. If it breaks, the fields on both banks will have no water.
+d87322e9	Call up the tribes and repair it at once
+5d54c7c5	Reinforced Dam
+1bff1fed	Hire workers to repair it
+d8f476d3	Plug it for now and repair it after the rains
+10fdb2fc	Dam in Disrepair
+1b58dafb	The Incense Caravan Is Late
+8e02bc52	The incense caravan that went north is two months overdue. Some say that a tribe on the road has seized it, some that its leader has run off with the goods, and others that the wells are dry.
+12808d43	Send riders to meet it
+7b028dda	Caravan Guard
+b7e8c19b	Send gifts to the tribes along the road
+5f8d220e	Friendly Tribes along the Road
+ba143320	Shipment by Sea
+b7f77d09	The masons ask what is to be carved on the stone this year. Earlier kings recorded wars, waterworks and vows fulfilled.
+a6290622	Record the canal built this year
+302226a8	Record this year's war
+4b052bb6	Record the names of those who died on the road
+d0e5ed50	Two Envoys at the Gate
+5b8045d2	Envoys from the east and the north have reached the gate on the same day. Each asks to enter first and to have the only guesthouse in the city.
+4b1a86a6	Entertain both at one table
+a64f37fb	Good Terms with Both
+4b0333c3	Let the value of the gifts decide
+5507dfaf	{0} pleads illness and receives neither
+2639b328	The Dispute over Canal Water
+b5c8998d	People upstream opened an extra outlet by night, and the fields downstream are short of water. Each side has a wooden tablet recording an old judgment by the late king, but the two do not agree.
+44fb1d00	Survey the canal again and write a new tablet
+c5785d64	Uphold the upstream tablet
+20a71dcc	Uphold the downstream tablet
+b6df8b3d	A Monk Bound for the East
+a64b4b3c	A monk on the way east to teach asks to stay for a few days with only the simplest baggage. Many people come in the evenings to hear tales of the Buddha's former lives.
+9c14056b	Invite the monk to stay until spring
+ce1f0532	Give a good horse and a guide
+529e99b1	Ask for one scripture to be translated before the journey continues

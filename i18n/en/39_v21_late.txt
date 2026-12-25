@@ -12,55 +12,55 @@ af67c2e9	{0} dies; {1} succeeds
 86481992	Great battle with {0} at {1}: victory
 81a266c2	Great battle with {0} at {1}: defeat
 f4a079da	The capital falls; the seat moves to {0}
-39bf78b0	Proclaims to all under Heaven, calling the four quarters to submit
+39bf78b0	Issues a proclamation to all under Heaven, calling on every side to submit
 d105738b	{0}, {1}
-36d55bf4	The tribes are handled by other means
+136089a2	Tribes are won over by other means
 843f0517	The court does not take calls to surrender
-feb459e2	You are yourself another's vassal
-91300a3a	Already your vassal
+4a331d33	We are ourselves a vassal
+8339500b	Already our vassal
 a9aca282	Their overlord is {0}
-5d5860bc	You must hold {0} times their land (now {1} against {2})
-3dbb512a	Your armies do not yet overawe them
-c78bb8e7	Your borders do not touch
+5d5860bc	Must hold {0} times their land (now {1} against {2})
+a90f6ac0	Our military advantage is insufficient
+56f38c41	No common border
 81e17adc	Weight of territory
-ea8af262	Weight of arms
-cdce0730	Relations till now
+2aed8639	Balance of forces
+3d87ed00	Relations between the two
 67e55499	Armies at their gates
-fff1be61	Bribes to those around him
-24f0cd49	A lord who wants the realm
+7126b4cb	Gifts to the ruler's attendants
+24f0cd49	The ruler has imperial ambitions
 7b34a2ca	Already styled duke or king
-c4ea24c9	You are known to kill those who yield
-b83243ee	You are known to treat the surrendered well
+daf26aa3	We have executed men who surrendered
+806d871c	We treat the surrendered well
 db5b7bbf	{0} surrenders to {1} with all its people
 4a0e1694	{0} will not hear of surrender; the envoy comes home empty-handed
-89f6c13d	A vassal cannot issue proclamations to the realm
-fe71ef88	No one listens until you hold half the realm ({0} commanderies)
+87a70d3f	A vassal cannot issue proclamations
+6cec5387	Requires more than half the realm ({0} commanderies)
 18ee135a	The last proclamation is still on the roads; try again in {0} seasons
 86978471	{0} proclaims to all under Heaven, calling the four quarters to submit
 45f83cdb	Not a vassal of {0}
-cbd65a85	The Tide Has Turned for Good
-28ea936b	No need to take the last city; the realm already knows where it belongs. Close the book here and leave the judgment to history.
+cbd65a85	Victory Assured
+abe1da9f	No rival comes near our strength. The undertaking can be declared complete, and the historians will give their verdict.
 098c3dc7	Hold {0} commanderies (now {1})
-66f5bea9	The strongest rival has less than a quarter of ours ({0}: {1} commanderies)
-c20c7e35	No rival is left within the four seas
-63661b21	The Oath of the Tripod
-d68234c3	Draw borders with the states that stand beside you, put down arms, let the people rest, and leave each house to its heirs.
-07ba5092	By {0} the realm is sick of war
-44ec9829	Stand beside {0}, neither able to swallow the other
-a82d5d9d	One or two other houses still stand beside you
-7e8cb021	First make peace with {0}
-6bc298bc	No war with the states beside you
-6443d702	Prestige reaches {0} (now {1})
-33c7f07a	Yield to Fate
-a13bd701	The day is lost. Better to save the people than the ancestral temple. Bring out the maps and registers and surrender.
+95a9ef20	The strongest rival has less than a quarter of our strength ({0}, {1} commanderies)
+09316969	No rival remains
+f33f69c1	The Treaty of the Three States
+1d58feec	Divide the realm by treaty with the other states, end the war and leave each to its heirs.
+e4149716	Available from the year {0}
+ccea871b	Evenly matched with {0}; neither can absorb the other
+35c6ae1e	One or two other states of comparable strength
+b6b20fc6	First make peace with {0}
+6bc298bc	No war with the neighboring states
+c4e112ee	Requires Prestige {0} (now {1})
+d73ae035	Surrender
+bd7ac4b5	Defeat is certain. We can surrender our maps and registers and spare the people.
 094fbfb1	Hold no more than {0} commanderies (now {1})
 b9a69ac7	Someone holds half the realm ({0}: {1} commanderies)
 77f86866	Someone holds half the realm
-b5d55c0d	In {0}, {1} held {2} of the realm's {3} commanderies. Only {4} remained, and did not know in the morning whether it would see the evening.
-45931bfc	In {0}, {1} held {2} of the realm's {3} commanderies, and no rival was left within the four seas.
+b0554573	In the year {0}, {1} holds {2} of the {3} commanderies of the realm. Only {4} remains, and it is no longer a threat.
+52c45c71	In the year {0}, {1} holds {2} of the {3} commanderies of the realm, and no rival remains.
 29713dd9	The Tripod Stands
-e2cef1b6	In {0}, {1}, holding {2} commanderies, met {3} at the border and swore an oath. Each kept its own ground, and for a while the realm laid down its arms.
-cb55c179	In {0}, {1} brought out its maps and registers and surrendered to {2}. {3} came with hands bound and a coffin drawn behind, and the people were spared the sword.
+0228ff34	In the year {0}, {1}, with {2} commanderies, has concluded a treaty with {3}. The borders are fixed, each keeps its own land, and the war is over.
+cca564f4	In the year {0}, {1} surrendered its maps and registers to {2}. {3} came out of the city to submit, and the people were spared.
 e792206b	the new dynasty
 c330dd75	Works
 953389a9	State expenses: officials, post roads, haulage ({0}% of taxes)
@@ -68,271 +68,266 @@ c330dd75	Works
 c65225f1	Coin +{0}; Support +3 in every commandery
 609bf521	Army of {0}
 55a94eab	Receiving a Surrender
-9ad9cc3a	{0} comes in a plain cart behind a white horse, a jade disc held between the teeth, the maps, registers and seals laid out on trays. The old officers of {1} stand along the road. Some hide their faces; some watch only the hooves of your horse. Taking a surrender is easy. What follows is not: everyone who has yet to yield is waiting to see what becomes of {2}.
-6e50841a	Loose the bonds; a marquisate and a mansion in the capital
+11afa4af	{0} has come out in a plain carriage drawn by white horses to surrender, presenting the registers and seals of the state. Former officers of {1} line the road. Those who have not yet submitted are watching how {2} will be treated.
+6e50841a	Release him, grant a marquisate and a residence in the capital
 a528e46a	Prestige +6, Legitimacy +2
-1934ed0e	Word spreads that you treat the surrendered well; later calls to yield come easier
+689d84aa	Known for generosity to those who surrender: later calls to surrender are more likely to succeed
 36ae2f0f	Leave him to govern his old commandery and calm his people
 4268a0ab	{0} Support +25; the other new lands +8
 562ec11d	The old commandery
-279e9409	The old lord still sits on his old ground; not every heart will turn to you
+e1223fb5	The former ruler remains in the old territory, and loyalties may be divided
 57764210	Move the whole clan to a distant commandery
 bed7c0b5	{0} leaves office for distant exile
 7eb7b0e2	Support −6 in the new lands, Legitimacy −2
 9ebcfd9f	Kill him all the same, and leave no trouble behind
 4cdd1806	{0} is put to death
 a10338e4	Legitimacy −12, officers' Loyalty −4
-6dce56f2	You are known to kill those who yield; few will do so again
+b88d5f49	Known for killing those who surrender: later calls to surrender are less likely to succeed
 c7d71262	Surrendered; made a marquis
 4b4506d2	Surrendered; moved to a distant commandery
 1369111b	Surrendered, and was put to death
 649dc215	An Envoy Urges Surrender
-f9d1696f	The envoy of {0} has come. His manner is humble, and he says one thing in many ways: half the realm is gone, General, and with these few commanderies, what are you waiting for? He holds out a draft patent of nobility, the ink still wet, with only the name left blank. For a time no one in the hall speaks.
-e79838ee	Cut off his head and burn the letter in the marketplace
+625916f9	{0} has sent an envoy to call for surrender. In respectful terms he states that most of the realm is united and that our few commanderies cannot hold out for long. He has brought a draft edict granting a marquisate, with the name left blank.
+e79838ee	Execute the envoy and burn the letter in the market
 ddd848c9	Morale +15 across the army, Prestige +8
-dc7d08e6	Load him with gifts and put him off politely
+bb9fc93a	Reward the envoy and give an evasive answer
 02edf613	Truce with {0} for 8 seasons, Favor +10
-b0d59782	Open the gates and spare the people
-1e24a119	The game ends here
-c5eaa81d	The historians will write it down
-4cac6893	The clerks have covered a whole table with the year's returns. Of the realm's {0} commanderies, {1} are entered under our name; of those left, the strongest, {2}, has only {3}. {4}
-747e0b24	{0} closes the register. "We used to fight for the realm," he says. "Now it is only a question of how to gather it in."
-27825fed	No one speaks. They are waiting for a word from you.
-6369d0d3	The clerks have covered a whole table with the year's returns. Of the realm's {0} commanderies, {1} are entered under our name, and within the four seas no one is left who can stand against us. {2}
-e20d4d45	Close the book here, and leave it to the historians
-19b43670	The game ends with "The Tide Has Turned for Good"
-aa411beb	A historian's verdict is written on all you did
-09112d4c	Proclaim to the realm and call in those who have not yielded
-8d90a39e	Prestige −{0}, and one season's income
+483cb573	Surrender to spare the people
+57936a66	The game ends
+ee8de158	The event is entered in the histories
+9cd94a81	The annual returns have reached the court. Of the {0} commanderies in the realm, {1} are ours. The strongest of the others, {2}, holds only {3}. {4}
+04e4dc53	{0} considers the outcome decided and proposes discussing how to conclude.
+eb70bddb	The ministers ask for instructions.
+d7a9d4fe	The annual returns have reached the court. Of the {0} commanderies in the realm, {1} are ours, and no rival of comparable strength remains. {2}
+6c3acf2c	Conclude here and compile the record
+19b43670	The game ends with “The Tide Has Turned for Good”
+1dc80b30	A historical verdict is written on the reign
+09112d4c	Call on the remaining states to submit
+4545975e	Prestige −{0}, and one season's income
 86458123	Small states may surrender outright, large ones may submit as vassals, tribes may send envoys to come over
-f26bd6ec	Those who refuse can wait
-b50f9fc9	Every foot of land, every last household
+fe35e8f7	Those who refuse will be dealt with later
+b695452c	Continue the war until the whole realm is taken
 37a2cddb	For twelve seasons: attack strength +8%, siege progress +15%
-6c0460a2	You can still close the book at any time under "Decisions"
+c38a3342	The matter can be raised at any time under “Decisions”
 685c6694	Every Last Foot of Land
 49201b2b	The Bronze Men Leave Han
-291dce31	In the weeds of the old palace at Chang'an stand the bronze men of Emperor Wu, two hundred feet high, holding up dishes to catch the dew. The Court Architect asks to bring them here, with the bronze camels and the bell frames, and stand them outside the gates of the new palace, so that the four quarters may know where the fortune of Han has gone. The old people within the passes have heard, and go in twos and threes to look. Some say there is water in the bronze eyes.
-5915a8cf	Bring them all, and stand them at the gate
+4d5415a4	In the old palace at Chang'an stand the bronze figures cast under Emperor Wu, holding a dew basin twenty zhang above the ground. The Court Architect proposes moving the figures, the bronze camels and the bell stands to the new capital as a sign of the change of mandate. Many elders of Guanzhong disapprove.
+65072991	Move them all to the palace gate
 b6f4b250	Prestige +14
 ffab5884	Jingzhao Support −15, Legitimacy −3
-2344bb6f	Take only the dew dish
+3f62ca4b	Take only the dew basin
 b29ef13a	5 in 10: Prestige +8
-00864841	Failing that, the dish snaps on the road with a crack heard for miles, and Support −3
-9aba9a9b	Leave them where they are and mend the walls around them
+8ae5b82d	On failure the basin breaks on the way with a sound heard for tens of li: Support −3
+51fe4ba8	Leave them in place and repair the walls
 dd42d85f	Jingzhao Support +12, Legitimacy +4
 43c3f93f	The bronze men of Chang'an, too heavy to move, are left by the road at Bacheng
 fd006412	The dew dish reaches the capital and stands before the great hall
 8465ed57	The dew dish snaps on the road with a crack heard for miles
 025a7b81	A Hill in the Park
-1eed56f4	A hill is to be raised in the northwest corner of the imperial park, and quickly. Everyone from the highest ministers down is carrying earth, court robes caked with mud. {0} All around, hands stop, and faces turn to you.
-e3b9a1a1	{0} sets down the basket and takes off his cap before them all. "Yao's thatch was never trimmed, and ten thousand states lived in peace. Yu's halls were low, and the realm was glad of its work. The planting season is already lost. Who is to till the people's fields?"
-246a4e4c	An old minister sets down his basket, takes off his cap and strikes his head on the ground. The planting season is already lost, he says; who is to till the people's fields?
-9c772a09	Stop the work and walk home with your ministers
+5c51fe08	An artificial hill is being raised in the northwest corner of the imperial park. The deadline is short, and even the ministers must carry earth. {0}
+a66f84bf	{0} has removed the cap of office and objects: “Yao was content with a thatched roof and the myriad states lived in peace. Yu kept a modest palace and the realm was glad in its work.” The farming season has been missed, and fields lie unworked.
+c1936f85	A senior minister has removed his cap and objects that the farming season has been missed and fields lie unworked.
+9c772a09	Stop the work and walk home with the ministers
 94099a66	Support +6 in every commandery, Legitimacy +4
 17193dea	{0}: Loyalty +15
 b6de5d1a	Officers' Loyalty +2
-d98fe58c	A gracious reply in your own hand, and the work goes on
+a14db166	Commend the advice and continue the work
 f817c5f0	Prestige +12
 5acf46bc	Support −4 in every commandery
-939c0f70	Send the people home and pay hired hands
+64b013da	Send the people home and hire laborers
 1ea9cc3c	Prestige +10, and no loss of Support
-36048eea	He is buying a name for honesty. To prison with him
+e044c082	Imprison the critic for seeking fame
 8bca5f70	{0}: Loyalty −40
 589df03f	Officers' Loyalty −4
 b0ebfbcf	Legitimacy −6, officers' Loyalty −3
 7e553761	The hill is finished: Prestige +8
 75c70229	Bared his head to stop the building of the hill
 6d21edb5	Filling the Capital
-cdf158bc	{0} has been burned over so often that half the houses still stand empty. The ministry asks to move a hundred thousand soldier households in from the provinces. It happens to be a year of locusts. {1}
-b55e513a	{0} steps forward to object. You rise and go inside; he follows, catches hold of your sleeve and will not let go. "Move them now, and you lose the people's hearts, and have nothing to feed them besides."
-f17f5cd7	Several old ministers kneel below the steps and will not leave. To move the people now, they say, is to lose their hearts and have nothing to feed them besides.
-8580b94d	Shake the sleeve free, and move all hundred thousand
+c1f55b92	{0} has suffered long wars, and half its houses stand empty. The officials propose moving one hundred thousand soldier households from other commanderies to the capital. Locusts have struck this year. {1}
+7134b582	{0} was refused a hearing and caught hold of the ruler's robe: “To move them now is to lose the people's hearts, and there is no food for them.”
+32c26bd7	Several senior ministers kneel in protest, saying that the move would lose the people's hearts and that there is no food for them.
+0687f3b6	Reject the advice and move all one hundred thousand
 0dd73c7b	{0} Population +4
 6e364a0d	Support −6 in every commandery
-6463905c	Come out again after a long while, and move half
+10df44ab	Accept the advice in part and move half
 d6fbf0e7	{0} Population +2
 aa3a1a56	Support −2 in every commandery, Legitimacy +2
-be911bf0	Drop it, and let people settle where they please
+6c41367f	Cancel the order and rely on volunteers
 2fe384ae	Support +4 in every commandery
 cf691266	Held the lord's sleeve to stop the moving of the people
 6f6ccbba	On Rivers and Granaries
-62efebc9	{0} Between Chen and Cai the land lies low and the fields are good; they want only water. Cut canals to bring it in, and grain boats can run on them too. Set twenty thousand to farm north of the Huai and thirty thousand to the south, a fifth resting in turn: always forty thousand men farming and on guard at once. In six or seven years, thirty million bushels would lie stored along the Huai.
-e1417d4c	{0} is back from surveying the Huai, and lays an essay before you, On Rivers and Granaries:
-841200f8	The officers sent to survey the Huai are back, and lay an essay before you:
+75d1907b	{0} The land between Chen and Cai is fertile but short of water. If canals are dug for irrigation and transport, and twenty thousand men are settled north of the Huai and thirty thousand to the south, with two in ten off duty in rotation, forty thousand would always be farming and on guard, and thirty million measures of grain could be stored on the Huai within six or seven years.
+719ec12b	{0} has inspected the Huai region and submitted a treatise, On Crossing the River:
+4d5ff43b	Officials who inspected the Huai region report:
 0eaa184a	Do all of it: a hundred miles of canal
 3e73d720	Coin −{0}, Grain −{1}
 e87d39c4	Permanent: Grain +8%, grain lost hauling abroad −20%
-09771ac1	Try one stretch first, south of the Ru
+88230f10	Begin with a trial section in Runan
 0d584ae7	Permanent: Grain +3%
-c7ea8c09	The Huai is a battleground; no long works there
+5b7fb0e6	Decline: the Huai is a war zone unsuited to long projects
 648546aa	Farms along the Huai
 c21a80ed	Hidden Households
-f3efd6db	For ten years the registers have not shown one new household, while the fields outside the walls creep farther every spring. {0} Under the roof of a single great family shelter hundreds, even thousands of tenants who pay no tax and do no service. When the magistrate went to look, he could not get past the gate.
-fa692aab	{0} has quietly found out how things stand:
-6ece9f6f	The clerks have quietly found out how things stand:
-b6be9565	Survey the fields, count the households, and see it through
+330ffd09	The number of registered households has not grown in ten years, while the farmland outside the cities expands every year. {0} The great clans shelter hundreds or thousands of tenant households that pay no tax and perform no labor, and the magistrates are unable to investigate.
+cf4cd041	{0} has established the facts:
+ec46d4e2	Officials have established the facts:
+d2c55c76	Survey the land and register every household
 d436f9d4	Permanent: Coin +5%, Manpower +5%
 f913802a	Local Magnates Favor −30, Support −3 in every commandery
-4c172b91	Set a limit on tenants; the rest go back on the registers
+fcc86abe	Limit the number of dependents and register the rest
 947f8ad1	Permanent: Coin +2%
 ee9e6fe0	Local Magnates Favor −10
-38c078d0	Water too clear holds no fish
+968c473f	Do not pursue the matter
 902e979c	Local Magnates Favor +15
 0cbf80d0	The Household Count
 35261cdc	Limits on Tenants
 d6ce4627	Clerks' Pay
-923805c0	Since the wars began, salaries have been cut and cut again, down to a fifth of the old rate. Clerks in the counties cannot feed their families, so they make it up from the people: a coin to pass the barrier, a coin to measure the tax grain, a coin to hand in a plea. A memorial says: when clerks are not honest, good government fails; and it is not that clerks are greedy by nature, but that the state shorted them first.
-99bd07a6	Raise pay to half the old rate
+74faab35	Since the wars began, official salaries have been cut repeatedly and now stand at one fifth of the old level. Local clerks cannot support their families and demand payments from the people at checkpoints, tax offices and courts. A memorial argues that low pay is the cause of the corruption.
+b500a599	Raise salaries to half the old level
 bd002f61	For twenty seasons: Coin −6%, Support +5, officer Loyalty +5
-36c378e6	No raise; send inspectors after the corrupt
+497a436c	Keep salaries unchanged and send inspectors against corruption
 2cd958a3	For twenty seasons: Support +2
 41958084	Scholar-Gentry Favor −8, officers' Loyalty −2
-f459cd4b	The realm is not at peace; bear it a while longer
 3da1fbe6	For twenty seasons: Coin +3%
 29e13282	Better Pay for Clerks
 14250e36	The Inspectors
 6e9ac35e	Thin Pay
 8ae6ab1b	The Great Plague
 b85ea94b	Plague
-4b026b12	Plague in {0}. Every house grieves over its dead, every room is loud with weeping. Some shut their doors and all die behind them; some whole clans are gone. Those who fall sick wear coarse cloth, eat beans and live behind doors of thorn. Those who dine from bronze in high halls mostly do not. Men are falling in the camps as well.
-23e63fab	Give out medicine and bury the dead
-d8c631fd	Population −1 in every commandery of {0}, Support +6
-0a21508b	Open the granaries and boil gruel for the sick
-015a56d8	Population −1 in every commandery of {0}, Support +4
-3fe3a97d	Shut the passes and cut the roads
-52e20b5a	Population −2 in every commandery of {0}, Support −12
-d1060c23	Armies there lose 10% of their men
+a364c35e	A great epidemic has struck {0}. The dead are many, and whole families and clans have been wiped out. Most of the sick are poor, and the disease has reached the army camps.
+72497fc5	Distribute medicine and bury the dead
+aad2ccb3	Open the granaries to feed the sick
+111aed49	Close the roads to stop the spread
 00aec85a	Plague in {0}
 4ce3fbdf	The River Breaks Its Banks
 8ffbf192	Flood
-03b98434	After months of rain the river broke through in the night. Outside the walls of {0} there is only water. People sit packed along the roof ridges, and cattle and sheep float past the gate. The Administrator has put out in the government boats to save whom he can, and has sent a flying letter: are the dikes to be rebuilt, the taxes forgiven? It all waits on one word from the court.
-f51714f3	Feed the people and build great dikes
+e0d2b738	After weeks of rain the river broke its banks at night. The land outside {0} is flooded, and people have taken refuge on rooftops. The administrator has sent boats to rescue them and asks whether the dikes should be rebuilt and taxes remitted.
+5bdf9db2	Provide relief and rebuild the dikes
 fb75de9f	{0} Support +15
 9e7ec499	With the dikes finished, the population limit here rises by 2
 ca73b1d2	Forgive this year's taxes
 e40ab4b3	{0} Population −1, Support +8
-2e68bb4f	Move the flooded to where there is food
+f9d53c91	Move the victims to other commanderies
 a5514d69	{0} Population −3, Support −8
 7ff915ae	The Sun Is Eaten
 15917f3b	Sun
-b2e6c2da	On the first day of the first month the sun was eaten whole. The drummers beat before the altar of the soil; the ministers put on plain robes and kept from the great hall. The Grand Astrologer reports that Heaven is displeased and someone ought to answer for it. By old custom, when Heaven sends a fault, one of the Three Excellencies is dismissed. Others say the turning of yin and yang keeps its own count, and has nothing to do with men.
-f4102643	Issue an edict blaming yourself, and ask for plain speech
+0330b249	On the first day of the year there was a total eclipse of the sun. The officials wore plain dress, and the Grand Astrologer reported it as a reproof from Heaven for which someone must answer. By custom one of the Three Excellencies is dismissed after such an event. Others hold that changes of yin and yang follow fixed laws and have nothing to do with human affairs.
+24462dda	Issue an edict of self-reproach and invite criticism
 c907670d	Legitimacy +6, Support +3
 e3212134	Prestige −6
-59a14fdb	Follow custom and dismiss a minister to answer for it
+bf1b0fde	Dismiss a senior minister according to custom
 babc222a	{0} loses his posts; Loyalty −25
 04cb028d	Officers' Loyalty −3
-7cc8bfee	Heaven keeps its courses. Have the astrologers work out the dates
-85a3a8c5	Dismissed on account of an eclipse
+aaba217c	Treat it as natural and have future eclipses calculated
+39414cd3	dismissed on account of the eclipse
 3a6822f4	White Bones in the Fields
-00f1ecd0	The war has lasted half a lifetime. The recruiters come back to say that a whole hamlet could not muster three grown men; old women and children answered the doors. At night someone in camp began a burial song, and the whole camp took it up. The provost went to silence them, and stood there and heard it to the end.
-63cf1d57	Three years without war; begin again with the people
+67015c58	Years of war have exhausted the supply of men, and recruiters report that few villages can provide three. War weariness is spreading in the camps, where dirges are sung at night despite the officers' orders.
+13101cb2	Suspend campaigns for three years
 29952e22	For twelve seasons: Support +6, population growth +25%, attack strength −10%
 9ea8417a	War weariness falls to nothing
-dc983700	Provide for the families of the fallen; the war goes on
+527eb5cd	Support the families of the fallen and continue the war
 294282be	War weariness halved, Morale +10 across the army
-ef8b9eb1	One great push, and finish it
+73a89878	Concentrate all forces and end the war quickly
 f9de5b7a	For eight seasons: attack strength +10%, cost of raising troops −20%
 a4ea9c55	War weariness +6, Support −5
 27bb5b02	A New Start for the People
-0e828370	One Great Push
+e280d7db	A Quick Conclusion
 96b1ebc0	The Bright Young Men
-75f9d19c	A set of well-born young men in the capital have taken to awarding one another titles. Four are the "Four Quick Ears", eight the "Eight All-Seeing", and a few whose fathers hold high office, knowing they do not quite measure up, have been given a list of their own, the "Three Also-Admitted". They talk philosophy by day and ride together by night. A phrase of theirs is all over Luoyang the next morning, and the men who fill the offices have begun watching their faces first.
-15d52e4f	Strip their offices and bar them for life
+9c570b5c	A circle of privileged young men in the capital praise one another under titles such as the Four Clever, the Eight Accomplished and the Three Worthy, and devote themselves to abstract debate. Their judgments are widely repeated and now influence official appointments.
+7585340e	Dismiss them and bar them from office
 539ec4ff	Scholar-Gentry Favor −15
 7327ab84	Support +3 in every commandery, officers' Loyalty +3
-2d97ef00	Give them real work, and keep those who can do it
+5505d016	Test them in office and retain the capable
 b135b2ba	Gain a gifted young officer
-b0bfcf0b	They are young. Let them be
+1244e03a	Do not interfere
 eaa23a68	Prestige +5, Learning +60
 999e057f	A well-born youth, tried in office and found able
 1a32ddd3	{0} proves himself and is given office
 70b1cb63	The Watchers
-ae358369	You set up the Watchers to look into what the offices hide. At first they turned up several thefts and were very useful. In time they were watching the palace above and the bureaus below, and nothing was too small to report. {0} The whole court looks at them sidelong and takes another road when they come.
-a33e3559	The other day they accused {0} of taking thirty thousand strings' worth of government cloth. He was jailed and questioned for half a month, and it turned out to be a clerk who had signed for it in his name.
-07bcc404	The other day they accused a high minister of taking government cloth. He was jailed and questioned for half a month, and it turned out to be a clerk who had signed for it in his name.
-ad2addd4	Arrest the Watchers and give the ministers their heads
+ffa74906	The office of inspector-informant was created to uncover hidden wrongdoing and exposed several cases of corruption at first. It now watches the palace and every bureau and reports the smallest matters. {0} The officials are resentful.
+cd92f891	It recently accused {0} of taking thirty thousand strings' worth of government cloth. After half a month of interrogation in prison, a clerk was found to be responsible.
+d2f30697	It recently accused a minister of taking government cloth. After half a month of interrogation in prison, a clerk was found to be responsible.
+f1bd9928	Arrest and execute the informants
 6d3f367a	Officers' Loyalty +8, Legitimacy +4
-e7243f28	Keep the office, trim its powers
+2862da29	Keep the office and limit its powers
 66f7ee99	Officers' Loyalty +3
 54f0bd0e	For twenty seasons: Coin +2%
-d8675796	To be suspected is what they are for
+ddda3c6b	Keep the present system
 9c0e96e3	For twenty seasons: Scheme odds +10%, Support −3
 09b0ab4a	Officers' Loyalty −8
 e26ff6a5	The Watchers Unleashed
 29175d1b	What to Do with the Princes
-f03c8fd6	The ministers debate the imperial clan. One side: Zhou gave lands to its kin and lasted eight hundred years; Qin did away with lords and was gone in two reigns, because it stood alone with no hedge around it. The other: the Seven Kingdoms rebelled only sixty years after the founder had enfeoffed them with his own hand, and a branch heavier than its trunk must break or tear. {0} This is not about this year. It is about what comes after you.
-3039a586	{0} stands in the ranks and says nothing.
-ec51223d	The princes stand in the ranks and say nothing.
+a68732ad	The ministers are debating the position of the imperial clan. Some cite the Zhou, which enfeoffed its kin and lasted eight hundred years, and the Qin, which did not and fell in two generations. Others cite the Rebellion of the Seven States. {0} The decision will shape the balance of power for generations.
+a62a726f	{0} is present and has expressed no opinion.
+e164c79a	The princes are present and have expressed no opinion.
 4966cdf9	Give the princes lands and troops, to be a hedge around the throne
-04a33f32	Permanent: defence strength +5%, Coin −4%
-a77ad9ac	Loyalty +20 among your kin
+04a33f32	Permanent: defense strength +5%, Coin −4%
+a77ad9ac	Loyalty of the clan +20
 2be575c9	No minister will easily overshadow the throne, but the princes may fight each other
-0f453b95	Empty titles, with overseers to watch them
+677b9f14	Grant titles only and appoint supervisors
 dca09513	Permanent: Coin +3%
-60bc5a19	Loyalty −20 among your kin
-cc34629b	The princes can do no harm; nor can they stop an overmighty minister one day
+60bc5a19	Loyalty of the clan −20
+35a9be81	The princes cannot rebel, but nothing checks an overmighty minister
 53560122	Bring the ablest into the government
-70cd9c8b	Loyalty +10 among your kin, officers' Loyalty −2
+70cd9c8b	Loyalty of the clan +10, officers' Loyalty −2
 0894e1aa	A Hedge of Princes
 4e94440d	Princes under Watch
 e7049c95	The Princes Quarrel
-c914bfc8	Two princes, over one salt pool, have each called out the troops of his own domain and faced the other down for ten days. The envoys sent to reason with them hear the same from both: I hold this ground by imperial command. They were enfeoffed to be a screen around the throne. Now the panels are hitting each other.
+96783318	Two princes are disputing a salt lake. Both have called out their troops and faced each other for ten days, each claiming to defend his fief by edict. Imperial mediation has failed.
 cc286a22	Extend the favor: let each prince divide his land among all his sons
 5c66ea84	Permanent: Support +2
 f596ea74	Legitimacy +2, and the hedge around the throne is gone
 690f6180	Take their fiefs and call them back to the capital
 0d2ab0c7	Legitimacy −4, officers' Loyalty −3
 6f3f4bd7	The hedge is gone and the revenues of the princedoms come to the court: Coin +3%
-bb53d8c8	Rich gifts to both, and a pool apiece
-ae77cb5b	No one is pleased, and no one moves
+ab19f995	Reward both and give each a salt lake
+9a959160	Neither is satisfied, but the fighting is avoided
 bf76659a	The Extended Favor
 b66fc0cb	The Princedoms Recalled
 d3457aa6	A Shadow over the Court
-22cb7233	Papers of state now go to {0} first, and to the palace afterwards. He enters the hall without hurrying, wearing his sword and shoes, and the Secretariat is full of his old clerks. You ask a question, and those around you look at his face before they answer. Someone has left a slip of paper under your hand: "The government comes from his house; the sacrifices are left to you. Does my lord give it no thought?"
-c489dff2	Grant him extraordinary honors to set his mind at rest
+28899ad8	{0} is increasingly dominant. State papers go to the private residence first and then to the palace, court etiquette has been waived, and followers fill the ministries. A secret note warns: “Government belongs to that house, and only the sacrifices are left to the throne. Is Your Majesty not concerned?”
+c489dff2	Grant special honors to reassure him
 950d9c5e	{0}: Loyalty +20
 36172f26	Legitimacy −6, Prestige −8
 4bd9b373	The danger is still there
-95b42b67	Promote him, and take the army out of his hands
-c634896c	{0}: Loyalty −20, and he loses every post
+31035743	Promote him and remove his command
+367c751d	{0}: Loyalty −20 and removed from all duties
 70a51c8d	Officers' Loyalty −2
-290e7b63	Hide armed men in the hall and take him when he comes to court
+4643bdd8	Seize him at court with hidden guards
 269f2639	{0} odds: {1} dies, Legitimacy −3, and the court falls silent
-b1ed7b0f	If it fails, he will rebel
-49e052f3	Bear it, and wait for him to ruin himself
-b7dfb885	{0} is not growing younger, and may not live to see it
-6cb01849	{0} slips out of the capital by night and raises troops "to cleanse the ruler's side"
+42d2346a	On failure he rebels
+ae3639e1	Wait for a better moment
+0c140a83	{0} is growing old
+6cb01849	{0} slips out of the capital by night and raises troops “to cleanse the ruler's side”
 a5fd1e69	{0} gets away
 5c502041	A General on the Frontier
-931f53d3	{0} has held {1} for years. His kindness is known through the ranks, and the soldiers know they have a general but hardly that they have a court. Lately he has been raising walls, digging moats and laying up grain, and he has sent to the capital for his wife and children. The secret report and his letter explaining himself reach your desk on the same day. When a realm has long been one, it is usually from a city like this that it starts to come apart.
-6edf3c69	Summon him to court as Minister of Works
+204b5042	{0} has commanded at {1} for many years and is trusted by the troops. Recently the walls have been strengthened, grain stored, and the family moved out of the capital. A secret report of treason and a letter of explanation arrived on the same day.
+b0de95f1	Summon him to court as Minister of Works
 6adbe410	{0} odds: he obeys the edict, Loyalty +5
-98af57ae	Otherwise he rises, and takes the neighboring cities with him
+f6f76851	On failure he rebels, and the cities follow
 6dde36a9	Higher office and rich gifts, and his son sent back to him
 2a2052df	Send an overseer and split his command
 dbb48ea9	{0} gives up three men in ten to the capital
 4d055a49	{0}: Loyalty −12
-51add65d	Ride light, day and night, and be at his gate before the news
-d928fe74	6 in 10: take his seal without a blow struck, Prestige +6
-5062c1fe	If it fails he will surely rebel, and be ready for you
+41001ef2	Send light cavalry to surprise him
+4207d880	60% chance: seize the command without a battle, Prestige +6
+6bc66aa4	On failure he rebels and is prepared
 276356a9	{0} seizes {1} and rebels
 5874bc1a	Cities in Revolt
-04803c93	{0} has killed the overseer, burned the edict and sent letters round the neighboring commanderies. {1} cities have answered. The letters still say "to cleanse the ruler's side", but the name on the banners has been changed.
+64aaa3ba	{0} has killed the army inspector, burned the edict and sent a proclamation to nearby commanderies, and {1} cities have responded. The stated aim is to “clear away evil at the ruler's side,” but in fact this is a declaration of independence.
 0d1c68d2	Send the army against him
 43328453	War with {0}
 338a33f3	{0} obeys the summons and comes to court
-b6a63d6c	Light horse at the gate: {0} gives up his command
+6d3a8cf1	Light cavalry surprise {0} and seize the command
 e0c581e2	No Poor Men in the Upper Grades
-d193d956	The Impartial Judges who grade men in each commandery used to listen to what the villages said. Then they looked at fathers' and grandfathers' offices. Now they look only at the surname. A student of no family walked a thousand li to hand in his writings, and the whole room praised them. They came back to him marked with two words: Lower Grade.
+82cd963d	The commandery rectifiers who grade candidates once relied on local reputation, then on the rank of a man's forebears, and now on family name alone. A scholar of humble birth walked a thousand li to present his essays. They were widely praised, and he was still graded low.
 d0bf2b80	Abolish the Judges; let each province nominate the filial and the gifted
 5b4c68ec	Scholar-Gentry Favor −25
-2cc54824	Gain two men of humble birth
+2cc54824	Gain two scholars of humble birth
 fee28f01	Permanent: cost of summoning to office −10%
 12f5c237	Judges must set down their reasons, and answer for false ones
 3b4c80e6	Scholar-Gentry Favor −8
-855521e6	Gain one man of humble birth
-ca0f5c54	A great house is also a school. Leave it
+855521e6	Gain one scholar of humble birth
+6311d064	Keep the present system
 6633b2a1	Scholar-Gentry Favor +15
 e1b3b588	Permanent: Learning +3%
 0dae106d	A student of no family, who came on foot to hand in his writings
@@ -340,155 +335,155 @@ e1b3b588	Permanent: Learning +3%
 bdfe3903	Chosen by the Villages
 2c4dcf94	The Learning of Great Houses
 c4646d66	Asking for His Old Bones
-ba95d1d3	{0} is {1} this year, and asks to retire. "Your servant's teeth and hair are gone, and he needs a hand to rise from his knees. He fears to fall in a ditch one morning with your great kindness still unpaid." The memorial is neatly written, but the last line shakes badly. Few at court are left who remember the road he walked with you.
+aed895b1	{0}, now {1}, has petitioned to retire: “My teeth and hair are gone, and I cannot rise from a bow without help. I fear that I may die before repaying the great kindness of the state.” After many years of service, few of that generation remain at court.
 08034ed8	Refuse; grant a stool and staff, and no kneeling at court
 c6cb6877	{0}: Loyalty +15, and he stays at court
-0ee46c00	Grant it, and have all the ministers see him off outside the eastern gate
+f727512c	Accept and hold a farewell banquet
 40367f8b	{0} goes home in honor
 91662a60	Legitimacy +3, officers' Loyalty +3
-80c244c4	At parting, ask who should follow him
-96006664	He names a man no less able than himself
-af811758	Asked for his old bones, and went home to his village
+fe83743e	Ask for a recommendation before departure
+b029a1d8	Recommends a person of equal ability
+9d649fbd	Retired to the home district
 5318eb5a	Named by {0} on leaving
 5342de82	{0} names {1} to take his place
 3144be67	Places in the Temple
-03083dcc	The Minister of Ceremonies asks you to settle which servants of the founding shall share the offerings in the ancestral temple. The list has been written and rewritten: those who were first up the ladder, those who planned in the tent, those who hauled grain a thousand li and never let the van go hungry a day. Halfway through the reading an old general breaks down. Half the men on that list, he says, no one even knows where they are buried.
+cea58541	The Minister of Ceremonies asks for a decision on which officers are to share in the sacrifices at the Imperial Ancestral Temple. The list includes those who led assaults, those who planned campaigns and those who supplied the armies. Nearly half died in battle, and their graves are unknown.
 3b1caac0	Paint their portraits in the temple, with offerings every season
 eb9e1c80	Legitimacy +4, Prestige +6, officers' Loyalty +6
-05740453	Enroll their sons and grandsons, and give each an office
-85943acf	Gain two sons of military families
+7675fd0c	Give their descendants office
+df669407	Gain two descendants of distinguished officers
 0563240b	Military Families Favor +10
-12b12710	Send men to every quarter to gather and bury the bones
+12b12710	Send envoys to recover and bury the remains
 80de9463	Support +4 in every commandery, Morale +8 across the army
-de259dee	Descendant of one who died in your service
+de259dee	Descendant of one who died in service
 dc3f362c	The Historian's Brush
-8b8fddcd	By chance you turn over the historian's draft. The things you would sooner not hear of again are there one after another, each with its day and month and not one word of blame, which is harder to read than abuse. The historian lies face down on the floor with a hand still on his brush. "If your servant changes it, then of all who come after, my lord alone will believe it."
-1fdeeb31	Hand it back without changing a word
+b2654979	The court historian's draft records several discreditable events of earlier years with exact dates and without comment. The historian refuses to alter it, stating that a revised history would be believed by no one.
+d8278ea5	Return the draft without changing a word
 27818572	Later ages will see the truth
-f41d2236	Honor asks for silence: change a few words
+f07e8260	Order minor changes for the sake of decorum
 3a2b2462	Prestige +8, Legitimacy −4
 ce0e91a6	Later ages may not believe it
-9bd23eef	Burn the draft and find another historian
+e0c424db	Burn the draft and appoint another historian
 258fd77b	Prestige +3, Legitimacy −10, officers' Loyalty −5
-b15bcddf	But there is more than one copy of the court diary
+fdd560fa	A copy of the court diary survives elsewhere
 bf890244	Hunting by Night
-069e44e1	{0} came young to the seat and loves bow and horse. Last night he took a few dozen riders out of the north gate after tiger, and came back at daybreak with blood on the saddle. {1}
-dc2cec49	{0} kneels in the road and stops the horse. "Your late father won this land in a hundred battles. Will my lord stake a body worth a thousand in gold against a wild beast, for one night's sport?"
-a52e74de	An old minister kneels in the road and stops the horse. Your late father won this land in a hundred battles, he says, and not so that you could try your luck with tigers.
-089cdce6	Dismount, thank him, and burn the hunting gear
+8dda25e2	{0}, who came to power young, is fond of riding and archery, and last night went out by the north gate with a few dozen riders to hunt a tiger, returning at dawn. {1}
+6ec0e5ba	{0} blocked the way and objected that the late ruler won this land in a hundred battles and that a sovereign should not take such risks.
+09674386	A senior minister blocked the way and objected that the late ruler won this land in a hundred battles and that a sovereign should not take such risks.
+29248ede	Accept the advice and burn the hunting gear
 66133d01	Legitimacy +4, officers' Loyalty +4
 10dff9f7	{0}: POL +1
-4c9f7324	Give up the hunt but not the training: make it a drill
+c9e49236	Replace hunting with military exercises
 0a5f30d3	{0}: CMD +1
 42012b0c	Ride around him
 18e112eb	{0}: VAL +1
 38961eaa	Officers' Loyalty −5
 5019ec94	People of the Old Reign
-75274fc1	At the feasts of the year, the old people of {0} still set out offerings to their former lord deep in the back lanes, and burn paper dated by the old reign. The clerks went to make arrests. In the lanes every door was shut, and only the ashes were still warm. {1} is the worst.
-20819ec4	Allow a shrine, with wine and meat from the state each spring and autumn
-5e2c1c20	Support +12 in every commandery of {0}, held as if it had always been yours
-40418b5d	Call back the old clerks, and rule the old land through its own men
+db6754b5	In {0} the elders still sacrifice in private to their former ruler at festivals and use the old era name, above all in {1}. Repeated bans by local officials have had no effect.
+3771c353	Permit a shrine and provide offerings in spring and autumn
+5e2c1c20	Support +12 in the commanderies of {0}, now treated as home territory
+d7be0aa1	Employ former officials in the administration
 4696adbf	Support +8 in every commandery of {0}
-6c3f1e8f	Gain a former clerk from the region
-a14f59b3	Move three thousand great families to the capital
+b358b69a	Gain one former local official
+b87cde5b	Move three thousand leading families to the capital
 5303a511	Support −10 in every commandery of {0}, Population of the capital +2
-d238113b	In twelve seasons no one will make the offerings
-79e4b1ce	Ban unlicensed rites, and punish the neighbors with the offender
+ea90631f	The private rites end after twelve seasons
+39d99e20	Ban the rites and punish offenders collectively
 f74fb3b8	Support −15 in every commandery of {0}
 1c41b00e	A former clerk of {0}
 49426f34	Moving the Tribes Out
-522c3a41	{0} came inside the frontier long ago and lives scattered among the registered households. Under one Chanyu there are now more than ten thousand camps. {1} "When these peoples are strong they raid; when weak they come in. It has always been so. We have let them gather in our very belly. While the Chanyu sits here all is quiet for ten thousand li, but if it should change one morning, who will hold them? Better to move them out by degrees, beyond the Wall."
-c49d219f	{0} submits a memorial:
-d1eeedf7	Someone submits a memorial:
+621bff3e	{0} have long been settled inside the frontier among the registered population, and more than ten thousand camps now follow a single chanyu. {1} they live in the heart of the country, would be hard to control if trouble arose, and should gradually be moved beyond the frontier.
+c49d219f	{0} submits that
+18663d02	A minister submits that
 8372ef27	Split them into several divisions, each with its own chief and an overseer
 4c48effb	Permanent: cavalry strength +5%
-6c919225	Move them beyond the Wall, with a year's grain
+0769aaf9	Move them beyond the frontier with a year's grain
 9ce87d28	Support +8 in the border commanderies
 4c38b551	4 in 10 they rebel
-6cb133df	Enter them on the registers, the same as everyone else
+7ad5e593	Register them on the same terms as the Han population
 e8163fa0	Manpower +8, Scholar-Gentry Favor −10
 6ac3b2b9	A Chief for Each Division
 88395f1d	{0} will not move, and rises in revolt
 6915a68c	Wine and Medicine
-afbd34c8	{0} and {1} face each other across the border. When {0} hunts, any game first hit by the other side is sent back; when grain is cut on the wrong side, it is paid for in silk. The other day {2} fell ill, and {3} sent medicine across. He drank it as soon as it came. Those around him urged care, and he said: "Is that a man who poisons people?" The folk on both sides have not seen a beacon lit for years.
-d749d151	The generals of two states face each other across the border. Game first hit by the other side is sent back, and grain cut on the wrong side is paid for in silk. The folk on both sides have not seen a beacon lit for years.
-f91ee7bf	Let them be. A quiet border is what we want
+881b6ec0	{0} and {1} face each other on the frontier. Both restrain their men, return wounded game and pay in silk for grain cut by mistake. When {2} recently fell ill, {3} sent medicine, which was taken without suspicion. There has been no fighting on this border for several years.
+8ad604a4	The commanders of two states face each other on the frontier. Both restrain their men, return wounded game and pay in silk for grain cut by mistake. There has been no fighting on this border for several years.
+0564e54f	Approve and keep the border quiet
 c65e6776	Favor +20 with {0}
-5251fdc0	Catch them off guard: name a day and strike
+2582091c	Exploit their trust and attack
 1b7314d1	For eight seasons: attack strength +12%
 6c730cb8	Favor −40 with {0}, Legitimacy −8
-055546e5	Rebuke him: is a general to make private friends of the enemy?
+83bb1121	Reprimand the commander for private dealings with the enemy
 879059c8	Honored by the enemy general across the border
 55ac4608	Off Guard
-b31ee378	Do You Miss Your Old Country?
-9e78ccde	At the feast they play the music of {0}. Everyone else is moved to tears; {1} laughs and chats as before. You ask, "Do you miss your old country?" Every eye in the room is on that face. There is a pause. Then up goes the cup: "It is pleasant here. I do not think of it."
-1cecddf5	Laugh out loud, and drain a cup together
-a21fae72	That pause just now. Remember it
-6557f68c	{0}: Loyalty −20, and from now on someone follows him
+a23546b8	The Surrendered Ruler
+a53a6c98	Music from the old lands of {0} was played at a banquet. The former officials were moved, but {1} seemed unaffected and, when asked about longing for the old country, replied that life here was pleasant and there was none.
+27ab533c	Continue the banquet as before
+98eadf4e	Have him watched
+4f82562b	{0}: Loyalty −20, under surveillance
 9f2fc549	Scheme odds +5% (12 seasons)
-2e6f2dec	Sigh for a long while, and tell the players to choose another
+484116f0	Have the musicians play something else
 aa950127	Support +4 in the new lands
 7a4f7900	Reading Faces
 f6929132	To Conquer a State
-f87625e6	The court debates an attack on {0}. "Their ruler is dull and their ministers are flatterers," says {1}. "One campaign would settle it. If they set up a better one, a million men would not get us a look across the Yangtze." "The troops are worn out abroad and the people at home," says {2}. "What we won would not pay for the winning." Each holds to his own case, from the morning meal until the sun goes over.
-4f4d7bef	The court debates an attack on {0}. One side says their ruler is dull, their ministers flatterers, and one campaign would settle it. The other says the troops are worn out abroad and the people at home, and what we won would not pay for the winning. It goes on from the morning meal until the sun goes over.
+183a164e	The court debates war against {0}. {1} argues: “Their ruler is benighted and his ministers corrupt, and one campaign will settle the matter. If a worthy ruler takes his place, not even a million men will bring us to the Yangtze.” {2} replies that the troops are tired, the people exhausted, and the gains would not cover the cost.
+2f9da15d	The court debates war against {0}. The war party argues that their ruler is benighted and his ministers corrupt, so that one campaign will settle the matter. The peace party replies that the troops are tired, the people exhausted, and the gains would not cover the cost.
 37bafbdb	Decide on war, and make great preparations
 27fcf150	Claim on all the land of {0}; declaring war costs no Legitimacy
 0eb52b7c	For ten seasons: attack strength +10%, siege progress +10%
-95fc0c7d	Govern well, and wait for them to give an opening
+5d0e8ddb	Attend to internal affairs and wait
 cc2245b1	For ten seasons: Support +4, Legitimacy +0.5 per season
 a107a981	Prestige −4
-52a5c894	Before soldiers, gold
+5ffb40c1	Use money instead of troops
 2b9dbfd6	Loyalty −30 among the generals of {0}
 b6b9895f	The Conquest
 82bef4e8	Good Government
 f8277a8c	A Clever Pair of Hands
 414f66c9	Maker
-509d4d4a	There is an Erudite from Fufeng who stammers and cannot argue, but whose hands are the cleverest alive. The great names at court laughed at him: the south-pointing carriage of the old books was only a story. "Empty talk settles nothing," he said. "Better to try it and see." He shut his door for some months, and there it was: turn it how you like, the wooden man's hand points south. Now he is waiting for the next task.
-aca27a4c	Chain pumps, to lift water to the gardens
+83c22f42	Ma Jun, an academician from Fufeng, is a poor speaker and an ingenious engineer. When scholars at court denied that the south-pointing carriage of the old books had ever existed, he replied: “Empty argument is worth less than a trial.” He built one within months and is ready for another assignment.
+76dc8c88	Commission chain pumps for irrigation
 971f6145	Permanent: Grain +4%, population growth +5%
-f5a41e6c	A better repeating crossbow, and a wheel that hurls stones
+4fe04006	Commission better crossbows and stone throwers
 d0861d63	Permanent: Archer strength +5%, siege progress +8%
-221b7af7	A water-driven puppet show for the palace
+961c2745	Commission a water-driven mechanical theater
 b54cd478	Prestige +15, Learning +80
-8810e67f	The old ministers shake their heads
-c3500fa5	Mere trickery. Give him some silk and send him home
+ee608935	Senior ministers disapprove
+4094c10c	Dismiss it as a curiosity and send him home with silk
 dacca250	Chain Pumps
 eeaef25a	The Stone Wheel
 188a994d	A Dragon in the Well
-459fed33	{0} reports that a yellow dragon has shown itself in a well, and all the elders saw it. The ministers offer congratulations and ask for a new reign title, an amnesty and an ode. That night you cannot sleep, and a line comes back to you: the dragon is the virtue of the ruler. Not in the sky above, not in the field below, but cramped again and again in a well: that is no good omen.
-933096f6	A new reign title and an amnesty; let the people be glad with us
+c1af19e8	{0} reports that a yellow dragon has been seen in a well by many witnesses. The ministers offer congratulations and request a new era name and an amnesty. The ruler observes: “It is neither in the sky above nor in the field below, but confined in a well. This is no good omen.”
+1a2ef233	Proclaim a new era and an amnesty
 61785645	Prestige +10, Support +3 in every commandery
-c3980a18	The historians may not take it seriously
-fc44ce20	Write a poem, "The Hidden Dragon", as a warning to yourself
+d8c4a904	Historians may doubt it
+fc44ce20	Compose the Poem of the Hidden Dragon as a warning
 344e0fdd	Legitimacy +3, Learning +40
-fc51c840	Someone hears what lies under the words
-902e157a	What would a dragon do in a well? Punish the liars
+c23e4d69	Some at court understand its meaning
+989db40f	Reject the report and punish its authors
 c97787ce	Legitimacy +2, Prestige −4
-c9315179	Few will bring you omens after this
+760df841	Few omens will be reported from now on
 dc926062	The Bamboo Grove
 7886d001	Bamboo
-874980c3	In a bamboo grove at Shanyang live a few men who drink, play the zither, beat iron, and roll up the whites of their eyes at anyone who stands on ceremony. The court has called them to office three times. One stayed drunk for sixty days, and the envoy never got a word in. Another simply wrote to the friend who had put his name forward: he often went half a month without washing his face, was not fit for office, and would thank him never to call again. Copies of the letter have gone all over the realm, and everyone can see whom it is really abusing.
-a51fe7bd	Let them be wild. No one is to force them
+5e951dbf	Several noted men live in seclusion in the bamboo groves of Shanyang, drinking, playing the zither and forging iron without regard for etiquette. Three summonses from the court have failed. One man stayed drunk for sixty days so that the envoy could not speak to him. Another wrote a letter breaking with the friend who had recommended him and listing the reasons why he was unfit for office, which has been widely copied.
+b5de0a0c	Leave them in peace
 85721a33	Legitimacy +3, Learning +100
-4c99b214	Go to the grove yourself, loosen your belt and bring wine
+4c36dde2	Visit the grove in person with wine
 91dfdd56	5 in 10: gain a famous scholar
-e4a21404	Failing that, a good story: Prestige +5
-bacbe00a	Loose talk that mocks the classics. Arrest them
-340454f6	Three thousand students of the Academy ask to have him as their teacher; refused
+b75e78b6	On failure the visit is still talked of: Prestige +5
+e89513f4	Arrest them for slandering the rites
+1400a312	Three thousand students ask to have him as their teacher, and are refused
 43691623	Legitimacy −10, Scholar-Gentry Favor −20, officers' Loyalty +4
-82f26ebd	"The Melody of Guangling" is heard no more
-9a1e391e	One of the men of the bamboo grove; can whistle like a phoenix
-cc52a83d	{0} comes out of the bamboo grove, makes a long bow and does not kneel
+13bb6e58	The Guangling Melody is lost
+e5b1a53e	A recluse of the bamboo grove, known for whistling
+75e261ed	{0} has come, offering a bow but no prostration
 da6f5a9a	News from the Four Quarters
 e8c69c9f	Where the proclamation reached, these have come over: {0}.
-5633f9fa	The proclamation went out like a stone dropped in deep water. For a long time there has been no sound.
-a376649d	Still refusing: {0}
-9eb72c92	No one is left in the realm who has not come over
+f47a004e	No one has yet responded to the proclamation.
+dfdbb7ed	Still not submitted: {0}
+23710d97	All parties in the realm have submitted
 45b81047	Storage limit
-ebd311a5	Make it the rule: all who come in hereafter keep their own customs
+291266f0	Make it policy: newly joined tribes keep their customs
 702000ad	Support +35 here, Favor +10 among their kin
-649bf933	Handled this way from now on, without asking again
+449d7806	Applied automatically from now on
 635c243b	@skip
 14a70275	@skip
 ba49c6d8	To quell disorder is to be called Martial
@@ -520,160 +515,155 @@ a8c04179	To meet with calamity while ruling is to be called Pitied
 cb4ed691	Scorching
 0ecfd82e	To cast off ritual and drive men away is to be called Scorching
 df127f4b	Beginnings
-bddc60e2	{0} began as a wanderer without a foot of land to call his own, and had only a few men to lean on.
-0b8e3208	{0} rose from very little. At the start the house had {1} cities, with strong enemies on every side.
-3aa6cc96	{0} began with {1} cities, neither the strongest of the contending lords nor the weakest.
-8d1a87f1	{0} began with {1} cities and more men under arms than anyone of the time, and the world thought the great work as good as done.
-28e580e7	From first to last it took {0} years. One man began it young, and the same man finished it old.
-71b77d21	From first to last it took {0} years, and he lived to see how all of it came out.
-34dac66e	In {0} years the seat passed once, to {1}, and what the elders had built did not fall.
-11508a98	In {0} years the house had {1} lords, and it was under {2} that matters came to this.
+a47e0946	{0} began without territory and with only a handful of followers.
+2ad0a1a7	{0} began with {1} cities, a weak power surrounded by stronger ones.
+33c354d8	{0} began with {1} cities, a power of middle rank.
+98623aba	{0} began with {1} cities and the largest army of the day.
+cbba8159	One ruler governed throughout its {0} years.
+53c6301a	There was no change of ruler in its {0} years.
+dde99e34	In the course of {0} years the succession passed to {1}, and the realm endured.
+e7ab4fff	In the course of {0} years it had {1} rulers, the last being {2}.
 cb201023	War
-9b3bb0ec	He seldom went to war. There were only {0} battles great and small, and most of the land was won without force.
-4f7aa424	Of {0} battles great and small he won {1}. Hardly a field was lost.
-447986da	Of {0} battles great and small he won {1}. Win and loss ran together, and still he stood.
-227a2c89	Of {0} battles great and small he lost more than he won. He fell again and again and got up again and again. The will deserves praise; the method is open to question.
-b3a251be	At {0} he broke {1}, and the world first understood that he could not be stopped.
-7ad19217	At {0} he was beaten with heavy loss, and remembered it as a warning all his life.
-b07308c2	He could take many with few, and did not throw his soldiers' lives away lightly.
-c43af544	Yet one general's glory is ten thousand dry bones. There are places where people still cannot bear to hear his battles told.
-7e0772c3	In the field he was full of surprises: night raids, cut supply roads, feigned retreats, fire. Enemy generals were often in the trap before they knew there was one.
-b44aaef7	In his later years he sent a single envoy and brought down a state. To bend the other's army without a battle is the best of all.
-0973c8a6	Now and then he took a city with words, and did not rely on arms alone.
-1f5ac582	The People
-9c4fb776	He governed with a light hand. The commanderies were quiet, and what was dropped on the road was left lying for its owner.
-4d2b513e	He neither harried the people nor let things slide. They were not rich, but they did not think of rebellion.
-50917f70	The borders were newly settled and the people did not sleep easy. Taxes and labor weighed on them, and the elders often complained.
-998c98e3	The people never came over to him in their hearts. For every city taken in front, one behind was thinking of revolt.
-fb0e907b	In flood, drought and sickness he fed the people first and asked whose fault it was afterwards. Those he kept alive are counted in tens of thousands.
-8938609c	Of the great works he undertook there were {0}. The cost was enormous, and later ages lived by them.
-8cad2ebc	Yet when it came to the point he mostly took the gain and let the right go by. The people respected him and kept their distance.
-73c00c11	When it came to the point he often gave up the gain and did what was right. Some laughed at him for it at the time. In the end everyone trusted him.
-be38824f	No one of the age gathered so many able men. His planners were like rain, his fighters like clouds.
-bf3d2ddb	Most of those around him were the best of their day, and each was in the right place.
-656ae4e4	His men were not many, but he got the best out of all of them.
-b98ba1d0	Late in life few were left around him. The men he could talk to might be counted on his fingers.
-b70483cb	Only he could not bear blunt speech. There were men who were punished for their advice, and the discerning were sorry for it.
-b12216c0	He also killed men who had already surrendered. After that those far away were afraid of him. It was his great mistake.
-9da92d59	He received the lords of fallen states with courtesy, and others came as if they were coming home.
-cb63da33	{0} was known for kindness, and there were men who followed him through every trouble and never left.
-9a486c38	When he took the throne, the world thought it only natural.
-98769913	When he took the throne, there were many who objected within the four seas, and none who dared say so.
-ee841224	He held the Son of Heaven and commanded the disobedient in his name, and to the end of his days did not call himself emperor. Some call that loyalty. Some say he was waiting.
-5fc7f023	He stopped at king, one step from the throne, and did not take it. Those who came after have never agreed on what was in his mind.
-11fc199f	A duke in title and master in fact. In the matter of names and vessels, he still knew where to stop.
-4586a29c	He never took the title of duke or king, and ended as he began, the governor of a province.
-bcb0da20	His claim was flawed, and those who marched against him never lacked for words.
+a9c22e15	It fought little, only {0} battles in all, and expanded mostly by other means.
+bb57b52e	Of {0} battles it won {1} and was seldom defeated.
+c71053cf	Of {0} battles it won {1}, with defeats as well as victories.
+e0c1ada9	Of {0} battles it lost more than it won, but it recovered each time.
+99c44053	The victory over {1} at {0} greatly raised its standing.
+c7af8d9d	The defeat at {0} was costly.
+8bd3b570	Its commanders fought well against superior numbers and kept losses low.
+bf99a83a	Its wars were costly in lives and weighed heavily on the people.
+defb1797	It often won by stratagem: night raids, cut supply lines, feigned retreats and fire.
+7b94f9b7	In later years it gained whole states by diplomacy, without fighting.
+44fb82e1	It also won cities by negotiation and did not rely on arms alone.
+1f5ac582	Government
+eda6ecd9	Its government was lenient, its commanderies were at peace, and banditry was rare.
+af28e03b	Its government was neither harsh nor lax. The people were not rich, but there was no unrest.
+4595b495	The country was barely settled, taxes and labor service were heavy, and there were complaints.
+9d63e0fd	It never won the support of the people, and there were repeated revolts in the rear.
+6bc9415b	In flood, drought and epidemic, relief came first, and tens of thousands were saved.
+f2805fa8	Its great works included {0}. They were costly and long remained in use.
+ddbc45f5	It put advantage before principle, and the people respected it without affection.
+1ddd6a4d	It put principle before advantage, and in time it was widely trusted.
+649e0269	No rival of the day had so many able men, advisers and generals alike.
+f72940b7	Many of its officers were among the best of the age, and each was well employed.
+2576febb	It had few talented men but made full use of them.
+5947844d	In its later years few capable advisers remained.
+36298b6b	It did not tolerate frank advice, and some were punished for giving it.
+2d0ee51c	It executed men who had surrendered, which made others reluctant to submit.
+37be2c59	It treated fallen rulers with courtesy, and more and more submitted.
+a06fda24	{0} was known for benevolence, and followers stayed through every hardship.
+bcccce62	Its assumption of the imperial title met little opposition.
+c1ec9f84	When it assumed the imperial title there was dissent, but none dared voice it openly.
+a23b0b47	It commanded in the name of the Son of Heaven and never claimed the imperial title. Later judgments of its intentions differ.
+36ef682b	It held the title of king and never claimed the imperial one. Later judgments of its intentions differ.
+38a3dab6	It held the title of duke with power over a whole region, and went no higher.
+4976a34b	It never accepted the title of duke or king and remained a provincial governorship to the end.
+4f9ff393	Its legitimacy was weak and gave its enemies grounds for war.
 04b0bf4b	Distant Lands
-b87b8e8d	The chiefs of several peoples bowed their heads to the ground below his gate, and for decades no whistling arrow was heard along the border.
-ac08429e	Of the peoples beyond the Wall, some took his seals of office.
-ab2c0fdd	His envoys crossed the Pamirs to the west and put out over the great sea to the east, and those who came through interpreter after interpreter never stopped filling the page.
-51043e47	He sent envoys to lands beyond the known world, and the name of the Middle Kingdom was heard across the sea.
-c7eba8cf	The matter of Danzhou comes close to a tale of wonders. But the envoys spoke of it with great assurance, and so it is set down here.
+792ff9ad	Several foreign chiefs submitted to the court, and the frontier was at peace for decades.
+1895e16c	Some peoples beyond the frontier also accepted its seals of office.
+55ae4dae	Its envoys crossed the Pamirs to the west and the sea to the east, and embassies from distant lands are on record.
+4ac7c0a3	It sent envoys to distant countries and became known overseas.
+5ae6d3c2	The envoys' account of Danzhou is close to legend and is recorded here for reference.
 b7d9f79d	The Balance
-6fb88545	He made the nine provinces one. From the rising of the Yellow Turbans, it was only with {0} that the fighting stopped. To join them is hard, and to hold them harder; but what came after is not the business of this chapter.
-aa722962	Of ten parts of the realm he had {0}, and he knew when to stop. He did not run his armies to the end, and those who were left escaped the blade. That is a better understanding than the winning of land.
-aad8a441	He swore an oath and drew a border, and some blame him for not making the realm one. Yet for decades the farmer had his field and the soldier went home to his house. It cannot be judged by success and failure.
-852d37e1	He brought out the maps and registers and surrendered. The ancestral temple bowed, but the people were kept whole. The ancients said: to trade one man's shame for the lives of ten thousand households is what the humane do.
-b232916f	How suddenly it rose, and how suddenly it fell. With all the strength of {0}, every city was gone within {1} years. That was not Heaven's will alone. The planning was at fault as well.
-b28286bd	He held his land for {0} years and lost it in a morning. In the days of his strength, who would have guessed at this one? Let those who rule after him look in this mirror.
-889fa311	In the end the realm went to {0}. {1} did not win the whole of it, but when everything was boiling over it kept one corner safe and its rites and music alive. There is no disgrace in that.
-d357064c	No one ruled longer or opened more land, and still he could not make it one. Was Heaven yet waiting for something, or had the strength gone without his knowing it?
-1c592923	For decades he kept his borders. He was never first in the realm, and the realm never let him drop. Historians pass quickly over rulers who only preserve. The people remember them.
-2c58f953	In his lifetime he once saw the historian's draft and knew that his faults were set down plainly. He ordered that not a word be changed. Most of what is said here rests on that draft.
-f2b4fd7c	The state history hides a good deal. It has been checked here against other accounts, and still cannot be wholly believed.
-2f1a7d86	The state history was once burned and its author replaced. What stands above was gathered from old men's stories, and the reader must judge for himself.
-0092917d	Counted by households, more than half of all within the seas had come to him.
+35589fe1	The nine provinces were reunited under {0}, and the wars that began with the Yellow Turbans came to an end. What followed lies outside this account.
+1d12b0da	Holding {0} tenths of the realm, it stopped expanding and spared the people further war.
+92fc9167	A treaty divided the realm. It was never unified, but in the decades that followed the fields were tilled again and the garrisons went home.
+03ef25b1	It surrendered its maps and registers. The dynasty ended, and the people were spared.
+4eb90d5d	{0} rose quickly and fell quickly, losing every city within {1} years.
+3b34a46c	After {0} years its entire territory was lost.
+ec2c6b35	The realm passed in the end to {0}. {1} did not unify it but kept its own region.
+22668a76	It lasted longest and expanded farthest but never completed the unification.
+c72ed059	It held its borders for decades without contending for the realm, and the country remained at peace.
+67a1f3cb	The ruler once read the draft history, found past faults plainly recorded, and ordered that nothing be changed. This account draws largely on that draft.
+91077909	The state history conceals a good deal, and this account has been checked against other records.
+6576acfd	The state history was once burned and its historians were replaced. This account is compiled from private records.
+92c4eddf	More than half the registered population of the realm was under its rule.
 0b762330	Dig the Grain Canals
-a7d70856	Open the ditches and dredge the silt, so that the grain of every province can come down on the current.
+59b6d8e6	Canals are opened and dredged so that grain from every province can be moved by water.
 2f87f28d	Great Military Farms
-0d566dc1	Call in the drifting, give them oxen, settle them on allotted land, and let them farm and stand guard at once.
+1cb5bf58	Refugees are recruited, given oxen and settled on allotted land, to farm it and to guard it.
 576e2d54	Ever-Level Granaries
-92ca65cb	Buy and store in fat years, sell in lean ones, and keep the price of grain steady.
+92ca65cb	Grain is bought and stored in good years and sold in bad ones, which keeps prices stable.
 a13132c9	Recast the Wuzhu Coin
-86a4a451	Since Dong Zhuo ruined the coinage, people have traded in grain and cloth. Open the mints again and set money moving.
-267553a9	Must hold a land that yields copper
+38fb719d	Since Dong Zhuo debased the coinage, most trade has been carried on in grain and cloth. The mints are reopened and coins put back into use.
+267553a9	Requires a place that produces copper
 7a981fc9	Highways and Plank Roads
-eceea847	Level the roads, hang galleries on the cliffs, set post stations within sight of each other, and an urgent letter goes a thousand li in ten days.
+71041d0d	Roads are leveled, galleries are built along the cliffs, and post stations are set within sight of one another. An urgent message travels a thousand li in ten days.
 042b45b3	Mend the Long Wall
-99064163	Fill the gaps, build watchtowers, keep the beacons ready, and the horsemen will not come south to graze.
+eacd5266	Gaps in the Long Wall are repaired, and watchtowers and beacons are set up to guard against raids from the north.
 7a395edb	Must hold a border commandery in Bing, You or Liang Province
 c5920fc9	Build the Towered Fleet
-61bd73d8	Fell timber upriver and lash hulls together into ships, until the shavings cover the river as they drift down.
+d7d80299	Timber is felled upstream and hulls are joined into great ships to create a fleet.
 d687863f	Must hold a waterside commandery in Jing, Yang, Yi, Xu or Jiao Province
 836f3f09	Carve the Stone Classics
-dcb80954	Settle the text of the Five Classics and cut them side by side in ancient, seal and clerical script outside the gate of the Academy, where later students can check their copies.
+de464be3	The text of the Five Classics is settled and carved in ancient, seal and clerical script outside the gate of the Academy, for scholars to check their copies.
 fcfe1e1c	The Grand Review
-8a13eacf	Drill outside the city in all four seasons. Teach flag and drum, let the old and weak go home, and make the orders known.
+8a13eacf	Drills are held outside the city in all four seasons. The troops learn the signals, the old and weak are discharged, and the regulations are restated.
 76ed8ebd	Build an Imperial Capital
-8de509f7	Raise the ancestral temple and the altars of soil and grain, the front hall, the arsenal and the Great Granary, so that all who come from the four quarters bow at the sight of the gate towers.
-41fb7594	Must first rise to king
+c18bae46	The ancestral temple, the altars of soil and grain, the front hall, the arsenal and the Great Granary are built to give the capital its proper form.
+41fb7594	Requires the rank of king
 8f868a15	Compile the State History
-ee58ae99	Open the Eastern Lodge, gather what writings survive, and set the scholars to put the deeds of this reign in order.
+ee58ae99	The Eastern Lodge is opened, surviving writings are collected, and scholars compile the records of the reign.
 349d905a	Map the Realm
-520f5ea6	There are six rules to mapmaking: scale, bearing, distance, height, slope and bend. With them every mountain, river, plain and marsh can be found on the sheet.
-1056e5e2	Already done
+1f2587ba	Maps are drawn by six principles: scale, bearing, distance, height, slope and bend. The commanderies, mountains and rivers of the realm are mapped accordingly.
 4e9991ab	Under way
-71d61343	Only one great work at a time
-d9636b7f	A vassal cannot decide this alone
-6b564869	Needs {0} commanderies
-8a79f963	Not before {0}
-529ecdea	The treasury cannot meet the first season's wages
+b82224a2	Only one great work may be carried out at a time
+41003548	A vassal may not undertake great works
+dd9c1fa1	Requires {0} commanderies
+adb1ae1e	Not before {0}
+cac79821	The treasury cannot pay for the first season
 f42c5b88	{0} begins a great work: {1}
 2a4d3592	{0} abandons a great work: {1}
-ae1a2e23	Coin and grain run out, and {0} stops work
+ae1a2e23	For lack of coin and grain, work on {0} has stopped
 fa541911	{0} completes a great work: {1}
 6b1567bc	A Great Work Is Done
-e18ae3cc	{0}: after years of labor, it is finished. {1}
+83a151d1	{0} has been completed after several years of work. {1}
 c185d38b	Carve the merit in stone
-c56c37da	Its benefits last forever
+73333264	The effects are permanent
 6a27a46a	Retired to his village
 da2b5c0d	{0}.
-04ceeb66	{0} · {1} seasons · {2} of {3} commanderies
 fc13c46f	The Verdict
 ea7751ac	Territory by Year
 c5c9c206	Annals
-4e8e21f5	This game was begun before the annals were kept, and nothing is on record.
-242b5688	One last look at the map
-24e167da	Too few years to draw.
-9fd18601	The height is the number of commanderies. Press any year to see what each house held.
+c0249a64	This campaign was begun in an earlier version, and no annals were kept.
+fff4f6b0	View the map
+7222f32d	Too few years to draw a chart.
+5a53a6fa	The height shows the number of commanderies. Press and hold any year to see what each realm held.
 980f35a1	The treasury is full: a great work is possible
 8dae4b19	See [[works|Great Works]].
-2b31afe2	You may close the book: {0}
-bc0efe06	See [[closing|Closing the Book]]. You need not; you can fight on.
+2b31afe2	The book may be closed: {0}
+4fe9e34f	See [[closing|Closing the Book]]. The game can also go on.
 4d3cf3d3	{0} seasons to go
-e1fed115	Coin or grain has run out; work has stopped
+eb7e6bd1	Coin or Grain has run out; work is suspended
 de4c3303	Per season
 051d660e	Support −{0} in every commandery
 4c48a9c8	Take it slowly
-3254c1ed	Keeps clear of the farming season; normal cost.
+717e6bd7	Avoids the farming season; the cost is unchanged.
 53f22ac0	Rush it
-1a95bd93	Half the time, twice the cost each season, and harder on Support.
+6dfbe5e0	Halves the time and doubles the cost each season; Support falls further.
 820e354a	Abandon it
-c056765a	What was spent is gone, but the people get their rest.
+9af7e334	What has been paid is not refunded; Support is no longer affected.
 4738828b	Abandon the work
-4ed37df6	One at a time. Coin and grain are paid season by season, and if you cannot pay, work stops. Once finished, the benefit is permanent.
 07f52b84	Begin
 f2e84899	{0} seasons
-f5b20aca	With your vassals you hold {0}% of the realm's commanderies
+f5b20aca	With its vassals, our realm holds {0}% of the commanderies
 a5278ddd	Proclaim to the Realm
-79e5f235	Call on every side to submit. Small states may surrender outright, large ones may become vassals, and tribes may send envoys to come over.
+311a99a9	Summons every side to submit. Small states may surrender outright, large ones may become vassals, and tribes may send envoys to come over.
 3d72a706	Proclaim
 3f148c4e	Prestige −{0}, Coin −{1}
-a46c8ad2	Confirm: the game ends here
+51704524	Confirm: end the campaign
 01edc290	Close the book here
 212a4b5e	Envoy on the road
 eeb34035	Bribe and call
-98ca8fad	{0}; the answer comes at season's end
-5e58dc1a	If it works, {0} surrenders outright: land, troops and people are all yours.
-34689eb1	Work can begin once you hold fifteen commanderies. When the treasury is comfortable, choose one; the benefit is permanent.
-8ad38c42	The grain limit depends on how many commanderies you hold and the level of their granaries. Of anything above it, 15% rots each season; above twice the limit it lies in the open, and 40% is lost. Use the surplus for [[relief|relief]], to [[settle|settle people]], or [[trade_grain|sell it]].
-dfb65beb	When you hold at least four times their land and your armies overawe them, you can send an envoy to call for the surrender of the whole state, without a battle. The [[odds|odds]] depend on territory, arms, relations and [[legit|Legitimacy]], and bribing those around the lord helps. Treat the surrendered well, and others will come at the news; kill them, and none will.
+764f18bd	{0}; decided at season's end
+be1dd6b7	On success, {0} surrenders outright: its land, troops and officers all pass to our side.
+8cde7c68	Great Works become available at fifteen commanderies. One can be undertaken when the treasury allows, and its effect is permanent.
+877f1b57	The grain limit depends on the number of commanderies held and the level of their granaries. Fifteen percent of anything above it rots each season, and 40% of anything above twice the limit. The surplus can be used for [[relief|relief]] or [[settle|settlement]], or [[trade_grain|sold]].
+39a5616f	A realm with at least four times the land of another and the stronger army may send an envoy to demand surrender without a battle. The [[odds|odds]] depend on territory, troops, Favor and [[legit|Legitimacy]], and improve if the ruler's attendants are bribed. Treating those who surrender well makes later surrenders easier; killing them makes them harder.
 c3158a9f	Great Works
-8a593450	With fifteen commanderies you can undertake works that take a whole state: canals, coinage, the Long Wall, the state history. One at a time, paid season by season in coin and grain according to [[pop|Population]]; if you cannot pay, work stops. [[order|Support]] suffers while it lasts, and the benefit is permanent once it is done.
 8ba1e7d1	Closing the Book
-56358550	You need not fight to the last city. Hold 65% of the realm with no rival left to match you, and you can end with "The Tide Has Turned for Good". If several states have stood side by side for years without war, you can swear the Oath of the Tripod. If all is lost, you can yield. However it ends, the historians will write their verdict on what you did.
-2008c1eb	Hold 85% of the commanderies, vassals included and lands beyond the Wall left out, and All Under Heaven is United. If another house does it first, you lose; if your house is destroyed, you lose too. In the winter of 280 the houses are ranked by commanderies. You can also [[closing|close the book]] early.
+e54da868	The game may be ended without taking every city. With 65% of the realm and no rival of comparable strength, it can end with “The Tide Has Turned for Good.” If several states have coexisted for years without war, they can swear the Oath of the Tripod. In a hopeless position, the ruler can submit. In every case the historians write a verdict on the whole reign.
 1d56b27a	@skip
 bb357862	@skip
 145be4fc	@skip

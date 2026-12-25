@@ -1,0 +1,77 @@
+f705e0c0	The Land of Silk. It produces silk, lacquer and iron, has many walled cities, and is torn by civil war.
+29b258d8	Yields +{0}%, Support +{1}
+bf7dc4d0	{0}{1}{2} more, and this will be {3}.
+92e3693f	{0} levels of land and buildings
+99634cd6	{0} more
+41f65135	The highest rank has been reached.
+91c9ca7a	New households
+79772eae	At its limit; a granary raises it
+0942a5d6	Too little surplus grain; population has stopped growing
+7b2bd0c6	{1} more in about {0} months
+3ee4a95c	Lie of the land
+7a4d63dd	Net each month
+50a1de99	After the population has eaten; settled at month's end.
+24aedc36	Monthly
+a4305b4f	{0} coin a month
+7a36d1de	Supply road cut,
+53dffbc7	Support, Administrator and rank
+795779dd	The people's rations
+bb789833	Full
+3e1d0e63	Not enough spare grain
+7c71c841	~{0} mo
+39205dee	Stronger defense
+ec5a77e8	More Manpower
+f77e991a	More Coin
+bc892398	More room for people
+8137f55b	More Learning
+d3384fcb	Higher Support
+2dde7e93	No Works available
+7f7e7458	· {0} level {1}
+2d81436f	· untilled
+774eaf7f	Hands {0}{1}
+9382d6bd	No one to farm it at present
+c35304f6	It yields only once the population grows
+e7388ac7	Best
+01b2dbb7	Highest level reached
+9382d6bd	No one to farm it at present
+9c1c5cf4	Room for {0} more
+db009629	Support +{0}
+7a6a71ce	Garrison +{0}
+499c7baf	Too few people; it will lie unfarmed for now
+b79443f1	Done in {0}{1}
+576d030e	The city's Works are applied daily, and progress is settled at month's end.
+3c3b9f32	Queued,
+9e6769e5	Hurry it: {0}
+345ca0b0	Entrust
+74d14e78	Entrust the building
+442a1071	Once a policy is chosen, work begins by itself whenever nothing is under way. It uses only the city's own Works and never the treasury.
+d032e27d	. Tap again to take it back.
+74377fab	To {0} ›
+fce7b78f	Some cities stand idle
+d3b736f6	Turning back to {0}, {1} days out
+25165e0b	, {0} days left
+6a3c876a	Out of
+c4c06267	· about {0} days
+78cb337e	{0} · {1} sites in all
+82df2ab3	All {0}
+e0464db0	{0} people in all
+4196e0b2	No Administrator
+ca3b23de	Building {0}, done in {1}
+db5efd97	Entrusted, {0}
+ac2ceb96	Idle; tap to assign work
+8b8e7aba	Build everywhere at once
+9cf19b35	Gives every idle city the work it needs most.
+1681e1be	{0} cities idle
+16f6f0ff	{0} is building {1}
+3d5dabcd	The whole commandery is under one realm: yields +10%, Support +5.
+4b8efb76	Taking {0} brings the whole commandery under one realm: yields +10%, Support +5.
+5e4ed14a	This commandery is split between {0}.
+6d29aeaf	Not every garrison in the city may have been scouted.
+9d1418f8	· left
+f66f838c	{0} battalions are on campaign; the outcome is decided in {1} seasons.
+9f315348	{0} cities taken
+07bcdb7e	Commits the reserves of Coin, Grain and Manpower: {0} battalions are raised at once and posted to key border cities, with Attack +12% and siege +30% for two years. The outcome is then decided: several cities taken raises Prestige and Legitimacy; too few lowers Prestige, Legitimacy and officers' Loyalty, and frontier commanders may break away.
+158b4385	The two realms are already at war
+c3e1f445	War is declared at the same stroke
+c1ee09c1	National Bent · {0}
+35081dca	Its dream: {0}.

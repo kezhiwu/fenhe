@@ -1,0 +1,15 @@
+9eb5d1fa	Unknown goal:
+c8e31101	{0} becomes lord of {1}
+4d6bcc4a	Everyone's Loyalty {0}
+1fea0c0f	Morale of all armies {0}
+a96c8253	Peace with {0}
+eef8160f	{0} Favor {1}
+f0f34c98	{0} has broken away
+923eadae	The great houses of {0} refuse to provide troops: Manpower halved, Morale sharply reduced, recruitment harder for 16 seasons
+ad95d333	The great houses wait and see
+24cf69b3	{0} have changed sides and joined us
+41cb12da	{0} dies
+2ca12924	died in the upheaval
+0964b535	{0} takes the throne
+3405b9d5	Unknown reward:
+c86c1caa	No longer recognizes a foreign overlord

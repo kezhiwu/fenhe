@@ -1,0 +1,307 @@
+230eb72c	A Daughter Is Born
+6f7af0e6	A Son Is Born
+51fa07a2	{0} has given birth to {1}. {2}{3} is to choose a name.
+b72101a2	The lady
+2fe7d011	a daughter
+2ed2972f	a son
+b4ce3680	This is the ruler's first child.
+4627014d	Name the child “{0}”
+6548bd82	Friendship with {0} +10
+333f247a	A Birth in the Family
+a599a545	Abilities and temper are influenced by the parents
+a1d74769	the same
+4fd5c938	A New Wife
+659614d1	The Wedding
+bec256dc	{0} and {1} are to be married. {2}The scale of the wedding must be decided.
+cfaa1b39	{0} has sent a large escort with the bride.
+7691b097	Her family
+44e4ab77	Hold a three-day banquet
+375c3069	Prestige +{0}
+a73b106c	Friendship with {0} +12
+22ad0742	Keep it simple and give the savings to the district
+928e8779	Legitimacy +3, Support +5 in the seat of government
+d9f31f78	Friendship with {0} +{1}
+fa39bbe6	Invite only close relatives
+8fb05e63	No cost
+1459e46f	Friendship +10 with relatives on both sides
+dab443a6	{0} has {1}, named {2}
+4933bfda	A grand wedding
+12733a7e	A simple wedding
+db3a9cc0	Met at the wedding
+430c48ad	A Daughter Comes of Age
+3c486572	{0} has come of age. Temper: {1}. {2}. The ruler must decide on her future.
+7a23e8ec	Skilled with horse and bow
+42a9ceba	Quick in debate and well informed
+4c9ea03d	Manages the household accounts with care
+95a02e32	Kind and well liked by the household
+21b99a67	Hire a tutor in the classics and administration
+7aad24da	{0}: Guile +2, Governance +2
+fe17c8d7	Allow her to serve with the army
+cc5d0d3b	{0} CMD +2, VAL +2; she may now command troops and govern
+0a36e132	Legitimacy −3, Scholar-Gentry Favor −5
+fcd202a4	Arrange a marriage for her
+9a34a262	Choose a husband for her on the Household page
+56bda630	Friendship with {0} +5
+5ecc80f1	Keep her at home for now
+4aa5cfe1	Allowed to study
+e040e5b7	Kept at home
+e72b96fa	Her marriage was arranged with care
+74a1b545	{0} behaved strangely at the banquet and should be watched.
+628d0de4	A maid from {0} has heard from home that the price of rice has risen three times in a month and that order is breaking down.
+34905f29	{0} is talented but has long been left idle, and should be given a post.
+e0abbda5	Private Advice
+499a4ae7	{0} has offered the ruler advice: {1}
+7a4d8827	Accept the advice
+d463f8e0	Reward {0}: Coin −25, Loyalty +15
+befabb74	Open the barns and sell cheaply: Grain −30, Support +18 in {0}
+6b2e41e4	Send for {0}: Loyalty +12
+3cea65bd	Take no action
+b2091731	Friendship with {0} −5
+9bba1164	Rebuke her for interfering in politics
+855e3165	Friendship with {0} {1}
+1e58bebc	Scholar-Gentry Favor +4
+605633a8	Advice taken
+19dd9380	Advice ignored
+48be108d	Rebuked in person
+03cd6140	father
+8cddefd1	elder brother
+59cf40c1	A Request for a Relative
+c63f0ead	{0} asks for the promotion of her {1} {2}, who has served for years without advancement.
+05ba7c39	Grant the rank of general
+2b3f8478	Prestige −8; some veterans object
+9868bc41	Give gold and silk but no office
+b022c49d	{0}: Loyalty +6
+71e597d4	Refuse; office is given for merit
+82e608f9	Legitimacy +3, Military Houses Favor +6
+8246706c	Friendship with {0} −12; {1}: Loyalty −8
+7a9de4b7	A relative promoted
+529b7edd	Promoted through marriage ties
+db28da3d	A relative passed over
+aefc6e6f	War with Her Family
+e29c889d	We are at war with {0}, and the family of {1} is on the enemy side. She asks how her relatives will be treated.
+9fc91567	Cease fire for a year
+9b15828a	Truce with {0} for 4 seasons
+7c2a0e1b	Prestige −10, Military Houses Favor −6
+2cd961f8	Friendship with {0} +30
+6f03ae02	Promise that her family will not be harmed
+4a6b225b	Breaking the promise later will badly damage the friendship
+a700142b	Send her back to her family
+be50d6b1	{0} returns to her family, and the marriage is dissolved
+c57d1e7a	Favor with {0} +15
+c02a967a	Refuse to answer
+01a27e5d	Friendship with {0} −25
+c5927fcb	A war ended for her sake
+578fd556	{0} has ceased fighting {2} for the sake of {1}
+3c9584a6	A promise to spare her family
+38f6d8da	Sent home because of the war
+55a3bbab	{0} has returned to her family
+56688a71	Disregarded the safety of her family
+0d680c46	The Question of the Heir
+275761d6	{0} has asked that {1} be named heir, and {2} has made the same request for {3}. The succession is undecided, and officers are beginning to take sides.
+3b26f56f	Name {0}, by precedence
+7133ea3b	{0} is heir
+2997c9ed	Scholar-Gentry Favor +6, Legitimacy +2
+8098af63	Friendship with {0} −20
+fa6ea5d6	Name {0}, by ability
+bbb45f74	Military Houses Favor +5, Scholar-Gentry Favor −8
+ff217b1d	Friendship with {0} −30
+7b1f4ee0	The children are young; postpone the decision
+45d6eba0	Friendship with both ladies −8
+63717fc5	The officers continue to wait and see
+ee09b1d5	The succession left undecided
+aa0285f6	Her son named heir
+c92bf990	Her son passed over
+077cf4ad	Lost the place of heir
+42fb80d1	Rivals for the succession
+7d0b65cf	{0} names {1} as heir
+fd8dea1d	A Quarrel in the Household
+3bbf33f7	{0} and {1} are quarreling over a bolt of Shu brocade, and the steward asks the ruler to decide.
+a4f8e99d	Award it to {0}
+ca527f48	Friendship with {0} +10, with {1} −12
+e029c57d	Have it made into a banner and give it to neither
+38f1b731	Morale of all armies +3
+93597767	Friendship −4 with both, but relations between them improve
+0c0e57ca	Give them separate residences and accounts
+0ba816b5	They stop quarreling over trifles
+15acca42	Favored by the ruler
+c9d5fbd8	The ruler shows partiality
+9a8c975a	The quarrel over the brocade
+99ca4861	The brocade made into a banner
+a1490f09	Shared a grievance against the ruler
+762b6476	Live in separate residences
+4b90ca78	A Proposal of Marriage
+ed3af66d	An envoy from {0} has arrived with gifts to propose a marriage. {1} asks for the hand of {2}{3}. {4} has not yet expressed a view.
+89a105bb	{0} personally
+695327a9	{0}, on behalf of his {1} {2},
+5949e2ee	Accept the proposal
+8a2b482f	Kin by marriage to {0}, Favor +30
+5a35d195	{0} marries into {1}
+510acc61	Accept the bride-price: Coin +60
+fa568f07	Ask what she herself wishes
+ac789cb8	If {0} agrees, the effects are as above
+f76ef41f	Friendship with her +10
+590dbfe7	Decline politely
+8d3dd733	Favor with {0} −8
+9a6d45f6	Was asked for her own wishes
+6ef5e901	{0} has agreed
+b79864f7	{0} does not wish to leave home
+ff69bfbf	Not married away
+6f8e7c3a	Married far from home
+3878e46d	{0} has married {2} of {1}, and the two houses are now allied by marriage
+e0598a6b	In Mourning
+87e3d7f8	{0} has died of illness. {1}{2} is to decide on the funeral.
+e0925ae1	Her last request was that {0}, still a child, be cared for.
+903f0b7c	She and the ruler had lived in harmony.
+cca2348d	Bury her with full honors and suspend banquets for three months
+fdf5e6d7	Legitimacy +5, Prestige +4
+e21d9379	Friendship +15 with her children
+c0d57876	Follow her wish for a simple burial
+43a93fa0	Her mother buried with honors
+926a8fce	Lost {0}
+fefc8d6f	After the City Fell
+1fafe530	Order has been restored in the city. Soldiers have found {0}{1} in the residence. {2}The ruler must decide what is to be done.
+1df940a4	, of the family of {0}
+78fb36e5	She belongs to the household of {0}.
+486ab3aa	Return her to her family with courtesy
+e567b5c8	Legitimacy +5, Scholar-Gentry Favor +6
+d754d9ce	Settle her in the city with a house and an allowance
+083bcb09	{0} stays in our territory and may marry later
+19d01d22	Friendship with {0} +15
+3522dc2f	Marry her to a deserving general
+0519bafa	Loyalty +20 for the unmarried general with the most merit
+adf538f6	Friendship with {0} −15, Scholar-Gentry Favor −6
+9f25ed6d	No suitable officer
+e1fa778c	Treated with courtesy after the city fell
+5b7094ef	Provided for after the city fell
+15561b9e	Married into a great family
+bb373283	Given away as a reward
+3e1d2007	The Return of Cai Yan
+69f0708a	Cai Yan, the daughter of Cai Yong, was carried off during the wars and has lived among the Southern Xiongnu for twelve years, where she has two sons. Cai Yong left no heir, and {0} wishes to ransom her. The Southern Xiongnu will accept gold and jade but insist that the children stay.
+daf2cd53	Send an envoy with gold and jade to ransom her
+6d11614f	Cai Yan returns, stays in our territory and may marry later
+08f5763f	Prestige +12, Scholar-Gentry Favor +12, Learning +40
+314a1e20	Ransom her together with her two sons
+bc090243	Coin −160
+cb28ee2f	As above, Friendship +40 with Cai Yan
+0707fb4d	Southern Xiongnu Favor −10
+2c1f1ad9	Leave matters as they are
+788b6f1e	Returned from the Southern Xiongnu; can write out from memory more than four hundred works from her father's library
+9c47ba6e	Ransomed together with her sons
+68ef5dce	Ransomed and brought home
+5bb4efae	Returned from the Southern Xiongnu
+3d99402e	{0} has ransomed Cai Yan from the Southern Xiongnu with gold and jade
+9e80b468	A Dispute over Merit
+fc59404b	After the recent victory both {0} and {1} claim that their own troops were first over the wall. Each has witnesses, and the credit remains undecided.
+3f59266b	Credit {0}
+864cb5f8	{0} Loyalty −12 and resentful of {1}
+8b0173a1	Credit both equally
+ac2fed22	Both: Loyalty +4
+bdadbd80	Credit the soldiers who died first on the wall and support their families
+c6ca4bdb	Morale of all armies +6, Legitimacy +2
+4257b546	Both drop their claims, and relations improve
+d4b467fa	Rivals for military merit
+35bc3895	Credited with first merit
+cc91b493	Rewards without justice
+91bfb03e	Both gave up the claim
+11e5f449	Words over Wine
+83c5b602	At a banquet {0}, the worse for drink, accused {1} and the other civil officials of living off the generals' victories. {2} left at once.
+00a7633f	Confine {0} to quarters and order an apology to {1}
+d78324ba	{0}: Loyalty +12, friendship +12
+6e8d9260	{0}: Loyalty −8
+152f160c	Mediate and have them drink together
+4e928f66	50% chance: they are reconciled
+4552d67d	50% chance: both hold a grudge
+21fd1902	Treat it as drunken talk and take no action
+c47d2d40	{0}: Loyalty −10, and bears a grudge against {1}
+3f538c4d	{0}: Loyalty +4
+87e927c4	Apologized in person
+342072f2	Reconciled at a banquet
+db50478b	The insult at the feast
+a0b97407	Too lenient with the generals
+462030cf	A Letter from an Old Friend
+35dd811d	{0} has handed over an unopened letter from an old friend, {1}, who now serves {2}. It says nothing of military matters but suggests dissatisfaction.
+47cb4ecf	Have {0} write back and invite the friend to join us
+ed353ad2	{0}% chance: {1} enters our service
+7de83675	On failure: Favor with {0} −8
+9c6cc542	Return the letter and let the officer reply freely
+11d146e0	{0}: Loyalty +10, friendship +12
+7b821158	Keep the letter and investigate {0} in secret
+6f4542e5	May uncover leverage
+be73c51e	Joined after a letter from an old friend
+17d41bd0	Came at the invitation of {0}
+f93e9564	{0} has left {2} to join us at the invitation of {1}
+a7fc1852	{0} has written back to decline
+fbbaf496	Trusted by the ruler
+7acd1f9d	Suspected of dealings with the enemy
+78f057f9	Confirmed against {0}: {1}
+18b32373	A Visitor at Midnight
+a8880f1c	A retainer dismissed by {0} has come at night offering to sell evidence against the former master. The heading of the document reads “{1}.”
+3eff25ef	Buy the evidence
+cf11041b	Coin −25
+d25eee7c	Gain leverage over {0}, usable from the character page
+238af551	Burn it and send the man away
+4ca7fe50	If {0} learns of it: Friendship +25
+cb5267b1	Hand the document to {0}
+1ba34341	A favor is owed, Loyalty +10
+c531f24f	The person may also become uneasy
+51c99303	Burned the document and took no action
+2b80b0bd	Returned the evidence
+a38adbed	The ruler knows the secret
+cffc336e	An Old Favor
+53a684b0	{0} has asked for an audience and recalled an old favor owed by the ruler ({1}). The reason for the request: {2}.
+275f875e	an aging mother hopes to see her child in high office
+4502e7be	floods at home have left more than a hundred relatives without food
+05ba7c39	Grant the rank of general
+8134cb5f	Give generously from the treasury
+a8d5c956	Prestige −10, and {0} is promoted
+e5520e94	{0} Loyalty +15; the debt is settled
+24d1d152	Put off the answer
+11a5fe19	The favor is still owed
+76e83f9b	Refuse; public and private matters are separate
+ccb45c9e	Legitimacy +2; officers who value honor are displeased
+8a367969	Repays a favor
+86f0b1a9	Forgets a favor
+569900d7	Heard about the matter
+eca2fe99	Working Through Illness
+a03977bb	{0} has been ill for half a month but kept working every day, and collapsed at the desk last night. Only then did the family report it.
+cfab811e	Visit the sickbed in person
+46e452ea	Friendship with {0} +25, Loyalty +12
+934bb0db	Loyalty +3 for officers who value honor
+6f0d3f58	Search for the best physicians
+0cbf1f50	{0} may live two years longer, Loyalty +8
+754d8f6f	Grant leave to rest
+481286e5	{0}: Loyalty −4
+f8417b87	The ruler visited the sickbed
+250faea5	Visited by {0} in person during an illness
+119bbf69	The ruler sent physicians
+c425ee66	Kindred Spirits
+23767d28	{0} and {1} have become close, working together by day and discussing strategy at night. Some at court approve; others fear a faction.
+bca362bb	Commend them and send wine
+e3d7f3e9	Both: Loyalty +8, and their friendship +15
+6f387471	Post them apart to prevent a faction
+62106aac	Both: Loyalty −8
+444289e2	Royal Kin Favor +4
+fbdd89b2	Join their discussions
+5ac02b11	Friendship +15 between the ruler and both
+6e87e2f6	My lord sent us wine
+c5465de7	Posted away from a close friend
+f59b3aa9	Talked through the night
+9c539ea1	Inspected the camp together
+9a32dfd9	Brought medicine in an illness
+ce33e480	Spoke up for a reward
+a3533ca6	Shared a meal on a snowy night
+7ec1c617	Helped out at a banquet
+03fffd4c	Drafted dispatches together all night
+f1c4b0cd	Exchanged swords
+4a05ce64	Competed for a fine horse
+1ee1ec1b	Fell out over wine
+383c5031	Overheard criticism
+dc0ce415	A late delivery of grain
+de6f052d	A dispute over precedence
+251335fc	A disagreement over policy
+a33014dc	A book borrowed and not returned
+3c69ea3b	Broke the enemy side by side
+56ab7d61	Close friends with {0}
+540d3c2a	{0} and {1} are now close friends
+062ba40f	Has fallen out with {0}
+99ca10dd	{0} and {1} have quarreled and no longer speak

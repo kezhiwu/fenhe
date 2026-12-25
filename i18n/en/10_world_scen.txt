@@ -9,7 +9,7 @@ bcd593e0	Where the generals of Guanzhong jostle
 19783662	Home of Qiao County, Cao Cao's birthplace
 0fce154b	Guandu lies to its west
 bf9570d3	The White Horse Ford lies to its northwest
-3796c947	Domain of Zang Ba and his fellow generals
+265e6b0b	Held by Zang Ba and his fellow generals
 ea8a9b30	Where Lü Bu met his end
 df9096ea	Guarded by Chen Deng
 fd7dc3b8	Seat of Qing Province, where Yuan Tan holds court
@@ -39,7 +39,7 @@ a9a93fef	Holds the Emperor to command the lords, but troops are few and grain is
 27b0009f	Four generations of Excellencies, master of four provinces
 9a5f2183	Sits secure in Jing Province, watching the Central Plains
 5cb1bcee	Newly master of Jiangdong and eager to push west
-f9fc865e	Holds the passes behind high walls; weak and indecisive
+3ed79270	Holds the passes; his own province is divided
 9b1a2ef5	The Five Pecks of Rice, where faith and rule are one
 e4f7639e	First among the generals of Guanzhong, nominally loyal to the court
 929cd689	A veteran of Liang Province; Qiang and Hu follow him
@@ -82,7 +82,7 @@ cab9732d	Studying abroad in Jing and Xiang
 # scenarios
 0a566f2f	The Yellow Turban Rebellion
 71fea439	Zhongping 1 (184)
-0d747abd	Zhang Jue has gathered hundreds of thousands through the Way of Great Peace; thirty-six divisions rise on the same day and eight provinces answer. The court names He Jin General-in-Chief and sends Huangfu Song, Zhu Jun and Lu Zhi against them. From the grass roots, Liu Bei of Zhuo, Cavalry Commandant Cao Cao, and Sun Jian of Xiapi each lead men to join the campaign.
+1062fd6f	Zhang Jue’s Way of Great Peace has several hundred thousand followers; thirty-six divisions rise on one day and eight provinces answer. He Jin is named General-in-Chief, and Huangfu Song, Zhu Jun and Lu Zhi lead the armies. Liu Bei, Cao Cao and Sun Jian join the campaign.
 da137be8	The House of Han
 6c1b749e	Where the realm's legitimacy rests, though eunuchs rule and offices are for sale
 bf41e96c	Yellow Turbans
@@ -100,7 +100,7 @@ e3a077c7	Wuhuan
 fa170c61	Since Tanshihuai's death, the tribes drift apart
 274e138d	The Coalition Against Dong Zhuo
 00e13496	Chuping 1 (190)
-249771c5	Dong Zhuo has entered Luoyang, deposed the young emperor, set up Emperor Xian, and seized the court. The provinces east of the passes rise together and make Yuan Shao their leader, camping at Suanzao, Henei and Luyang. Dong Zhuo drags the Son of Heaven west to Chang'an and burns the palaces of Luoyang.
+4297b396	Dong Zhuo has entered Luoyang, deposed the young emperor, enthroned Emperor Xian and taken control of the court. The provinces east of the passes rise together under Yuan Shao, with camps at Suanzao, Henei and Luyang. Dong Zhuo moves the Emperor west to Chang'an and burns the palaces of Luoyang.
 6369614e	Holds the Emperor and Sili, with the crack cavalry of Xiliang
 2370d7f1	Leader of the eastern coalition, Administrator of Bohai
 264ac874	Acting General of Vigorous Might, who spent his fortune to raise troops at Chenliu
@@ -138,7 +138,7 @@ ebdfb421	The remnant Yellow Turbans of Qing and Xu rise again
 84b0768e	The tribes of Kuitou and Budugen
 62a99b4f	The Battle of Guandu
 4b1f44e4	Jian'an 5 (200)
-d50cd19b	Yuan Shao, master of four provinces, marches south with a hundred thousand in arms. Cao Cao holds the Emperor to command the lords, but with few troops and little grain he digs in at Guandu. Sun Ce has just taken Jiangdong, Liu Biao sits safe in Jing Province, and Liu Bei shelters in Runan.
+d50cd19b	Yuan Shao, master of four provinces, marches south with a hundred thousand troops. Cao Cao controls the Emperor but is short of men and grain, and holds the line at Guandu. Sun Ce has just secured Jiangdong, Liu Biao keeps to Jing Province, and Liu Bei is sheltering in Runan.
 62fda41e	The tribes of Budugen and Kebineng
 74684b19	Southern Man
 ad9dd396	Meng Huo, chieftain of Nanzhong, respected by Yi and Han alike

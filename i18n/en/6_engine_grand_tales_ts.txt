@@ -1,0 +1,134 @@
+0ff63d4e	A Great Host at the Border
+fb43fdb5	Merchants from the {0} border report that grain carts are moving day and night in {1} and that every boat at the crossings has been requisitioned. {2} has addressed the troops, {3} battalions strong. The vanguard is expected within a season.
+0f7dd413	the lord of the enemy
+196de8ea	Clear the countryside and hold the cities
+4452c5fc	Defense +15% and garrisons +30% for two and a half years
+a12e84a5	Support −6 in the border cities
+db80aa31	Strike first
+0f64ca2e	War at once
+107f6e06	Morale of all armies +10; Attack +8% for a year and a half
+9fc23a28	Pay {0} to attack them from behind
+81b02f50	Offer gold to our neighbors for help
+d542c676	{0} will probably agree
+f486fcf1	No neighbor is within reach
+7f7d22cf	Nobody to ask
+77cb2e9d	Send rich gifts and ask for peace
+7c5eb706	Coin −{0}, Prestige −8
+8b1b0a62	{0}: the enemy accepts the gifts and withdraws
+c8bf6618	The first blow
+da60dfae	{0} Marches
+d2b1f226	{0} accepted the payment and, judging that a victory for {1} would endanger its own position, has sent troops across the rear border of {2}.
+0a64cb08	Promised, Not Sent
+292531e5	{0} accepted the payment but has delayed action, saying that its troops and supplies are not ready.
+a9d40471	The Enemy Withdraws
+f7b4c5fb	{0} accepted the gifts. Its army held exercises on the border for three days and then turned back. Our envoy reports that the grain carts along the road have not been unloaded.
+ab01a1ff	Gifts Accepted, War Unchanged
+7698f73a	{0} kept all the gifts and refused to withdraw.
+e97e7f3c	Rival Envoys
+8ea5557e	{0} is divided by a contested succession. Envoys from both sides reached the capital on the same day, bearing the seals of {1} and {2}, and each claims to be legitimate. Opinion is divided on which to recognize, and some propose taking the border cities while both are occupied.
+ea584ec2	Recognize {0} and provide money and grain
+1a8ef807	{0}: Favor +40, able to rebuild its army
+2eaf07b3	Recognize {0} to prolong the conflict
+231a8a79	Recognize neither and take the border cities
+681323aa	Claim several border districts of {0} as grounds for war
+60419ae1	Attack +10% for a year and a half
+eac90995	Receive both envoys separately
+c7bd4dce	Tactful, and careful to offend no one
+05d659d2	Foreign help
+4c26fc95	Absent from the Funeral
+43ddbb56	{0} did not attend the late ruler's funeral, pleading illness, but was seen riding on the training ground and is said to have remarked that only {1} knows whether the testament is genuine. Weapon sales in the capital have risen noticeably.
+100d1313	Grant a territory of his own to satisfy him
+c58891e7	Summon him to the capital to explain himself
+40a2ccd1	{0}: he comes alone to apologize, Legitimacy +6
+0ded1913	On failure he declares himself ruler
+bd8d9338	Send troops against him at once
+5d129d74	The country splits into two sides at war
+ec2aef8e	Morale of all armies +12; Attack +10% for two years
+b7c91676	Take no action for the sake of kinship
+d3300c1c	Everyone's Loyalty −4
+93840363	If he intends to rebel, he will wait for his moment
+33780692	{0} holds {1} and declares independence
+41c88f56	One Realm, Two Masters
+90e25e54	{0} has received homage in {1} with royal ceremony, and {2} cities have joined. A decree has been issued denying the legitimacy of our ruler.
+cf453eb4	{0} cities lost
+5f82d8f5	{0} is at war with our realm
+4813894c	Send the army
+3047873e	{0} comes to the capital alone to apologize
+b5a1f8c2	Put down the rebel
+9a003feb	Rebellion in the Rear
+6baf9249	While the army is away, {0} has rebelled and seized {1}. {2} cities have stopped paying taxes. The proclamation again questions the late ruler's testament.
+6ca427f2	{0} planned to rebel, but his followers dispersed beforehand and he fled by night.
+bd7a0a37	Bring the army back and restore order
+bca08f58	Lose {0} cities; war begins
+2edf21c7	Hold the front and detach troops for defense
+fb47b8fb	Prestige +5, Loyalty −3 for all officers
+e06f181e	A Distant Commander
+0da8a05c	{0} has commanded at {1} for so long that the troops there obey no one else. Reports mention local coins bearing his profile. His letters are respectful, but he has repeatedly declined to return.
+c9848128	Recall him to a higher honorary post
+b0c2f78a	{0}: he gives up his command, Loyalty +5
+fdab4da8	On failure he declares independence
+efcb946b	Double his rewards and add a title
+369b54fa	Divide his district in two
+26394a92	{0}: 30% of the troops are transferred to the center
+543a918d	Send an assassin
+161f2d96	60% chance: he is killed in camp, Loyalty −4 for all officers, Legitimacy −5
+9ffa88dd	On failure he rebels
+4577f259	The Commander Declares Himself
+9730a392	{0} has been acclaimed ruler by the troops, and {1} cities have followed. A message has been sent ending all allegiance.
+e9bd584d	War between the two
+50323274	died in the tent
+136aad80	The Palace Keys
+b1e6872f	{0} controls the government and decides which papers are approved and which visitors admitted. He also holds the keys of the palace, and the ruler's movements are now restricted.
+b97ee5de	Arrest him at a banquet
+75fe7c63	{0}: {1} is executed, Loyalty +4 for all officers, Legitimacy −3
+1a1f7dfc	On failure the ruler is deposed
+7d39e31d	Grant further honors to keep the peace
+a134caf6	Promote a rival to balance him
+d423f6c9	{0}: Loyalty −15 and removed from office
+e8bec4ae	Loyalty −3 for all officers, Learning +10
+52c64a8d	Yield the throne to him
+7c345ed0	Legitimacy −20
+86564694	Former ministers will probably take up arms
+d95aa59e	{0} replaces {1} as ruler
+c205c9d4	{0} Seizes the Throne
+5510eefb	{0} has been removed from the palace and placed under house arrest. {1}
+49b19a6e	{0} has refused to accept this and raised troops at {1} to restore the former ruler.
+cbe716f6	The capital is calm, and the market opened as usual the next day.
+146845b9	{0} now governs
+556e141f	Legitimacy −20, Loyalty −8 for all officers
+b449d252	Begin Again
+990d1db4	One Whose Country Is Gone
+33414cda	A descendant of the house of {0} asks for an audience and presents an old key to the gate of {1}, now held by {2}. The petitioner seeks neither office nor money, only the loan of three battalions to recover the country.
+75cd2ac8	Lend the troops in return for allegiance
+870cd42e	Coin −{0}, Manpower −4
+aa1ab7c4	{0} is restored at {1} as a vassal
+78bec990	Provide money but no troops
+90609b03	60% chance: {0} is restored and grateful
+2f30023f	{0} Favor −15
+2818e24f	Offer residence until the time is right
+e4f06e7a	A claim on one commandery of {0}
+5043dd78	Tie up the visitor and send the bundle back to {0}
+a4dd572c	{0} Favor +25
+72c5fbc7	The Restoration Fails
+8952d8f8	The claimant reached the city with the troops. There was some response inside, but the gates stayed closed.
+6b6d9f64	The people of {0} opened the gates, and the heir of the former house has been restored and has sent an envoy to give thanks.
+7bcf5957	{0} becomes our vassal
+fca566ab	With our funds, {0} changed hands in a single night. The new government has written to thank us for the help.
+16df441a	Nothing Further
+590f234e	The claimant left with the money, and nothing more has been heard.
+bba80419	Memories of the Old State
+6464770f	Officials at {0} report that people gather at night to sing the old songs of {1}. The numbers are growing, and no one will admit to taking part. The old coins of {2} are also circulating again in the market.
+14542a0f	Remit a year's taxes and replace the governor
+a9670392	Support +18 around {0}
+c1ae8009	Close the gates and arrest the leaders
+124ff9aa	{0}: order is restored, Prestige +4, local Support −8
+7f449bb5	On failure {0} is restored at once
+14c7f7db	Restore the old house as a vassal
+016a354d	{0} is restored as our vassal
+7ef669d7	Legitimacy +8, neighbors' Favor +8
+edebf243	This is our own capital
+6690ab2d	Do not interfere
+a5b0c6c0	It will probably subside, but {0} may be restored
+9aa69034	{0} rises again at {1}
+f697118d	The people opened the gates by night. {0} has entered the city as ruler, and {1} cities have followed.
+a8730f10	the ringleader

@@ -1,0 +1,313 @@
+# 任务书界面和规则里的话
+3e3c8068	Failed
+0e5415f9	Passed over
+328d0c63	Crisis under way
+71ff4338	Conditions unmet
+f628761b	Closed
+9679f2af	{0} months
+3dbfe281	Needs one of {0}
+1d4f6511	Under way · {0} left
+e97a5e8b	Crisis · {0} left
+5c90f3d8	Ready · {0}
+f6d61353	Awaiting a decision
+10aede77	A crisis approaches
+77bd6459	About to happen
+e86a2c33	Volume {0}: {1}
+adf03240	Not yet in effect
+bf885591	{0} left
+c317ad1f	Whole volume
+c2fd4177	Ready: {0}
+c122e175	Overview
+4fb53363	✗
+2172d350	Back to the overview
+e4e46c72	Type
+62e951a6	Status
+279b2368	Time needed
+a1b22e16	Time left
+d984d98f	Basis
+df61da00	Imagined
+c5b0a285	The exclusive mission “{0}” has been completed; this mission and all that follow from it are closed.
+619c2eb6	A required mission has closed, or a condition can no longer be met; this mission is closed.
+04cb98f5	Passed over because: {0}
+531e7967	Final ending · Victory
+e5813bac	Route ending · The game goes on
+10b840fe	On completion the game ends in victory with a full-screen ending, followed by the Chronicle and the final reckoning. Play may continue afterwards.
+084c93ce	On completion the ending of this route is shown and a permanent modifier is gained. The game goes on, and Volume {0}, “{1},” opens at once.
+875ab9c6	Required missions
+30f36501	Hold for {0} months
+f82e6e7b	To be met within {0} months
+04d7bd91	Conditions
+221ee0cc	Options
+51991a5d	Success
+1154399e	Rewards
+c5df8a63	Mutually exclusive missions
+56473dba	Completing this closes {0} later missions
+d7bf0f67	Leads to
+25aa161a	Confirm: half the cost is refunded
+b4abf19b	Abandon
+6caa46e0	Select an option first
+a7dd4706	Reach this ending
+4ed4801b	Begin mission
+412a8937	Decide
+fa1dfd2a	Now
+a9882048	Gains
+73f5ec1d	No mission is under way. One may be pursued at a time.
+c0a784e0	No mission is ready to begin.
+0ba1ab74	Ready to begin or decide
+d6157b24	Goals not yet met
+7d3c35c2	Measures
+8bb38ef0	Not in effect
+f6986925	For every 10 points above 50:
+c22b98a3	Carry out
+18ef40fc	Missions in all
+8ca0fad0	On completion the ending of the route is shown and a permanent modifier is gained; the game goes on and the last volume opens at once. The routes exclude one another.
+15dea59d	On completion the game ends in victory with a full-screen ending and the Chronicle. Play may continue after the final reckoning.
+1391db8a	Volumes
+4a6f4156	Mission types
+d7c9bb13	Reward types
+fb94cbe2	None yet. Missions bearing the claim mark are listed here once completed.
+30b9068e	Permanent modifiers, totalled
+eaa86bfc	None yet. Missions bearing the permanent mark are listed here once completed.
+c430a5b3	Where each came from
+82b1ee54	Opening mission
+13fd44dc	Completed when the game begins.
+3c35c3f2	Policy
+5da02f63	Completed once its cost is paid and its time has passed. Only one may be pursued at a time.
+97448705	Goal
+aee0d502	Completed as soon as its conditions are met; it takes up no time.
+615d4821	Event
+3e0079e3	One of several options is chosen; each has its own rewards and consequences.
+7c828d75	Only one mission of the group can be completed; the others, and all that follow from them, close at once.
+c2860aff	Crisis
+f6798d4c	Meeting the conditions in time brings a reward; failing to do so brings a penalty.
+93a2879e	Hidden mission
+66737d72	Unlocked by earlier choices and not shown until then.
+89e9da6b	Verse
+ac22e6c0	A poem is collected on completion.
+9d77e7ce	Ending
+cf55e6fa	Either a route ending or the final ending.
+8f778a00	A claim to the named commanderies. War may be declared on this ground without loss of Legitimacy, and the claim never lapses.
+0b179f18	Perm.
+95df0449	A modifier of the realm that lasts forever.
+21bbde31	Timed modifier
+6f001cf2	Timed
+c22615a8	A modifier of the realm that lasts for a set number of years.
+3de50296	Opens a kind of troops, an office, an action, a piece of statecraft, or later missions.
+2beff2bc	The named person comes to serve.
+a4636197	For {0} years
+151ddd4f	Effect
+d29c993e	Stele
+e6459cd0	Coin
+a1693fb6	choosing “{0}”
+0679040c	” or “
+75bf97d7	From {0} CE
+7c1e534d	Mission passed over: “{0}” ({1})
+6df2c7b6	Horses
+b195ac78	Learning
+85459037	Not enough {0}
+861050fd	Required missions or conditions are not yet met
+fb202eee	Conditions are not yet met
+116998ad	Cannot be begun
+7aa2bb10	“{0}” is under way
+a2e9f6a8	Permanent modifier “{0}”: {1}
+e264256b	For {0} years, “{1}”: {2}
+29ebdb1e	Mission failed: “{0}”
+974dc83e	Mission completed: “{0}” {1}
+1fc1afc5	Continue
+ba5ec839	{0}\nThe time limit has passed and the conditions were not met.
+13a48c99	Accept the consequences
+292b8aa2	Noted
+9acf1805	Mission abandoned: “{0}”
+f1fac3a9	“{0}” can no longer be met. The mission is abandoned, and all Coin and Grain spent on it are returned.
+cf1747c9	The required condition
+98fad7cf	Crisis: “{0}”
+aa44b9da	Hold
+2cf0512c	To be met
+017d7760	Time limit: {0} months
+1cbfb005	Not yet unlocked by a mission
+18e1e43b	Available again in {0} months
+aaaf4cd7	@skip
+501367f9	@skip
+e0d763a9	@skip
+225363ce	@skip
+0017868f	@skip
+a38b54e9	@skip
+c4720616	{0} leaves office.
+fd8a104e	The right to make war at will
+2f22083f	@skip
+9e6ddbae	@skip
+ad4c9609	@skip
+87c84f46	@skip
+b85d964e	A rival court
+f221bdfb	@skip
+2f75191f	@skip
+8af638ba	Actions
+9e96dd08	@skip
+ec394dda	No rival holds the Emperor
+6dc60974	The realm is at peace
+bd503557	Subject to no other realm
+8c592c59	@skip
+09910b1b	Route ending
+f0b7f02e	The game goes on, and Volume {0}, “{1},” opens at once.
+dc68a4ca	End here and see the reckoning
+0f3f4d5b	Play on
+2b3881a5	Crisis
+068c6957	Aftermath
+178ef2ac	Not achieved
+765b7fbf	Mission completed
+b08906a3	{0} CE · {1}
+7a90adf0	The Romance
+e13990ae	History
+5a7a8820	Folds this event away. Tap “Pending events” at the lower right to reopen it.
+66a23de0	Final ending
+6ad857eb	See the Chronicle
+a545b0ae	Missions done
+7fe47801	Major choices
+0af527cc	Permanent claims
+15f307b7	Permanent modifier
+1be03ec1	Market town income
+1094cc0d	Irrigation output
+2e8350bf	Military farm output
+4a96a0a7	Mine income
+ff42ac42	Iron output
+ba541629	Horse output
+ea525c55	Edict cost
+3a8a7ed0	Revolt risk
+6686db17	March speed
+64d05529	Mountain strength
+a9e5f116	Kinsmen's Loyalty
+511802d2	Enemy scheme success
+b791b5ec	Losses in bad years
+7df48537	Losses to plague
+45342d74	Succession unrest
+b5b7ce66	Officers joining each year
+b8c6e2a5	@skip
+8c37bb83	Versed in the arts of long life and in medicine; he gave a numbing powder in wine before opening the belly or back
+b4822f49	Cao Chong
+a52c1d0f	Weighed an elephant by the waterline it left on a boat
+ba50a49e	Miru
+d0c4a2e3	A man of the Eastern District. In the war at Hwando he raised a band of the doomed to cover the retreat and fell wounded; the king let him rest upon his knee
+49599448	Nyuyu
+5818b442	A man of the Eastern District who hid a blade in a food vessel and killed a Wei commander under a feigned surrender
+4e9eb996	Eulbul
+6be3f4a6	A royal grandson who labored for hire and peddled salt in exile, and later took the throne as King Micheon
+f675c1c9	Damdeok
+be101d7a	Styled the Great King of Yeongnak; his stele says that his “might reached the four seas”
+97379d8f	Philostratus
+8a0a7f33	An Athenian sophist who wrote the Life of Apollonius at Julia Domna's command
+862a699f	Tetricus
+37aad59d	Emperor in Gaul, who surrendered near Châlons and later held office in Italy
+e000c004	{0} comes to serve.
+f0c3c285	{0} could not come; Prestige +50.
+102bb1a3	Of humble birth
+6b13b498	{0} leaves {1} and comes to serve.
+2e046d24	@skip
+3db8f05d	Revolt breaks out in {0}; it breaks away from {1}
+6caedaff	{0} moves the capital to {1}
+c9a6bbea	{0} names the realm {1}
+cc2e6ac7	{0} is no longer living; the succession is unsettled.
+053f1357	{0} could not take the throne.
+c1170df5	{0} sets up on their own at {1}.
+7df7da89	{0} departs.
+a414b9fd	{0} is not within the realm; {1} could not be begun.
+692580a3	That place
+40975243	@skip
+916e24ce	@skip
+afd1f966	@skip
+471d1e0b	Aims
+1316e7e5	Expansion, government and diplomacy of the realm.
+579df1f5	A regional power strengthens its army and government with the aim of pacifying the realm.
+01c1743c	@skip
+dae8fb11	Far Designs
+53a2474a	Founding
+8e6bb02a	Statebuilding
+ad08bb69	@skip
+a48f3ad0	@skip
+246df84a	{0} receives the Son of Heaven
+d08e67a8	{0} submits with all its people.
+e0aaba68	{0} comes under our rule.
+a136b4d6	is murdered
+95817692	Liu Bei's old followers are now at war with our side.
+9df3c3c8	Guan Yu and Zhang Fei have raised his old followers in arms.
+9ffd158d	War with {0}.
+e1c944d1	{0} marches against us.
+f8cdd509	{0} accepts the title.
+b10d9101	{0} is named heir.
+f9e97a94	@skip
+fd905f3a	@skip
+06f063b2	The Tiger Warriors
+ddfd5ede	The commander's own guard, led by mighty warriors such as Dian Wei and Xu Chu. They march beside their lord and keep watch at night.
+6e85e81a	Wuhuan tribesmen moved inside the frontier after the battle of Liucheng. They serve under their own chiefs and were known as the finest horsemen in the realm.
+3103dc99	Three-decked ships with battlements and fighting platforms, hung with hides against arrows and stones, for war on rivers and lakes.
+3b130af2	Maek Bowmen
+86662de4	The fine bows made by the Maek of the Little River are known in the Han lands as Maek bows. The people live in the mountains and go everywhere at a run.
+5b41986b	Fruit-Tree Horse Riders
+e4d9b4ca	The horses stand three feet high and can pass beneath a fruit tree. They cross hills and ravines as easily as level ground.
+1aa6ff05	Yilou Archers
+ac917b36	Their bows are four feet long and as strong as crossbows. The arrows are of thornwood tipped with green stone and poison, and whoever is struck dies at once.
+deefe486	The Great Work Is Near Its End
+877f035c	The Realm Is Nearly at Peace
+ce015179	{0} holds {1} {2}, enough to close the book. The final ending of the mission tree has not yet been completed.
+59e25af6	places
+7308a503	End the game here
+8e818602	The game ends as “{0}”
+ded5b40a	Rule on
+361de30d	The game goes on until the final ending of the mission tree is completed, or until 280 CE
+2db5a53a	{0}: Population −{1} in every commandery, Support +6
+97b50e0f	{0}: Population −{1} in every commandery, Support +4
+c59613a0	{0}: Population −{1} in every commandery, Support −12
+fcb750de	Troops stationed there −{0}%
+05a6fe96	Crisis: {0}
+43656f03	The listed conditions must be met within the time limit, or a penalty follows. See [[mission|Missions]].
+3d1ccaa8	{0} months left
+cd4ae839	All requirements are met. Choose one to begin under [[mission|Missions]].
+21f9e391	It took {0} seasons.
+4399b005	In {0} CE {1} was hailed as {2}; of the {3} places of the great work, {4} were in hand, and the neighbors on every side paid homage. {5}
+21a6eab9	In the year {0}, {1} holds {2} of the {3} commanderies, and the realm is united. {4}
+c07704dc	{0}Officers' Loyalty −{1}
+1af387ee	Prestige −15, 
+5ff9ab21	The attackers know the mountains
+092e5791	The defenders know the mountains
+54f14376	All requirements of the mission “{0}” are met, and it can begin
+58a4c0a3	Unlocked by the mission tree
+98515959	Kin
+7f27aaa6	Mission modifiers
+0610fd20	{0} Support −{1}, population growth reset to zero
+60a0c760	@skip
+0c05efd6	@skip
+957a8678	@skip
+72f3ec4c	@skip
+bcbdcb5f	@skip
+3a4b8613	@skip
+110b5068	@skip
+4502adc8	@skip
+020e0d0f	@skip
+a9e2a286	@skip
+2752db00	@skip
+016c3798	@skip
+28c2922e	@skip
+97af3113	@skip
+a351fd08	@skip
+aae48841	@skip
+c2b548a4	@skip
+127c61ab	@skip
+53e00f75	Verse
+79b63993	@skip
+eb7cf7b7	Unlocks
+35235ea1	@skip
+778de908	@skip
+c5df8a63	Mutually exclusive missions
+43da7d9b	Each realm has one set of missions, arranged in volumes. Required missions, years and conditions are listed one by one, and those not yet met are shown in red; a mission can begin only when all are met. Policies and verses cost money and take time, and only one may be pursued at a time. Goals are completed as soon as their conditions are met. A crisis must be resolved before its deadline. If a condition lapses while a mission is under way, progress stops; if it can no longer be met, the mission ends and its cost is returned. Most rewards are permanent claims and permanent modifiers.
+94f4cedd	Only one mission of the group can be completed; the others, and all that follow from them, are then closed. They are joined on the tree by the word “or.”
+f83c6742	Route endings and final endings
+6d74c95a	A route ending grants a permanent modifier; the game goes on and the last volume opens. A final ending wins the game and leads to the final record, after which play may continue.
+abefe31d	Its undertaking was completed with “{0}.” The full course of events is given above.
+64097ad7	A green frame marks a mission that can begin. Locked missions show in red what is still required.
+a6686466	Confirm removal
+da786a0c	{0} comes to serve us.
+11ad7b88	We are now allied with {0}.
+f351acbf	{0} is our subject
+b3afce73	Bring relations with {0} to {1}
+c3745016	Wolseong
+=长矛兵	Spearmen
+7a52d716	Summary

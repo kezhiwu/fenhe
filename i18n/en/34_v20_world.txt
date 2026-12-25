@@ -1,289 +1,287 @@
 # v2.0 第一步：不白送城、招抚、客军、远行
 de546fd9	{0} breaks with {1}
-14a90c65	Pardon Liu Pi and put the price on Liu Bei alone
+9bc1d26e	Pardon Liu Pi and put a price on Liu Bei
 a0296151	Coin −80, Manpower +2 battalions
 75980f6f	Runan Support +5; Favor with Liu Bei −20
-924dfd55	You hold office from the court and may not take service with a lord
-33aa5110	You already serve another
-c1b828ea	You have cities of your own; there is no need to live under another's roof
-a5ce483f	No place to seek shelter
-8d55adb8	He is himself another man's dependent
-f131b4f4	His lands are too small to hold you
-bc1621fb	The two houses are at war
-3a7aea85	Short of men, and glad to take you in
-73b29bc3	Has long heard your name, and will take you in
-d251aeec	Not close enough (needs {0}, now {1})
+b9340489	An officer of the court may not take service with a lord
+cd894ee4	Already in another's service
+138604bb	Still holds cities of its own
+54a91bf9	This realm cannot be joined
+06a5c99a	The host is itself in another's service
+37f209d5	Its territory is too small to take in others
+328a91e0	The two realms are at war
+410a9372	Short of officers and willing to offer a place
+dfad659b	Knows the name well and is willing to offer a place
+ac3ce6e1	Regard too low (needs {0}, now {1})
 73fbddb9	{0} takes service with {1}{2}
 2b56e619	, quartered at {0}
 f1c8b6e9	{0} takes leave of {1}
 e4c450dd	{0} seizes {1} and stands alone{2}
 1a7d5982	; {0} marches to demand an answer
-736cf5ce	; {0} has no strength to answer it for now
+371804f7	; {0} cannot retaliate for now
 5e1f659f	Not a guest here
-642f2dc2	Your footing is not yet firm: {0} more seasons
-a3788547	The host's trust must reach {0} (now {1})
+5678c470	Footing not yet secure: {0} more seasons
+ceb3e813	The host's trust must reach {0} (now {1})
 6b239245	Standing of the two names
 9141e585	Trust of soldiers and people
 e2080356	Weight of arms
-ca8586b5	An ageing host
+ca8586b5	An aging host
 032d81b5	Measure of the two men
-1acc544d	Friends inside the walls
-2791cc9d	No city of the host's lies near enough to take
-4d746b49	{0} turns guest into master and takes {2} from {1}
-90ff3c19	{0} plots for the cities of {1}; the secret gets out and it fails
-41a54f8c	{0} loses the last city and breaks out with what is left of the army
-9b01afca	Beaten, {0} slips back to {1} and gathers old followers
+1acc544d	Supporters inside the city
+4d6440d5	None of the host's cities lies near enough
+4d746b49	{0} has supplanted the host and taken {2} from {1}
+fabd3544	{0} plotted to seize cities of {1}, but the plan was discovered
+75cb1062	{0} has lost the last city and broken out with the remaining troops
+9b01afca	Defeated, {0} has returned in secret to {1} to gather old followers
 1f428b34	Old Followers
-46753a8a	One battle swept it all away. With a handful of attendants you lay up by day and rode by night until you came to {0}. When word went round that you were alive, your old men drifted in by twos and threes, one leading a horse, another with nothing but a spear on his shoulder. They are not many, but every one can be trusted.
-da70464a	Two battalions gather to you here
-69db74f1	Lose again and there will be no next time
-9a091cc3	Fortune will allow this at most once more
-428505d2	{0} finds no shelter anywhere, and the following scatters
-90313c12	Without a Roof
-5393492d	{0} You lead {1} men, and under all of Heaven there is not one city that will write your name above its gate. Your companions urge you: rather than drift, lodge first with some lord, borrow a small town to feed the men, and watch how the times turn. {2}
-843924dc	Every city is lost. 
-c46552d0	These are the houses that would take you now:
-a17961b0	Yet none of the envoys you sent has brought back a plain answer.
+1a251ea8	The army has been defeated and scattered. Traveling by night with a few attendants, the ruler has reached {0} in secret. Old followers have been arriving as the news spreads; they are few, but can be relied on.
+a9b58610	Two battalions reassemble here
+a8b0bcc6	Another defeat destroys the realm
+2c76d8da	This can happen at most once more
+6eaad681	{0} has found no refuge, and its followers have dispersed
+aa49113b	Without a Base
+1fb97ea8	{0}Our army of {1} men holds no city. Advisers suggest taking service with another lord for a time, borrowing a town to support the troops and waiting for an opportunity. {2}
+843924dc	Every city has been lost. 
+95c8cf55	The following are willing to take us in:
+99449d83	No one is willing to take us in at present.
 70efd94d	Go to {0}
-b3876e2b	Lends you {0} for quarters
-fd5b3397	Lodged with the army; no city lent for now
-956f596e	You become his dependent and take on his errands
-de2ce68d	Lean on no one; go and find a city
-2ca22e2a	You may cross neutral lands and forage on the way
-bf1d227c	Storm or win over one masterless town, and you have a footing
-21c1ff75	The question will be put again in a year
+beeaa542	Lends us {0} as quarters
+fd5b3397	Quartered with the host's army; no town is lent for now
+3b2e2df5	Enter its service and carry out its assignments
+b0138851	Remain independent and take a city
+13b784e0	The army may cross neutral land and forage on the way
+51f0012f	Taking or winning over any city without a master provides a base
+d28b0bb1	The question will be raised again in a year
 b418fe5f	Recruiting at Home
-09a9fb0c	You hold no city yet, and your army is no more than {0} battalions. The village lads have heard of your deeds and squat at the camp gate, refusing to leave; two horse dealers passing through would like to hear what you intend; an old schoolfellow has written to ask how you fare.
-25fb3c74	Spend all you own and raise the village braves
+750bd978	We hold no city yet and have only {0} battalions. Young men of the district are willing to enlist, two horse dealers are ready to discuss funding, and former fellow students have written.
+93da047a	Spend our own money on volunteers
 eea61116	Coin −40; main body +2 battalions of foot
 06c48541	Morale +10
-5a1929ae	Ask the horse dealers for backing
+173db7c6	Ask the horse dealers for funds
 4e574afb	Coin +90, Horses +3, half a battalion of cavalry
-c5f9a9c7	A debt owed: Prestige −2
-922439a8	Call on scholars and old friends, and let the name spread
+c5f9a9c7	Under an obligation: Prestige −2
+13a5b38d	Visit notables and old friends
 60681b22	Prestige +6, Legitimacy +3, Grain +50
-b4961416	Someone may choose to follow you
-5cf11083	{0}, drawn by the name, comes to join {1}
+6fd2c0f3	Someone may offer to serve
+cd453b2b	{0} has joined {1}
 8525dcba	A clerk
-84686281	An Errand Against Bandits
-72384c30	Several thousand bandits have gathered in the hills, robbing merchants, and have burned two post-houses. {0} thinks of you: "A guest army standing idle is still standing idle. Would you take a turn on my behalf?"
-62306211	Send {0} to put them down
-07999587	Slight losses
-105d32ee	Seize the bandits' hoard: Grain and Coin, Prestige +6
+8d90ee74	Assignment: Bandits
+fd3279a5	Several thousand bandits are at large in the territory of {0}, robbing merchants. They have burned two post stations, and we have been assigned to suppress them.
+efa10cbf	Send {0} with the troops
+a85185c9	Slight losses
+9741797e	Money and grain captured, Prestige +6
 56c4ac34	Host's trust +10
-265de711	Ask for provisions first, then march
-d889f725	The host sends Grain 60, Coin 40
+356a81a6	Ask for supplies before marching
+f045a3e3	The host provides 60 Grain and 40 Coin
 51bcf133	Prestige +4
 75606186	Host's trust +3
-6bb1a917	Win over the chief and keep his men
+6ded1baf	Accept the leader's surrender and enlist the band
 622eb308	Legitimacy −3, Manpower +2 battalions
 7e7f93ae	Host's trust −5
-474a54c3	Plead too few men, and stay
+265672c0	Decline for lack of troops
 0e5219f2	Host's trust −12
-93fc4193	An Errand for Grain
-7f823c77	{0}'s army is short of grain, and you are asked to raise some nearby, to be repaid after the autumn. The great families of the district plead a poor harvest, though their barns are full.
-c2dd395a	Have {0} go from door to door
-2e6a077d	Host and guest each receive a share of the grain
+c134b6a7	Assignment: Grain
+6bc840e3	The army of {0} is short of grain, and we have been assigned to raise some locally, to be repaid after the harvest. The great families plead a poor year, though their granaries are not empty.
+4f2a9d19	Send {0} to appeal to each family
+438e73a1	Grain for both the host and ourselves
 edfcd3d0	Host's trust +8
-0ae28b7d	Open your own store and send it
+250fc766	Supply it from our own stores
 309a3bb8	Host's trust +16, Prestige +3
 4880f54c	Send soldiers and take it
-0ee122cf	Grain +90 for yourself, host's trust +4
-e263857b	Legitimacy −5; Support −12 where you are quartered
-2b430d99	An Errand on the Border
-179dcfad	Riders of {0} are seen every day, and {1} asks you to move your camp to the very front: "With you there, General, I can sleep." It is handsomely said, and everyone understands that the guest is being held up as a shield.
-a2a7ed4c	Move to the front and plant the standard
-de26fb02	Lose a tenth of your men
+608194c6	90 Grain for us, Host's trust +4
+e263857b	Legitimacy −5; Support −12 where the army is quartered
+e97cfe29	Assignment: Border Duty
+09afc3a8	Cavalry of {0} has been raiding for days. {1} has assigned us to the most forward position, so that the guest army bears the defense.
+0cf26e48	Move forward and fortify the position
+a99483d0	10% of the troops are lost
 b94d4d0c	Prestige +8, host's trust +12
 3f892e9d	Morale +5 across the army
-b64c5220	Keep to the walls and drill the men
+9016e75b	Hold the town and train the troops
 351b7e98	Morale +15 across the army
 d3da39d4	Host's trust −3
-edba01ac	Advise him to send for peace
-58a39cb7	With an able counsellor, 4 in 10 that both houses lay down arms
-5951a0cb	If they will not listen, host's trust −8
-c11aa5f8	the neighbouring commandery
-98cc589f	An Errand as Envoy
-c50cdb3b	{0} wishes to mend matters with {1}, and has no one about him with a ready tongue. He asks you to go in his place; the gifts are already packed.
-07355b02	Plead the host's cause with a whole heart
-e4837dc6	Favor between your host and {0} +20
+94f5543c	Advise the host to seek peace
+5d29cfb3	40% chance: the two sides cease fighting (requires an officer with high WIT or POL)
+3c733026	On failure: Host's trust −8
+c11aa5f8	the neighboring commandery
+77db2052	Assignment: Embassy
+56575204	{0} wishes to improve relations with {1} and has assigned us to lead the embassy. The gifts are ready.
+3c99a6f6	Work for the host's interests
+e4837dc6	Favor between the host and {0} +20
 b06fc7f4	Host's trust +8, Prestige +3
-264fa12e	Say rather more at table on your own behalf
-f24fc4f0	Your Favor with {0} +25
+52bc186c	Use the occasion to make our own contacts
+10acc0b7	Our Favor with {0} +25
 08a73498	Host's trust −2
-b7675b1a	Beg to be excused
+24a35f57	Decline
 9dc09e9e	Host's trust −8
-59cf20a8	an old retainer
-ed7e815c	Whispers by the Pillow
-f56e62cf	You are generous to your soldiers, and the bold men of the district drift toward your camp. {0} says to {1}: "When a guest army wins hearts, it bodes no good. Better to act early." The words have reached your ears.
-980b5347	Call on him, speak plainly, and offer to cut your force
+c40ec375	The Host's Suspicion
+0d6fd7ac	Our troops are well treated, and local men of standing are joining us. {0} has warned {1} that a guest army with such support should be guarded against.
+3c2969bb	Explain in person and offer to reduce the army
 378a113f	Army −1 battalion
 da83a84e	Host's trust +12
-e4b52be3	Send handsome gifts and ask for kinder words
+abf5864c	Send the accuser generous gifts
 aa664611	Host's trust +7
-52c4ac7b	Quietly befriend the passed-over men of the city
-ff572888	Friends placed within: odds of supplanting the host later +15%
-4eaabbf3	{0} clears the bandits from the hills for {1}
-03da6e40	{0} mediates, and {1} and {2} lay down arms
+238c4c23	Secretly befriend disaffected officials in the city
+fe0ac02b	Agents in place: +15% to a later attempt to take over the host's territory
+045b01c9	{0} suppresses the bandits for {1}
+64528d84	{0} mediates, and {1} and {2} cease fighting
 57079b56	A Province Entrusted
-5f2248bd	{0} lies ill. He sends the others away and takes your hand: "My sons have no talent and cannot hold what I built. I have watched all you did these years. When I am gone, look after this place for me." Outside the curtain his old officers wear very different faces.
-890f6e8c	Weep, bow, refuse, and vow to aid his son
+ce3b563a	{0} is gravely ill, believes that his sons cannot hold what he has built, and asks us to take charge after his death. His old followers are divided.
+a4675810	Decline and offer to support his son
 344c21c0	Prestige +15, Legitimacy +10
-1879e0d9	Host's trust +20; he adds two battalions to your force
-7d078dbc	Accept the charge and govern the nearby towns
-8c213421	Every town in the commandery where you are quartered is yours
-9294b97b	The rest stay with his son; some of the old guard will not submit
-96d4d110	Ask him to put it in writing, to be settled another day
-9db84050	Claim the commandery of his seat
+41004020	Host's trust +20; the host adds two battalions to our army
+f90e98e7	Accept and administer the nearby cities
+ca32e2cd	Gain every city in the commandery where we are stationed
+96a2970f	The other cities pass to his son, and some of the old followers object
+eb7a207f	Ask for a written pledge and settle the matter later
+728afa0d	Gain a claim on the commandery of his capital
 40951ab1	Host's trust −10
 e0a753ff	{0} entrusts {1} to {2}
 86f3da79	{0} Comes Asking
-2b325b77	{0} has lost every city and stands at the border with {1} men, asking to be taken in. Your advisers differ. A hunted bird that flies into your robe must be saved, says one. This is no man to stay beneath another for long, says the other; keep him, and you keep a calamity.
-2dc70bda	Lend him {0} for quarters
-5b73fd13	Take him in as a guest army
-13d050f3	{0} is lent to him, and he guards the border for you
-a601f96f	Quartered with your army
-f961cadd	He becomes your vassal and marches to your wars
+fc26c837	{0} has lost every city and has reached the border with {1} men, asking for protection. Opinion is divided. Some favor admitting them as an act of generosity; others believe that such a leader will not remain a subordinate for long.
+beeaa542	Lend {0} as quarters
+5b73fd13	Accept as a guest army
+590ed062	{0} is lent as quarters, and the guest army helps defend the border
+a601f96f	Quartered with the army
+78fad05a	Becomes our vassal and fights at our side
 791afe5b	Legitimacy +4
-cf4eeb5e	Keep him close and give him no city
-32ef89e7	He becomes your vassal, but resents it: Favor −10
-3d4c0f2e	Give him Grain and Coin, and wish him a better host
+e87c8a97	Keep them with the army and grant no city
+b9b36e02	Becomes our vassal but is dissatisfied: Favor −10
+f402ada8	Provide money and grain and ask them to go elsewhere
 df5e4170	Grain −40, Coin −40
-045f94a0	Favor with him +10
-c8e56371	Take his weapons while he is weak
-fac44fc3	Half his men are yours
-84066cd8	Legitimacy −12; his house is finished
-2b1e85e0	Eldest son of Liu Biao, holding Jiangxia for himself
-cd53685d	Give him Grain and Coin, and send him elsewhere
+ed29fc68	Favor +10
+b3a20dd9	Disarm them while they are weak
+dfd4bdaf	Gain half their troops
+c4642c67	Legitimacy −12; their faction is dissolved
+2b1e85e0	Liu Biao's eldest son, independent in Jiangxia
+f11b1c40	Provide money and grain and ask him to move on
 c64d2abd	Grain −60, Favor with Liu Bei +10
-3ee71940	Ask only for supplies; live under no one's roof
+cd2885d6	Accept only money and grain and remain independent
 36aadd22	Grain +60, Prestige +3
 190a2cb5	Morale +8 across the army
 1a301030	Favor with Liu Biao −30
-584a1af3	{0} Tadun raids the border again and again, and more than a hundred thousand households of You and Ji have been carried off. {1}
-a8e69182	The last of the Yuan have fled north to the Wuhuan. 
-1494f4e2	7 in 10: Tadun is slain, his court is yours, Horses +20; the remnant submits as your vassal
-dd3824a5	Open border markets and marry the two houses
+bed9d995	{0}The Wuhuan chanyu Tadun has raided the border repeatedly and carried off more than one hundred thousand households from You and Ji. {1}
+65009071	The remaining Yuan forces have fled to the Wuhuan. 
+0ed20099	7 in 10: Tadun is slain and his court taken, Horses +20; the remnant submits as a vassal
+12b1cc0a	Open trade and arrange a marriage
 c90bc333	Coin −120, Horses +10
 7517fd80	Peace with the Wuhuan, Favor +40
 f7868c6e	{0} makes peace and trade with the Wuhuan
 454ccc82	fell at White Wolf Mountain
 70f2fd86	{0} climbs White Wolf Mountain, routs the Wuhuan and slays Tadun
-7c288af9	Liu Qi will not accept it: 5 in 10 that he holds Jiangxia for himself
+7c288af9	Liu Qi objects: 50% chance that he becomes independent in Jiangxia
 8638857c	Xiangyang and the fleet pass to {0}; Cai Mao, Kuai Yue and others go with them
-55a92c7c	Jiangling and the southern commanderies wait and watch, and are masterless
-eb01acae	Liu Qi will not yield. You go on under him and rise again from Jiangxia
-37d41060	Liu Cong surrenders Xiangyang to {0}; the commanderies of Jing wait and watch
-28cdb37d	Liu Biao is newly dead, and Liu Cong, listening to Cai Mao and Kuai Yue, offers up Xiangyang and the fleet. But Jiangling, Changsha, Wuling, Lingling and Guiyang each have a captain of their own. Their mouths say surrender and their gates stay shut, while the eldest son, Liu Qi, falls back on Jiangxia and refuses the order.
+68d1d1fe	Jiangling and the southern commanderies remain uncommitted and without a master
+3482d93e	Liu Qi refuses to surrender; continue under him from Jiangxia
+a0eb6fd4	Liu Cong surrenders Xiangyang to {0}; the commanderies of Jing remain uncommitted
+b3f37fbf	Soon after Liu Biao's death, Liu Cong followed the advice of Cai Mao and Kuai Yue and surrendered Xiangyang and the fleet. Jiangling, Changsha, Wuling, Lingling and Guiyang each have their own commander and have not yet complied. Liu Qi has withdrawn to Jiangxia and rejects the surrender.
 ddfb8d6f	Gain Xiangyang and the fleet of Jing
-96d20689	Jiangling and the south are masterless: your claim is made, but you must take them yourself
+f88417f3	Jiangling and the southern commanderies are without a master: claimed, but they must be taken
 642a216b	Jing Province Breaks Apart
-04680ff9	Liu Biao has died of illness. Liu Cong surrenders Xiangyang to {0}, and Liu Qi holds Jiangxia against him. The stores at Jiangling are heaped like hills and the four southern commanderies have no master. Whoever comes first will have them.
+377a0408	Liu Biao has died. Liu Cong surrendered Xiangyang to {0}, and Liu Qi holds Jiangxia in defiance. Jiangling contains large military stores, and the four southern commanderies are without a master.
 5bfae22f	Liu Qi holds Jiangxia for himself
-e441860f	Give up northern Jing and fall back on Jiangxia; for three years Overtures in Jing come easier
-c632c331	Leave the people, ride light, and race for Jiangling
-968c5f0d	6 in 10: reach Jiangling first and take its stores: Grain +200, Iron +10
-f3ce0abd	Jiangling already has a master; there is only Jiangxia
-01a488c8	Give up the counties of northern Jing
-523b94ea	Stand and fight to the death (fantasy)
-dd0ec753	Give up no city; morale +15 across the army, defence +20% (4 seasons)
+da50ef18	Give up the northern counties of Jing and withdraw to Jiangxia; Overtures in Jing are more likely to succeed for three years
+f32193a8	Ride ahead and seize Jiangling
+8b3d2683	60% chance: take Jiangling first and gain Grain +200, Iron +10
+8371e3db	Jiangling is already held; withdraw to Jiangxia
+3716f030	Give up the northern counties of Jing
+22059fc7	Stand and fight (alternate history)
+a7f9e5b3	Keep all cities; morale +15 across the army, city defense +20% (4 seasons)
 f7b8dd8c	The pursuers attack at once
 bdaecc12	Back to the River
-28ca64ef	Liu Bei will not retreat, and holds the walls to the death
+993ada9d	Liu Bei stands his ground
 c406efc8	Liu Bei rides light and reaches Jiangling first
-904d05bb	Lend Gong'an only, and keep Jiangling
+90f7d94e	Lend only Gong'an and keep Jiangling
 39e0c370	Gong'an passes to Liu Bei
 82374c43	Favor with Liu Bei +10
-1b9e66bd	Have old friends of Lu Su speak for us
-57a653e0	Ask for Gong'an alone; it will most likely be granted
-0b13a0ae	Better to win southern Jing than live on another's kindness
+edb2bc94	Ask Lu Su to mediate
+493dc0f0	Ask only for Gong'an, which will probably be granted
+f078fac8	Ask for nothing and take the south by force
 c4d0bdcf	Prestige +5; claim the southern commanderies of Jing
 1194028b	Sun Quan will not lend Gong'an
 983cda14	Sun Quan lends Gong'an to Liu Bei
 6d149a45	Zhang Song Proposes an Ally
-5628013f	{0}, and all Yi Province is uneasy. Zhang Song and Fa Zheng urge you to invite {1} into Shu as a shield. Huang Quan objects: "Treat him as a captain and he will resent it. Treat him as a guest, and one state cannot hold two masters." The clerk Wang Lei has himself hung head down from the province gate to protest.
+f1350288	{0}, and Yi Province is uneasy. Zhang Song and Fa Zheng recommend inviting {1} into Shu as an ally. Huang Quan objects: “Treat him as a subordinate and he will not be content; treat him as a guest and one state cannot hold two rulers.” The adviser Wang Lei has hung himself from the provincial gate in protest.
 7766e9c4	Welcome {0} into Shu
-1c39e166	{0} camps at Jiameng and holds the north against Zhang Lu
-0311fc84	Zhang Song and Fa Zheng may quietly lean toward him
-ecf6fd25	Borrow men and grain, but let no one through the pass
+8b8537e4	{0} is stationed at Jiameng to hold off Zhang Lu in the north
+3ec99c69	Zhang Song and Fa Zheng may secretly change sides
+1584445f	Accept troops and grain only and refuse entry
 8ad9723e	Coin −120, army +3 battalions
 3b94caeb	Huang Quan's Loyalty +5, Zhang Song's −20
-67839435	Shut the passes and dismiss Zhang Song
+67839435	Close the passes and dismiss Zhang Song
 3aac1539	Loyalty of Zhang Song and Fa Zheng −30
-788046f6	Zhang Song, aide of Yi Province, has come to Jing. All through the banquet he says nothing of his errand; only at parting does he unroll a map of the western rivers, with every pass, treasury and granary marked. "{0}. Men of sense are longing for a lord who can see." Fa Zheng, beside him, says the same.
-056ce820	Liu Zhang has Yi Province and neither the wit nor the will to keep it
-b957cb12	The master of Yi is old and his mind is clouded
-f5425722	Gain Jiameng as a foothold; raise 4 new battalions for the march
-d34fc38b	Alliance with Yi Province (which may one day be broken)
-473eaca4	Accept the map and reward Zhang Song richly
+dc22f84f	Zhang Song, an official of Yi Province, has come to Jing as an envoy. On leaving he presented a map of the west marking its terrain, passes, treasuries and granaries, and stated that {0}, and that its men of ability wish for an enlightened lord. Fa Zheng agrees.
+3dfdc75c	Liu Zhang is weak and unable to hold the province
+b957cb12	the ruler of the province is old and incapable
+24044726	Gain Jiameng as a base; 4 new battalions join the march
+d34fc38b	Alliance with Yi Province (it may be broken later to take Shu)
+473eaca4	Keep the map and reward Zhang Song
 d2c6a000	Claim Shu, Guanghan and Ba; attack +10% (12 seasons)
-b4c9ebde	Zhang Song's Loyalty −30; he may be turned later
-531390b0	To take a man's country without cause is not right
+ab9de504	Zhang Song Loyalty −30; he can be turned later
+8816460c	Decline to take a state that has done no wrong
 c11ae3a9	Legitimacy +5, Prestige +5
 d51ac367	The Map of the West
 fb04001f	Invited by Yi Province, {0} leads an army into Shu and camps at Jiameng
-e8c62506	Camped at Jiameng, you have been open-handed and have won the people's hearts. {0} Now Yi Province has ordered every pass to have no more dealings with you.
-b731b524	Zhang Song's brother Zhang Su, afraid of being dragged down with him, has informed, and Zhang Song is dead. 
+ee29b3a7	The army stationed at Jiameng has been winning the goodwill of the people. {0} Yi Province has ordered the commanders of the passes to cut off all contact.
+6225e23f	Zhang Song's brother Zhang Su, fearing punishment himself, exposed the plot, and Zhang Song was executed. 
 a5b149be	Break the alliance with Yi and go to war; Legitimacy −5
-a555d921	Keep faith and guard his northern gate
+c17320d3	Keep the alliance and continue to guard the north
 f39d5459	Legitimacy +5, Favor with Yi Province +20
-ddb6600b	Give back Jiameng and march home to the east
+7e295e66	Return Jiameng and march back east
 e5f799c5	Return Jiameng; Grain +150, Coin +100 as a parting gift
 2ebd2c59	Legitimacy +10, Prestige +8
 6f2b9a2b	{0} breaks with Yi Province and marches on Chengdu
-1b98fea4	You and Liu Zhang have drawn swords. {0} {1}
-21044193	Pang Tong lays out three plans. The best: pick the finest troops in secret and march day and night straight on Chengdu. The middle: lure out and kill the captains of the pass, take over their men, then turn on Chengdu. The least: withdraw to Baidi and wait. (In the Romance, Pang Tong takes a narrow path and is ambushed at Fallen Phoenix Slope.)
+5ec5afd1	Liu Bei is at war with Liu Zhang. {0} {1}
+1932a067	Pang Tong offers three plans. The best is to march on Chengdu day and night with picked troops. The second is to lure out and kill the commanders of the pass, take over their men and then advance. The third is to withdraw to Baidi and try again later.
 2bde8be8	The best plan: strike straight at Chengdu
 9974acef	The middle plan: kill the captains and take their men
 2f47d2c3	Jiameng garrison +3 battalions
 4e3224ec	Legitimacy −4
-da5b6a9f	The least plan: advance step by step, winning the towns on the way
-bcf0ae6c	For three years Overtures in Yi Province come easier
-1311e35d	The court's word no longer runs; every province and commandery is its own master, and the realm is divided from this day
-ad9efd1c	Chancellor
-52036092	The post the court first had in mind
-f1b2cbe3	Rich country close at hand
-d4762814	A border commandery with barbarian horse at its side, and the quickest road to glory
+823ceef2	The third plan: advance steadily and win over the districts on the way
+bcf0ae6c	Overtures in Yi Province are more likely to succeed for three years
+1311e35d	The court's authority collapses, the provinces and commanderies govern themselves, and the realm is divided
+c5104b53	The post the court first proposed
+436abcea	A prosperous district nearby
+6237983e	A border commandery close to the horse country, where military merit is easily won
 a6b69790	Populous and thriving
-17308e16	Zhang Jue has died of sickness at Guangzong. Outside the tent tens of thousands in yellow scarves kneel in the rain, chanting the Scripture of Great Peace he left them, their voices sinking lower and lower. Zhang Liang and Zhang Bao come out red-eyed and wait for your word. Hide it, or tell them? And where to go from here?
+c9761877	Zhang Jue has died of illness at Guangzong, and tens of thousands of followers kneel to chant the Scripture of Great Peace in mourning. With the Han army still besieging the city, Zhang Liang and Zhang Bao ask whether the death should be announced and who should lead the faithful.
 62693e1e	Mourn him before the host: the Yellow Heaven shall rise, and none will yield
 45fd4507	Zhang Liang or Zhang Bao succeeds
-15d6547c	The Han armies know their enemy is dead: attack +10% for a year
-9e72c41d	Tell no one, and hold council as usual
-a7585ecf	The army stays steady for now, but the secret will out: Prestige −5
-a410187c	Break into small bands and carry the teaching into the villages
+41c6bafa	The Han armies learn of his death: attack +10% for a year
+9e72c41d	Conceal the death and hold council as usual
+ed1b3f2f	The army stays steady for now; Prestige −5 when the news gets out
+a410187c	Disperse into small bands and preach in the villages
 1cc5323a	Manpower +8 battalions
 71544fcf	Striking in Mourning
 5972ed9c	Two Calls for Help
-d93574e6	Since the start of autumn both fronts have been crying for men. North of the River, Zhang Jue is newly dead, but Zhang Liang and Zhang Bao still hold Guangzong and Xiaquyang, and Huangfu Song means to close the ring. At Nanyang the Yellow Turbans cling to Wancheng; Zhu Jun has been two months before it, and there are voices at court saying he feeds the rebels on purpose. The few men you have would count on either side. An old villager has other advice: the roads are full of the homeless, so gather them up first.
-7e5f7812	North to Guangzong, to aid Huangfu Song
+db1f9ec9	Since autumn the court has been calling for troops on two fronts. In Hebei, Zhang Jue is dead, but Zhang Liang and Zhang Bao still hold Guangzong and Xiaquyang, and Huangfu Song intends to surround them. In Nanyang the Yellow Turbans hold Wancheng, which Zhu Jun has besieged for two months without success, to criticism at court. Refugees are also numerous and could be recruited locally.
+7e5f7812	March north to Guangzong to aid Huangfu Song
 4ae60e86	The main body marches to the walls of Guangzong
-29528499	One deed recorded (it will count when rewards are given)
+55fffd28	One merit recorded, to be counted when rewards are given
 bdf60f4b	Prestige +4, slight losses
-62401ba4	South to Wancheng, to aid Zhu Jun
+62401ba4	March south to Wancheng to aid Zhu Jun
 611a93c3	The main body marches to the walls of Wancheng
-0f7ce743	Gather the homeless here and make soldiers of them
+0f7ce743	Gather refugees locally and train them as soldiers
 c1158e92	Main body +2 battalions
 fc7aa957	No deed recorded
 49d3a1e8	{0} obeys the summons and marches {1}
 205278b2	north to Guangzong
 68154ad3	south to Wancheng
-569a8858	In the tenth month Huangfu Song struck by night and broke Zhang Liang at Guangzong: thirty thousand heads taken, fifty thousand drowned in the river. In the eleventh he killed Zhang Bao at Xiaquyang, and Zhu Jun too has stormed Wancheng. The remnants scatter into the hills, and will rise again one day. {0}
-b1a46eae	{0}, which you were besieging, opens its gates and is given into your charge.
+2fcc1948	In the tenth month Huangfu Song attacked by night and routed Zhang Liang at Guangzong, taking thirty thousand heads while fifty thousand drowned in the river. In the eleventh month he killed Zhang Bao at Xiaquyang, and Zhu Jun took Wancheng. Survivors scattered into the hills and later rose again. {0}
+7f4c5d82	{0}, under siege by our forces, has surrendered and is now in our charge.
 2a35b7bc	Gain {0}
-a7aadd2d	The court has emptied the realm of soldiers to crush you. Huangfu Song, Zhu Jun and Lu Zhi have joined their armies and storm the walls day and night, and Guangzong and Xiaquyang bear the brunt. There are three opinions in the camp, and for each of them someone is on his knees.
-63a97674	Leave the plain, enter the Taihang, and join Zhang Yan
-1c61b6e4	Zhang Yan is gone
+e8f00e8e	The court has gathered its armies against the movement. Huangfu Song, Zhu Jun and Lu Zhi have joined forces and attack day and night, with Guangzong and Xiaquyang bearing the brunt. Opinion in the camp is divided between fighting on, withdrawing west into the Taihang, and offering to surrender.
+63a97674	Abandon the plain and join Zhang Yan in the Taihang
+c8cf5671	Zhang Yan is no longer in power
 80929500	Alliance with Zhang Yan, who lends two battalions
-695b756d	Taking cities grows harder: attack −10% for two years, army grain −20%
-87e140fb	Send to surrender, and ask for a way to live
+b6be7d8c	Suited to defense: attack −10% and army grain −20% for two years
+79324793	Send envoys and surrender
 7bc0da0e	Become a vassal of the Han; peace with the court
 1a5c07b8	Legitimacy +15, Prestige −15
-9e226c09	The Zhangs' old followers are bitter: every officer's Loyalty −10
-d8494ee6	In the Fastness of Taihang
+95744515	The Zhangs' old followers are discontented: Loyalty −10 for all officers
+469af0f1	Holding the Taihang
 7cdf8736	The Yellow Turbans sue for peace; the court pardons them, and each band keeps where it stands
-e79dcde0	The Yellow Turban host is broken and the court weighs merit. Huangfu Song becomes General of Chariots and Cavalry on the Left, Zhu Jun on the Right. When your turn comes the Secretary opens his register: {0} battles won, {1} places taken, {2}; you may be granted {3}. Where you serve, you may say for yourself. The court will never again be so generous. After this, whoever wants land must win it.
-c76a048d	merit above all other captains
+2f78e757	With the main Yellow Turban armies broken, the court rewards merit. Huangfu Song becomes General of Chariots and Cavalry on the Left and Zhu Jun on the Right. Our army is credited with {0} victories and {1} places taken, {2}, and may be granted {3}, with the choice of post left open. This is the last large round of appointments; later expansion must rely on our own strength.
+c76a048d	first in merit among the commanders
 dfc73ac3	merit of a high order
 998339cc	some heads taken
 a273154d	a little service noted
@@ -292,497 +290,496 @@ a273154d	a little service noted
 b583a917	three places
 32a7dce4	four places
 214ea628	Take office as {0}
-d4e882e5	Decline the post and serve as a plain man
+d4e882e5	Decline the post and serve without rank
 fae4613e	Prestige +20, Legitimacy +8
-ebdeb019	Bold men flock to the name: main body +3 battalions, Coin +100
+c807ae3f	Volunteers arrive from all quarters: main body +3 battalions, Coin +100
 591e4615	Still not an inch of land
 c4125581	The court weighs merit, and {0} takes office as {1}
 0301f005	{0} declines all office
-5fefc945	An edict comes down: every man made an official for service in the field is to be weeded out. The Inspector arrives at your post, pleads illness and will not see you. He is waiting for a bribe.
-de565841	The lands given for your merit go back to the court
+13ec2e6d	By imperial edict, local officials appointed for military merit are to be dismissed. The inspector has arrived in the county and refuses to be seen on the pretext of illness, in expectation of a bribe.
+08fc2dea	The lands granted for merit revert to the court
 a3232211	Prestige +15, Legitimacy +5
-cf5d2461	The volunteers follow: main body +2 battalions; Zhang Fei's Loyalty +10
-1076d0ad	Keep your post
+cf5d2461	The volunteers follow: main body +2 battalions; Zhang Fei Loyalty +10
+1076d0ad	Keep the present post
 0efb8a7e	Coin −40, Legitimacy −5
-917c054e	Write to the court, set out your record, and ask to be examined
-81e04729	Even odds: keep your post, Prestige +8
-e26f6fb3	Even odds: called a quibbler, and the post is taken all the same
+7ecf6249	Submit a record of service and request a review
+52e7e099	50% chance: keep the post, Prestige +8
+efa65f1c	50% chance: the petition is rejected and the post is lost
 649b579a	Liu Bei sets out his record, and the court lets him stay
 2796663a	Liu Bei sets out his record in vain, and loses his post
 cbd897ce	West to Liang
-3baa9260	Bian Zhang and Han Sui lead tens of thousands of horse into the Three Adjuncts, and their fires have come close to the imperial tombs. Zhang Wen is made General of Chariots and Cavalry to take a hundred thousand men west, and your name is on the list. Longxi is a thousand li away and Qiang horsemen come and go like the wind; but every minister at court has his eyes on this war.
-a3b61920	March with them, and advance on Meiyang beside the generals
-dd16bdf5	Horses +6; lose a tenth of your men
-5cffc505	Serve alongside Dong Zhuo: Favor +10
-5992c6a4	Offer a plan: cut their grain and refuse battle
-58602b00	Prestige +12 if you have a fine strategist, +3 if not
+0bd916e5	Bian Zhang and Han Sui have led tens of thousands of cavalry into the Three Adjuncts and threaten the imperial tombs. The court has appointed Zhang Wen General of Chariots and Cavalry to lead more than one hundred thousand men west, and our army is among those called up. Longxi is distant, the Qiang cavalry are fast, and the campaign is closely watched at court.
+a3b61920	Join the campaign and advance on Meiyang
+d2d93cb3	Horses +6; the army loses 10%
+5ba6f88d	Service alongside Dong Zhuo: Favor +10
+9ceefdb0	Propose cutting their supply lines and avoiding battle
+2a6dce5d	Prestige +12 with a skilled strategist, otherwise +3
 f14f55ae	No losses
-53d18113	Say your own district is unsettled, and do not go
-769db26d	Support +6 in every city you hold
+b465f606	Cite unrest at home and decline the summons
+769db26d	Support +6 in every city held
 6fec6563	{0} follows Zhang Wen west to Liang
 db1e1566	The Battle of Shimen
-8d534dd2	At Shimen in the Dependent State you have crushed Zhang Chun and won back the captives. The enemy have left their wives and children and fled north across the frontier. Every man of the White Horse Volunteers begs to go on: three days more, they swear, and they will bring you Qiuliju's head. But heavy snow is coming beyond the wall, and the grain carts are three hundred li behind.
+db59de1e	Gongsun Zan has routed Zhang Chun at Shimen in the Dependent State and recovered the captives. The enemy abandoned their families and fled north across the frontier. The White Horse Volunteers ask to continue the pursuit, but heavy snow is approaching and the grain carts are three hundred li behind.
 1aa1fb02	Cross the frontier and hunt them down
 1254ce3e	Every Wuhuan army loses 30%, Prestige +12
-f61d18e9	6 in 10: surrounded in turn at Guanzi, and the main body loses 30%
-70056fc2	Stop while you are ahead, and settle the people
+f61d18e9	60% chance: surrounded at Guanzi, the main body loses 30%
+a3eda37f	Halt the pursuit and resettle the people
 c6f97b94	Prestige +6
-adac6994	Manpower +4 battalions, Support +5 in every city you hold
-6f5f8bdb	Send the captives home and make friends of Qiuliju
+adac6994	Manpower +4 battalions, Support +5 in every city held
+6f5f8bdb	Return the captives and make peace with Qiuliju
 77c78dbf	Peace with the Wuhuan, Favor +35
 e24fc2bc	Horses +8
-1bd2b2f1	There is talk at court: Legitimacy −4
-f544ad98	Gongsun Zan rides too deep beyond the wall, is surrounded at Guanzi, and comes home starving
+3e4abc7f	Criticism at court: Legitimacy −4
+f544ad98	Gongsun Zan advances too far beyond the frontier, is surrounded at Guanzi and returns when his grain runs out
 d5886513	Gongsun Zan runs down the Wuhuan beyond the frontier
 e27300ea	Changsha in Peril
-5c1b9f35	Ou Xing of Changsha calls himself General, has gathered more than ten thousand men and is storming the towns, while Zhou Chao and Guo Shi answer him in Lingling and Guiyang. No one at court will go: the road is long, the water is bad and there are few soldiers to send. The edict holds a single line: whoever pacifies Changsha shall be its Administrator.
-c28e6e70	Ask to go south and deal with the rebels yourself
-5d2ab238	The main body marches to Changsha. Its towns no longer answer to the court, and must be fought for
+0708b5fd	Ou Xing of Changsha has proclaimed himself general, gathered more than ten thousand men and taken several towns, and Zhou Chao and Guo Shi have risen in support in Lingling and Guiyang. The region is distant, troops are few, and no one at court has volunteered. An edict promises the office of Administrator of Changsha to whoever restores order there.
+c28e6e70	Volunteer to lead the campaign south
+de5ccd65	The main body marches to Changsha; its towns no longer obey the court and must be taken by force
 97621e20	Claim Changsha; attack +10% and siege +25% for two years
 c7c15f78	Recommend another man
 f4ebafb6	Recommend Sun Jian
 5dd35c7d	Prestige +4, Legitimacy +2
-d725eed3	Sun Jian leads the army south; Favor +25
-b3f68095	Ask the throne to remit the south's taxes and calm the people
+ce9b322c	Sun Jian leads the campaign; Favor +25
+b3f68095	Petition for tax relief in the south
 0a206073	Legitimacy +6
-1ce4989e	Coin −30 (to smooth the eunuchs)
+1ce4989e	Coin −30 (payments to the eunuchs)
 6ae4304a	By Edict Against Ou Xing
 9639d7d3	Ou Xing rises in Changsha; {0} is ordered south against him
-2b5b047e	Liu Yan, Minister of Ceremonies, has written to the throne. Bandits swarm on every side, he says, because Inspectors carry too little weight; let there be Governors instead. The court agrees, and Liu Yan and Liu Yu each receive a province. Your own man in Luoyang sends word: {0} is not yet settled, and a lord with a name and a full purse might well contend for it. A Governor's seal is only a title. Whether the men inside the walls respect it will depend on you.
+6990a860	Liu Yan, Minister of Ceremonies, has petitioned the throne to replace inspectors, whose powers are too limited, with governors. The court agrees, and Liu Yan and Liu Yu each receive a province. The governorship of {0} is still open and may be sought with money and Prestige. It confers only a title; whether the cities submit will depend on actual strength.
 753bf642	Spend money to be named to {0}
 2964835a	Coin −150, Legitimacy −3
 8397342f	Claim the three richest commanderies of {0}
-ec5534d1	For three years Overtures in {0} come easier
-c0e51ac4	Argue that Governors will grow too strong to check, and the plan should be dropped
-42adffa9	The court will not listen, but the scholars remember your name
-7191a807	Leave empty titles to others and mind your own ground
-673bcf46	Support +5 in every city you hold
+ec5534d1	Overtures in {0} are more likely to succeed for three years
+c0e51ac4	Argue that governors would be too powerful and oppose the proposal
+0ba311c9	The court does not agree, but the scholars approve
+ae3f56b1	Forgo the title and concentrate on administration
+673bcf46	Support +5 in every city held
 74f1131a	Coin +40
 e6c15093	{0} seeks the governorship of {1}
-f7aa61fc	Emperor Ling has set up the Eight Colonels of the Western Garden, with the eunuch Jian Shuo as Colonel of the Upper Army over them all. Yuan Shao commands the Central Army; {0}; Bao Hong and Chunyu Qiong are of their number. To enter the list is to stand close to the Son of Heaven. It is also to be seen by all the world standing beside a eunuch.
-bf7787da	you are to be Colonel Who Arranges the Army
-52d54d1b	one place on the list is still empty, and someone has mentioned your name
-88ff9978	Accept the post and make friends of the other colonels
-50b764cf	Favor +15 when you deal with Yuan Shao and Bao Xin later
-5fe1203d	Go through Jian Shuo and command one more guard regiment
+bde4aab9	Emperor Ling has created the Eight Colonels of the Western Garden under the eunuch Jian Shuo, Colonel of the Upper Army. Yuan Shao commands the Central Army, {0}, and the others include Bao Hong and Chunyu Qiong. Membership brings access to the emperor, but also the appearance of siding with the eunuchs.
+dc812a6e	Cao Cao is named Colonel Who Arranges the Army
+1f7e03c3	one place is still open and our name has been put forward
+88ff9978	Accept the post and befriend the other colonels
+769d8c41	Later Favor with Yuan Shao and Bao Xin +15
+812f8490	Cultivate Jian Shuo and command an additional guard unit
 48963220	Coin −80, Legitimacy −5
 b403e310	Main body +2 battalions of foot and 1 of horse
-94f01551	Plead the border's needs and go home to train your men
+94f01551	Plead duties on the frontier and return to train troops
 e02d9aec	Legitimacy +2
 f6d64e30	Claim Le'an and Jinan
-f0dae6a7	For three years Overtures in Qing Province come easier
+f0dae6a7	Overtures in Qing Province are more likely to succeed for three years
 17a82175	Manpower +6 battalions
-e65566b1	The General-in-Chief's Secret Letter
-53975f82	Emperor Ling is dead and the new Emperor is a child. General-in-Chief He Jin wants to destroy the eunuchs, but the Empress Dowager forbids it, so he means to call the border armies to the capital and frighten her. One of his secret letters has reached you. {0} The messenger is at the door, waiting for your answer.
-34c3562c	You write to the throne: "Your servant leads his men upon the road at once, as commanded." 
-9e0a62bb	Chen Lin and Cao Cao both say the same: for a few eunuchs one jailer is enough. Why summon generals? 
-ef5a713d	Muster today and march on Luoyang
-1eca96bd	The main body moves up close to Luoyang
-2e67af64	If Luoyang erupts in the autumn, you will be there
-d8351a46	Write back urging him to punish the ringleaders only and summon no one
-3da542a2	The better your strategist, the better the odds; if He Jin listens, Dong Zhuo never enters the capital
-5c780617	Stay where you are and put your own house in order
+43bb3149	A Secret Letter from the General-in-Chief
+72205dca	Emperor Ling has died, leaving a young successor. General-in-Chief He Jin wishes to destroy the eunuchs, but Empress Dowager He refuses, and he is secretly summoning regional commanders to the capital to put pressure on her. His letter has arrived, and the messenger awaits a reply. {0}
+ac4e02b2	Dong Zhuo has written to the throne: “Your servant now marches on Luoyang to the sound of bells and drums, and asks leave to arrest Zhang Rang and the others and cleanse the court of corruption.” 
+e314c6d2	Chen Lin and Cao Cao both object, arguing that a single jailer would suffice to deal with the eunuchs and that no outside generals are needed. 
+ef5a713d	Assemble the troops and march on Luoyang
+2448ecee	The main body moves up to Luoyang
+1e759fe6	If unrest breaks out in Luoyang in the autumn, our army can intervene
+09524cbf	Urge him to punish only the ringleaders and summon no troops
+2c3d10b4	The better the strategist, the higher the chance of success; if He Jin agrees, Dong Zhuo does not enter the capital
+24e44c8c	Take no part and attend to local affairs
 9c9aef24	Grain +60, morale +8 across the army
-a107ed21	What happens at Luoyang will not concern you
-e9a8c621	He Jin takes the advice of {0} and summons no outside armies
-94f4ed0a	{0} writes urging He Jin to summon no outside armies, and is not heard
+0a5be71c	No involvement in events at Luoyang
+002d2534	He Jin follows the advice of {0} and summons no outside troops
+210b59f1	{0} advises He Jin against summoning outside troops, without success
 176b7d17	Fire over Luoyang
-f99e524b	He Jin went into the palace alone, and his head came back over the wall. Yuan Shao and Yuan Shu set the Southern Palace alight and cut down every man without a beard. Zhang Rang has carried the boy Emperor and the Prince of Chenliu out by the north gate, toward the river. Your army is just outside the city. {0}
-7f651a10	To the west a great dust is rising: Dong Zhuo's men of Liang, making for the Mang Hills too.
-ac8a89d7	Ride through the night to the Mang Hills and bring the Emperor home
-79971884	Arrive first and Dong Zhuo is your enemy; arrive late and lose a fifth of your men
-17d60511	Enter the city, restore order, and gather the scattered Northern Army
+8530cee1	He Jin entered the palace alone and was killed by the eunuchs. Yuan Shao and Yuan Shu set fire to the Southern Palace and put more than two thousand eunuchs to death. Zhang Rang has taken the young emperor and the Prince of Chenliu out through the north gate toward the Yellow River. Our army is camped outside the city. {0}
+9da1b8ca	Dong Zhuo's troops from Liang are also approaching the Mang Hills from the west.
+8eccf07b	Ride to the Mang Hills overnight and recover the emperor
+264c68cc	Success makes an enemy of Dong Zhuo; failure costs 20% of the troops
+5510934d	Enter the city, restore order and absorb the scattered Northern Army
 cda91e9d	Main body +3 battalions of foot and 1 of horse
-1b51a99b	Seal the treasuries, save the archives, and withdraw intact
+f393b430	Seal the treasuries, secure the archives and withdraw
 3a407868	Coin +200, Learning +60
 4c8df245	{0} meets the Emperor in the Mang Hills and brings him home to Luoyang
-63034d86	{0} reaches the Mang Hills to find the Emperor already in Dong Zhuo's hands
-242a57da	He Jin entered the palace and was murdered by Zhang Rang and the eunuchs. Yuan Shao and Yuan Shu broke in and killed more than two thousand of them; Zhang Rang fled with the boy Emperor and drowned himself in the River. You met the Emperor in the Mang Hills and brought him into Luoyang, swallowed the troops of He Jin and his brother, then bribed Lü Bu to kill Ding Yuan and took his army as well. Every soldier in the capital answers to you. Whether that can be made into an empire depends on what you do next.
+339d8b1e	{0} reaches the Mang Hills after Dong Zhuo has already taken charge of the emperor
+277668b1	He Jin entered the palace and was killed by Zhang Rang and other eunuchs. Yuan Shao and Yuan Shu then led troops inside and put more than two thousand eunuchs to death, while Zhang Rang fled with the young emperor and drowned himself in the river. Dong Zhuo met the emperor at the Mang Hills and entered Luoyang, absorbed the troops of He Jin and his brother, and induced Lü Bu to kill Ding Yuan and bring over his army. All military power in the capital is now in Dong Zhuo's hands.
 3349436a	Gain the Luoyang country and the Son of Heaven
-171ef977	Prestige +15, Legitimacy −15; the East will certainly rise
-ad9aa0ff	Take the Emperor back to Hedong, and stay out of danger
-e70efa38	The Emperor goes with you to Hedong; Luoyang is left to the ministers
+e03801d2	Prestige +15, Legitimacy −15; the provinces east of the passes will rise
+b18dc619	Withdraw to Hedong with the emperor
+3dc3b26d	The emperor moves to Hedong; Luoyang is left to the ministers
 70132a93	Prestige +8, +2 battalions of horse
 11a29ea4	Dong Zhuo takes the Emperor back to Hedong
 b0bf88f3	He Jin Destroys the Eunuchs
-4d4de1ab	He Jin summoned no outside armies, and simply had the jailers seize Zhang Rang, Zhao Zhong and the other ringleaders. The eunuchs are dead and the Empress's kin stand alone. But there is no strong army at the capital, and the provinces no longer listen to the court.
+e08a95a2	He Jin summoned no outside troops and had only Zhang Rang, Zhao Zhong and the other ringleaders arrested. The eunuchs were executed and the empress's kin now dominate the court, but the capital has no strong army and the provinces increasingly ignore its orders.
 db03fe27	The Three Adjuncts Hold Out
-9963a11e	Around Chang'an stand thirty thousand men under Huangfu Song. His chief clerk Liang Yan urges him: "Take up the edict against the traitor, strike from the west while Yuan Shao strikes from the east, and Dong Zhuo is ours." There is an old grudge between you. The Son of Heaven is in your hands now. If a sheet of paper goes out in his name, will Huangfu Song accept it?
-2d19a4c7	Summon him to court by edict
-621bacc6	7 in 10: he obeys, and Jingzhao is yours
-884bc30e	Claim the Three Adjuncts; for three years Overtures in Sili come easier
-94061842	March through the passes and take Chang'an first
+4573b46d	Huangfu Song commands thirty thousand men in the Three Adjuncts and has an old grudge against Dong Zhuo. His chief clerk Liang Yan urges him to act on the edict against the traitor and join Yuan Shao in attacking from both sides. Dong Zhuo holds the emperor and can summon Huangfu Song to court by edict.
+97f1d44c	Summon him to court by edict
+bd2eb489	70% chance: Huangfu Song obeys and Jingzhao comes under our control
+884bc30e	Claim the Three Adjuncts; Overtures in Sili are more likely to succeed for three years
+94061842	Send troops through the passes and take Chang'an
 4078f141	Claim the Three Adjuncts; siege +25% for two years
 3f107e4a	Main body +2 battalions, Legitimacy −4
-b0dd83cf	Bend low and ask him to guard the passes with you
-4a25f8c5	Huangfu Song joins you, Legitimacy +5
+c257f5b1	Approach him with courtesy and ask him to help defend Guanzhong
+62941e47	Huangfu Song joins, Legitimacy +5
 56896df8	Claim the Three Adjuncts
 c3160131	Huangfu Song obeys the edict; Jingzhao passes to Dong Zhuo
 d11b9453	Huangfu Song pleads illness and ignores the edict
 65f08e72	Toward the Passes
-f64cee53	{0} From now on every commandery answers to itself. {1}, and what others hold is theirs. The cities the court has let fall belong to whoever comes first. What is your first step?
-e988a2b0	In the first month of 190 the East rises against Dong Zhuo and names Yuan Shao, Administrator of Bohai, its leader. Han Fu, Kong Zhou, Liu Dai, Wang Kuang, Zhang Miao, Qiao Mao, Yuan Yi, Bao Xin and Yuan Shu each lead tens of thousands. Dong Zhuo, with the Emperor in his grip, looks west to Chang'an. 
-719fe96e	The Son of Heaven is in your hands, yet his edicts carry no farther than the city gate. The lords of the East sit upon their armies, call themselves loyal subjects, and do not stir a foot. 
-be598777	The year is 190. The court's word no longer runs, and governors and administrators hold their ground as their own. 
-54c3459a	The {0} places you won are still yours
-f45ffb3f	You have not a single city
-11c70ecc	Spend the family fortune and raise volunteers
+afcbfc38	{0} The provinces and commanderies now govern themselves, and {1}. Cities the court can no longer control are open to whoever arrives first, and every party is deciding on its first move.
+8332ca08	In the first month of 190, the provinces east of the passes rose against Dong Zhuo and chose Yuan Shao, Administrator of Bohai, as their leader. Han Fu, Kong Zhou, Liu Dai, Wang Kuang, Zhang Miao, Qiao Mao, Yuan Yi, Bao Xin and Yuan Shu each command tens of thousands of men. Dong Zhuo holds the emperor and intends to move west to Chang'an. 
+bfaad060	The emperor is in Dong Zhuo's hands, but his edicts carry no further than Luoyang. The lords east of the passes keep their own armies and, though nominally loyal, wait on events. 
+be598777	In 190 the court's authority has collapsed, and governors and administrators each hold their own territory.
+7e97a1d6	the {0} places already taken remain ours
+81e510bb	our side holds no city
+11c70ecc	Spend the family fortune to raise volunteers
 65589dd5	Main body +4 battalions
-ccc1b9d3	Send letters to every province and declare your heart
+909ea354	Send a proclamation to the provinces
 da2cae26	Prestige +12, Legitimacy +6
 b215b5b4	Favor with the lords of the East +8
-a48687ad	Close the borders, calm the people, and strike root
-6c8bf349	Support +12 in every city you hold
+f49ea122	Close the borders and consolidate
+6c8bf349	Support +12 in every city held
 7b3f161c	Grain +120, Coin +60
-e5bbb682	Qiao Mao, Administrator of Dong, has forged a letter from the Three Excellencies and sent it to every province, listing the crimes of Dong Zhuo. The lords have met at Suanzao, raised an altar, smeared their lips with blood and chosen Yuan Shao to lead them. The leader's envoy has come to ask you to join in punishing the traitor. That same night another messenger arrives from Luoyang, with a seal of office from Dong Zhuo and a chest of gold.
-0575844e	Those who win merit against Dong Zhuo will be rewarded
+8b610310	Qiao Mao, Administrator of Dong, has issued a proclamation in the name of the Three Excellencies listing Dong Zhuo's crimes. The eastern lords have met at Suanzao, chosen Yuan Shao as leader and invited us to join them. Dong Zhuo has also sent an envoy, with a seal of office and gold.
+922d2ba6	Merit won against Dong Zhuo will be rewarded later
 d52c0f50	Grain +60
-a6c88e1c	Quietly take Dong Zhuo's seal, and offend neither side
+b45308f5	Secretly accept Dong Zhuo's seal and offend neither side
 2ced739b	Coin +150, Favor with Dong Zhuo +40
-a6c871b9	Legitimacy −8; 3 in 10 that word gets out, and Favor with the lords of the East falls by 20
-c16d8e28	{0} has secretly taken Dong Zhuo's seal; word gets out, and the East looks askance
-3bcc02af	Honours of the Campaign
-8e93dfa0	They have been drinking at Suanzao for a year, and few of them have seen blood. When Yuan Shao calls the lords to his tent to weigh merit, you have {0} victories and {1} places taken, and no one has the face to deny it. Several commanderies have lost their governors, and Yuan Shao will put your name forward for one, of your own choosing. This will happen only once. When the league breaks up, each man will have what he can take.
+0432eee9	Legitimacy −8; 30% chance of exposure, with Favor −20 among the eastern lords
+449efb6e	{0} has secretly accepted Dong Zhuo's seal; the matter is exposed and the eastern lords are displeased
+3bcc02af	Honors of the Campaign
+8fc3a2cb	A year after the league was formed at Suanzao, few of its members have fought. Yuan Shao now convenes the lords to weigh merit. Our army's {0} victories and {1} captures are undisputed. Several commanderies lack an administrator, and Yuan Shao offers to nominate us for one of our choice. This is the last round of appointments before the league dissolves.
 92c41dd3	Ask to be named {0}
-c067415d	Refuse posts handed round in private, and call on them to march again
+1e60f342	Refuse privately granted posts and call for a new advance
 d20dae2b	Prestige +18, Legitimacy +10
 1a2583ef	Main body +2 battalions, morale +10 across the army
 e407470d	For merit against Dong Zhuo, {0} receives {1}
 32ab2437	Designs on Ji Province
-d673dfac	{0} sends the others away and speaks: "Han Fu sits upon Ji Province with a million men under arms, and he is a coward. If we secretly invite Gongsun Zan south he will be terrified. Send a smooth talker then to show him where his interest lies, and Ye can be had without a blow. But Ji has nine commanderies, each with its own captain. To hold Ye is not to hold Ji."
-41c99ced	Invite Gongsun Zan south and send a persuader into Ye
-2e451df8	The other cities of Ji look to themselves: claim them, and for three years Overtures come easier
-657202dd	If it fails, Han Fu is on his guard: Favor −30
-9d4d4839	No tricks: march with banners flying
+f66987c6	{0} has asked for a private audience and advises that Han Fu, though strong in numbers, is timid. If Gongsun Zan is secretly invited south and a persuasive envoy follows, Ye can be taken without a fight. Each of the nine commanderies has its own commander, however, and holding Ye is not the same as holding Ji.
+41c99ced	Invite Gongsun Zan south and send an envoy to Ye
+7c771a51	The other cities of Ji remain independent: claim them; Overtures are more likely to succeed for three years
+01b178ee	On failure Han Fu is alerted: Favor −30
+e8fc61d5	Reject the scheme and march openly
 7e5a16b1	War with Han Fu
 d57ab08c	Siege +20% for two years, morale +10 across the army
-4ef63da6	Ally with Han Fu and fight Dong Zhuo together
+4ef63da6	Ally with Han Fu against Dong Zhuo
 0ac69066	Alliance with Han Fu, Favor +40
 c371dc37	Legitimacy +8, Grain +120
 ad956cbf	{0} allies with Han Fu
 675da746	Toward Ji Province
-df3329f0	{0} sends a persuader to Han Fu, who will not be persuaded
-6eae5c57	Han Fu yields Ye to {0}; the commanderies of Ji wait and watch
-359d25f7	Yuan Shao has used Pang Ji's plan, forced Han Fu out of Ye, and named himself Governor of Ji. Geng Wu and Min Chun drew their swords to bar the way, too late. The other commanderies of Ji have shut their gates and watch one another, none willing to bow first.
+f179d28a	{0} sends an envoy to Han Fu, who refuses
+9f3ab75c	Han Fu cedes Ye to {0}; the commanderies of Ji remain uncommitted
+1933c7b5	Following Pang Ji's plan, Yuan Shao has forced Han Fu to give up Ye and made himself Governor of Ji Province. Geng Wu and Min Chun drew their swords to stop him, without success. The other commanderies of Ji have closed their gates and have not yet submitted.
 53c1c6d1	Dong Commandery in Peril
-42795a67	Liu Dai quarrelled with Qiao Mao, killed him, and put Wang Gong in charge of Dong. More than a hundred thousand Black Mountain men under Yu Du and Bai Rao have poured in through the gap. Wang Gong cannot stop them, and beacons burn day after day below Puyang. The elders of Dong have sent to beg your help. Yuan Shao too sends word: drive them off, and he will put you forward as its Administrator.
-aba307fe	Enter Dong and meet Bai Rao at Puyang
+f6b73a9d	Liu Dai has killed Qiao Mao and placed Wang Gong in charge of Dong. Yu Du, Bai Rao and more than one hundred thousand Black Mountain men have taken the opportunity to invade, and Wang Gong cannot hold Puyang. The elders of Dong are asking for help, and Yuan Shao promises to nominate whoever repels the invasion as Administrator of Dong.
+aba307fe	Enter Dong and engage Bai Rao at Puyang
 cc38ea19	The main body loses 10%; the Black Mountain men are beaten back
-690c77ec	Puyang opens its gates; the other towns of Dong wait and watch (you claim them)
-12f7c673	Strike the Black Mountain lair with picked men, and lift the siege from afar
-cf758e89	The main body loses 20%, and Zhang Yan becomes your enemy
-b070f728	Prestige +14; seize the Black Mountain baggage: Grain +100, Horses 4
+b5d0d64b	Puyang submits; the other towns of Dong remain uncommitted (claimed)
+56a447d3	Strike the Black Mountain base to force them to withdraw
+cf758e89	The main body loses 20%; hostility with Zhang Yan
+be701983	Prestige +14; captured supplies: Grain +100, Horses 4
 c28e4b4a	Claim Dong
-a71fe389	Stay out of the mire, till the land and feed the men
+bff16e54	Stay out and farm to supply the army
 9cfe050c	Grain +100
 0037739f	Qiao Mao's old followers hold Dong for themselves
-b4a5218d	Liu Dai has killed Qiao Mao, Administrator of Dong. When the Black Mountain men invaded, Cao Cao beat Bai Rao at Puyang, and Yuan Shao has put him forward as the new Administrator.
+d5b575b5	Liu Dai killed Qiao Mao, Administrator of Dong, and the Black Mountain army then invaded. Cao Cao defeated Bai Rao at Puyang, and Yuan Shao nominated him as Administrator of Dong.
 eea41653	Yan Province Without a Master
-cfd0a322	The Yellow Turbans of Qing, a million strong by their own count, have flooded into Yan. Governor Liu Dai would not listen to Bao Xin, marched out rashly, and is dead. Chen Gong comes to you by night: "The province has no master and the roads are choked with rebels. If you will come, I will go and persuade the officials to receive you as Governor. But each commandery has its own mind. Whether they listen will depend on whether you can beat the Yellow Turbans." {0}
-1eea4977	Bao Xin, Chancellor of Jibei, also sends word that he will fight beside you.
-40e329f4	Accept the province and enter the Governor's seat
-8a750d43	Liu Dai's seat is yours; Chen Gong joins you
-c8413f38	The cities of Yan look to themselves: claim them, and for three years Overtures come easier
+f6ac7172	The Yellow Turbans of Qing, said to number a million, have entered Yan Province. Inspector Liu Dai ignored Bao Xin's advice, gave battle too soon and was killed. Chen Gong offers to persuade the provincial officials to accept a new governor. Whether the commanderies obey will depend on the outcome against the Yellow Turbans. {0}
+3fea4e29	Bao Xin, Chancellor of Jibei, has also sent word that he will join the fight.
+40e329f4	Accept the governorship and enter the provincial seat
+53a083d0	Gain Liu Dai's seat; Chen Gong joins
+034e1bf1	The cities of Yan remain independent: claim them; Overtures are more likely to succeed for three years
 5903fc57	War with the Qing Province Yellow Turbans
-c481e2f0	Titles can wait; beat the Yellow Turbans first
+2f60ede0	Defer the governorship and defeat the Yellow Turbans first
 88daf6c4	The main body loses 10%, Prestige +12, Legitimacy +5
-0eb59207	Chen Gong joins you; claim Yan Province
+0eb59207	Chen Gong enters our service; claim Yan Province
 984a0854	Legitimacy +8
 6859a273	Each commandery of Yan goes its own way
-c120b06a	Liu Dai has died at the hands of the Qing Yellow Turbans, and Chen Gong and Bao Xin have welcomed Cao Cao as Governor of Yan. Some commanderies open their gates and some shut them, so Cao Cao must fight the rebels with one hand and win hearts with the other.
-8a87fba5	You have driven the Yellow Turbans to the last extremity, and winter has come again. They drag their families with them, more than a million souls, three hundred thousand of them fit to fight. An old man with a yellow scarf stands at the camp gate with a letter: "Long ago at Jinan you broke down the altars. Your way was the way of the Great Unity of the Central Yellow. You seemed to understand; why are you now astray..." They would like to surrender, and are afraid you will bury them alive as Huangfu Song did.
-9a69bd10	Pick the best of them and form the Qing Province Army
-49ceb6d1	Main body +6 battalions of foot; army pay +8% from now on (six years)
+9dc0f357	Liu Dai was killed by the Yellow Turbans of Qing, and Chen Gong and Bao Xin welcomed Cao Cao as Governor of Yan. Some commanderies have submitted and others have refused, and Cao Cao is fighting the Yellow Turbans while bringing the province under control.
+881d0379	Since winter began the Yellow Turbans of Qing have been in severe difficulty, with more than a million men and women in their train, three hundred thousand of them fit to fight. A letter sent to the camp recalls that Cao Cao once destroyed altars in Jinan and finds this in keeping with the way of the Central Yellow. They are willing to surrender but fear a massacre.
+9a69bd10	Select the best and form the Qing Province Army
+586b48d0	Main body +6 battalions of foot; army pay +8% for six years
 413674b9	The Yellow Turbans disperse and their land is masterless
 0fdab34b	Manpower +4 battalions
-889079a8	Accept them all and give them fields
-5b528d4e	Population +1 in every city you hold, Grain −120
-b926d9e6	Give them grain and send them home
+9750f62d	Accept them all and settle them on farmland
+5b528d4e	Population +1 in every city held, Grain −120
+36c0c451	Supply them with grain and disband them
 a1421827	Grain −60, Legitimacy +5
 c06670d1	Main body +1 battalion
 b58252f3	died fighting to save Cao Cao
 8a6c7fce	Bao Xin, Chancellor of Jibei, falls in battle; his men go over to Cao Cao
 99080b8a	The Qing Yellow Turbans surrender to {0}
-fb4fbaf3	Cao Cao has chased the Yellow Turbans to Jibei and accepted the surrender of more than three hundred thousand. The best of them he has formed into the Qing Province Army.
-242c0c27	{0} to get there first: escort the Emperor into Luoyang and gain that one city
-aa85cc28	{0}: Han Fu gives up Ye, and Ju Shou, Tian Feng and their fellows come with the city
-e7ac1147	{0}: Lü Bu's whole army loses 40% and its morale collapses
-da0fed46	{0}: Lü Bu seizes the one city of Xiapi (the stronger its garrison, the safer it is)
-e8c05081	Liu Yu's old followers, sworn to avenge their lord
-14a1c1ec	Let the three brothers ride out to challenge him together
-4cf7eebf	Hua Xiong hears of it and stays behind the pass
+2fdce97f	Cao Cao pursued the Yellow Turbans to Jibei and accepted the surrender of more than three hundred thousand soldiers. The best were formed into the “Qing Province Army.”
+b93d2e02	{0} to arrive first: escort the emperor to Luoyang and gain the city
+18235257	{0}: Han Fu gives up Ye, and Ju Shou, Tian Feng and others join with the city
+8db422df	{0}: Lü Bu's army loses 40% and its morale collapses
+da0fed46	{0}: Lü Bu seizes Xiapi (a larger garrison makes this less likely)
+4ea81bfd	Former followers of Liu Yu, sworn to avenge him
+94872412	Send out all three brothers
+58f907f0	Hua Xiong avoids battle and stays behind the pass
 aa1b2b1d	Prestige +4; Loyalty of Guan Yu and Zhang Fei +5
-c9cfcefc	The main body uses the lull to drill: morale +10
-ca5fc9f5	Press the victory and kill Hua Xiong
-5d96f3a8	Take Hua Xiong alive and win him over (fantasy)
-67590e9a	5 in 10: Hua Xiong joins you
-386de999	If not, he slips away; Prestige +5
-e0235b55	Do not linger on a small victory; make straight for Luoyang
+17c68b24	The main body uses the time to drill: morale +10
+ca5fc9f5	Pursue and kill Hua Xiong
+957def7a	Capture Hua Xiong and recruit him (alternate history)
+67590e9a	50% chance: Hua Xiong joins
+1d049b6c	On failure he escapes; Prestige +5
+212fc7ea	Continue directly to Luoyang
 bedce184	Attack +10% for two years
 bf16d989	Claim Henan
 a16a5928	Hua Xiong escapes
-f89f7960	Sun Jian takes Hua Xiong alive and makes him his officer
+f89f7960	Sun Jian captures Hua Xiong and takes him into service
 f7227fab	Straight for Luoyang
-1b70a8c4	Shout across the lines and sow doubt in Lü Bu
+a058eec7	Call across the lines to turn Lü Bu against Dong Zhuo
 e20748e5	Lü Bu's Loyalty −15, Prestige +4
-8e8412b5	Avoid his edge and seize baggage in the confusion
+b61482e8	Avoid him and seize supplies in the confusion
 ddfae858	Grain +60, Iron +3
-8c7f15b0	Escort the Emperor west, and burn nothing
+8c7f15b0	Move the court west without burning the palaces
 e001f3ad	Legitimacy +2, Henan Support −10
-ff790506	The imperial clan and the ministers breathe more easily
-e6a1f41b	Legitimacy +3, defence +10% (8 seasons)
+015d1480	The imperial clan and the officials are reassured
+e6a1f41b	Legitimacy +3, defense +10% (8 seasons)
 78786987	Dong Zhuo escorts the Emperor west to Chang'an
-de6d80db	Send it back to the Emperor
+de6d80db	Return it to the emperor
 73aac6e6	Legitimacy +15, Prestige +8
-383a0b93	The loyalty of the Sun house is spoken of everywhere
+fb0c2327	The Sun family gains a name for loyalty
 6a9eb96d	Sun Jian returns the Imperial Seal to the Son of Heaven
-6f9a5484	Keep up the siege, give no chase, and take your time
-950f0cd0	Sun Jian lives; war with Liu Biao
+1f63ded5	Call off the pursuit and continue the siege
+d2a861a5	Sun Jian survives; war with Liu Biao
 4c9276d4	Siege +20% for a year
-d19ad9c5	The men tire before strong walls: main body morale −10
+7937f80b	The long siege tires the troops: main body morale −10
 6d0cea58	Siege of Xiangyang
-c68b2b5f	Send to Liu Yu, and strike from both sides
+c68b2b5f	Contact Liu Yu and attack from both sides
 a71f9310	Favor with Liu Yu +25; Favor between Gongsun Zan and Liu Yu −30
-bebd253c	Defence +15% for a year
+bebd253c	Defense +15% for a year
 ecd21f0f	A Firm Line, Waiting
-9179a277	Strike first and seize Wang Yun (fantasy)
+f3f43048	Arrest Wang Yun first (alternate history)
 dc0b39a6	Wang Yun dies in prison, Legitimacy −8
 b9d9bd3a	The scholars of Chang'an turn away: Loyalty of Han ministers −15
-69f7e13e	6 in 10 that Lü Bu takes fright and flees
+a8ed6c30	60% chance: Lü Bu flees in fear
 6f9bd9ec	died in prison
 35bf9a1d	Wang Yun is thrown into prison, and Lü Bu takes fright and flees
-e16ffe3f	Liu Yu's hatred of you has grown day by day, and now he comes against you with a hundred thousand men. He knows nothing of war. He even orders his soldiers: "Harm no one else. Kill only Gongsun Zan." You raise a few hundred men who do not care if they live, set fires with the wind behind you and drive straight through his lines, and at Juyong you take him alive. The people of You line the road to watch the prison cart go by, and no one makes a sound.
-1ec37c6e	Behead Liu Yu in the marketplace of Ji
-a6211e96	Gain only the commandery of Ji; Support −20, Legitimacy −10
-c7a49814	Xianyu Fu gathers the old followers, holds Yuyang and swears revenge
-34634927	The Wuhuan and the Xianbei become your enemies
-17450f7f	Hold him at Ji, make him sign your memorials, and command in his name
+e8be3a1f	The feud between Liu Yu and Gongsun Zan has deepened, and Liu Yu has marched against him with one hundred thousand men. He has little knowledge of war and ordered his soldiers: “Harm no one else. Kill only Bogui.” Gongsun Zan recruited a few hundred picked men, set fires with the wind behind him, broke through Liu Yu's lines and captured him at Juyong.
+1ec37c6e	Execute Liu Yu in the market of Ji
+fbc5b7c5	Gain only the commandery of Ji; Support −20, Legitimacy −10
+7e68b4b0	Xianyu Fu gathers Liu Yu's followers, holds Yuyang and vows revenge
+5d92a4d6	Hostility with the Wuhuan and the Xianbei
+6ddd0add	Hold him at Ji and govern You Province in his name
 e33a6eb9	Gain the commandery of Ji, Legitimacy −4
 85d7d7f0	Claim the commanderies of You; for three years Overtures there come easier
-b93e90f9	The other cities of You look to themselves
+18b95e27	The other cities of You remain independent
 d81cf3ee	Legitimacy +8, Prestige +8
 2a8a7421	Gongsun Zan has killed Liu Yu; Xianyu Fu rises at Yuyang to avenge him
 0891278d	Gongsun Zan holds Liu Yu at Ji and commands You Province in his name
-49d6ccbc	Liu Yu, Governor of You, marched against Gongsun Zan without knowing how to make war. He was beaten, taken at Juyong, and beheaded in the marketplace of Ji. He had been good to the people, and all the north grieves for him. Xianyu Fu, Yan Rou and others have gathered his old followers and sworn revenge.
-7ba078f5	Gain the one city of Shouchun and move your seat there; claim Jiujiang and Lujiang
-b0d0d33e	For three years Overtures in Yang Province come easier
-3aef5de3	The cities of Nanyang are left masterless
-ec2177e4	Hold Nanyang and set its government to rights
+0c141b8b	Liu Yu, Governor of You Province, attacked Gongsun Zan, but his inexperience led to defeat. He was captured at Juyong and executed in the market of Ji. He had governed with kindness and good faith, and many people in the north wept for him. Xianyu Fu, Yan Rou and others have gathered his followers and vowed revenge.
+7ba078f5	Gain the one city of Shouchun and move the seat there; claim Jiujiang and Lujiang
+b0d0d33e	Overtures in Yang Province are more likely to succeed for three years
+602f8fff	The cities of Nanyang are left without a master
+ec2177e4	Hold Nanyang and reform its administration
 134831ac	Nanyang Support +12
 1f2c9803	Coin −60, Prestige −3
-89395410	Go north again and wipe out the shame of Kuangting
+cc19b55b	March north again against Cao Cao
 2fcf2964	Morale +10 across the army, attack +10% for a year
 4cd4d7cd	Grain −80; the main body loses 10%
 e1518129	The Shame of Kuangting
-518a0ac5	Yuan Shu, camped at Fengqiu, was routed by Cao Cao at Kuangting. He has abandoned Nanyang, fled to Jiujiang, killed Inspector Chen Wen of Yang and seized Shouchun. Wancheng and the country round it no longer have a master.
-c41e2e0e	The captains of Mount Tai, holding Langya for themselves
+beacb278	Yuan Shu camped at Fengqiu and was defeated by Cao Cao at Kuangting. He abandoned Nanyang, fled to Jiujiang, killed Chen Wen, Inspector of Yang Province, and seized Shouchun. The area around Wancheng is without a master.
+c41e2e0e	The Mount Tai commanders, independent in Langya
 d07b51d0	Dong Zhuo's old officer, fallen out with Li Jue
 a37cc459	Yuan Shu's old officer, Administrator of Lujiang
-6b522a67	{0} has plotted with Zhang Miao, Administrator of Chenliu{1}, and they have welcomed Lü Bu as Governor of Yan. Every city without a strong garrison has thrown open its gates. Xun Yu and Cheng Yu hold Juancheng, and with Fan and Dong'e three towns are left. Three times a day they send to beg you to turn back.
-ea4f5644	You are away with the army, and Chen Gong, left in charge of Dong,
-205a6344	You are away with the army, and someone 
-5a9d84bd	The ungarrisoned cities of Yan go over to Lü Bu, and he makes war on you
-802c0aff	The war of vengeance goes on; morale +5 across the army
-ce5b5687	Write in haste to Zhang Miao of old friendship
-8e7dcaf1	Coin −80; Zhang Miao wavers, and about half the cities hold for you
-2850e7f3	Lü Bu makes war on you; Zhang Miao helps neither side
-8b626b26	Zhang Miao and Chen Gong turn and welcome Lü Bu, and every undefended city of Yan answers
-0bfb1a11	With Cao Cao away at war, Chen Gong and Zhang Miao have turned against him and welcomed Lü Bu as Governor of Yan. Every city without a garrison has gone over. Xun Yu and Cheng Yu still hold Juancheng, Fan and Dong'e.
-62215cc3	Locusts came, the people starved, and after a hundred days face to face you and Lü Bu both drew off. Next year, when the wheat is ripe, you advance again and camp between Dingtao and Juye. Lü Bu comes on with more than ten thousand men. You hide your best troops behind the dyke and leave a few weary-looking ones in front of it, and Lü Bu, scornful, rushes in...
-f1ede57f	Follow the victory: siege +30% for a year, though each city must still be taken
-b129a753	Cut all the wheat and starve him
+31916490	{0} has conspired with Zhang Miao, Administrator of Chenliu{1}, to welcome Lü Bu as Governor of Yan, and the lightly held cities have followed. Xun Yu and Cheng Yu hold Juancheng, which with Fan and Dong'e remains loyal, and they urge the main army to return.
+55f17946	While the main army is away, Chen Gong, left in charge of Dong,
+e75f2519	While the main army is away, an officer in the province 
+64407a27	The ungarrisoned cities of Yan go over to Lü Bu, who declares war
+802c0aff	The war of vengeance continues; morale +5 across the army
+9be09387	Write to Zhang Miao and appeal to old friendship
+8a08bff7	Coin −80; Zhang Miao hesitates, and about half the cities stay loyal
+3483f5d3	Lü Bu declares war; Zhang Miao stays neutral
+e851b3c7	Zhang Miao and Chen Gong defect to Lü Bu, and the undefended cities of Yan follow
+13cdde18	While Cao Cao was away with the army, Chen Gong and Zhang Miao defected and welcomed Lü Bu as Governor of Yan. Most cities without a garrison followed. Xun Yu and Cheng Yu have held Juancheng, Fan and Dong'e.
+a7523717	Locusts destroyed the crops, and Cao Cao and Lü Bu withdrew after facing each other for more than a hundred days. When the wheat ripened the next year, Cao Cao advanced to Dingtao and Juye, hid his best troops behind the dike and showed the enemy only weak ones. Lü Bu is advancing carelessly with more than ten thousand men.
+9a179c04	Siege +30% for a year; the cities must still be taken one by one
+8a7a46e3	Harvest the wheat and cut off his supplies
 9e6c595d	Lü Bu's stored Grain halved, morale −20 across his army
-e13b0d59	Your Grain +60; Support −6 in the cities of Yan you hold
-be654877	Hold the walls and wait for a change
+0e02f5ad	Our Grain +60; Support −6 in the cities of Yan we hold
+be654877	Hold the walls and wait
 5d9facc8	Morale +10 across the army
 55dc2912	Victory at Dingtao
 dc52436a	Cao Cao routs Lü Bu at Dingtao and Juye
-bd65afa2	Cao Cao laid an ambush behind the dyke, drew Lü Bu into it, and broke him between Dingtao and Juye. Lü Bu has lost nearly half his men, and in Yan Province the tide has turned.
+8c81902d	Cao Cao drew Lü Bu into an ambush behind the dike and defeated him at Dingtao and Juye. Lü Bu lost nearly half his army, and the situation in Yan has been reversed.
 c166034a	Li Against Guo
-d80b2ac4	{0} and Guo Si share the rule of Chang'an, brothers by day and each with his own devil by night. Guo Si's wife, sure that he strays when he dines abroad, picks a black bean out of a dish and calls it poison. He swallows dung-water to purge himself, and from that hour they are enemies. Fan Chou has already died of suspicion, Zhang Ji watches from outside with his army, and in the city a measure of millet costs five hundred thousand coins.
-28fbe584	Strike first and carry the Emperor into your camp
-06be8fc9	Guo Si holds Zuopingyi, Hongnong and more on his own, and makes war on you
-b6c2b265	Zhang Ji leads his men east, and the cities he leaves are masterless
-06f4eee9	Exchange hostages, divide the land, and make peace
-e781a255	Guo Si holds Zuopingyi and more on his own; 8 seasons of truce
+822b76eb	{0} and Guo Si rule Chang'an together in mutual suspicion. Fan Chou has been killed, and Zhang Ji is away with his army. Guo Si's wife, who suspected his visits, claimed that the food served to him was poisoned, and the two have broken with each other. Grain in the city costs five hundred thousand coins a measure, and famine is severe.
+28fbe584	Strike first and seize the emperor
+1fc723df	Guo Si holds Zuopingyi, Hongnong and other districts and declares war
+cbcacb27	Zhang Ji leads his men east, and the cities he leaves are without a master
+abf3c352	Exchange hostages and divide the territory
+717f702f	Guo Si holds Zuopingyi and other districts; truce for 8 seasons
 c64215a6	Coin −100, Legitimacy +2
-3614e5b0	Invite Guo Si to a banquet and kill him (fantasy)
-05b96697	5 in 10: Guo Si dies and his men are yours, but your officers are chilled (Loyalty −12)
-2c2fcc34	If not: Guo Si takes half the cities and makes war on you
+0d155750	Kill Guo Si at a banquet (alternate history)
+ff8db14b	50% chance: Guo Si dies and his troops are absorbed; officers are alienated (Loyalty −12)
+dac337dc	On failure: Guo Si takes half the cities and declares war
 f8d2cc6b	was killed at a banquet
-72a5a1cc	Li Jue and Guo Si turn on each other, and Chang'an is thrown into chaos
-4f63caf0	Li Jue and Guo Si have fallen out. One has carried off the Emperor, the other holds the ministers, and for months they have fought inside Chang'an, with the dead counted in tens of thousands. Zhang Ji has led his men east, and no one guards the cities they once held beyond the passes.
+72a5a1cc	Li Jue and Guo Si fight each other, and Chang'an falls into disorder
+c5d204bd	Li Jue and Guo Si have fallen out. One has seized the emperor and the other holds the ministers hostage, and months of fighting in Chang'an have killed tens of thousands. Zhang Ji has led his men east, and the cities they held beyond the passes are undefended.
 46266632	Xu Province in Peril
-230bafe0	To avenge his father, Cao Cao has stormed more than ten cities, and where he passes neither dog nor fowl is left. The Si River is choked and has stopped flowing. Tao Qian has fallen back to Tan and sends out three messengers in a single day{0}. To go is to stake your own life for another man's city.
-b8d3d194	; Kong Rong writes too, and says that the only man who can save Xu is one who does not fear Cao Cao
-3f0fb9d9	Lead your army to the rescue
-f3f244b4	The main body marches to Xu; Tao Qian gives you 4 battalions of Danyang men
-3d2b6eec	If you hold few cities, you may borrow Xiaopei for quarters
-7ceca4db	Prestige +10, and the people of Xu remember what you did
-2b2f3cf8	Write to Cao Cao and urge him to stop
-3bc256c1	3 or 4 in 10: both sides lay down arms, Prestige +10, and Xu remembers it
-4b24d90f	If he will not listen: Cao Cao's Favor −10
-ef012cfd	The road is long and your men are few; you cannot help
+b1a90a96	To avenge his father, Cao Cao has taken more than ten cities in Xu Province, with massacres so great that the Si River was blocked. Tao Qian has withdrawn to Tan and is sending repeated appeals for help{0}. Relieving Xu Province means war with Cao Cao.
+82340104	, and Kong Rong has also written to urge intervention
+3f0fb9d9	Lead the army to the rescue
+70f58cd8	The main body marches to Xu; Tao Qian provides 4 battalions of Danyang troops
+781c91e5	A lord with few cities may be quartered at Xiaopei
+4e4edbef	Prestige +10, and the people of Xu are grateful
+ad5e56f6	Write to Cao Cao and urge him to withdraw
+3b3a7a96	30–40% chance: both sides stop fighting, Prestige +10, and the people of Xu are grateful
+6180ef7e	If he refuses: Cao Cao Favor −10
+99edfa4b	Decline: the distance is too great and the troops too few
 8471310a	Grain +40
 d34d9759	{0} writes to Cao Cao, and he calls off the war on Xu
 5ae8de23	{0} leads an army to save Xu{1}
 85428418	Liu Bei to the Rescue
-eb387923	Besieged by Cao Cao, Tao Qian has begged for help on every side. Liu Bei has come with a thousand men and some mixed tribal horse from You. Tao Qian has given him four thousand men of Danyang and quartered him at Xiaopei.
-a7fab526	Tao Qian is gravely ill and tells his aide Mi Zhu: "No one but {0} can give Xu Province peace." When he is dead Mi Zhu leads the officials and people out to meet you. You decline: "Yuan Shu is close by at Shouchun. His house has given five Excellencies in four generations. Give the province to him." Chen Deng answers: "Yuan Shu is arrogant and proud, and no man to settle a broken age." {1} Yet Zang Ba sits in Langya, and the captains of the commanderies bow with their mouths and reckon with their hearts.
+d6ea15c2	Attacked by Cao Cao, Tao Qian appealed for help on all sides. Liu Bei came with a thousand men and some tribal cavalry from You, and Tao Qian gave him four thousand Danyang troops and quartered him at Xiaopei.
+2e720a3e	Tao Qian has died, telling his aide Mi Zhu that no one but {0} could bring peace to Xu Province. Mi Zhu has led the officials and people out in welcome. The province was first to be offered to Yuan Shu at Shouchun, but Chen Deng objects that he is too arrogant to govern in a time of disorder. {1} Zang Ba holds Langya, and the attitude of the other commanderies is unclear.
 e31b569a	this man
-38a44305	Kong Rong says it as well: "Is Yuan Shu one to forget his house for his country? He is a dry bone in a tomb. Pay him no mind!" 
+12202849	Kong Rong adds: “Is Yuan Shu a man who would forget his family out of concern for the state? He is a dry bone in a tomb and not worth a thought.” 
 7861d4e8	Accept the governorship and enter Xiapi
-9c10f9c7	Gain Xiapi and its country and move your seat there; Mi Zhu and Chen Deng join you
-90e0e4e8	The other commanderies wait and watch: claim them, and for three years Overtures come easier
-7b9ec9c5	Zang Ba holds Langya for himself
+9c10f9c7	Gain Xiapi and its country and move the seat there; Mi Zhu and Chen Deng enter our service
+ba70ee7f	The other commanderies remain uncommitted: claim them; Overtures are more likely to succeed for three years
+7b9ec9c5	Zang Ba becomes independent in Langya
 0b1d9b16	Favor with Yuan Shu −30
-c7381b9c	Set up Tao Qian's son and stand at his side
-09f6683e	Xu Province becomes your vassal and stays whole
+c7381b9c	Install Tao Qian's son and serve as his adviser
+f5bd653c	Xu Province becomes a vassal with its territory intact
 3de2c4ce	Prestige +10, Legitimacy +12
-3bf6525a	Mi Zhu joins you
+3bf6525a	Mi Zhu enters our service
 8e9ddc8c	Prestige +15, Legitimacy +8
 44d048e6	Tao Shang
 00829cf3	Tao Qian's eldest son
 cbac82eb	Tao Qian is dead; {0} enters Xiapi as Governor of Xu
-e9d128c6	On his deathbed Tao Qian said that no one but Liu Bei could give Xu Province peace. Mi Zhu and Chen Deng have led officials and people to welcome Liu Bei into Xiapi. Zang Ba keeps to Langya, and the commanderies wait and watch.
-57b1983d	{0} The Yellow Turbans He Yi, Liu Pi, Huang Shao and He Man each lead tens of thousands in Runan and Yingchuan. They answered to Yuan Shu once, and to Sun Jian after him. Xu Chu, a giant of Qiao, has walled in several thousand families and stands guard over them. Hearing that you are coming, he offers to show you the way.
-43e9f747	Kong Zhou, Inspector of Yu, is old and sick, and {0} no longer obeys. 
-670280e6	Yu Province has long been without an Inspector. 
-c957ee28	March into Yingchuan and break the Yellow Turbans
+631a1337	Tao Qian has died, having declared: “No one but Liu Bei can bring peace to this province.” Mi Zhu and Chen Deng led the officials and people in welcoming Liu Bei to Xiapi. Zang Ba holds Langya, and the commanderies are waiting on events.
+f9954b05	{0} The Yellow Turban leaders He Yi, Liu Pi, Huang Shao and He Man each command tens of thousands of followers in Runan and Yingchuan. They first supported Yuan Shu and later Sun Jian. Xu Chu of Qiao, who protects several thousand families in a walled settlement, offers to guide the army.
+935fb87d	Kong Zhou, Inspector of Yu Province, is old and ill, and the orders of {0} are not obeyed. 
+670280e6	Yu Province has long been without an inspector.
+c957ee28	March into Yingchuan and defeat the Yellow Turbans
 8fcbd2c5	Claim Yingchuan and Runan; attack +10% and siege +25% for two years
-69ec1f3f	Court the great families, and take it slowly
-73af239d	For three years Overtures in Yu Province come easier
+04663c5c	Win over the great families first
+73af239d	Overtures in Yu Province are more likely to succeed for three years
 64096304	Legitimacy +4, Coin −50
-b36e9989	No time for the south; tend the farms
+5f6d9fd5	Do not advance south; attend to the military farms
 b7dcfccc	Grain +120
 4ae77db7	Toward Yu Province
 e754fb84	Cao Cao marches into Runan and Yingchuan against the last Yellow Turbans
 4916f7b7	Cao Cao Enters Yu Province
-ce509266	Cao Cao has marched into Runan and Yingchuan and beheaded the Yellow Turban chief Huang Shao; He Yi has surrendered with all his men. Xu Chu of Qiao has come to him with his whole clan. In every town of Yu people are uneasy.
-f74f7abc	Lü Bu gives up what is left of Yan (now masterless) and moves to Xiaopei
-a1040b97	Give him Grain and Coin and point him elsewhere
+ccdf772c	Cao Cao marched into Runan and Yingchuan and killed the Yellow Turban leader Huang Shao, and He Yi surrendered with his followers. Xu Chu of Qiao joined with his clan. The commanderies of Yu are not yet settled.
+ce990d03	Lü Bu gives up his remaining land in Yan (now without a master) and moves to Xiaopei
+cf0830b8	Provide money and grain and ask him to go elsewhere
 67c1746c	Grain −50, Coin −50
 d085ad3c	Favor with Lü Bu +10; he stays in Yan
 4f62df23	Zhang Fei's Loyalty +8
-43859bf8	Trust Zhang Fei, and do not turn back
-f5309ec0	If nothing happens, Zhang Fei's Loyalty +10
-013e29e8	Put Chen Deng in charge and call Zhang Fei to the army
-3393e541	Still 2 in 10 that Lü Bu succeeds
+cf886631	Trust Zhang Fei and continue the campaign
+5789e581	If nothing happens, Zhang Fei Loyalty +10
+c51773c6	Put Chen Deng in charge and recall Zhang Fei to the army
+3393e541	Lü Bu still has a 20% chance of success
 0516fa97	Zhang Fei's Loyalty −10, main body morale +5
 2c1c9ec8	Lü Bu Takes Xiapi
-0bc38ea2	Deserted by all, Yuan Shu dies vomiting blood, and each city south of the Huai looks to itself
-5b3da885	Once he had made himself Emperor, Yuan Shu lived more lavishly than ever, and his followers fell away. He tried to go north to Yuan Tan, found the road barred, and turned back for Shouchun. At Jiangting he sat down on a bare bed and asked the kitchen for a bowl of honey water, and there was no honey. "That I, Yuan Shu, should come to this!" he cried, and died vomiting blood. {0} The cities south of the Huai have no master. Whoever comes first will have them.
-e9ac1618	His followers have taken his wife and children to Liu Xun, Administrator of Lujiang. 
-3e5ab40a	The cities south of the Huai are masterless: you have claimed the commanderies near you
+0bc38ea2	Deserted by his followers, Yuan Shu dies vomiting blood, and the cities south of the Huai are left to themselves
+20a5de6f	After claiming the throne, Yuan Shu grew more extravagant and his followers deserted him. He tried to go north to Yuan Tan, found the road blocked and turned back toward Shouchun. At Jiangting he asked for honey water and there was none. “Has Yuan Shu come to this?” he exclaimed, and he died vomiting blood. {0} The cities south of the Huai are without a master.
+a6e6fdfc	His followers took his wife and children to Liu Xun, Administrator of Lujiang. 
+42419803	The cities south of the Huai are without a master: the commanderies nearby are claimed
 6715f40f	The Drowned City
-f31a1ec0	Lü Bu {0}is in league with Yuan Shu and troubles your border year after year. You have led the army yourself to the walls of {1}. Lü Bu, beaten in every battle, has shut himself in, and the city is strong and will not fall. Your men are worn out and you think of going home. Xun You and Guo Jia object: "Lü Bu is brave and has no plan. He has lost three battles, and the edge is off him." Better to cut the river and let it in.
-f8c35fc7	Cut the banks and drown the city
-189b28f9	8 in 10: Hou Cheng, Song Xian and Wei Xu open the gates and Lü Bu is taken. You gain this city; the others are masterless
-5d2a4a5c	City population −2; if it fails, main body morale −20
-d751ae6d	Shoot letters over the wall and offer rewards to his officers
+08a1268a	Lü Bu {0}is allied with Yuan Shu and a constant threat on the border. Cao Cao has led the army in person and besieged {1}, where Lü Bu has withdrawn after several defeats. The city is strong, the troops are exhausted, and Cao Cao considers returning. Xun You and Guo Jia point out that Lü Bu is brave but no strategist and has lost three battles, and propose diverting the river to flood the city.
+543f3030	Flood the city
+cd4789e0	80% chance: Hou Cheng, Song Xian and Wei Xu surrender the city and Lü Bu is captured; gain this city, while the others are left without a master
+ca0a0a25	City population −2; on failure main body morale −20
+cea9053f	Shoot letters into the city offering rewards to his officers
 e1676c07	Coin −100, war with Lü Bu
-45ce42c4	Zhang Liao or one or two others come over; morale of Lü Bu's garrison −25
+96579a3b	One or two officers such as Zhang Liao defect; morale of Lü Bu's garrison −25
 573cb07e	Morale +10 across the army, Grain +40
 35e5262b	{0} comes out and surrenders
 09842cce	Cao Cao besieges Lü Bu without success
-7daf6c39	Cao Cao drowns the city; Lü Bu's officers open the gates and he is taken
-fc864f3e	Cao Cao cut the banks and let the river in. After a month and more, Lü Bu's officers Hou Cheng, Song Xian and Wei Xu bound Chen Gong and led the garrison out. Lü Bu climbed the White Gate Tower, saw there was no way through, and gave himself up.
+4a858295	Cao Cao floods the city; Lü Bu's officers surrender and he is captured
+b6d54ece	Cao Cao diverted the river to flood the city. After more than a month Lü Bu's officers Hou Cheng, Song Xian and Wei Xu bound Chen Gong and surrendered with their men. Lü Bu climbed the White Gate Tower, saw how closely he was surrounded, and gave himself up.
 ebcab4a3	Gongsun Zan burns himself to death; gain his seat and its country
 747255b3	The main body loses 10%, Prestige +15
-3ad99ea2	The other cities are masterless: claim them, and for three years Overtures in You come easier
-49ac058e	Send word that his life will be spared
-fe28a55b	3 in 10: Gongsun Zan submits as your vassal
-cae661ef	If he refuses, his officers lose heart: Loyalty −15
-e06c3f48	Surround him and simply wait
+a65c521f	The other cities are left without a master: claim them; Overtures in You Province are more likely to succeed for three years
+47b5368e	Offer to spare his life if he surrenders
+774084bd	30% chance: Gongsun Zan submits and becomes a vassal
+1490ce89	If he refuses: his officers lose heart, Loyalty −15
+f2b915b0	Surround the fortress and starve it out
 40610a3e	Gongsun Zan's stored Grain halved, morale −15 across his army
-cb0a1865	Yuan Shao besieged Yijing and dug beneath its towers until they fell one after another. Gongsun Zan saw that the end had come, killed his sisters, wife and children, and set fire to himself. The commanderies of You have no master now, and all of them are waiting to see.
+0906731a	Yuan Shao besieged Yijing and destroyed its towers by tunneling and fire. Certain of defeat, Gongsun Zan killed his sisters, wife and children and burned himself to death. The commanderies of You are without a master and waiting on events.
 5a6fdd23	Courting Zhang Xiu
-4e791265	Yuan Shao and Cao Cao are locked together, and both have sent to win over Zhang Xiu at Wancheng. Jia Xu does the sums for him: the side with fewer men will prize us more, and the side that wants the whole realm will set a private grudge aside. {0}
-0d1842c7	Zhang Xiu killed your son, and everyone about you is waiting to hear what you will say.
-3be4a628	Your envoy too has reached Wancheng, and Jia Xu, smiling, pours him a cup of tea.
-891207d1	Receive him with honour and join the two houses by marriage
-f2515e53	7 in 10: Zhang Xiu submits as your vassal
+f98c7e8e	Yuan Shao and Cao Cao face each other, and both have sent envoys to win over Zhang Xiu at Wancheng. Jia Xu holds that the side with fewer men will value them more, and that a leader with ambitions for the realm can set aside a private grudge. {0}
+46b5481d	Cao Cao lost his son Cao Ang in the fighting at Wancheng, and his officers are waiting for his decision.
+9cc8d65a	Our envoy has also reached Wancheng and been received by Jia Xu.
+3f61be19	Treat him with courtesy and arrange a marriage
+cbc3e67b	70% chance: Zhang Xiu submits and becomes a vassal
 0be25f1e	Promise him high office and rich pay
 adda61a0	Coin −160, Prestige +3
-5f9d2122	5 in 10: Zhang Xiu submits as your vassal
-52777cf5	A turncoat is no man to plan with
-70720d6d	Zhang Xiu will most likely go to another
+2d5bf9d8	50% chance: Zhang Xiu submits and becomes a vassal
+3a2456e7	Make no offer to a man who changes sides
+871ed0f0	Zhang Xiu will probably join another side
 3c22d501	On Jia Xu's advice, Zhang Xiu submits to {0}
-c9121932	Yuan Shao sent to win Zhang Xiu, and Jia Xu answered the envoy before the whole hall: "Go back and tell him: a man who cannot make room for his own brother, can he make room for the heroes of the realm?" Zhang Xiu took his advice and brought all his men over to {0}.
-eb6f1a83	{0} {1} without an heir, and the old followers of {2} bring the seal to {3}
-2b0c17ba	{0} {1} and left no one to follow. Officers and clerks have talked it over and come to you with the seal, the maps and the registers. {2}
-077eec21	But the captains elsewhere do not all answer to them. Beyond the country round the seat, every town has shut its gates and is waiting to see.
-9fff0f35	Take the seal and treat the old followers well
-f32d4669	Gain the seat of {0} with its commandery, and its people of talent
-1762d6bc	The other cities are masterless, to be won over or taken
-efd18538	The garrison ahead is too strong; halted for support
-15558cd4	Morale is low; halted to rest
-8435cda1	Supplies have failed; halted to forage
-18abff78	The road for {0} to {1} is cut; halted where it stands
+36e91e99	Yuan Shao sent an envoy to recruit Zhang Xiu, and Jia Xu answered in front of all: “Go back and give Yuan Shao our thanks. If he cannot make room for his own brother, can he make room for the leading men of the realm?” Zhang Xiu followed his advice and submitted to {0}.
+eb6f1a83	{0} {1} without an heir, and the officers of {2} have submitted to {3}
+337c693a	{0} {1}, leaving no heir. After consultation the officers have come to submit with the seal and registers. {2}
+6d8cf806	The cities beyond the capital are held by their own commanders, who have not submitted.
+4d2c96b1	Accept and provide for the officers
+81c1d3da	Gain the capital commandery of {0} and its officers
+af0cfc41	The other cities are without a master and can be won over or taken
+518f60d3	The garrison ahead is too strong; halted to await support
+99fa8a13	Morale is low; halted to rest
+b8a4a7b7	Supplies have run short; halted to resupply
+c33b7059	{0} has found the road to {1} closed and halted in place
 308b8950	An army
 af4f016e	{0} reaches {1}
-32cbc047	Claim {0}; for two years Overtures there come easier
+9f856c09	Claim on {0}; overtures there succeed more easily for two years
 66034a37	It already has a master
-9dcb756a	Must border your own land
-19118891	Your last envoy was turned away; try again in {0} seasons
-73cbf0ac	This season's envoy has gone elsewhere
-4849b762	The province leans to you
+8b9889ed	Must border our territory
+b3616f99	The last envoy was refused; available again in {0} seasons
+2ed1abfd	An envoy has already been sent elsewhere this season
+c2573863	Popular support in the province
 36df6d27	Troops on the border
-4945980c	The same commandery has joined you
+4945980c	The same commandery has already come over
 96037f89	A gift for calming the people
 8455ff68	A people beyond the pale
-d15cc903	The elders of {0} open the gates and join {1}
-a31ddabf	Overtures to {0} fail; the city shuts its gates
+444f3820	The people of {0} have opened the gates and submitted to {1}
+0b372a0b	Overtures to {0} have failed; the city refused the envoy
 3a986755	{0}{1} may be won over
 a53d75c7	 and others ({0} in all)
 6e312f72	Guest of {0}
-f0cc76c9	Host's trust {0}. Open to see whether you may take leave, stand alone, or supplant the host.
+007c430e	Host's trust {0}. Tap to see whether taking leave, independence or supplanting the host is possible.
 5f5a61e5	{0} to {1}
 8e5ad83f	This army
 26c6411d	, by way of {0}{1}, which must fall
 e47ea57d	 and more ({0} in all)
-b822af15	, through friendly land all the way
+1537c922	, through our own or allied land all the way
 986b2ca2	March
-e289478b	All armies here
-edcdb604	Take the {0} other armies quartered here along.
+a8fe4172	All armies here
+9f3ec467	Sets out together with the {0} other armies stationed here.
 e4e4f516	View the place
-143e1b80	The tribe has its own chiefs and takes no orders.
-a4b269ec	The city has no master; its garrison keeps the gates shut.
+929a0014	The tribe is led by its own chiefs and takes no orders.
+fced69d3	The city has no master, and its garrison keeps the gates shut.
 8222102f	Recall the envoy
 57092306	Send Overtures
-baa0ee45	The envoy is on the road; an answer by season's end
+3929b6d2	The envoy has left and will report at season's end
 10acad89	Take Leave
-30441dbe	Return the city and go with your own men
+7bc58244	Return the city and leave with one's own troops
 f937b536	Stand Alone
 d2f9be48	Supplant the Host
 92e8afbf	Within reach: {0}
 60ae4476	Seek Shelter
-3d77290c	Bring your city over and serve him
+e06d3dda	Submit with the city and take on the host's assignments
 4264be7f	Borrow {0} for quarters
 21bd01a7	On the march to
-46d7abac	 · {0} stages left
 0e3e8026	, {0} cities must fall
-282ca67c	Tap a distant city on the map to send this army there.
+3976139f	Tap a distant city on the map to send this army there.
 ef33a12f	Guest of 
 82b42346	· host's trust
-5a0216d2	Use a template to raise a whole army at once. Select an army and tap a distant city on the map, and it will walk there stage by stage.
-eef5d050	Masterless Cities
-db97f6ef	Many cities have no master, and beyond the frontier there are tribes who answer to no one. Open the panel of one that borders you and you may Send Overtures: spend some Prestige and Coin, and have an answer by season's end. Or simply march. The higher your Prestige and the better a province thinks of you, the better the odds.
-c8e1ee55	From here history unfolds: Zhang Jue dies this autumn, Liang rises in the winter, and next spring the court weighs merit. That is the only great reward it will ever give: one to four places by your record in the field, and you choose where. After that no one hands you cities. Events bring only openings: friends inside the walls, a just cause, reinforcements, people who come to join you.
-803872c7	If You Have No City
-f1dfa8a0	To lose your cities, or to have none, is not the end. Open another lord's panel and Seek Shelter: borrow a border town for your men and run his errands. When you have the Prestige and the soldiers, take leave, stand alone, or supplant your host. In the spring of 190 Dong Zhuo ruins the court, the East takes up arms and the realm divides, and you must raise a banner of your own.
+45fa91c0	A template raises a whole army at once. With an army selected, tap a distant city on the map and it marches there stage by stage.
+eef5d050	Unclaimed Cities
+f4527f81	Some cities have no master, and independent tribes live beyond the frontier. Those that border our land can be sent overtures, which cost Prestige and Coin and are decided at season's end, or be taken by force. Higher Prestige and support in the province improve the odds.
+8ca3f033	Events now follow history: Zhang Jue dies in the autumn of 184, Liang Province revolts in the winter, and the next spring the court rewards service with one to four territories of the player's choice. No later event grants cities outright; events only provide opportunities such as supporters inside a city, a cause for war, reinforcements or new officers.
+0e765b61	Without a City
+7054120f	The game continues without a city. “Seek Shelter” in another realm's panel provides a border town for the army in return for service; with enough Prestige and troops, one can take leave, declare independence or supplant the host. In the spring of 190, as Dong Zhuo controls the court and the east rises against him, Liu Bei becomes an independent power.
 67c7b0e6	Long March
-44b6947d	Select an army, then tap a distant city. The army walks one stage each season until it arrives. It passes straight through your own land and your allies'. Enemy or empty cities in the way must be taken; if it is too weak, its morale too low or its supplies cut, it waits outside. Order it to hold at any time.
+1c1f76b8	Select an army and tap a distant city; the army advances one stage each season until it arrives. It passes freely through our own and allied land. Enemy and empty cities on the way must be taken first, and the army halts outside them if it is too weak, its morale too low or its supplies cut. It can be ordered to hold at any time.
 40c00a6f	Overtures
-b6984c75	Masterless cities and the tribes beyond the frontier need not all be won by the sword. Open one that borders you and send an envoy with [[prestige|Prestige]] and [[coin|Coin]]; the answer comes at season's end. Prestige, [[legit|Legitimacy]], a claim and troops on the border all help, and a strong garrison hurts. The more you win over in two years, the higher the next will price itself. You have one envoy a season, and a city that turned him away may be asked again after a year.
+7c635e66	Masterless cities and tribes beyond the frontier can be won without war. Choose one that borders our land and send an envoy at a cost in [[prestige|Prestige]] and [[coin|Coin]]; the result comes at the end of the season. Prestige, [[legit|Legitimacy]], a claim and troops on the border improve the odds, and a strong garrison lowers them. The more places are won within two years, the more the next one costs. One envoy may be sent each season, and a place that has refused may be approached again after a year.
 380facc7	Guest Army
-77bd5a66	With no city, or only one, you may Seek Shelter from another lord's panel. He will usually lend you a border town, and every few seasons he gives you an errand: bandits, grain, a border to hold, an embassy. Do them well and the host's trust deepens. Later you may take leave, stand alone, or [[usurp|supplant the host]].
-b38fe877	After six seasons as a guest, with the host's trust at 45, you may seize up to three of his cities near you. It turns on whose name stands higher, whose army is stronger and whether the host is old. Win or lose, it means war with him and a heavy loss of Legitimacy.
+36f737d5	A realm with no city, or only one, may seek shelter from another through that realm's panel. The host usually provides a border town and every few seasons assigns a task: fighting bandits, moving grain, defending a city or going on an embassy. Completing tasks raises the host's trust. Later the guest may take leave, declare independence or [[usurp|supplant the host]].
+20c9b88c	After six seasons as a guest, with the host's trust at 45, up to three of the host's nearby cities may be seized. Success depends on the Prestige and troops of both sides and on the host's age. Whatever the outcome, war with the host follows, with a heavy loss of Legitimacy.
 a7731886	Chancellor of {0}
 9dc40e33	Magistrate of {0}
 c54d385c	Constable of {0}
 9286b961	Tao
 7ff4bc8c	Chen Gong welcomes {0} as master of Yan Province
-f192edd2	Liu Dai falls in battle; {0} marches against the Yellow Turbans
-a9ae4d7b	{0} comes of age and enters service beside the father
+f192edd2	Liu Dai is killed; {0} marches against the Yellow Turbans
+b3cb351f	{0} has come of age and entered service
 88631ee1	{0} comes to offer service

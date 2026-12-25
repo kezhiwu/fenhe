@@ -1,24 +1,25 @@
 # Fenhe 《分合》
 
-**A turn-based grand strategy game of the late Han and Three Kingdoms (184–280 CE), designed for an iPhone held sideways.**
+**A grand strategy game of the late Han and Three Kingdoms (184–280 CE), played on a day-by-day calendar and designed for an iPhone held sideways.**
 
-> *The empire, long divided, must unite; long united, must divide.* — the opening line of *Romance of the Three Kingdoms*, from which the game takes its name.
+> *The empire, long divided, must unite; long united, must divide.*
+> The opening line of *Romance of the Three Kingdoms*, from which the game takes its name.
 
-**[▶ Play in your browser](https://kezhiwu.github.io/fenhe/)** · [Download](../../releases/latest) · [How it was made (design log)](docs/PROCESS.md) · [中文说明](README.zh-CN.md)
+**[▶ Play in your browser](https://kezhiwu.github.io/fenhe/)** · [Download](../../releases/latest) · [Design log: how it was made](docs/PROCESS.md) · [中文说明](README.zh-CN.md)
 
-![Fenhe — the main map in Chinese and English](docs/img/hero.webp)
+![The main map in Chinese and in English](docs/img/hero.webp)
 
-*Fenhe* is a portfolio project, not a commercial release. It is a complete, playable prototype ("greybox"): three historical start dates, one map that runs from Han China out to Rome and Japan, hundreds of historical figures with their own careers, painted scenes for the great events, and a full English mode alongside the original Chinese.
+*Fenhe* is a portfolio project, not a commercial release. It is a complete, playable prototype: three historical start dates, one map that runs from the Atlantic to Japan, 82 playable realms with a mission tree each, several hundred historical figures with painted portraits, and a full English version beside the original Chinese.
 
 | | |
 |---|---|
-| **What** | Single-player turn-based grand strategy; a PvE historical fantasy, not a history simulator |
-| **Platform** | Web build for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
-| **Status** | Playable prototype v2.4: three scenarios, start to finish, in Chinese and English |
-| **Scale** | 319 places · 406 named characters · over 230 scripted events, 98 with a painted scene · 7,541 interface and content strings |
-| **Timeline** | Concept from 20 November 2026; built 14–16 and 21–22 December 2026, in ten phases and more than 30 playable builds |
-| **My role** | Game, systems and interface designer and writer; I wrote the requirements and accepted every build |
-| **Code** | TypeScript, Preact and SVG, written with an AI coding assistant from my specifications |
+| **What** | Single-player grand strategy; a historical fantasy played against the computer, not a history simulator |
+| **Platform** | Web build laid out for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
+| **Status** | Playable prototype v3.0: three scenarios, start to finish, in Chinese and English |
+| **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,055 interface and content strings |
+| **Timeline** | Concept from 20 November 2026; built 14–16 and 21–24 December 2026, in fifteen phases and more than 40 playable builds |
+| **My role** | Designer of the game, its systems and its interface, and lead on the writing; I wrote the requirements and accepted every build |
+| **Code** | TypeScript, Preact, SVG and Canvas, written with an AI coding assistant from my specifications |
 
 ---
 
@@ -41,144 +42,205 @@
 
 ## Play it
 
-![The title screen in Chinese and English](docs/img/title.webp)
+![The title screen in Chinese and in English](docs/img/title.webp)
 
 - **In the browser, nothing to install:** <https://kezhiwu.github.io/fenhe/>
 - **Download:** the latest [Release](../../releases/latest) has a zip named `fenhe-play-….zip`. Unzip it and double-click `index.html`. If portraits or fonts do not appear, `HOW-TO-PLAY.txt` inside explains how to start it from a local web server instead.
-- **Language:** the game opens in Chinese if your browser is set to Chinese and in English otherwise. Switch any time under *Settings* (设置) → **中文 / English**; the choice is remembered.
-- **Best on:** a phone in landscape, or a desktop browser window about 844 × 390. Mouse hover and touch long-press both open the tooltips.
-- **First game:** choose *Tutorial* — Liu Bei in 184, fifteen guided steps.
+- **Language:** the game opens in Chinese if the browser is set to Chinese and in English otherwise. It can be switched at any time under *Settings* (设置) → **中文 / English**, and the choice is remembered.
+- **Screen:** a phone in landscape, or any desktop browser window; the stage is 844 × 390 and scales to fit. Mouse hover and touch long-press both open the tooltips.
+
+**A first campaign in five steps**
+
+1. *New Campaign* → *The Battle of Guandu* (year 200) → *Cao Cao* → difficulty *At Ease* → *Begin*.
+2. Press **Advance** or the space bar to let the days run. Keys `1`–`4` set the speed, and `N` runs to the next event. Orders can also be given while the calendar is paused.
+3. The calendar stops when there is a decision to make: an event, a council before a battle, the result of a battle.
+4. Open **Aims** at the left edge to see the mission tree. A mission with a green frame is ready.
+5. Hover over (or hold a finger on) any number, name or button for an explanation. Underlined words inside it open the next one.
 
 ## The game in one minute
 
-You rule one of the warlords of the late Han. Each turn is one season. You manage commanderies and counties, keep the great clans of your court content, appoint officers, hear your advisers out, research statecraft, march armies along supply lines, choose how the big battles are fought, scheme, make peace — and live through the historical events of the age as choices.
+The player rules one realm: a warlord of the late Han, or one of 57 peoples and states beyond its borders, from Goguryeo and the Xiongnu to the Kushans, Parthia and Rome. The work is to govern commanderies and counties, keep the great clans of the court content, appoint officers, raise and marry off children, research statecraft, march armies along supply lines, choose how the large battles are fought, make peace, and decide the turning points of the age.
 
-- **Three start dates.** 184 (the Yellow Turban Rebellion, you are still a Han official), 190 (the coalition against Dong Zhuo), 200 (the Battle of Guandu). Play on to 280, or bring the age to a close earlier; either way the court historians give you a posthumous name and a verdict drawn from how you actually ruled.
-- **One map without edges, 319 places.** 104 commanderies, 76 counties, 12 passes, 6 forts and 121 places beyond the frontier. The map scrolls left and right without end. Eighteen frontier peoples and oasis states act as powers of their own, from the Xiongnu and the Qiang to the Shanyue, Goguryeo and Kucha, and twelve distant realms, among them Wa, Funan, Kushan, Parthia and Rome, can be reached by envoys who travel the road stage by stage and may not come back.
-- **406 named characters**, each with a painted portrait, who are born, take office, change sides, swear brotherhood, fall out, die and are succeeded. Sons born during a game get faces that age with them. Abilities follow a written rubric based on the *Records of the Three Kingdoms* and the fame of each person in the *Romance*.
-- **History as skeleton, the *Romance* as branches.** More than 230 scripted events — Guandu, the Three Visits, the Red Cliffs, the Empty Fort — appear as A/B/C decisions whose odds are shown before you choose ("odds eight in ten"). Events open doors rather than hand out provinces: Liu Bei gets his claim to the west only if the conditions are met, and has to win the land himself.
-- **Battles you can put a hand to.** Before a major siege your officers hold a council: seven ways to attack and six to defend, each with its conditions, its odds and a guess at what the other side will do.
-- **Systems.** Supply lines; negotiated peace terms and a threat score; two proposals a season from your advisers; five great clans and sixteen edicts; salt, iron, horses, silk and copper; trade routes; thirteen wonders; 36 technologies over 12 tiers; twelve idea groups; 111 missions; twelve great state works for the late game. A lord who loses his last city can live on as someone's guest and begin again.
+![The whole map at one scale, from Rome to Japan](docs/img/world-en.webp)
 
-**Where the design comes from.** The core loop draws on Paradox-style grand strategy — time advancing season by season, many systems running at once — and on the technology tree of the *Civilization* series. Both were localized to the late Han: the **commandery–county system** (郡县制) as the unit of rule, **court factions** (朝堂集团) as the internal politics, and **A/B/C event choices** (甲乙丙) for historical turning points.
+- **Three start dates.** 184 (the Yellow Turban Rebellion), 190 (the coalition against Dong Zhuo) and 200 (the Battle of Guandu). A campaign runs to 280 at the latest and can end earlier. At the end, court historians give the ruler a posthumous name and a verdict based on the decisions of that campaign.
+- **One map without edges.** 525 places, 281 of them outside Han China, drawn at one scale. The map scrolls east and west without end.
+- **82 playable realms.** 25 powers of Han China across the three starts, and 57 frontier and overseas realms with their own titles, offices, troops, places and stories.
+- **One mission tree for each realm.** Between 31 and 131 missions, divided into volumes, with exclusive branches, crises, hidden missions and explicit endings. Rewards are mainly permanent claims and permanent modifiers.
+- **760 named characters** who are born, take office, marry, change sides, swear brotherhood, fall out, die and are succeeded. Abilities follow a written rubric based on the *Records of the Three Kingdoms* and the fame of each person in the *Romance*.
+- **History as the skeleton, the *Romance* as branches.** 595 scripted events (Guandu, the Three Visits, the Red Cliffs, the Empty Fort and others) appear as A/B/C decisions whose effects and odds are shown before the choice. Events open possibilities and do not hand out provinces: Liu Bei receives a claim to the west only if the conditions are met, and still has to take the land.
+- **Battles with a council.** Before a major battle the officers meet: seven ways to attack and six to defend, each with its conditions, its odds and the scouts' estimate of the enemy's answer.
+- **Cities that can be entered.** Each place is a painted, moving scene with walls, fields, workshops, travelers, weather and nightfall, in which plots are improved and buildings raised.
+- **Other systems.** Supply lines; negotiated peace terms and a threat score; proposals from advisers; five great clans and sixteen edicts; salt, iron, horses, silk and copper; trade routes; thirteen wonders; 36 technologies in 12 tiers; twelve idea groups; twelve great state works; three difficulty levels.
+
+**Where the design comes from.** The core loop draws on Paradox-style grand strategy (time that moves forward with accounts settled month by month and season by season, and many systems running at once) and on the technology tree of the *Civilization* series. Both were localized to the late Han: the **commandery–county system** (郡县制) as the unit of rule, **court factions** (朝堂集团) as internal politics, and **A/B/C event choices** (甲乙丙) for historical turning points.
 
 ## Information design and user experience
 
-The central design problem: a strategy game of this size has hundreds of people, 319 places, eleven resources and a dozen interacting systems, and it has to fit a phone screen held sideways (844 × 390 points). Nothing here is decoration; every rule below came from a specific problem found while playing.
+The central problem: a strategy game of this size has hundreds of people, 525 places, eight resources and more than a dozen connected systems, and all of it has to fit a phone screen held sideways (844 × 390 points). Each rule below came from a specific problem found while playing.
 
-![Nested tooltips](docs/img/tooltip.webp)
+### Structure: where things are
 
-**1. One map, many lenses.** The map is the home screen and the only place the world is drawn. Everything else is a lens over it: one drop-down switches map modes (realms, development, population, support, diplomacy, supply, trade routes), and all tabs open as a sheet that slides over the map instead of replacing it.
+**1. One map, several lenses.** The map is the home screen and the only place where the world is drawn. One drop-down switches between seven map modes (realms, development, population, support, diplomacy, supply, trade routes). Pages open as sheets that slide over the map and do not replace it.
 
-**2. Eleven pages, four doors.** The original bottom bar had eleven buttons. They are now four groups in the lower left, each a single character a Chinese reader understands at a glance — **政 Realm, 军 War, 人 People, 略 Plans** — and a sheet shows only its group's tabs. The four doors map to the four questions a ruler asks: *how is my land, how are my armies, who serves me, where am I going.* When a twelfth page was added later, the screen did not have to change.
+**2. Thirteen pages behind five doors.** The first interface had a bar of eleven buttons. The pages are now grouped behind five buttons at the left edge, each named with a single character in Chinese: **志 Aims, 政 Realm, 军 War, 人 People, 略 Plans**. They match the questions a ruler asks: where the realm is going, how the land is doing, how the armies are doing, who serves, and which policies to pursue. A sheet shows only the tabs of its own group, so a new page usually leaves the main screen unchanged.
 
-**3. A hierarchy of numbers.** Four primary resources (grain, coin, manpower, prestige) are large in the top bar with their seasonal change; four secondary ones (iron, horses, learning, legitimacy) are small. Engine values are converted at display time into the units of the period — men, bushels of grain, strings of cash — at historical scale (Yuan Shao fields about 100,000 men at Guandu), and never shown with decimals. English uses compact forms (2,660k) where the Chinese uses 万.
+**3. The map decides what to leave out.** Fog of war hides foreign troops beyond sight. Labels have levels of detail: provinces at a distance, commanderies closer, counties only near. The name of a realm is laid along the main axis of its territory; where several warlords share a small area, names are rotated, reduced, moved or finally hidden, and never overlap.
 
-**4. Probabilities in words.** Odds are written the way a court adviser would say them — **胜算八成, "odds eight in ten"** — instead of "success rate ≈ 80%". Bad outcomes read "a seven-in-ten chance of…". Players weigh risk faster in words than in percentages, and it keeps the voice of the period.
+### Reading: numbers, odds and words
 
-**5. One tooltip, nested to any depth.** No help text is sprinkled over the screen. Every number, name and button has the same tooltip (hover on desktop, long-press on touch). Inside a tooltip, underlined keywords open the next tooltip, up to three levels, and any level can be pinned. A grain tooltip shows the ledger (what came in, what went out) and links to *population*, *storage* and *relief*; those link onward. 127 codex entries power this, and the same entries make up the in-game *Annals*.
+**4. A hierarchy of numbers.** Four primary resources (grain, coin, manpower, prestige) are large in the top bar and show their monthly change; four secondary ones (iron, horses, learning, legitimacy) are small. Engine values are converted at display time into the units of the period, such as men, bushels of grain and strings of cash, at historical scale: Yuan Shao fields about 100,000 men at Guandu. Decimals are never shown. English uses compact forms (2,660k) where Chinese uses 万.
 
-**6. "Why not" instead of a dead button.** A disabled button always says why ("Prestige 1,400 (now 309)", "Not enough grain in store"). Requirements show ✓ / ✗ line by line.
+**5. Odds in words.** Odds are written the way a court adviser would report them (胜算八成, "8 in 10"), and next to them stands the breakdown: base value, commander, season, terrain, likely answer of the enemy.
 
-**7. Two typefaces, one rule.** Brush calligraphy only where history speaks — titles, people, factions, era names, the great map labels, and historical acts such as *Feast the Court*. Everything you read to make a decision is in a calm regular script (AR PL UKai in Chinese; EB Garamond and Cormorant Garamond in English).
+**6. One tooltip, nested to any depth.** There is no help text scattered over the screen. Every number, name and button uses the same tooltip. Underlined keywords inside it open the next one, up to three levels, and any level can be pinned. A tooltip on grain shows the ledger (income and expenditure by source) and links to *storage* and *relief*; those link onward. The 138 entries behind this system also form the in-game reference book, the *Annals*.
 
-**8. The map decides what not to show.** Fog of war hides foreign troops beyond your sight. Labels have levels of detail: provinces at a distance, commanderies closer, counties only near. Faction names are laid along the main axis of their territory and, when several warlords crowd a small region, are rotated, shrunk, moved or finally hidden — never stacked on top of each other.
+![Three nested tooltips](docs/img/tooltip-en.webp)
 
-**9. Events as a page from a chronicle.** The painting fills the left of the screen from top to bottom; the date, a short passage in plain classical-flavoured prose, and the options, labelled 甲 乙 丙 (A B C), stand in a column on the right. Each option lists its effects and odds before you choose. Text tightens itself step by step, so a long passage and three options fit without scrolling in either language. Tap the painting and the text steps aside. The pictures were composed for this layout, with the right third left quiet, so the column does not cover the scene.
+**7. A disabled button states the reason.** Examples: "Prestige 1,400 (now 309)", "Not enough grain in store". Requirements are listed line by line with ✓ or ✗.
 
-![One tap clears the text and shows the whole painting](docs/img/scene-en.webp)
+**8. Two typefaces, one rule.** Brush calligraphy appears only where history speaks: titles, people, realms, era names, the large map labels, and historical acts such as *Feast the Court*. Everything that is read in order to decide is set in a calm regular script (AR PL UKai in Chinese; EB Garamond and Cormorant Garamond in English).
 
-**10. A second language, not a second game.** English is applied at display time over the same engine, so both languages always show the same rules and numbers. Names follow Hanyu Pinyin with conventional exceptions (Lü Bu, Goguryeo); offices use the standard scholarly renderings (Administrator, Inspector, Governor). The English title screen was repainted without the Chinese calligraphy and set in Latin capitals, so the English interface contains no Chinese at all — and the Chinese interface no English.
+**9. One neutral voice.** All text is written as third-person statements: the historical fact first, then the purpose or the effect. It does not address the player, exclaim or moralize. Costs, conditions and rewards use fixed terms, so that the same thing has the same name on every page. Invented material is marked as fictional. About 14,000 strings were rewritten to this standard in both languages.
 
-**11. News is sorted by whose business it is.** The report at the start of each season splits *ours* from *the realm*. Only decisions that are yours to make interrupt you; everything else waits as a line you can open. Before a season ends, a quiet check lists what you have left undone, and you can step back to the previous season.
+### Time and attention
 
-**12. A battle is a conversation, not a cutscene.** The council before a battle puts the two commanders face to face and shows the odds, where they come from, what the scouts expect, and what your strategist would do. You can always say *leave it to the general*, once or for good.
+**10. A calendar that stops for decisions.** The first version advanced one season per turn. It is now a calendar that runs day by day, with one large button to start and pause it, four speeds, and a button that runs to the next event. Orders can be given at any time. The calendar stops by itself when something requires a decision, and when the window is hidden.
 
-![The council before a battle](docs/img/council-en.webp)
+**11. Interruptions are rationed.** Earlier builds produced more than sixty events in the first five years and few after that. Decisions are now spaced at least eight days apart, urgent ones two, and everyday events are spread over the whole campaign at about seven a year. At most three notices are on screen at once. The seasonal report separates *ours* from *the realm*. Everything else waits in a list.
+
+**12. Events are windows, not pages.** A decision opens in the middle of the screen, so the region it concerns remains visible around it. A strip of the painting runs along the top. The eye button shows the whole painting, and the minus button folds the window away to let the player check the map before choosing. The effects and odds of every option are listed before the choice.
 
 | | |
 |---|---|
-| ![Event](docs/img/event-en.webp) | ![Characters](docs/img/people-zh.webp) |
-| ![Court](docs/img/court-en.webp) | ![Statecraft](docs/img/tech-en.webp) |
+| ![An event as a window over the map](docs/img/event-en.webp) | ![The whole painting of an event](docs/img/scene-en.webp) |
 
-![The wider world: the same map, zoomed out](docs/img/world-en.webp)
+**13. A battle begins with a council.** The two commanders face each other; below them are the available plans, the odds, the scouts' report and the strategist's advice. The decision can always be left to the general, once or for the rest of the campaign.
+
+![The council before a battle](docs/img/council-en.webp)
+
+### Long-term direction
+
+**14. A mission tree that explains itself.** The tree is the player's long-term direction, so the state of every mission has to be readable without opening it. A card carries a letter for its type (policy, goal, event, exclusive choice, crisis, verse, ending), seals for the kinds of reward (claim, permanent modifier, unlock), and one line of status. Locked missions are gray, and what is missing is written in red. The panel on the right lists prerequisites, conditions, cost, time and rewards in a fixed order.
+
+![Cao Cao's mission tree with a locked, exclusive mission](docs/img/tree-en.webp)
+
+**15. Endings are stated.** There are two kinds. A *route ending* settles the form of the state, gives a permanent modifier and lets the campaign continue. A *final ending* closes the campaign with its own full-screen picture and the historians' account. The label on the card says which kind it is.
+
+| | |
+|---|---|
+| ![A final ending for Wei](docs/img/ending-en.webp) | ![A final ending for Rome](docs/img/ending-rome-en.webp) |
+
+**16. The first choice shows what differs.** The page *Choose a Lord* groups the realms by region; one line per region describes the situation of that year. For the selected realm it shows cities, troops, stores, the special trait and the starting position. The difficulty setting states what it changes.
+
+![Choosing a realm on the shores of the Western Sea](docs/img/realms-en.webp)
+
+### Two languages
+
+**17. English is a layer over the same game.** The engine keeps its records in Chinese and English is applied at display time, so both languages always show the same rules and numbers. Names follow Hanyu Pinyin with conventional exceptions (Lü Bu, Goguryeo); offices use the standard scholarly renderings (Administrator, Inspector, Governor). Layouts were measured in both languages, because an English label often takes two to three times the width of the Chinese one. The English interface contains no Chinese and the Chinese interface no English.
+
+### More screens
+
+| | |
+|---|---|
+| ![Inside a city](docs/img/city-en.webp) | ![A character card](docs/img/charcard-en.webp) |
+| ![Court: the great clans and edicts](docs/img/court-en.webp) | ![Household: marriages, children and tutors](docs/img/home-en.webp) |
+| ![Statecraft: the technology tree](docs/img/tech-en.webp) | ![The mission tree of Rome](docs/img/rome-en.webp) |
 
 ### How the interface got here
 
-![The main screen before and after the redesign](docs/img/before-after.webp)
+![The main screen before and after the redesign of 16 December](docs/img/before-after.webp)
 
-The first complete interface (v1.4, left) put every system on an eleven-button bar, showed raw engine numbers with decimals, and drew armies as numbered shields. I wanted it to feel like the period and read calmly on a phone, so the redesign went through three rounds of in-game screenshots and my feedback before any of it was merged:
+The first complete interface (v1.4, left) put every system on a bar of eleven buttons, showed raw engine numbers with decimals, and drew armies as numbered shields. I wanted it to belong to the period and to read calmly on a phone, so the redesign went through three rounds of in-game screenshots and my feedback before any of it was merged:
 
-1. **Structure.** Eleven buttons became four doors; the top bar became light paper with a clear primary/secondary split; armies became banners named after their commander; the map was softened so that the interface sits on it rather than fights it.
-2. **Type.** My note that "the fonts don't belong together" produced the two-face rule above; the round end-turn button, which "doesn't fit the style", became a square cinnabar seal.
-3. **Voice and numbers.** Period units at historical scale, "odds eight in ten", no decimals, plain classical-flavoured prose for about 120 events, and one tooltip system instead of hints scattered over the screen.
+1. **Structure.** Eleven buttons became a few doors; the top bar became light paper with a clear primary/secondary split; armies became banners named after their commander; the map was softened so that the interface sits on it.
+2. **Type.** My note that "the fonts aren't unified" produced the two-typeface rule above; the round end-turn button, which "doesn't fit the overall style", became a square cinnabar seal.
+3. **Numbers and hints.** Period units at historical scale, "8 in 10" in place of percentages, no decimals, and one tooltip system in place of hints scattered over the screen.
+
+Version 3.0 changed it again: the end-turn button became the calendar control, events moved from full pages to windows in the middle of the screen, mission trees received a door of their own, and all text was rewritten in one neutral voice. The [design log](docs/PROCESS.md) has each round in detail.
 
 ## My role
 
-- **Design, systems and writing — led by me.** I set the direction at every step: the genre mix, the era, "official history as the skeleton, the *Romance* as branching events", which system to build next and in what order, the visual style, the name, how factions are named, the tone of the text, and how numbers and odds are worded. I also produced the art: every portrait, city and event scene was generated by me with AI image tools and sent back for the build.
-- **AI-assisted coding and gap-checking.** The code was written with an AI coding assistant (Claude, by Anthropic) from my requirements. It also drafted text to my style rules, translated under my terminology decisions, and checked for gaps with tests, simulations and screen-by-screen crawls.
-- **Requirements and acceptance — me.** I broke the game into requirements, reviewed every playable build and screenshot set, and accepted changes or sent them back. Nothing that changed the game's direction was merged before I approved it.
+- **Design and systems, led by me.** I set the direction at every step: the mix of genres, the era, "official history as the skeleton, the *Romance* as branching events", which system to build next and in what order, the change from turns to a calendar, the visual style, the name, how realms are named, and how numbers and odds are worded.
+- **Text, led by me.** I set the rules for the writing, rejected drafts that read as colloquial or machine-written, and approved the sample that the rest of the text then followed. The assistant drafted and translated under those rules.
+- **Art, produced by me.** Portraits, cities, event scenes, landscapes and troops were generated by me with AI image tools, from prompts written for this project, and sent back for the build.
+- **AI-assisted coding and gap-checking.** The code was written with an AI coding assistant (Claude, by Anthropic) from my requirements. The assistant also researched sources, and looked for gaps with tests, simulations and screen-by-screen checks.
+- **Requirements and acceptance, mine.** I broke the game into requirements, reviewed playable builds and screenshot sets, and accepted changes or sent them back. Nothing that changed the direction of the game was merged before I approved it.
 
-The whole process — from the concept I began on 20 November to every request, option, build and decision during the build — is in the [design log](docs/PROCESS.md) ([中文](docs/PROCESS.zh-CN.md)).
+The whole process, from the concept I began on 20 November through each request, option, build and decision, is in the [design log](docs/PROCESS.md) ([中文](docs/PROCESS.zh-CN.md)).
 
 ## Status and next steps
 
-This is a prototype, and it is honest about it:
+This is a prototype with known limits:
 
 - Balance is tuned for an enjoyable single-player game, not for historical accuracy.
-- It has been tested by playing and by simulation, but not yet in structured play-tests with new players.
-- Two of the 98 scene paintings are not true to the period (the far ships at the Red Cliffs, a chair at the Bronze Bird Terrace).
-- Saves live in the browser's local storage: one running game, five automatic season saves and three manual slots.
+- It has been tested by playing, by simulation and by automated interface runs, but not yet in structured play-tests with new players.
+- There is no guided tutorial at present. The earlier one was written for the turn-based version and was removed; a new one comes last, once the content is settled. Until then, tooltips and a short note on the first visit to each page explain the systems.
+- Two of the 201 event paintings are not true to the period (the distant ships at the Red Cliffs, the chair and hats at the Bronze Bird Terrace), and two portraits are waiting to be redrawn.
+- Saves live in the browser (IndexedDB): the running game, five automatic seasonal saves and three manual slots.
 - It runs in a browser. An iPhone project (Capacitor) exists but has not yet been confirmed on a device, so it is not in this repository.
 
-Next: the iPhone build, once the prototype has settled. Under consideration: play-tests with people who have never seen the game, and repainting those two scenes.
+Next: the new tutorial and the iPhone build. Under consideration: play-tests with people who have never seen the game.
 
 ## Tech stack
 
 | Layer | Choice | Why |
 |---|---|---|
-| Language | **TypeScript** (strict) | One codebase for iPhone now and Mac / Android / Windows later |
-| UI | **Preact 11**, hand-written SVG and CSS | Small, fast on phones; the map is SVG, not a game engine |
-| Build | **Vite 8**, `vite-plugin-singlefile` | Fast dev server; a build that runs from static files |
-| Map | **Natural Earth** coastlines and rivers (public domain), **d3-delaunay** Voronoi cells for 319 places | Real geography at one scale from Rome to Japan, generated territory shapes |
-| Sound | **Web Audio API**, everything synthesised live (Karplus–Strong plucked strings, flute, bells, gongs, drums), pentatonic generative music | No audio files to license or download |
-| Tests | **Vitest** (206 tests), batch simulations of whole games | Rules and balance verified automatically |
-| QA | **Playwright** headless Chromium | Plays through the UI, takes screenshots, finds untranslated text |
-| i18n | TypeScript compiler API extraction, hand translation, runtime template matcher | 7,541 strings; English needs no change to the engine |
-| Assets | Python, **OpenCV** (face-centred portrait crops), Pillow (sprite atlases, trimming), fontTools (font subsetting) | Repeatable asset pipeline |
-| Packaging (in progress) | Capacitor for iPhone; Tauri/Electron for desktop later | Same web build inside native shells |
+| Language | **TypeScript** (strict) | One codebase for iPhone first and Mac / Android / Windows later |
+| Interface | **Preact 11**, hand-written SVG and CSS | Small and fast on phones; the map is SVG and needs no game engine |
+| City scenes | **Canvas 2D** | One still background painted per season, with only the moving parts redrawn |
+| Build | **Vite 8**, `vite-plugin-singlefile` | One HTML file (2.4 MB compressed) plus pictures and fonts loaded when needed; runs from static files |
+| Map | **Natural Earth** coastlines and rivers (public domain), **d3-delaunay** Voronoi cells for 525 places | Real geography at one scale, with generated territory shapes |
+| Saves | **IndexedDB** in the browser, files on iPhone | Large saves without freezing the screen; a new file is written before the old one is replaced |
+| Sound | **Web Audio API**, everything synthesized live (Karplus–Strong plucked strings, flute, bells, gongs, drums), pentatonic generative music | No audio files to license or download |
+| Tests | **Vitest** (805 tests), batch simulations of whole games | Rules and balance checked automatically |
+| Interface checks | **Playwright** with headless Chromium | Plays through the interface, takes screenshots, clicks at random, finds untranslated text |
+| Languages | Extraction with the TypeScript compiler API, translation by the assistant under my rules for terms, a template matcher at run time | 14,055 strings; English needs no change to the engine |
+| Pictures | Python, **OpenCV** (face-centered portrait crops), Pillow (sprite sheets, trimming, color keying), fontTools (font subsetting) | A repeatable pipeline |
 
 ## Architecture
 
+Four layers: data, engine, languages and interface. The data and the engine never refer to the interface, and no modules refer to each other in a circle; `tests/layers.test.ts` fails if either rule is broken.
+
 ```
 src/
-  data/      world.ts (commanderies, factions, adjacency), sites.ts / xian.ts / lands.ts (319 places),
-             people.ts / people_early.ts (characters + rating rubric), tribes.ts, realms.ts (foreign realms),
-             scenarios.ts (184 / 190 / 200)
-  engine/    pure TypeScript, no DOM. The season: game.ts (openTurn: orders and marches → closeTurn: battles
-             and accounts), econ.ts, supply.ts, march.ts, war.ts, tactics.ts (battle plans), tale.ts (battle prose).
-             Politics: diplo.ts, peace.ts, estates.ts, trade.ts, counsel.ts (advisers), woo.ts (winning over
-             unclaimed land), guest.ts (a lord without land), tribe.ts, foreign.ts. The long game: missions.ts,
-             ideas.ts, works.ts (state works), closing.ts, life.ts (birth, death, succession, ranks), annals.ts and
-             verdict.ts (the historians' judgement). Events: events.ts, history*.ts, people_*.ts, *_tales.ts
-             (over 230). ai.ts, fog.ts, units.ts (display units)
-  ui/        Preact components: MapView (SVG map, label layout in realm.ts), Sheets / Systems / Court / Trade
-             (the four groups), EventCard.tsx + scenes.ts (event paintings), Council.tsx (battle council),
-             City.tsx, Ending.tsx, tip.tsx (nested tooltip system), codex.ts (127 entries), saves.ts,
-             Title.tsx, Tutorial.tsx, audio.ts (synthesis), portrait.ts
-  i18n/      lang.ts (language setting), tr.ts (runtime translator), dom.ts (applies English to the page),
-             en.gen.json (generated catalogue)
-i18n/        strings.json (extracted source strings), names.json (romanised names), en/*.txt (translations)
-scripts/     batch simulation, balance probes, map data, i18n extraction/build, font subsetting, picture import
-tests/       21 files: engine, scenarios, war, tactics, estates, trade, tribes, foreign realms, late game, scenes, i18n
+  data/       Sources only, no rules
+              world.ts, sites.ts, xian.ts, lands.ts   the 525 places
+              people*.ts, scenarios.ts                characters and their rubric; 184 / 190 / 200
+              tribes.ts, realms.ts, offices.ts, corps.ts
+              abroad/   the 57 realms beyond the border, with tales/ (their events)
+              trees/    82 mission trees, one file each, in a small notation of their own
+              tales/    everyday events, written as plain text
+  engine/     The rules, in pure TypeScript without a DOM; runs from the command line
+              time      clock.ts (one day), pace.ts (when an event may appear), game.ts, memo.ts
+              war       march.ts, supply.ts, war.ts, tactics.ts, tale.ts (battle accounts), fog.ts
+              land      econ.ts, estates.ts (clans, edicts), trade.ts, tend.ts, works.ts, ideas.ts
+              people    life.ts, family.ts, home.ts, office.ts, ties.ts, deeds.ts, counsel.ts
+              others    diplo.ts, peace.ts, tribe.ts, foreign.ts, guest.ts, ai.ts, level.ts
+              tree/     the interpreter for mission trees
+              abroad/   the interpreter for overseas events
+              history*.ts, *_tales.ts, *_events.ts    scripted events
+              closing.ts, verdict.ts, annals.ts       the ending and the historians' verdict
+  i18n/       tr.ts (run-time translator), dom.ts (applies English to the page), catalogs
+  ui/         map/ (camera, ground, towns, units), scene/ (living cities on canvas),
+              tree/ (mission trees), one sheet per page, EventCard, Council, CharCard, Title,
+              Ending, tip.tsx (nested tooltips), codex.ts (138 entries), store.ts and saves.ts,
+              audio.ts (synthesis), frame.ts (the only animation loop)
+i18n/         extracted strings, romanized names, English text
+scripts/      simulation, translation build, font subsetting, picture import, probes/
+tests/        35 test files and their helpers
 ```
 
 Design choices worth noting:
 
-- **Deterministic engine.** Seeded randomness; the same seed and the same choices replay the same game. The engine never touches the DOM, which is what makes batch simulation and tests possible.
-- **A season in two halves.** Orders and marches resolve first; the game then pauses, asks how you want to fight if one of your big battles is due, and only then settles the season. Batch simulation runs both halves straight through, so the same rules serve a person and a test.
-- **Display layer for units.** The engine works in compact abstract numbers; `units.ts` turns them into men, bushels and cash, and into "odds eight in ten". Changing how a number reads never changes the rules.
-- **Translation without forking.** The engine keeps writing its chronicle in Chinese; `tr.ts` translates whole sentences, then templates (with backtracking when placeholders sit side by side), then splits multi-sentence text at bracket-aware sentence boundaries.
+- **Deterministic engine.** Randomness is seeded; the same seed and the same choices replay the same game. The engine never touches the page, which makes batch simulation and tests possible.
+- **One day per step.** The interface, the tests and the simulations all call the same `tickDay`. If a large battle of the player's is due, the step returns the question first; a simulation answers it automatically. A season has 90 days; armies march by distance, sieges assault every ten days, and accounts are settled at the end of each month.
+- **Missions as data.** A tree is a text file: volumes, cards, prerequisites, conditions, costs and rewards. One interpreter evaluates it, and the interface, the computer players and the tests all ask that interpreter whether a mission is available. The tests walk every route of every tree to its ending, check prerequisites and exclusive branches against each other, cap the sum of permanent modifiers, and flag text that breaks the writing rules.
+- **A pacing layer for events.** Rules only place an event in a queue. `pace.ts` decides on which day it may appear.
+- **A display layer for units.** The engine works with compact abstract numbers; `units.ts` turns them into men, bushels and cash, and into "8 in 10". Changing how a number reads never changes a rule.
+- **Translation without a fork.** `tr.ts` translates whole sentences first, then templates (with backtracking where placeholders stand side by side), then splits longer text at sentence boundaries that respect brackets and quotation marks.
+
+More detail, in Chinese: [architecture rules](docs/架构.md) · [how to write a mission tree](docs/任务树写法.md) · [sources for the overseas realms](docs/海外史料.md) · [change log by version](docs/更新记录.md).
 
 ## Run it locally
 
@@ -190,49 +252,51 @@ npm run dev                  # development server, open the printed URL
 npm run build                # type-check and build to dist/
 VITE_LANG=auto npm run build # follow the browser's language (used for the Release and the web version)
 VITE_LANG=en npm run build   # always open in English the first time
-npm test                     # 206 tests, a few minutes
-S=200 N=20 npm run sim       # computer plays every faction: 20 games from 200 CE
+npm test                     # 805 tests, about five minutes
+S=200 N=20 npm run sim       # the computer plays every realm: 20 games from 200 CE
 ```
 
-`dist/index.html` usually runs straight from disk. If a browser blocks the portraits or fonts in neighbouring folders, serve `dist/` over HTTP:
+`dist/index.html` usually runs straight from disk. If a browser blocks the portraits or fonts in neighboring folders, serve `dist/` over HTTP:
 
 ```bash
 cd dist && python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-Translation workflow: `node scripts/i18n-extract.cjs` (re-extract strings after changing text), `node scripts/i18n-build.cjs --report` (rebuild the catalogue and list anything untranslated).
+Translation workflow: `node scripts/i18n-extract.cjs` extracts the strings again after a change to the text; `node scripts/i18n-build.cjs --report` rebuilds the catalog and lists anything untranslated.
 
 ## Quality checks
 
-- **Unit and rule tests** (206): map connectivity, reproducibility from a seed, legal game state after whole games, sieges, tactics, supply, peace terms, clans, trade, tribes, foreign realms, late-game events, the character rating rubric, a picture for every place and scene, and English coverage of every source string.
-- **Balance by simulation.** After each system change, the computer played every faction for dozens of whole games. Latest check: in 21 computer-only games from 200 CE, run for up to 36 years, Cao Cao's side ended up the largest power in 18 and Yuan Shao's in 3; Xu You defected to Cao Cao in 19, and Wuchao burned in 14. History tends to repeat itself, but not every time.
-- **Interface crawls.** A headless browser starts five scenarios, opens every sheet, clicks counties and characters, advances seasons, resolves events, and records any text in the wrong language. The first English crawl found 3,174 leftovers; later ones none. Every event card is also measured in both languages, so that no option falls off the screen.
-- **Repository hygiene.** Before each publication the tree is scanned for keys, tokens, account details and private files; the public history was started fresh.
+- **Rule tests** (805 in 35 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
+- **Balance by simulation.** After changes to a system, the computer plays every realm for whole games. Latest check: 21 computer-only games from 200 CE, each run for up to 36 years. Cao Cao’s side ended as the largest power in China in 15 of them, Yuan Shao’s in 5 and Liu Zhang’s in 1; Xu You defected to Cao Cao in 17, and the stores at Wuchao burned in 10. The historical outcome is the most frequent one, but not the only one.
+- **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string.
+- **Speed.** Measured on a processor slowed to a quarter of its speed: dragging the map rose from 25 to 49 frames per second, zooming from 6 to 42, and the running calendar from 20 to 40.
+- **Repository hygiene.** Before each publication the files are scanned for keys, tokens, account details and private files. The public history was started fresh.
 
 ## Repository layout
 
 | Path | What |
 |---|---|
 | `src/` | Game source (see [Architecture](#architecture)) |
-| `public/portraits/` | 454 painted portraits, packed four to a sheet, and the round heads in five atlases (sources in `art/`) |
-| `public/events/`, `public/cities/` | 98 event scenes and 75 city pictures |
-| `public/fonts/`, `public/ui/` | Bundled fonts and the title background |
-| `i18n/` | Source strings, romanised names and English translations |
+| `public/portraits/` | 657 painted portraits, nine to a sheet, and the round heads in atlases (sources in `art/`) |
+| `public/events/`, `public/cities/`, `public/regions/` | 201 event scenes, 125 city pictures, 30 landscapes |
+| `public/tiles/`, `public/unit/`, `public/thumbs/` | Building blocks of the city scenes, 58 troop pictures, small pictures for the mission cards |
+| `public/fonts/`, `public/ui/` | Bundled fonts, title and ending backgrounds |
+| `i18n/` | Source strings, romanized names and English text |
 | `scripts/`, `tests/` | Tooling and tests |
-| `docs/` | Design log ([English](docs/PROCESS.md), [中文](docs/PROCESS.zh-CN.md)), version-by-version developer notes in Chinese ([DEVNOTES](docs/DEVNOTES.zh-CN.md)), images |
+| `docs/` | Design log ([English](docs/PROCESS.md), [中文](docs/PROCESS.zh-CN.md)), developer notes in Chinese, images |
 
 ## Credits and third-party material
 
-- **Map data:** [Natural Earth](https://www.naturalearthdata.com/) — public domain.
-- **Fonts:** AR PL UKai (Arphic Public License); EB Garamond, Cormorant Garamond, Ma Shan Zheng and Zhi Mang Xing (SIL Open Font License 1.1). All are bundled as subsets; the full licence texts are in `public/fonts/LICENSES.txt`.
-- **Portraits, event scenes, city pictures and title art:** generated by Kezhi Wu with AI image tools from prompts written for this project; the title background was retouched for the English edition.
-- **Sound and music:** synthesised in code; no recordings.
-- **Libraries:** Preact, d3-delaunay, Vite, Vitest, Playwright, pinyin-pro (build-time romanisation), each under its own licence.
-- **Historical sources:** Chen Shou, *Records of the Three Kingdoms*; Luo Guanzhong, *Romance of the Three Kingdoms* (both public domain). The game is an original work; it does not use the names, art or content of other Three Kingdoms games.
+- **Map data:** [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- **Fonts:** AR PL UKai (Arphic Public License); EB Garamond, Cormorant Garamond, Ma Shan Zheng and Zhi Mang Xing (SIL Open Font License 1.1). All are bundled as subsets; the full license texts are in `public/fonts/LICENSES.txt`.
+- **Portraits, event scenes, city pictures, landscapes, troops and title art:** generated by Kezhi Wu with AI image tools from prompts written for this project; the title background was retouched for the English edition.
+- **Sound and music:** synthesized in code; no recordings.
+- **Libraries:** Preact, d3-delaunay, Capacitor (file access only), Vite, Vitest, Playwright, pinyin-pro (romanization at build time), each under its own license.
+- **Historical sources:** Chen Shou, *Records of the Three Kingdoms*, with Pei Songzhi's notes; the *Book of the Later Han*; Luo Guanzhong, *Romance of the Three Kingdoms*. The sources for the overseas realms are listed in [docs/海外史料.md](docs/海外史料.md). Borders, armies and finances were set for play. The game is an original work and does not use the names, art or content of other games.
 
 ## Copyright
 
 © 2026 Kezhi Wu. **All rights reserved.**
 
-This repository is public so that admissions committees and interviewers can read the code and play the game. No licence is granted: you may view the source and run the game for evaluation, but you may not copy, modify, redistribute or use it in other works without written permission. Third-party material listed above remains under its own licence.
+This repository is public so that admissions committees and interviewers can read the code and play the game. No license is granted: the source may be viewed and the game may be run for evaluation, but it may not be copied, modified, redistributed or used in other works without written permission. Third-party material listed above remains under its own license.

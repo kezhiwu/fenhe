@@ -1,7 +1,7 @@
 // 朝堂页：五个集团的影响力、好感、赏赐借重抑制，以及五类政令
 import { useState } from 'preact/hooks';
 import { EST, EST_IDS, POL_CATS, POL_COOLDOWN, POLICIES, TIER_NAME, tierOf, type EstId } from '../engine/estdata';
-import { ask, curb, CURB_LEGIT, CURB_TURNS, estateOf, estateTarget, gift, GIFT_APP, giftCost, policyCost, policyRamp, polOf, setPolicy, whyAsk, whyCurb, whyGift, whyPolicy, ASK_APP } from '../engine/estates';
+import { ask, curb, CURB_LEGIT, CURB_TURNS, estateTarget, gift, GIFT_APP, giftCost, policyCost, policyRamp, polOf, setPolicy, whyAsk, whyCurb, whyGift, whyPolicy, ASK_APP } from '../engine/estates';
 import { modsText, type Mods } from '../engine/mods';
 import type { GameState } from '../engine/types';
 import { RelBar } from './common';
@@ -9,6 +9,7 @@ import { hz, q, sgn } from '../engine/units';
 import { tip } from './tip';
 import { I } from './icons';
 import type { ActFn } from './Panels';
+import { estateOf } from '../engine/posts';
 
 const scaled = (m: Mods, k: number): Mods => Object.fromEntries(Object.entries(m).map(([a, v]) => [a, (v as number) * k]));
 const TIER_CLS = { loyal: 'good', calm: '', angry: 'warn', rebel: 'bad' } as const;
@@ -17,7 +18,7 @@ export function CourtSheet({ st, act, onChar }: { st: GameState; act: ActFn; onC
   const me = st.player;
   const F = st.facs[me];
   const [open, setOpen] = useState<EstId | null>(null);
-  if (!F.estates) return <div class="info">{F.court || F.rebel ? '朝廷与义军不设世家豪族。' : '本季过后开始结算世家豪族。'}</div>;
+  if (!F.estates) return <div class="info">{F.court || F.rebel ? '朝廷与义军不设世家豪族。' : '世家豪族自下季开始结算。'}</div>;
   const pc = policyCost(st, me);
   const mem = st.chars.filter((c) => c.fac === me && c.status === 'active' && c.id !== F.ruler);
   return (
@@ -37,11 +38,11 @@ export function CourtSheet({ st, act, onChar }: { st: GameState; act: ActFn; onC
               <div class="est-h" {...tip({ h: d.name, b: d.note, g: 'estates' })}><I n={d.icon} s={15} /><b>{d.name}</b><span class={'est-t ' + TIER_CLS[t]}>{TIER_NAME[t]}</span></div>
               <div class="est-r" {...tip('clout')}><I n="prestige" s={10} />影响 <span class="est-sh"><i style={{ width: `${Math.round(E.sh * 100)}%` }} /></span><b>{Math.round(E.sh * 100)}%</b>{(E.curb ?? 0) > st.turn && <small class="bad">受抑</small>}</div>
               <div class="est-r" {...tip({ h: '好感', s: `${sgn(E.app)}，趋向 ${sgn(tgt.v)}`, rows: tgt.parts.map((p) => [p.label, sgn(p.v), p.v < 0 ? 'bad' : 'good']), g: 'estate_app' })}><I n="order" s={10} />好感 <RelBar v={E.app} /><b class={E.app < 0 ? 'bad' : ''}>{sgn(E.app)}</b><small>→{Math.round(tgt.v)}</small></div>
-              <div class={'est-fx ' + TIER_CLS[t]}>{fx || <span class="muted">安分守己</span>}</div>
+              <div class={'est-fx ' + TIER_CLS[t]}>{fx || <span class="muted">暂无动向</span>}</div>
               <button class="est-more" onClick={() => setOpen(open === g ? null : g)}>{hz(n.length)}人{open === g ? '▴' : '▾'}</button>
               {open === g && (
                 <div class="est-parts">
-                  {n.length > 0 ? <div class="est-mem">{n.slice(0, 12).map((c) => <a key={c.id} class="chip btnchip" onClick={() => onChar(c.id)}>{c.name}</a>)}{n.length > 12 && <small>等</small>}</div> : <div class="muted">麾下无此出身</div>}
+                  {n.length > 0 ? <div class="est-mem">{n.slice(0, 12).map((c) => <a key={c.id} class="chip btnchip" onClick={() => onChar(c.id)}>{c.name}</a>)}{n.length > 12 && <small>等</small>}</div> : <div class="muted">麾下无此出身的人物</div>}
                 </div>
               )}
               <div class="est-acts">
@@ -55,7 +56,7 @@ export function CourtSheet({ st, act, onChar }: { st: GameState; act: ActFn; onC
           );
         })}
       </div>
-      <div class="sub-h" {...tip({ g: 'policy', s: `推行一项花钱 ${q('coin', pc, true)}，${hz(POL_COOLDOWN)}季内同类不宜再改` })}>政令</div>
+      <div class="sub-h" {...tip({ g: 'policy', s: `推行一项花钱 ${q('coin', pc, true)}，${hz(POL_COOLDOWN)}季内同类不得再改` })}>政令</div>
       <div class="pols">
         {POL_CATS.map((c) => {
           const cur = polOf(F, c.id);

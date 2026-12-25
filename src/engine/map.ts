@@ -3,7 +3,7 @@ import { Delaunay } from 'd3-delaunay';
 import NE from '../data/ne.json';
 import { ADJ_ADD, ADJ_REMOVE, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES } from '../data/world';
 import { SITES } from '../data/sites';
-import { FAR_WILDS, LAND_ADJ } from '../data/lands';
+import { FAR_WILDS, LAND_ADJ, LAND_CUT } from '../data/lands';
 import type { Terrain } from './types';
 
 export type Pt = [number, number];
@@ -25,12 +25,27 @@ export const LAND: Pt[][] = ne.land;
 export const NE_LAKES = ne.lakes;
 
 function inRing(lon: number, lat: number, ring: Pt[]): boolean {
+  const row = rowsOf(ring).get(Math.floor(lat));
+  if (!row) return false;
   let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+  for (const i of row) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[i ? i - 1 : ring.length - 1];
     if (yi > lat !== yj > lat && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
   }
   return inside;
+}
+/** 海岸线按纬度分行，判断一点在不在岸内时只看同一行的几段 */
+const ROWS = new WeakMap<Pt[], Map<number, number[]>>();
+function rowsOf(ring: Pt[]): Map<number, number[]> {
+  let m = ROWS.get(ring);
+  if (m) return m;
+  m = new Map();
+  for (let i = 0; i < ring.length; i++) {
+    const a = ring[i][1], b = ring[i ? i - 1 : ring.length - 1][1];
+    for (let y = Math.floor(Math.min(a, b)); y <= Math.floor(Math.max(a, b)); y++) { const l = m.get(y); if (l) l.push(i); else m.set(y, [i]); }
+  }
+  ROWS.set(ring, m);
+  return m;
 }
 const bounds = (r: Pt[]) => { let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity; for (const [x, y] of r) { if (x < a) a = x; if (y < b) b = y; if (x > c) c = x; if (y > d) d = y; } return [a, b, c, d]; };
 const LAND_BB = LAND.map(bounds), LAKE_BB = NE_LAKES.map((l) => bounds(l.pts));
@@ -182,7 +197,7 @@ export function graph(): MapGraph {
     cross.set(k, cr);
     edges.push({ a: A.id, b: B.id, cross: cr });
   }
-  const drop = new Set(ADJ_REMOVE.map(([a, b]) => ekey(a, b)));
+  const drop = new Set([...ADJ_REMOVE, ...LAND_CUT].map(([a, b]) => ekey(a, b)));
   for (const k of drop) {
     if (!cross.has(k)) continue;
     const [a, b] = k.split('|');

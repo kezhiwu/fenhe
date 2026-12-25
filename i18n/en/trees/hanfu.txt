@@ -1,0 +1,140 @@
+# Han Fu holds Ji, rich in people, soldiers and grain, between Yuan Shao and Gongsun Zan. The third volume has three exclusive routes: to resist Yuan Shao, to yield the province to him, or to set up Liu Yu as emperor. The fourth covers the Black Mountains, You and Bing, Qing and Yan, and the central plain.
+M Trust of the Men of Ji | How far the gentry of Ji trust their governor. Above 50, Loyalty and taxes gain by it; below 50, both suffer.
+A Call the Attendants | Seat the provincial attendants, hear each of them, and take the best advice.
+A Grain for the League | Send grain from Ye to the armies at Henei and Suanzao.
+A Review the Crossbows | Hold a great review of the crossbowmen on the bank of the Zhang.
+O Chief Clerk of Ji | Held by Geng Wu, who risked his life to argue against giving up the province.
+O Aide of Ji | Once held by Ju Shou, who had the mind to oversee armies.
+O Commandant of Crossbows | Held by Zhao Fu and Cheng Huan, who had ten thousand strong crossbows at Mengjin.
+== Governor of Ji | Named by Dong Zhuo, and in league with the lords of the east
+* a0 Han Wenjie of Yingchuan
+" Han Fu, styled Wenjie, came from Yingchuan, had “once served under the Yuan,” and rose to be Palace Assistant Imperial Clerk. He was mild and slow to decide, and the upright men of his province had little hope of him.
+* a1 Governor of Ji
+" When Dong Zhuo ruled he took the advice of Zhou Bi and Wu Qiong and named Han Fu Governor of Ji. “At that time the people of Ji were many and prosperous, with soldiers and grain in plenty”: a million in armor, and grain for ten years.
++ A Prosperous People
+* a2 A Watch on Bohai
+" Yuan Shao was Administrator of Bohai. Han Fu “feared that he would raise troops, and sent several attendants to watch him, so that he could not stir.” Bohai was a great commandery of Ji with a million people, many of them old clients of the Yuan.
+1 Send attendants to watch him | Attendants on Watch
+2 Write and let him raise his troops | Leave to Rise
+* a3 The Letter of the Three Excellencies
+" Qiao Mao forged a letter from the Three Excellencies listing Dong Zhuo's crimes. Han Fu asked his attendants: “Should I now help the Yuan or help Dong Zhuo?” Liu Zihui said: “We raise troops for the state. What is this talk of Yuan and Dong?” Han Fu was ashamed.
+1 Follow Liu Zihui and answer the call | Troops for the State
+2 Stay in the province and watch | Not the First to Fight
+* a4 The Grain of Ye
+" The armies of the east were camped at Henei and Suanzao, and Han Fu stayed at Ye to supply them. The histories say that he was jealous of Yuan Shao's following and “kept cutting down the grain, to make his army break up.”
+1 Supply them in full | Grain from Ye
+2 Cut it down | The Grain Held Back
+* a5 Zhao Fu and Cheng Huan
+" Han Fu sent the attendants Zhao Fu and Cheng Huan “with ten thousand strong crossbows to camp at Heyang” for the league. When they heard that he meant to give up the province they rushed back east and asked to fight Yuan Shao, and he would not have it.
++ Ten Thousand Crossbows
+== Ye in Danger | Rebellion within, Gongsun Zan from the north, and Yuan Shao marching east
+* b1 Upright Men
+" Shen Pei of Wei and Tian Feng of Julu were both “upright, and so got nowhere under Han Fu.” Ju Shou, his aide, gave advice that was not taken. Ji had many remarkable men, and none gave him their best.
+1 Bring Shen Pei and Tian Feng close | Upright Men in Office
+2 Keep to old friends from Yingchuan | Old Friends from Yingchuan
+* b2 The Mutiny
+" The officer Qu Yi mutinied. Han Fu fought him and lost. Qu Yi “had long been in Liang and knew how the Qiang fight, and his men were all fierce.” Yuan Shao, who hated Han Fu, made friends with him.
++ The Qiang Way of War
+- An Officer Lost
+* b3 The Black Mountain Host
+" Zhang Yan held the Black Mountains, where “the valleys of Changshan, Zhao, Zhongshan, Shangdang and Henei all join.” His people were a million, and “every commandery north of the river suffered from them.”
++ The Valleys Opened
+* b4 Gongsun Zan Comes South
+" Gongsun Zan “came south on the crest of victory, and the commanderies answered him.” Han Fu fought him at Anping and lost. He had several thousand riders on white horses. He said that he marched on Dong Zhuo, and meant to take Ji.
++ Victory at Anping
+- The Edge of Yan and Dai
+* b5 The Zhang Led to the Fields
+" Ximen Bao, magistrate of Ye, dug twelve canals and “led the river to the people's fields, and all were watered.” Shi Qi led the Zhang there again, and “the salt land of old now grows rice and millet.” The canals have long been choked, and are now cleared.
++ The Canals of the Zhang
+* b6 Xun Chen's Argument
+" Yuan Shao camped at Yanjin and sent Gao Gan and Xun Chen, who asked Han Fu: “In kindness, in drawing the realm to you, how do you compare with Yuan?” “I am not his equal.” “In deciding in danger, in wisdom and courage above others?” “I am not his equal.”
++ Self-Knowledge
+== Stay or Go | Three exclusive routes: resist Yuan Shao, yield the province, or set up Liu Yu
+* c1 Cut Off the Milk
+" Geng Wu, Min Chun and Ju Shou objected: “Ji may be humble, but it has a million in armor and grain for ten years. Yuan Shao is a lone guest with a starving army and lives on our breath, like a baby in our palm. Cut off his milk, and he will starve at once. Why give him the province?”
++ A Million in Armor
+* c2 The Crossbows Come Home
+" Zhao Fu and Cheng Huan rushed back from Mengjin “with several hundred boats and over ten thousand men, passing Shao's camp by night with drums in order,” and told Han Fu: “Yuan Benchu's army has not a peck of grain and is already breaking up. In ten days it will fall to pieces.”
++ In Order by Night
+* c3 Ju Shou's Plan
+" Ju Shou once set out a plan: to march east on Qing, then turn on the Black Mountains, then go north and destroy Gongsun Zan, “to stretch across the north of the great river, join four provinces, gather in the heroes, and have a host of a million.”
++ Four Provinces Joined
+* c4 The Battle of Yanjin
+" Refused the province and without grain, Yuan Shao fights between Yanjin and Ye, with Chunyu Qiong and Yan Liang in the van. The troops of Ji are many, and have seen little war.
++ Yuan Stopped at Yanjin
+- Timid in the Field
+* z1 Master of the North
+" The histories say that Han Fu gave up his province, went to Zhang Miao, and killed himself from fear. Here he listens to Geng Wu and Ju Shou and keeps the host of Ji whole, and the lords of the east no longer think him a coward.
++ Master of the North
+* d1 Yielding to the Worthier
+" Han Fu said: “I once served under the Yuan, and I have not Benchu's talent. To weigh one's worth and give way was honored by the men of old. Why do you alone object?” He left his seat, moved to Zhao Zhong's old house, and had his son take the seal to Yuan Shao.
++ Yuan Shao comes to Ye
++ The Name of Yielding
+* d2 The Seal Handed Over
+" When Yuan Shao had come into Ye he made Han Fu General Who Rouses Might, “with nothing to command.” The histories say that once he had the province Tian Feng, Ju Shou, Shen Pei, Xu You, Feng Ji and Xun Chen were his planners.
+1 Give Yuan Shao the governor's seal | Benchu's Province
+2 Make a league, each with half the work | Ji Governed Together
+* d3 The Heroes of the North
+" Yuan Shao had always won men's hearts, and once he had Ji “many came to him.” Yan Liang, Wen Chou, Zhang He and Gao Lan led troops; Tian Feng, Ju Shou and Shen Pei had charge of affairs; and the men of the north all gathered at Ye.
++ Many Came to Him
+* d4 Jieqiao
+" Gongsun Zan drew up twenty li south of Jieqiao with thirty thousand foot in a square and horse on both wings. The histories say that Qu Yi lay under shields with eight hundred men, then the crossbows went off like thunder, Yan Gang was killed, and the white horses were broken.
++ Victory at Jieqiao
+- The Terror of the White Horses
+* z2 Ji Finds Its Master
+" The histories say that after Yuan Shao entered Ye the officer Zhu Han surrounded Han Fu's house, and he left in fear. Here Han Fu is the elder of the province, Yuan Shao treats him as an old friend, and there is no gap in the north.
++ Ji Finds Its Master
+* e1 The Plan for Liu Yu
+" Han Fu and Yuan Shao held that Emperor Xian was a child, “in Dong Zhuo's power and far beyond the passes, and no one knows if he lives,” and that Liu Yu was the elder of the imperial house. They sent Zhang Qi to offer him the title. Liu Yu rebuked them sternly.
++ An Elder of the Imperial House
+* e2 A Second Request
+" Han Fu and the others asked again, that Liu Yu should have charge of the Secretariat and make appointments. He refused and killed the envoy; one account has him threaten to flee to the Xiongnu. Now the envoys go three times and will not stop asking.
++ Appointments by Delegation
+* e3 The Palace at Ye
+" Ye is the great city of the north, with the Zhang on its west, where bronze, iron and silk are gathered. Zhao Zhong's old mansion is given new gates, and the ancestral temple and altars are set up to await the imperial carriage.
++ Ye the Capital
+* e4 Two Emperors
+" Emperor Xian is still at Chang'an, and the north sets up another. Cao Cao and Yuan Shu both call it wrong. Cao Cao answered Yuan Shao: “Gentlemen, you may face north. I will face west.”
++ Minds Made Up
+- The Lords Leave the League
+* z3 The Han Court of the North
+" Liu Yu takes the throne at Ye and keeps the name of Han, with Han Fu as Minister over the Masses and Yuan Shao as General-in-Chief. The people of the north have long known his kindness. Grain moves between You and Ji, and there are two houses of Han, east and west.
++ Liu Yu comes to Ye
++ The Han Court of the North
+== North of the River | The Black Mountains, You and Bing, Qing and Yan, and the central plain
+* f1 The Salt of Bohai
+" Bohai lies on the sea, first in the north for salt, with as many people as some provinces. Xun Chen said: “Bohai is called a commandery, but it is really a province.”
++ The Salt of Bohai
+* f2 The Riders of You
+" The “storm riders of You are the best soldiers under Heaven,” and with them Guangwu settled the north. The horses of Yuyang and Shanggu and the men of Zhuo are what Ji lacks.
++ The Riders of You
+* f3 Between the River and the Ji
+" Pingyuan, Jinan, Qi and Le'an lie between the Yellow River and the Ji, a thousand li of good land. Tian Kai and Yuan Tan fought over it for years, until the people had nothing left.
++ Fields Between the Rivers
+* f4 The Heights of Shangdang
+" Shangdang sits on the spine of the Taihang, “so high that it keeps company with Heaven.” From Hu Pass one looks down on Ye. The people of Bing are hard fighters, and the troops of Ding Yuan and Zhang Yang came from there.
++ The Spine of the Taihang
+* f5 Across at Baima
+" From Liyang one crosses at Baima into Dongjun and Chenliu, and it is less than four hundred li to Xu. The army of Ji has long camped on the river, and now marches south to its drums.
++ South to the Drums
+* f6 Students Back to Their Books
+" Since the pupils of Ma Rong, Lu Zhi and Zheng Xuan taught there, learning had flourished in Ji. The wars closed the schools. One is now opened at Ye, with several hundred students.
++ The School at Ye
+* f7 Many and Divided
+" The officers of Ji each have their own followers, and Ju Shou, Shen Pei and Guo Tu disagree. The land has grown wide, and orders come from many doors.
++ One Voice
+- Orders from Many Doors
+* z8 The Host of Ji
+" The host of Ji settles the Yellow River and the Luo, takes Guanzhong and Qing and Xu, and the empire is one. Han Fu once said that he had less talent than others; but he took their advice and kept his land, and so it was done.
+? Hold the number of commanderies required for unification
++ Grain for Ten Years
+* z9 Peace North of the River
+" East of the Taihang and north of the river there is no war for decades. The canals of the Zhang water ten thousand qing, thousands of students live at Ye, and merchants come from Liaodong and the north of Dai.
++ Ji is known to the world for its plenty and its learning and makes no more war
++ Peace North of the River
+V Han Fu let Yuan Shao raise his troops in Bohai.
+V Shen Pei and Tian Feng were given office in Ji.
+V Han Fu gave the seal of Ji to Yuan Shao.
+V Han Fu resisted Yuan Shao and held the whole of Ji.
+V Han Fu and Yuan Shao kept Ji together and never fell out.
+V Liu Yu took the throne at Ye, and the north was a Han of its own.

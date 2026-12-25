@@ -1,18 +1,18 @@
 # v1.7 对手与后期：电脑曹操、冷门史实放宽、后期大目标
 d3ac9eca	Hero of a Riven Age
-686f7b57	{0} has encamped at {1}, facing Huang Zhong across the ridge. His officers ask leave to fight: "Now is the moment." From the heights Huang Zhong charges down the slope with drums thundering, and the valley rings with war cries.
+c960bdc0	{0} is encamped at {1}, facing Huang Zhong across the hills. Huang Zhong holds the high ground and awaits orders.
 efabbbb5	Odds 7 in 10: {0} is cut down in the field; his host loses a quarter of its men, morale −30
 7253de0e	is cut down in battle by Huang Zhong
 03e91235	Huang Zhong charges from the heights and cuts down {0}
 b9f1a7fd	the Shu army
-aee8bb5d	{0} stretches its linked camps seven hundred li around {1}, palisade after palisade. It is high summer, and the enemy has moved its camps into the woods to escape the heat. Lu Xun says: "I have found the way to break them." He orders every soldier to carry a bundle of thatch, and attacks with fire.
-f17e3294	Odds 7 in 10: the enemy is routed; that host loses seven tenths of its men, and its general may be taken
-3860fee5	Our great host lies encamped at {0}. {1} will not come out to fight, and the standoff has lasted seven or eight months. It is high summer; the men suffer in the heat, and the officers ask to move the camps into the woods, against the hills and by the water.
-17c63923	Lu Xun is in the enemy camp: 7 in 10 that fire falls on us, and this host loses seven tenths of its men
+14df8aae	{0} has built a chain of camps seven hundred li long around {1}. In the summer heat the enemy has moved into the woods. Lu Xun reports that he has found a way to defeat them and orders each soldier to carry a bundle of straw for an attack with fire.
+f17e3294	70% chance: a decisive victory; the enemy army loses 70% and its commander may be captured
+785e516e	The army is encamped at {0}, and {1} has refused battle for seven or eight months. The soldiers suffer in the summer heat, and the generals ask to move the camps into the woods near water.
+17c63923	Lu Xun is with the enemy; 70% chance of a fire attack: this army loses 70%
 360db64e	Lu Xun's fire attack fails
 18618161	Lu Xun burns the linked camps for seven hundred li, and {0} is routed
-8933456b	{0} breaks more than forty of our camps with fire. The army falls apart, and the dead number in the tens of thousands. The remnant abandons its baggage and slips away by night.
-3b7f2067	(Romance) {0} sweeps toward {1} with a great host. Kongming has no general at his side, only a handful of civil officials, and barely a few thousand men in the city.
+67dbbbff	{0} destroyed more than forty camps with fire. Our army collapsed with tens of thousands killed, and the remainder abandoned its baggage and withdrew by night.
+0863c751	The army of {0} is approaching {1}. Zhuge Liang has no general with him, only civil officials, and a few thousand soldiers in the city. (From the Romance of the Three Kingdoms.)
 104b5cfc	Master {0} Statecraft reforms
 7e3347fe	Hold a commandery seat in {0} provinces
 98a011ea	The Nine Provinces in Hand
@@ -27,6 +27,5 @@ cb7ed62e	The Feng and Shan at Mount Tai
 c9d45db7	Climb Mount Tai and raise an altar to Heaven; descend to Liangfu and sacrifice to Earth. Announce the work complete to Heaven and Earth.
 5c8cfb00	Feng and Shan
 b0ccd7a0	Great Peace under Heaven
-b8fd710c	When the granaries are full, people know propriety; when food and clothing suffice, they know honour and shame.
+b8fd710c	When the granaries are full, people know propriety; when food and clothing suffice, they know honor and shame.
 5fb61d5a	@skip
-ad412b74	/season

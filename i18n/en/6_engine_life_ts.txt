@@ -1,0 +1,7 @@
+40b504ad	Killed {0}
+968b5483	{0} has succeeded as {1} and {2}.
+310c28d3	daughter
+bd657d70	son
+efc671b7	Hold {0} places of the Great Design (now {1})
+ef50d253	Legitimacy {0} (now {1})
+95dffb51	{1}, ruler of {0}, has taken the title of {2}

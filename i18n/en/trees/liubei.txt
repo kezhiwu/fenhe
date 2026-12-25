@@ -1,0 +1,501 @@
+# Liu Bei, a distant kinsman of the imperial house, rose from Zhuojun and lived for more than twenty years in the service of others before he held Jing and Yi and made one of three powers. Volumes two and three divide into two exclusive courses, south to Jing or north to Hebei. The fourth settles the state according to its dealings with the Han. The fifth covers the southern commanderies, the northern campaigns and the government of Shu.
+M Benevolence | The trust that scholars and common people place in Liu Bei. Above 50, Support and recruitment gain by it; below 50, both suffer. “The Han Restored” requires 75.
+A Sharing the Mat | Sit on the same mat and eat from the same dishes as soldiers and poor scholars, without distinction.
+A Take In the Displaced | Open the granaries, feed the displaced and enter them on the registers.
+A Envoy to Wu | Send an envoy down the river to affirm the alliance and exchange gifts.
+A Levies on the South | Levy gold, silver, cinnabar, lacquer, plow oxen and warhorses from the southern commanderies for the use of the state.
+O Colonel of the Salt Office | Runs the salt and iron monopolies through commandants of records.
+O Chancellor of Shu Han | Director of the Secretariat with the Staff of Authority, in charge of all affairs of state.
+O Area Commander of Laixiang | Has general charge of the soldiers and people of the southern commanderies.
+== Raising an Army | From the muster at Zhuojun to the governorship of Xu Province
+* a0 Liu Bei of Zhuojun
+" Liu Bei of Zhuo County was descended from Liu Sheng, Prince of Zhongshan. He lost his father young and sold sandals and wove mats with his mother. When the Yellow Turbans rose in 184 and every province raised volunteers, he gathered followers and answered the call.
+* a1 The Peach Garden Oath
+" The Records say that Liu Bei, Guan Yu and Zhang Fei “shared one bed and were as close as brothers.” The Romance made of this an oath of brotherhood, sworn before Heaven and Earth in a peach garden.
++ As Close as Brothers
+* a2 The Horse Dealers' Gift
+" Zhang Shiping and Su Shuang, wealthy merchants of Zhongshan who traded horses around Zhuojun, were struck by Liu Bei and gave him a large sum. With it he was able to gather a following.
+1 Buy warhorses | Horse Dealers of Zhongshan
+2 Enlist local volunteers | Volunteers of Zhuojun
+* a18 A Pupil of Lu Zhi
+" At fifteen Liu Bei was sent by his mother to study. With his kinsman Liu Deran and Gongsun Zan of Liaoxi he attended Lu Zhi, former Administrator of Jiujiang. Gongsun Zan was older, and Liu Bei treated him as an elder brother.
++ A Pupil of Lu Zhi
+* a3 Against the Yellow Turbans
+" Liu Bei led his men against the Yellow Turbans under Colonel Zou Jing. For his services he was made Commandant of Anxi County.
++ Militia of Zhuojun
+* a4 The Inspector Flogged
+" The court ordered a cull of officials who owed their posts to military service. The commandery's inspector came to Anxi and refused to see Liu Bei, who burst in, bound him, gave him two hundred strokes and fled his office. The Romance gives the deed to Zhang Fei.
+1 Flog the inspector and leave | No Service Under the Corrupt
+2 Endure and wait for orders | Within the Law
+* a5 Recruiting in Danyang
+" General-in-Chief He Jin sent a commandant to raise troops in Danyang, and Liu Bei went with him. He fought hard against rebels at Xiapi, was made Assistant of Xiami, and later served as Commandant and then Magistrate of Gaotang.
++ Magistrate of Gaotang
+* a19 Before Hulao Pass
+" Liu Bei raised troops at the end of Emperor Ling's reign and joined the campaign against Dong Zhuo. In the Romance he, Guan Yu and Zhang Fei come to the muster with Gongsun Zan and fight Lü Bu before Hulao Pass.
+1 March with the lords against Dong Zhuo | Hulao Pass
+2 Stay and guard the county | The County Kept in Peace
+* a6 North to Gongsun Zan
+" Beaten by rebels, Liu Bei turned to his old fellow student, the General of the Household Gongsun Zan. He was made a major with a separate command and, beside Tian Kai, Inspector of Qing, held off Yuan Shao of Ji Province.
+1 Join Gongsun Zan | Major with a Separate Command
+2 Hold the county alone | The County Held Alone
+* a9 Zhao Yun of Changshan
+" Zhao Yun of Zhending in Changshan led the volunteers of his commandery to Gongsun Zan. Liu Bei always received him warmly, and Zhao Yun attached himself to him and followed him to Pingyuan as master of his horse.
++ Master of Horse
+* a7 Chancellor of Pingyuan
+" After several successes Liu Bei was made acting Magistrate and then Chancellor of Pingyuan. He kept raiders out and gave freely at home. With scholars of every rank he “shared one mat and one dish,” and many came over to him.
++ Chancellor of Pingyuan
+* a8 The Assassin Relents
+" Liu Ping of the commandery thought it shameful to live under Liu Bei and sent an assassin. Liu Bei, unaware, entertained the man generously. The assassin could not bring himself to strike, told him everything and left.
+1 Send him home with gifts and ask no names | The Hearts of Men
+2 Arrest Liu Ping | Order in the Commandery
+* a10 The Siege of Beihai
+" The Yellow Turban Guan Hai besieged Kong Rong, Chancellor of Beihai, at Duchang, and Taishi Ci broke out to seek help. Liu Bei answered gravely: “So Kong of Beihai knows that there is a Liu Bei in the world!” He sent three thousand picked men.
+1 Send three thousand picked men | The Relief of Beihai
+2 Decline, having too few men | The Home Commandery First
+* a11 To the Rescue of Xu
+" Cao Cao marched on Xu Province and its Governor, Tao Qian, called for help. Liu Bei and Tian Kai went to him. Tao Qian added four thousand Danyang troops to Liu Bei's command, and Liu Bei left Tian Kai for Tao Qian and camped at Xiaopei.
+1 Join Tao Qian and camp at Xiaopei
+2 Return to Pingyuan once the siege is raised | An Ally's Discipline
+* a12 Governor of Xu Province
+" Tao Qian, gravely ill, told his aide Mi Zhu that no one but Liu Bei could bring peace to the province. After his death Mi Zhu led the people to welcome Liu Bei, Chen Deng and Kong Rong urged him to accept, and he took the governorship.
+? On good terms with Tao Qian, or holds Xiapi
++ Tao Qian entrusts the province to Liu Bei, and Xiapi and its district pass under our rule
++ Governor of Xu Province
+* a13 Three Times Declined
+" Liu Bei held that Yuan Shu, whose family had given the empire four generations of ministers, was the man to whom all looked. He refused the governorship, asked that Tao Qian's son take charge, and stayed to assist as a guest general.
+? On good terms with Tao Qian
++ Tao Qian's son succeeds in Xu Province and takes Liu Bei as his overlord
++ A Name for Refusal
+* a14 Lü Bu Seeks Refuge
+" Beaten by Cao Cao, Lü Bu fled east from Yan to Xu. The Records of Heroes say that he had his wife bow to Liu Bei and called him younger brother, and that Liu Bei “saw that his words had no constancy, agreed outwardly and was displeased within.”
+1 Take him in and quarter him at Xiaopei | Lü Bu moves his camp to Xiaopei | Room for Fugitives
+2 Give him coin and grain and send him on | The Borders Closed
+3 Absorb his men and make him a general | Lü Bu submits with all his men | Horsemen of Bing Province
+* a16 Mi Zhu's Support
+" Liu Bei withdrew to Haixi, where his army starved. Mi Zhu gave him his younger sister in marriage, two thousand retainers, and gold, silver and coin for the army, which “in that time of want recovered by this means.”
++ Liu Bei marries Lady Mi
++ The Mi Family of Donghai
+* a20 The Province Asks Again
+" Tao Qian's son was weak, and Yuan Shu massed troops on the Huai. Mi Zhu and Chen Deng led the people to Xiaopei a second time. Liu Bei declined repeatedly before he took charge of the province.
++ All of Xu Province comes over
++ Where the People Turn
+* a15 The Loss of Xiapi
+" Yuan Shu attacked, and Liu Bei held him at Xuyi and Huaiyin for more than a month. Lü Bu seized Xiapi in his absence and took his wife and children. Liu Bei made peace with him and went back to camp at Xiaopei.
++ The Halberd at the Camp Gate
+! Lü Bu plots to seize Xiapi; the larger the garrison, the smaller his chance of success
+== Jing Province | South to Jing, or north to Hebei
+* b0 Audience at Xu
+" After losing Xu Province, Liu Bei went to Cao Cao, was made Governor of Yu, and joined the campaign against Lü Bu. At Xu he was appointed General of the Left. Cao Cao treated him with great honor: “they rode in one carriage and sat on one mat.”
+1 Accept the post of General of the Left | General of the Left
+2 Keep away from Xu and govern alone | Under No One's Bridle
+* b1 Heroes over Plum Wine
+" Cao Cao said to Liu Bei at his ease: “The only heroes in the empire today are you and I. The likes of Benchu do not count.” Liu Bei, who was eating, dropped his spoon and chopsticks. The Chronicles of Huayang add that thunder happened to sound.
+1 Blame the thunder | Light Concealed
+2 Accept the judgement calmly | Hero of the Empire
+* b4 Reunion at the Old City
+" Liu Bei was defeated in 200 and Guan Yu was taken by Cao Cao. Guan Yu repaid his generosity by killing Yan Liang, sealed up every gift and returned to Liu Bei. The Romance has him force five passes and meet Zhang Fei at an old city.
+1 Send word and welcome him back | Faith Unbroken
+2 Go to meet him with light horse | Together Again
+* b2 The Edict in the Girdle
+" Dong Cheng, General of Chariots and Cavalry, claimed a secret edict from Emperor Xian, hidden in a girdle, ordering that Cao Cao be put to death. He conspired with Liu Bei, Chong Ji and Wu Zilan. The plot came out in the first month of 200, and Dong Cheng and the others died.
+1 Accept the edict | By Secret Edict
+2 Decline, as the time has not come | The Bow Drawn, Not Loosed
+* b3 Xu Province Regained
+" Cao Cao sent Liu Bei to intercept Yuan Shu. After Yuan Shu's death Liu Bei killed Che Zhou, Inspector of Xu, left Guan Yu to hold Xiapi and returned to Xiaopei. Many commanderies and counties left Cao Cao for him.
++ The Commanderies Respond
+* b5 South to Jing Province
+" In 201 Cao Cao marched on Runan in person. Liu Bei sent Mi Zhu and Sun Qian to Liu Biao, who came out of the city to welcome him, received him as an honored guest, added to his troops and stationed him at Xinye.
++ An Honored Guest
+* b6 North to Hebei
+" Liu Bei was a man of Zhuojun, and the friends of his youth were mostly in Yan and Zhao. His army crosses the Yellow River, takes up contact with old officials of You Province and with the Wuhuan, and makes his homeland its base instead of turning to Liu Biao.
++ Homeland of Yan and Zhao
+* b7 The Garrison at Xinye
+" While Liu Bei was stationed at Xinye, more and more of the leading men of Jing Province came over to him. Liu Biao grew suspicious, took quiet precautions, and sent him north against Xiahou Dun and Yu Jin.
++ Men of Jing Province
+* b8 Flesh on the Thighs
+" The Spring and Autumn of the Nine Provinces tells that Liu Bei, at Liu Biao's table, noticed that his thighs had grown fat and wept: “The days and months race by, old age is upon me, and nothing has been accomplished. That is my grief.”
+1 Drill in the saddle and inspect the lines | Never Far from the Saddle
+2 Invite scholars and talk of affairs | In Search of Talent
+* b10 The Battle of Bowang
+" On Liu Biao's orders Liu Bei faced Xiahou Dun and Yu Jin to the north. He laid an ambush, burned his own camp and feigned retreat, and the pursuers were beaten by the hidden troops. The Romance credits Zhuge Liang.
++ The Feigned Retreat
+* b11 Xu Shu Calls
+" Xu Shu of Yingchuan called on Liu Bei at Xinye and was highly regarded. He recommended Zhuge Liang: “This man may be visited but not summoned. You should lower yourself to call on him, General.”
++ Counsels of Xu Shu
+* b9 The Leap over Tan Creek
+" The Anecdotes of the Age say that Kuai Yue and Cai Mao meant to seize Liu Bei at a banquet, and that his horse Dilu cleared thirty feet and carried him over Tan Creek. Sun Sheng judged the story false. The Romance adopted it.
+1 Let it pass and hold Xinye | Dilu
+2 Draw up the army and demand an answer | No Man's Inferior
+* b25 Fields and Houses
+" Xu Si complained that Chen Deng had received him rudely. Liu Bei rebuked him for “asking after fields and houses and saying nothing of worth,” and said that in Chen Deng's place he would sleep atop a hundred-foot tower and leave Xu Si the floor.
++ The Hundred-Foot Tower
+* b12 Three Visits to the Thatched Cottage
+" Zhuge Liang of Langya lived at Longzhong near Xiangyang, plowed his own fields and compared himself to Guan Zhong and Yue Yi. Liu Bei called at his cottage and “went three times in all before he saw him.”
++ The Courtesy of Three Visits
+* b13 The Longzhong Plan
+" Zhuge Liang set out his plan. Cao Cao could not be challenged directly, and Sun Quan was to be an ally, not a target. “If you hold both Jing and Yi and guard their defiles,” two armies could march north when the time came, and the empire would be within reach.
++ The Longzhong Plan
+* b14 Fish and Water
+" Liu Bei grew closer to Zhuge Liang by the day, and Guan Yu and Zhang Fei were displeased. He told them: “I have Kongming as a fish has water. I ask you, gentlemen, to say no more of it.”
+1 Give Zhuge Liang charge of home affairs | Fish and Water
+2 Divide civil and military duties | Duties Divided
+* b24 White Eyebrows
+" Ma Liang of Yicheng was one of five gifted brothers, and a local saying ran: “Of the five Changs of the Ma family, White Eyebrows is the best.” When Liu Bei took charge of Jing Province he appointed him to his staff.
++ Scholars of Jing and Chu
+* b18 Alliance with Sun Quan
+" Zhuge Liang met Sun Quan at Chaisang. He argued that Cao Cao's men were worn out by the march and unused to fighting on water, and asked him to join forces. Sun Quan sent Zhou Yu and Cheng Pu with thirty thousand marines.
+1 Send Zhuge Liang to Chaisang | The Sun-Liu Alliance
+2 Face the enemy alone | Alone Against the North
+* b15 Jing Province Changes Hands
+" Liu Biao died and his younger son Liu Cong surrendered the province to Cao Cao. Zhuge Liang advised an attack on Liu Cong, which would win Jing Province. Liu Bei said: “I cannot bear to do it,” and led his people south.
+1 Take nothing from a kinsman | A Heart That Could Not
+2 Seize Xiangyang | The First Blow
+3 Uphold Liu Qi and hold Jiangxia | The Old Master of Jing
+* b16 Crossing with the People
+" As Cao Cao came south, many people of Jing followed Liu Bei. “By the time he reached Dangyang there were over a hundred thousand of them and several thousand carts, and they made ten-odd li a day.” Some urged him to leave them and secure Jiangling.
+= Cao Cao has been destroyed, or four places in Jing Province are held
+1 “In a great enterprise the people are the foundation” | The People as Foundation
+2 Race ahead to Jiangling | The Stores of Jiangling
+3 Stand with the river behind | Backs to the River
+* b19 The Battle of Red Cliffs
+" Liu Bei and Sun Quan met Cao Cao at Red Cliffs, “routed him and burned his ships,” and pursued him by land and water to Nanjun. Sickness spread as well, many of the northern troops died, and Cao Cao withdrew to the north.
++ Victory at Red Cliffs
+* b17 Changban Slope
+" Cao Cao's picked cavalry caught up at Changban in Dangyang. Zhao Yun “carried the infant in his arms” and brought Lady Gan to safety. Zhang Fei held the river, broke the bridge and glared over his leveled spear, and no pursuer dared come near.
++ The Broken Bridge
+* b20 Four Southern Commanderies
+" Liu Bei named Liu Qi Inspector of Jing and marched on the four southern commanderies. Jin Xuan, Han Xuan, Zhao Fan and Liu Du all surrendered. Zhuge Liang supervised Lingling, Guiyang and Changsha and raised taxes to supply the army.
++ Revenues of the South
+* b21 The Loan of Jing Province
+" Liu Bei found his territory too small to settle his people. He went to Jingkou to see Sun Quan and asked for command of Jing Province. Lu Su urged Sun Quan to lend it to him so that they might resist Cao Cao together.
+1 Go to Jingkou and ask | If Sun Quan agrees, Nanjun and Gong'an pass under our rule, and he will one day ask for their return | One More Enemy for Cao Cao
+2 Ask no one and take Jiangling | Jiangling by Our Own Hand
+* b23 The Young Phoenix
+" Pang Tong of Xiangyang served as Magistrate of Leiyang, neglected the county and was dismissed. Lu Su wrote to Liu Bei that “Pang Shiyuan is no talent for a hundred li.” Liu Bei talked with him, thought highly of him and took him onto his staff.
++ The Young Phoenix
+* b22 A Marriage with the Suns
+" Sun Quan came to fear Liu Bei a little and “gave him his younger sister to confirm their friendship.” Lady Sun was quick and fierce, with the spirit of her brothers, and a hundred maids attended her with swords in hand.
+1 Go to Jingkou for the wedding | Liu Bei marries Lady Sun, and the two houses are joined by marriage | Bond of Sun and Liu
+2 Decline politely | No Borrowed Strength
+* c1 Old Followers Return
+" Tian Yu of Yuyang attached himself to Liu Bei as a youth and later went home to care for his aged mother. Liu Bei parted from him in tears: “I regret that we cannot accomplish great things together.” On his return north, Tian Yu and Qian Zhao join him.
++ Old Friends of Yan and Zhao
+* c2 The Mulberry of Lousang
+" Southeast of Liu Bei's old house stood a mulberry over fifty feet tall that looked from afar like a carriage canopy. The place was Lousang in Zhuo County. Once he holds Zhuojun, officials and people across You Province send envoys to him.
++ Lousang Village
+* c4 Shock Cavalry of You
+" Gongsun Zan chose skilled archers, mounted them all on white horses and called them the White Horse Volunteers. Survivors remain scattered across You Province. Liu Bei gathers them and forms them into cavalry again.
++ Shock Cavalry of You
+* c3 The Wuhuan Horsemen
+" Liu Bei's army had included “mixed barbarian horse of the Wuhuan of You Province” in his early years. With the province settled, the chieftains of Liaoxi and Shanggu send envoys to watch and wait, and ask for a market.
+1 Open a market and enlist their riders | A Market on the Frontier
+2 Punish their raids | A Name Beyond the Passes
+* c5 The Campaign for Ji
+" Ji Province was populous and rich, “with a million men in arms and grain for ten years,” and it made the Yuan family the strongest power in Hebei. Liu Bei marches south from Zhuojun to contest it.
++ Revenues of Hebei
+* c6 Scholars of Hebei
+" Ju Shou, Tian Feng, Cui Yan and other eminent men of Hebei had long been slighted by the Yuan family. Liu Bei treats them with courtesy and gives them posts in the provinces, and the great families come over in turn.
++ Scholars of Hebei
+* c7 The Sleeping Dragon Goes North
+" Xu Shu comes north from Yingchuan and tells of Zhuge Liang, who lives near Xiangyang. Liu Bei sends envoys south, then goes to Longzhong himself and brings him to Hebei to share in affairs of state and war.
++ The Northern Plan
+* c9 The Standoff at Liyang
+" With Hebei in Liu Bei's hands, Cao Cao denounces him by edict of Emperor Xian and sends an army across the Yellow River. The two sides face each other between Liyang and Baima, and every commandery of Ji is drawn on for the war.
++ Victory at Liyang
+== Yi Province | Into Shu, Hanzhong, and the fate of Jing; in the north, the campaign for the central plain
+* d1 Zhang Song's Map
+" Zhang Song of Yi Province advised Liu Zhang to invite Liu Bei in against Zhang Lu, and Fa Zheng was sent with four thousand men to escort him. Zhang Song and Fa Zheng went over to Liu Bei in secret and described the terrain and arsenals of Shu.
+1 Accept and camp at Jiameng | The Camp at Jiameng
+2 Take the maps and act later | Maps of Shu
+3 Spare a kinsman's land | A Kinsman Spared
+* d2 Three Plans at Fu
+" Pang Tong offered three plans: march in secret on Chengdu; seize the pass commanders Yang Huai and Gao Pei, take over their troops and advance; or withdraw to Baidi and act later from Jing. Liu Bei chose the second.
+1 First plan: strike straight at Chengdu | Day and Night
+2 Second plan: seize the commanders and their men | The Garrisons Absorbed
+3 Third plan: withdraw to Baidi | A Slower Plan for Yi
+* d5 Ma Chao Comes Over
+" Defeated, Ma Chao fled to Hanzhong and served Zhang Lu without satisfaction. When he heard that Liu Bei was besieging Chengdu he wrote secretly to surrender. He was welcomed and camped north of the city, and those inside were terrified.
+1 Welcome him | The Famed General of Xiliang
+2 Supply him and send him back to Liang | The Hopes of the Qiang
+* d4 The Siege of Luocheng
+" Luocheng covered Chengdu from the north, and Liu Zhang's son Liu Xun held it for nearly a year. Pang Tong was struck by a stray arrow while leading an assault and died at thirty-six. The Romance has him ambushed at Fallen Phoenix Slope.
+1 Order Pang Tong to storm the walls | The Siege of Luocheng
+2 Call Zhuge Liang, Zhang Fei and Zhao Yun up the river | Armies Joined Upriver
+* d3 Chengdu Surrenders
+" In the summer of 214 Liu Bei besieged Chengdu for several weeks. Liu Zhang said that he and his father had been “more than twenty years in this province and shown the people no kindness,” would fight no longer, and opened the gates. His officers all wept.
++ The Land of Plenty
+* d8 The Code of Shu
+" Zhuge Liang drew up the Code of Shu with Fa Zheng, Liu Ba, Li Yan and Yi Ji. Fa Zheng asked for leniency. Zhuge Liang replied that Liu Zhang had been weak and his authority slack, so the law had to come first: “when the law is enforced, they will know what kindness is.”
++ The Code of Shu
+* d9 Laws Made Lenient
+" Fa Zheng cites the three articles that Emperor Gaozu proclaimed on entering the passes and asks that penalties be eased to answer the hopes of Yi Province. Liu Bei agrees and conciliates the great local families.
++ Three Articles of Law
+- Lax Enforcement
+* d6 Houses and Fields Returned
+" Some proposed that the houses of Chengdu and the orchards and mulberry fields outside it be shared among the generals. Zhao Yun, by his Separate Biography, answered that the people of Yi “have only now come through war; their fields and houses should be returned.”
+1 Return them to the people | Homes Restored
+2 Divide them among deserving generals | Land for Merit
+* d7 The Hundred-Cash Coin
+" Liu Bei had promised his men the contents of the treasuries once the city fell, and army funds then ran short. Liu Ba advised him to “cast coins worth a hundred cash, level the prices of goods and have officials run the markets.” The treasuries were full within months.
+1 Cast the coins and open official markets | Coins of a Hundred
+2 Cut spending and cast no large coins | Frugality
+* d14 The Battle of Dangqu
+" Zhang He entered Baxi, meaning to move its people to Hanzhong, and faced Zhang Fei for more than fifty days. Zhang Fei took over ten thousand picked men by another road and cut him off, and Zhang He escaped with a dozen companions.
++ Victory at Dangqu
+* d13 The Xiang River Line
+" Sun Quan asked for the return of Jing Province now that Liu Bei held Yi, and the armies faced each other at Yiyang. When Cao Cao entered Hanzhong, the Xiang River was made the border. Jiangxia, Changsha and Guiyang went to Wu; Nanjun, Lingling and Wuling to Liu Bei.
+1 Divide at the Xiang and renew the alliance | Jiangxia, Changsha and Guiyang are handed to the Sun family | The Xiang River Accord
+2 Refuse to return anything | Jing Held Fast
+* d12 The Dujiang Weir
+" The Commentary on the Waterways records that Zhuge Liang called the Dujiang Weir “the root of farming, on which the state depends.” He levied twelve hundred men to maintain it and set officials over it.
++ Weir Officials
+* d10 Colonel of the Salt Office
+" As Colonel of the Salt Office Wang Lian “assessed the profits of salt and iron, which came in abundantly and were a great help to the state.” Lü Yi, Du Qi and Liu Gan were all promoted by him and later rose to high office.
++ The Salt and Iron Monopoly
+* d11 The Brocade Office
+" Shu brocade was sold throughout Wei and Wu, and the Brocade Office at Chengdu had charge of the weaving. Zhuge Liang wrote: “The people are poor and the state is drained. The means to fight the enemy depend on brocade alone.”
++ Shu Brocade
+* d15 Mount Dingjun
+" Fa Zheng advised taking Hanzhong while it was weakly held. In the first month of 219 Liu Bei camped on Mount Dingjun. Xiahou Yuan came to contest the ground, and Huang Zhong charged from above with drums beating and killed him.
++ The Higher Ground
+* d16 Banners Lowered
+" By his Separate Biography, Cao Cao's men pursued Zhao Yun to his camp on the Han River. He opened the gates, lowered the banners and stilled the drums, and they feared an ambush and withdrew. Liu Bei viewed the field next day and said: “Zilong is courage through and through.”
++ Courage Through and Through
+* d17 King of Hanzhong
+" In the autumn of 219 his followers acclaimed Liu Bei King of Hanzhong. An altar was raised at Mianyang, the troops were drawn up in ranks, and he received the seal. He returned to Chengdu and left Wei Yan in command of Hanzhong.
++ King of Hanzhong
+* d18 The Five Tiger Generals
+" As king, Liu Bei named Guan Yu, Zhang Fei, Ma Chao and Huang Zhong Generals of the Front, Right, Left and Rear. The Records join these four with Zhao Yun in one chapter, and the Romance calls them the Five Tiger Generals.
++ The Five Tiger Generals
+* d19 The Seven Armies Drowned
+" Guan Yu attacked Cao Ren at Fancheng. After long rains the Han River flooded and drowned the seven armies under Yu Jin, who surrendered, and Pang De was beheaded. “His might shook the realm,” and Cao Cao discussed moving the court from Xu.
+1 Press the attack on Fancheng | Might That Shook the Realm
+2 Send part of the army back to Jiangling | Watchposts on the River
+* d20 The Loss of Jing Province
+" Lü Meng returned to Jianye on a plea of illness, and Lu Xun, who replaced him, flattered Guan Yu with humble letters. Guan Yu moved the garrison of Jiangling to Fancheng. Lü Meng's men, dressed as merchants, took Gong'an and Jiangling, and Guan Yu died at Linju.
+= The Sun family has been destroyed, or Jiangling is not under our rule
++ Jing Province Kept
+! The Sun family sends an army to seize Jing Province
+* d21 The Guilt of Liu Feng
+" Guan Yu called on Shangyong for help during the siege, and Liu Feng and Meng Da did not come. After his death Meng Da went over to Wei, and Liu Feng returned to Chengdu in defeat. Zhuge Liang feared that he would be hard to control in the next reign and urged Liu Bei to remove him.
+? Jing Province has been lost
+1 Order his death | Law Without Favor
+2 Dismiss him but keep him | Fault Forgiven
+* e1 Marching on the Central Plain
+" In the name of the girdle edict Liu Bei crosses the Yellow River from Ji Province. The counties of Yan and Yu have long suffered from levies, and one after another they rise in answer.
++ The Central Plain Responds
+* e3 Farming Restored in Hebei
+" The wars of the Yuan family and Gongsun Zan left much land in Ji and You untilled. Liu Bei cuts the land tax and lends oxen and seed, and tens of thousands of displaced households go home.
++ Oxen and Seed on Loan
+* e6 Elders of Xu Province
+" Liu Bei had once been Governor of Xu Province, and more than ten years after his departure its people still remember his rule. As the army comes south, elders of Pengcheng and Xiapi send envoys to the roadside and ask him to take charge again.
++ Memories of a Governor
++ Still Remembered in Xu
+* e2 Return to Luoyang
+" Luoyang was burned in 190. Its palaces were destroyed and its people scattered. Liu Bei repairs the ancestral temples, rebuilds the walls and calls the displaced home.
++ Luoyang is restored to its former state
++ The Old Capital Recovered
+* e4 Generals of Guanzhong
+" Ma Teng, Han Sui and the other generals of Guanzhong each kept private troops. The Outline of Records says that Ma Teng received the girdle edict together with Liu Bei. Hearing that he has entered Luoyang, he sends his sons to open relations.
+1 Confirm their titles and make a pact | Peace with Guanzhong
+2 Demand hostages and take their troops | Ready for the West
+* e5 Kinsmen in Jing and Yi
+" Liu Biao and Liu Zhang both belonged to the imperial house and each held a province. Liu Bei writes to them of the duty of kinsmen to support the throne together, and asks that tribute be sent as before.
++ A Pact of Kinsmen
++ Kinsmen in Support
+== The Han Succession | The survival of the Han, and peace or war with Wu | From 219
+* f0 The Question of the Han
+" Liu Bei was a distant kinsman of the house of Han. Now that he holds provinces, his followers disagree. Some would have him take up the succession, some would bring back Emperor Xian, and some would follow Emperor Guangwu and settle the empire from Hebei.
++ Three exclusive routes: “The Succession Continued,” “The Emperor Brought Home” and “The Example of Guangwu”
++ Hopes of the Imperial House
+* f1 The Succession Continued
+" In 220 Cao Pi took the throne from the Han. Word reached Shu that Emperor Xian had been killed. Liu Bei put on mourning and gave him the title of the Filial and Compassionate Emperor, and his followers urged him to succeed and continue the sacrifices of Han.
+? The Han emperor has abdicated, or Legitimacy reaches 600
++ The Sacrifices of Han Continued
+* f4 Naming an Heir
+" Liu Bei had three sons, Liu Shan, Liu Yong and Liu Li, and an adopted son, Liu Feng, born of the Kou family of Luo, who had served well in the field. Zhuge Liang held that titles should be settled early and asked for an heir to be named.
+1 Name the eldest son, Liu Shan | The Rightful Heir
+2 Name the adopted son, Liu Feng | An Heir by Merit
+3 Name no heir and choose the ablest | An heir is chosen from among our own people | Given to the Ablest
+* f2 The Emperor Brought Home
+" Emperor Xian had been controlled by the house of Cao for many years. On the authority of the girdle edict Liu Bei brings the Emperor to his own quarters, takes the place of a loyal vassal and sets up no court of his own.
++ Regent by Mandate
+- All Referred to the Throne
+* f3 The Example of Guangwu
+" Emperor Guangwu, a member of the imperial house, rose in Hebei, settled You and Ji first and then went south to Luoyang. Liu Bei's course has been much the same, and his ministers ask him to take the throne by the precedent of that reign.
++ The Precedent of Jianwu
+* g1 Enthroned at Wudan
+" In the fourth month of 221 Liu Bei became emperor south of Mount Wudan at Chengdu and kept Han as the name of the state. Zhuge Liang became Chancellor and Xu Jing Minister over the Masses. Offices were filled and the ancestral temple was founded.
++ Zhangwu
+* g3 The Eastern Campaign
+" Liu Bei, enraged that Sun Quan had killed Guan Yu, prepared to lead the armies east. Zhao Yun objected: “The enemy of the state is Cao Cao, not Sun Quan. Destroy Wei first and Wu will submit of itself.” Liu Bei did not listen.
++ The Eastern Campaign
+* g4 Peace with Wu
+" Liu Bei takes the advice of Zhao Yun and Zhuge Liang and puts Wei first. He sends an envoy to Jianye to renew the alliance and leaves the matter of Jing Province to be settled later.
++ Duty Before Grievance
+* g5 The Murder at Langzhong
+" Zhang Fei was to bring ten thousand men from Langzhong and join the army at Jiangzhou. Liu Bei had often warned him: “You punish and kill too much, and every day you whip strong men and then keep them at your side. That is how to invite disaster.”
+1 Order him to treat his men leniently | The Whip Laid Down
+2 Press him to march on time | An Army in Mourning
+* g6 The Battle of Yiling
+" From the Wu Gorge to Yiling Liu Bei set up several dozen camps and faced Lu Xun for half a year. Lu Xun attacked with fire and broke more than forty of them. Liu Bei climbed Mount Ma'an and withdrew by night to Baidi.
+1 Camp in a chain along the wooded hills | The Lesson of Zigui
+2 Follow Huang Quan and advance by land and river | Land and River Together
+3 Offer peace and return to Yong'an | The Army Withdrawn from Zigui
+* g7 The Charge at Yong'an
+" In the spring of 223 Liu Bei lay dying at Yong'an and told Zhuge Liang: “You have ten times the talent of Cao Pi and will surely secure the state and complete the great work. If my heir can be helped, help him. If he has no ability, you may take his place.”
+1 Entrust the heir to Zhuge Liang | Perfect Trust
+2 Charge Zhuge Liang and Li Yan together | A Joint Charge
+3 Call all ministers to support the heir | A Council of Ministers
+* z1 The Shu Han Succession
+" The ancestral temple and altars of state stand in Shu, with Zhuge Liang as Chancellor, and “all matters of government, great and small, were decided by Liang.” The state takes Yi Province as its base, keeps the calendar of Han and stands as one of three with Wei and Wu.
++ The state is named Han and known to historians as Shu Han
++ Shu Han
+* h1 The Emperor's Return
+" Since the move west in 190 Emperor Xian had passed through Chang'an, Anyi and Xu. Liu Bei chooses a site, repairs the palace and temples, and escorts him in with the full imperial procession.
++ The Emperor at Rest
+* h2 Grand Marshal
+" In 219 his followers had petitioned for Liu Bei to be Grand Marshal and King of Hanzhong. With Emperor Xian restored, the court debates how his services should be rewarded.
+1 Accept, with control of the Secretariat | Control of the Secretariat
+2 Decline and remain General of the Left | Merit Without Claim
+* h3 Recommendation Restored
+" Since the troubles of Dong Zhuo the commanderies had long ceased to recommend candidates. The court issues the edict again and orders each province to put forward the Filial and Incorrupt and the Flourishing Talents every year.
++ Yearly Recommendations
+* h4 Remnants at Xu
+" Followers of the house of Cao remain scattered in Yan and Yu. Some of their commanders take up arms on the pretext of clearing evil men from the Emperor's side, and plan to carry him off to the north.
++ Court and Country Cleared
+* h5 The Emperor Rules in Person
+" More than thirty years after his accession Emperor Xian decides all affairs himself for the first time. Liu Bei leads the officials in congratulation, gives back the Staff and Axe of Authority, and keeps only a kinsman's voice in council.
++ Ruler and Minister Distinct
+* z2 The Han Restored
+" Emperor Xian resumes his rule, and Liu Bei ends his days as the first minister of the imperial house. Historians compare him to the Duke of Zhou and Huo Guang, and note that he never once overstepped his authority.
++ The state remains Han, with the line of Liu Bei as hereditary regents
++ The Han Restored
+* k1 Enthroned at Qianqiu Pavilion
+" In 25 Emperor Guangwu took the throne at Qianqiu Pavilion, south of Hao County. Liu Bei raises an altar on the same spot, announces his accession to Heaven and proclaims a new era, to show that he continues the work of restoration.
++ Announced to Heaven
+* k2 Portraits at the Cloud Terrace
+" Emperor Ming had the twenty-eight generals of the restoration painted on the Cloud Terrace of the Southern Palace. Liu Bei has portraits made of Guan Yu, Zhang Fei, Zhao Yun and his other followers, and ranks them in order.
++ The Cloud Terrace Ranks
+* k3 The Bronze Horse Bands
+" Emperor Guangwu took over the Bronze Horse rebels, who told one another: “The Prince of Xiao puts his own bare heart in our breasts. How can we not die for him?” Tens of thousands of the old Black Mountain bands still hold the Taihang range.
+1 Ride lightly escorted into their camps | A Bare Heart
+2 Send the army against them | The Valleys Cleared
+* k4 The Tripods at Luoyang
+" In the tenth month of 25 Emperor Guangwu entered Luoyang, visited the Southern Palace and made the city his capital. Luoyang lies at the center of the realm, and whoever holds it can control both the eastern plain and Guanzhong.
++ The Tripods Set Down
+* k5 Generals to Civil Officials
+" Once the empire was at peace Emperor Guangwu “retired the men of merit and advanced civil officials.” The generals went home as marquises, and government passed to the high ministers.
+1 Follow the precedent and retire the generals | Civil Officials Advanced
+2 Keep the generals in command of the regions | Generals in the Regions
+* z3 The Restoration of the Han
+" Liu Bei settles the central plain from Hebei, returns the capital to Luoyang and keeps up the sacrifices to Gaozu and Guangwu. Historians find his course so like that of 25 that they call it the Later Restoration.
++ The Han is carried on by the line of Liu Bei
++ The Work of Restoration
+== The Northern Campaigns | The south, the northern campaigns and the government of Shu | After a route ending
+* i0 The Chancellor's Office
+" Zhuge Liang opened his office and asked “all who care for the state only to be diligent in attacking my faults.” From the spring of 224 he “promoted farming, closed the passes and rested the people,” and within a few years supplies were sufficient.
++ All missions of the fifth volume
++ Farming and Grain
+* j1 The Southern Revolt
+" Yong Kai, head of a great family of Yizhou Commandery, killed the Administrator and went over to Sun Quan. The Sou king Gao Ding of Yuexi and Zhu Bao, Administrator of Zangke, rose after him, and the southern commanderies no longer obeyed.
+= None of Yizhou Commandery, Yuexi and Zangke is under our rule
++ Across the Lu in the Fifth Month
+* l1 Deng Zhi's Mission to Wu
+" The Secretary Deng Zhi went to Wu and told Sun Quan: “Shu has the strength of double defiles and Wu the barrier of three rivers. Join these two and stand as lips to teeth, and we may advance to take the empire or draw back to stand as one of three.”
+1 Send Deng Zhi | Lips and Teeth
+2 Send no envoy | Behind Our Own Defiles
+* m1 Palace and Chancellery
+" Zhuge Liang wrote that “palace and chancellery are one body, and rewards and penalties should not differ between them.” He left Jiang Wan in charge of his office and placed Fei Yi and Dong Yun in the palace, praising them as “loyal and pure of purpose.”
++ Palace and Chancellery as One
+* m2 Keepers of the Old Texts
+" When Liu Bei settled Shu, “learning had decayed after years of disorder, so he collected books and sifted the scholars.” Xu Ci and Hu Qian became academicians and, with Meng Guang and Lai Min, had charge of the old texts.
++ Books Collected
+* m3 Salt from the Fire Well
+" There was a fire well at Linqiong in Shu Commandery. The Treatise on Curiosities says that it burned more strongly after Zhuge Liang went to see it, and that salt was made by boiling brine in pans set over the well.
++ The Fire Well
+* j2 Winning Hearts
+" Ma Su advised: “To attack the heart is best, to attack cities worst. I hope you will win their hearts, and nothing more.” Zhuge Liang captured Meng Huo seven times and seven times let him go, and the south did not rebel again.
++ Seven Times Captured, Seven Released
+* j3 Garrisons in the South
+" Some advisers hold that the south will always change sides and ask for garrisons, military farms and the removal of its leading families to Chengdu. This uses up grain and transport, but the commanderies are cowed by force.
++ Southern Garrisons
+* l2 The Memorial on Campaign
+" In 227 Zhuge Liang moved the armies north to Hanzhong. Before setting out he wrote: “The empire is divided in three and Yi Province is worn out. This is truly a moment on which survival hangs.” He asked to be charged with punishing the rebels and restoring the Han.
+1 Move to Hanzhong and attack Wei | The Northern Expedition | Punish the Rebels, Restore the Han
+2 Guard the borders and let the soldiers rest | Rest and Husbandry
+* m5 The Outer Stockades
+" Wei Yan, commanding in Hanzhong, “manned every outer stockade to keep the enemy out.” In 244 Wang Ping held Xingshi with fewer than thirty thousand men and turned back Cao Shuang's hundred thousand and more.
++ Stockades of Hanzhong
+* m4 The Swords of Pu Yuan
+" Pu Yuan forged three thousand swords for Zhuge Liang in Xie Valley. He found the water of the Han too soft and that of Shu sharp, and sent men to Chengdu for water to quench them. The swords cut through a bamboo tube packed with iron shot.
++ Divine Swords
+* m7 No Silk to Spare
+" Zhuge Liang declared to the throne: “In Chengdu I have eight hundred mulberry trees and fifteen qing of poor land, enough to feed and clothe my children.” He added that at his death there would be no spare silk within and no surplus wealth without.
++ An Honest Account
+* j4 The Flying Army
+" Zhuge Liang moved more than ten thousand households of the hardy Qing Qiang from the south to Shu and formed them into five divisions. “None could stand before them, and they were called the Flying Army.”
++ The Five Qiang Divisions
+* j5 The Southern Command
+" The post of Area Commander of Laixiang was set up in the south, and Li Hui, Zhang Yi and Ma Zhong held it in turn. Ma Zhong governed the south for many years, “with authority and kindness both, so that the tribes feared and loved him.”
++ Authority and Kindness
+* l3 The Battle of Jieting
+" Zhuge Liang came out by Mount Qi, and Tianshui, Nan'an and Anding rose for him. Most advised Wei Yan or Wu Yi for the van. He chose Ma Su to face Zhang He at Jieting, and Ma Su left the water, camped on a hill and was routed.
+1 Give the command to Ma Su | Demoted Three Ranks
+2 Give the command to Wei Yan | The Army of Longyou
+3 Give it to Wang Ping and camp across the road | The Camp Across the Road
+* l6 Wooden Oxen, Gliding Horses
+" In 231 Zhuge Liang came out again by Mount Qi and moved supplies on wooden oxen; in 234 he came out by Xie Valley and used gliding horses. The roads of Shu are steep and long, and grain could now reach the army.
++ Wooden Oxen and Gliding Horses
+* l4 The Empty City
+" In the Romance, after the loss of Jieting Sima Yi reaches Xicheng. Zhuge Liang opens the gates and plays the zither on the wall beside burning incense, and Sima Yi suspects an ambush and withdraws. Pei Songzhi had already shown the story to be false.
++ The Zither at Xicheng
+* l5 Jiang Wei of Tianshui
+" Jiang Wei of Ji County in Tianshui served on the staff of his commandery. His Administrator came to suspect him, and he went over to Zhuge Liang, who called him “quick in military affairs, bold and loyal, with a deep grasp of the soldier's mind.”
++ The Best Man of Liang Province
+* l7 The Repeating Crossbow
+" The Annals of Wei record that Zhuge Liang improved the repeating crossbow and “called it the yuanrong; its bolts were of iron, eight inches long, and one bow shot ten at once.”
++ The Crossbow Improved
+* j6 The Road to India
+" In Bactria Zhang Qian saw bamboo staves from Qiong and cloth from Shu, and learned that a road ran from Shu to India. With the south settled, merchants again travel by Yongchang through the land of Shan to India.
++ Staves of Qiong, Cloth of Shu
+* l8 The Eightfold Array
+" Zhuge Liang “worked out the art of war and made the Diagram of the Eightfold Array, and grasped the essentials of both.” The Commentary on the Waterways places its stone ramparts on the river flats at Yufu, and the History of Jin says that Huan Wen went to see them.
++ The Eightfold Array
+* l9 Farming on the Wei
+" In 234 Zhuge Liang held Wuzhang Plains. He “was always troubled that supplies ran out and his aims could not be carried through,” and divided the army to farm. The soldiers worked among the people along the Wei, who lived undisturbed.
++ Farms on the Wei
+* l10 Wuzhang Plains
+" Zhuge Liang and Sima Yi faced each other for more than a hundred days. In the eighth month he fell ill and died in camp at fifty-four. In Shu, afterward, “the people sacrificed to him in the lanes and the tribes in the fields.”
+1 Conceal his death and withdraw in order | An Orderly Withdrawal
+2 Pray to the stars for longer life | The Seven-Star Lamps
+3 Lighten his work and share it among his staff | Duties Shared Out | Benevolence is at least 80
+* l12 Return to the Old Capital
+" The Memorial on Campaign set the goal “to restore the house of Han and return to the old capital.” Chang'an was the capital of the Former Han. Whoever holds it joins Guanzhong to Longyou and can turn east toward the central plain.
++ Elders of Guanzhong
+* z8 The Third Rise of the Han
+" Gaozu founded the dynasty and Guangwu restored it, and now the house of Han unites the empire a third time. The provinces are one again, and the descendants of Liu return to Luoyang and rebuild the temples and tombs of their ancestors.
+? Hold the number of commanderies required for unification
++ Three Times Risen
+* z9 The Empire Divided in Two
+" In 229 Chen Zhen went to Wu and swore a pact with Sun Quan at Wuchang to divide the empire once Wei was destroyed. Yu, Qing, Xu and You would go to Wu, and Yan, Ji, Bing and Liang to Shu, with Hangu Pass as the border in the capital province.
++ Han and Wu keep to the agreed border and address each other as brother states
++ The Wuchang Pact
+V Lü Bu lived in Xu Province as a guest, soon seized Xiapi, and twice took Liu Bei's wife and children captive.
+V Lü Bu served as a general under Liu Bei, and Xu Province gained the horsemen of Bing.
+V Liu Bei declined Xu Province three times, and its scholars said that he had the manner of the ancients.
+V Later historians still dispute whether the edict in the girdle was genuine.
+V More than a hundred thousand people of Jing Province followed Liu Bei south, and most of them settled in Yi.
+V Liu Bei never took Liu Zhang's land, and his loyalty to a kinsman was praised by his age.
+V Pang Tong died at Luocheng at thirty-six and was posthumously made a secondary marquis.
+V Pang Tong helped Liu Bei settle Yi Province and served beside Zhuge Liang as Strategist General of the Household.
+V Guan Yu drowned the seven armies, and Cao Cao discussed moving the court from Xu to avoid him.
+V Zhang Fei was murdered by his officers Zhang Da and Fan Qiang, who fled down the river to Wu with his head.
+V At Yiling the army of Shu lost nearly all of its boats, weapons and supplies.
+V Zhuge Liang took up the regency under the last edict, and nothing ever came between ruler and minister.
+V After Jieting Zhuge Liang asked to be demoted three ranks and acted as Chancellor with the title of General of the Right.
+V Zhuge Liang was buried at Mount Dingjun in Hanzhong. The hill served as his mound, and the grave was just large enough for the coffin.
+V Zhuge Liang shared out his duties and lived to a full age.
+V The state was named Han. Later historians call it Shu Han.
+V Emperor Xian resumed his rule, and Liu Bei ended his days as the first minister of the imperial house.
+V Liu Bei took the throne at Qianqiu Pavilion south of Hao, and the Han was restored once more.

@@ -1,0 +1,3 @@
+701dbc5b	The markets of {0} have grown; it is now a {1}
+1935e0d8	Grain exhausted: Morale falls sharply in every army and troops desert
+3e1b52aa	Treasury empty, pay overdue: Morale falls in every army

@@ -48,7 +48,7 @@ describe('打法本身', () => {
     c.terrain = 'river';
     expect(okTac(at(base + 1), TAC.shui)).toBeNull();
     expect(okTac(at(base + 3), TAC.shui)).toContain('冬');
-    expect(okTac(at(base), TAC.kong)).toContain('够守');
+    expect(okTac(at(base), TAC.kong)).toContain('足以守城');
   });
   it('用过的招再用，成算往下掉', () => {
     const st = fresh(), { a, id } = clash(st), x = ctxOf(st, county(st, id), [a]);
@@ -56,7 +56,7 @@ describe('打法本身', () => {
     st.tacLog = [[st.turn - 1, 'cao', 'yuan', 'ye'], [st.turn - 2, 'cao', 'yuan', 'ye']];
     const p1 = odds(st, x, 'ye');
     expect(p1.p).toBeLessThan(p0.p);
-    expect(p1.parts.some((y) => y.label.includes('故技重施'))).toBe(true);
+    expect(p1.parts.some((y) => y.label.includes('近期已用'))).toBe(true);
   });
   it('探报给出的应对加起来是十成；军师荐的一定用得上', () => {
     const st = fresh(), { a, id } = clash(st), x = ctxOf(st, county(st, id), [a]);

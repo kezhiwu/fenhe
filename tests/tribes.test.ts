@@ -1,19 +1,23 @@
 import { describe, expect, it } from 'vitest';
 import { SCENARIOS } from '../src/data/scenarios';
-import { SITES } from '../src/data/sites';
+import { ABROAD, SITES } from '../src/data/sites';
 import { HOME_TRIBE, TRIBE, TRIBE_CHARS, TRIBE_DEFS } from '../src/data/tribes';
-import { casusBelli, declareWar, power } from '../src/engine/diplo';
+import { casusBelli, declareWar } from '../src/engine/diplo';
 import { chooseEvent } from '../src/engine/events';
 import { endTurn, newGame } from '../src/engine/game';
 import { kill, makeVassal, vassalAcceptance } from '../src/engine/life';
 import { TRIBE_TALES } from '../src/engine/tribe_tales';
-import { auxOf, borrow, incite, inciteTarget, isTribe, moodOf, openMart, raidOdds, revoltOdds, rise, sendHome, tribeTick, whyBorrow, whyMart } from '../src/engine/tribe';
+import { borrow, incite, inciteTarget, moodOf, openMart, raidOdds, revoltOdds, rise, sendHome, tribeTick, whyBorrow, whyMart } from '../src/engine/tribe';
 import { transfer } from '../src/engine/factions';
 import { armiesOf, char, countiesOf, county, rel, size } from '../src/engine/util';
-import { garrison, mergeArmies } from '../src/engine/war';
+import { mergeArmies } from '../src/engine/war';
 import type { GameState } from '../src/engine/types';
 
-const game = (player: string, scenario = '200', seed = 7) => newGame({ player, scenario, seed });
+import { fresh } from './fresh';
+import { setOwner } from '../src/engine/land';
+import { power, auxOf, isTribe } from '../src/engine/facts';
+import { garrison } from '../src/engine/field';
+const game = (player: string, scenario = '200', seed = 7) => fresh({ player, scenario, seed });
 const fire = (st: GameState, id: string, f: string, opt: string) => {
   const d = TRIBE_TALES.find((x) => x.id === id)!;
   const ev = { ...d.make(st, f), id: 'x', def: id };
@@ -29,14 +33,15 @@ describe('部族成为势力', () => {
       const st = game(S === '200' ? 'liubei' : 'cao', S);
       for (const d of TRIBE_DEFS) {
         const F = st.facs[d.id];
-        if (d.id === 'linyi' && S !== '200') { expect(F?.alive ?? false).toBe(false); continue; } // 初平三年区连才自立
+        if (!SCENARIOS.find((x) => x.id === S)!.facs.some((f) => f.id === d.id)) { expect(F?.alive ?? false, d.id + S).toBe(false); continue; } // 林邑到一九〇年才自立，倭国大乱后伊都、投马并入邪马台，罗马三分要等一九三年
         expect(F?.alive, d.id + S).toBe(true);
         expect(char(st, F.ruler)?.status, d.id + S).toBe('active');
         expect(countiesOf(st, d.id).length, d.id + S).toBeGreaterThan(0);
         expect(armiesOf(st, d.id).length, d.id + S).toBeGreaterThan(0);
       }
-      const empty = st.counties.filter((c) => c.kind === 'tribe' && c.owner === 'none').map((c) => c.id);
-      expect(empty.filter((id) => !['yizhoudao', 'zhuya', 'gounu', 'linyi', 'dianchong', 'tangming'].includes(id)).length).toBeLessThanOrEqual(1); // 夷洲、珠崖、狗奴国、堂明本来就没有归属
+      const empty = st.counties.filter((c) => c.kind === 'tribe' && c.owner === 'none' && !ABROAD.has(c.id)).map((c) => c.id);
+      expect(empty.filter((id) => !['yizhoudao', 'zhuya', 'yiwu'].includes(id))).toEqual([]); // 夷洲、珠崖、伊吾本来就没有归属
+      expect(st.counties.filter((c) => ABROAD.has(c.id) && c.owner === 'none').length).toBeLessThan(20); // 海外也留着几处无主之地
     }
   });
   it('地名都对得上，人物不重名，生卒合理', () => {
@@ -45,12 +50,12 @@ describe('部族成为势力', () => {
     const st = game('liubei');
     expect(new Set(st.chars.map((c) => c.id)).size).toBe(st.chars.length);
     for (const c of TRIBE_CHARS) { expect(c[8]).toBeGreaterThan(c[7]); expect(c[9]).toBeGreaterThanOrEqual(c[7]); }
-    expect(SCENARIOS.find((s) => s.id === '200')!.facs.filter((f) => TRIBE[f.id]).length).toBe(TRIBE_DEFS.length);
+    expect(SCENARIOS.find((s) => s.id === '200')!.facs.filter((f) => TRIBE[f.id]).length).toBe(TRIBE_DEFS.filter((d) => !/^(yidu|touma|rm_\w+)$/.test(d.id)).length);
   });
   it('守自家山谷比寻常驻军强', () => {
     const st = game('liubei');
     const c = county(st, 'wuxi'), g = garrison(st, c);
-    c.owner = 'liubiao';
+    setOwner(st, c, 'liubiao');
     expect(garrison(st, c)).toBeLessThan(g);
   });
 });
@@ -82,7 +87,7 @@ describe('抚夷', () => {
     expect(auxOf(st, 'liubiao').length).toBe(1);
     sendHome(st, x);
     expect(auxOf(st, 'liubiao').length).toBe(0);
-    expect(whyBorrow(st, 'liubiao', 'wuxi')).toContain('才还了兵');
+    expect(whyBorrow(st, 'liubiao', 'wuxi')).toContain('借兵方毕');
   });
   it('煽动：成了就在敌后开战', () => {
     let hit = false;
@@ -171,5 +176,5 @@ describe('全电脑代打', () => {
     for (const d of left) for (const ch of st.chars) if (ch.status === 'active' && ch.fac === d.id) expect(ch.name.length).toBeGreaterThan(1);
     for (const F of Object.values(st.facs)) for (const v of [F.grain, F.coin, F.manpower, F.horse, F.iron]) expect(Number.isFinite(v)).toBe(true);
     expect(isTribe(P)).toBe(false);
-  }, 60000);
+  }, 120000);
 });

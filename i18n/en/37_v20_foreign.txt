@@ -1,52 +1,52 @@
 # v2.0 第四步：外国往来
 d9adaae8	Wa oarsmen
-b626a2bc	Over a thousand li of open water, past Tsushima, Iki and Matsuro, before the Queen's capital comes in sight. Halls and towers, a palisade always under armed guard. She keeps to the inner rooms and few have seen her; one younger brother alone carries words in and out.
-048ec2da	Ask for skilled weavers and fishermen
+adea866a	After more than a thousand li at sea, past Tsushima, Iki and Matsuro, the envoys reached the queen's capital. Her halls and towers are strongly fenced, and armed men are always on guard. Few have seen the queen. One man alone serves her food and carries her words.
+774f4059	Request skilled weavers and fishermen
 0dc53c20	Elephants of Linyi
-dc3d10a7	South from Rinan along the coast, under high hills and close woods where the fever-mist never lifts. They live in raised houses with the doors to the north. The King rides out on an elephant to conches and drums, beneath parasols of cotton.
-e0500cb0	Ask for a tame elephant, for all the people to see
+4fd191b5	The envoys went south from Rinan along the coast, through high mountains and thick forest. The people live in raised houses whose doors all face north. When the king goes out he rides an elephant to the sound of conches and drums, under parasols and banners of cotton.
+91d50b94	Request a tame elephant
 008a042d	Ivory, aloeswood, gold and silver ware
 61f37eb9	Great ships of Funan
-29e8e651	The country lies on a great bay of the sea. City and palace alike are walled with timber, and King and women all ride elephants. Gold, pearls and incense lie heaped in the market. The great ships run eight or nine zhang, with head and tail like a fish, and carry hundreds.
-75a0b1a0	Ask for rice that stands in deep water
+e8f1f3e7	The country lies on a great bay. The king lives in a storied palace, and the city is walled with timber. The king travels by elephant, and the women can ride them as well. Taxes are paid in gold, silver, pearls and incense. The ships are eight or nine zhang long, with bow and stern shaped like a fish.
+114ba125	Request rice that grows in deep water
 5a0706d5	Cowries, cotton cloth, amber
 5f1051c8	Conjurors and dancers
-773e885e	Out beyond the Yongchang frontier, through deep hills and thick bamboo. The King gave a feast in his court, and a conjuror breathed fire, took himself limb from limb, and changed the heads of ox and horse while the whole hall cried out. Asked where he came from, he said west of the sea; and west of the sea is Daqin.
-ab8f4391	Ask for musicians and conjurors to come back with you
+1e6fc200	Beyond the Yongchang frontier the hills are steep and thickly wooded. The king gave a banquet at which conjurors performed. They breathed fire, took themselves limb from limb and exchanged the heads of oxen and horses. Asked where they came from, they said they were people from west of the sea. West of the sea is Daqin.
+0682f767	Invite musicians and conjurors to come back with the envoys
 4da7ef27	Fine horses, hides
 aea77839	Wusun horses
 00f0671c	King of Wusun
-b5add922	The Kunmi keeps his seat at Red Valley, his tents covering the plain and his horses past counting; many of his people have green eyes and red beards. Hearing that Han envoys had come, he brought out things Princess Jieyou left behind long ago, asked for news of the heartland, and sighed a good while.
-a02e9e96	Ask for some hundreds of breeding horses
+939207e5	The kunmi resides at Red Valley. Tents cover the plain, and the herds of horses are large. Many of the people have blue eyes and red beards. The kunmi showed the Han envoys things said to have belonged to Princess Jieyou and asked for news of the heartland.
+73dd6aaf	Request several hundred breeding horses
 a7b553b4	Blood-sweating horses, grape wine
 d335b8a2	Blood-sweating horses
-be769583	More than seventy walled towns, and wine laid down in every house; the rich keep ten thousand measures, and it stays good for decades. The King led the envoy to see the heavenly horses in his stables. Sweat stood on their shoulders, red as blood.
-8e84ed74	Ask for heavenly horses to breed
+e6cf2f77	The country has walled towns and houses, more than seventy towns large and small. Wine is made from grapes; the rich store more than ten thousand measures, and it keeps for decades. The king showed the envoys his fine horses, which sweat blood and are said to be descended from the heavenly horses.
+5f816884	Request heavenly horses for breeding
 a41e1a01	Furs, grape wine
 74ffbf2b	Sogdian traders
-32537283	The King of Kangju winters at Beitian and in summer follows the grass and water. His subjects the Sogdians are traders to a man, their camel trains never out of sight of each other. When word went round that Han envoys had come they ran to ask the price of silk, and by nightfall there was no room to stand outside the tents.
-fe11957e	Bring his traders to our markets
+2ef5794d	The king of Kangju winters at Beitian and in summer follows the grass and water. The Sogdians, who are subject to Kangju, are mostly traders and travel far and wide. When the envoys arrived, the merchants crowded in to ask the price of silk.
+545f089c	Invite the Sogdian merchants to Han markets
 60b5f7fd	Sable, horses
 6a4f4fad	High carts of the Dingling
 d20bdcd1	King of Dingling
-81e598cb	North to the shores of the Northern Sea, where the people ride in high-wheeled carts and follow the grass and water. By night the snow shines like day. The chieftain set out mare's milk and sable, and told old tales of the Xiongnu as if they were family matters.
-f0ef27ad	Ask for sables and fine horses
+777fab06	The envoys traveled north to the country south of the Northern Sea, where the people ride in high-wheeled carts and follow the grass and water. The winters are severe. The chieftain entertained the envoys with mare's milk and sables and told them of the Xiongnu of old.
+2fcc6d36	Request sables and fine horses
 e25d23bb	Bright pearls, coral, fire-washed cloth
 26d09f97	Yuezhi translations
 3bc52a48	King of the Great Yuezhi
-16802685	Over the Pamirs and across the Hanging Passage, where men go hand over hand along ropes. The capital lies in mild, level country; its coins are gold and silver, stamped with the King's face. In the city stands a stupa tens of zhang high, and thousands of monks sit day and night over their scriptures.
-41b7210d	Invite monks who can translate the scriptures
+2d7de088	The envoys crossed the Onion Range and the Hanging Passage, where travelers are drawn across by ropes. The land is level and mild. Its coins are of gold and silver and bear the king's face. Tall stupas stand in the capital, and many monks copy and translate the scriptures.
+f57c31d8	Invite monks to come east and translate the scriptures
 8c7dc893	Pepper, rock sugar, glass
 f8222e71	The Buddha's teaching
-8e75f993	The country lies along a great river and fights from the backs of elephants, yet its people are gentler than the Yuezhi; they follow the Buddha's way and will not kill. They have schools of medicine, of reckoning the heavens, of spells. The envoy was shown them all and could not follow the half.
-7e5b5cb4	Ask for their medicine and their calendars
+3d2da2c3	The country lies beside a great river, and its people fight on elephants. They are weaker than the Yuezhi, follow the way of the Buddha, and by custom do not kill or make war. They have schools of medicine, astronomy and spells, of which the envoys saw a good deal.
+4b9ce61d	Request books on medicine and astronomy
 63d0c8dc	Perfumed rugs, storax, treasures
 9a6d38a8	Parthian treasures
-a3de1ffd	Several thousand li across, with small cities by the hundred. The coins are silver, stamped with the King's face; they write crosswise upon leather. When they heard the envoy meant to go on to Daqin, everyone told him the sea was vast, and that with a fair wind it still took three months.
-a65f006c	Ask for treasures and curious things
+8dad5bd7	The country is several thousand li across and has several hundred towns. Its silver coins bear the king's face, and its people write crosswise on leather. When the envoys wished to go on to Daqin, the sailors said that the sea was vast and that even with a fair wind the crossing took three months.
+10b39567	Request treasures and curiosities
 cd30401f	Craftsmen from west of the sea
-37f402c2	Their city walls are stone, post-houses stand along every road, and the palace pillars are of crystal. No king there reigns for life; they choose a worthy man, and when Heaven sends calamity they choose another. He asked what tree the silk of Han grows on. The envoy smiled and said, a worm. Not a soul in the hall believed him.
-24ddede1	Ask how they make their glass and raise their buildings
+59f7bd78	The city walls are of stone, post stations line the roads, and the palaces have pillars of crystal. The throne is not hereditary: the worthiest is chosen, and is replaced when disasters occur. The king asked where silk came from. The envoys replied that it was spun by worms, and few of those present believed it.
+a15aa378	Ask about glassmaking and building
 7589c943	Trade with foreign lands
 ed7acac2	A long road
 76e9c9b1	Storms at sea
@@ -56,271 +56,263 @@ b4b9229c	Only an interpreter
 5fdc547e	The road is known
 0a72a9a6	That state is no more
 aca4156a	An envoy is already on the way
-e10e2ab2	You can have only {0} missions abroad at a time
+9575d03e	At most {0} embassies can be abroad at once
 115199e2	No road leads there
-fa8fa905	The last envoy is just back; wait {0} seasons
+e7c26ea3	An envoy returned only recently; available again in {0} seasons
 428ace32	{0} sets out as envoy to {1}
 65998ff8	The interpreter
 24d04ced	The Road to {0} Opens
-8a33dfc5	{0} sent {1} as envoy to {2}, {3} seasons there and back. Letters pass between them from now on.
-9e6a6d49	{0}'s envoy has reached {1}. Letters pass between them from now on.
+968f21a6	{0} has sent {1} as envoy to {2}, a journey of {3} seasons there and back. The two realms now exchange envoys.
+61f01f93	The envoy of {0} has reached {1}. The two realms now exchange envoys.
 8bcdc493	came home from an embassy to {0}
 698daaa4	{1}, Friend of {0}
 4f996c01	{0}, Friend of Han
-19fe6c7e	They think too well of themselves to take a title
-8afaa332	They already hold your title
-5e4be1c3	No envoy has reached them yet
-c5550ff6	You must hold the Son of Heaven, or have taken the throne yourself
-053fdbf3	They hold a title from {0}; they must feel far warmer to you before they change
+6b855ce1	It regards itself as an equal and accepts no investiture
+5103f154	Already holds our investiture
+8d176c30	Requires control of the Emperor or an imperial title
+e0cd2905	Already invested by {0}; a higher Favor is needed before it will change
 a1943c36	{0} names {1} {2}
-3aca7c84	The mission to {0} turned back halfway
-5062bb34	The envoy to {0} has returned
-e8d0b91e	{0}, bound for {1}, finds the road cut and is long overdue
+2d6fd21f	The embassy to {0} has turned back
+a522c5e2	The envoy to {0} has returned
+cdff371c	{0}, on embassy to {1}, is overdue; the road is blocked
 0a2657d8	lost in a storm at sea
 c17346e8	died at the far end of the world
 dbc1759c	The Envoy Who Did Not Return
-0a677740	{0} went as envoy to {1}. {2} A few of the party made their way home by one road and another, carrying the staff of office.
-87e72029	The ship met a storm and went down in the open sea.
-363ad4fe	Taken ill in a land without a name, the envoy died on the road.
-183e1e2c	{0}, envoy to {1}, could not get through and has turned back
+b227bab5	{0} was sent as envoy to {1}. {2} A few attendants have made their way home with the staff of office.
+c2d1ec54	The ship sank in a storm and the envoy was lost.
+cad65db1	The envoy fell ill and died on the road.
+7bb0522b	{0}, envoy to {1}, found the road closed and has turned back
 b35198b2	{0} sent envoys with tribute
 f30b174f	Persia
-2154fd24	King of Persia
-1cdc3f34	Once a vassal king of Parthia, who rose, destroyed it, and took its place
-67160813	Parthia Changes Hands
-9a909968	Traders from the west bring word: the Persians, once vassals of Parthia, have risen, killed their king and taken his place. The land is called Persia now.
-c99d47ae	Home from {0}
-d08c9a55	{0}, gray with the dust of the road, kneels to give back the staff of office. 
-55851d22	The interpreter comes back holding the staff of office, dressed by now like a foreigner. 
-853ea0c0	Write down its hills, rivers and customs for the archive
-2049d019	Set out its treasures in the hall for the whole court to see
+c99d47ae	The Envoy Returns from {0}
+ee47faa0	{0} has returned and reported on the mission. 
+b102f19b	The chief interpreter has returned and reported on the mission. 
+c1d83481	Record its geography and customs for the palace library
+bc9819c4	Display its products at court
 32ffe2a7	Prestige +{0}, Legitimacy +{1}
-cf8e74aa	Agree to open trade
+cf8e74aa	Agree on trade
 d93cf31e	{0} and {1} open trade
-12701aee	The Tiger's Den
-b9b0decd	{0} reached the court of {1} and was feasted handsomely; then, a few days on, the welcome went cold. A servant hedged for half the day before the truth came out: envoys from {2} were here too, lodged north of the city with a hundred men. {3}
-0f379a0c	The officers and men of the party looked at one another.
-55c0f5b8	You don't catch cubs outside the tiger's den: strike their camp tonight
-4a6a5bff	{0}: the rival envoys die to a man, and the King, shaken, will deal with no one but you
-b3884762	If it fails, the envoy will most likely never come home
+253ff5dc	A Rival Embassy
+af171e3b	{0} was received with honor at the court of {1}, but within days the welcome cooled. An envoy of {2} has also arrived and is lodged north of the city with more than a hundred followers. {3}
+d4dddc65	Our party awaits a decision.
+0d52dd82	Attack the enemy envoy's camp by night
+9be1f326	{0}: the enemy envoy is killed, and the country deals only with us
+0bbf9fb1	On failure: our envoy will probably be killed
 63783dae	Favor −20 with {0}
-6d21d338	Face them in open court tomorrow, and shame them with what is right
-5fcf0079	{0}: the King's manner changes, and the rivals leave of themselves
-6bec7d09	Lose the argument and the mission will come to little
+af2d87ff	Debate with the enemy envoy before the king
+7620c51b	{0}: the king changes his mind and the enemy envoy leaves
+891cb0c9	On failure: the mission achieves little
 e4f69eff	Double the gifts
 d97dfbbf	Odds of this mission +15%
-321927e9	Say nothing, and watch
+f15aacf0	Take no action and observe
 d1e6dc8a	Odds of this mission −10%
-93acec5d	faced down the enemy's envoys at the court of {0}
-ac052dc9	{0} argued the case at the court of {1}, and the enemy's envoys left without a word
-f87ef641	{0} lost the argument at court, and {1} is cooler than before
-10a54f21	cut down the enemy's envoys by night in {0}
-3a40d362	{0} attacked with fire in the dark and killed every one of {1}'s envoys; all {2} is shaken
-ecebe26e	killed at a foreign court
-20ce105e	{0}'s night attack failed; the envoy threw down the staff of office and ran
-6a0e3e3f	The ship met a great wind and drifted ten days and more, until a large island rose ahead. The people there bound their hair and tied their robes, and their speech came strangely near the old speech of the heartland. An old man came out on his staff. His forefathers, he said, were the boys and girls who sailed with Xu Fu in the time of Qin to look for the immortals. They reached this place and dared not go back, and now there are tens of thousands of households. He asked: “Is the First Emperor still living?”
-2c64f58d	Tell him all of it, how Qin fell and Han rose, and agree to keep in touch
+e6c4c6b0	Out-argued the enemy envoy at the court of {0}
+2f2fbff7	{0} has won the debate at the court of {1}, and the enemy envoy has left
+8af833fa	{0} has lost the debate, and {1} is colder than before
+a0471711	Attacked and killed the enemy envoy by night in {0}
+237487d7	{0} has attacked by fire at night and killed the envoy of {1}, to the alarm of all {2}
+ecebe26e	Killed at a foreign court
+2a091dec	{0} has failed in a night attack and fled home without the staff of office
+55bdcc17	A storm carried one of our ships for more than ten days to a large island. The inhabitants dress in the old Chinese manner, speak something close to the ancient tongue of the central plain, and claim descent from the party that went to sea with Xu Fu under the Qin in search of immortality. They number tens of thousands of households.
+e31f31e7	Tell them of the fall of Qin and the rise of Han, and agree to keep in touch
 ea495946	Prestige +8, Learning +20
-5229b870	Bring home the hundreds of families who wish to come
+6e730957	Bring back several hundred families who wish to come
 5acfc788	Manpower +2
 9e7b7e79	Population of the capital +1
-7fd9923f	Ask him where the elixir is
-dc059ac7	5 in 10: a few stems of spirit mushroom, and {0} lives the longer for them
-064516d2	If not, the sailing season is wasted for nothing; Legitimacy −2
-b62f2f52	ate the spirit mushroom of Danzhou
-1e6baa4b	The elders of Danzhou gave a few stems of spirit mushroom; {0} ate them and felt lighter
-f8f6e9da	There was no elixir on Danzhou. If there were, said the old man, would our forefathers not be here still?
-d036fea6	The Queen of Wa Sends Envoys
-6e44b709	Himiko, Queen of Wa, has sent her grandee Nashime and others across the sea with ten men and women and two lengths of patterned cloth, asking leave to go up to the Son of Heaven. They crossed three seas, says the interpreter, and it took the whole summer. The envoys, faces and bodies tattooed, bow with both hands pressed to the ground and do not rise for a long while.
-d85e35a6	An edict of praise, and the loan of a gold seal on a purple cord
+e825d3b3	Ask about the elixir
+fc52e966	50% chance: lingzhi is obtained, and {0} will live longer
+735f6381	On failure: the voyage is delayed, Legitimacy −2
+d6edea24	Took lingzhi from Danzhou
+de067183	The elders of Danzhou have sent lingzhi, which {0} has taken
+ff58d30e	There is no elixir on Danzhou
+d036fea6	An Embassy from the Queen of Wa
+49b92a1a	Himiko, queen of Wa, has sent Nashime and other officials across the sea with ten male and female slaves and two rolls and two zhang of patterned cloth. They ask to be received by the Son of Heaven.
+5cfaac8e	Issue an edict of praise and grant a gold seal with purple ribbon
 9c2c6b12	Name her King of Wa; Favor +30
 446d95f7	Prestige +8, Legitimacy +3
-c4f8e5ab	Give a hundred bronze mirrors and bolts of brocade, and send them home laden
+ed42503d	Give a hundred bronze mirrors and brocade, and send them home
 0feebac4	Relations with Wa open; Favor +20, Prestige +4
-34575fa4	Send officers to see them safely to the Son of Heaven
+1e4d0323	Have them escorted to the capital to see the Son of Heaven
 530f8d88	Relations with Wa open; Favor +8
-808c4b55	The Son of Heaven is with you already
-1d1b1195	The sea road is long and the gifts cost grain; send them home from here
+9b4f52e4	The Son of Heaven is already with us
+d6409201	Send them back, citing the distance
 ce8b4241	Favor −20 with Wa
 f5a5d922	Coin +10
-14fd07d1	The Troubles in Wa
-e315e897	Envoys of Wa bring bad news. Queen Himiko is dead; they raised a mound a hundred paces across, and more than a hundred servants went into the ground with her. A king was set up after her, and the states would not have him. They are killing one another, a thousand dead already. The whole country, say the envoys, is waiting to see what the great state thinks.
-bcbcaaab	Send an envoy with a proclamation: set up her kinswoman Iyo
+14fd07d1	Civil War in Wa
+81c0984f	Envoys from Wa report that Queen Himiko has died and been buried under a great mound more than a hundred paces across, with over a hundred followers. A king was installed in her place, but the states refused to accept him, and more than a thousand people have been killed in the fighting.
+4c00e059	Send an envoy and install her kinswoman Iyo
 44498c7d	Iyo becomes ruler of Wa, and the land is at peace
 b1ef6a18	Favor +30 with Wa, Prestige +6
-876baa11	Give the king a seal, and help him put it down
+5083ef97	Grant the king a seal and help him restore order
 a3e826de	Favor +10 with Wa
-1b74dcae	Their army loses three in ten
-c10d2596	What happens over the sea is their own affair
+b81d9753	Their forces −30%
 7e10fb31	Favor −8 with Wa
-f30410fe	Wa has set up Iyo, kinswoman of Himiko, and the land is at peace
-a94bed42	The sea traders of Kuaiji say there are two isles out there, Yizhou and Danzhou. The old men tell how the First Emperor sent Xu Fu to sea with thousands of boys and girls, who stopped at Danzhou and never came back; now there are tens of thousands of households. Your generals listen, and their hands itch. {0}
-3a28dcce	But {0} said: “To strike ten thousand li away is to gamble with wind and wave. Move men to strange water and they sicken. You would reach for more and come home with less.”
-82f0b418	But one old officer shook his head: move men to strange water and they sicken.
-cb7caaad	Send ten thousand in armor across the sea to find them
-482c4bab	Coin −80; sickness takes 35% of your largest army
-6361f0f4	{0}: Yizhou Isle is yours, Manpower +3
-41f26a34	No army to send
-46f813d7	Send a few light boats first to feel out the way
+2fe00a7d	Wa has made Himiko's kinswoman Iyo queen, and peace has returned
+8af17ed9	Sea traders of Kuaiji speak of two islands, Yizhou and Danzhou. By tradition Xu Fu went to sea under the Qin with several thousand boys and girls and settled on Danzhou, where their descendants now number tens of thousands of households. The generals ask for permission to sail. {0}
+8bc02d8c	{0} objects: “To raid across ten thousand li of sea is to trust to wind and wave. Men who change their land and water are sure to fall sick.”
+37b5ccbb	Some senior officials warn that the troops will fall sick in an unfamiliar climate.
+7d75a413	Send ten thousand soldiers to sea
+70ccb507	Coin −80; the largest army loses 35% to disease
+57d55c0e	{0}: Yizhou is reached, Manpower +3
+a9875e3f	No army available
+5c9eb319	Send light boats to explore first
 f73d764e	Coin −30, Learning +15
-31e42782	4 in 10: the people of Yizhou Isle come over to you
-8aee95ac	Let the sea traders go on their own, and tax them yearly
+ff7fa0c9	40% chance: the tribes of Yizhou are willing to submit
+38daa732	Let traders go on their own and tax them yearly
 f188b023	Coastal Support +5
-3440ba01	Take the advice and drop it
+0b5f326f	Take the advice and drop the plan
 eb5345a8	{0}: Loyalty +8
-94465999	Your court's Loyalty rises a little
-4f4c98ac	The people of Yizhou Isle came back with the ships and joined {0}
-c1550260	The light boats brought home only some seashells; the islanders ran at the sight of a sail
-4bd72921	{0} crossed the sea, took Yizhou Isle, and brought back thousands of people
-b7ee64b2	{0} sent men over the sea for Yizhou and Danzhou; a year later they came back, most of them dead of sickness, with nothing to show
-bc410f85	The Rising at Xianglin
-230da765	Urgent word from Rinan: Qu Lian, son of the clerk of merit in Xianglin county, has gathered several thousand men, killed the magistrate and styled himself King of Linyi. It lies out beyond the frontier among steep hills and bad seas, and the fever is everywhere. The Administrator's troops were three in ten sick before they were halfway there. He asks what he should do.
-bb4d5b4c	March on him; this must not become a custom
+94465999	The court's Loyalty rises a little
+49a90730	The tribes of Yizhou have submitted to {0}
+1a3a8596	The boats have brought back only seashells; the people of Yizhou fled at the sight of them
+4dfb7d33	{0} has reached Yizhou by sea and brought back several thousand people
+98f69178	{0} has spent a year at sea looking for Yizhou and Danzhou and returned with nothing, having lost many men to disease
+bc410f85	The Revolt at Xianglin
+04f82828	An urgent report from Rinan: Qu Lian, son of a county official of Xianglin, has gathered several thousand followers, killed the magistrate and declared himself king of Linyi. The region is hemmed in by mountains and sea and is full of fever. A third of the governor's troops fell ill before they were halfway there, and he asks for instructions.
+dc11052d	Send troops against him
 8d822d92	War with Linyi
-7a7c7805	Give him what he asks, and a seal to go with it
+a0a37f7f	Recognize him and grant a seal
 9b197ab9	Relations with Linyi open; Favor +30
-a08076a0	It is beyond the frontier; let it lie
 8a059572	Support −10 in Rinan
-77e84c91	A Merchant of Daqin
+95db1328	A Merchant from Daqin
 a6c445ba	Qin Lun
-4ffb70e9	A merchant of Daqin called Qin Lun has come to Jiaozhi on a great ship, and the Administrator has sent him up to see you. He has deep eyes and a curling beard. He undoes his bundles, and the floor is covered with glass, coral and rugs worked in gold thread. His Chinese stumbles, but he answers whatever he is asked, and when the talk warms him he takes a stick of charcoal and draws the sea road on the floor.
-967e56f4	Ask him closely about his country and its ways
+ce9cc6ab	A merchant of Daqin named Qin Lun has arrived by ship at Jiaozhi and been sent on by the governor. He brings glass, coral and carpets woven with gold thread, speaks enough Chinese to answer questions, and can describe the sea route.
+7e90e584	Ask about the geography and customs of his country
 0e246d59	Learning +45
-00ebbfe5	Send an officer to see him home, and open the way to Daqin
+a858fd86	Send an official home with him to open relations with Daqin
 b7b74c7f	Coin −60, Prestige +3
-0ae62a1c	5 in 10: the officer reaches Daqin on his ship, and relations open
-c05a1dab	Keep him in Jiao Province to run the foreign trade
+4454578c	50% chance: the official reaches Daqin, and relations are opened
+53b6de03	Keep him in Jiao Province to manage foreign trade
 4584c048	Coin +30
-84d69b56	Traders come flocking: trade route income +10% for twelve seasons
+84d69b56	Foreign merchants gather: trade income +10% for twelve seasons
 95a11e46	Foreign Traders Flock In
-10aeeb90	The men who saw Qin Lun home did reach Daqin, and are back with a letter from its king
-99cdb1b3	The officer seeing Qin Lun home fell ill and died on the way; Qin Lun went on alone
-60c7dc6d	Word to the South Seas
+29bae16d	The official who escorted Qin Lun has reached Daqin and returned with a letter of state
+474baffa	The official who escorted Qin Lun has died on the way, and Qin Lun has gone home alone
+60c7dc6d	Envoys to the South Seas
 5ae20523	Kang Tai
-bd7a934f	The Inspector of Jiao Province writes: now that Funan is open, there are a hundred countries and more beyond it, and the tales the ships bring back are mostly wild. The clerk Zhu Ying and the gentleman Kang Tai ask to go aboard the great ships of Funan, from one country to the next, and write down all they see and hear. Both are young, and when they speak of the coral isles in the Swelling Sea their eyes shine.
-5799c947	Granted: go wherever a ship can go
+ad6f157a	The Inspector of Jiao Province reports that relations with Funan have been opened, but that more than a hundred countries lie beyond it, and most of what is said of them is unreliable. Zhu Ying and Kang Tai ask to sail in Funan ships, visit them and record what they find.
+149e79f8	Agree, to every country the ships can reach
 be787f5a	Learning +50, Prestige +6
-c9cf0b41	India, the Shan Kingdom and Linyi: good hopes of relations with most
-f0e21486	Only to Funan and Linyi, and no farther
+47d4b6f7	Relations will probably be opened with most of India, Shan and Linyi
+8f47d366	Only as far as Funan and Linyi
 bf853422	Coin −40, Learning +20
 bcead633	Favor +15 with Funan and Linyi
-442b5c07	Save the expense
+dbacaf2c	Refuse the request
 01c93715	Support +4 in Jiao Province
 7da79580	Favor −6 with Funan
-10862ee4	Kang Tai and Zhu Ying have carried word through the South Seas, and written an account of the hundred countries they saw or heard of
-1d7c9466	The Heavenly Horses Come
-f3e89922	Envoys of Dayuan lead in two heavenly horses, long in the leg and fine at the pastern, sweat standing on their shoulders red as blood. The whole camp crowds round and no one dares make a sound. But the envoy says under his breath: “There are better in the city of Ershi. My king hides them, and will not let the men of Han see.”
-02d9b1b1	Keep them to breed, in the park
+d3749ff4	Kang Tai and Zhu Ying have visited the countries of the South Seas and written accounts of more than a hundred seen or heard of
+1d7c9466	The Heavenly Horses
+d0b88bd2	Envoys from Dayuan have presented two heavenly horses whose sweat is red as blood. They let it be known that better ones are kept at Ershi, which the king does not wish Han envoys to see.
 4a3b9e7a	Horses +3
 f49f2657	Cavalry strength +4% for twenty seasons
 8e3c6eff	Give them to {0}
-0b5f1106	Give them to your boldest captains
+3c43dd06	Give them to one of the generals
 ab666da9	{0}: Loyalty +18
 d8686293	Officers' Loyalty +3
 ca07c0b8	Morale +6 in every army
-a4587a83	Send a thousand in gold for the good horses of Ershi
-da707340	6 in 10: Horses +8
-5faaaf0f	If it fails, Favor −20 with Dayuan
-1b2af474	Send them back, to show you set no store by rarities
+d153654d	Send an envoy with a thousand gold to buy the horses of Ershi
+b26f7e46	60% chance: Horses +8
+0a48d7ef	On failure: Favor −20 with Dayuan
+2b69ee54	Return the horses as a sign that rarities are not prized
 fe1215f3	Legitimacy +4, Prestige +4
 68327a04	Favor +10 with Dayuan
 1cc57812	Heavenly Bloodstock
-5cebbdae	was given blood-sweating horses
-b1f8acd9	The King of Dayuan took the gold and brought out some dozens of the good horses of Ershi
-2c76ca93	The King of Dayuan hid his best horses; the envoy smashed the golden horse in anger and left
-9d88d47b	The Kunmi Asks for a Bride
-998a821b	The Kunmi of Wusun has sent his Xihou, offering a thousand fine horses for the hand of a Han princess. The Director of the Clan leafs through the old register. First there was Xijun, and after her Jieyou; both went to marry in Wusun. One made the Song of the Yellow Swan, and one came home only when her hair was white. Behind the screen someone is crying, very low.
-3249587a	Make a daughter of the clan a princess, with a rich dowry
+f7c34af9	Received a blood-sweating horse
+a12a73ef	The king of Dayuan has accepted the gold and sold several dozen horses of Ershi
+ab816d1c	The king of Dayuan has hidden his best horses, and our envoy smashed the golden horse and left
+9d88d47b	The Kunmi Proposes a Marriage
+8191f0e6	The kunmi of Wusun has sent a xihou to ask for a princess, offering a thousand good horses. The Han court once married two princesses to Wusun, first Xijun and then Jieyou.
+2cead8ec	Make a daughter of the clan a princess and give her a rich dowry
 d51d93a5	Joined by marriage; Favor +35, Horses +5
-4ee4b495	Choose a girl of good family and call her a princess
+bddf479e	Choose a girl of good family and give her the title of princess
 a763172e	Coin −40, Horses +4
-d3094bb1	7 in 10 that no one sees through it: Favor +18
-f90d1d55	If they see through it, Favor −25
-76902412	Decline: the country has troubles enough
+ff0e0c67	70% chance of passing undetected: Favor +18
+753f6184	If detected: Favor −25
+0559b47e	Decline, citing troubles at home
 866fbd63	Favor −8 with Wusun
-a0315668	{0} gives a daughter of the clan to the Kunmi of Wusun
-afe8f3dc	The Kunmi of Wusun saw through the false princess, and is furious
-be6ac8d6	The Hu Marquises Come In
+fb9fe60d	{0} has given a daughter of the clan in marriage to the kunmi of Wusun
+014089fc	The kunmi of Wusun has discovered that the princess was false, and relations have worsened
+be6ac8d6	The Hu Marquises Arrive
 b489e3a3	Zhi Fu
-52c2f467	Hearing that you have raised your army, the kings beyond Liang Province have sent more than twenty of their people, led by Zhi Fu and Kang Zhi, marquises of the Yuezhi and Kangju, to serve under your command. Their riders wear dusty leather, with curved bows slung at the saddle. They do not understand your orders, but every one of them has a hand laid on his breast.
-643cd390	The army is marching: let them lead the van
-faa67d1e	Zhi Fu and Kang Zhi join you
-c3161ea6	Four thousand Hu cavalry
-24b9c254	Use them as guides and interpreters among the states
+341d5fee	The kings of the states of Liang Province have sent more than twenty Yuezhi and Kangju marquises, among them Zhi Fu and Kang Zhi, to place themselves under our command. They have brought horsemen with them.
+76236a7d	Appoint them to the vanguard
+b50fd877	Zhi Fu and Kang Zhi join us
+07905db3	Gain four thousand Hu horsemen
+3feff601	Employ them as guides and interpreters
 9bd41184	Favor +12 with the states of the west
 f57318d4	Grain lost hauling abroad −10% for twelve seasons
-fb396cb7	Reward them well and send them home, each to guard his own land
+6ccdacf1	Reward them and send them home
 cc32467e	Favor +18 with the states of the west, Legitimacy +3
-9b3a3e85	A marquis of the Yuezhi, who came with his people to serve
+4dbfa32f	A Yuezhi marquis who brought his men and placed himself under our command
 aeca5241	Kang Zhi
-1888a513	A marquis of Kangju, who came with his people to serve
-efe6ffac	Zhi Fu, Kang Zhi and other marquises of the Yuezhi and Kangju have come to serve {0}
+6eabe9bf	A Kangju marquis who brought his men and placed himself under our command
+90d3b1df	Zhi Fu, Kang Zhi and other Yuezhi and Kangju marquises have placed themselves under the command of {0}
 c5878ae6	Hu Marquises for Guides
 38812758	The Fall of Parthia
-f549a5ff	A string of camels comes through the frontier by night. The young man at its head unbuckles his sword and says he is a prince of Parthia. The Persians, their own vassals, had risen; three battles, three defeats; the King was killed in the line, and the banners over Hecatompylos have been changed. Seven men are left to him. What the camels carry is not gold but books, several chests of them.
-88d546cd	Give him a house and keep him as an honored guest
-d8e18912	The Prince of Parthia joins you
+59359331	A prince of Parthia has crossed the frontier by night with seven followers and asks for an audience. Persia, once a vassal, rose in revolt and won three battles. The king fell in the last, and Hecatompylos has changed hands. The prince has brought several chests of books.
+4d5139ca	Give him a residence and receive him as a guest of honor
+23b517b0	The prince of Parthia joins us
 d9a9464c	Learning +30
 149b6281	Favor −25 with Persia
-290eccdf	Send envoys to greet the new King of Persia
-b1540c62	Favor +15 with Persia, and the market stays open
-3a4bb924	Give him arms, and send him west to win it back
+abba2aff	Send congratulations to the new king of Persia
+b1540c62	Favor +15 with Persia, trade continues
+3ef25d88	Provide arms and send him west to recover his country
 e30f4d7d	Coin −60, Iron −3
-2029418e	4 in 10: Persia falls into turmoil and loses half its troops; Prestige +10
-f845130e	If it fails, Favor −40 with Persia
+327478c3	40% chance: civil war in Persia, its forces are halved, Prestige +10
+44596173	On failure: Favor −40 with Persia
 641f74cd	The Prince of Parthia
-204dc585	Fled here when his country fell; at home in the writings of the west
-fa25f6e0	The Prince of Parthia went home with your help, his old followers rose on every side, and Persia is in uproar
-31f55d2a	The Prince of Parthia went home to the west, was beaten, and died
+204dc585	Fled here after the fall of his country; reads the scripts of the west
+8b83dab7	The prince of Parthia has gone west with our support, his old followers have risen, and Persia is at war with itself
+ac661cd9	The prince of Parthia has gone west and been defeated and killed
 f3651cd0	A Monk from the West
 2dd6b6dc	The Foreign Monk
-41449589	A foreign monk has come with the caravans from {0}, head shaven, in a red-brown robe. He says he gave up his property to study the Way. He has rented a house south of the city to translate his scriptures, chanting morning and night, and more come to listen every day. Your clerks call it a crooked teaching that leads people astray, and want him gone. Others say that after hearing him they sleep a little better.
-85ad47cb	Build him a retreat and let him translate
+d6c47724	A foreign monk has arrived with a caravan from {0} and is translating scriptures in the south of the city, before a growing audience. Officials accuse him of misleading the people and ask for his expulsion. Others advise tolerance.
+c44e4408	Build a retreat and let him translate
 07fa0297	Learning +4% and Support +1 for sixteen seasons
-d28b9b51	Call him to court to debate with your ministers
-203e0712	{0}: each side learns from the other; Learning +40, Prestige +3
-ddf5a5cc	If it fails, your ministers are in uproar; Legitimacy −2
-860c699a	Let him heal the sick, but gather no crowds
-68a311a3	A crooked teaching: put him over the border
+f622ab17	Summon him to debate with the ministers
+203e0712	{0}: both sides learn from it, Learning +40, Prestige +3
+c5efdcd7	On failure: the ministers object, Legitimacy −2
+90749b57	Let him practice medicine but not hold gatherings
+c94c11a0	Expel him
 6e99fbc6	Favor −10 with {0}
 5f077e03	Scriptures at the Retreat
 bdb3589a	The Conjurors
-2b163f1d	At the great New Year assembly the envoys of {0} present a troupe of conjurors, who breathe fire, take themselves limb from limb, change the heads of ox and horse, and keep balls in the air by the hundred. No one in the hall can look away. {1}
-a8141f1e	But {0} rose from the mat and said gravely: “The court of a ruler is no place for such foreign tricks.”
-6332f35b	But some of the old ministers rose and left.
-f3de9062	Three days of feasting, for all the court to watch
+cdfa7c2d	At the New Year assembly the envoy of {0} presented a troupe of conjurors who breathe fire, dismember themselves, exchange the heads of oxen and horses, and juggle balls. {1}
+63233339	{0} has protested: “The tricks of barbarians have no place at an imperial court.”
+aaf05b9b	Some senior ministers left the hall in protest.
+eb6fd039	Hold a three-day banquet and watch with the ministers
 bc30ee1c	Court's Loyalty +4, Prestige +4
-5b0be2ef	Let them play in the market, for everyone
+7abce36c	Let them perform in the market
 9866ecaf	Support +10 in the capital, +2 elsewhere
-436976d2	Have the troops learn their wrestling and tumbling
+c550fb4c	Have the soldiers learn wrestling and juggling from them
 18a19855	Morale +10 in every army
-e651bb5e	Take the advice and send them away
+ae07d68c	Take the advice and send them away
 11eb81d7	Weighing the Elephant
-3155901c	A great elephant has been sent up from the south. It stands by the river like a wall that breathes. You ask your people who can tell its weight, and they look at one another: there is no balance made that could lift it. Your young son Cao Chong, five or six years old, wriggles out between the grown men and says: “Stand it in a big boat, and cut a mark where the water comes to. Then load the boat with other things to the same mark, and weigh those.”
-be1524b0	Laugh aloud with delight, and do as he says
+2d90fab1	An elephant has been sent from the south. The ruler asked the ministers how its weight could be found, and none could say. His young son Cao Chong, five or six years old, answered: “Put the elephant on a large boat and mark where the water reaches. Then load the boat with things that can be weighed, and compare.”
+5838635f	Do as he says
 82bd7114	Prestige +6, Learning +20
 786e53f5	Officers' Loyalty +3
-bf7d2580	Keep the elephant for the troops to grow used to, ready for the south
+d061c209	Keep the elephant with the army so that the troops grow used to it
 f280653d	Attack strength +3% for twenty seasons
-096b761e	Put it in the park, and let the people come and look
+bc0460dd	Keep it in the park for the people to see
 73f6c3d9	Used to Elephants
-744cdfea	Young Cao Chong weighed the elephant with a boat, to everyone's wonder
-2a92708a	All Nations Come to Court
-fcbedf1b	On New Year's morning the envoys of {0} stand together in the courtyard, no two dressed alike, their words passing through interpreter after interpreter before anyone can follow. A white-haired clerk says he has seen nothing like it since the Yongyuan years. Everyone is looking at you, waiting for you to speak.
-4e732481	Troops under arms, torches in the court, a great assembly of nations
+2d459c63	His young son Cao Chong weighed an elephant with a boat
+2a92708a	Embassies at Court
+53f0afe9	At the New Year assembly the envoys of {0} attended on the same day, speaking through several interpreters in turn. Not since the Yongyuan era have so many embassies come at once.
+7b6394da	Hold a grand reception with the guard on parade
 735b0bc4	Prestige +16, Favor +8 with them all
 3cae80f1	The neighbors take alarm; Threat +6
-e42d17f6	Open the market for three days, and let them have what they like
+b385e381	Open the markets for three days
 4a38e99d	Favor +15 with them all, Coin +5% for eight seasons
-8194cfbf	No banquet and no waste: bolts of silk for each, and home
+2dbd060a	Receive them simply and send them home with silk
 4b26286a	Favor +5 with them all
 6d68d520	Trade with All Nations
-a15a54bb	At the New Year assembly of {0}, envoys of several foreign states came together.
+045b2d39	Embassies from several foreign countries attended the New Year assembly of {0}.
 377588a5	Horses +{0}
 130096a4	Coin +{0}
 5949f1ec	Manpower +{0}
-e4500fe3	The expedition sickens on strange water, and many of the men are dying
-c25a1fef	Enemy land lies on the road
+e57dc65b	The expeditionary army is unused to the climate; disease is spreading and many soldiers have died
+11a79365	Enemy territory blocks the road
 f7c5af28	Strange land and water
 613d85a5	Holds a title from {0}
 f23910a6	By way of {0}{1}{2}
@@ -335,8 +327,8 @@ a851f78a	Send Another Envoy
 029a4ff0	Grant a Title
 9ad6d6ae	Envoy to {0}
 50288c57	Envoy on the way, back in {0} seasons
-4d96d9c0	East lies Wa; south, Linyi and Funan; beyond the Western Regions, Wusun, Dayuan, Kangju, Kushan and India; and west of those, Parthia and Daqin. They have lands of their own and care nothing for the troubles of the heartland. Where no border touches and no [[envoy|envoy]] has gone, there is nothing to be said between you. Once relations are open you may [[mart|trade]], [[fief|grant titles]] and join by marriage, and the nearer ones will even lend troops. March on them in earnest and only a third of your supply gets through, the land and water are strange, and sickness never leaves the camp. The map goes round for ever, east or west: cross the Eastern Sea and you come to Daqin. Uniting the realm counts Han lands alone; there is no need to go so far.
-bd8852ad	Choose someone without a post, or send only an interpreter, to carry the staff of office abroad. The party goes stage by stage and keeps clear of enemy land; the longer the road, the more sea to cross and the more enemies on the way, the harder it is to come home safe. Good wits or governance give better odds. At a foreign court they may even run into your enemy's envoys. While abroad they cannot lead troops or hold office.
-dadd590f	If you hold the [[emperor|Son of Heaven]], or have taken the throne, you may name a foreign ruler king once Favor reaches 30. Each spring the states you have titled send tribute, bringing Coin, Prestige and Legitimacy. A state holds a title from one house only, and whoever treats it more warmly can win it away. Parthia and Daqin think too well of themselves to take one.
-02ec16c9	Thirty-six officers and men had come along, and every one of them was watching {0}.
+c9a42bbf	Wa lies to the east, Linyi and Funan to the south, and Wusun, Dayuan, Kangju, Kushan, India, Parthia and Daqin beyond the Western Regions. They have their own lands and take no part in the struggle for the heartland. Without a common border or an [[envoy|exchange of envoys]] there can be no dealings. Once envoys have been exchanged, [[mart|trade]], [[fief|investiture]] and marriage become possible, and nearer states may lend troops. On a distant campaign only 35% of supplies arrive, and disease causes losses. The map wraps around from east to west: beyond the Eastern Sea lies Daqin. Only Han lands count toward uniting the realm, and distant campaigns are not required.
+88067702	An officer without a post, or an interpreter, may be sent abroad with the staff of office. The party travels stage by stage and avoids enemy land. The longer the road and the more sea and enemy land along it, the greater the danger. Eloquence and Politics improve the odds. Envoys may meet the enemy's envoys at a foreign court. While abroad they cannot lead troops or hold office.
+53d96cef	A ruler who holds the [[emperor|Son of Heaven]] or has claimed the throne may invest a foreign ruler as king once Favor reaches 30. Invested states send tribute each spring, which brings Coin, Prestige and Legitimacy. A state is invested by one side only and may be won over by another with higher Favor. Parthia and Daqin do not accept investiture.
+297afc73	{0} has only thirty-six men and must decide what to do.
 65cae945	Wits {0} Gov {1} · {2}

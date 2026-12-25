@@ -1,0 +1,312 @@
+efa925e5	According to the Records of the Three Kingdoms, the queen is of mature age and unmarried, attended by a thousand maids and rarely seen. Her younger brother helps her govern, and a single man carries messages in and out. Envoys from the chiefdoms cannot be sure which orders are her own.
+c224a3b1	Leave government to her brother
+65f26473	The brother helps to rule
+34101793	The queen hears business in person from behind a screen
+2fb81e85	Require two people to be present when orders are passed on
+7bef9fc8	An Embassy to China
+13f1983f	An embassy across the sea is under discussion. The only gifts available are ten slaves and two lengths of patterned cloth. The journey takes more than a year, and with China at war its rulers change often.
+cc88c95a	Send the embassy and ask for a title
+ac63e37a	Seeking Investiture
+1a6265c4	First make inquiries in Daifang
+08dbdd32	Cast a mirror and present it as a gift from China
+67146430	Home-cast Mirror
+9ccb15e8	None of the chiefdoms questions it
+245dc469	Solar Eclipse
+e3bd6e4a	The sun has been eclipsed at noon. The people have gathered outside the palace and are waiting for the queen to read the omen.
+76f4d5ae	The queen ascends the tower and leads the rites
+b4ca73ae	Declare it sorcery by Kuna
+753f5726	War on Kuna
+6f15907b	Close the gates and offer no explanation
+08db5fdf	The Great Mound
+5649187d	The queen is now old and has chosen a hill for her tomb. By her wish the mound is to be more than a hundred paces across, which will take several thousand laborers three years.
+2756150a	Begin at once
+c6a5a9d8	Great Mound
+247376c5	Reduce its size
+a6a97b68	Postpone it so that farming is not disturbed
+20ce2048	The Death of Himiko
+58158dbf	Himiko has died, and more than a hundred servants were buried with her. A king was set up, but the chiefdoms refused to obey him, and more than a thousand people have been killed in the fighting. Some chiefs propose Iyo, a girl of thirteen from the royal clan, as queen to end the dispute.
+c9fbee92	Make Iyo queen
+e3439d07	Keep the king and subdue the chiefdoms by force
+7c5e3474	Rule of a King
+a63f97c1	Call the chiefdoms together to choose again
+91b490f7	Mirrors for the Dead
+7e0fe1d5	By custom, Han-style bronze mirrors are broken and placed in royal tombs. More than forty have come down from earlier kings. The royal tomb is about to be closed, and the craftsmen ask what is to be done with them.
+d0167422	Break and bury them by custom
+c507e612	Keep them and give them to other chiefdoms
+e094744d	Gifts of Mirrors
+5e478acf	Melt them down and cast new ones
+18990e9d	The Ships of Tsushima
+70f352ba	Tsushima has little good farmland, and its people live by trading grain to north and south. More ships than usual have come this year for grain and iron, and all must wait at the island for the wind.
+d0e183cc	Build warehouses and charge for storage
+102900ae	Tsushima Warehouses
+b33a2cdf	Enroll the islanders in the navy
+6b75f07e	Tsushima Navy
+c41eef8c	Let the islanders collect the mooring fees
+8dcfd591	Ritual Jar Stands
+a0f569fa	The potters have made a tall ceramic stand decorated with curving bands, for rites at the tombs of former kings.
+d5ebb51b	Make a hundred and set them on the royal tomb
+95d676d1	Send several to Yamatai
+716f03fa	Have the potters teach the craft to apprentices
+b229a79f	Pirates of the Inland Sea
+262ff2f1	The Inland Sea has many islands. Some of the islanders fish by day and rob passing ships by night, and merchants no longer dare to sail after dark.
+55608a5f	Recruit them into the navy
+207b130b	Inland Sea Navy
+68b339a5	Clear the islands one by one
+28bce048	Safe Sea Lanes
+c0891df5	Tolerate them and take a tenth of the gains
+0a20db59	Volcanic Eruption
+8898b694	The volcano has erupted and covered houses and fields with ash. The smiths report that the ash contains more iron sand than in other years.
+fc97351f	Make it all into arrowheads
+06e39e07	Plentiful Iron Arrowheads
+1fbeef6a	Clear the fields first
+1610d338	Declare that the mountain god is angry and march on the queen's country
+089e2b1f	Wrath of the Mountain God
+a1e8143b	Mediation from Daifang
+c902eacb	An official from Daifang has come to the front with a yellow banner and read out a proclamation calling on Kuna and the queen's country to stop fighting.
+2b1932d0	Ignore it and fight on
+4657e1bc	Cease fighting for half a year
+ed686ac7	Receive the official courteously and ask about China
+b08f4e79	The Dragon Snake Rite
+c42041b4	A sea snake has washed ashore in Izumo. By custom the priests receive it at the great shrine as the “dragon snake,” which guides the gods to their yearly assembly. A foreign wooden shoe has washed up with it.
+f6613e7f	Hold the rites for seven days as usual
+d3e309b5	Send a ship to find where the shoe came from
+c9a9f617	Northern Sea Route
+6cab623c	Enshrine the shoe as well
+b8b564f3	The Demand to Cede the Land
+2b538f24	Envoys from Yamato have landed on the beach and demand that Izumo give up its rule over the land. The Kojiki later relates that the envoy set a sword point upward in the waves and sat cross-legged on its tip.
+57fb756b	Settle it by a contest of strength
+f0aa6a65	Contest of Strength
+2f579502	Yield, in return for a great shrine
+78b51272	Refuse and expel the envoys
+c4c2673d	By the custom of the Han lands, a tall pole hung with bells and drums stands in the sodo for the worship of spirits, and no fugitive is handed over from it. A killer has now taken refuge there, and the victim's family asks {0} to give the killer up.
+881f8be8	Uphold the custom and refuse
+19e0ec0f	Have the killer come out and pay compensation
+3717f0fe	Hand the killer over
+704c6d57	Baekje's Stockade
+6d2c5ef2	When the founders of Baekje crossed the Han River, they were granted a hundred li of land in the northeast. Baekje has now built walls and a stockade and has sent a deer taken in the hunt as a gift. Ministers warn that its strength can no longer be ignored.
+2ddc2f30	Write to ask the purpose of the stockade
+3c5633fc	Accept the gift and send rice in return
+f4be4ebb	Take the land back before Baekje grows stronger
+23e12968	Biryu and Onjo
+205d8aef	According to tradition the founder Onjo settled at Wirye, while his elder brother Biryu chose Michuhol, where the water was salty and the ground wet, and died regretting it. The wells of the capital are now turning brackish, and old people recall the story as a warning.
+66b6ccb8	Dig deeper wells
+1bd87510	Fresh Deep Wells
+b7aa404f	Open salt fields on the coast
+37837fc1	Michuhol Salt Fields
+6f049875	Record the story on wooden slips
+459fc1b8	Malgal Raiders
+fab76f83	Malgal horsemen came from the north, besieged the city for ten days and withdrew when their food ran out. The commander of the garrison expects them to return.
+1e78d93e	Pursue them
+a1972411	Build two stockades on the road
+843da6be	Northern Stockades
+425eb9f0	Pay them to attack someone else
+01277b77	Malgal in Our Pay
+fb5643ca	A Marriage Offer from Daifang
+cc95a42f	The Administrator of Daifang has offered a daughter in marriage and hopes for an alliance. Ministers point out that the two sides have been at war for years and that the tie may not last.
+91cbdb5f	Accept and become kin
+a6146d03	Accept, but do not stop the attacks
+fd42515b	Decline
+7d20cd0f	The Weather Signs of Beolhyu
+16c95048	According to the Samguk Sagi, Beolhyu could read wind and cloud and foretell drought, flood and harvest, and the people called the king a sage. After today's observation Beolhyu has told the court that the small northern state of Somun will rebel.
+6d126fdb	Appoint two army commanders and strike first
+8d90e306	Army Commanders
+f9260f4b	Open the granaries for relief first
+f5a31d56	Watch for three more days
+2ae9086c	Famine Refugees from Wa
+09cce03e	There is famine in Wa, and more than a thousand people have crossed the sea to beg for food. They are gathered on the shore, and the garrison asks for orders.
+26e57ca8	Give them grain and settle those who wish to stay
+46ae385d	Give them grain and send them home
+0846063e	Drive them off by force
+4adb2aab	The Eight Coastal States Attack Garak
+44910dd5	Eight states of the southern coast have joined forces against Garak. A prince of Garak has come to ask for help and says that without it the country will fall.
+21ad5e2f	Send the crown prince with the troops of the six districts
+35a5866b	Relief of Garak
+4c3a7c9b	Send iron and grain
+6d002ff4	Stay out until both sides are exhausted
+e5a69911	The Retirement of Mulgyeja
+1d2cd9fc	Mulgyeja was among the foremost in the war against the eight coastal states, but received no credit because of a quarrel with the king's grandson. Mulgyeja has now taken a zither and withdrawn to the mountains.
+a4c2f037	Go to the mountains in person with an invitation to return
+0cae0fa0	Record the merit and punish those responsible
+ce3adcf3	By the time the messenger arrives, Mulgyeja is gone
+2e9b5200	Accept the retirement
+bcfee62a	Talhae's Challenge
+a3c4fc0d	The Garakguk-gi relates that Talhae came to claim the throne of King Suro and that the two contested it by magic. Talhae became a hawk and then a sparrow, and Suro an eagle and then a falcon. Talhae admitted defeat and took leave to go to sea.
+ff08eb94	Send five hundred ships to escort Talhae out to sea
+27b9fef2	Give a banquet and part on good terms
+1a8145fa	Ask about the art of transformation
+e8dd0ea7	Lelang Demands Iron
+0162d1a4	Lelang Commandery wants thirty percent more iron this year at the same price. Ships from Wa are waiting in the harbor and offer half as much again.
+8314e7d9	Supply the commandery
+1b45cfdb	Sell to the ships from Wa
+6d8ce3a0	Raise the price for both
+84aee175	Higher Iron Prices
+9f908bac	Yeonu and Balgi
+1ac49dcc	The king has died. The queen kept the death secret and went by night to his brother Balgi, who reproached her for going out after dark. She then went to another brother, Yeonu, who received her with courtesy. Citing the late king's will, the queen now intends to place Yeonu on the throne.
+ad7c9798	Yeonu takes the throne
+4bc4ebab	Balgi is the elder and should succeed
+f19f27d6	Pass over both and let the five districts choose
+7b4c67cc	The Recommendation of Eul Paso
+bf7f5b02	The man recommended by the four districts has instead named Eul Paso, who farms at Jwamul village in the West Amnok valley. {0} offered Eul Paso a post of middle rank. Eul Paso pleaded lack of ability and asked that a worthier person be chosen and given high office.
+c411f279	Make Eul Paso chief minister, on pain of death for any who disobey
+921febc3	Chief Minister
+5f7076e1	Insist on the original post
+c3e2ddd8	Eul Paso declines and returns to the farm
+e9aa4a0b	Ask Eul Paso to teach the crown prince
+8d12c5e5	The Woman of Jutong Village
+951dd9a4	A pig meant for sacrifice ran off and was caught by a young woman of Jutong village, and in this way the king met her. The queen sent soldiers against her, but they did not dare harm her when she said that she was carrying the king's heir.
+77317306	Bring her to the palace as second queen
+410267c5	Leave her in the village under guard
+da172c04	Leave the matter to the queen
+135ff9d9	A Bride from Liaodong
+7c7df33a	Buyeo lies between Goguryeo and the Xianbei. The Administrator of Liaodong, wishing to win its friendship, has given a daughter of the clan in marriage to {0}. The bridal train has already arrived.
+e4c43a1b	Receive her with the honors of a queen
+e819930d	Marriage Tie with Liaodong
+c8ff5983	Ask her about the Han calendar
+5421e62a	The King Blamed for Drought
+9367355c	By old Buyeo custom, the king is blamed when drought or flood ruins the harvest, and some call for him to be replaced or even killed. It has not rained for two months, and such talk has begun again.
+d1fd4536	{0} leads the rites for rain in person
+df1313c0	Open the granaries and requisition the stores of the Maga and Uga lords
+5d255dce	Banish those who spread such talk
+e7d38123	The Han Princess's Pipa
+471ff2ff	A pipa that belonged to a Han princess has been found in the storerooms. Married to a Wusun king far from home, she wrote a song with the lines “I think always of my own land, and my heart aches; would that I were a yellow swan and could fly home.”
+b61e595f	Repair it and return it to Han
+3ee836db	Pipa Returned
+45573d12	Keep it and have the young learn to play
+962b2191	Use it for Wusun songs
+eddc49d9	The Lesser Kunmi's Hunt
+fc60f682	The Lesser Kunmi has crossed the mountains with three thousand horsemen, citing a hunt, and has camped on the winter pastures of the Greater Kunmi.
+7055b766	Hunt together and share the game
+cc5579a5	Require them to lay down their arms
+df49cf18	Attack by night
+0ed96dff	The Horses of Ershi
+18e8a8a2	The master of horses reports that the best horses have been moved to the mountains and that foreign envoys are shown only the second grade. In the time of Emperor Wu of Han, Dayuan's refusal to sell its horses led to a Han campaign and the death of its king.
+d75d7822	Tell the truth and give three fine horses
+e18316c1	Gift Horses
+6117b5f5	Say again that there are none
+4f3c71df	Hidden Horses
+04fae0c2	Sell them to the highest bidder
+9d2e6c19	The Old Wine Cellar
+f9c56963	Workmen repairing the walls have found an old cellar with grape wine several decades old. The Records of the Grand Historian state that the rich of Dayuan stored wine by the ten thousand shi and that it kept for decades.
+8f19331d	Share it with the whole city
+dbd180cc	Sell it to Sogdian merchants
+89b97370	Open one jar and seal up the rest
+541d8373	The Seat of the Han Envoy
+3f812290	By Kangju custom the king and nobles eat and drink first at a banquet, and only then the envoys of the Protector-General. Today's envoy has protested.
+bfa04c65	Keep to the custom
+250c91d7	Slighted Envoys
+916d3aa0	Give the envoy a place of honor
+4bd2cb3a	Place of Honor for Han
+30d027c0	Accept the gifts and send the envoy back
+d6c9948a	Later histories relate that when a Sogdian child is born, honey is put in its mouth and glue in its palm, so that it will grow up well-spoken and hold on to money. Ten young Sogdians now ask to travel with the Kangju horsemen and learn.
+137d4b6f	Put them in charge of accounts
+53a00326	Sogdian Bookkeepers
+3e0e07ab	Have them guide caravans to the east
+7225a651	Sogdian Guides
+85c2050f	Have them learn riding and archery
+be080571	The Caucasus Gate
+451220c1	The garrison of the Caucasus pass offers to open the gate for one night, on condition that the Yancai cavalry ride through and attack Armenia.
+b8367dbf	Ride through and split the plunder
+f7926c01	Decline to fight for others
+6b097d42	Take the payment and do not go
+7452853d	Armor for Man and Horse
+7521bf43	Smiths have made a trial set of horse armor from iron scales sewn on oxhide, and an armored horse can still gallop. Making it in quantity would take a great deal of iron.
+c4b7f130	Make a hundred sets
+0bb9084a	Armored Lancers
+fb0397a2	Make ten for the bravest
+5c7e6637	Reject it as too heavy
+06fb2f82	The Legend of the Wolf Ancestor
+bd991019	According to a Dingling legend, a chanyu set his two daughters on a high terrace in the north, meaning to marry them to Heaven. An old wolf came and waited there. The younger daughter took it for the will of Heaven and married it, and the Dingling are their descendants.
+13e503eb	Hold a yearly song rite below the terrace
+7c343f54	Put a wolf's head on the banners
+8dc5ffb0	Pass it on only within the tribe
+eca12c08	Strife among the Xianbei
+ac02030a	Since the death of Tanshihuai the Xianbei have been fighting one another, and wide pastures north of the desert stand empty.
+eb06f613	Move the whole people south
+ecdd18c2	Send scouts first
+e8d3d570	Pasture Scouts
+5f6328cf	Gather what they have left behind
+f88e9a99	The Descendants of Li Ling
+744ebdeb	Most Jiankun have red hair and green eyes. The New Book of Tang records that those with black eyes were held to be descendants of the Han general Li Ling. One family claims such descent and keeps a broken sword engraved with Chinese characters.
+47b67f67	Honor the family with a place at court
+84db7999	Find someone who can read the inscription
+31ea5f8c	Line of Li Ling
+4a59a369	Forge a copy
+a0fa8a1f	Iron after Rain
+6890f7db	After days of rain, floods have washed iron ore onto the riverbanks. The New Book of Tang records that iron was found here after every heavy rain and made very sharp weapons.
+92b24a2f	Forge weapons
+207db9b1	Rain-iron Weapons
+a7ea041b	Trade it for grain
+1e1a785b	Offer half to the mountain god
+13add354	The Retreat of Lop Nur
+a6521926	The waters of Lop Nur have been retreating year after year, and the piles of the landing stage now stand clear. Officials estimate that without repairs the land around the capital can no longer be farmed in a few years.
+3106137a	Build a dam to bring back the water
+d44c1561	Dam on the Zhubin
+155ac1cb	Move part of the population to Yixun
+6f0952d3	Plant trees along the river
+287dc875	Poplar Belt
+27bcf706	A Lawsuit on Wooden Tablets
+6d997107	A resident named Sujaya has sued a neighbor for returning a borrowed camel months late and lame in one leg. Both sides have produced the wooden tablets that record the contract.
+f3882f8b	Award a young camel in compensation
+b7578aa0	Fine each side a bolt of cloth
+60aaee91	File the case as a precedent
+ba2a5f8c	Legal Precedent
+9fd8c025	Jushi lies between the Han and the Xiongnu, and each regards it as the eyes and ears of the other. Envoys from both have arrived on the same day, one asking for grain and the other for passage.
+16dc5db4	Give grain but no passage
+662f916b	Even-handed Policy
+6669c8e8	Give passage but no grain
+2b3075df	Refuse both
+bd5ddf74	Resentment on Both Sides
+a80de6bc	Underground Channels
+a350ce56	Evaporation here is high, and much water is lost from open canals. The craftsmen propose digging a line of wells and joining them underground into a channel.
+69fc46c1	Dig as proposed
+2e210614	Karez
+7974773a	Dig one as a trial
+a5dbfa40	Keep the labor for the defense of the city
+992e56ed	Reinforced Garrison
+e6a715f7	The Insult at Kucha
+68a87c4a	The king of Kucha once publicly insulted the father of {0}, who asked on his deathbed that it be avenged.
+ad922ba8	Swear to make war on Kucha
+b03acec6	War on Kucha
+4d580097	Build up the country first
+a1ed1a19	Send gifts and observe the defenses of Kucha
+dd8bd8c0	A Great Fish Ashore
+5dd5394e	After days of wind on the lake, a very large fish has washed ashore. Salt workers, fishermen and reed cutters all claim it.
+711e4a62	Salt it and share it out in the city
+8da03bad	Give it to passing caravans
+ae878c7b	Let them divide it and tax the shares
+3c9008ff	In the mountains north of the city, dripping water makes musical sounds, and every year the musicians go there to note them down and compose melodies. This year {0} has gone with them.
+def71033	Establish the seven modes
+e0119a7c	Seven Modes
+7836a7f1	Send musicians east with the caravans
+e6ee6e8c	Kuchean Music in the East
+a240598f	Reserve it for the court
+c71813e3	The Great Temple of Queli
+1bfe88c9	The king's sister often attends sermons at the great temple of Queli and can recite a sutra after a single hearing. She asks to become a nun. The king's uncle objects and wants her married.
+b95697c9	Allow her to enter the order
+43700d70	Marry her to the royal teacher from India
+23ba58e6	Put off the decision
+08eb7581	The Silk Princess
+c304a53a	The Great Tang Records on the Western Regions relate that Khotan once had no silkworms. A princess from the east, on her way to marry the king, hid silkworm eggs in the padding of her headdress, which the border guards did not dare to search. The mulberry trees have now grown into groves.
+dbf32abb	Decree that silk may be reeled only after the moths have flown
+73097b35	Protected Silkworms
+d49f6e33	Weave more brocade for sale in the west
+c914458e	Khotanese Brocade
+6ac50005	Build a temple in the princess's memory
+df7ec185	The Shaman's Demand
+2a6f2b4b	The shaman says that the god is angry and that {0} must sacrifice the foreign envoy's dun horse. When Ban Chao came to Khotan, he beheaded a shaman who made the same demand.
+987b5c4d	Forbid the shaman to go
+e0b64139	Let the shaman go and ask for the horse
+53162b59	The envoy kills the shaman
+821c8ec4	Offer a sheep instead
+07e1f928	The Killing at the Hunt
+2c48af0f	More than ten years ago {0} shot the former king during a hunt and took the throne of Kashgar. Liang Province sent thirty thousand men, who besieged Zhenzhong for more than forty days and withdrew without taking it. The killing is still talked about in the country.
+521274a9	Rebury the late king with honor and make his son heir
+075cfd21	Forbid all talk of it on pain of severe punishment
+59d67840	Burn the bow in public as a sign of remorse
+ec660e86	Relics of Ban Chao
+c3c72ba3	A Han wooden tablet has been found under the old wall of Pantuo. The words that survive, “I dare not hope to reach Jiuquan Commandery,” come from the memorial in which Ban Chao asked to be allowed home.
+858a3692	Build a shrine
+fd4d7a91	Shrine of Ban Chao
+69218fd6	Store it in the treasury
+ee2ccd00	Train for night raids after the example of Ban Chao's thirty-six
+b0e7b85f	Night Raiders

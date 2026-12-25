@@ -1,0 +1,161 @@
+# The Goths say that they came across the sea in three ships. They live at the mouth of the Vistula, with the Vandali, Burgundiones and Gepidae attached to them. There are many of them and little land, and the heads of families talk of moving south to find good soil in Scythia. The third volume has three exclusive routes: over the Danube, borrowed ships on the Black Sea, or the country of black soil. The fourth covers the lower Danube and the northern shore of the Black Sea.
+M Kin of the Three Ships | How far the Goths, the Gepidae and the tribes with them still treat each other as people of the same ships. Above 50, manpower and support gain by it; below 50, both suffer.
+A Songs of the Kings | At the feast a singer takes the harp and sings the names and battles of the kings from Berig on.
+A Demand Gold from Rome | Envoys cross the Danube to demand a yearly payment, and the families do not share it evenly.
+A The People on the Road | Women and children ride in the wagons, the cattle are driven along, and the men guard front and rear. | A Whole People Moving
+O Leader of a Thousand | Gothic armies are counted by the thousand, and each has its leader.
+O Judge of the Goths | Calls the heads of families into the ring of stones and judges their suits.
+O Envoy for Amber | Settles the quantity and price of amber with Roman merchants.
+== Three Ships | They land at Gothiscandza, drive out the Ulmerugi and take in the Vandali, and the Gepidae come late | before 184
+* a0 The Goths
+" The Goths live between the mouth of the Vistula and the Oder, with the Vandali, Burgundiones and Gepidae attached to them. The Romans used to call them Gutones. The country is forest and sand. There are more people every year, and no fields left by the sea.
+* a1 Three Ships
+" Jordanes says that the Goths followed their king Berig from the island of Scandza in three ships, and named the place where they landed Gothiscandza. One ship was slow and came in last. The people on it got the name Gepidae, from a word for slow.
++ People of the Three Ships
+* a2 Rings of Stone
+" Near the sea stand great rings of stones with one or two taller ones in the middle, perhaps where the families met. Beside them are graves. The dead have brooches and beads and never weapons, not even grown men, which sets them apart from every tribe around.
++ No Weapons in the Graves
+* a3 Amber on the Spring Tide
+" Pliny quotes Pytheas: the Gutones live beside a bay of the ocean, and the spring tides bring amber to an island offshore. The people there burned it instead of wood, or sold it to the Teutones. Roman merchants now come up the road and carry it away by the wagonload.
++ Burned like Wood
+* a4 The Ulmerugi Driven Out
+" Once ashore, the Goths drove the Ulmerugi from the coast and took their homes, then beat their neighbors the Vandali and joined them to themselves. Pliny has it the other way round, and lists the Gutones among the peoples of the Vandili.
++ Fighting from the Beach
+* a5 Round Shields, Short Swords
+" Tacitus says that the tribes here are marked by round shields, short swords and obedience to kings. The Goths are ruled a little more tightly than other Germans, though not so tightly that they have lost their freedom.
++ Obedience to Kings
+* a6 The Late Gepidae
+" The Gepidae first lived on an island in the Vistula and later moved inland. They came by the same fleet, they say, and got the worst land, and they keep asking for a share of the Goths' fields. Gothic kings have quieted them with marriages, and the grudge is still there.
++ Quieted with Marriages
+* a7 Many People, Little Land
+" About five kings have ruled since Berig, and the people keep growing. Jordanes says that when Filimer son of Gadaric was king, it was decided that the army should move with its families and look for a fit home. Every head of a family is counting his wagons and cattle.
++ Counting Wagons
+== The Move South | Up the Vistula with everything they own, a bridge lost in the marsh, witches driven out, and the Spali beaten
+* b1 A Whole People Moves
+" The wagons are ready and the harvest is in. Some of the elders want everyone to go together, and leave the graves and fields by the sea. Others want to divide: the strong go ahead to find land, the old and weak keep the villages, and men come back for them every year.
+1 All together | Wagons and All
+2 In stages, year by year | One after Another
+* b2 Villages up the River
+" The people go up the Vistula and the Bug, and leave villages along the way. The women fasten their dress with a brooch on each shoulder, and wear beads of amber and glass. Half the houses in the old villages by the sea are empty, and every year there are new ones farther to the southeast.
++ A Brooch on Each Shoulder
+* b3 Learning to Ride
+" The Goths fought on foot. As they came near the steppe they saw how the Sarmatians lived with their horses, and traded amber and grain for some. They learned to use the saddle and the long lance, and to wear the trousers. In one winter the young men could shoot at a gallop.
++ Taught by the Steppe
+* b5 The Bridge Falls
+" Jordanes says that the king was leading his people over a river into Oium when, with half the army across, the bridge fell. Nobody could go back or follow. The place is ringed by quaking bogs. Travelers say that even now the lowing of cattle can be heard there from far away, and traces of men are found.
++ Cattle Heard from Afar
+* b6 The Witches
+" Among his people the king has found certain women, called Haliurunnae in Gothic, and suspects them of witchcraft. Jordanes says that he drove them into the wilderness and that the Huns are descended from them, which is a later tale. Many of the old people have been healed by them, and ask that they stay.
+1 Drive them out | No Witches in Camp
+2 Let them stay, for the medicine | Knowledge of Herbs
+* b8 A Wall of Wagons
+" In open country the wagons are chained into a ring at night, with women, children and cattle inside, and the men sleep by the wheels. Romans of later times called it a carrago and could seldom break in. Every family's wagon now has its place, and the ring closes when the horn sounds.
++ Closed at the Horn
+* b4 The Spali
+" The Spali already live in Oium, and with other tribes of the steppe they come to stop the Goths. The rear of the army is cut off by the marsh. The front is short of food, and its horses are new to war. Jordanes says that the Goths won, and hurried on to the shore of the Black Sea.
++ Victory in Oium
+- The Vanguard Beaten
+! A neighboring state sends an army
+* b7 Forest and Steppe
+" The Goths have reached the country north of the Black Sea. Those on the steppe and those in the forest are growing apart, and in later times they were called Greuthungi and Tervingi, with the Dniester between them. The families are debating whether to have one king or two chiefs.
+1 One king | One King's People
+2 Two chiefs, together in war | Two Peoples of Wood and Grass
+== Danube, Black Sea and Black Soil | Three exclusive routes: over the Danube, borrowed ships on the Black Sea, or the country of black soil
+* c1 The Payments Stop
+" Rome paid the Goths gold every year not to cross the Danube. Jordanes says that a later emperor stopped the payments, and the Goths turned from friends to enemies. No gold has come for three years, and the garrisons on the river are being sent east.
++ From Friends to Enemies
+* c2 The Army Divided
+" Jordanes says that Cniva divided his army. One part went to raid the undefended parts of Moesia, and he led seventy thousand himself against Novae, and later south over the Haemus. The two armies now cross when the river freezes, and Rome cannot tell which one has the king.
++ Two Crossings
+* c3 The Battle at Galtis
+" Fastida king of the Gepidae had beaten the Burgundiones and grown proud. He told the Goths to give him land or fight. The two kindred peoples met at Galtis, and by night the Gepidae had fled. A border is now settled with them before anyone crosses the river.
++ A Border between Kin
+* c4 The Emperor Marches
+" The Roman emperor comes over the Haemus with his son and his legions to cut the Goths off from home. The Gothic army is slow with plunder and has thousands of captives. Its food is nearly gone, with a marsh in front and cavalry behind.
++ Drawn Up before the Marsh
+- Plunder Thrown Away
+! The Roman emperor marches in person and cuts the way home
+* z1 Abritus
+" The emperor's son is killed by an arrow. The emperor says that the loss of one soldier is a small thing, leads his army into the marsh, and dies there with it. He is the first Roman emperor killed by a foreign enemy. Gold comes to the Goths every year after that, and nobody calls them friends.
++ The Emperor in the Marsh
+* d1 Borrowed Ships
+" Zosimus says that the people from the north knew nothing of the sea, and made the men of the Bosporus take them over with ships and steersmen. When those ships had gone home they seized others to return in. Envoys now go to Panticapaeum, offering grain and hides for the use of ships.
++ Ships and Steersmen
+* d2 Flat-Bottomed Boats
+" There is plenty of forest at the mouth of the Dniester. Shipwrights from the Bosporus and Gothic carpenters now build flat-bottomed boats together. One carries thirty men. They row when there is no wind, and can drag it up on the sand with no need of a harbor.
++ Dragged up the Beach
+* d3 Night Landings
+" Trapezus had two walls and ten thousand men, who drank. Zosimus says that the men from the north leaned tree trunks against the wall at night and climbed in, while the garrison ran out by another gate, and they took the city and everything stored there. Three hundred good climbers are now trained for this.
++ Up the Tree Trunks
+* d4 Storm at Sea
+" The fleet meets a gale in the Propontis, and a hundred boats are smashed against each other. Roman warships hold the strait and throw fire at the rest. Men who land for food are surrounded by townspeople. Every chief wants to be the first to go home, and there is no water left on board.
++ They Learned the Winds
+- Half the Boats Lost
+! The fleet meets a storm in the strait
+* z2 Lords of the Black Sea Shore
+" Every year Gothic boats sail between the mouth of the Dniester and Trapezus, at first to plunder and later to trade. Much of the cities' gold is in Gothic hands now, and many of their craftsmen. Children on the coast can bargain in both Greek and Gothic.
++ Bargaining in Two Languages
+* e1 The Black Soil
+" In Gothic, Oium means the fertile land. The soil is black and deep, and gives twice what the fields by the sea gave. The heads of families ask to stop here and go no farther, to divide the land with rivers for borders, and to share the grass with the Sarmatians.
++ Here They Stopped
+* e2 Longhouses and Comb Makers
+" Villages have long houses with people at one end and cattle at the other. There are potters' wheels, which turn out smooth gray ware, and comb makers who work in antler and give the comb a rounded back. Craftsmen from Dacia and the Greek cities live in the same villages and are buried in the same ground.
++ Gray Pots and Antler Combs
+* e3 Twenty-Seven Letters
+" In later times Ulfilas, whose family had been carried off by the Goths from Cappadocia, made twenty-seven Gothic letters on the model of the Greek and translated his scripture, leaving out the books about wars. Captives who can read are now set to begin the work early.
++ A Script for Gothic
+* e4 Drought on the Steppe
+" There has been no rain from spring to autumn, and the grass of the steppe is dead. Roxolani and Alans are driving their herds west into the Goths' fields. The rivers are low enough to wade, and the villages hear horses in the night. The elders would give them hay. The young men would fight.
++ Hay for the Neighbors
+- Trampled Fields
+* z3 Reidgotaland
+" The sagas of the north tell of Reidgotaland and its great town on the Dnieper, with the graves of kings and a holy stone beside it. The tribes meet there every year. Gothic is spoken all the way from the Baltic to the Black Sea.
++ One Language from Sea to Sea
+== Lower Danube and Black Sea | Novae and Tomis to the south, the gold hills of Dacia to the southwest, Olbia and Tanais to the east
+* f1 Novae
+" Novae on the south bank of the Danube is the fortress of a legion in Lower Moesia. Jordanes says that Cniva attacked it with seventy thousand men and the governor Gallus drove him off. The river is narrower here and freezes hard in winter, which makes it the place to cross.
+? Hold Novae, or reach 500 Prestige
++ The Crossing
+* f2 Porolissum
+" Porolissum is the northern gate of Dacia, with a stone fort and a customs post, and beyond it are the gold hills. Dacia has foreign peoples on three sides. Rome has held it for eighty years and sends more troops each year. The Gepidae live next to it and have long wanted it.
+? Hold Porolissum, or reach 600 Prestige
++ Gate of the Gold Hills
+* f3 Olbia
+" Olbia stands where the Bug meets the sea, a Greek city eight hundred years old. Its people still know Homer by heart and dress like the steppe. Grain, fish and slaves are shipped from here. The walls have been broken and mended many times.
+? Hold Olbia, or bring relations with the Bosporus to 40
++ Mouth of the Bug
+* f4 Tomis
+" Tomis is first among the Greek cities on the west shore of the Black Sea. The poet Ovid was exiled there and died there, and wrote of people outside the walls who drove their wagons over the ice in winter. Histria, to the north of it, was later sacked by the Goths.
+? Hold Tomis, or reach 800 Prestige
++ Wagons on the Ice
+* f5 Tanais
+" Tanais lies at the mouth of the Don. People of the steppe bring slaves, hides and horses, and Greek merchants trade cloth and wine for them. The city later burned down, and those who have dug there think that the Goths did it.
+? Hold Tanais, or bring relations with the Iazyges to 40
++ Horses of the Don
+* f6 Eagle Brooches
+" Great men among the Goths love gold set with garnets and glass, and have eagle-headed brooches and buckles made of it. The craft came from the steppe and from Greek workmen. The goldsmiths now live together in one village, with gold from Dacia to work on.
++ Garnets in Gold
+* f7 Runes on a Ring
+" A gold ring was later found in Dacia with runes on it, which scholars read as the property of the Goths, holy and not to be harmed. Gold rings with the name of the family are now given to the heads of families, to carry as a token when they meet in the ring of stones.
++ A Ring Not to Be Harmed
+* f8 Grazing on the Steppe
+" Rich Goths count their wealth in cattle and horses, and one family's herd may run to hundreds. Families may now open more pasture beyond the forest. The king takes one foal in ten, for young men who have learned to ride and have no horse.
++ One Foal in Ten
+* f9 All the Tribes at Once
+" Rome has paid the Sarmatians to attack the Goths from the east. The Marcomanni hear that the main army is in the south and come from the west for the land on the Oder. The chiefs of the Vandali and Burgundiones both ask when the king will be back.
++ North and South Answer
+- The North Laid Open
+! A neighboring state sends an army
+* z8 From the Baltic to the Black Sea
+" Gothic wagons travel south of the Danube and no garrison stops them. The gold of Dacia, the grain of Olbia and the horses of Tanais go into one treasury. The descendants of the three ships live on two seas, eight hundred miles apart.
++ On Two Seas
+* z9 Meeting in the Stone Ring
+" Some of those left in the marsh have come out by another way and met the grandchildren of the vanguard, and they still understand each other. The tribes have brought stones from the coast and set up a great ring in the new country. Spali and Roman merchants stand outside and watch. The dead are still buried without weapons.
++ The people of the marsh have come back, and the stone ring stands in the new country
++ They Still Understand Each Other
+V The Goths left their fields by the sea and moved south together.
+V The king drove the Haliurunnae into the wilderness.
+V The Goths of the steppe and of the forest had one king.
+V A Roman emperor died in the marsh of Abritus.
+V Gothic boats sailed the shores of the Black Sea every year.
+V The Goths settled on the black soil, and their language was heard from sea to sea.

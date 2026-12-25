@@ -1,0 +1,161 @@
+# The Yaudheya are a people without a king. They live by arms and take the war god Karttikeya for their lord. The third volume has three exclusive routes: a league of tribes, war for the Five Rivers, or a commander who becomes king. The fourth covers Mathura, Ujjain, Sagala, Kaushambi and Multan.
+M The Assembly | How well the assembly of the people agrees. Above 50, support and recruiting gain by it; below 50, both suffer.
+A Three Days of Assembly | The heads of the tribes and all who bear a sword meet at Rohtak, and for three days everyone may speak.
+A Swords for Hire | Young men of the tribes take service with the neighbors, guard their roads and fords, and come home at the end of the year.
+A Procession of the War God | The six-faced god is drawn through the fields on an ox cart, with the peacock banner in front. | Procession of the War God
+O Great Commander | The leader chosen by the people. An inscription gives him the titles of great king and great commander together.
+O Master of the Mint | Keeps the coin molds of Rohtak and sees that no man's name is put on the coins. Invented.
+O Keeper of the Spell | Clay seals of the Yaudheya call them “holders of the spell of victory,” and it is recited when the army marches.
+== A People Without a King | No king, a living made by arms, beaten more than once by strong neighbors and never subdued | before 184
+* a0 The Yaudheya
+" The grammarian Panini already names the Yaudheya among the peoples who live by arms. Their land lies between the Five Rivers and the Yamuna, with Rohtak for its chief town. The heads of the tribes meet to settle affairs, and in war they choose one man to lead.
+* a1 The Hall of Assembly
+" Strabo tells of a country beyond the Five Rivers “governed by five thousand counselors, each of whom gives the state an elephant,” and most later writers take it for the Yaudheya. The hall is at Rohtak. It has rows of seats and no throne.
++ Five Thousand Counselors
+* a2 A God for Their Lord
+" The coins of the Yaudheya show the war god with six heads, spear in hand and a peacock beside him, and name as lord of the country “the divine master Brahmanyadeva Kumara.” The coins of their neighbors all carry a king. Here command belongs to the god and is lent to the people.
++ The Peacock Banner
+* a3 Land of Much Grain
+" The early coins read “of the Yaudheya of the land of much grain.” The epic Mahabharata too says that Rohtak is rich in cattle, horses, wealth and corn, and dear to Karttikeya. Canals bring water from the Yamuna, and there are two harvests a year.
++ The Land of Much Grain
+* a4 A People Under Arms
+" No one here is only a soldier or only a farmer. A man takes a sword at sixteen, and whoever has a sword may sit in the assembly. The kings of the neighbors like to hire their young men as guards, and the Yaudheya see no shame in it.
++ A Sword at Sixteen
+* a5 The Molds of Rohtak
+" Thousands of clay molds have been found in the old town of Rohtak, with rows of holes like a honeycomb, so that one pouring of copper makes dozens of coins. The coins go out between the Five Rivers and the Yamuna in the name of the people, and the assembly chooses who keeps the molds.
++ Dozens at One Pouring
+* a6 Heroes of the Kshatriyas
+" The Western Satrap Rudradaman says on his rock at Girnar that he “by force destroyed the Yaudheyas who were loath to submit,” and that they were proud of their name of heroes among all the Kshatriyas. That was in 150. The Yaudheya have since risen again.
++ Loath to Submit
+* a7 The Kushan Tax
+" Since Kanishka the Kushans have held Mathura and the Five Rivers, and the Yaudheya too send them cattle, horses and copper every year. The heads of the tribes may strike no new coin. Many weapons lie hidden under the granaries, against the day when the Kushans grow weak.
++ Arms Under the Granary
+== Driving Out the Kushans | The tax is refused, the coins are struck again, and the tribes agree to drive out the officers of the Kushans
+* b1 The Tax Is Raised
+" The Kushans have had bad luck in their western wars and raise the tax of the Yaudheya by a fifth. Their officers lodge in the hall of assembly at Rohtak, and no meeting can be held. The heads of the tribes gather by night outside the town to talk over whether to refuse.
+1 Drive them out and hold the roads | The Officers Driven Out
+2 Pay in full and arm in secret | Arming in Secret
+* b2 Companies of the Young
+" The young men of the tribes live together in companies of ten for three years. They practice with sword and shield in the morning and with the long bow in the evening. The bow is as tall as a man, one end is set on the ground against the foot, and the heavy arrow goes through a shield of oxhide.
++ Three Years in the Ranks
+* b3 A Pact of Three Peoples
+" The Arjunayana, south of the Yaudheya, and the Kuninda, at the foot of the snow mountains, also have no king and also suffer from the Kushans. The three peoples send envoys and agree that when one is attacked the other two will march, and that what is won will be shared in three.
++ When One Is Attacked
+* b4 The Kushans March
+" The satrap of Mathura has orders to punish the Yaudheya. Several thousand mailed horsemen and war elephants come north along the Yamuna. The Yaudheya have no strong walls. They can only burn the fodder and corn, cut the supply road, and see that the enemy cannot stay.
++ The Kushan Banner Falls
+- The Tax Is Paid Again
+! A neighboring state sends an army
+* b5 Victory to the Yaudheya
+" The copper coins of the third century read “Victory of the Yaudheya people.” They are in Brahmi letters, and the Kharoshthi of the age before is gone. The war god raises his right hand and has the left on his hip, and no king is named.
++ The Coins Bear Witness
+* b6 A Farmer Speaks
+" On the third day of the assembly a farmer stands up and says that horsemen pulled down his cattle shed for firewood, and that his oxen now sleep in the rain. The heads of the tribes look at one another. Some hold that what the army does is no business of the assembly.
+1 Two for every one, and make it law | Two for One
+2 Leave the army to the Great Commander | The Army Is Not Debated
+* b7 How to Choose a Commander
+" The stone at Bijayagadh tells of a man “made leader by the Yaudheya people,” with the titles of great king and great commander. His name is broken off. Now that the Kushans are gone the army asks to keep its commander, and the tribes wish to choose a new one every year, as before.
+1 A new commander every year | A New Commander Every Year
+2 Let him command for life | Commander for Life
+* b8 Temple of Six Faces
+" A temple is built north of Rohtak. The six-faced god stands in the middle, and each face looks another way and has charge of one season. No gift of a king is taken. Everyone who bears a sword brings one brick, with the name of his tribe cut in it.
++ One Brick Each
+== League, Rivers and Crown | Three exclusive routes: a league of tribes, war for the Five Rivers, or a commander who becomes king
+* c1 A League of Tribes
+" The Malava, the Arjunayana and the Yaudheya are named side by side on the pillar of a later Gupta king among the peoples without a king. The Kushans are weak now, and these tribes and the Kuninda talk of a league, with one commander in war and each with its own ways in peace.
++ A League Without a King
+* c2 One Commander for All
+" Each of the four peoples sends two thousand men to the fields by Rohtak, and every year one man is chosen to lead them all. His share of what is won may be no larger than that of his tribe. On the day he leaves office he gives back the drum and the banner, and without the drum no one can call out the troops.
++ Drum and Banner Handed On
+* c3 Numbers on the Coins
+" Some late coins of the Yaudheya have the word for two after “victory of the people,” and some the word for three. Scholars think that the second and third members of a league struck them. All the tribes now use one mold, and only the number tells them apart.
++ Two and Three
+* c4 The Western Satrap Returns
+" The league of the Yaudheya now reaches the Malava, and the Western Satrap fears for the road north from Ujjain. His army comes out of the hills and says that it will do again what his ancestor Rudradaman did. The Malava are the first to be struck.
++ The Inscription Proved Wrong
+- The League Complains
+! A neighboring state sends an army
+* z1 Commonwealth of Tribes
+" The heads of the four peoples meet at Rohtak every year. Each has one seat, and they draw lots for the order. A quarrel inside the league is settled within three days, and its army comes together within a month. Even neighbors who have kings send envoys to watch.
++ One Seat Each
+* d1 War for the Five Rivers
+" Most of the Kushan troops in the east have been called to Bactria against the Persians, and the cities of the Five Rivers are thinly held. The assembly means to cross to the west now and take Sagala and Multan, so that no Kushan tax officer comes over the Sutlej again.
++ The Crossing to the West
+* d2 Rafts of Skin
+" The five rivers rise in summer and fall in winter, and there are no bridges. Every company now carries two oxhides, sewn up, blown full of air and tied to bamboo, which will take four men and a horse. Ten thousand can cross in a night, and the enemy first hears of it at dawn.
++ Ten Thousand in a Night
+* d3 Horses of the Five Rivers
+" Horses are bred in the Five Rivers, and the kings of India have bought them there since old times. The Yaudheya are known for their foot and have suffered from the Kushan cavalry. They now take the pastures along the rivers, give corn for horses, and mount those of their infantry who ride well.
++ Corn for Horses
+* d4 The Army of Purushapura
+" The Kushan king sends an army east from Purushapura, thirty li of elephants and mailed horsemen, and orders the troops of Mathura to join it from the south. The Yaudheya stand with a river at their backs. They have burned their rafts and cannot go home.
++ A River at Their Backs
+- The Rafts Are Burned
+! A neighboring state sends an army
+* z2 Masters of the Five Rivers
+" The Kushans have drawn back behind the snow mountains, and all the cities of the Five Rivers take the coins of the Yaudheya. The assembly settles its swordsmen at the fords, ten families to a post, each with a piece of land, and their children will keep the crossing after them.
++ Ten Families to a Post
+* e1 The Commander Takes a Crown
+" The Great Commander has led the army for more than ten years, and the swordsmen listen to no drum but his. An inscription already calls him great king, and the army asks for a throne in the hall of assembly. Some heads of tribes walk out, and some offer him their daughters.
++ King of the Army
+* e2 The King's Own Troops
+" The king picks three thousand of the bravest men of the tribes, gives them corn and coin every month, and does not let them go back to their fields. A hundred elephants march in front of them. The Yaudheya used to go home when a battle was over. Now for the first time they have an army that stays under arms all year.
++ Corn and Coin Every Month
+* e3 Rites of the Brahmans
+" Brahmans come from Mathura and look into the king's descent. In the epic the eldest of the Pandavas has a son named Yaudheya, they say, and so the people come of a royal house. They pour water of the Ganges on his head and are given a thousand cattle.
++ Heirs of the Pandavas
+* e4 The Tribes Stay Away
+" The king orders the heads of the tribes to come before him as subjects, and takes away the seat of anyone who refuses. Three tribes shut their villages, melt down the king's coins and strike the old ones of the war god, and send word to the Kushans that they would be glad of some cavalry.
++ The Seats Given Back
+- Two Kinds of Coin
+* z3 King of the Yaudheya
+" The throne stands in the hall of assembly, and the seats of the tribes remain in front of it. The king's coins have his own likeness on one side and the six-headed god still on the other. Before a great war or a new tax he must first ask those in the seats, and then give his order.
++ Seats Before the Throne
+== Neighbors with Kings | Mathura and Kaushambi in the southeast, Ujjain in the south, Sagala and Multan in the west
+* f1 Mathura
+" Mathura is on the Yamuna and is the eastern capital of the Kushans. Its carvers make images of red sandstone that go out in every direction. It is ten days down the river from Rohtak, and in the quarrel between the Yaudheya and the Kushans it is the prize.
+? Hold Mathura, or reach 600 Prestige
++ Workers in Red Stone
+* f2 Ujjain
+" Ujjain is the capital of the Western Satraps, with roads north to Mathura and west down to the sea at Barygaza. Their ancestor once broke the Yaudheya. Their coins still give them the title of satrap and do not call them kings.
+? Hold Ujjain, or bring relations with the Western Satraps to 40
++ A Road to the Sea
+* f3 Sagala
+" Sagala lies in the midst of the Five Rivers and was once the capital of the Greek king Menander. The “Questions of King Milinda” praises the wealth of its streets. It now belongs to the Kushans, a town with high walls and many people, where all the caravans from the northwest put up.
+? Hold Sagala, or bring relations with the Kushans to 40
++ City of Menander
+* f4 The Magha Kings
+" Kaushambi is on the lower Yamuna, the city of the Magha kings, thirty li round with high, thick walls. Its king does not use the Kushan titles and strikes his own coin, and he fears the same people as the Yaudheya.
+? Hold Kaushambi, or bring relations with it to 40
++ Down the Yamuna
+* f5 Multan
+" Multan is where the five rivers meet. It has a temple of the sun god, to which people come from all sides with gifts of gold. Its priests can make the tribes stop fighting. Whoever holds the place has the boats of the lower rivers at his word.
+? Hold Multan, or have 6,000 horses
++ Temple of the Sun
+* f6 Duty on the Caravans
+" The great road from the Five Rivers to the Ganges runs straight across the land of the Yaudheya. Every tribe used to have its own barrier, and one cart paid seven times. The seven are now made one. Half of the duty goes to the hall of assembly, and half to those who mend the road.
++ Seven Barriers Made One
+* f7 The Malava
+" The Malava too have no king. In the days of Alexander they lived in the Five Rivers, and later they moved to the southeast. Their coins read “Victory of the Malava people,” much like those of the Yaudheya. The two now call each other brothers and marry with one another.
++ Marriage Between Peoples
+* f8 Fields on the Canal
+" There is an old canal west of the Yamuna that has long been choked. The swordsmen take turns to clear it. Whoever works thirty days gets a piece of land free of tax for two years, and the country west of Rohtak turns into fields of rice and wheat.
++ Land for Labor
+* f9 The Tribes Drift Apart
+" The land has grown wide, and the new towns want seats in the assembly beside the old tribes. The old tribes say that they have not borne swords for long enough. Both sides gather outside the hall, and the peacock banner is broken in the doorway.
++ Old and New Sit Together
+- The Banner Broken
+* z8 First of the Kshatriyas
+" From the meeting of the rivers in the east to the mouth of the Five Rivers in the west, countries that had kings have driven them out or pay tribute. The name that the rock at Girnar mocked has been made good in arms, and no one takes it for weakness any more to have no king.
++ The Name Made Good
+* z9 The Land Without a King
+" The hall of Rohtak has its assembly every year. Some sit in it by right of the sword, some of the plow and some of the scales. In thirty years no town has rebelled and no tax has been laid without asking, and many people from the neighboring kingdoms have moved there.
++ Thirty years without a rebel town or a tax laid without asking
++ Seats for Sword, Plow and Scales
+V The Yaudheya drove out the tax officers of the Kushans.
+V The Yaudheya armed in secret until the Kushans grew weak.
+V Whatever the army took was paid for twice over.
+V A new Great Commander was chosen every year.
+V Four peoples made a league and set up no king.
+V The cities of the Five Rivers used the coins of the Yaudheya.
+V The Great Commander became king and left the tribes their seats.

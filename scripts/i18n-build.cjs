@@ -43,7 +43,10 @@ for (const [id, en] of Object.entries(tr)) {
   const wantU = [...new Set(s.zh.match(/\{\d+\}/g) || [])].sort().join();
   if (wantU !== got) console.warn(`占位符不符 ${id}: ${s.zh.slice(0, 40)} → ${en.slice(0, 40)}`);
   void want;
-  if (/\{\d+\}/.test(s.zh)) p.push([s.zh, en]);
+  // 正文里的 {王} {都} 到游戏里已经换成了名字，按插值来配
+  const tok = [...new Set(s.zh.match(/\{[王都城将邻]\}/g) || [])];
+  if (tok.length) p.push([s.zh, en].map((x) => tok.reduce((a, k, i) => a.split(k).join(`{${i}}`), x)));
+  else if (/\{\d+\}/.test(s.zh)) p.push([s.zh, en]);
   else e[s.zh] = en;
 }
 for (const [zh, en] of extraE) e[zh] = en;

@@ -1,6 +1,7 @@
 // 客军：无城或只剩一城的人，可以投奔一家诸侯，借他边上一座小城屯驻，替他办差；
 // 攒够名望与兵马，再决定体面告辞、据城自立，还是反客为主。电脑里无处容身的势力也照此行事。
-import { isFar } from '../data/tribes';
+import { setOwner } from './land';
+import { strange } from '../data/tribes';
 import { tell } from './evkit';
 import { transfer } from './factions';
 import { neighbors } from './map';
@@ -15,17 +16,17 @@ export function hostWill(st: GameState, host: FacId, me: FacId): { ok: boolean; 
   const H = st.facs[host], F = st.facs[me];
   const no = (why: string) => ({ ok: false, v: -99, why });
   if (!H?.alive || !F?.alive || host === me) return no('无效');
-  if (F.overlord && st.facs[F.overlord]?.court) return no('你是朝廷命官，不能私投诸侯');
-  if (F.overlord) return no('你已依附于人');
-  if (countiesOf(st, me).length > 1) return no('你自有城池，不必寄人篱下');
-  if (isFar(host) || isFar(me)) return no('异国他乡，言语不通');
-  if (H.court || H.rebel) return no('不是可以投靠的去处');
-  if (H.overlord) return no('他自己也依附于人');
-  if (countiesOf(st, host).length < GUEST.minHost) return no('他地盘太小，容不下你');
-  if (atWar(st, host, me)) return no('两家正在交战');
+  if (F.overlord && st.facs[F.overlord]?.court) return no('身为朝廷命官，不能投奔诸侯');
+  if (F.overlord) return no('已依附他人');
+  if (countiesOf(st, me).length > 1) return no('仍据有城池，无须投奔');
+  if (strange(host, me)) return no('外国不可投奔');
+  if (H.court || H.rebel) return no('该势力不可投奔');
+  if (H.overlord) return no('对方亦依附他人');
+  if (countiesOf(st, host).length < GUEST.minHost) return no('对方疆域过小，无力收留');
+  if (atWar(st, host, me)) return no('双方正在交战');
   const mine = batt(st, me), his = batt(st, host);
   const v = rel(st, host, me).opinion + Math.min(20, F.prestige * 0.25) + (enemiesOf(st, host).length ? 15 : 0) - (mine > his * 0.6 ? 25 : 0) + 5;
-  return { ok: v >= GUEST.need, v, why: v >= GUEST.need ? (enemiesOf(st, host).length ? '正缺人手，愿意收留' : '久闻大名，愿意收留') : `交情不够（需 ${GUEST.need}，现 ${Math.round(v)}）` };
+  return { ok: v >= GUEST.need, v, why: v >= GUEST.need ? (enemiesOf(st, host).length ? '对方人才不足，愿意收留' : '对方久闻其名，愿意收留') : `交情不足（需 ${GUEST.need}，现 ${Math.round(v)}）` };
 }
 
 /** 主人会借哪座城：边上的、小的、不是治所的 */
@@ -70,7 +71,7 @@ export function leaveHost(st: GameState, me: FacId) {
   const F = st.facs[me], g = F?.guest;
   if (!g) return;
   const h = g.host;
-  if (g.site && county(st, g.site).owner === me && st.facs[h]?.alive) { const c = county(st, g.site); c.owner = h; c.core = h; c.governor = undefined; c.queue = []; }
+  if (g.site && county(st, g.site).owner === me && st.facs[h]?.alive) { const c = county(st, g.site); setOwner(st, c, h); c.core = h; c.governor = undefined; c.queue = []; }
   F.guest = undefined; F.overlord = undefined; F.adrift = countiesOf(st, me).length ? undefined : st.turn;
   if (countiesOf(st, me).length && county(st, F.capital).owner !== me) F.capital = countiesOf(st, me)[0].id;
   const r = rel(st, me, h);
@@ -89,7 +90,7 @@ export function standUp(st: GameState, me: FacId): boolean {
   r.opinion = Math.min(r.opinion - 50, -30);
   const war = rand(st) < 0.65;
   if (war) { r.war = true; r.since = st.turn; r.score = 0; r.truce = 0; }
-  log(st, `${F.name}据${county(st, F.capital).name}自立${war ? `，${facName(st, h)}兴兵问罪` : `，${facName(st, h)}一时无力来讨`}`);
+  log(st, `${F.name}据${county(st, F.capital).name}自立${war ? `，${facName(st, h)}兴兵问罪` : `，${facName(st, h)}暂时无力追讨`}`);
   return war;
 }
 
@@ -99,8 +100,8 @@ export function usurpOdds(st: GameState, me: FacId): { p: number; why: string | 
   const no = (why: string) => ({ p: 0, why, parts: [], sites: [] });
   if (!g || !st.facs[g.host]?.alive) return no('并非客居');
   const wait = GUEST.usurpWait - (st.turn - g.since);
-  if (wait > 0) return no(`根基未稳，还要 ${wait} 季`);
-  if (g.trust < GUEST.usurpTrust) return no(`宾主之谊要到 ${GUEST.usurpTrust}（现 ${Math.round(g.trust)}）`);
+  if (wait > 0) return no(`根基未稳，尚需 ${wait} 季`);
+  if (g.trust < GUEST.usurpTrust) return no(`宾主之谊须达 ${GUEST.usurpTrust}（现 ${Math.round(g.trust)}）`);
   const H = st.facs[g.host], hr = char(st, H.ruler), mr = char(st, F.ruler);
   const parts: { label: string; v: number }[] = [{ label: '基础', v: 0.2 }];
   const add = (label: string, v: number) => { if (Math.abs(v) >= 0.005) parts.push({ label, v }); };
@@ -113,7 +114,7 @@ export function usurpOdds(st: GameState, me: FacId): { p: number; why: string | 
   const jun = county(st, F.capital).jun;
   const near = new Set([F.capital, ...neighbors(F.capital)]);
   const sites = countiesOf(st, g.host).filter((c) => c.id !== H.capital && (c.jun === jun || near.has(c.id))).sort((a, b) => (b.kind === 'seat' ? 5 : 0) + b.pop - (a.kind === 'seat' ? 5 : 0) - a.pop).slice(0, GUEST.maxJun).map((c) => c.id);
-  if (!sites.length) return no('近处没有主人的城池可取');
+  if (!sites.length) return no('附近没有宿主的城池可取');
   return { p: Math.max(0.05, Math.min(0.85, parts.reduce((s, x) => s + x.v, 0))), why: null, parts, sites };
 }
 export function usurp(st: GameState, me: FacId): boolean {
@@ -132,7 +133,7 @@ export function usurp(st: GameState, me: FacId): boolean {
     log(st, `${F.name}反客为主，取${H.name}${o.sites.map((id) => county(st, id).name).join('、')}`);
   } else {
     for (const a of armiesOf(st, me)) a.morale = Math.max(10, a.morale - 20);
-    log(st, `${F.name}谋夺${H.name}城池，事泄不成`);
+    log(st, `${F.name}图谋${H.name}的城池，事泄未成`);
   }
   return ok;
 }
@@ -154,7 +155,7 @@ export function drift(st: GameState, f: FacId, from: string) {
   if (F.overlord && !st.facs[F.overlord]?.alive) F.overlord = undefined;
   F.prestige = Math.max(0, F.prestige - 10);
   if (batt(st, f) < 1.5) st.armies.push({ id: 'a' + st.nextId++, fac: f, inf: 1.2, cav: 0.3, arc: 0, morale: 45, loc: to.id, order: { k: 'hold' }, gen: st.armies.some((a) => a.gen === F.ruler) ? undefined : F.ruler });
-  log(st, `${char(st, F.ruler)?.name ?? F.name}失了最后一城，率残部突围出奔`);
+  log(st, `${char(st, F.ruler)?.name ?? F.name}失去最后一城，率残部突围出走`);
 }
 
 /** 每季：客居的谊分渐淡；漂泊太久又没了兵马的散伙；电脑里无处容身的去投人 */
@@ -195,7 +196,7 @@ function regroup(st: GameState, f: FacId, aiAll: boolean) {
   st.armies.push({ id: 'a' + st.nextId++, fac: f, inf: 1.6, cav: 0.4, arc: 0, morale: 60, loc: at.id, order: { k: 'hold' }, gen: F.ruler });
   F.coin = Math.max(30, F.coin); F.prestige = Math.max(0, F.prestige - 8);
   log(st, `${R0.name}兵败，潜归${at.name}，收拢旧部`);
-  if (f === st.player && !aiAll) tell(st, f, '收拢旧部', `一仗打得干干净净，你带着几个亲随，昼伏夜行，潜到${at.name}。旧日的部曲听说你还活着，三三两两找了来，有的牵着马，有的只扛了一根矛。人不多，可都是信得过的。`, R0.name, ['在此重聚两营人马', '名望 −8', n ? '再败，便没有下回了' : '这样的机会，至多还有一回']);
+  if (f === st.player && !aiAll) tell(st, f, '收拢旧部', `本军战败溃散，主公率少数亲随昼伏夜行，潜至${at.name}。旧部闻讯陆续来归，人数不多，皆可信赖。`, R0.name, ['在此重新集结两营人马', '名望 −8', n ? '若再次战败，势力即告覆灭' : '此类机会至多再有一次']);
 }
 /** 兵马散尽：部众流散，人物下野 */
 export function scatter(st: GameState, f: FacId) {
@@ -205,5 +206,5 @@ export function scatter(st: GameState, f: FacId) {
   for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = 'none'; ch.status = 'free'; ch.loc = F.capital; }
   for (const k of Object.keys(st.rels)) if (k.split('|').includes(f)) { st.rels[k].war = false; st.rels[k].ally = false; }
   for (const o of Object.values(st.facs)) if (o.overlord === f) o.overlord = undefined;
-  log(st, `${F.name}无处容身，部众散去`);
+  log(st, `${F.name}无处容身，部众离散`);
 }

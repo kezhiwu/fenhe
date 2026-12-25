@@ -1,11 +1,16 @@
 // 事件共用的类型和小工具
+import { setOwner } from './land';
 import type { Army, FacId, GameEvent, GameState } from './types';
-import { armiesOf, char, countiesOf, county, rel, size } from './util';
+import { absDay, armiesOf, char, countiesOf, county, heard, rel, scaleArmy, size } from './util';
 import { neighbors } from './map';
+import { mod } from './mods';
+import { realmy } from './spheres';
 
 export interface EventDef {
   id: string;
   repeat?: boolean;
+  /** 寻常事：没有日子也没有来由，什么时候来都行，由 pace.ts 匀着排 */
+  idle?: boolean;
   who: (st: GameState) => FacId | FacId[] | null;
   when: (st: GameState, f: FacId) => boolean;
   make: (st: GameState, f: FacId) => Omit<GameEvent, 'id' | 'def'>;
@@ -16,19 +21,22 @@ export interface EventDef {
 export const alive = (st: GameState, f: FacId | undefined) => !!f && !!st.facs[f]?.alive;
 export const active = (st: GameState, id: string, f?: FacId) => { const c = char(st, id); return !!c && c.status === 'active' && (!f || c.fac === f); };
 export const owns = (st: GameState, f: FacId, id: string) => county(st, id).owner === f;
+/** 灾年、疫病的损失打几折：任务给的修正 */
+export const calamK = (st: GameState, f: FacId) => Math.max(0.2, 1 + mod(st, st.facs[f], 'calam'));
+export const plagueK = (st: GameState, f: FacId) => Math.max(0.2, 1 + mod(st, st.facs[f], 'plague'));
 export const largest = (st: GameState, f: FacId): Army | undefined => armiesOf(st, f).sort((a, b) => size(b) - size(a))[0];
 export function hurt(a: Army | undefined, n: number) {
   if (!a) return;
   const s = size(a);
   if (s <= 0) return;
   const k = Math.max(0, 1 - n / s);
-  a.inf *= k; a.cav *= k; a.arc *= k;
+  scaleArmy(a, k);
 }
 /** 按比例折损一支军团 */
 export function hurtPct(a: Army | undefined, pct: number) {
   if (!a) return;
   const k = Math.max(0, 1 - pct);
-  a.inf *= k; a.cav *= k; a.arc *= k;
+  scaleArmy(a, k);
 }
 export function addMod(st: GameState, f: FacId, id: string, label: string, turns: number) {
   const F = st.facs[f];
@@ -39,17 +47,19 @@ export function addMod(st: GameState, f: FacId, id: string, label: string, turns
 export const facOf = (st: GameState, id: string): FacId | null => { const c = char(st, id); return c && c.status === 'active' && st.facs[c.fac]?.alive ? c.fac : null; };
 /** 某人物是哪家的主公 */
 export const ruledBy = (st: GameState, id: string): FacId | null => { const f = facOf(st, id); return f && st.facs[f].ruler === id ? f : null; };
-/** 给玩家推一张“知道了”的通知卡 */
+/** 给玩家推一张“确认”的通知卡 */
 export function tell(st: GameState, f: FacId, title: string, body: string, portrait?: string, effects: string[] = []) {
   if (f !== st.player) return;
-  st.pending.push({ id: 'n' + st.nextId++, def: 'notice', title, body, portrait, options: [{ id: 'ok', label: '知道了', effects }] });
+  st.pending.push({ id: 'n' + st.nextId++, def: 'notice', title, body, portrait, options: [{ id: 'ok', label: '确认', effects }] });
 }
 /** 天下事：与玩家相干的弹卡片，不相干的只记进季报。about 可以直接说明相不相干 */
 export function tellWorld(st: GameState, title: string, body: string, portrait?: string, effects: string[] = [], about?: boolean) {
   const P = st.facs[st.player];
   const names = [P?.name, char(st, P?.ruler)?.name].filter((x): x is string => !!x);
+  if (realmy(st.player) && !heard(st, title + body)) return; // 远在海外，中原的事传不到
   if (about ?? names.some((n) => title.includes(n) || body.includes(n))) { tell(st, st.player, title, body, portrait, effects); return; }
-  st.news = [...(st.news ?? []).slice(-40), { t: st.turn, h: title, b: body, p: portrait, e: effects.length ? effects : undefined }];
+  if (!heard(st, title + body)) return;
+  st.news = [...(st.news ?? []).slice(-40), { t: st.turn, d: st.day === undefined ? undefined : absDay(st), h: title, b: body, p: portrait, e: effects.length ? effects : undefined }];
 }
 
 /** 宣称某几郡：日后据此宣战不耗大义，打下即是故土 */
@@ -81,7 +91,7 @@ export function endWar(st: GameState, a: FacId, b: FacId, truce = 8) {
 export function mergeInto(st: GameState, from: FacId, to: FacId) {
   const F = st.facs[from], T0 = st.facs[to];
   if (!F?.alive || !T0?.alive || from === to) return;
-  for (const c of countiesOf(st, from)) { c.owner = to; c.queue = []; c.siege = undefined; c.captured = st.turn; c.governor = undefined; }
+  for (const c of countiesOf(st, from)) { setOwner(st, c, to); c.queue = []; c.siege = undefined; c.captured = st.turn; c.governor = undefined; }
   for (const a of st.armies) if (a.fac === from) { a.fac = to; a.order = { k: 'hold' }; }
   for (const ch of st.chars) if (ch.fac === from && ch.status === 'active') { ch.fac = to; ch.loyalty = Math.min(ch.loyalty, 70); }
   for (const ch of st.chars) if (ch.status === 'captive' && ch.captor === from) ch.captor = to;

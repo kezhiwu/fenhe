@@ -1,0 +1,20 @@
+dd5459a7	Already in the ranks
+8b731e09	Needs {0}
+3d6509ad	At most {0} famous corps can be kept now; more cities allow more
+a29e0d79	No city is available for mustering
+1b0e2a73	{0} raises the {1}
+16279e6f	open ground
+8011d324	hills and woods
+9fcabd42	rivers and marsh
+1fe882b4	steppe and desert
+5eeb596d	forest, marsh and hill
+b3f21ee2	forest and marsh
+61ce33c9	desert and riverbank
+a5e5ffb7	desert
+df6a8b10	favorable terrain
+350e8c6f	Attack +{0}
+84680c38	Defense +{0}
+4156d1ab	a further +{1} on {0}
+0da20c20	breaks cavalry
+b8a5f315	good at walls
+9a7d2729	good at crossings

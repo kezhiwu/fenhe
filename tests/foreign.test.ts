@@ -3,21 +3,23 @@ import { REALM } from '../src/data/realms';
 import { isFar, TRIBE_CHARS } from '../src/data/tribes';
 import { declareWar } from '../src/engine/diplo';
 import { checkEvents, chooseEvent } from '../src/engine/events';
-import { contact, enfeoff, envoys, FAR_IDS, fiefOf, fiefTitle, foreignTick, met, sendTrip, tripAt, tripCost, tripOdds, tripSeasons, whyFief, whyTrip } from '../src/engine/foreign';
+import { contact, enfeoff, envoys, fiefTitle, foreignTick, met, sendTrip, tripAt, tripCost, tripOdds, tripSeasons, whyFief, whyTrip } from '../src/engine/foreign';
 import { FOREIGN_TALES } from '../src/engine/foreign_tales';
 import { transfer } from '../src/engine/factions';
-import { endTurn, newGame } from '../src/engine/game';
+import { endTurn } from '../src/engine/game';
 import { kill } from '../src/engine/life';
-import { aiMission, applyReward, MISSION, MISSIONS, missionStatus, treesOf } from '../src/engine/missions';
+import { G, type Goal } from '../src/engine/goals';
 import { roadTo } from '../src/engine/roads';
 import { alienAt, supplyTick } from '../src/engine/supply';
-import { borrow, borrowCost, martOf, openMart, whyBorrow, whyMart } from '../src/engine/tribe';
+import { borrow, borrowCost, openMart, whyBorrow, whyMart } from '../src/engine/tribe';
 import { hasCJK, trForce } from '../src/i18n/tr';
 import type { BattleReport, GameState } from '../src/engine/types';
-import { armiesOf, char, county, isFree, rel, size } from '../src/engine/util';
+import { armiesOf, countiesOf, char, county, isFree, rel, size } from '../src/engine/util';
 import { battleAt } from '../src/engine/war';
 
-const game = (player = 'cao', scenario = '200', seed = 7) => { const st = newGame({ player, scenario, seed }); st.pending = []; const F = st.facs[player]; F.coin = 900; F.prestige = 200; F.iron = 40; return st; };
+import { fresh } from './fresh';
+import { FAR_IDS, fiefOf, martOf } from '../src/engine/facts';
+const game = (player = 'cao', scenario = '200', seed = 7) => { const st = fresh({ player, scenario, seed }); st.pending = []; const F = st.facs[player]; F.coin = 900; F.prestige = 200; F.iron = 40; return st; };
 const def = (id: string) => FOREIGN_TALES.find((x) => x.id === id)!;
 const fire = (st: GameState, id: string, f: string, opt?: string) => {
   const ev = { ...def(id).make(st, f), id: 'x', def: id };
@@ -60,23 +62,23 @@ describe('遣使、通商、册封、借兵', () => {
       expect(x.path).toContain(tripAt(st, x).id);
       for (let i = 0; i < 12 && st.facs.cao.trips; i++) { st.turn++; foreignTick(st); }
       expect(st.facs.cao.trips).toBeUndefined();
-      if (met(st, 'cao', 'wusun')) { home++; expect(whyTrip(st, 'cao', 'wusun')).toMatch(/使者才回/); expect(char(st, e.id)!.status).toBe('active'); checkEvents(st); expect(st.pending.some((p) => p.def === 'fx_gui')).toBe(true); }
+      if (met(st, 'cao', 'wusun')) { home++; expect(whyTrip(st, 'cao', 'wusun')).toMatch(/使者新近归来/); expect(char(st, e.id)!.status).toBe('active'); checkEvents(st); expect(st.pending.some((p) => p.def === 'fx_gui')).toBe(true); }
       st = structuredClone(st); sound(st);
     }
     expect(home).toBeGreaterThanOrEqual(6);
   });
   it('没通使不能通商、册封、借兵；通了使、好感够了才行', () => {
     const st = game();
-    expect(whyMart(st, 'cao', 'wusun')).toBeTruthy(); expect(whyFief(st, 'cao', 'wusun')).toBe('还没有通使'); expect(whyBorrow(st, 'cao', 'wusun')).toBeTruthy();
+    expect(whyMart(st, 'cao', 'wusun')).toBeTruthy(); expect(whyFief(st, 'cao', 'wusun')).toBe('尚未通使'); expect(whyBorrow(st, 'cao', 'wusun')).toBeTruthy();
     contact(st, 'cao', 'wusun', undefined, 60);
     expect(whyMart(st, 'cao', 'wusun')).toBeNull();
     openMart(st, 'cao', 'wusun'); expect(rel(st, 'cao', 'wusun').mart).toBeDefined(); expect(martOf('wusun').horse).toBeGreaterThan(0);
     st.flags.emperor = 'cao'; expect(whyFief(st, 'cao', 'wusun')).toBeNull();
     expect(fiefTitle(st, 'cao', 'wusun')).toMatch(/^亲汉/);
-    enfeoff(st, 'cao', 'wusun'); expect(fiefOf(st, 'wusun')).toBe('cao'); expect(whyFief(st, 'cao', 'wusun')).toBe('已受你的册封');
+    enfeoff(st, 'cao', 'wusun'); expect(fiefOf(st, 'wusun')).toBe('cao'); expect(whyFief(st, 'cao', 'wusun')).toBe('已受本方册封');
     const coin = st.facs.cao.coin, n = st.armies.length;
     if (!whyBorrow(st, 'cao', 'wusun')) { borrow(st, 'cao', 'wusun'); expect(st.facs.cao.coin).toBe(coin - borrowCost('wusun')); expect(st.armies.length).toBe(n + 1); }
-    expect(whyFief(st, 'cao', 'daqin')).toBe('其国自大，不受封号');
+    expect(whyFief(st, 'cao', 'daqin')).toBe('其国自视甚高，不受册封');
   });
   it('受封之国春天来贡；别家更得其心，封号可以易主', () => {
     const st = game(); st.flags.emperor = 'cao';
@@ -84,7 +86,7 @@ describe('遣使、通商、册封、借兵', () => {
     const p = st.facs.cao.prestige; st.turn += (5 - (st.turn % 4)) % 4; foreignTick(st);
     expect(st.facs.cao.prestige).toBeGreaterThan(p);
     st.facs.sunce.rank = 3; st.facs.sunce.title = '吴'; st.facs.sunce.coin = 500; st.facs.sunce.prestige = 90; contact(st, 'sunce', 'wo', undefined, 40);
-    rel(st, 'sunce', 'wo').opinion = 40; rel(st, 'cao', 'wo').opinion = 35; expect(whyFief(st, 'sunce', 'wo')).toMatch(/更亲厚/);
+    rel(st, 'sunce', 'wo').opinion = 40; rel(st, 'cao', 'wo').opinion = 35; expect(whyFief(st, 'sunce', 'wo')).toMatch(/好感更高/);
     rel(st, 'sunce', 'wo').opinion = 80; enfeoff(st, 'sunce', 'wo'); expect(fiefOf(st, 'wo')).toBe('sunce'); expect(fiefTitle(st, 'sunce', 'wo')).toMatch(/^亲吴/);
   });
   it('十二国都有特产和好处；大宛出马，安息大秦不受封', () => {
@@ -118,17 +120,17 @@ describe('外国的故事', () => {
     fx_wonv: { set: (st) => { st.turn += 12; contact(st, 'cao', 'wo'); } },
     fx_yiyu: { set: (st) => { contact(st, 'cao', 'wo'); kill(st, char(st, 'beimihu')!, '病卒', false); } },
     fx_yizhou: { p: 'sunce', set: (st) => { st.turn += 14; } },
-    fx_xianglin: { p: 'cao', s: '190', set: (st, f) => { st.turn += 12; own(st, f, 'rinan', 'jiaozhi'); } },
+    fx_xianglin: { p: 'cao', s: '184', set: (st, f) => { st.turn += 33; own(st, f, 'rinan', 'jiaozhi'); } },
     fx_qinlun: { p: 'liubiao', set: (st, f) => { st.turn += 16; own(st, f, 'jiaozhi', 'nanhai'); } },
     fx_kangtai: { p: 'liubiao', set: (st, f) => { st.turn += 18; own(st, f, 'jiaozhi', 'nanhai'); contact(st, f, 'funan'); } },
     fx_hanxue: { set: (st) => { contact(st, 'cao', 'dawan'); } },
     fx_wusun: { set: (st) => { contact(st, 'cao', 'wusun'); } },
     fx_zhifu: { set: (st, f) => { own(st, f, 'wuwei', 'longxi'); contact(st, f, 'kangju'); contact(st, f, 'guishuang'); } },
-    fx_bosi: { set: (st) => { contact(st, 'cao', 'anxi'); st.flags.fx_bosi = 1; } },
+    fx_bosi: { set: (st) => { contact(st, 'cao', 'anxi'); for (const c of countiesOf(st, 'anxi')) transfer(st, c.id, 'bosi'); st.facs.anxi.alive = false; } },
     fx_huseng: { set: (st) => { contact(st, 'cao', 'tianzhu'); } },
     fx_huanren: { set: (st) => { contact(st, 'cao', 'shanguo'); } },
     fx_chengxiang: { set: () => {} },
-    fx_laichao: { set: (st) => { for (const t of FAR_IDS.slice(0, 7)) if (st.facs[t]?.alive) contact(st, 'cao', t); } },
+    fx_laichao: { set: (st) => { for (const t of ['wo', 'linyi', 'funan', 'wusun', 'dawan', 'kangju', 'guishuang']) if (st.facs[t]?.alive) contact(st, 'cao', t); } },
   };
   it('十七件事都有局面，至少三条路', () => {
     expect(Object.keys(stage).sort()).toEqual(FOREIGN_TALES.map((d) => d.id).sort());
@@ -139,15 +141,15 @@ describe('外国的故事', () => {
     const w = d.who(make()); expect(Array.isArray(w) ? w : [w], '谁会遇上').toContain(me);
     const opts = d.make(make(), me).options; expect(opts.length).toBeGreaterThanOrEqual(3);
     for (const o of opts) {
-      const st = make(), n0 = st.log.length; const ev = fire(st, d.id, me, o.id);
-      const said = [ev.title, ev.body, ...ev.options.flatMap((x) => [x.label, ...x.effects, ...(x.disabled ? [x.disabled] : [])]), ...st.log.slice(0, st.log.length - n0).map((x) => x.text), ...(st.news ?? []).flatMap((x) => [x.h, x.b])];
+      const st = make(), n0 = st.log.length, had = new Set((st.news ?? []).map((x) => x.h)); const ev = fire(st, d.id, me, o.id);
+      const said = [ev.title, ev.body, ...ev.options.flatMap((x) => [x.label, ...x.effects, ...(x.disabled ? [x.disabled] : [])]), ...st.log.slice(0, st.log.length - n0).map((x) => x.text), ...(st.news ?? []).filter((x) => !had.has(x.h)).flatMap((x) => [x.h, x.b])];
       expect(said.filter((x) => x && hasCJK(trForce(x))), '英文版里还有中文').toEqual([]);
       expect(ev.title.length + ev.body.length).toBeGreaterThan(20); expect(ev.title + ev.body).not.toMatch(/undefined|NaN/);
       sound(st); st.pending = []; endTurn(st);
     }
   });
   it('象林之变后林邑立国，有主有地', () => {
-    const st = game('cao', '190', 5); expect(st.facs.linyi).toBeUndefined();
+    const st = game('cao', '184', 5); expect(st.facs.linyi).toBeUndefined();
     stage.fx_xianglin.set(st, 'cao'); fire(st, 'fx_xianglin', 'cao', 'feng');
     expect(st.facs.linyi.alive).toBe(true); expect(county(st, 'dianchong').owner).toBe('linyi'); expect(met(st, 'cao', 'linyi')).toBe(true); expect(char(st, st.facs.linyi.ruler)?.name).toBe('区连');
   });
@@ -156,30 +158,20 @@ describe('外国的故事', () => {
   });
 });
 
-describe('异域之志', () => {
-  const wai = MISSIONS.filter((m) => m.tree === 'wai');
-  it('谁家都看得到这一页；电脑不走；前置都在同一页里', () => {
-    expect(wai.length).toBe(11);
-    for (const f of ['cao', 'yuan', 'mateng', 'liuzhang']) expect(treesOf(f)).toContain('wai');
-    for (const m of wai) for (const r of [...(m.req ?? []), ...(m.reqAny ?? [])]) expect(wai.some((x) => x.id === r), m.id).toBe(true);
-    const at = wai.map((m) => `${m.x},${m.y}`); expect(new Set(at).size).toBe(at.length);
-    const st = game('cao'); st.facs.yuan.mission = null; for (let i = 0; i < 40; i++) { aiMission(st, 'yuan'); const x = st.facs.yuan.mission as { id: string } | null; if (!x) break; expect(x.id.startsWith('w_')).toBe(false); st.facs.yuan.missions.push(x.id); st.facs.yuan.mission = null; }
-  });
-  it('目标随通使、互市、册封、借兵长进，都能做成', () => {
+describe('与外国打交道的完成条件', () => {
+  it('通使、互市、册封、借兵一样样长进，都能做成', () => {
     const st = game('cao'), F = st.facs.cao;
     st.flags.emperor = 'cao';
-    const ok = (id: string) => MISSION[id].goal!.test(st, 'cao'), n = (id: string) => MISSION[id].goal!.prog!(st, 'cao')[0];
-    expect(ok('w_zaokong')).toBe(false); expect(missionStatus(st, 'cao', 'w_zaokong')).toBe('locked'); F.missions.push('w_yiguan'); expect(missionStatus(st, 'cao', 'w_zaokong')).toBe('open');
-    contact(st, 'cao', 'wusun', undefined, 40); expect(ok('w_zaokong')).toBe(true); expect(n('w_xiyu')).toBe(1);
-    contact(st, 'cao', 'dawan', undefined, 40); expect(ok('w_xiyu')).toBe(true);
+    const ok = (g: Goal) => g.test(st, 'cao'), n = (g: Goal) => g.prog!(st, 'cao')[0];
+    const west = G.met(2, 'wusun', 'dawan', 'kangju'), sea = G.met(2, 'wo', 'linyi', 'funan');
+    expect(ok(G.metAny(1))).toBe(false);
+    contact(st, 'cao', 'wusun', undefined, 40); expect(ok(G.metAny(1))).toBe(true); expect(n(west)).toBe(1); expect(ok(west)).toBe(false);
+    contact(st, 'cao', 'dawan', undefined, 40); expect(ok(west)).toBe(true);
     for (const t of ['wo', 'linyi', 'funan', 'tianzhu', 'daqin', 'kangju']) contact(st, 'cao', t, undefined, 60);
-    for (const id of ['w_zhanghai', 'w_fojing', 'w_ganying', 'w_tu']) expect(ok(id), id).toBe(true);
-    for (const t of ['dawan', 'wo', 'funan']) rel(st, 'cao', t).mart = st.turn; expect(ok('w_tianma')).toBe(true); expect(ok('w_mingzhu')).toBe(true);
-    for (const t of ['wo', 'linyi', 'funan']) enfeoff(st, 'cao', t, true); expect(ok('w_shoufeng')).toBe(true);
-    F.coin = 2000; F.grain = 5000; borrow(st, 'cao', 'wo'); expect(ok('w_congzheng')).toBe(true);
-    for (const m of wai) { F.mission = null; applyReward(st, 'cao', m); } sound(st);
-  });
-  it('文字都有英文', () => {
-    for (const m of wai) for (const s of [m.name, m.desc, m.goal?.text ?? '']) if (s) expect(hasCJK(trForce(s)), s).toBe(false);
+    for (const g of [sea, G.met(1, 'guishuang', 'tianzhu'), G.met(1, 'daqin'), G.metAny(8)]) expect(ok(g), g.text).toBe(true);
+    for (const t of ['dawan', 'wo', 'funan']) rel(st, 'cao', t).mart = st.turn;
+    expect(ok(G.marts(1, 'dawan', 'wusun'))).toBe(true); expect(ok(G.marts(3))).toBe(true);
+    for (const t of ['wo', 'linyi', 'funan']) enfeoff(st, 'cao', t, true); expect(ok(G.fiefs(3))).toBe(true);
+    F.coin = 2000; F.grain = 5000; borrow(st, 'cao', 'wo'); expect(ok(G.farAux())).toBe(true);
   });
 });

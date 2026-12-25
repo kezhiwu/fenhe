@@ -8,16 +8,11 @@ e192c566	young
 9ef31224	Adoptive father
 2cd0fa6c	Entrusted as regent
 2e2465ca	At odds
-faf1399d	age {0}
 17b13bfe	born {0}
 db53746b	Heir
 4fed5660	VAL
 c102a2e1	WIT
 c937af97	POL
-910154fd	Source:
-bdb7b8af	· Romance
-f64a3b61	Background:
-1f746a2e	· their group is {0} (Favor {1})
 8afbffb4	Loyalty
 bf2c2afc	{0}, drifting toward {1}
 e6c2c313	Reward
@@ -44,10 +39,10 @@ b688d087	Send home
 79b36c11	Summon to office
 # Trade
 6431bc8c	Trade Revenue
-a92b95e0	No trade income yet
+76a7ce55	No trade income yet
 c6eaff0b	Coin/season
 aee0a051	Goods and Prices
-8869e163	Prices follow supply and demand: the fewer hands hold the sources and the more lords want the goods, the higher the price.
+8135c501	Prices follow supply and demand: the more concentrated the sources and the greater the demand, the higher the price.
 8e4b902c	Price
 acbe9c2b	Now {0}, usually {1}
 5ab64f75	Sources
@@ -63,8 +58,8 @@ acec5142	No trade routes yet.
 54ab80bf	 · {0} earns {1}
 a2094955	Open
 83b79a4c	Open trade route
-e3156a93	No route can be opened just now.
-d4ce6e21	Build a market first.
+ebce13f9	No route can be opened at present.
+f73370f6	A market must be built first.
 3f507d5a	Wonders and Relics
 b756c2c9	Relic
 7b1a72ac	Under construction
@@ -77,10 +72,10 @@ b83b05b8	 · at {0}
 daabf251	Works {0}; pay {1} to begin
 f221cbdf	This city's building queue is full
 # Systems: statecraft / ideals / missions
-dcf3d0d5	Studying "
+dcf3d0d5	Studying “
 72168b66	 · per season
 dbefd040	 · about
-c36af1ad	No statecraft chosen; Learning is accumulating
+68ac0fc5	No statecraft chosen; Learning is accumulating
 2e4ab846	Tier {0} · {1}
 9cd082b0	Tier {0}
 dae828fe	Tier
@@ -95,45 +90,18 @@ f6d84d71	 · Next
 237ff527	{0} statecraft advances; slot {2} opens at {1}
 9c9aa927	{0} statecraft advances
 46995214	Empty slot
-bf193d9a	Statecraft complete
-64728a77	@skip
 1c678cde	Mastered: {0}
-69755150	Studying "
-74f932e0	The ideals learned in this school will be lost.
+69755150	Study “
+60aa560b	The ideals learned in this school are lost.
 d334cd43	Schools of thought available
 0f03380b	Slot it
 04d77e48	Pairing bonus
-a63c8450	Remove "{0}"? The ideals learned in this school will be lost.
 28887d8c	Achieved
 4132822a	Underway
 60080300	Available
-5e0f8bb6	Prerequisite unmet
-65e90ea6	Another path was chosen
 194705b9	Not yet time
-28a3c01e	Pursuing "
-eadb0780	{0} more seasons
-0485b64a	Time served
-d424f22d	 · Goal: {0}{1}{2}
-83d01a1d	 · Condition: {0}{1}
-8e8cece2	, abandoned at season's end
 c8ddb146	Ambitions Under Heaven
-ca8856a1	The Ambitions of {0}
-f961573d	Myth
-b22cad9a	Either
-5c545728	One or the other
-baa085d6	Only one of this pair may be pursued: take up this one, and the other is set aside.
-84155a33	Goal met
-db8808e0	Has a goal
-0b5c557e	Fantasy
-7bdc704d	Duration
 9af02596	Requires: {0}
-372f696b	Excludes: {0}
-8a6f3c16	Condition: {0}
-2683321d	Condition
-6f75858d	Must hold true the whole time, or it is abandoned at season's end.
-a594b2f5	Goal: {0}{1}
-8a19ae00	Reward
-f490525a	No mission chosen
 # Systems: muster / fronts
 f9e75df1	Formations
 fd60f7ba	New formation
@@ -145,15 +113,7 @@ ad157a65	Muster point
 8ed62978	Hold for now
 37afbfb8	Cost
 c84a9d44	Can raise this season
-493eed95	 · gathered from {0} nearby places, assembled at {1}
-af07de73	Raise "{0}"
+af07de73	Raise “{0}”
 5bd57562	Refill to this formation
 04862de6	Refill{0}
 5dd10a8e	Must be in our territory
-611175ed	{0} armies, {1} men · {2}{3}
-5f386ebd	View
-e00568e8	Disband
-5784739f	Combine unassigned armies into one host
-4579c851	Form a host
-277b59a2	Gather every army not yet in a field host, and over 2,000 strong, into a new host.
-eae42fbc	No armies yet.

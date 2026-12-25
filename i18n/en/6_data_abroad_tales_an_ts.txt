@@ -1,0 +1,173 @@
+b321852c	The Scars of Ctesiphon
+87e9ae73	Twenty years ago the Romans entered {0}, burned the palace and carried off a statue of the god. Plague broke out on their march home and spread across the Roman Empire; it was said to have come from a golden casket that soldiers opened in the temple.
+3d96ba48	Take it as divine punishment and seek no revenge
+b8b27d0b	Repair the walls and rebuild the army
+8afe9452	New Walls of Ctesiphon
+41b9f07c	Wait for Rome to fall into civil war
+99cc348d	Biding Time
+09c92854	The Revolt of the Medes and Persians
+47c141db	According to the Chronicle of Arbela, the Medes and Persians rose together, and {0} crossed the Zagros to fight them in Khorasan. After an early defeat the royal army drove the rebels to the Caspian Sea. The rebel tribes must now be dealt with.
+3591fa09	Pardon the leaders and punish only the instigator
+0d019f3a	Divide their pastures among the seven great houses
+db60ce09	Have them atone by attacking Persia
+207138b1	Rebels against Rebels
+9d47db06	Two Kings of Parthia
+ff3fca27	After the late king's death the elder brother, Vologases, and the younger, Artabanus, have both claimed the throne and are striking coins at Seleucia and in Media. The nobles are divided between them.
+6ba26eca	The realm is divided between the two
+cb279c30	Brothers at War
+e441b61e	Artabanus secures the throne
+83ef0f3d	Ask the house of Suren to arbitrate
+5ed78d8f	Surety of the House of Suren
+795db34c	The Roman Emperor's Proposal
+72e29d36	The Roman emperor has written to ask for the daughter of {0} in marriage and proposes uniting the two empires. Many at court are doubtful, since the king of Edessa was recently invited by Rome and then imprisoned.
+5b3b9fa6	Decline, citing the difference in customs
+647a0f32	Accept and attend with thirty thousand horsemen
+bd1e1622	Armed Escort
+8fafec6f	Accept and hold a feast of welcome
+4d9836cf	The Romans attack during the feast, and the king barely escapes
+ed5663cc	Pabag Seizes the Palace
+94277efa	Pabag, keeper of the temple of Anahita, has taken the palace at Istakhr from King Gochihr by surprise. He wrote to the king of kings asking for the crown to be given to his eldest son, Shapur, and was refused.
+35265956	Take the crown without leave
+47d1d3ea	Gochihr is prepared, and Pabag is killed
+3eaf42f1	Divide the land between the two houses
+79af69c4	The Rise of Ardashir
+39ea9475	Pabag has died, and his eldest son, Shapur, has taken the crown. His brother Ardashir refuses to come and pay homage, and Shapur is marching against him and has halted at an old palace. According to al-Tabari, it was there that a falling stone killed Shapur.
+d57039d8	Shapur dies, and the brothers offer the crown to Ardashir
+b5f13270	Will of Heaven
+6b6f7f58	The two make peace, and Ardashir rules
+3b6a6fbf	Crown Ardashir and investigate the falling stone
+3b7b8ce0	The Challenge of Hormozdgan
+17b5799d	The king of Parthia has written to rebuke Ardashir for taking a crown and building the round city without leave. Ardashir refuses to submit and proposes a pitched battle on a plain of the king's choosing.
+76540638	Give battle at Hormozdgan
+ea6e5e3f	Immortals
+0cfc8bdf	Army of the Sacred Fire
+9f4ea6c3	Attack the vassal kingdoms first
+3433ab9a	Vassals First
+c77902f6	Build up strength for five more years
+1e938bba	The Parthian Princess and the Poison
+bb775943	Ardashir's wife, a daughter of the Parthian king, was urged by her brothers to put poison in his cup. The Book of the Deeds of Ardashir relates that the sacred fire took the form of a red bird and knocked the cup over, and so the plot was discovered.
+96c488e0	Hand her to the high priest for execution
+0617d0e0	The high priest learns that she is with child and secretly spares her
+8970f9fd	Keep the affair secret
+61604845	Close Watch
+7169269f	Black oil wells up from pits in this country. It burns when lit and can be used to caulk ships and coat walls. The generals suggest filling jars with it for the defense of the cities.
+76e596df	Fill jars for use in sieges
+19b7ff05	Oil Jars
+6a4b98e4	Use it for ships and sell the rest
+c5e02d63	Offer it to the temple for the lamps
+02fa23bf	The Statue of Darius
+026d7ad9	A headless statue has been unearthed at Susa. An inscription in three languages says that King Darius had it made in Egypt “so that whoever sees it may know that the Persian holds Egypt.”
+84533c4b	Set it up at the palace gate
+6dfcdebc	The statue of Darius
+0cd47646	Bury it again
+d4583509	Give it to the king of Persia
+e0dfcf97	The Romans Approach Hatra
+61edbb0a	The temple of the Sun at Hatra holds great quantities of gold and silver. The Roman emperor is marching on the city from Nisibis, and three cubits of the wall are still unfinished.
+bae0cb9a	Finish the wall
+63167b46	Walls Completed
+1d5bb54c	Store naphtha and defend the city with fire
+e95c9674	Naphtha
+d32b5ae2	Send gifts and ask them to pass by
+088412d2	The Royal Title of Hatra
+f2f91a15	Earlier rulers were styled only “lord” and deferred to the Parthian governor. The masons ask what title {0} is to have on the new lintel.
+0c3c3e74	“King of the Arabs”
+9f30c404	Keep the title of lord
+a9eaf7ac	Use one title inside and the other outside
+a23846a6	The Crown of Armenia
+1b9a42fd	Envoys from Rome and Parthia have arrived at the same time, each with a crown. Each claims the right to appoint the king of Armenia and asks {0} to take a side.
+d95b29ac	Accept the Roman crown
+0be6f027	Accept the Parthian crown
+bb494938	Plead illness and receive neither for now
+b5e43ef3	A Letter from Prison
+daa81c16	The father of {0} went to Rome at the emperor's invitation and was imprisoned. His letter from prison warns against trusting the Romans. There is anger across the country and a call to arms.
+69e3992c	Rise against Rome
+218797d7	Vengeance for a Father
+44bfacb3	Write to ask for his release
+efc4a15f	Ally with Parthia
+82932bbf	Pact with Parthia
+59b1e6b1	The Darial Gate
+6a731c38	The Alans ask for the gate to be opened for one night so that they can raid the south, and promise three tenths of the spoils. The garrison recalls a similar request thirty years ago.
+4fcb5d24	Keep the gate shut
+206beb62	The Caucasian Gates
+fdc5c84d	Hire the Alans to guard the gate
+5683551b	Alan Cavalry
+fa45697f	The Visit to Rome
+13d00b6f	The Roman emperor has invited {0} to visit Rome with the royal family. King Pharasmanes once made the same journey; he was allowed to sacrifice on the Capitol, and an equestrian statue was set up in his honor.
+4d4511e2	Go, with the finest horses
+fdf52ed7	Send the king's brother
+086a71fe	Decline, as the passes must be guarded
+7d075d7a	The Privilege of the House of Suren
+59f1db90	The house of Suren has the hereditary right to crown each new king of Parthia. The commander who defeated Crassus at Carrhae came from this house and was put to death by the king the following year. The family still speaks of it.
+b808de22	Restrain the family and reaffirm its loyalty
+ab2d5ea9	Hold mounted archery at his tomb every year
+8fcb15b3	Heirs of Carrhae
+5105f778	Contact the lords of the north and east
+a8d63329	Eastern Pact
+a1e025d6	The Wind of a Hundred and Twenty Days
+ac341fd6	Every year from May to September a strong wind blows here, known as the wind of a hundred and twenty days. A craftsman proposes an upright wheel with sails of reed to turn millstones.
+90bfe865	Build a windmill in every village
+33f48961	Windmills
+5684a183	Use the wind to raise water
+74364d8a	Wind Pumps
+ff20fc5b	The Prophecy of the Dam
+73bf660f	Arab tradition tells of a prophetess who dreamed of a rat with iron teeth gnawing at the Marib dam. She foretold that the dam would break and urged the people to leave in time.
+5e2a1d96	Call up twenty thousand men every year to maintain it
+fca06833	Yearly Dam Repairs
+fb379f7f	Move part of the people north first
+a5cfa21a	The Queen of Sheba
+12f55203	Merchants from Palestine tell of a queen of Saba who long ago visited King Solomon of Israel with camels, spices and precious stones and tested him with hard questions. They ask whether any record of her exists here.
+9c27df4e	Confirm the story and set up a monument
+18ad85c6	Say that it was Solomon who came to learn
+26f3b04f	Search the old temple records
+e100b779	The Language of Zafar
+1df0b5a8	Arab authors tell of a stranger before the king of Himyar who misunderstood the local word for “sit” and jumped off a cliff. The king remarked that whoever enters Zafar must speak Himyaritic.
+fc11a3bf	Set up an interpreters' office
+2dae9c74	Interpreters
+36c30c3f	Carve the saying on the city gate
+23b1e5f0	Have the court learn foreign languages
+89cc488a	The Aksumites Cross the Sea
+e28657b7	The Aksumites have crossed the sea, claiming to help Saba. They have built camps along the Tihama coast and begun to plant crops, which shows that they mean to stay.
+3e0ac9a5	Drive them out before they are established
+d47dd4ed	Ally with them and attack Saba
+991d4478	Let them stay and collect rent
+4786d19c	Frankincense Missing from the Temple
+5a389f6c	Theophrastus records that all the frankincense gathered was piled in the temple, each heap with a tablet stating its weight and price, and left unguarded. Today one heap was found to be short, and the matter has been brought to {0}.
+b86e0f57	Find the culprit and apply the old law
+3301cb55	{0} makes up the loss
+6f9d139b	The Hunt at Anwad
+ec306220	The inscriptions of al-Uqla record that the king of Hadramawt received envoys from India, Palmyra and Chaldea at a castle and held a great hunt. {0} has hunted with the envoys for a month and taken thirty-five wild oxen, eighty-two camels, twenty-five gazelles and eight leopards.
+70803adb	Record it on stone
+ce12ceb7	Royal Hunt with Envoys
+87abfbbc	Use the occasion to settle incense prices
+1297f0b3	Incense Prices Settled
+ffddede0	Ask which sea routes are safest
+cf5761f1	Knowledge of the Sea Routes
+5e1b05ae	King Zoskales
+699aa973	The Periplus of the Erythraean Sea says that this country is ruled by Zoskales, who is miserly and always striving for more, but otherwise upright and versed in Greek letters. The text has now reached {0}.
+16a013a9	Exempt the author from harbor dues
+6e69bda4	Good Name among Merchants
+850beac5	Ask for the word “miserly” to be corrected
+74b5bc51	Ask the author to write more
+48de0615	The Great Stele of Aksum
+bf3c1fc1	The masons have cut a single stone of about five hundred tons from the hills, to be hauled four li and set upright. Some of them think that it is too heavy to stand.
+26ea5c1d	Cut it to half its size first
+ca5bcb3e	Leave it lying
+540d5b37	The stele is never raised
+a44e3ae3	Saba and Himyar Ask for Help
+1d0ee69c	Saba and Himyar have both sent envoys asking for twenty thousand men, and each promises land across the strait in return.
+5af34984	Help Saba
+c91767fb	Help Himyar
+54a91e08	Help neither and take the land
+3b8ff295	The Kandake with One Eye
+760ac563	Strabo records that a one-eyed Kandake led thirty thousand men to take Syene and carried off statues of Augustus. The head of one lies buried under the steps of a temple. Rome later made peace with Kush and remitted the tribute.
+fb0bf7b7	Hold a yearly rite of treading on the steps
+84b58532	Dig up the head and sell it back to Rome
+9cead279	Have the royal daughters train in archery
+6e92ef02	The Kandake's Archers
+f84de5fd	The Furnaces of Meroe
+00e96c1c	Smelting iron takes great quantities of charcoal. The acacias around Meroe have almost all been felled, and wood is now two days' journey away. Slag lies in great heaps outside the city.
+e8b3106e	Shut half the furnaces and replant
+daf2c8bd	Replanting
+2f4bd3be	Fell trees farther south
+6028fa12	Produce less iron of better quality
+46bca460	Fine Iron

@@ -1,0 +1,159 @@
+# The Suebian tribes live between the Rhine and the Elbe. They have no cities but many people, and all look to the sacred grove of the Semnones. Rome once offered a thousand gold pieces for their king Ariogaesus. The third volume has three exclusive routes: the country of all men, the law of the grove, or ships of the northern sea. The fourth covers the cities on the Rhine and the neighboring tribes.
+M League of the Grove | How far the tribes still send to the sacred grove of the Semnones and obey the common assembly. Above 50, manpower and loyalty gain by it; below 50, both suffer.
+A Rites in the Grove | Every tribe sends men to enter the grove bound with cords and sacrifice to the god of their fathers.
+A Raid across the Rhine | Young men cross the Rhine behind a chief and share out what they bring back.
+A The White Horses | White horses are kept in the grove at the common cost, yoked to a sacred car, and their neighing is read as a sign. | The Horses Have Neighed
+O Captain of the Retinue | Leads the chief's own companions, who fight beside him and do not come home without him.
+O Priest of the Grove | Leads the rites in the grove and calls for silence at assemblies.
+O Judge of the Cantons | Goes from canton to canton with a hundred companions and judges suits.
+== East of the Rhine | A grove entered in cords, an assembly at full moon, and three legions lost in a forest | before 184
+* a0 The Suebi
+" Tacitus says that the Suebi are not one tribe, and that the name covers many. They are now joined with the Chatti, Frisii and Saxones between the Rhine and the Elbe. Rome has drawn a line along the river and the wall and will not let them graze near it.
+* a1 The Grove of Cords
+" The Semnones call themselves the oldest of the Suebi and count a hundred cantons. At a set time tribes of the same blood send men to one grove. All enter it bound with a cord, to show that they are under the god's power. Whoever falls may not stand up, and rolls out along the ground.
++ Bound with a Cord
+* a2 Assembly at Full Moon
+" The tribes meet at new moon and full moon. The men sit down armed, and the priests order silence. The chiefs decide small matters and everyone decides great ones. If the crowd does not like what it hears, it shouts; if it does, it clashes its spears.
++ A Clash of Spears
+* a3 The Chief's Companions
+" Every great man has his own companions, and is honored for their number and courage. The chief fights for victory and they fight for the chief. To come home alive after he has fallen is a disgrace for life. Their horses, spears and food all come from war.
++ They Fight for the Chief
+* a4 The Suebian Knot
+" The Suebi comb their hair sideways and tie it in a knot. It marks them off from other tribes, and free men from slaves. Chiefs wear it higher, not for looks but to seem taller to an enemy. Young men of other tribes copy them.
++ Taller to the Enemy
+* a5 New Fields Every Year
+" The village takes land together, according to the number of hands, and shares it out by rank. There is so much of it that sharing is easy. They change fields every year and still have land to spare. They ask nothing of the soil but grain, and plant no orchards, fence no meadows and water no gardens.
++ Land to Spare
+* a6 Three Legions Lost
+" More than a hundred and seventy years ago Arminius of the Cherusci drew the Roman general Varus into the forest, and three legions were destroyed in three days. Roman armies have crossed the river many times since, but the Rhine has remained the border.
++ The Rhine Is the Border
+* a7 A Thousand in Gold
+" The Quadi drove out their king and set up Ariogaesus. Marcus Aurelius offered a thousand gold pieces for him alive and five hundred for his head, and when he was taken sent him to Alexandria. He has now escaped to the Semnones, and the tribes have made him king.
++ The King Who Came Back
+== The River and the Wall | People of the Quadi come over, Caracalla crosses the river, and men of many tribes call themselves all men
+* b1 People of the Quadi
+" Rome has twenty thousand men in forts among the Quadi, who can neither plow nor graze. They once tried to move in a body to the Semnones, and Rome blocked the roads. Several thousand have now arrived with their cattle and ask for a share of the pasture.
+1 Take them in | The Quadi Who Joined
+2 Send them home | Each on His Own Grass
+* b2 Veleda's Tower
+" Veleda, a woman of the Bructeri, once lived in a high tower. Those who came to ask her questions could not see her, and a kinsman carried the answers. Tacitus says that the tribes believe women can see what is coming, and do not make light of their advice. A tower now stands beside the grove again, for great matters.
++ Words from the Tower
+* b3 Iron on the River
+" The tribes have little iron. Few carry swords or long lances, and most have a short spear called a framea. They may now trade hides, honey and amber for Roman iron on the river, and swords go to the chiefs' companions first.
++ The Framea
+* b5 The Song behind the Shields
+" Before a battle the men sing with their shields held to their mouths, so that the sound swells against them. They call it barditus, and judge from it how the fight will go. Old songs tell of the god Tuisto, born of the earth, and of his son Mannus, father of all the tribes.
++ Sound against the Shields
+* b6 Caracalla Crosses the River
+" The emperor Caracalla has crossed the river. Dio says that the tribes sold him the name of victory for a great sum, and that captured women, asked whether they would be slaves or die, chose to die. The chiefs meet in the grove to decide whether to take his gold or fight.
+1 Take the gold and give him the name | A Victory Sold
+2 Call up the tribes | The League East of the River
+* b8 White Horses in the Wood
+" White horses live in the grove at the common cost and never do ordinary work. When a sign is wanted they are yoked to a sacred car, and the priest and the chief walk beside them and listen. Tacitus says that high and low trust this more than any other kind of omen.
++ By the Neighing
+* b4 The Cattle Plague
+" The tribes count wealth in cattle, and pay fines and wedding gifts in them. This winter the snow has lasted for months, and a cattle plague has spread from the Frisii to the Elbe. Herders have left their pens. The cantons are fighting over the beasts that are left, and men have been killed.
++ The Rest Shared Out
+- Empty Pens
+* b7 The Name of All Men
+" East of the river men of many tribes live together and do not ask where anyone came from. They call themselves Alemanni, which historians explain as all men. Their young men ride well and often cross the wall. The old men of the Semnones say that they have thrown away their fathers' name. The young are eager to join.
+1 Take the name, and take in all comers | All Men
+2 Keep the old name | The Hundred Cantons
+== Wall, Grove and Sea | Three exclusive routes: the country of all men, the law of the grove, or ships of the northern sea
+* c1 Over the Wall
+" The Roman wall runs from the Rhine to the Danube for some three hundred and forty miles. The land inside it is called the Agri Decumates, and Tacitus says that nobody was ever sure who owned it. Many of the garrisons have lately been sent east. The young men ask to pull the wall down and settle there.
++ Agri Decumates
+* c2 Hills of the Chiefs
+" With the wall broken many Roman forts stand empty. Each chief takes a hill, rings it with timber and stone, and brings craftsmen and fighting men to live there. Iron, glass and brooches are made on the hill, and the villages below bring grain and cattle every year.
++ A Hill for Each Chief
+* c3 Forty Thousand Horse
+" Dexippus records how envoys of the Juthungi told Aurelian that they could put forty thousand horsemen in the field and twice as many on foot, all of their own tribe with no strangers among them. The riders of every tribe are now inspected at the new year, and those with poor horses are sent away.
++ Horsemen of Our Own
+* c4 The Battle in the Swamp
+" The Roman emperor has bridged the river. He burns the ripening grain and the wooden houses. The tribes fall back into the forest and the marsh, and he rides in first, with the water above his horse's belly, and his army follows. Herodian says that the marsh was choked with bodies and the land battle looked like a sea fight.
++ Back into the Marsh
+- Burned before Harvest
+! A Roman army crosses the river into the forest
+* z1 The Country of All Men
+" The stones of the wall have gone to build the chiefs' hills, and the Agri Decumates are pasture. Semnones, Chatti and Juthungi no longer name their tribes to strangers. All of them say Alemanni, and Roman letters call the country by that name.
++ They All Say Alemanni
+* d1 The Price of a Life
+" Among the tribes a son inherits his father's feuds. But a killing can be paid for in cattle and sheep, and when the whole family accepts, the feud is over. Tacitus thought it a good thing for the people. The assembly now fixes the amounts by rank, and they are recited in the grove at the new year.
++ Paid and Settled
+* d2 Twenty-Four Letters
+" In recent times the northern tribes have had an alphabet of twenty-four letters. They cut it on spearheads, brooches and combs, mostly for a name. Those who know it now write down what the assembly decides on boards of beech wood, one for each tribe, so that nobody can argue.
++ Beech Boards
+* d3 On to the Next House
+" Tacitus says that the tribes think it a crime to turn away a guest. A host gives whatever he has, and when the food is gone he takes his guest on to the next house, whether they know them or not. Traders may now travel through the cantons by this custom, and the elders answer for their goods.
++ No Guest Turned Away
+* d4 The Salt River
+" The Chatti and the Hermunduri once fought over a salt river, each vowing to give the losing side to the gods, men and horses alike. Now the Chatti and what is left of the Cherusci are quarreling over the salt springs. Both have come to the grove, the assembly has sat for three days without an answer, and armed men are gathering on the bank.
++ Salt for Both Sides
+- War on the Salt River
+* z2 One Law for a Hundred Cantons
+" The hundred cantons of the Semnones and the Chatti, Frisii and Saxones keep one law. A killing is paid for and the feud is done. The chiefs of every tribe come to the assembly at full moon, and the old men say that they have never seen so many enter the grove in cords.
++ Kept by All
+* e1 Mounds above the Tide
+" The shore of the northern sea is covered by the tide twice every day and night. Pliny says that the Chauci live on mounds they have built. At high water they are like sailors on a ship, and at low water like men who have been wrecked. They dry mud for fuel and drink the rain. They now ask for ships to feed themselves.
++ Homes on Mounds
+* e2 Ships with Two Bows
+" Tacitus writes that the ships of the Suiones have a bow at each end, carry no sail, and can shift their oars from side to side. They are now copied in the river mouths of the Saxones: seventy-five feet long, with thirty oars, and overlapping planks nailed with iron.
++ Thirty Oars
+* e3 The Amber Road
+" The Aestii live on the shore of the eastern sea. They pick amber out of the shallows, call it glesum, and are astonished to be paid for it. Envoys now make terms with them. It will come down the Elbe to the Saxones and go west by sea to Colonia.
++ Glesum
+* e4 The Sea Comes In
+" Storm after storm this winter has driven the sea over the mounds. The pastures of the Frisii are soaked with salt, and nothing will grow for three years. The Roman forts at the river mouth are under water too, and the garrisons have gone. The cantons want to cross the sea and look for land. The elders want to hold the mounds.
++ Higher Mounds
+- Salt in the Grass
+* z3 People from across the Sea
+" Ships of the Saxones and Frisii put in every year on the east coast of Britain and in Gaul, some to raid and some to trade. Later come others with wives, children and cattle. People on both shores speak one language and keep one law. Rome has built a dozen forts along the coast and cannot stop it.
++ One Language on Both Shores
+== Rhine and Elbe | Mogontiacum and Colonia to the west, the Hermunduri to the south, and the Burgundiones to the east
+* f1 Mogontiacum
+" Mogontiacum stands where the Main flows into the Rhine. A legion is always there, and a bridge of timber on stone piers leads to the east bank. Most Roman campaigns against the tribes have crossed here. With the bridge in hand, it is the tribes who cross.
+? Hold Mogontiacum, or reach 500 Prestige
++ The Bridge on Stone Piers
+* f2 Colonia
+" Colonia is the chief city of Lower Germany, known for its glass and pottery. Its people, the Ubii, once lived east of the river. The Suebi pushed them across to the west bank. They think of themselves as Romans, and many of their daughters marry soldiers.
+? Hold Colonia, or reach 600 Prestige
++ The Glass Furnaces
+* f3 The Hermunduri
+" The Hermunduri live at the source of the Elbe. Tacitus says that they alone may trade inside the finest town of Raetia, and come and go with nobody watching. Rome shows other tribes its weapons and camps. To these it opens its doors and shows its houses.
+? Hold Hermunduri, or bring relations with the Marcomanni to 40
++ Doors Opened
+* f4 Treveri
+" Treveri on the Moselle is one of the rich cities of Gaul, with the tax office and a mint. It is six days west of Mogontiacum. There are only hills and vineyards on the way, and no great river to cross.
+? Hold Treveri, or reach 800 Prestige
++ Riches of the Moselle
+* f5 The Burgundiones
+" The Burgundiones live west of the Oder, with a forest between them and the Semnones. In later times they fought the Alemanni over salt and borders. Their king is deposed if he fails in war, and also if the harvest fails. Only the high priest keeps his place for life.
+? Hold Burgundiones, or bring relations with the Goths to 40
++ Neighbors beyond the Forest
+* f6 Drink at the Assembly
+" The tribes brew a drink from barley and wheat, and those near the river also buy wine. They talk of peace, marriages and the choice of chiefs over a feast, and settle it the next day when they are sober. The king now pays for the drink at assemblies.
++ Settled the Next Day
+* f7 A Thousand from Each
+" Caesar says that the Suebi have a hundred cantons, and each sends a thousand men to war every year. The rest stay home and feed them, and the next year they change places, so that neither farming nor fighting is forgotten. The custom is now brought back, and those at the plow keep a spear in the house.
++ Plow and Spear by Turns
+* f8 Wealth in Cattle
+" Tacitus says that the tribes' cattle are small and have no fine horns, but they love to have many, and it is the only wealth they care for. More pasture is now opened along the Elbe. Half of the cattle paid in fines goes to families that have none.
++ Half of the Fines
+* f9 Neighbors in Roman Pay
+" Tacitus says that the kings of the Marcomanni get few soldiers from Rome and a good deal of money. Rome has now paid the Marcomanni and Quadi to attack from the south and promised the salt springs to the Burgundiones. All three are coming into the forest at once.
++ Gold Does Not Last
+- Raiders in the Forest
+! A neighboring state sends an army
+* z8 Full Moon over Gaul
+" Both banks of the Rhine send to the grove. The bridge still stands on its stone piers, and people drive cattle over it. Rich men's sons in Gaul wear their hair in a side knot. The court of the tax office is now a meeting place, and at full moon one can hear the clash of spears.
++ The Clash of Spears
+* z9 The Wagon of Mother Earth
+" Tacitus says that tribes in the north worship Nerthus, Mother Earth. Cows draw her wagon, and wherever it goes there is no war and all iron is locked away. It now travels every year between the Rhine and the Elbe. The farther it goes, the longer the iron stays shut up.
++ Wherever the wagon goes, all iron is locked away
++ All Iron Locked Away
+V The Suebi took in people of the Quadi and gave them pasture.
+V The tribes took Caracalla's gold and let him call it a victory.
+V The tribes east of the river called themselves all men.
+V The wall was broken, and the Agri Decumates became the country of the Alemanni.
+V A hundred cantons kept one law, by which a killing was paid for and the feud was over.
+V People of the Saxones and Frisii crossed the sea and settled on the western shore.

@@ -9,6 +9,7 @@ import { whyWoo, wooCost, wooOdds, wooTick } from '../src/engine/woo';
 import { neighbors } from '../src/engine/map';
 import { armiesOf, char, countiesOf, county, rel, size, turnOf } from '../src/engine/util';
 import type { GameEvent, GameState } from '../src/engine/types';
+import { setOwner } from '../src/engine/land';
 
 const owners = (st: GameState) => Object.fromEntries(st.counties.map((c) => [c.id, c.owner]));
 /** 跑到某季，记每家每季“不靠打也不靠招抚”新得的最多处数（附庸绝嗣、宗主接收的不算） */
@@ -90,7 +91,7 @@ describe('招抚', () => {
 describe('客军', () => {
   const lone = () => {
     const st = newGame({ player: 'liubei', scenario: '200', seed: 4 });
-    for (const c of countiesOf(st, 'liubei')) { c.owner = 'none'; c.core = 'none'; }
+    for (const c of countiesOf(st, 'liubei')) { setOwner(st, c, 'none'); c.core = 'none'; }
     for (const k of Object.keys(st.rels)) if (k.split('|').includes('liubei')) { st.rels[k].war = false; }
     st.facs.liubei.overlord = undefined; st.facs.liubei.prestige = 60;
     rel(st, 'liubei', 'liubiao').opinion = 40;

@@ -1,0 +1,1136 @@
+2dafea63	@skip
+0425c3d4	@skip
+3470b89a	Two-Season Rotation
+cb905894	Village Settlement
+5f8e33dd	Tanks and Reservoirs
+ba73d8bf	The Sixth Share
+fc32d940	Royal Granaries
+6592fe58	Royal Salt and Mines
+0c3a3c66	Water-Lifting Wheel
+581a79f6	Ganges Shipping
+cd505a9c	The Gold Dinara
+f52276b3	Land for Brahmins
+17dc3ab7	No Tax on New Land
+fa27c87e	Guild Dues
+90a01bb6	Drill of the Four Arms
+0038c2cb	The Long Bamboo Bow
+5d842189	Yuezhi Horse Archery
+f14326d0	Elephants at the Gate
+fb5583da	The Lotus Array
+f367096e	Stone-Throwers
+a4dc9b72	Mail Coats
+9171c7c2	Fire Arrows
+288c5e5b	The Wheel Array
+f6c2742f	Wootz Blades
+4feac910	Armored Elephants
+15ddff71	Council of Guildmasters
+88c3dcf0	The Laws of Manu
+5d217a0c	Inns on the Trade Roads
+6e9b00d0	Learning in Sanskrit
+d0634936	Court of the Great Satrap
+d4197512	Edicts on Stone
+95c063e5	The Horse Sacrifice
+90a56627	Registers of Descent
+6d86bcef	The Schools of Taxila
+f92c25dd	Officers of the Law
+05890ce2	The Middle Way of Nagarjuna
+e90e6621	The Arthashastra
+c3fcfd39	Consul
+249a1f37	Caesar
+2688c376	King
+588fbac9	Augustus
+d82a8494	Princeps
+664d8aa4	Rightful rule
+bbe912f1	Legate
+ead22a8d	The nations
+3ecbcec0	Praetorian Prefect
+3c28cea1	Quaestor
+eba4fa1a	Provincial seat
+b19e8870	Provinces and cities
+38341523	Proposed by the Senate
+e4fd3f5d	Companions
+37ac410d	Province
+f1d5efc1	AUC {0}
+b8965264	The house of the old senatorial families. It confers honors and legality and shapes the writing of history, but commands no troops.
+e1279cab	Provincial Notables
+54cea707	The great landowners and equestrians of the provinces. They pay for baths and theaters, and many of them are behind with their taxes.
+5c81cf4a	Some thirty legions that hold the Rhine, the Danube and the eastern frontier. They have more than once proclaimed emperors.
+3011148f	House and Guard
+89307bde	The empress, the princes, the freedmen of the palace, and the Praetorian Guard stationed just outside Rome.
+d5711a6b	Priests and New Faiths
+b0273cf6	The priests of the gods, the worshippers of Isis and the Sun, and the growing number of Christians.
+416e3c85	Great Estates
+422d5c04	Estates of senators and equestrians, worked by slaves and tenants
+ff84fdec	Land for Veterans
+3e46b211	Discharged soldiers receive land and cultivate the empty ground of the frontier
+75042496	The Census
+81afdd4b	Population and land are surveyed every fourteen years
+0ea0e86d	Senatorial Career
+05006e8b	Advancement step by step, by birth and seniority
+0e90a526	Knights in Office
+3907f3c1	Grain, finance and the government of Egypt are entrusted to equestrians
+9f7d94ba	The Emperor's Choice
+5a267949	The emperor draws up the roll of the Senate himself and favors the loyal
+649e1caf	The Old System
+7422e3e2	The provinces pay tribute, and citizens no land tax
+134bf844	Remission of Arrears
+840dd651	The registers of unpaid taxes are burned publicly in the Forum
+7035c6f3	State Mines
+15de9b6c	The silver of Spain and the gold of Dacia go to the emperor's own estate
+fcdc2621	The Army Levy in Kind
+6741f785	Grain, meat and cloth are levied on land and delivered straight to the camps
+c7a4c614	Citizens serve in the legions and provincials in the auxiliaries
+4a9eab01	Twenty-Five Years
+465a069f	Soldiers serve for twenty-five years, and towns grow up beside the camps
+b7851bd2	Barbarian Allies
+48fdb727	Tribes allowed across the river fight in their own units under their own chiefs
+cbb161b8	The Gods and the Emperor
+a4a55069	The gods of Rome are worshipped, and incense is burned before the emperor's image
+d8dbc263	Toleration
+4cad2b93	Every cult may worship freely as long as public order is kept
+2adf08e0	Ban on the New Faiths
+1bab62b6	Those who refuse to sacrifice are treated as rebels
+58798cdd	Cavalry
+afb44722	Ballistae
+8ddfdd6f	Two-Field Rotation
+3b85b3f7	Legionary Farms
+ec1cf99c	Aqueducts
+7928678f	The Poll-Tax Roll
+cf82948c	Public Granaries
+0390504c	Water-Mills
+a898a86e	The Grain Fleet
+6d4c3709	Silver Recoinage
+a0255353	Barbarian Settlers
+95b6dfca	Perpetual Leases
+bd19df12	The Yearly Assessment
+29e5e5ed	The Drill Manual
+78734ee9	The Heavy Crossbow
+030b6387	Scaled Auxiliary Horse
+5796417b	Siege Towers
+692ca236	The Triple Line
+be3d4786	The Onager
+e2f282e6	Banded Armor
+11deb120	The Scorpion
+7de7ef9f	The Tortoise
+44770c63	Ring Mail
+8353a77c	Cataphracts
+9c56e648	The Field Army
+e8e505eb	Equestrian Ranks
+e7c4cb0e	The Praetor's Edict
+cf1896ac	The Imperial Post
+658d6ca9	Schools of Rhetoric
+521d2be4	The Emperor's Bureaus
+7b0285b5	Opinions of the Jurists
+5b84aae9	The Imperial Cult
+5ba0ed00	The Chairs at Athens
+573f703d	The Antonine Constitution
+6e080b6d	Plato's Academy
+817e4e27	The Digest of Roman Law
+81073974	Marcus
+f7a405b6	Lucius
+1dd4787e	Gaius
+4686b3d0	Titus
+49d58b27	Publius
+9ab9e3b4	Quintus
+f5e1349e	Aulus
+fb375f2f	Sextus
+3360526b	Gnaeus
+4e302ae7	Decimus
+9a613eb0	Tiberius
+bb7dfc47	Servius
+ff8568d7	Cornelius
+fe9d64a1	Valerius
+1836f64c	Aemilius
+cc7fa37e	Claudius
+13623337	Flavius
+9f78076e	Junius
+3bf9faab	Cassius
+419d0e18	Annius
+70ce1947	Pomponius
+b3d35812	Servilius
+e6cef939	Licinius
+57952d1b	Manlius
+ffee3ec0	Julia
+4a60b19a	Cornelia
+9ad0eec4	Valeria
+8f74cae9	Faustina
+9316b262	Claudia
+5a4608ed	Flavia
+ff6d8c0f	Antonia
+d9c333c5	Livia
+5a24f848	Lord of a City
+54917757	Great King
+66121b8a	Farr
+da874a22	The many kings
+936f3b03	Close attendant
+9657e1c7	Chief of the Scribes
+81944af0	Chief city
+ed5651c7	The provinces
+d93996d8	Proposed by the nobles
+45ad4f70	Province
+ce2e153e	Seleucid Era {0}
+555abe09	Scribes and Greeks
+f1ce0d46	The scribes of Ctesiphon and the Greek citizens of Seleucia, who manage documents, the calendar and the post roads.
+f863ac5e	The Seven Houses
+24e0b1d6	Suren, Karen, Mihran and other houses, each with its own lands and troops. At a coronation the house of Suren presents the crown.
+440adfc3	The Iron Riders
+8ea07601	Heavy cavalry, man and horse in iron, and the mounted archers who ride with them.
+96a9a001	The Royal Kin
+bb632b15	The branches of the royal family. Every prince, and every kinsman who rules a vassal kingdom, has a claim to the throne.
+fef5354c	The Magi
+51229d0e	The priests who keep the sacred fires. A priestly family in Persis is growing in power.
+59d133c6	Lands of the Nobles
+881e87b5	The great houses manage their own lands and keep the revenue
+5ceee0e8	Land for Garrisons
+2e46d726	Horsemen on the frontier receive land according to the horses they keep
+9e60d1af	Survey of the Royal Land
+ad922cc0	The irrigated land along the Euphrates is surveyed again
+57daa290	Hereditary Office
+304f7544	Offices are hereditary within families
+eae1918d	The King's Attendants
+3d7c4c20	Attendants of the court are appointed to posts in the provinces
+d771d7e3	Ranks of the Nobility
+041b9f2b	Seats at court are assigned by rank
+171828f0	Tribute from vassal kings, and rent from the royal land
+01e029f5	Lighter Canal Duty
+aca0c369	Less labor service is demanded for digging canals
+c818c34e	Tolls on the Silk Road
+c142535b	Duties are charged at every post from Merv to Zeugma
+06682121	The Head Tax
+ef304b52	Levied on people and livestock; priests and warriors are exempt
+aebda3d3	The Nobles' Muster
+53950b34	In war each house supplies its own men and horses
+ea8a0284	The Royal Standing Army
+93f7ed87	A force of armored cavalry under the king's direct command
+d4708e19	Vassals' Troops
+c0c1b4f0	Vassal kings join the campaign in person with their own armies
+4725ea85	All Gods Together
+0c76d952	The gods of Greece, Babylon and Iran each have their temples
+9c94b1dd	Room for Other Faiths
+1a233fbb	Jews, Buddhists and Christians may keep their own religions
+64aefe90	The One Sacred Fire
+7339d4ec	Only the sacred fire is worshipped, and images are removed
+53c465b9	Cataphracts
+1dab0cac	Horse Archers
+6b87796f	The Qanat
+3a4edf2f	Garrison Villages
+02d052be	Canals and Tanks
+8c2b53ce	House and Head Tax
+f0b86b8c	The King's Barns
+815544e4	The King's Silver Mines
+115be74b	The Bucket Wheel
+8bcd80fd	Two-River Shipping
+1090b681	Moving People, Founding Cities
+f78a9bba	The Fief System
+787841ea	Survey and Assessment
+fdf21200	Nobles' Retinues
+875e772e	The Composite Bow
+a83de96e	The Parthian Shot
+28cfe7a8	Battering Rams
+767b88cc	The Feigned Retreat
+5b0e3ccd	Scale Armor
+ba6ad22a	Arrows in Relays
+42d71dfb	The Crescent Array
+7235cd0c	Mask and Horse Armor
+e44c5c05	Armored Lancers
+0f7392a8	Council of the Seven
+c665121d	Edict of the King of Kings
+037ff54f	The Royal Road
+5e0eade8	Greek Plays
+a735dc3c	Office of the Chiliarch
+b877a2f1	Judgment by the Magi
+d584b620	Registers of the Nobility
+2f9bef47	The Priests' School
+2f462a19	The Two Principles
+28845e31	The Teaching of Mani
+5f0b8de1	The Gathering of the Scriptures
+bfefb1a6	Arda
+765ba4fe	Mihrdat
+4926ec87	Faraz
+ce4d6381	Bahram
+e741f2c4	Hormizd
+13b4db10	Zamasp
+2dcef801	Tus
+b775da46	Rostam
+e25d50ec	Barz
+cf2a53b8	Sasan
+32495845	Godarz
+9b10cd98	Mihran
+994dce42	Ispahan
+e41a806a	Varaz
+4f21bd33	Zik
+2e13291f	Sukhra
+33a8e02d	Roxane
+89ff747a	Azar
+da3b307e	Shirin
+1b8e4e0a	Pari
+f235bad2	Anahi
+8917eb5c	Rata
+07bb843b	Yabghu
+11faf123	King of Kings
+8e50fa4e	The many lands
+b82074d4	Counselor
+710341c0	Treasurer
+ca4daf66	Proposed by the yabghus
+48c7fd28	Year {0} of Kanishka
+08870357	Monks and Scholars
+0d11a589	The monks and physicians of Lanshi and Purushapura. Kanishka once convened the monks to compile the scriptures.
+64055c78	Caravan Magnates
+c35bffef	Merchants who trade in silk, gems and pepper on both sides of the Onion Range and supply the gold for the coinage.
+264036da	The Yuezhi Captains
+27021d44	Descendants of the five yabghus who keep the dress and the mounted archery of the steppe.
+af776ebf	The Kushan House
+74a21a74	The branches of the royal family worship the images of past kings in the ancestral temple and often dispute precedence.
+7b46640b	Temples of All the Gods
+406970b6	The cults of Shiva, Nana, the Sun, the Buddha and others, all of whom appear on the gold coins.
+48752842	The Old Village Fields
+6376839c	The village assembly allots water and land
+9e191a93	Land for Monasteries
+01abf59a	Waste land is given to monasteries, which bring in settlers to farm it
+913ff798	Survey of the Ganges Fields
+bcfaac46	The rice land of the eastern provinces is registered anew
+3e33f6d3	Hereditary Yabghus
+eaa18325	Posts go first to the sons of the five yabghu houses
+8c1baadf	Greek Clerks
+4dac8d77	The Greeks of Bactria are employed in accounting, sculpture and fortification
+9488ef81	The Satrap System
+bab05526	Each province has a great satrap and a satrap, who check each other
+31f20112	The tax is one sixth of the harvest
+c3c2b27f	Light Taxes
+0df153bc	Only a tenth is collected for the first three years
+49355cdd	The Gold Mint
+57473f5f	Only the royal mint may strike gold, and its purity is guaranteed
+bf2e0126	Tolls on the Trade Roads
+b02afa3d	Caravans are taxed at every post station and given an escort
+dd0c2255	Hired Horsemen
+bc140932	Horsemen are recruited from the steppe in time of war
+f775f42f	Frontier Soldier Families
+8712f342	The soldier families of Gandhara guard the passes, generation after generation
+6bc0cec9	Vassal Kings' Troops
+651bd1c9	Vassal kings join the campaign with their own elephants and chariots
+8d112427	Greek, Iranian and Indian gods all appear on the gold coins
+123c7133	Stupas Everywhere
+e6eafe48	Stupas are built in every great city to house relics
+86db7010	The King's Temple Alone
+02e9ce35	The royal ancestral temple takes first place in worship
+b430590a	Spear and Shield
+f8635349	Yuezhi Horse
+46435cf5	Archers
+92589f8f	Kujula
+1a36b81f	Vima
+7954979f	Kanishka
+905cecec	Huvishka
+8466c9dc	Vasudeva
+7f9e8863	Vasishka
+d43e52cb	Miro
+2424306d	Kusha
+44869ba8	Takshu
+28c0e0e3	Shaka
+ee013753	Wema
+ffc9ae6f	Vada
+ec992009	of Xiumi
+70ffcf73	of Xidun
+c1a0bed7	Nana
+c932ad92	Ardokhsho
+d0404650	Sati
+2acb5c62	Lakshmi
+1727a640	Rohini
+f2392f37	Raja
+888e3b6e	King of Great Kings
+05d8675c	Dharma
+141e34e0	Governor
+20bc7401	Royal Teacher
+a5b7fff5	The many countries
+1d312950	Proposed by the assembly
+cb1e2373	Shaka Era {0}
+92dd8c88	Brahmins
+39e132a4	They conduct the sacrifices, interpret the law, keep the calendar and tend the sacrificial fires.
+980d8419	Elders and Guilds
+0e39e58d	City elders, guilds and shipowners. Many cave inscriptions record their donations.
+844510e8	Kshatriyas
+a68a10a9	The hereditary class of warriors.
+2a5542d8	The King's Mother's Kin
+d66b28cf	The king's relatives on his mother's side. The Satavahana kings put their mothers' names before their own.
+b2aa4cdf	The Sangha
+0ce4cf0b	The orders of Buddhist and Jain monks, supported by kings and merchants and influential among the people.
+f4655144	Village elders allot the water by established custom
+f1355efb	Gifts of Land
+3859ac23	Fields are granted to monks and Brahmins free of tax
+10b01887	The Register of Sixths
+dacd8161	Every field is registered and taxed at one sixth of the harvest
+9f34aeae	Hereditary Governors
+540db5eb	The local governors hand it on from father to son
+c80255b4	Office by Talent
+e970f300	Officials are chosen for arithmetic, writing and eloquence
+2813531a	Office by Birth
+1ac0aebf	Occupations are determined by birth
+946929d0	The Sixth
+bed07a0b	Lower Taxes
+33feedee	The tax is reduced to one eighth in years of poor harvest
+09a33433	Royal Salt and Mines
+3e89bfef	Salt, iron and gems are a royal monopoly
+a5ff7d57	Guild Tax Farming
+eb8ebe2b	The guilds collect and pay the tax themselves
+717c7d13	The Four Arms
+db89fa06	Elephants, chariots, horse and foot
+5f0c5d8d	Soldiers by Birth
+b1e9b52b	The sons of Kshatriyas are trained only for war
+43bbcaa9	Guild Companies
+64523094	Guards kept by the guilds, who also fight for the king
+bf371e03	Brahmin Rites
+5dbfb0e1	The horse sacrifice and the fire sacrifice
+053db080	Caves and Alms
+7df06d2e	Caves are cut for the monks and lamp oil is supplied
+cd6ec9c0	Suppression of the Monks
+ff0176c1	Monastery land is confiscated and the monks return to lay life
+51073570	Bamboo Bowmen
+81193076	War Elephants
+a5cfa660	Longbowmen
+6a99d147	Brahma
+c6f2ed61	Indra
+6a7412f6	Surya
+7b8c1249	Vishnu
+fdd2cc0f	Rama
+b3140364	Rudra
+c45a91d3	Chandra
+bf63a746	Arjuna
+4267616a	Bhima
+852a7d6d	Nara
+24c5ffec	Gautama
+2eb7182c	varman
+345afbf8	gupta
+31205b63	datta
+ead6bdf6	sena
+dbc0688d	mitra
+c95ee4eb	putra
+c0d97c4a	naga
+22198f24	Lakshmi
+047befc1	Sita
+b4d8729e	Devi
+230ae75c	Maya
+a4fb1fdc	Shakuntala
+6f61a2e8	Padma
+cd1c5fe0	Chieftain
+0dc5f7b1	Lord of the Three Lands
+bef111e7	Good name
+305c6f13	Poet
+ca630459	Harbormaster
+93adf6bd	The nadus
+96b5379e	Proposed by the villages
+e615fdc2	Nadu
+6abc673b	Reign Year {0}
+730c936c	The Sangam poets, whose verses of praise or satire affect a king's reputation.
+9cb52beb	Rice Lords and Shipowners
+77b54007	Landowners and shipowners who control the water of the kambai and the pepper trade of the harbors.
+b54fc90e	The Warriors
+107f2aca	They hold it an honor to die in battle, and hero stones are raised to the fallen.
+e5f1ad81	The Royal Marriages
+db7e2a3e	The three royal houses are often at war and have always intermarried.
+0d3e969a	Temples and Monks
+6cd6d6aa	Murugan, Shiva, the Buddha and the Jinas are all worshipped.
+4bada04a	Village Tanks
+66de1d3b	The villages manage the tanks and release the water on schedule
+8af64f90	Dig Tanks, Settle Farmers
+9b1362dc	The crown digs tanks and brings in settlers to farm
+7081cb9b	Survey of the Rice Land
+c616df67	Taxed by the extent of the water, not the area of the field
+8be616ef	Hereditary Chieftains
+d38acd61	The chieftains of the hills settle their own succession
+8c621f53	Office by Poetry
+d9ceccef	Those who win distinction in the assembly of poets are given office
+1c240813	The King's Own Officers
+4ed7c027	Harbors and toll stations are placed under royal officers
+0171e31c	Taxes are paid in rice, salt and cattle
+413589e0	Nothing is collected in years of drought
+7e37e06e	The Pepper Monopoly
+e46042ff	The exchange of pepper for gold is a royal monopoly
+c3635bec	Harbor Dues
+489ec81f	Ships from the western sea pay duty on their cargo
+e8bb04fd	The Call
+7dd60f19	The villages are called up by the sound of the drum
+8faba298	Warriors by Birth
+66475d50	The king's warriors hold land free of tax
+273df557	The Chiefs' Companies
+5a5e8bcf	Each hill chieftain brings his own men on campaign
+749274eb	The god of war is honored with toddy and the goddess with flowers
+fa39e6c2	Alms for Monks
+a2c9c29a	Stone beds are cut for monks in the hill caves
+5e110f2d	The King as God
+bf952425	The king is praised together with the gods in the sacred songs
+77e20e2a	Sword and Shield
+00442396	Monsoon Ships
+8133a3ad	War-Horses by Sea
+722847a8	The Gathering of Poets
+dd336f76	The Kural
+0d6d9110	Ila
+bc5b4f37	Kunr
+3bc8bbd4	Nedun
+12b865bb	Cheran
+7b1c6be8	Kari
+d5239f72	Kannan
+baf35fe8	Vel
+f588cef4	Agan
+5c2ed6f3	Pari
+7f61bad2	Ko
+358d227f	Vira
+563a8f1b	Udi
+c7342024	cheliyan
+b3a6e1af	valavan
+9b244510	adan
+98fe76f7	cheral
+2cf50943	maran
+dcedab2c	ko
+9fdb591d	Kannagi
+a622f001	Madhavi
+127ba244	Valli
+d7f30a8a	Nachi
+15496a6e	Avvai
+c8d8bb89	Mina
+fb9376d0	Will of the gods
+14de2120	Hiko
+081c25f4	Shaman of the crossing
+3b1b3937	Grandee
+a50393ff	Proposed by the great men
+f4bba564	Land
+7ac188bc	Year {0}
+43976e21	Shamans
+b93b3ffb	They burn bones and read the cracks for omens. The queen herself practices the way of spirits.
+40b9f66d	Great Men of the Many Lands
+72d30d2d	The nobles of the many lands, who often have four or five wives and control the taxes and storehouses. Commoners who meet them on the road withdraw into the grass.
+99d88f20	The Spearmen
+12401a12	They guard the palisades with spears, shields and wooden bows, short below and long above.
+47b94fa3	The Brother and the Clan
+28bf04ff	Few people ever see the queen. Her younger brother helps her to govern.
+21280f12	The Rites of Many Gods
+5e97f719	The gods of the mountains are worshipped with bronze bells, mirrors and curved jewels.
+f4b9d8c4	Village Fields in Common
+4109c638	Households on the same ditch plant their rice together
+ca4178b6	Settlers for New Valleys
+88c49428	Settlers are sent to open up new valleys
+3ee70f1e	Count of the Fields
+f700bb6f	The inspector sends men to survey the fields of every land
+8ee90265	Hereditary Great Men
+3e4d1c95	The rank of great man passes from father to son
+2eebd178	Office for Newcomers
+a3c31b7c	Newcomers who know writing or ironworking are given office
+37958d83	Names and Places
+6e4a230e	Each house is given a clan name and a rank
+ffda5527	Rents to the Storehouse
+0aff53aa	Every land has a market, and an officer to watch over it
+56d4ff12	Lands with a poor harvest pay less
+572161f4	The Iron Monopoly
+762d8d2d	Only royal ships may trade for iron ingots
+87f0eaeb	Market Tax
+722c4024	Officials are posted at every market to collect the tax
+ec8db559	Called When Needed
+d1258956	Troops are called together by beacon when needed
+d0a1b768	The Palace Spearmen
+e17c78ce	There are always armed men on guard outside the queen's palace
+6663433d	Troops of the Many Lands
+7c8bd998	Each land supplies its own ships and men
+2aad23dd	Each land worships its own gods
+19354222	The Queen's Sorcery
+988fdfdf	In great matters all the lands are guided by the queen's divination
+2038f826	Bury the Bells and Swords
+129d77e2	Bronze bells and swords are buried, and mirrors take their place
+4b998c4e	Riders
+fe7f8b07	Bowmen
+714eae57	Rice Planted Out
+43c88b37	Moated Settlements
+d2aa8483	Dykes and Ponds
+8293ff77	Raised Storehouses
+d1c57446	Iron Ingots for Money
+5281b3ef	The Treadwheel
+808796e8	Ships for the Crossing
+a31a7ec2	Bartering for Iron
+74e5acf1	Newcomers from Over the Sea
+4a077d6a	Opening the Plains
+c74f8031	The Guild-People System
+676b7027	Shield Drill
+4b8dc06c	The Long-Topped Bow
+2e6feaef	The Art of Riding
+d95c9ef9	Fire on the Palisade
+c8d02b91	Ambush at the Hill Fort
+3743cefd	Stone-Throwing
+0081d42d	The Short Cuirass
+77348937	The Shield Wall
+f81b604f	Lamellar Armor
+e5a7daad	Armored Riders
+dbd87b41	The Army of Five Divisions
+821ee011	Chosen by the Great Men
+276ff175	Judgment by Burnt Bone
+fc310b85	The Inspector's Rounds
+27538144	Tablets in Chinese
+9ac26a1d	Six Offices
+0e683486	Ban on Felling
+93c02000	The Body of Officials
+087fa7f4	Scholars from Over the Sea
+d650cb67	Laws and Statutes
+6677b1c2	The Buddha's Law Arrives
+52ff805a	The Register of Names
+88987ed5	Yazaku
+efb05f2e	Saishi
+02c9fbc6	Uetsu
+b9771042	Mimasho
+3d0ce157	Mimawakaki
+a0d307f9	Nukatei
+3fe53889	Tama
+0196878e	Semoku
+9b2e2bc4	Hekuko
+e62a5b73	Shimako
+ca0ded5b	Toyo
+6927f853	Toyo
+416e5d52	Mawaka
+7b6eb568	Hime
+b434ed25	Tamayori
+c081b425	Sinji
+6d4dd7ad	Eupcha
+15132acb	Registrar
+de19d9ab	The many towns
+8b7dfce3	Proposed by the clans
+c70f1ffd	Settlers from Qin and Han
+19645920	Descendants of people who fled the labor service of Qin and of migrants from Lelang. They can write and reckon, and their speech resembles that of Qin.
+dc442f6f	Chiefs and Clan Heads
+573d5113	The leaders of the many lands. The greatest call themselves sinji and the next eupcha, and each governs his own town.
+1f83ad47	The District Troops
+a06a4374	The able-bodied men of each district, who bring their own food to war.
+f212b472	The Royal House
+a9f1f6f7	The royal clans. The throne passes among several surnames or from brother to brother, and disputes are frequent.
+9e18489f	The Heavenly Lord and the Sodo
+aad81175	The heavenly lord conducts the sacrifice to Heaven. In the sodo, where a tall pole is hung with bells and a drum, fugitives may not be seized.
+55ea8a58	The Towns' Old Fields
+44cc67d5	Each town allots its own land
+fcbedb46	Settlers on New Land
+35f22789	People from newly won land are moved in to farm
+5f79929d	Land by the Head
+f955bc76	The population is counted household by household
+9d34e09f	Hereditary Chiefs
+15368533	The rank of sinji passes from father to son
+0448d1c0	Worthies from the Fields
+5398c243	As Eul Paso was called to office from the fields
+dd1ea691	Grades of Office
+64e5df1c	Sixteen grades of office, each with its own color of dress
+97c821d9	Taxes are paid in grain and cloth
+6b8495b0	Relief Loans
+eeb23e96	Public grain is lent in spring and returned in autumn
+b22a7667	The Iron Market
+09b8771c	The iron of Byeonhan is used in every market, and the crown alone sells it
+ae8e41eb	The Cloth Levy
+434e92a0	Cloth is levied by household and recorded on wooden slips
+c796737e	Men are called up from every district
+4c922bbe	The Capital Guard
+cdfac559	A standing force is kept in the royal city
+3b635f66	Dependent lands join the campaign with their own men
+50751447	Sacrifice to Heaven
+42f46a8c	After the sowing in the fifth month and the harvest in the tenth, the spirits are honored with days of song and dance
+bf403673	Respect the Sodo
+fd6b7cdd	Those who take refuge in a sodo are not pursued
+e39a25db	Level the Sodo
+59030aff	The sodo lose the right of asylum, and the king's law applies everywhere
+f2f8d00d	Fighters on Foot
+f50c2b8e	Small-Horse Riders
+6799a1ed	The Byeokgol Dyke
+7b2a92f6	Rent in Grain and Cloth
+9c252144	The Small Granary
+4845fb79	Sea-Going Ships
+181cd985	The Iron Market
+34ef0971	Settling the Frontier
+b95312a2	Drill of the Districts
+f367e5d1	The Sandalwood Bow
+67b8e550	Storming Palisades
+73a88622	Iron Armor
+8da3f65d	Council of the Clans
+b09c0817	The Eight Prohibitions
+60bb00c7	Beacons
+b943a495	Grades of Office
+03ed7323	The Scholars
+9f7c7ea7	A National History
+6041339d	Haeru
+ccfe7963	Biryu
+cfbba9d8	Onjo
+5ee7999f	Daru
+88195d2a	Giru
+1030b767	Gaeru
+21318507	Goljeong
+2f05022f	Ieum
+9fd7d2e9	Semun
+0075e03d	Naeeum
+18df72a5	Bulsu
+d2feb31d	Hae
+e756c6ef	Jin
+cccfb185	Seok
+ef324608	Pak
+b59df8c4	Kim
+21877020	Sa
+9d743b15	Baek
+8294db3a	Mok
+52717485	Yuhwa
+ad88bc3e	Soseono
+eefbce1e	Aryeong
+f9127e93	Unje
+bb68008d	Heo
+1e38bbf4	Jiso
+bd174bb9	Master of a Stockade
+9fd5140f	King of the Mountain
+74000167	Gift of the gods
+5f9b0533	Garrison commander
+5abee7da	Brahmin Teacher
+71078c27	Harbor Officer
+fda8925b	The towns
+08be7746	Proposed by the towns
+533c8253	Town
+aa294225	Brahmins from India
+55fbac6f	They came by sea and brought writing, the calendar and Indian court ritual.
+f6b7b1ee	Town Lords and Shipmasters
+0a63d226	Nobles and shipowners who hold the towns; their great ships can carry six or seven hundred people.
+2fc8f82a	The commanders of the army. The throne of Funan has more than once been taken by a general.
+a84b4e65	Members of the royal house. The kings of Funan are said to be descended from Willow Leaf and Huntian.
+fab46a53	Shrines and Viharas
+6add1dd0	The linga, the naga and the newly introduced images of the Buddha are all worshipped.
+e00bef6b	Fields are sown as the floods recede
+b48c518a	Canals and New Fields
+941a34fd	Canals drain the salt water, hold the fresh and extend the rice land
+78279b25	Survey of the Rice Fields
+b911c289	Fields are measured in elephant paces
+a271081c	Towns for the Princes
+8fb662d0	Each prince governs a town
+abffcee3	Rely on the Generals
+4d02173d	Generals are put in charge of the regions
+6020835d	Brahmin Ministers
+bf39f49b	Offices are created on the Indian model
+eae49e86	Tribute in gold, silver, pearls and incense
+5d3a1f36	Lighter Tribute
+c3585bd0	Distant towns send tribute once in three years
+983e53a7	The Scented Wood Monopoly
+0a52c34b	Aloeswood, sappanwood and ivory are a royal monopoly
+2775d94a	Ship Dues
+b596195d	Ships pay a duty each time they moor
+079727fa	Troops are called up by the bronze drum in time of war
+1113fd38	The Standing Fleet
+b11c4699	The paddlers stay with their boats all year
+3ad88632	Elephants from the Towns
+4d00e9e0	Each town sends troops according to its number of elephants
+39c03af0	The local water spirits and the gods of India are worshipped together
+93ef68ea	Found Viharas
+f647a74a	Monks from India are invited to settle
+26889d99	The Mountain God Alone
+c0dd88ed	The king is worshipped as the mountain god on earth
+6bfbf744	Rattan Shields
+8b3fadbf	Poison Archers
+addf45aa	Dams and Settlements
+34026e8d	Canals
+a447ccc6	Tribute in Gold and Silver
+d616b82b	Stilt Granaries
+8b79db9b	Tin and Silver Mines
+9cd0a0a7	The Well-Sweep
+3a42ce18	Silver Coin and Cowries
+06f387c2	Settling the Frontier
+bf229d16	Fields for the Viharas
+04bef4bf	Measured by Elephant Pace
+f42e94bd	Rattan Armor Drill
+8f2f18dc	The Bamboo Bow
+88868e09	Elephant Riders
+b1ab3967	The Ram at the Gate
+490b91e5	Ambush in the Marshes
+a5830f03	Rattan Shields
+5e976a69	Poisoned Arrows
+c0c57b60	Armored Elephants
+f356515f	The Mountain King's Guard
+22aefa09	Chosen by the Generals
+bca47160	Sanskrit Law
+df7fbdcf	Sea Stations
+3568a4df	Writing from India
+51d1a3b8	Generals over Regions
+cc18816b	Trial by Ring and Boiling Water
+d3245b4e	Worship of the Linga
+2166cbb1	Registers of the Brahmins
+9cd8c285	Stupas and Viharas
+45e11d1a	The Name of Fan
+4addc280	The Learning of the Three Gods
+2e6a9b02	The Law of the Mountain King
+3d4391f5	Pham Dat
+dafb7590	Pham Van
+5ccad9d7	Jaya
+b50b5781	Indra
+32ca7bf8	Fan Jin
+bc94bfb5	Moyan
+d5fb6b65	Willow Leaf
+b21b2ce5	Maha
+ed4ac19c	Naga
+c527ac8f	Soma
+f664a239	Apa
+46696e25	Great One
+765c07fa	Lesser king
+48596b10	Favor of Heaven
+6cb827e8	Old shaman
+984546e2	The royal tent
+47133158	Pastures and towns
+42de5439	Tribe
+0e5fff6f	Grass Year {0}
+3b0dd1ea	Interpreters and Traders
+5685fd4c	Interpreters and merchants who speak several languages and handle accounts and news.
+cbd442d7	The Lesser Kings
+fa9ab2a2	Each has his own pastures and herds. They winter together and separate in the spring.
+99d19989	Those Who Draw the Bow
+70a93aed	Tribesmen who have learned to ride and shoot from childhood.
+c4aa17d3	Two branches, left and right, whose influence depends on how closely they are related to the king.
+308ea61d	Shamans
+8d958def	They conduct the worship of Heaven and the divinations, and are consulted before every campaign and move.
+4388057b	After Grass and Water
+13702498	The people move along fixed routes with the seasons
+f47c92fb	Millet at the Winter Camp
+6421d483	Millet is sown near the winter camps
+8fe4ac54	Divide the Pastures
+d8b763e8	Wells and pastures are marked out, and trespass is forbidden
+a44b67a0	Hereditary Lesser Kings
+9d195387	The title passes from father to son or from brother to brother
+5d82ca6e	The Brave Lead
+f3692104	Rank depends on feats of arms and plunder
+f37f069e	Two Wings
+49e92e80	The left and right wings check each other
+5e163f31	Taxes are paid in cattle and sheep
+9c2d9ab5	No Tribute in Bad Years
+9f329d8b	No livestock is collected in years of heavy snow
+06ddb8b2	The Caravan Tax
+4fd13fb2	A tenth is taken from caravans that cross the steppe
+d061729f	Tribute from the Towns
+cf9fd0b5	The oasis towns pay in grain and cloth
+4c1e1291	Everyone Rides
+e33b47f1	All men over fifteen must serve in time of war
+e2713170	A thousand guards are kept at the royal tent
+c80a2ccb	Followers' Troops
+d76dc0ab	Dependent tribes join the campaign with their own horses
+c94e5028	Worship of Heaven
+1f2ae50a	Heaven and Earth are worshipped at two great gatherings, in spring and autumn
+15698369	Leave All Faiths Be
+76920d12	Buddhist monks and fire priests may put up tents and preach
+d25365da	Shamans Alone
+19c2e615	The priests of other religions are expelled
+84f3018d	Bow Riders
+82b64f99	Moving Pasture
+552997db	Tilling by the Winter Camp
+8bb85b28	River Water for the Valleys
+1ee294a1	A Tax on Herds
+a34c60fc	Store Pits
+d43814ca	Iron-Working Camps
+c1ca7461	Pack Trains
+bca9c771	The Great Wagons
+f8ff7f83	A Market for Furs
+2c928f8e	Room for Wanderers
+7b04b9ec	Sharing the Pasture
+ac875bc1	Settled Villages
+c97f7d54	Training by the Hunt
+99233cf6	Burning Palisades
+29505029	The Feigned Retreat
+b28d4e37	Captured Engineers
+32bf785c	Leather Armor
+c3cacac5	Orders by Whistling Arrow
+2c454ccf	The Wagon Ring
+deb9febd	Armored Lancers
+9d8cfb50	The Companions
+1803a8ec	The Great Assembly
+e2e7e24e	Agreed Law
+5179bc14	Orders at the Gallop
+8cb1a5d8	Notched Wood
+86faa4e0	The Royal Camp
+c49bcf10	The Blood-Price
+34beee50	Clan Registers
+840ed670	The Pact of the Tribes
+92bcf6ec	Shamans and Prophets
+2b1a8160	The Ten-Thousands
+5aeaa22d	Fuli
+cefa42d8	Anlimi
+600e05ef	Yuangui
+24fec5d5	Wujiutu
+15c8ddb8	Nimi
+caa68dfd	Wenggui
+68f15386	Xingmi
+cec3b97f	Cili
+14f0d9a8	Yizhi
+549681f2	Baotian
+9f50ab68	Nandou
+c839fe0d	Zanbu
+3ce70934	Xijun
+4de78b90	Suguang
+02b518c7	Ayi
+210ad7df	Ulan
+0d9ba7a7	Saran
+4e850f77	Lady Lan
+e3edb759	Blood
+0101da4f	Headman
+0441386b	White-haired elder
+73d4bc37	Keeper of the grain
+96b6b0fa	The king's hall
+961aef5e	The villages
+cf7518b7	Chosen by the assembly
+8a351d18	Winter Count {0}
+c468a360	The Elders
+90717c37	They preside over the assembly and know the old customs, and their opinions carry the most weight.
+be8162b2	The Freemen
+008bbe73	Each has his own land and weapons. At the assembly they show approval by clashing their arms.
+edb71070	Retainers kept by the chief who fight at his side and hold it a disgrace to survive him.
+be456016	Kings are chosen for noble birth and war leaders for courage.
+61ea0ef5	The Seeresses
+2989a327	Women revered for their prophecies. Veleda of the Bructeri lived in a high tower, and a relative carried her words.
+f6d7d7a3	Common Fields in the Forest
+aa53257f	Fields are exchanged by lot every year
+8ad50210	Settling the Valleys
+43fb09dd	The people settle in the valleys and plow more deeply
+3ec74eca	Measuring the Shares
+5cd8755e	Land is allotted by the number of men who bear shields
+895e9cca	Chosen in Assembly
+e1667ca0	The people meet under arms and elect their leaders
+5aacdd7c	Chosen for Courage
+57904000	Headmen are chosen for feats of war
+e9ab9f35	Headmen are appointed by the king
+99aa69ec	The king receives gifts but levies no tax
+a5f8c720	Taking Less
+7d409045	One sheep from every household
+7ed33f1e	Amber and Slaves
+275b78f3	The trade along the Amber Road is a royal monopoly
+6ae15d00	The Yearly Payment
+4181d7a0	Rome pays silver every year for peace on the frontier
+bc6d00f4	Everyone Fights
+977413d6	All who can carry a spear must serve
+f3377656	The Standing Companions
+8bc1b1a4	Three hundred retainers are kept in the king's hall all year
+ff15b4eb	The Tribes Together
+73063f92	The tribes elect one man to command them all
+1ff679c0	Rites of the Sacred Grove
+d4d6e871	Horses are sacrificed in the sacred grove
+51fd2b82	Room for the New Faith
+34b831e6	Captive priests are allowed to preach Christianity
+11806bdb	The God of War Alone
+3dfa36b1	Captured weapons are sunk in the marsh as an offering
+9d47b59b	Forest Riders
+04204d8f	Javelin Men
+a004db58	Fallow Rotation
+6b54ae66	Clearings in the Forest
+8cc1fe4e	Drainage Ditches
+367c8224	Gifts and Tribute
+4ac09126	Bog Iron
+ade58ff1	The Heavy Two-Ox Plow
+042d9705	Hoarded Silver
+2f23a602	Shelter for Runaways
+7b789a54	Sharing Out Land
+2a20c000	Shield-Wall Drill
+d51d7922	The Longbow
+cde4b6a2	Riders and Runners Together
+0d55e339	The Forest Ambush
+49fe0650	The Javelin Volley
+20f1cc5c	The Wedge
+814aff0b	Captured Mail
+868f6e37	The Law of Blood-Price
+5f8fdef2	Beacons
+4443b4be	Atonement in Silver
+16b0dbd5	The Line of Kings
+f034a725	The Translator's School
+950236be	The Tribal Code
+9930e0e6	Maro
+186ce1bb	Vod
+468ed8e5	Hild
+6590ec95	Ala
+d17ac628	Wid
+0bf1d394	Gunt
+5c64ceb0	Hrod
+adbe7546	Had
+fa90823f	Sig
+97591e22	Ath
+20be0440	Erman
+f7898b82	Frida
+49741901	ric
+4e2f394b	mund
+539baf52	gast
+63b50c57	mar
+e194f64c	wald
+4130cf2e	bert
+0756d2b6	Ganna
+8c3d1c31	Aurinia
+55277fcf	Hilda
+7007dc7a	Freya
+7aa08c51	Gunda
+b4d417a9	Amala
+300833b3	King of the Two Lands
+c4669899	Grace of the gods
+c40b0721	Tribal chief
+2bfa32e1	Temple Priest
+912c8352	Chief of the Tax Officers
+a1fc76a5	The royal city
+77f0a8c9	The districts
+db593478	Proposed by the tribes
+ede5b1e6	District
+386fb9c4	Himyarite Era {0}
+39c768ee	Priests and Stonecutters
+39e4b9a9	They conduct the rites and cut the inscriptions. Every great event is recorded in stone, and a mistake is atoned for with a bronze statue for the god.
+58f4f4d3	The Tribal Chiefs
+9f0de7ba	Each tribe has its own dams and terraces, and feuds are common.
+39f1e340	Camel Riders and Archers
+f24e1d07	They are used to marching in the desert and can go long without water.
+c109c717	The Royal House
+dda5585b	Fathers, sons and brothers may all bear the title of king, and several are often named together in the inscriptions.
+b91d1eaa	Temples of Moon and Sun
+d139954d	Caravans must pay a tenth to the temple before they may enter the market.
+0ad3ca8e	The Common Dam
+2b750ee3	Dozens of villages share the dam, and the water is divided by the water clock
+3f10a8c4	Terraces
+3f932049	Terraces are built on the hillsides
+df8b9004	Survey of the Water
+6e291e57	Taxed by the quantity of water, not the area of land
+f23679fd	The tribes decide their own affairs
+be63f604	Trust the Merchants
+21c5dfce	Merchants who know Greek serve as envoys
+47588bd5	The king stations an officer with every tribe
+ef7d0e78	The Temple Tithe
+a2767211	The temple is paid first and the king second
+0d350235	No Water Tax
+c82d6297	The Incense Monopoly
+f93e4264	Frankincense may leave the city by one gate only
+2d548b74	Ships pay a quarter of their cargo
+1f3340c0	Tribal Levy
+f21acf40	The tribes are called up by the sound of the horn
+b81df2bf	The King's Guard
+1e493a1c	Nubian archers are hired
+8992b137	The Tribes in League
+a9ca48b6	Each tribe brings its own camels
+1bb8a57d	The Moon, the Sun and the Morning Star are all worshipped
+66eec21e	Room for Foreign Faiths
+4c46fb9d	Jewish and Christian merchant ships may winter here
+071e6e4a	The God of the Country Alone
+80802ee3	Incense may be offered only to the national god
+8da4c405	Sword and Shield
+a35c36b9	Camel Riders
+9172378f	Cisterns
+88820dcf	The Incense Tithe
+48d090a1	The King's Stores
+256c1473	The Salt Road
+778b4a00	Camel Caravans
+788f69be	Silver Coinage
+65767458	Land for Freed Slaves
+acf08e14	Date-Grove Deeds
+ef7fd364	Mounted Camel Corps
+48911221	Scaling Ladders
+bf1b9a78	Ambush in the Dunes
+7738ec95	Hide Shields
+bede010c	Poisoned Arrows
+45c714d1	Stone Hill Forts
+f9e1b908	Armored Horses
+aef06448	Council of Elders
+ebfb727d	Temple Law
+364c94fa	Trading Posts
+7c24a83c	Words in Stone
+c815d7a5	The King's House
+1349f648	Trade Treaties
+1d850e82	The Month of Pilgrimage
+6e7cab55	Tribal Genealogies
+2c361b86	Merchant Law
+6e7e809b	The One God
+63145725	The Law of the Kingdom
+63fc9149	Harith
+59693dc9	Amr
+a9b83654	Wahb
+9b2b1704	Malik
+eed3aada	Aws
+05690793	Ilfa
+beda47fc	Shammar
+d64da829	Numan
+8c03e579	Yasir
+9db22183	Karib
+64447f0d	Nasha
+b3a23a6e	Saad
+50df2ffd	Zaynab
+cdb00b58	Hafsa
+58127a5c	Shama
+b5f0780c	Layla
+15f7f04a	Asma
+20cc8a8f	Mawiya
+0d76e6c0	Great King
+f19c00f2	Lord of the Western Regions
+a171c936	The cities
+7ee89220	Proposed in the city
+0579971e	City
+a8696044	Interpreters and Monks
+378b6209	They know the scripts of many countries and handle documents and the translation of scriptures.
+2bbe76d7	The Great Oasis Families
+a594504c	They own the land on the upper canals and have first use of the water.
+73852217	Generals of Left and Right
+5ccbb4ef	Officers such as the General of the Left, the General of the Right and the Marquis Who Smites the Hu. Most of the titles came from the Han Protector General.
+a527ef76	The royal clan. Disputes over the throne often draw in neighboring states.
+77c590e2	The Buddhist Temples
+6ff439eb	There are a thousand stupas and temples. On the day of the image procession the king takes off his crown and goes out on foot to meet it.
+d03f0a5d	The Old Rule of the Canals
+31b9acd9	Water is released in turn by established custom
+7a946c2c	Oasis Colonies
+917a8f7e	Farming colonies are set up outside the walls on the Han model
+42254d9b	Land by Water
+815e79e3	Land is allotted according to the supply of water
+09827b3c	Hereditary Nobles
+0be2abd7	Posts such as Marquis Who Upholds the State and Commandant are hereditary
+ddae7b05	Office for Foreign Traders
+09e77a62	Merchants who travel between Merv and Luoyang handle foreign affairs
+a7162006	Fixed Titles
+79270d83	Marquis, general, commandant, interpreter: so many of each
+c83152e1	Taxes are paid in wheat and felt
+57033925	Lower Water Tax
+951771d7	The water tax is reduced by a tenth
+ae69b32d	Jade and Copper Monopoly
+fdf04cb2	The king has first choice of the jade taken from the river
+ad1585a7	A Share of the Caravans
+2239e826	Taxed by the number of camels that pass through
+e88f7378	Townspeople on the Walls
+ad584fe6	When horsemen attack, the whole town mans the walls
+86f6e9c2	Standing Horsemen
+cb7fde06	Several hundred horsemen are kept all year
+2f6a4f4f	Hired Nomads
+51b13c56	Tribes from beyond the mountains are hired
+122e40db	All Faiths Side by Side
+06bc187d	Buddhist temples and fire temples stand side by side
+74f36069	Monasteries Everywhere
+87f29035	The crown supports three thousand monks
+81c9bb7f	The God of Heaven Alone
+dd5f22f4	The monks are sent back beyond the Onion Range
+dc5c9e9f	Town Guard
+d33db74d	Riders
+6e92f411	Canals by Turns
+a962594f	The Karez
+6b709c43	Tax in Felt and Wheat
+98331eb3	Jade and Copper Monopoly
+74e3f0b3	The Windlass
+5d785259	The Great Caravanserai
+3f97fd20	Coins in Two Scripts
+00821f86	Filling the Cities
+aacd3d71	Vineyard Deeds
+c4f58c63	Townspeople's Drill
+18666774	Shooting at the Gallop
+77cb83d2	Siege Ladders
+f819db6a	Ambush in the Desert
+75bc0c08	Hide Armor
+bbf0984a	The Camel Wall
+fc599ae5	Armored Riders
+bf73884c	The King's Guard
+6a8bee23	Chosen by the Nobles
+acc0ce8f	Beacons and Post-Houses
+4ee6689d	Documents in Kharosthi
+f0a2e506	Office of the Commandant
+f01cf055	The Procession of Images
+3e41c48a	Titles of Office
+2c59cc4a	The Translation Hall
+4460271c	Law of the Garrison Towns
+903415d8	The Pact of the Cities
+ed840e39	Bai Ba
+f458057f	Youliduo
+cd1664b1	Fangqian
+d5bfd5e4	Junjiu
+33c14b06	Qiuren
+19e67829	Chenpan
+203ae3b0	Chengda
+ae242fab	Qili
+2a89bef6	Jiangbin
+c9eb12fb	Xiumoba
+9ded7deb	Guangde
+c78ecc1f	Shubo
+dc9ddd14	Dishi
+213a79de	Ashi
+4e8d2f5f	Suye
+2b6746f6	Manga
+91b087fe	Sala
+bd1ea278	Jinhua

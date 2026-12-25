@@ -1,125 +1,109 @@
 3cac0963	Borrowing Jing Province
-9cef53f6	Liu Bei comes to Jingkou to see Sun Quan and asks to govern Jing Province. {0}{1}
-8ce3c902	Zhou Yu writes urging that Liu Bei be kept in Wu, given palaces, beautiful women and fine treasures, to wear away his ambition. 
-b67c4cdd	Lu Su urges Sun Quan to lend him the land, so they can resist Cao Cao together.
+00ccae72	Liu Bei has come to Jingkou to ask Sun Quan for authority over Jing Province. {0} {1}
+75d69956	Zhou Yu recommends keeping Liu Bei in Wu with fine residences, women and amusements to distract him. 
+5992a8fd	Lu Su recommends lending him the land so as to resist Cao Cao together.
 2b053f4f	Lend Nanjun to Liu Bei
 2d23fa2e	Nanjun (Jiangling) and Gong'an go to Liu Bei
 8fd039de	Liu Bei Favor +30, Prestige −5
-081eb4f3	It can be reclaimed later
+25f6b082	May be reclaimed later
 ddfa8ec0	Refuse
 ce2b54cf	Liu Bei Favor −25
-3a85ab11	After Red Cliffs, Wu has taken most of Jing Province's commanderies. Liu Bei has little land and nowhere to settle his soldiers and people, and thinks of going to Jingkou to ask Sun Quan for the loan of Nanjun.
-9bfdd7d8	Go to Jingkou in person and ask
-bdffff22	About {0} in 10 that Sun Quan agrees: Nanjun and Gong'an become yours
-fa64d5a2	Sun Quan will come asking for it back one day
+372451a7	After Red Cliffs, most of Jing Province has gone to Wu. Liu Bei's territory is too small for his followers, and he plans to visit Sun Quan at Jingkou and ask for the loan of Nan Commandery.
+bf044c0a	Go to Jingkou in person
+2c75927b	About {0} in 10: approved, and Nan Commandery and Gong'an are gained
+1f139d83	Sun Quan will ask for their return later
 4df97dfa	No need
 9636fe23	Sun Quan will not lend Jing Province
 9f02e7c5	Sun Quan lends Nanjun to Liu Bei
 09293602	The Sun–Liu Marriage
 f71dba3c	Lady Sun
-3b516cf0	Somewhat afraid of Liu Bei, Sun Quan gives him his sister in marriage to strengthen the alliance. (Romance: Zhou Yu plots a "beauty trap" to lure Liu Bei to Wu and hold him, but the Dowager Wu takes a liking to him and the sham becomes a true match.)
-4acd62fe	Give your sister to Liu Bei
-b8de861f	The two houses joined by marriage: Favor +30
-cfef438b	War on them later means betraying in-laws (Legitimacy −10)
+a4d869d3	Sun Quan proposes to give his sister to Liu Bei in marriage to strengthen the alliance. (In the Romance this is a scheme by Zhou Yu to detain Liu Bei in Wu, which becomes a real marriage when the Dowager gives her consent.)
+4acd62fe	Give a sister in marriage to Liu Bei
+b8de861f	Marriage alliance: Favor +30
+0099fa12	A later declaration of war breaks a family tie (Legitimacy −10)
 2b4700e4	A Bride in Wu
-c106f6c3	Sun Quan sends envoys offering his sister to Liu Bei, to strengthen the alliance. The generals suspect a trick. (Romance: Zhao Yun goes along with Zhuge Liang's three silk pouches of instructions.)
+3b3d956d	Sun Quan has sent an envoy offering his sister's hand to Liu Bei to strengthen the alliance. The generals suspect a trap. (In the Romance, Zhao Yun accompanies Liu Bei with three sealed bags of instructions from Zhuge Liang.)
 98353f72	Cross the river and marry
-4e626f92	Zhao Yun guards you, and you return safely
-298b21fe	1 in 10 to be held for several seasons (with our lord away, Prestige −10)
+33c3a852	Zhao Yun escorts him, and he returns safely
+298b21fe	10% chance of being detained for several seasons (ruler absent, Prestige −10)
 623e0a6e	Sun Quan Favor −10
 808141ee	The Old Meng of Wu
-f1b4113c	Sun Quan says to Lü Meng: "Now that you hold power and manage affairs, you must study!" Lü Meng pleads the press of military business. Sun Quan says: "Do I ask you to pore over the classics and become an erudite? I only want you to read more and know the past." And so Lü Meng begins to read.
-41c37dcc	Urge Lü Meng to read
+979e1cbe	Sun Quan tells Lü Meng: “You now hold a position of responsibility and must study.” Lü Meng pleads his military duties. Sun Quan replies: “I do not ask you to become an academic of the classics, only to read widely and learn from the past.”
+d00376ae	Have Lü Meng study
 d34989ce	Coin −30
-aa52f409	Lü Meng WIT +3, POL +2: after three days apart, look at him anew
-869e19b9	A soldier has no need of books
-6816fa0d	Lü Meng throws himself into study, and Lu Su sighs: "You are no longer the Old Meng of Wu!"
-b8c687ed	Ma Chao, Han Sui and the rest, ten armies a hundred thousand strong, hold Tong Pass. Cao Cao crosses the Yellow River north of the pass, and Ma Chao falls on him with ten thousand foot and horse, arrows falling like rain. (Romance: Cao Cao cuts off his beard and throws away his robe, and Xu Chu fights Ma Chao bare-chested.)
-f096f2d7	Use Jia Xu to set Ma and Han against each other
+6d75644d	Lü Meng: Wit +3, Governance +2
+1892c8e3	Leave him to his military duties
+85e88c48	Lü Meng has studied hard and gained wide learning. After a discussion with him, Lu Su remarked that he was “no longer the A-Meng of Wu.”
+3c1d4695	Ma Chao, Han Sui and eight others have joined forces, one hundred thousand strong, to hold Tong Pass. As Cao Cao crossed the Yellow River north of the pass, Ma Chao attacked with more than ten thousand foot and horse under heavy archery.
+a8f1ea4b	Use Jia Xu's plan to divide Ma Chao and Han Sui
 b41ac9d4	Requires Jia Xu
 aeb6849a	Ma Chao and Han Sui fall out: their houses go to war
 b7fe9443	Ma Chao's troops: morale −30
 4308b9bc	Meet them head-on
 012840f1	Attack +10% (4 seasons)
-24c8e4e1	1 in 10 that Cao Cao is wounded: Prestige −5
+53c17536	10% chance: Cao Cao is wounded, Prestige −5
 79c5386e	Jia Xu sets Ma Chao and Han Sui against each other, and the generals of Guanzhong turn suspicious
 d678c565	Showdown at Tong Pass
 8b67ac9b	Inviting Liu Bei into Shu
-b4105eda	{0}, and Liu Zhang is afraid. Zhang Song and Fa Zheng urge him to invite Liu Bei into Sichuan as an ally; Huang Quan remonstrates: "Treat Liu Bei as a subordinate and he will chafe; treat him as an honored guest, and one state cannot hold two masters." The aide Wang Lei hangs himself upside down from the provincial gate in protest.
-14b4c02b	Zhang Lu covets Yi Province
-719ada08	Strong enemies watch from the north
-758067c6	Liu Bei garrisons Jiameng and holds off Zhang Lu for you
-906eab6a	Zhang Song and Fa Zheng may secretly turn to Liu Bei
-a2ccd0cd	Shut the passes and keep to ourselves
+6ebe2b6c	Zhang Lu intends to take Yi Province
+719ada08	A strong enemy threatens from the north
 6623af1c	Huang Quan Loyalty +10
 217e9c07	Zhang Song Presents the Map
-17bef82b	Zhang Song, Attendant Officer of Yi Province, comes to Jing Province and presents a map of the western lands. Liu Zhang is weak and incapable, he says, with Zhang Lu to the north, and the people of Shu long for a wise lord. Fa Zheng too urges Liu Bei to take Shu.
 64970b3e	Accept the invitation and enter Shu
-9e85e48f	Gain Jiameng and a foothold in Yi Province; 4 newly raised battalions go with you
-9ea7f9ae	Alliance with Liu Zhang (which may later be broken to take Shu)
-cbb6ddfe	Zhang Song and Fa Zheng work for you from within
-9580471f	A land of our own clan; we cannot bear to take it
+cbb6ddfe	Zhang Song and Fa Zheng act as agents within Yi Province
+fa47cf98	Decline to take land from a kinsman
 d5af2fe6	Legitimacy +5
-94482a8a	At Liu Zhang's invitation, Liu Bei leads his army into Shu and garrisons Jiameng
 e1e29c84	Falling Out at Jiameng
-48637db3	At Jiameng, Liu Bei spreads kindness far and wide and wins the people's hearts. {0}Liu Zhang orders the commanders of every pass to have no more dealings with Liu Bei.
-879879b4	Zhang Song's brother Zhang Su, fearing he will be dragged down too, denounces him to Liu Zhang, who has Zhang Song killed. 
 e82c9038	Break the alliance and take Shu
-6fad3f8e	Break with Liu Zhang and go to war, Legitimacy −5
-304e10f1	Fa Zheng, Meng Da and others may come over
-99186b44	Keep faith; do not take the land of our own clan
-a1e0b65d	Liu Bei breaks with Liu Zhang and marches on Chengdu
+d028d4ae	Fa Zheng, Meng Da and others may join
+99186b44	Keep the alliance and leave a kinsman's land alone
 422b8693	Taking Yi Province
-4a62e8c5	Liu Bei breaks with Liu Zhang. {0}{1}
-780bdba0	Zhang Song is found out and killed; Fa Zheng, Meng Da and others work from within. 
-32c51ac5	Pang Tong offers three plans, best, middling and worst. The best: secretly pick crack troops, march day and night, and strike Chengdu directly. (Romance: Pang Tong takes a side path and is ambushed at Fallen Phoenix Slope.)
-3fe6d391	Take the best plan and strike Chengdu directly
+8d31aed0	Zhang Song has been exposed and executed, but Fa Zheng, Meng Da and others are helping from within. 
 2b414aee	Attack +10% (6 seasons)
-d453a1ff	5 in 10 that Pang Tong is killed by a stray arrow
-5e03c7fb	Advance slow and sure
+a69709e0	50% chance: Pang Tong is killed by a stray arrow
 e35812dc	is killed when his dealings with the enemy come to light
 149cb6f9	Straight at Chengdu
 bc702586	is struck by a stray arrow at Luo and dies
 de824702	Ma Chao Comes Over
-083cebda	After his defeat, Ma Chao took refuge with Zhang Lu, but finds him unfit for great plans and broods. Hearing that Liu Bei is besieging Chengdu, he secretly writes offering to surrender.
+422734b9	After his defeat Ma Chao took refuge with Zhang Lu, but he considers him unfit for great undertakings. On hearing that Liu Bei was besieging Chengdu, he secretly wrote to offer his services.
 273aa31a	Accept him
 edbfdd81	Ma Chao joins us (Valiant, Cavalry Commander)
 08334495	Turn him away
 ceb3812d	Ma Chao goes over to Liu Bei
-b045775c	The Death of Xun Yu
-43154b64	Dong Zhao and others believe Cao Cao should be raised to duke and granted the Nine Bestowments in honor of his deeds, and privately sound out Xun Yu. Xun Yu holds that Cao Cao first raised his righteous army to save the House of Han and should keep to loyal modesty; a gentleman loves others through virtue, and this is not fitting. Cao Cao is displeased.
+06dbf98b	The Death of Xun Yu
+db2549c9	Dong Zhao and others hold that Cao Cao should be made a duke and granted the Nine Bestowments, and they sounded out Xun Yu in private. Xun Yu replied that Cao Cao had raised troops to restore the dynasty and should remain loyal and modest: “A gentleman shows his love for others through virtue. This is not appropriate.” Cao Cao is displeased.
 92307699	Send him an empty food box
 6fc5cfb1	Xun Yu dies of grief
 917b64b7	Prestige +5, officers' Loyalty −3, Legitimacy −5
-ba4e5aae	Treat him with courtesy
+ba4e5aae	Courteous treatment
 15cf83da	Xun Yu Loyalty +10
 ea938f8b	Prestige −10
 280f7ad7	takes poison and dies
 7b3ae0ad	The Bronze Sparrow Terrace
 efe82092	Bronze Sparrow
-557a96af	Northwest of Ye, Cao Cao builds the Bronze Sparrow Terrace, ten zhang high, with more than a hundred halls. {0}
-16dc301c	The day it is finished, Cao Cao takes his sons up the terrace and has each compose a rhapsody. Cao Zhi's brush flies and the piece is done at once, dazzling in its brilliance.
+fb4ae29a	Cao Cao has built the Bronze Sparrow Terrace in the northwest of Ye, ten zhang high with more than a hundred rooms. {0}
+a0f2732c	On its completion he took his sons up the terrace and had each compose a rhapsody. Cao Zhi finished his at once, and it was much admired.
 7d533e49	Raise the Bronze Sparrow Terrace
 6bae503f	Coin −250
 6d5df2f0	Prestige +20
 546488df	Cao Zhi Loyalty +5
 8e699e43	No grand building
 3ad9032d	Support +3 in every commandery
-182e1da1	{0} leads a great army to surround Hefei. By night, Zhang Liao calls for men bold enough to follow him and finds eight hundred; he slaughters oxen to feast them. At dawn, in armor and halberd in hand, he is first into the enemy ranks, kills dozens, cuts down two officers, shouts his own name, and charges through the ramparts all the way to Sun Quan's banner.
+efabca25	{0} is besieging Hefei in person. Zhang Liao recruited eight hundred volunteers by night and led them into the enemy lines at dawn, killing dozens of men and two officers and reaching the commander's standard.
 d435a331	The Wu army
 85175372	Xiaoyao Ford
 9d1d2347	Keep up the siege
-6d713dcd	7 in 10 of a crushing defeat: this army loses 30%, morale −40
-4c270967	3 in 10 that Zhang Liao dares not come out, and the siege goes on
+b6980ae4	70% chance: a heavy defeat; this army loses 30%, morale −40
+824b71c8	30% chance: Zhang Liao does not sally out and the siege continues
 9e943189	Lift the siege and withdraw
-8eb020ee	Even withdrawing to Xiaoyao Ford, 3 in 10 of being caught
+509844be	30% chance of being attacked at Xiaoyao Ford during the withdrawal
 c938d13d	Send Zhang Liao out
 7c60a604	Odds 7 in 10: the Wu army is crushed, losing 30%, morale −40
 07c35712	Prestige +15
 0bb20752	Hold {0}
-bcd4556e	Zhang Liao's might shakes Xiaoyao Ford, and the Wu army is routed
+485b7e28	Zhang Liao routs the Wu army at Xiaoyao Ford
 5d12a6fc	The Struggle for the Succession
-c133198c	Cao Zhi is quick and brilliant, with Ding Yi and Yang Xiu scheming for him; Cao Pi works at it carefully, curbing his nature and minding his conduct, and everyone around the palace speaks well of him. Cao Cao asks Jia Xu whom to name heir, and Jia Xu says nothing. "I speak to you, and you do not answer?" asks Cao Cao. Jia Xu replies: "I was thinking, and so did not answer. I was thinking of Yuan Shao and Liu Biao, and their sons."
+db578f1c	Cao Zhi is favored for his talent and supported by Ding Yi and Yang Xiu, while Cao Pi controls his conduct carefully and is praised by those around his father. Asked for his opinion, Jia Xu was silent for some time and then answered: “I was thinking of Yuan Shao and Liu Biao and their sons.”
 d146f831	Name Cao Pi heir
 9cd95227	Cao Pi is heir, Legitimacy +3
 cdbd4b5f	Cao Zhi Loyalty −10
@@ -127,23 +111,22 @@ cdbd4b5f	Cao Zhi Loyalty −10
 a7fef540	Cao Zhi is heir, Prestige +10
 dc228021	Cao Pi Loyalty −25, Legitimacy −10
 b404db26	The Seven-Step Poem
-afbbf33e	(Romance) Cao Pi orders Cao Zhi to compose a poem within seven steps, or be punished. Cao Zhi answers at once: "Beans boil over a fire of beanstalks; in the pot the beans weep. We grew from the very same root; why such haste to scald me?" Cao Pi looks ashamed.
-2f1532aa	Send him to a distant fief, far from affairs of state
+ac99855b	Cao Pi has ordered Cao Zhi to compose a poem within seven steps or face punishment. Cao Zhi answered at once: “Beans are boiled over burning beanstalks, and in the pot the beans weep. We are born of the same root, so why such haste to torment me?” (From the Romance of the Three Kingdoms.)
+2f1532aa	Send him to a distant fief without political duties
 fdbdf44b	Cao Zhi holds no more office; Loyalty −15
 318235fd	Let the brothers live in harmony
 56df13a5	Cao Zhi Loyalty +20, Legitimacy +3
 5530bf7c	Mount Dingjun
-92cd6693	Xiahou Yuan faces Liu Bei's army at the foot of the mountain. Fa Zheng says: "Now is the time to strike." From the heights, Huang Zhong charges down with drums thundering and battle cries ringing through the valley.
+4487c83a	Xiahou Yuan's army and that of Liu Bei face each other at Mount Dingjun. Fa Zheng judges that the moment has come: “Now we can attack.” Huang Zhong holds the high ground and awaits orders.
 dc046d57	Send Huang Zhong to attack
 1c9882cc	Odds 7 in 10: Xiahou Yuan is slain on the field, and his army loses 25%, morale −30
 9c50126c	Hold back
 7486df39	is slain by Huang Zhong at Mount Dingjun
 da314c4f	Huang Zhong slays Xiahou Yuan at Mount Dingjun
 2bb6a97e	Flooding the Seven Armies
-cacb99aa	Autumn: rain without end, and the Han River in flood until the plain lies many zhang deep. The garrison at {0} is camped on low ground, and Guan Yu comes to attack on great ships.
+ac7d24e2	Heavy autumn rains have flooded the Han River to a depth of several zhang on level ground. The garrison of {0} is camped in the lowlands, and Guan Yu is attacking from large ships.
 6bb6cf96	Strike hard on the flood
-6d47c201	The garrison at {0} loses 60% and its general is taken (though one as loyal and brave as Pang De would rather die than surrender)
-c9693bfa	Prestige +20: his might shakes the land of Hua
+011e3e6e	The garrison of {0} loses 60%, and its commander is captured (loyal officers die rather than surrender)
 265e7be1	Do not
 feb96154	is killed, unbowed
 74a0b7c5	Guan Yu floods the seven armies, and his might shakes the land of Hua

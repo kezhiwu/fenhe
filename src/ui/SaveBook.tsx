@@ -20,10 +20,11 @@ export function SaveBook({ st, onLoad, onClose }: { st?: GameState; onLoad: (s: 
   const [, setTick] = useState(0);
   const [busy, setBusy] = useState(false);
   const [ask, setAsk] = useState<string | null>(null); // 覆盖/删除前再点一次确认
+  const [sorry, setSorry] = useState('');
   const m = listSaves();
   const refresh = () => setTick((t) => t + 1);
-  const load = async (x: SaveMeta) => { setBusy(true); const s = await loadSave(x); setBusy(false); if (s) { sfx('choose'); onLoad(s); onClose(); } };
-  const store = async (i: number) => { if (!st) return; setBusy(true); await saveSlot(st, i); setBusy(false); setAsk(null); sfx('coin'); refresh(); };
+  const load = async (x: SaveMeta) => { setBusy(true); const s = await loadSave(x); setBusy(false); if (s) { sfx('choose'); onLoad(s); onClose(); } else setSorry('该存档无法读取，可能写入时中断。请选择其他存档。'); };
+  const store = async (i: number) => { if (!st) return; setBusy(true); const ok = await saveSlot(st, i); setBusy(false); setSorry(ok ? '' : '存档写入失败，可能因存储空间不足。'); setAsk(null); sfx('coin'); refresh(); };
   const row = (x: SaveMeta | null, i: number | null) => {
     const lb = x ? saveLabel(x) : null;
     const id = x?.key ?? `empty-${i}`;
@@ -37,7 +38,7 @@ export function SaveBook({ st, onLoad, onClose }: { st?: GameState; onLoad: (s: 
             : <button class="mini" disabled={busy} onClick={() => (x ? setAsk('save' + i) : store(i))}>存入</button>)}
           {x && <button class="mini" disabled={busy} onClick={() => load(x)}>读取</button>}
           {x && (ask === 'del' + x.key
-            ? <button class="mini bad" onClick={() => { deleteSave(x); setAsk(null); refresh(); }}>确认删除</button>
+            ? <button class="mini bad" onClick={() => { setAsk(null); void deleteSave(x).then(refresh); }}>确认删除</button>
             : <button class="mini ghost" onClick={() => setAsk('del' + x.key)} aria-label="删除">删</button>)}
         </div>
       </div>
@@ -45,9 +46,10 @@ export function SaveBook({ st, onLoad, onClose }: { st?: GameState; onLoad: (s: 
   };
   return (
     <Modal title="存档" icon="report" onClose={onClose} cls="savebook">
+      {sorry && <p class="sv-sorry">{sorry}</p>}
       <div class="sv-h">手动存档</div>
       {m.slots.map((x, i) => row(x, i))}
-      <div class="sv-h">自动存档<small>每入下一季前自动存一份，最多留五季</small></div>
+      <div class="sv-h">自动存档<small>每季结束前自动存档，保留最近五季</small></div>
       {m.auto.length ? m.auto.map((x) => row(x, null)) : <p class="info">尚无自动存档。</p>}
     </Modal>
   );

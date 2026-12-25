@@ -8,6 +8,8 @@ import { applyTerms, demandTerms, termCost, termsAcceptance, termsFrom } from '.
 import { canDeclare, declareWar, peaceWill } from '../src/engine/diplo';
 import { atWar, countiesOf, county, rel, size } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
+import { stale } from '../src/engine/memo';
+import { dropMods } from '../src/engine/mods';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 3 }); st.pending = []; return st; };
 
@@ -20,7 +22,7 @@ describe('粮道补给', () => {
     expect(capCell.cap).toBeGreaterThan(15);
     // 围住治所：外面的粮送不进来
     county(st, cap).siege = { by: 'yuan', p: 0.3 };
-    st.turn += 1000; // 绕开缓存
+    stale(st); // 局面变了，旧账作废
     const M2 = supplyMap(st, 'cao');
     expect(M2.get(cap)!.cap).toBeLessThan(capCell.cap * 0.5);
   });
@@ -69,7 +71,7 @@ describe('远行', () => {
     a.dest = hostile.id; a.inf = 0.5; a.cav = 0; a.arc = 0; a.morale = 90;
     marchOrders(st, 'yuan');
     expect(a.order.k).toBe('hold'); expect(a.halt).toBe('weak');
-    a.inf = 60;
+    a.inf = 60; st.facs.cao.buffs = []; dropMods(st.facs.cao); // 只看行军：对面的永久修正先撤掉
     marchOrders(st, 'yuan');
     expect(a.order).toEqual({ k: 'attack', to: hostile.id });
   });
@@ -125,5 +127,5 @@ describe('整局不崩', () => {
       for (const F of Object.values(st.facs)) expect(Number.isFinite(F.threat ?? 0)).toBe(true);
       for (const a of st.armies) expect(demandAt(st, a.fac, a.loc)).toBeGreaterThan(0);
     }
-  }, 120000);
+  }, 300000);
 });

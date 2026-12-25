@@ -1,0 +1,137 @@
+# For twenty years Zhang Yan led the million of the Black Mountains and held the valleys of the Taihang. The third volume has three exclusive routes by the way they turn: to go to Ye and submit, to fight the Yuan by the court's edict, or to come down and found a state. The fourth covers Changshan, Bing, the north and the empire.
+M Hearts of the Hill People | How far the bands of the Black Mountains stand by Zhang Yan. Above 50, Manpower and garrisons gain by it; below 50, both suffer.
+A Share the Grain | Send stored grain round to the camps in every valley.
+A Send Bands Down | Send the lesser chiefs down to strip the granaries of the rich.
+A Open the Hill Markets | Trade with the people east of the mountains at the passes of Jingxing and Fukou.
+O Colonel of the Black Mountains | Emperor Ling once gave this to Yang Feng, with charge of the valleys and the right to nominate candidates and send yearly reports.
+O Commandant of Flying Horse | Leads several thousand picked riders of the Black Mountains, quick and hard to catch.
+O Officer of Valley Farms | In charge of the fields, forts and granaries of the valleys.
+== The Flying Swallow | Chosen as chief, and the valleys of the Taihang held
+* a0 Bold and Swift
+" Zhang Yan came from Zhending in Changshan and was born Chu. When the Yellow Turbans rose he gathered young men as a band, fought through hills and marshes, and came home with ten thousand. “He was bolder and quicker than other men, and so the army called him the Flying Swallow.”
+* a1 Yan Must Be Chief
+" Zhang Niujue of Boling joined with Chu Yan to attack Yingtao and was hit by a stray arrow. Dying, he told his men: “Yan must be your chief.” They obeyed, and Chu Yan changed his name to Zhang.
++ Yan for Chief
+* a2 A Million Followers
+" “The valleys of Changshan, Zhao, Zhongshan, Shangdang and Henei all join.” Lesser chiefs like Sun Qing and Wang Dang brought their bands to Zhang Yan. “They came to a million, and were called the Black Mountains.”
++ Valleys That Join
+* a3 White Rider and Thunder Lord
+" The chiefs “gave each other names.” One on a white horse was Zhang White Rider, the light and quick one Zhang Flying Swallow, the loud one Zhang Thunder Lord, the bearded one Yu Digen, and the big-eyed one Li Big Eyes. The largest bands had twenty or thirty thousand, the smallest six or seven.
++ Names They Gave Each Other
+* a4 General Who Pacifies Trouble
+" Emperor Ling could not put them down, and “the commanderies north of the river suffered.” Zhang Yan sent to the capital to submit. He was made General of the Household Who Pacifies Trouble, with charge of the valleys of the north, and could send up candidates and reports every year.
++ In Charge of the Valleys
+* a5 Yuan Shao in the Deer Gut Hills
+" Yu Du and the troops of Wei took Ye and killed the Administrator Li Cheng. Yuan Shao went into the Deer Gut Hills at Zhaoge, besieged Yu Du for five days and killed him, then went north along the mountains and destroyed camp after camp, tens of thousands dead.
++ Holding Hill by Hill
+* a6 Ten Days in Changshan
+" Yuan Shao and Lü Bu together attacked Zhang Yan in Changshan. “He had more than ten thousand picked troops and several thousand horse.” Lü Bu rode at his lines with Cheng Lian and Wei Yue for more than ten days. Zhang Yan lost many men; Shao's army was tired too, and both drew back.
++ Both Drew Back
+== The Black Mountains | Too late to save Gongsun Zan, as the Yuan sink and Cao rises
+* b1 Three Roads to Yijing
+" Besieged by Yuan Shao, Gongsun Zan sent his son Xu to the Black Mountains. Zhang Yan came by three roads with a hundred thousand men, with fire for the signal. Yuan Shao got hold of the letter and lit the fires on the day. Gongsun Zan came out, was beaten, and burned himself.
++ A Hundred Thousand by Three Roads
+* b2 Fields in the Valleys
+" Half of the million are old or weak, scattered in the valleys and living on plunder. Level valleys are walled and plowed, so that the old and weak can live there while the strong go out to fight.
++ Fields in the Valleys
+* b3 Markets at the Passes
+" The eight passes of the Taihang lead to Yan, Zhao, Bing and Yu, Jingxing and Fukou above all. The hills give iron, timber and herbs, and the people to the east bring salt and cloth for them.
++ Profit of the Eight Passes
+* b4 The Yuan Hold Out a Hand
+" Yuan Shao is dead, and his sons Tan and Shang fight each other. Each sends envoys to the Black Mountains with seals, gold and silk to ask for troops. The Black Mountains have an old score with the Yuan, and the chiefs do not agree.
+1 Take the gold and send no one | Profit from Both
+2 Use the quarrel and strike out of Changshan | The Deer Gut Hills Avenged
+* b5 Lesser Chiefs Drift Away
+" After its defeat by Yuan Shao the Black Mountains “broke up little by little.” Some of the lesser chiefs hold their own valleys, some are secretly in touch with Ye, and when grain runs short they fight each other.
++ The Bands Joined Again
+- Breaking Up Little by Little
+* b6 Which Way to Go
+" Cao Cao is about to take Ji, and floods Ye with the water of the Zhang. The chiefs meet in the valley. Some would help the king's army, some would wait until both sides are worn out, and some say that a million people cannot live in the hills forever.
++ The Chiefs in Council
+== Which Way | Three exclusive routes: go to Ye and submit, fight by edict, or come down and found a state
+* c1 Asking to Help the King's Army
+" “When Cao was about to settle Ji, Yan sent to ask if he could help the king's army, and was made General Who Pacifies the North. He led his people to Ye and was made Marquis of Anguo, with five hundred households.” More than a hundred thousand became ordinary people in a day.
++ General Who Pacifies the North
+* c2 Hill People on the Registers
+" The people of the valleys come down to Changshan, Zhao and Wei. They are given land without owners and pay nothing for three years. The strong may join the army, and their chiefs may hold office.
++ On the Registers
+* c3 On Campaign in Bing
+" Gao Gan rebelled again in Bing and held Hu Pass. Yue Jin and Li Dian could not take it, and Cao Cao went himself and besieged it for three months. Zhang Yan's people know the paths of the Taihang.
+1 Lead the way with the hill people | Guides in the Taihang
+2 Rest the men and ask to guard Changshan | The Guard of Changshan
+* c4 Distrust of Those Who Submit
+" The gentry of Ji say that the Black Mountains were great robbers and must not live at the heart of the land. Some of the old bands long for the hills and run off when they are called to labor.
++ Robbers No More
+- Back to the Hills
+* z1 The Marquis of Anguo
+" Zhang Yan's house holds the title of Anguo, passed to his son Fang and his grandson Rong. A hundred thousand households of the old Black Mountains live in Changshan and Zhongshan and guard the northern border for the court.
++ The Marquis of Anguo
+* d1 Hu Shou, Governor by the Court
+" The “Records of Heroes” says that the court at Chang'an once named Hu Shou Governor of Ji. He was with Yu Du's army, and was killed with him. Now the Black Mountains again have an edict of the court, and fight the Yuan in its name.
++ By Edict Against the Yuan
+* d2 Ye Taken Before
+" In 193 the troops of Wei mutinied and with several tens of thousands of Yu Du's Black Mountains took Ye. Ye has the Taihang on its west, and from Fukou one can be under its walls in a day.
++ Out by Fukou
+* d3 Men Like Tao Sheng
+" Tao Sheng, once a small officer of Neihuang, called himself General Who Pacifies Han. When Ye fell he led his own men over the west wall, held the gate of the provincial office, took Yuan Shao's family and the gentry inside under his protection, and brought them to Chiqiu.
+1 Use such men to win the gentry | The Gentry Protected
+2 Kill them as a warning | A Warning to Traitors
+* d4 The Armies of Four Provinces
+" The Yuan hold Ji, Qing, You and Bing, and still have tens of thousands of men. Cao Cao contends with them for the north, and does not want the Black Mountains to be first in Ye.
++ The East Trembles
+- Camps Destroyed
+! A neighboring state sends an army
+* z2 The Army That Pacifies Han
+" The court makes Zhang Yan Governor of Ji, and the Black Mountains are renamed the Army That Pacifies Han. The valley people are on the registers of Ji again, and the great families of the north marry with them.
++ The Army That Pacifies Han
+* e1 A Million Come Down
+" The chiefs hold that since the Yellow Turbans every commandery hates the hill people, and that if they submit they will be made to serve. Better to be a state of their own. They burn their camps and come out of the Taihang with old and young.
++ A Million Come Down
+* e2 Land and Houses Shared
+" Estates beyond the legal size are taken and shared by the head among the hill people and the poor. Many great houses of Ji shut their forts and resist.
++ Shared Land
+* e3 Riders from North of Dai
+" The hill people are good on foot and have few horses. Ironware, grain and silk are traded for horses with the Xianbei and the Wuhuan, and the quickest men are made riders, still called the Swallows.
++ The Swallow Horse
+* e4 The Provinces Join Against Them
+" The hill people found a state and take the land of the great houses. The gentry of the north run from one neighbor to the next for troops and swear not to live beside them.
++ The Hill People Hold Together
+- Forts Against Them
+! A neighboring state sends an army
+* z3 The State of the Taihang
+" Zhang Yan takes the title of king in Changshan and names his state Zhao. The chiefs are its generals and the valleys its districts. Soldiers and people are on one register, there are no idle offices, and the tax is one part in ten.
++ The State of the Taihang
+== Hills and Rivers | Changshan, Bing, the north and the empire
+* f1 Home to Zhending
+" Zhending was Zhang Yan's home, and Zhao Yun's too. Changshan leans on Mount Heng to the north and faces the Hutuo to the south, the northwest shield of Ji.
++ Home Ground
+* f2 Shangdang on the Ridge
+" Shangdang lies west of the Taihang, “so high that it keeps company with Heaven,” and its valleys join the Black Mountains. From there Henei, Hedong and Ye all lie below.
++ The Ridge of Heaven
+* f3 The White Wave Bands
+" The White Waves rose at Baibo valley in Xihe. Han Xian, Li Yue and Hu Cai once escorted Emperor Xian east, and all came to nothing. Their people are still about Hedong and Pingyang and have long been in touch with the Black Mountains.
+1 Call them to join | The White Waves Join
+2 Refuse; they would be hard to control | No Other Bands
+* f4 Nine Commanderies of Bing
+" Taiyuan, Yanmen and Xihe have hills and rivers inside and out. The five divisions of the Xiongnu live among them, and Han and Hu are mixed. Gao Gan held them and thought to be one leg of the tripod.
++ Hills and Rivers Inside and Out
+* f5 The Plain of the North
+" East of the Taihang lie a thousand li of rich fields, and Julu, Qinghe and Bohai are full of people. The hill bands used to raid them, and now come to farm and guard them.
++ The Plain of the North
+* f6 Out of the Hills
+" On the plain the hill people grow used to comfort, and the old speed goes out of them. Each chief has land and a house, and comes late when he is called.
++ As Swift as Ever
+- At Ease on the Plain
+* z8 The Swallow over Nine Provinces
+" The host of the Black Mountains comes out of the Taihang, holds the north, crosses the river, and unites the realm. The gentry had called them robbers. When they saw that plow and loom went on and those who surrendered were not killed, they thought again.
+? Hold the number of commanderies required for unification
++ Risen from Hills and Marshes
+* z9 No Alarm in the Taihang
+" Every valley of the Taihang has its village, and the markets of the eight passes never close. For decades no drum or horn is heard in the hills, and people call the Black Mountains a happy land.
++ The Taihang is known for its peace and makes no more war
++ No Alarm in the Taihang
+V Yuan Tan and Yuan Shang fought each other, and the Black Mountains used it to come out by Changshan.
+V When the Black Mountains entered Ye they protected the families of the gentry and took nothing.
+V Zhang Yan led his people to Ye and was made Marquis of Anguo.
+V Zhang Yan was Governor of Ji, and the Black Mountains were renamed the Army That Pacifies Han.
+V The million of the Black Mountains came down from the Taihang and founded a state in Changshan called Zhao.

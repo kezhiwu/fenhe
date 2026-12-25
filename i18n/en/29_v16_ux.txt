@@ -1,13 +1,7 @@
 # v1.6 体验打磨：存档、季报、入季前检查、各页初见引导
-45be9411	@skip
-2bffcc6b	Matters Still Unattended
-f05ab037	Go
-2e74dfc1	Don't remind me
-9eac494f	End season anyway
 40e191bd	Saves
 8c3d249a	Save and load by hand
 e014b084	Back one season
-5f9a8794	end of {0}
 5e8b931e	{0} {1} · Season Report
 18305f4d	Battle of {0}
 625d3cd0	{0} vs {1}
@@ -17,12 +11,9 @@ c1c01b10	Victory
 d9effcb9	Completed: {0}
 82943d87	A quiet season.
 e7ffa77b	All is quiet under Heaven.
-0a321f8c	Load the autosave from the end of last season and play this season again.
-7941de81	Check before season ends
-b4217093	On
-a3332f1c	Off
+9142ccdb	Open the gate
 a0cc65c2	Reset
-170f9438	Show page guides again
+33ca020f	Show page guides again
 01d621ae	{0} · Season {1}
 b4129fb0	@skip
 c8c0555d	@skip
@@ -34,19 +25,17 @@ b6b97ac6	Load
 38cadf48	Del
 ac8a7384	Manual saves
 00a9a6b2	Autosaves
-55d1e7dc	Saved before each season ends; the last five are kept
+a8e08580	Saved automatically before each season ends; the last five are kept
 6682cbab	No autosaves yet.
-9cafbfbb	First look for places marked “Idle” and tap the name to set their works; or simply switch on “Auto-build”.
-7a5ef1d7	Open a trade route whenever a slot is free; restore a relic or raise a wonder when you can.
-6cdca659	See which clan is discontented and soothe it with gifts; then issue edicts as you need.
-88edf4c8	Rise in rank once you qualify; when the lord grows old, name an heir early.
-f32a334d	Raise a whole army at once from a formation; group armies into a field host, give it a target, and it marches each season.
-e4dfd7e1	One scheme per season: strike where the odds are best.
-c3a32c0c	Reward or ennoble the wavering first; fill any empty administrator or strategist post.
-85bfc3f5	Tap a realm’s name to open it; declare war, ally, or sue for peace from there.
-ee3e9996	Pick a statecraft to study, so your learning does not sit idle.
-0a598b58	Place a set of ideals in any empty slot.
-177240bd	Pursue one mission: when its time is served and its goal met, the reward is yours.
+be3d1652	Commanderies marked “Idle” can be given work by tapping the name, or “Auto-build” can be switched on.
+47d654a7	New trade routes can be opened while slots are free; relics can be restored and wonders built.
+1e7e8386	Check for discontented clans and reward them first; then issue edicts as needed.
+fde7b0b5	A higher title can be taken once its conditions are met; an aging ruler should name an heir early.
+e50bc5a8	One scheme can be attempted each season; those with better odds are preferable.
+2bf4ab12	Officers of low Loyalty can be rewarded or given titles; vacant posts of Administrator and strategist should be filled.
+d1103104	Tap a realm's name for its details, where war, alliance and peace can be proposed.
+51132bd8	Choose a statecraft to study so that Learning is not left unused.
+66b6df5e	A school of ideals can be placed in any empty slot.
 2aa64bbe	Guide
-d9eb4602	Idle · Assign
+8de6a65f	Idle · Assign
 c05c55b8	Load Game

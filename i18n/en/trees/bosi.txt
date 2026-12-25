@@ -1,0 +1,168 @@
+# Persis is the home of Cyrus and Darius, now a subject of Parthia. The third volume has three exclusive routes: King of Kings of Iran and non-Iran, Fire and Throne, and the Realm of Light. The fourth covers Media, the kings of the east, Armenia, the Kushans and the Persian Gulf.
+M Standing of the Sacred Fire | How far the priests and lords believe in the fire of Persis and its king. Above 50, force limit and loyalty gain by it; below 50, both suffer.
+A Sacrifice to Anahita | A sacrifice is made before the fire at Istakhr, and the lords of the towns attend.
+A The Royal Hunt | The nobles gather to hunt lions and wild asses, and their riding and shooting are reviewed.
+A Letters to the Kings | The chief priest writes to the kings, sets out what they stand to gain and lose, and calls on them to come to court.
+O Castellan | Called argbed. Holds the fort of a city and leads its riders.
+O Chief Priest | Keeps the sacred fires and hears the people's suits.
+O Chief of the Thousand | Called hazarbed. Leads the king's guard and keeps the palace gates.
+== The Old Land of Persis | After Darius, the kings of Persis owned the lord at Ctesiphon | before 184
+* a0 The Land of Darius
+" Persis lies in the southwest of the Iranian plateau. Cyrus and Darius both rose there. Alexander ended their kingdom, and later kings held only this corner, first under the Seleucids and then under Parthia.
+* a1 The Hall of a Hundred Columns
+" Alexander burned Persepolis. Only columns, stone gates and the reliefs of nations bringing tribute are left. It is close to Istakhr, and Pabag and his son scratched their own likenesses on the palace wall.
++ The Nations Bringing Tribute
+* a2 Coins of the Frataraka
+" At the end of the third century BC the lords of Persis were called frataraka, which means governor. Their coins show the lord's head on one side and the lord in worship before a temple on the other, with words in Aramaic.
++ Coins of the Governors
+* a3 Subject to Parthia
+" In the second century BC Mithridates I took Persis and left its old lords as kings. Strabo says that the Persians have kings of their own, once subject to Macedon and now to Parthia.
++ A Kingdom under a King
+* a4 The Fire of Anahita
+" Tabari says that Sasan kept the temple of Anahita at Istakhr. He was brave and fond of hunting, and he married a daughter of the royal Bazrangi. Their son Pabag kept the temple after him, and with it the affairs of the city.
++ The Fire That Never Goes Out
+* a5 The King in the White Castle
+" The Bazrangi live in the White Castle and have long been kings of Persis, down to Gochihr. Each town has a lord of its own. The king's word reaches little beyond Istakhr, and his tribute goes all the way to Ctesiphon.
++ The White Castle
+* a6 Taught to Ride and Shoot
+" Herodotus says that from five to twenty the Persians teach their sons three things: to ride, to shoot and to tell the truth. The nobles of Persis still keep to this, and the riders of every town come to the royal hunt.
++ Riding, Shooting, Truth
+== The Rise of the House of Sasan | A priest's son starts from one fort and meets the Parthian king in one battle
+* b1 Darabgerd
+" Pabag asked the king to place his younger son Ardashir with Tiri, castellan of Darabgerd, when he was seven. When Tiri died Ardashir held the fort in his place, and little by little took the lands of the small lords around it.
++ Riders of the Round City
+* b2 The Fall of the White Castle
+" About 205 Pabag fell on the White Castle, killed Gochihr and took his crown. He wrote to Ctesiphon to ask that his elder son Shapur be king of Persis. Ctesiphon refused and called father and son rebels.
+1 Pabag kills Gochihr and takes the throne | The Priest King
+2 Gochihr names Shapur his heir, and the two houses rule together | Two Houses Together
+* b3 The Reproach of Ctesiphon
+" The envoy of Ctesiphon comes to Istakhr, blames Persis for changing its lord without leave, and asks for twice the tribute. The king's own house is divided, and the army of Media has no time to come south.
+1 Stop the tribute and stand alone at Istakhr | A Fire of Our Own
+2 Pay the double tribute and wait for their quarrel | Tribute for Time
+* b4 The Falling Stone
+" Pabag died and Shapur followed him. He called Ardashir to court, and when Ardashir did not come he marched against him. On the way he slept in the old palace of Darius, where a stone fell and killed him. His brothers brought the crown to Ardashir.
+1 Bring the crown to Ardashir | Ardashir the King
+2 Shapur stays king, with Ardashir as his general | A King and His Brother
+* b5 The Round City of Gor
+" Ardashir drained a lake and built a city at Gor, which he called the Glory of Ardashir. It is round like a wheel, about two kilometers across, cut by its roads into twenty parts, with a tall tower at the center.
++ The Glory of Ardashir
+* b6 Kerman
+" Balash, king of Kerman, was beaten and taken, and Ardashir set his own son over the land. Then he marched along the coast, where a king was worshiped as a god. He killed him and opened his treasure pits.
++ The Mines of Kerman
+* b7 Susa and Mesene
+" Ardashir took Isfahan and killed its governor Shadh-Shapur. Then he took Elymais and Susa and came to Mesene at the mouth of the Tigris, where he built a town and taxed the ships.
++ Tolls at the River Mouth
+* b8 Mail and Lance
+" On a cliff in the gorge of Gor three pairs of riders are carved, Ardashir and his men against the Parthian king and his. The Sasanian riders and horses wear mail, and their lances strike the enemy from the saddle. The Romans saw such riders and raised their own.
++ Mail and Lance
+* b9 The Letter of Artabanus
+" Artabanus wrote to blame him for wearing a crown without leave, taking the lands of kings and building a city in the wild, and ordered the king of Ahwaz to bring him in chains. Ardashir answered that the crown was given by God and he could not refuse it.
+1 Name the day and meet him at Hormozdgan | A Day Named for Battle
+2 Answer humbly and take the kings of the east first | The East First
+* b10 Hormozdgan
+" On 28 April 224 the armies met at Hormozdgan. Ardashir came first, held the spring and dug a ditch. The Parthian king was killed on the field, and that day Ardashir took the title King of Kings.
++ Hormozdgan
+- A Crown Not Given by God
+! Neighboring kings march on us together
+* b11 Crowned at Ctesiphon
+" In 226 Ardashir entered Ctesiphon. His coins read: the worshiper of Mazda, divine Ardashir, King of Kings of Iran, whose seed is from the gods.
++ Whose Seed Is from the Gods
+== Fire and Throne | Three exclusive routes: Iran and non-Iran, fire and throne, or the realm of light
+* c1 The Heritage of Cyrus
+" Herodian says that Ardashir sent four hundred tall men in fine dress to the emperor of Rome. They said that all the land east of the Aegean had been Persian from Cyrus to Darius and asked the Romans to leave.
++ The Heritage of Cyrus
+* c2 The Fall of Hatra
+" Hatra twice turned back Severus and once Ardashir, and fell in 240. The Arabs tell that the lord's daughter fell in love with Shapur and told him the charm that kept the city safe.
+? Hold Hatra, or see it fall or submit
++ The Round City Broken
+* c3 The Weir of Caesar
+" Shapur had Roman captives build the cities of Gundeshapur and Bishapur. At Shushtar they threw a weir across the Karun, with a road on top, which people later called the Weir of Caesar.
++ The Weir of Caesar
+* c4 An Emperor Taken
+" In his inscription Shapur tells of three wars with Rome. Gordian was killed. Philip paid five hundred thousand denarii. Then beyond Carrhae and Edessa he took Valerian with his own hands, with his senators and generals.
++ An Emperor for a Footstool
+- A Bad War in the West
+! Rome sends an army
+* z1 Iran and Non-Iran
+" Shapur made his father's title King of Kings of Iran and non-Iran. He had it cut in three languages on the wall of the Cube of Zoroaster, with a list of his lands from Persis to the borders of Peshawar.
++ The Inscription on the Cube
+* d1 The Letter of Tansar
+" The chief priest Tansar wrote to Gushnasp, king of Tabaristan, urging him to come to court. The fires that had been put out, he said, were those that kings had lit for themselves without the leave of the kings of old. The faith itself was not harmed.
++ The Kings Come to Court
+* d2 The Avesta Gathered
+" The “Denkard” says that the scriptures were scattered after Alexander. Ardashir had Tansar search out what each land had kept, choose among them, settle one text and give it to every temple for the priests to learn.
++ One Text
+* d3 The Four Estates
+" The “Letter of Tansar” sets the people in four estates: priests, warriors, scribes, and tillers and craftsmen. Each has its head and keeps to its work, and none may move to another without rare gifts tested by the priests and heads.
++ The Four Estates
+* d4 The Kings Disobey
+" The fires of their fathers have been put out, and the kings of Sistan, Merv and Kerman hold back their tribute and set up an Arsacid prince at Hecatompylos. Some towns of the Two Rivers join them.
++ The Kings' Fires Put Out
+- The Kings Turn Away
+* z2 Fire and Throne
+" In the testament of Ardashir faith and kingship are twin brothers. Faith is the ground of kingship, and kingship the guard of faith. Every city now has a fire lit by the king, and law and doctrine come from one gate.
++ Faith the Ground of Kings
+* e1 Each by Its Own Law
+" In the Two Rivers live Jews, Christians and Baptists, and on the eastern border Buddhist monks and Brahmins. Shapur treated Samuel as a guest and let the Exilarch judge the suits of his own people.
++ Each by Its Own Law
+* e2 Gundeshapur
+" Shapur moved the people of Antioch to a new city north of Susa, whose name means the better Antioch of Shapur. In time doctors and translators of many lands gathered there, and it became a house of medicine.
++ Doctors of Many Lands
+* e3 The Painter of Babylon
+" Mani was born in Babylonia and grew up among the Baptists, and said that an angel had spoken to him. In 242 he came before Shapur with the “Shabuhragan.” The king let his followers teach in the realm and had him travel with the army.
+1 Let him teach and travel with the army | The Book of Light
+2 Reward him and send him east | An Envoy to the East
+* e4 The Quarrel of the Priests
+" Kartir served king after king. In his inscription he says that Jews, monks, Brahmins, Christians and followers of Mani were struck down in the realm. The priests ask the king to honor Mazda alone and close the houses of the others.
++ Houses of Every Faith
+- Faith against Faith
+* z3 The Realm of Light
+" The king calls the heads of every faith to Ctesiphon, where each speaks and none attacks another. The followers of Mani teach with pictures as far east as Merv and Sogdiana. Hundreds of years later the teaching reached Tang China.
++ The Realm of Light
+== The Lands of Iran | Media, the kings of the east, Armenia, the Kushans and the Persian Gulf
+* f1 Media
+" Media has the cities of Ecbatana and Rhagae and fine pastures, where the Nisaean horses are bred. The Parthian kings spend the summer there, and the Karen hold Nahavand to the south.
++ Horses of Nisaea
+* f2 The Persian Gulf
+" Ardashir crossed the sea and took the east coast of Arabia. Its lord threw himself from the wall, and his treasure was seized. The gulf yields pearls, and from Ormuz to the river mouth every ship to and from India puts in here.
++ Pearls of the Gulf
+* f3 Armenia
+" The king of Armenia is of the house of Arsaces and has sworn to avenge Artabanus. The Armenians tell that the Persian king had their king Khosrov killed by a hired hand, and so won the land.
+? Hold Artaxata, or have Armenia as a subject
++ Passes of the Highlands
+* f4 The Old Capitals of Parthia
+" Hecatompylos was the old capital of Parthia, and Nisa holds its royal tombs. When Artabanus was dead the kings of Abarshahr, Merv and Sistan came over one by one.
++ Four Kings of the East
+* f5 King of the Kushans
+" Tabari says that the kings of the Kushans, Turan and Makran sent envoys to Ardashir and offered to obey. Later Sasanian princes held Bactria with the title Kushanshah and struck coins at Merv and Balkh.
+? Hold Bactra, or have the Kushans as a subject
++ Kushanshah
+* f6 The Mouth of the Indus
+" Darius once sent Scylax down the Indus to the sea, and he reached Egypt in thirty months. The port at the mouth is Barbarikon, where silk, cotton, indigo and gems are shipped west.
++ The Way of Scylax
+* f7 Bishapur
+" Shapur built Bishapur among the hills and streams of Persis. It is square with straight streets, after the Greek way, and the floors of its palace are pictures in small stones, made by craftsmen of Antioch.
++ Floors of Stone Pictures
+* f8 Antioch
+" Antioch is the first city of the Roman east, with hundreds of thousands of people. When the men of Shapur came in, the crowd was in the theater, and an actor pointed to the hill and said that the Persians had come.
++ Craftsmen of Antioch
+* f9 The Horsemen of Palmyra
+" As Shapur went home Odaenathus, lord of Palmyra, struck him on the Euphrates and took his baggage, and later came twice to the walls of Ctesiphon. When the kings of the east heard of it they too began to waver.
++ Posts in the Desert
+- The Baggage Lost
+! A neighboring state sends an army
+* z8 The Bounds of Cyrus
+" West to the Middle Sea, east across the Indus, north to the Caucasus and south to the whole Persian Gulf, the old bounds of Cyrus are one realm again. The tribute of the nations once more climbs the steps of Persepolis.
++ The Steps of Persepolis
+* z9 The Two Eyes of the World
+" A later king of Persia wrote to Rome that the two realms were the two eyes of the world. Their lords now act on it before its time. The border is the Euphrates, the passes of the Caucasus are held in common, and merchants meet at Nisibis.
++ Persia and Rome are bound as brothers and make no more war
++ The Two Eyes of the World
+V Pabag killed Gochihr and became king of Persis.
+V Persis stopped its tribute to Ctesiphon.
+V His brothers brought the crown to Ardashir.
+V Ardashir named the day at Hormozdgan.
+V The king let Mani teach in the realm.
+V The king was called King of Kings of Iran and non-Iran.
+V Faith was the ground of kingship, and kingship the guard of faith.
+V Every faith kept its own law, and the books of Mani went east.

@@ -1,0 +1,157 @@
+# Gongsun Du began as a clerk of Xuantu, took Liaodong, and made his power felt beyond the sea. His house ruled for fifty years. The third volume has three exclusive routes by its bond with the central plain: vassal, King of Yan, or a state east of the sea. The fourth covers the sea lanes, the passes and the campaigns beyond.
+M Writ of Liaodong | How far the orders of the Gongsun are obeyed by the great clans and the tribes. Above 50, taxes and garrisons gain by it; below 50, both suffer.
+A Review Along the Border | Ride through the commanderies in state, with nine-tasseled banners and plumed horsemen, and review the troops.
+A Houses for Scholars | Keep houses ready for scholars who flee the central plain, and give them clothing, food and a home.
+A Ships Across the Sea | Send ships from Tajin across the water to trade in Donglai and the lands of the Yangzi. | Trade Across the Sea
+O Inspector of Ying | Set up by Gongsun Du over the Donglai counties he took across the sea.
+O Administrator of Daifang | Set up by Gongsun Kang over the empty land south of Tunyou. The Han and Wa peoples came under it.
+O Administrator of Zhongliao | Gongsun Du cut Liaodong into the commanderies of Liaoxi and Zhongliao, each with its own administrator.
+== Xiangping | Gongsun Du takes Liaodong, breaks the great clans, and reaches beyond the sea
+* a0 A Clerk of Xuantu
+" Gongsun Du, styled Shengji, was of Xiangping in Liaodong. His father Yan fled the officials to Xuantu, and he became a clerk there. The Administrator Gongsun Yu had lost a son named Bao. Gongsun Du had once had the same name and was the same age. Gongsun Yu grew fond of him and sent him to school.
+* a1 Xu Rong's Recommendation
+" Gongsun Du had been a gentleman of the secretariat and Inspector of Ji, and was dismissed on hearsay. Xu Rong of the same commandery, a general of Dong Zhuo, recommended him for Administrator of Liaodong. As a former clerk of Xuantu he was looked down on there.
++ Administrator of Liaodong
+* a2 The Death of Gongsun Zhao
+" Earlier Gongsun Zhao of the dependency, acting magistrate of Xiangping, had shamed Gongsun Du by calling up his son Gongsun Kang as a squad leader. When Gongsun Du took office he arrested him and had him flogged to death in the market.
++ The Market of Xiangping
+* a3 The Great Clans
+" Tian Shao and other heads of great clans had once slighted Gongsun Du. All were put to death by law, and more than a hundred houses were destroyed. The commandery trembled, and scholars who had taken refuge there thought of leaving.
+1 Put them to death and take their land | The Commandery Trembles
+2 Punish their retainers and spare the clans | The Clans Spared
+* a4 The Stone at Yanli
+" A great stone over ten feet long, on three small ones like feet, appeared at the altar of Yanli in Xiangping. Someone said it was “the omen of the crowned stone of Emperor Xuan, and the ward has your late father's name. The altar is lord of the soil. It is clear that you shall have land, with three dukes to help you.” Gongsun Du was all the more pleased.
++ The Omen of the Crowned Stone
+* a5 A Word About Kingship
+" In 190, knowing that the central states were in disorder, Gongsun Du said to his trusted officers Liu Yi and Yang Yi: “The fortune of Han is about to end. You and I should plan for a kingdom.” He made himself Marquis of Liaodong and Governor of Ping.
++ Governor of Ping
+* a6 Three Commanderies
+" Liaodong was cut to make the commanderies of Liaoxi and Zhongliao, each with an administrator. The land is wide and thinly settled, and the old commandery could not reach it all. Once it is divided, households and taxes are under someone's care.
++ Three Commanderies
+* a7 Across the Sea to Donglai
+" Gongsun Du sent troops across the sea, took the counties of Donglai, and set up an Inspector of Ying. The north shore of Donglai faces Liaodong over the water, with islands in a chain between, and ships cross in two or three days.
++ Ying Province
+* a8 Temples of the Two Founders
+" Gongsun Du “built temples to the two founders of Han and, claiming imperial warrant, set up altars south of Xiangping, sacrificed to Heaven and Earth, plowed the sacred field, drilled the troops, and rode a phoenix carriage with nine tassels and plumed horsemen,” all rites of an emperor.
+1 Hold the imperial rites | Rites by Imperial Warrant
+2 Build the temples and leave the rites alone | Temples of the Founders
+* a9 Marquis of Yongning
+" Cao Cao named Gongsun Du General of Martial Might and Marquis of Yongning. “I am king in Liaodong,” said Gongsun Du. “What is Yongning to me?” He locked the seal and ribbon away in the armory.
+1 Lock the seal in the armory | King in Liaodong
+2 Bow and accept | Marquis of Yongning
+== East of the Sea | Marriage with Buyeo, war with Goguryeo, the commandery of Daifang, and the scholars of the central plain
+* b1 Guan Ning and Bing Yuan
+" Guan Ning, Bing Yuan and Wang Lie came to Liaodong, and Gongsun Du kept houses ready for them. Guan Ning “made a hut against the hill and a room in the cliff,” taught the classics and set out the ritual vessels. Within a year several hundred households moved to where Bing Yuan lived.
++ Teaching at the Edge of the Sea
+* b2 The Buyeo Marriage
+" King Wigutae of Buyeo placed himself under Liaodong. Goguryeo and the Xianbei were strong then, and since Buyeo lay between them Gongsun Du gave him a daughter of the clan in marriage.
++ The Buyeo Marriage
+* b3 Balgi's Submission
+" When King Baekgo of Goguryeo died the people set up his younger son Iimo. The elder, Balgi, was angry to be passed over. With the chief of the Yeonno he brought more than thirty thousand people to submit to Liaodong and went back to live on the Biryu River.
+1 Send troops, break the capital, burn the towns | The Capital Broken
+2 Settle them on the Biryu to divide Goguryeo | The People of the Biryu
+* b4 The Commandery of Daifang
+" Gongsun Kang “made the empty land south of Tunyou into Daifang Commandery and sent Gongsun Mo and Zhang Chang to gather the people left there and make war on the Han and Ye. The old settlers slowly came back, and after this the Wa and the Han belonged to Daifang.”
++ The Commandery of Daifang
+* b5 The Wa and the Han
+" The Wa live in the great sea southeast of Daifang, with their towns on hilly islands, once more than a hundred states. The Han states use iron for money. The Han, Ye and Wa all come for it, and it is supplied to the two commanderies as well.
++ Tribute of the Han and Wa
+* b6 The Head of Yuan Shang
+" In 207 Cao Cao took Liucheng, and Yuan Shang and Yuan Xi fled to Liaodong with several thousand horse. Gongsun Kang thought: “If I do not take Xi and Shang now, I have nothing to show the state.” He hid picked men in the stables, asked the two in, seized them and cut off their heads.
+1 Kill them and send the heads to Cao Cao | Marquis of Xiangping
+2 Take them in and put their men on the border | The Last Horsemen of the Yuan
+* b7 Gongsun Gong and Gongsun Yuan
+" When Gongsun Kang died his sons Huang and Yuan were small, and Gongsun Gong was chosen. He “fell ill, became as a eunuch, and was too weak to govern.” In 228 Gongsun Yuan forced him out and took his place.
++ Four Rulers in Turn
+- The Seat Taken by Force
+== Titles | Three exclusive routes: vassal, King of Yan, or a state east of the sea
+* c1 Keeping the Calendar
+" When Emperor Wen of Wei took the throne he sent envoys to make Gongsun Gong General of Chariots and Cavalry and Marquis of Pingguo, with a posthumous title for Gongsun Kang. Liaodong kept the Wei calendar, and appointed its own officers and took its own taxes.
++ Keeping the Calendar
+* c2 The Heads of the Wu Envoys
+" Sun Quan sent Zhang Mi and Xu Yan by sea with gold and jade to make Gongsun Yuan King of Yan. Gongsun Yuan feared that Wu was too far off to rely on, cut off their heads and sent them to Wei, which made him Grand Marshal and Duke of Lelang.
++ Duke of Lelang
+* c3 Colonel of the Eastern Yi
+" Since Liaodong commands the roads to Buyeo, Goguryeo and the Three Han, the court asks the Gongsun to take charge of the eastern peoples. All embassies come first to Xiangping, and Liaodong provides interpreters and escorts.
++ Colonel of the Eastern Yi
+* c4 The Summons to Court
+" In 237 Emperor Ming of Wei sent Guanqiu Jian, Inspector of You, with a sealed letter calling Gongsun Yuan to court. If he did not go there would be war, and if he went he would lose his state, and his officers did not know what to advise.
++ A Son Sent Instead
+- The Sealed Letter
+* z1 Bulwark East of the Sea
+" The Gongsun are governors of Liaodong from father to son and send tribute every year by sea or land. The central plain changes masters several times, and in fifty years nothing is lost from the stores and registers of Xiangping.
++ Bulwark East of the Sea
+* d1 King of Yan
+" In 237 Gongsun Yuan met Guanqiu Jian at Liaosui, and Guanqiu Jian had the worst of it and went back. Gongsun Yuan made himself King of Yan, took the era name Shaohan, “Heir to Han,” and appointed officials.
++ The Era Shaohan
+* d2 A Seal for the Xianbei
+" Gongsun Yuan “sent envoys with staffs to give the Xianbei a khan's seal, gave titles to people on the border, and called on the Xianbei to harry the north,” meaning to tie down the troops of You with the tribal horse.
++ The Khan's Seal
+* d3 The Trenches at Liaosui
+" Gongsun Yuan sent the generals Bei Yan and Yang Zuo with tens of thousands of men to Liaosui, where they dug trenches for over twenty li. The Liao River bends around the west, and in the rains of summer and autumn the plain stands several feet deep in water.
++ The Trenches at Liaosui
+* d4 Sima Yi Marches East
+" In 238 Sima Yi marched with forty thousand men, crossed the Liao in secret and went straight for Xiangping. When the siege was closed he told an envoy: “If you can fight, fight. If you cannot fight, hold. If you cannot hold, run. The other two are to surrender or to die.”
++ The Defense of Xiangping
+- The Siege of Xiangping
+! War with the lord of You
+* z2 The State of Yan
+" The state of Yan holds both banks of the Liao with its capital at Xiangping, has its own officials, and counts the years of Shaohan. When envoys come from the central plain to demand an answer, the people of Yan say that the line of Han is with them.
++ The State of Yan
+* e1 A State upon the Sea
+" Liaodong has mountains and sea to its west, safe while the central plain is in trouble and in danger when it is not. Some of the officers ask to leave Liaoxi alone, turn to the lands east of the sea, rule Goguryeo and the Three Han, and make the sea a moat.
++ The Sea for a Moat
+* e2 The Land of Goguryeo
+" Goguryeo lies a thousand li east of Liaodong with its capital below Hwando. It is some two thousand li across with thirty thousand households, all high mountains and deep valleys, and its people are quick to anger and fond of raiding.
+? Hold Gungnae, or have a vassal
++ The Army at Hwando
+* e3 The Shipyards of Tajin
+" Tajin is at the southern tip of Liaodong, where the merchant ships of Wu and Yue lie at anchor. A hundred large ships are now built with timber from the Changbai hills, and good seamen from Donglai and Lelang are hired as a fleet.
++ The Ships of Tajin
+* e4 The League of the Three Han
+" The chiefs of the Han states once flared up and attacked the camp at Giri in Daifang, and the Administrator Gong Zun was killed. Now that the troops of Liaodong draw near, the states of Mahan and Jinhan make a league again.
++ Seals for the Chiefs
+- The Han and Ye Grow Strong
+* z3 The State East of the Sea
+" The Gongsun give up the titles of the central plain and found a state on Liaodong, Lelang, Daifang and the old land of Goguryeo, named Haidong, East of the Sea. Its people are Han, Maek, Samhan and Ye, and its ships go to every quarter.
++ The State East of the Sea
+== The Liao and the Sea | Sea lanes, passes and the campaigns beyond
+* f1 The Armory at Xiangping
+" Liaodong has iron, and Han kept offices for iron and salt at Pingguo. Their craftsmen are now brought together at Xiangping to mend armor and lay up bows and crossbows against alarms on any side.
++ The Iron of Pingguo
+* f2 Ships from the South
+" Wu sent the general Zhou He and the colonel Pei Qian to Liaodong with a hundred ships to trade brocade and tortoiseshell for horses. On the way home a storm caught them off Mount Cheng, Tian Yu fell on them, and Zhou He was killed.
+1 Trade horses for brocade | The Wu Trade
+2 Keep the ships and the men | Shipwrights of Wu
+* f3 Arrows of the Yilou
+" The Yilou live over a thousand li northeast of Buyeo by the great sea. Their bows are four feet long, their arrows of thorn wood a foot and eight inches, with heads of green stone. This was the old land of the Sushen. They shoot well, and with poison on the arrow a man who is hit always dies.
++ Thornwood Arrows
+* f4 The Liaoxi Corridor
+" West from Xiangping and south along the coast run the roads of Lulong and Liucheng. In summer and autumn they are under water, “too shallow for boats, too deep for carts and horses.” With Liaoxi in hand one may hold or attack.
++ The Coast Road
+* f5 Refugees by Sea
+" In the troubles of the central plain boat after boat brought the people of Qing to Liaodong. Wang Lie lived there and taught people what was right, and traders did not dare to cheat. Gongsun Du treated him as a brother and asked his advice on government.
++ Refuge in Liaodong
+* f6 The Army of Liaodong
+" Liaodong has tens of thousands of fighting men, with horsemen of Goguryeo, Buyeo and the Wuhuan among them. The land is far and the army small. Once inside the passes it cannot sit long under strong walls, and should first take the horses of Yan and Dai.
++ An Army of Many Peoples
+* f7 Inside the Passes
+" Ji stands in the middle of You with the lands beyond the wall to the north and Ji Province to the south. Whoever holds it opens all the roads of Yan and Zhao, and Liaodong is no longer a commandery in a corner of the sea.
++ The Gate of Yan
+* f8 Two Lands Far Apart
+" Now that the Gongsun are in the central plain, the old men of Liaodong long for home and the newly joined do not obey. Xiangping is two thousand li from Ji Province, and a letter there and back takes a month or more.
++ Two Capitals
+- Longing for Home
+* z8 From a Corner of the Sea
+" From one commandery in a corner of the sea the Gongsun come to hold the empire. The historians record the stone at Yanli and add that at first there was only the thought of a safe place, and that no one had looked so far.
+? Hold the number of commanderies required for unification
++ Begun in a Corner of the Sea
+* z9 Peace on the Liao
+" For more than fifty years the Gongsun hold Liaodong, untouched by war, and its people increase every year. Scholars cross the sea from the central plain, and after some generations the sound of study in Xiangping is like that of Qi and Lu.
++ The Gongsun guard the Liao and the sea and look west no more
++ Peace on the Liao
+V Gongsun Du put to death more than a hundred great houses, and after that no one in Liaodong spoke against him.
+V Gongsun Du sacrificed to Heaven and Earth with all the rites of an emperor.
+V Yuan Shang and his brother died in Liaodong, and their heads were sent to Ye.
+V The Gongsun were Kings of Yan and took the era name Shaohan.
+V The Gongsun founded a state east of the sea, and their fleet went between the Han states and Wa.

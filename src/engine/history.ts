@@ -1,15 +1,18 @@
 // 史实与演义事件（官渡之后）：按局势改写。条件看的是“谁在哪、谁还活着、谁和谁打仗”，
 // 而不是固定的年份；人物不在、地盘易手，事件就不发生或换一种说法。标“演义”的是《三国演义》的名场面。
-import { borders, canDeclare, declareWar, defect, makeAlliance, makePeace, power, setAdvisor, setGeneral } from './diplo';
+import { setOwner } from './land';
+import { canDeclare, declareWar, makeAlliance, makePeace } from './diplo';
 import type { FacSpec } from '../data/scenarios';
 import { active, addMod, alive, anfu, claim, type EventDef, facOf, hurtPct, largest, owns, ruledBy, tell, tellWorld } from './evkit';
 import { junOf, raise, transfer } from './factions';
-import { heirCandidates, kill, makeVassal, seats, stateName } from './life';
+import { kill, makeVassal, stateName } from './life';
 import { crossing, neighbors } from './map';
 import type { Army, FacId, GameState } from './types';
 import { allied, armiesAt, armiesOf, atWar, char, countiesOf, county, facName, log, rand, rel, size, turnOf, yearOf } from './util';
 import { eliminate } from './war';
-import { refreshName } from './names';
+import { borders, power, seats } from './facts';
+import { defect, setAdvisor, setGeneral } from './posts';
+import { heirCandidates } from './family';
 
 // —— 小工具 ——
 const year = (st: GameState) => yearOf(st.turn);
@@ -28,7 +31,7 @@ export function cede(st: GameState, id: string, to: FacId) {
     const back = near(st, old, id);
     if (back) { a.loc = back.id; a.order = { k: 'hold' }; } else st.armies = st.armies.filter((x) => x !== a);
   }
-  c.owner = to; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
+  setOwner(st, c, to); c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
   const fo = st.facs[old];
   if (fo?.alive) {
     const rest = countiesOf(st, old);
@@ -100,19 +103,19 @@ export const HISTORY: EventDef[] = [
       && !atWar(st, 'liubei', 'liubiao') && owns(st, 'liubiao', 'xinye') && rel(st, 'liubei', 'liubiao').opinion > -30,
     make: (st, f) => f === 'liubiao' ? {
       title: '刘备来投', portrait: '刘备',
-      body: '刘备兵败汝南，派孙乾来荆州求援。刘表素闻其名，亲自出城相迎，待为上宾。蔡瑁、蒯越私下进言：刘备是一代枭雄，不可久留。',
+      body: '刘备兵败汝南，遣孙乾至荆州求援。刘表出郊相迎，待以上宾之礼。蔡瑁、蒯越进言，称刘备为当世枭雄，不宜久留。',
       options: [
-        { id: 'take', label: '以新野借之，使北拒曹操', effects: ['新野归刘备，与刘备结盟', '刘备替你守北门', '蔡瑁忠诚 −10'] },
-        { id: 'gift', label: '赠以钱粮，请往别处', effects: ['粮 −60，刘备好感 +10'] },
+        { id: 'take', label: '借予新野，使其北拒曹操', effects: ['新野归刘备，与刘备结盟', '北境由刘备防守', '蔡瑁忠诚 −10'] },
+        { id: 'gift', label: '赠以钱粮，请往他处', effects: ['粮 −60，刘备好感 +10'] },
         { id: 'refuse', label: '婉言谢绝', effects: ['刘备好感 −30'] },
       ],
     } : {
       title: '南依刘表', portrait: '刘表',
-      body: '汝南难守，曹操亲征在即。刘表遣使相迎，愿把新野一县借给你屯兵，在北面抵挡曹操。',
+      body: '汝南难守，曹操即将亲征。刘表遣使相迎，愿借新野一县供刘备屯兵，在北面抵御曹操。',
       options: [
-        { id: 'take', label: '南投刘表，屯驻新野', effects: ['得新野县城，与刘表结盟', '各军移驻新野，粮 +80，新募 1.5 营', '刘表帐下蔡瑁等人心生忌惮'] },
-        { id: 'xu', label: '只求钱粮，不肯寄人篱下', effects: ['粮 +60，名望 +3'] },
-        { id: 'refuse', label: '留在原地，独力支撑', effects: ['全军士气 +8', '刘表好感 −30'] },
+        { id: 'take', label: '南投刘表，屯驻新野', effects: ['得新野县城，与刘表结盟', '各军移驻新野，粮 +80，新募 1.5 营', '刘表部下蔡瑁等心生忌惮'] },
+        { id: 'xu', label: '只求钱粮，不依附刘表', effects: ['粮 +60，名望 +3'] },
+        { id: 'refuse', label: '留驻原地，独力支撑', effects: ['全军士气 +8', '刘表好感 −30'] },
       ],
     },
     apply: (st, f, opt) => {
@@ -138,9 +141,9 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => f !== 'cao' && alive(st, 'cao') && year(st) >= 205 && char(st, 'zhugeliang')?.status === 'free' && char(st, 'caocao')?.status === 'active',
     make: () => ({
       title: '徐庶辞行', portrait: '徐庶',
-      body: '曹操得了徐庶的母亲，写信召他。徐庶指着心口说：“本想与将军共图王霸之业，凭的就是这方寸之心。如今老母被擒，方寸已乱，留下也无益，就此告别。”临行，举荐南阳诸葛亮。',
+      body: '曹操获徐庶之母，致书相召。徐庶向刘备辞行：“本欲与将军共图王霸之业者，以此方寸之地也。今已失老母，方寸乱矣，无益于事，请从此别。”临行举荐南阳诸葛亮。',
       options: [
-        { id: 'let', label: '洒泪相送', effects: ['徐庶北去', '他荐了卧龙：三顾茅庐的花费减半'] },
+        { id: 'let', label: '洒泪相送', effects: ['徐庶北去', '徐庶举荐诸葛亮：三顾茅庐花费减半'] },
         { id: 'keep', label: '强留徐庶', effects: ['徐庶留下，忠诚 −35', '大义 −3'] },
       ],
     }),
@@ -157,11 +160,11 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => year(st) >= 198 && alive(st, 'wuhuan') && !st.facs.wuhuan.overlord && !allied(st, f, 'wuhuan') && (borders(st, f, 'wuhuan') || countiesOf(st, f).some((c) => c.zhou === '幽州')),
     make: (st, f) => ({
       title: '北征乌桓', portrait: '蹋顿',
-      body: `${st.fired.includes('yuanshao_death') && f !== 'yuan' ? '袁氏余党北逃乌桓，' : ''}蹋顿屡犯边境，幽、冀百姓被掳去十余万户。${active(st, 'guojia', f) ? '郭嘉说：“胡人仗着路远，必不设防。趁其无备，突然袭击，可一举破之。兵贵神速。”' : '诸将多以为远征劳师，不如固守。'}`,
+      body: `${st.fired.includes('yuanshao_death') && f !== 'yuan' ? '袁氏余部北投乌桓。' : ''}乌桓单于蹋顿屡犯边境，掳走幽、冀百姓十余万户。${active(st, 'guojia', f) ? '郭嘉进言：“胡恃其远，必不设备。因其无备，卒然击之，可破灭也。”' : '诸将多以远征劳师为由，主张固守。'}`,
       options: [
-        { id: 'raid', label: '出卢龙塞，奔袭柳城', effects: ['粮 −150', '胜算七成：斩蹋顿，得其王庭，马 +20；余部归附，为你附庸', '失利则主力折损 2 营、士气 −20', active(st, 'guojia', f) ? '郭嘉随军，水土不服，可能病逝' : ''].filter(Boolean) },
-        { id: 'he', label: '开互市，约为婚姻', effects: ['钱 −120，马 +10', '与乌桓罢兵，好感 +40'] },
-        { id: 'wait', label: '北地苦寒，暂且罢兵', effects: ['乌桓仍为边患：幽、冀诸郡民心 −5'] },
+        { id: 'raid', label: '出卢龙塞，奔袭柳城', effects: ['粮 −150', '胜算七成：斩蹋顿，得其王庭，马 +20；余部归附，成为附庸', '失利则主力折损 2 营、士气 −20', active(st, 'guojia', f) ? '若郭嘉随军，水土不服，可能病逝' : ''].filter(Boolean) },
+        { id: 'he', label: '开互市，缔结婚姻', effects: ['钱 −120，马 +10', '与乌桓罢兵，好感 +40'] },
+        { id: 'wait', label: '北地苦寒，暂不出兵', effects: ['乌桓仍为边患：幽、冀诸郡民心 −5'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -189,10 +192,10 @@ export const HISTORY: EventDef[] = [
     when: (st) => ruledBy(st, 'caocao') === 'cao' && year(st) >= 207,
     make: () => ({
       title: '华佗', portrait: '华佗',
-      body: '曹操患头风，每次发作，心烦目眩。华佗为他针灸，针到病除。华佗离家久了想回去，借口妻子有病，一去不返。曹操屡次写信催促，又令郡县遣送，华佗自恃医术，仍不肯动身。',
+      body: '曹操素患头风，发作时心乱目眩，华佗施针后即可缓解。华佗以妻病为由告假还乡，曹操屡次致书催促，又令郡县遣送，华佗仍不肯动身。',
       options: [
-        { id: 'kill', label: '收付狱中，考竟', effects: ['华佗死于狱中', '曹操寿数照旧'] },
-        { id: 'keep', label: '厚礼留之，专视头风', effects: ['钱 −60', '曹操可多活两三年'] },
+        { id: 'kill', label: '收押下狱，依法考竟', effects: ['华佗死于狱中', '曹操寿数不变'] },
+        { id: 'keep', label: '厚礼留用，专治头风', effects: ['钱 −60', '曹操寿数延长两至三年'] },
       ],
     }),
     apply: (st, f, opt) => { if (opt === 'keep') { st.facs.cao.coin -= 60; const c = char(st, 'caocao'); if (c) c.dies += 3; } else log(st, '华佗死于狱中'); },
@@ -207,11 +210,11 @@ export const HISTORY: EventDef[] = [
       const T = threatTo(st, 'liubiao');
       return {
         title: '刘表病逝', portrait: '刘表', data: { T: T ?? '' },
-        body: `刘表病重，背上生疮而死。蔡瑁、张允要立次子刘琮，长子刘琦被派去做江夏太守。${T ? `此时${facName(st, T)}兵临襄阳，蒯越、傅巽等劝刘琮举州投降。` : ''}`,
+        body: `刘表背疽发作，病重而卒。蔡瑁、张允拥立次子刘琮，长子刘琦出任江夏太守。${T ? `${facName(st, T)}兵临襄阳，蒯越、傅巽等劝刘琮举州归降。` : ''}`,
         options: [
           { id: 'cong', label: '立次子刘琮', effects: ['刘琮继位，蔡瑁、蒯越一派拥戴', '刘琦不服：五成可能据江夏自立'] },
           { id: 'qi', label: '立长子刘琦', effects: ['刘琦继位，名正言顺：大义 +5', '蔡瑁、蒯越忠诚 −25'] },
-          ...(T ? [{ id: 'yield', label: '刘琮举州归降', effects: [`襄阳和水军归${facName(st, T)}，蔡瑁、蒯越等随降`, '江陵和荆南诸郡各自观望，成无主之地', '刘琦不降，你以他为主，据江夏再起'] }] : []),
+          ...(T ? [{ id: 'yield', label: '刘琮举州归降', effects: [`襄阳和水军归${facName(st, T)}，蔡瑁、蒯越等随降`, '江陵与荆南诸郡观望未附，归于无主', '刘琦不降，由刘琦继任，据江夏再起'] }] : []),
         ],
       };
     },
@@ -239,8 +242,8 @@ export const HISTORY: EventDef[] = [
         spawn(st, T, at, Math.min(8, Math.max(2, fleet * 0.5)), 0, 1, active(st, 'caimao', T) ? 'caimao' : undefined);
         st.flags.jingSurrender = T;
         claim(st, T, ['nanjun', 'jiangling', 'wuling', 'changsha', 'guiyang', 'lingling'].filter((j) => st.counties.some((c) => c.jun === j)));
-        log(st, `刘琮以襄阳降${facName(st, T)}，荆州诸郡各自观望`);
-        tell(st, T, '刘琮举州来降', '刘表新丧，刘琮听蔡瑁、蒯越之议，献出襄阳和水军。可是江陵、长沙、武陵、零陵、桂阳各有守将，嘴上说降，城门却都关着；长子刘琦退保江夏，不肯奉命。', '刘琮', ['得襄阳一郡和荆州水军', '江陵、荆南诸郡无主：你已宣称其地，须自己去取']);
+        log(st, `刘琮以襄阳降${facName(st, T)}，荆州诸郡观望未附`);
+        tell(st, T, '刘琮举州来降', '刘表新丧，刘琮从蔡瑁、蒯越之议，献襄阳与水军归降。江陵、长沙、武陵、零陵、桂阳各有守将，尚未奉命；长子刘琦退保江夏，不从其议。', '刘琮', ['得襄阳一郡和荆州水军', '江陵、荆南诸郡归于无主：已宣称其地，须自行攻取']);
         if (F.alive) {
           F.capital = countiesOf(st, 'liubiao').find((c) => c.kind === 'seat')?.id ?? countiesOf(st, 'liubiao')[0]?.id ?? F.capital;
           if (!armiesOf(st, 'liubiao').length) spawn(st, 'liubiao', F.capital, 4, 0, 1, F.ruler);
@@ -248,7 +251,7 @@ export const HISTORY: EventDef[] = [
           if (alive(st, 'liubei') && !atWar(st, 'liubei', 'liubiao')) makeAlliance(st, 'liubei', 'liubiao');
         }
         for (const o of ['liubei', 'sunce']) if (alive(st, o) && o !== T) anfu(st, o, '荆州', 12);
-        if (![T, 'liubiao'].includes(st.player)) tellWorld(st, '荆州分崩', `刘表病死，刘琮以襄阳降${facName(st, T)}，刘琦据江夏不从。江陵的军资堆积如山，荆南四郡没了主人，谁先到，便是谁的。`, '刘琮', [], ['liubei', 'sunce'].includes(st.player) || countiesOf(st, st.player).some((c) => c.zhou === '荆州'));
+        if (![T, 'liubiao'].includes(st.player)) tellWorld(st, '荆州分崩', `刘表病逝，刘琮以襄阳降${facName(st, T)}，刘琦据江夏不从。江陵储有大量军资，荆南四郡归于无主。`, '刘琮', [], ['liubei', 'sunce'].includes(st.player) || countiesOf(st, st.player).some((c) => c.zhou === '荆州'));
         return;
       }
       // 立刘琮：刘琦可能据江夏自立
@@ -269,11 +272,11 @@ export const HISTORY: EventDef[] = [
     when: (st) => !!st.flags.jingSurrender && alive(st, String(st.flags.jingSurrender)) && st.flags.jingSurrender !== 'liubei' && ruledBy(st, 'liubei') === 'liubei' && sitesIn(st, 'liubei', JING_N).length > 0 && countiesOf(st, 'liubei').length <= 6,
     make: (st) => ({
       title: '长坂坡', portrait: '赵云',
-      body: `刘琮投降，${facName(st, String(st.flags.jingSurrender))}以精骑五千急追，一日一夜奔袭三百余里，追到当阳长坂。随刘备南逃的荆州百姓十余万，辎重数千车，一天只能走十几里。`,
+      body: `刘琮归降，${facName(st, String(st.flags.jingSurrender))}率精骑五千急追，一日一夜行三百余里，及于当阳长坂。荆州百姓十余万随刘备南行，辎重数千辆，日行仅十余里。`,
       options: [
-        { id: 'people', label: '不忍弃民，携民南渡', effects: ['大义 +10，名望 +10', '主力折损四成', active(st, 'zhaoyun', 'liubei') ? '赵云单骑救主：忠诚 +15' : '', active(st, 'zhangfei', 'liubei') ? '张飞据水断桥，追兵不敢近' : '', '弃荆北诸县，退往江夏；此后三年在荆州招抚更易成'].filter(Boolean) },
-        { id: 'flee', label: '弃民轻骑，抢占江陵', effects: [county(st, 'nanjun').owner === 'none' ? '六成把握：先一步入据江陵，得军资粮 +200、铁 +10' : '江陵已有主，只能退往江夏', '大义 −8', '弃荆北诸县'] },
-        { id: 'stand', label: '据守不退，与敌死战（幻想）', effects: ['不弃一城，全军士气 +15，守城 +20%（4 季）', '追兵即刻开战'] },
+        { id: 'people', label: '携民南渡，不弃百姓', effects: ['大义 +10，名望 +10', '主力折损四成', active(st, 'zhaoyun', 'liubei') ? '赵云救出幼主：忠诚 +15' : '', active(st, 'zhangfei', 'liubei') ? '张飞据水断桥，追兵止步' : '', '放弃荆北诸县，退往江夏；此后三年在荆州招抚更易成'].filter(Boolean) },
+        { id: 'flee', label: '以轻骑先行，抢占江陵', effects: [county(st, 'nanjun').owner === 'none' ? '六成把握：先据江陵，得军资粮 +200、铁 +10' : '江陵已有主，退往江夏', '大义 −8', '放弃荆北诸县'] },
+        { id: 'stand', label: '据城固守，与敌决战（架空）', effects: ['保有全部城邑，全军士气 +15，守城 +20%（4 季）', '追兵即刻开战'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -283,7 +286,7 @@ export const HISTORY: EventDef[] = [
         if (!atWar(st, 'liubei', T)) { const r = rel(st, 'liubei', T); r.war = true; r.ally = false; r.since = st.turn; r.score = 0; }
         for (const a of armiesOf(st, 'liubei')) a.morale = Math.min(100, a.morale + 15);
         addMod(st, 'liubei', 'def+', '背水死守', 4);
-        log(st, '刘备不退，据城死守');
+        log(st, '刘备不退，据城固守');
         return;
       }
       const north = sitesIn(st, 'liubei', JING_N).map((c) => c.id);
@@ -318,14 +321,14 @@ export const HISTORY: EventDef[] = [
     },
     make: (st, f) => f === 'sunce' ? {
       title: '孙刘联盟', portrait: '鲁肃', data: { T: northPower(st)! },
-      body: `${facName(st, northPower(st)!)}${northPower(st) === 'cao' ? '致书孙权：“如今我练水军八十万，正要与将军在吴地一同打猎。”' : '大军南下，兵临江汉。'}张昭等人劝孙权投降。${active(st, 'lusu', 'sunce') ? '鲁肃' : '诸将'}${active(st, 'zhouyu', 'sunce') ? '、周瑜' : ''}力主抗战，${active(st, 'zhugeliang', 'liubei') ? '诸葛亮' : '刘备的使者'}也过江来游说。`,
+      body: `${facName(st, northPower(st)!)}${northPower(st) === 'cao' ? '致书孙权：“今治水军八十万众，方与将军会猎于吴。”' : '大军南下，兵临江汉。'}张昭等劝孙权归降。${active(st, 'lusu', 'sunce') ? '鲁肃' : '诸将'}${active(st, 'zhouyu', 'sunce') ? '、周瑜' : ''}力主抗战，${active(st, 'zhugeliang', 'liubei') ? '诸葛亮' : '刘备的使者'}亦过江陈说。`,
       options: [
         { id: 'ally', label: '联刘抗北', effects: ['与刘备结盟', atWar(st, 'sunce', northPower(st)!) ? '继续交战' : `与${facName(st, northPower(st)!)}开战`] },
         { id: 'yield', label: '遣使迎降', effects: [`与${facName(st, northPower(st)!)}好感 +40，交战则议和`, '名望 −15，大义 −10', '刘备好感 −30'] },
       ],
     } : {
       title: '舌战群儒', portrait: '诸葛亮', data: { T: northPower(st)! },
-      body: '北军南下，荆州已失。诸葛亮请命：“事情紧急，请让我去向孙将军求救。”于是与鲁肃同往柴桑。（演义：舌战群儒，智激周瑜）',
+      body: '北军南下，荆州已失。诸葛亮进言：“事急矣，请奉命求救于孙将军。”遂与鲁肃同往柴桑。',
       options: [
         { id: 'ally', label: `遣${active(st, 'zhugeliang', 'liubei') ? '诸葛亮' : '孙乾'}过江`, effects: [`约${active(st, 'zhugeliang', 'liubei') ? '九' : '七'}成孙权应允，结为同盟`] },
         { id: 'yield', label: '不必求人', effects: ['无事'] },
@@ -335,7 +338,7 @@ export const HISTORY: EventDef[] = [
       const T = String(ev.data?.T ?? 'cao');
       if (f === 'liubei') {
         if (opt !== 'ally') return;
-        if (rand(st) > (active(st, 'zhugeliang', 'liubei') ? 0.9 : 0.7)) { log(st, '孙权犹豫不决，未许结盟'); return; }
+        if (rand(st) > (active(st, 'zhugeliang', 'liubei') ? 0.9 : 0.7)) { log(st, '孙权未能决断，结盟未成'); return; }
       }
       if (opt === 'ally') {
         makeAlliance(st, 'sunce', 'liubei');
@@ -361,16 +364,16 @@ export const HISTORY: EventDef[] = [
       const old = active(st, 'huanggai', 'sunce') || active(st, 'zhouyu', 'sunce');
       return f === 'sunce' ? {
         title: '赤壁', portrait: '黄盖', data: { a: a.id },
-        body: `${facName(st, a.fac)}${Math.round(size(a))}营屯在${county(st, a.loc).name}，战船首尾相连。${active(st, 'huanggai', 'sunce') ? '黄盖说：“敌众我寡，难以久持。但看曹军战船首尾相连，可以火攻破之。”' : '诸将请用火攻。'}`,
+        body: `${facName(st, a.fac)}${Math.round(size(a))}营屯于${county(st, a.loc).name}，战船首尾相接。${active(st, 'huanggai', 'sunce') ? '黄盖进言：“今寇众我寡，难与持久。然观操军船舰首尾相接，可烧而走也。”' : '诸将建议火攻。'}`,
         options: [
           { id: 'fire', label: active(st, 'huanggai', 'sunce') ? '用黄盖诈降，火攻' : '火攻', effects: [`约${active(st, 'zhouyu', 'sunce') ? '八' : '六'}成成功：敌军这支军团折损六成、士气尽丧`, '失败则黄盖战死'] },
           { id: 'hold', label: '坚守江东', effects: ['无事'] },
         ],
       } : {
         title: '赤壁', portrait: '庞统', data: { a: a.id },
-        body: `大军顺江东下，与孙刘联军遇于赤壁。北方士卒不习水战，多生疾疫。有人献计，以铁环连锁战船，使人马如履平地。${active(st, 'guojia') ? '' : '（郭嘉已不在了。）'}`,
+        body: `大军顺江东下，与孙刘联军相遇于赤壁。北方士卒不习水战，军中疫病流行。有人建议以铁索连接战船，以减轻颠簸。${active(st, 'guojia') ? '' : '（郭嘉已故。）'}`,
         options: [
-          { id: 'chain', label: '连锁战船', effects: ['渡江作战 +20%（8 季）', old ? '东吴有善水战的老将，极可能遭火攻：这支军团折损六成' : '东吴似乎无人能用火攻'] },
+          { id: 'chain', label: '连锁战船', effects: ['渡江作战 +20%（8 季）', old ? '东吴有善水战的老将，极可能遭火攻：这支军团折损六成' : '东吴暂无善用火攻之将'] },
           { id: 'spread', label: '分营驻扎，徐图进取', effects: ['疾疫：这支军团折损 15%'] },
           { id: 'back', label: '引军北还', effects: ['军团退回后方', '名望 −5'] },
         ],
@@ -388,8 +391,8 @@ export const HISTORY: EventDef[] = [
         st.facs.sunce.prestige += 20;
         addMod(st, T, 'morale-', '赤壁新败', 6);
         st.flags.chibi = 'fire';
-        log(st, `赤壁一把大火，${facName(st, T)}大败北还`);
-        tell(st, T, '赤壁大败', '当时东南风正急，黄盖领十艘战船，装满干柴枯草，浇上油脂，假称来降。离北军二里多时，各船同时点火，火猛风急，船如离弦之箭，冲进北军船阵，把战船烧个精光，大火一直烧到岸上营寨。', '黄盖', ['这支军团折损六成，退回后方', '名望 −20']);
+        log(st, `赤壁之战，${facName(st, T)}败退北还`);
+        tell(st, T, '赤壁大败', '时东南风急，黄盖率船十艘，载燥荻枯柴，灌以膏油，伪称来降。距北军二里余，诸船同时举火，火烈风猛，北军战船尽焚，并延烧岸上营寨。', '黄盖', ['这支军团折损六成，退回后方', '名望 −20']);
       };
       if (f === 'sunce') {
         if (opt !== 'fire') return;
@@ -415,18 +418,18 @@ export const HISTORY: EventDef[] = [
     when: (st) => st.flags.chibi === 'fire' && active(st, 'guanyu', 'liubei') && ruledBy(st, 'caocao') === 'cao',
     make: () => ({
       title: '华容道', portrait: '关羽',
-      body: '（演义）曹操败走华容道，人困马乏，正遇关羽带五百刀手拦在路上。曹操亲自欠身相求：“将军还记得过五关、斩六将的时候吗？”关羽是个义重如山的人……',
+      body: '曹操兵败，取道华容北还，人马疲敝，关羽率五百校刀手截其去路。曹操昔日曾厚待关羽，请求放行。（据《三国演义》）',
       options: [
-        { id: 'take', label: '擒杀曹操', effects: ['胜算四成：擒杀曹操（曹氏由储君接位，与你结下血仇）', '关羽忠诚 −10'] },
-        { id: 'free', label: '念旧恩，义释曹操', effects: ['与曹氏好感 +30', '关羽忠诚 +10，名望 +5'] },
+        { id: 'take', label: '擒杀曹操', effects: ['胜算四成：擒杀曹操（曹氏由储君继位，两家结仇）', '关羽忠诚 −10'] },
+        { id: 'free', label: '念其旧恩，放行', effects: ['与曹氏好感 +30', '关羽忠诚 +10，名望 +5'] },
       ],
     }),
     apply: (st, f, opt) => {
       if (opt === 'free') { rel(st, 'liubei', 'cao').opinion += 30; loyUp(st, 'guanyu', 10); st.facs.liubei.prestige += 5; return; }
       loyUp(st, 'guanyu', -10);
       const c = char(st, 'caocao');
-      if (c && rand(st) < 0.4) kill(st, c, '于华容道被关羽所杀', false, 'liubei');
-      else log(st, '曹操自华容道逃脱');
+      if (c && rand(st) < 0.4) kill(st, c, '于华容道为关羽所杀', false, 'liubei');
+      else log(st, '曹操自华容道脱身');
     },
     ai: (st) => (rand(st) < 0.8 ? 'free' : 'take'),
   },
@@ -439,19 +442,19 @@ export const HISTORY: EventDef[] = [
       const p = active(st, 'lusu', 'sunce') ? 75 : 35;
       return f === 'sunce' ? {
         title: '借荆州', portrait: '鲁肃',
-        body: `刘备到京口见孙权，求领荆州。${active(st, 'zhouyu', 'sunce') ? '周瑜上书，请把刘备留在吴地，多建宫室、多送美女珍玩，消磨他的志气。' : ''}${active(st, 'lusu', 'sunce') ? '鲁肃劝孙权借地给他，共同抵御曹操。' : ''}`,
+        body: `刘备至京口会见孙权，请求都督荆州。${active(st, 'zhouyu', 'sunce') ? '周瑜上疏，建议将刘备留居吴地，盛筑宫室，多其美女玩好，以分其志。' : ''}${active(st, 'lusu', 'sunce') ? '鲁肃建议借地予刘备，共拒曹操。' : ''}`,
         options: [
-          { id: 'lend', label: '借南郡与刘备', effects: ['南郡（江陵）、公安归刘备', '刘备好感 +30，名望 −5', '日后可以索还'] },
-          ...(owns(st, 'sunce', 'gongan') ? [{ id: 'half', label: '只借公安，江陵自守', effects: ['公安归刘备', '刘备好感 +10'] }] : []),
+          { id: 'lend', label: '借南郡与刘备', effects: ['南郡（江陵）、公安归刘备', '刘备好感 +30，名望 −5', '日后可索还'] },
+          ...(owns(st, 'sunce', 'gongan') ? [{ id: 'half', label: '仅借公安，江陵自守', effects: ['公安归刘备', '刘备好感 +10'] }] : []),
           { id: 'keep', label: '不借', effects: ['刘备好感 −25'] },
         ],
       } : {
         title: '借荆州', portrait: '孙权',
-        body: '赤壁之后，荆州诸郡多被东吴占去，刘备地少，难以安置军民，想去京口见孙权，求借南郡。',
+        body: '赤壁战后，荆州诸郡多归东吴，刘备辖地狭小，不足以安置部众，拟往京口会见孙权，求借南郡。',
         options: [
-          { id: 'lend', label: '亲往京口求借', effects: [`约${p / 10}成孙权应允：南郡、公安归你`, '日后孙权会来索还'] },
-          { id: 'half', label: '遣鲁肃的旧交代为说合', effects: ['钱 −60', '只求公安一县，多半能成'] },
-          { id: 'keep', label: '寄人篱下，不如自取荆南', effects: ['名望 +5，宣称荆南诸郡'] },
+          { id: 'lend', label: '亲往京口商借', effects: [`约${p / 10}成可能获准：南郡、公安归属本方`, '日后孙权将索还'] },
+          { id: 'half', label: '请鲁肃从中斡旋', effects: ['钱 −60', '仅求公安一县，成功可能较大'] },
+          { id: 'keep', label: '不求借地，自取荆南', effects: ['名望 +5，宣称荆南诸郡'] },
         ],
       };
     },
@@ -481,16 +484,16 @@ export const HISTORY: EventDef[] = [
     when: (st) => year(st) >= 209 && year(st) <= 222 && alive(st, 'sunce') && alive(st, 'liubei') && allied(st, 'sunce', 'liubei') && !rel(st, 'sunce', 'liubei').kin && ruledBy(st, 'liubei') === 'liubei',
     make: (st, f) => f === 'sunce' ? {
       title: '孙刘联姻', portrait: '孙夫人',
-      body: '孙权有些畏惧刘备，把妹妹嫁给他以巩固盟好。（演义：周瑜设美人计，想把刘备骗到东吴扣下，不料吴国太看中了刘备，弄假成真。）',
+      body: '孙权有意以妹妻刘备，以巩固盟好。（《三国演义》称此为周瑜之计，意在将刘备扣留于东吴，后因吴国太应允而成真婚。）',
       options: [
-        { id: 'yes', label: '以妹妻刘备', effects: ['两家联姻：好感 +30', '日后宣战须背弃姻亲（大义 −10）'] },
+        { id: 'yes', label: '以妹妻刘备', effects: ['两家联姻：好感 +30', '日后宣战视为背弃姻亲（大义 −10）'] },
         { id: 'no', label: '不必', effects: ['无事'] },
       ],
     } : {
       title: '东吴招亲', portrait: '孙夫人',
-      body: '孙权遣使，愿把妹妹嫁给刘备，以固盟好。诸将怀疑其中有诈。（演义：赵云带着诸葛亮的三个锦囊随行）',
+      body: '孙权遣使，提议以妹妻刘备，以固盟好。诸将疑其有诈。（《三国演义》：赵云携诸葛亮所授锦囊三个随行）',
       options: [
-        { id: 'yes', label: '过江成亲', effects: ['两家联姻：好感 +30', active(st, 'zhaoyun', 'liubei') ? '赵云护驾，平安归来' : '一成可能被扣留数季（主公不在，名望 −10）'] },
+        { id: 'yes', label: '过江成亲', effects: ['两家联姻：好感 +30', active(st, 'zhaoyun', 'liubei') ? '赵云护行，平安返回' : '一成可能被扣留数季（主公不在，名望 −10）'] },
         { id: 'no', label: '婉拒', effects: ['孙权好感 −10'] },
       ],
     },
@@ -510,13 +513,13 @@ export const HISTORY: EventDef[] = [
     when: (st) => year(st) >= 208 && active(st, 'lvmeng', 'sunce') && ruledBy(st, 'sunquan') === 'sunce',
     make: () => ({
       title: '吴下阿蒙', portrait: '吕蒙',
-      body: '孙权对吕蒙说：“你如今当权管事，不可不学！”吕蒙推说军务繁忙。孙权说：“我难道要你去钻研经书做博士吗？只是让你多读些书，了解往事罢了。”吕蒙这才开始读书。',
+      body: '孙权告诫吕蒙：“卿今当涂掌事，不可不学！”吕蒙以军务繁多推辞。孙权称：“孤岂欲卿治经为博士邪！但当涉猎，见往事耳。”',
       options: [
-        { id: 'study', label: '劝吕蒙读书', effects: ['钱 −30', '吕蒙谋 +3、政 +2：士别三日，即更刮目相待'] },
-        { id: 'no', label: '武人不必读书', effects: ['无事'] },
+        { id: 'study', label: '令吕蒙读书', effects: ['钱 −30', '吕蒙谋 +3、政 +2'] },
+        { id: 'no', label: '不作要求，专务军旅', effects: ['无事'] },
       ],
     }),
-    apply: (st, f, opt) => { if (opt !== 'study') return; const c = char(st, 'lvmeng')!; st.facs.sunce.coin -= 30; c.wit = Math.min(20, c.wit + 3); c.pol = Math.min(20, c.pol + 2); log(st, '吕蒙发奋读书，鲁肃叹道：“你已不再是当年的吴下阿蒙了！”'); },
+    apply: (st, f, opt) => { if (opt !== 'study') return; const c = char(st, 'lvmeng')!; st.facs.sunce.coin -= 30; c.wit = Math.min(20, c.wit + 3); c.pol = Math.min(20, c.pol + 2); log(st, '吕蒙发奋读书，学识渐博。鲁肃与之论事，叹其“非复吴下阿蒙”。'); },
     ai: () => 'study',
   },
   // —— 潼关：割须弃袍 ——
@@ -531,10 +534,10 @@ export const HISTORY: EventDef[] = [
     },
     make: (st) => ({
       title: '潼关', portrait: '马超',
-      body: '马超、韩遂等十路兵马合兵十万，据守潼关。曹操从潼关北渡黄河，马超率步骑万余人来攻，箭如雨下。（演义：曹操割须弃袍，许褚赤膊斗马超。）',
+      body: '马超、韩遂等十部联兵十万，据守潼关。曹操自潼关北渡黄河，马超率步骑万余人来攻，箭如雨下。',
       options: [
-        { id: 'lijian', label: '用贾诩离间马、韩', disabled: active(st, 'jiaxu', 'cao') ? undefined : '需要贾诩', effects: ['马超、韩遂反目：两家开战', '马超所部士气 −30'] },
-        { id: 'fight', label: '正面决战', effects: ['进攻 +10%（4 季）', '一成可能曹操负伤：名望 −5'] },
+        { id: 'lijian', label: '用贾诩之计，离间马超、韩遂', disabled: active(st, 'jiaxu', 'cao') ? undefined : '需要贾诩', effects: ['马超、韩遂反目：两家开战', '马超所部士气 −30'] },
+        { id: 'fight', label: '正面决战', effects: ['进攻 +10%（4 季）', '一成可能：曹操负伤，名望 −5'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -559,19 +562,19 @@ export const HISTORY: EventDef[] = [
       const lb = st.facs[g].ruler === 'liubei';
       return f === 'liuzhang' ? {
         title: lb ? '迎刘备入蜀' : '张松荐外援', portrait: '张松', data: { g },
-        body: `${alive(st, 'zhanglu') ? '张鲁想夺取益州' : '北方强敌窥伺'}，益州上下不安。张松、法正劝你迎${gr}入川作外援；黄权进谏：“若把他当部将对待，他必不满；若以宾客之礼相待，一国容不下两个主人。”从事王累倒吊在州门上死谏。`,
+        body: `${alive(st, 'zhanglu') ? '张鲁有意夺取益州' : '北方强敌窥伺'}，益州人心不安。张松、法正建议迎${gr}入蜀为援。黄权谏阻：“欲以部曲遇之，则不满其心，欲以宾客礼待，则一国不容二君。”从事王累自悬于州门以谏。`,
         options: [
-          { id: 'go', label: `迎${gr}入蜀`, effects: [`${gn}屯葭萌，替你北拒张鲁`, `与${gn}结盟`, '张松、法正可能暗中投向他'] },
-          { id: 'jie', label: '只借兵粮，不许入关', effects: ['钱 −120，加兵 3 营', '黄权忠诚 +5，张松忠诚 −20'] },
+          { id: 'go', label: `迎${gr}入蜀`, effects: [`${gn}屯驻葭萌，在北面抵御张鲁`, `与${gn}结盟`, '张松、法正可能暗中归附对方'] },
+          { id: 'jie', label: '只借兵粮，不许入境', effects: ['钱 −120，加兵 3 营', '黄权忠诚 +5，张松忠诚 −20'] },
           { id: 'no', label: '闭关自守，斥退张松', effects: ['黄权忠诚 +10', '张松、法正忠诚 −30'] },
         ],
       } : {
         title: '张松献图', portrait: '张松', data: { g },
-        body: `益州别驾张松来到荆州，席间故意不提来意，临别才展开一幅西川地图：山川险要、府库钱粮，一一注明。“${st.facs.liuzhang.ruler === 'liuzhang' ? '刘季玉虽有益州，暗弱无能' : '益州之主年老昏聩'}，智能之士，思得明君。”法正也在旁相劝。`,
+        body: `益州别驾张松出使荆州，临别献上西川地图，山川险要与府库钱粮均有标注，并称${st.facs.liuzhang.ruler === 'liuzhang' ? '刘璋暗弱，难守益州' : '益州之主年老昏聩'}，州中智能之士愿得明君。法正亦表示赞同。`,
         options: [
-          { id: 'go', label: '应邀入蜀', effects: ['得葭萌一处落脚；新募 4 营随行', '与益州结盟（日后可背盟取蜀）', '张松、法正为内应'] },
-          { id: 'map', label: '收下地图，厚赠张松', effects: ['钱 −80', '宣称蜀郡、广汉、巴郡，入蜀进攻 +10%（12 季）', '张松忠诚 −30，日后可以策反'] },
-          { id: 'no', label: lb ? '同宗之国，不忍取之' : '无故取人之国，非义也', effects: ['大义 +5，名望 +5'] },
+          { id: 'go', label: '应邀入蜀', effects: ['得葭萌为驻地；新募 4 营随行', '与益州结盟（日后可背盟取蜀）', '张松、法正为内应'] },
+          { id: 'map', label: '收下地图，厚赠张松', effects: ['钱 −80', '宣称蜀郡、广汉、巴郡，入蜀进攻 +10%（12 季）', '张松忠诚 −30，日后可策反'] },
+          { id: 'no', label: lb ? '辞谢，不取同宗之地' : '辞谢，不取无罪之国', effects: ['大义 +5，名望 +5'] },
         ],
       };
     },
@@ -596,11 +599,11 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => st.turn >= Number(st.flags.rushu) + 4 && alive(st, 'liuzhang') && allied(st, f, 'liuzhang') && countiesOf(st, f).some((c) => c.zhou === '益州'),
     make: (st, f) => ({
       title: '葭萌反目', portrait: '刘璋',
-      body: `你屯驻葭萌，广施恩德，收买人心。${active(st, 'zhangsong', 'liuzhang') ? '张松的哥哥张肃怕受牵连，告发了他，张松被杀。' : ''}益州下令各关守将，不许再与你往来。`,
+      body: `大军屯驻葭萌，厚树恩德以收众心。${active(st, 'zhangsong', 'liuzhang') ? '张松之兄张肃恐受牵连，告发其谋，张松被杀。' : ''}益州下令各关守将断绝往来。`,
       options: [
-        { id: 'take', label: '背盟取蜀', effects: ['与益州断盟开战，大义 −5', '法正、孟达等可能来投'] },
-        { id: 'keep', label: st.facs[f].ruler === 'liubei' ? '守盟，不取同宗之地' : '守盟，替他守好北门', effects: ['大义 +5，益州好感 +20'] },
-        { id: 'back', label: '还他葭萌，引兵东归', effects: ['交还葭萌，粮 +150、钱 +100（饯行之礼）', '大义 +10，名望 +8'] },
+        { id: 'take', label: '背盟取蜀', effects: ['与益州断盟开战，大义 −5', '法正、孟达等可能来归'] },
+        { id: 'keep', label: st.facs[f].ruler === 'liubei' ? '守盟，不取同宗之地' : '守盟，继续防守北境', effects: ['大义 +5，益州好感 +20'] },
+        { id: 'back', label: '归还葭萌，引兵东归', effects: ['交还葭萌，粮 +150、钱 +100（饯行之礼）', '大义 +10，名望 +8'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -623,11 +626,11 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => alive(st, 'liuzhang') && atWar(st, f, 'liuzhang'),
     make: (st, f) => ({
       title: '取益州', portrait: active(st, 'pangtong', f) ? '庞统' : '法正',
-      body: `你与刘璋兵戎相见。${active(st, 'fazheng', 'liuzhang') || active(st, 'zhangsong', 'liuzhang') ? '张松事泄被杀，法正、孟达等人作内应。' : ''}${active(st, 'pangtong', f) ? '庞统献上中下三策：上策是暗选精兵，昼夜兼程，直袭成都；中策是诱杀关头守将，并其兵，再向成都；下策是退还白帝，徐图后举。（演义：庞统改走小路，在落凤坡中伏。）' : ''}`,
+      body: `刘备与刘璋开战。${active(st, 'fazheng', 'liuzhang') || active(st, 'zhangsong', 'liuzhang') ? '张松事泄被杀，法正、孟达等为内应。' : ''}${active(st, 'pangtong', f) ? '庞统献三策：上策选精兵昼夜兼程，径袭成都；中策诱杀关头守将，并其兵再向成都；下策退还白帝，徐图后举。' : ''}`,
       options: [
-        { id: 'fast', label: '上策：径袭成都', effects: ['进攻 +10%（6 季）', active(st, 'pangtong', f) ? '庞统有五成可能中流矢身亡' : ''].filter(Boolean) },
+        { id: 'fast', label: '上策：径袭成都', effects: ['进攻 +10%（6 季）', active(st, 'pangtong', f) ? '五成可能：庞统中流矢身亡' : ''].filter(Boolean) },
         { id: 'mid', label: '中策：诱杀守将，并其兵', effects: ['葭萌驻军 +3 营', '大义 −4'] },
-        { id: 'slow', label: '下策：稳扎稳打，安抚沿途', effects: ['三年内在益州招抚更易成', '大义 +3'] },
+        { id: 'slow', label: '下策：稳步推进，安抚沿途', effects: ['三年内在益州招抚更易成', '大义 +3'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -652,7 +655,7 @@ export const HISTORY: EventDef[] = [
       && (countiesOf(st, 'liubei').some((c) => c.zhou === '益州') || borders(st, 'liubei', 'zhanglu')),
     make: () => ({
       title: '马超来投', portrait: '马超',
-      body: '马超兵败后投靠张鲁，觉得张鲁不足以共谋大事，心中郁闷。听说刘备围攻成都，便暗中写信请降。',
+      body: '马超兵败后依附张鲁，认为其不足与谋，心怀不满。闻刘备围攻成都，遂密书请降。',
       options: [{ id: 'take', label: '纳之', effects: ['马超来投（勇猛、骑将）', '名望 −5'] }, { id: 'no', label: '拒之', effects: ['无事'] }],
     }),
     apply: (st, f, opt) => {
@@ -671,8 +674,8 @@ export const HISTORY: EventDef[] = [
     who: () => 'cao',
     when: (st) => year(st) >= 210 && st.facs.cao?.rank >= 1 && active(st, 'xunyu', 'cao') && ruledBy(st, 'caocao') === 'cao',
     make: () => ({
-      title: '荀彧之死', portrait: '荀彧',
-      body: '董昭等人以为曹操应进爵国公、加九锡，以表彰功勋，私下征求荀彧的意见。荀彧以为曹操当初起义兵是为匡扶汉室，应当守住忠贞谦退的本分，君子爱人以德，不宜如此。曹操因此心中不快。',
+      title: '荀令君之死', portrait: '荀彧',
+      body: '董昭等认为曹操宜进爵国公、加九锡，以彰殊勋，并密询荀彧。荀彧认为曹操兴义兵以匡朝宁国，当秉忠贞之诚，守退让之实，“君子爱人以德，不宜如此”。曹操因此不满。',
       options: [
         { id: 'box', label: '馈之空器', effects: ['荀彧忧卒', '名望 +5，部下忠诚 −3，大义 −5'] },
         { id: 'respect', label: '以礼相待', effects: ['荀彧忠诚 +10', '名望 −10'] },
@@ -695,7 +698,7 @@ export const HISTORY: EventDef[] = [
     when: (st) => year(st) >= 210 && ruledBy(st, 'caocao') === 'cao' && owns(st, 'cao', 'weijun') && st.facs.cao.coin >= 300,
     make: (st) => ({
       title: '铜雀台', portrait: '铜雀',
-      body: `曹操在邺城西北建铜雀台，高十丈，殿屋百余间。${active(st, 'caozhi', 'cao') ? '台成之日，曹操带诸子登台，命各作一赋，曹植提笔立成，文采斐然。' : ''}`,
+      body: `曹操于邺城西北营建铜雀台，高十丈，有屋百余间。${active(st, 'caozhi', 'cao') ? '台成之日，曹操率诸子登台，令各作赋，曹植援笔立成，文辞可观。' : ''}`,
       options: [
         { id: 'build', label: '起铜雀台', effects: ['钱 −250', '名望 +20', active(st, 'caozhi', 'cao') ? '曹植忠诚 +5' : ''].filter(Boolean) },
         { id: 'no', label: '不兴土木', effects: ['各郡民心 +3'] },
@@ -718,12 +721,12 @@ export const HISTORY: EventDef[] = [
     },
     make: (st, f) => {
       const o = county(st, 'hefei').owner;
-      const body = `${char(st, st.facs.sunce.ruler)?.name ?? '吴军'}亲率大军围合肥。张辽夜募敢从之士，得八百人，椎牛飨将士。平旦，被甲持戟，先登陷阵，杀数十人，斩二将，大呼自名，冲垒入，至权麾下。`;
+      const body = `${char(st, st.facs.sunce.ruler)?.name ?? '吴军'}亲率大军围攻合肥。张辽夜募敢从之士八百人，次日清晨先登陷阵，杀数十人，斩二将，直至敌军麾下。`;
       return f === 'sunce' ? {
         title: '逍遥津', portrait: '张辽', body,
         options: [
-          { id: 'siege', label: '继续围城', effects: ['七成可能大败：这支军团折损三成、士气 −40', '三成可能张辽不敢出，围城如常'] },
-          { id: 'retreat', label: '撤围而还', effects: ['名望 −5', '撤至逍遥津仍有三成遇袭'] },
+          { id: 'siege', label: '继续围城', effects: ['七成可能：大败，这支军团折损三成、士气 −40', '三成可能：张辽不出战，围城如常'] },
+          { id: 'retreat', label: '撤围而还', effects: ['名望 −5', '撤至逍遥津仍有三成可能遇袭'] },
         ],
       } : {
         title: '逍遥津', portrait: '张辽', body,
@@ -743,7 +746,7 @@ export const HISTORY: EventDef[] = [
         hurtPct(a, 0.3); a.morale = Math.max(0, a.morale - 40);
         st.facs[o].prestige += 15; loyUp(st, 'zhangliao', 10);
         st.facs.sunce.prestige = Math.max(0, st.facs.sunce.prestige - 10);
-        log(st, '张辽威震逍遥津，吴军大败');
+        log(st, '张辽于逍遥津大破吴军');
       } else if (f === 'sunce' && opt === 'retreat') { st.facs.sunce.prestige -= 5; const b = near(st, 'sunce', a.loc); if (b) { a.loc = b.id; a.order = { k: 'hold' }; } }
     },
     ai: (st, f) => (f === 'sunce' ? (rand(st) < 0.6 ? 'siege' : 'retreat') : 'siege'),
@@ -755,7 +758,7 @@ export const HISTORY: EventDef[] = [
     when: (st) => year(st) >= 213 && ruledBy(st, 'caocao') === 'cao' && active(st, 'caopi', 'cao') && active(st, 'caozhi', 'cao') && !st.facs.cao.heir,
     make: () => ({
       title: '立嗣之争', portrait: '曹植',
-      body: '曹植才思敏捷，丁仪、杨修为他出谋划策；曹丕则用心经营，克制本性、修饰言行，宫中左右都替他说好话。曹操问贾诩立谁为嗣，贾诩沉默不答。曹操问：“和你说话，为何不答？”贾诩说：“刚才在想事，所以没答。我在想袁绍、刘表父子。”',
+      body: '曹植以才见重，丁仪、杨修为其羽翼；曹丕矫情自饰，宫中左右多为其进言。曹操询问贾诩，贾诩默然，良久答称：“思袁本初、刘景升父子也。”',
       options: [
         { id: 'pi', label: '立曹丕为世子', effects: ['曹丕为储，大义 +3', '曹植忠诚 −10'] },
         { id: 'zhi', label: '立曹植为世子', effects: ['曹植为储，名望 +10', '曹丕忠诚 −25，大义 −10'] },
@@ -775,7 +778,7 @@ export const HISTORY: EventDef[] = [
     when: (st) => ruledBy(st, 'caopi') === 'cao' && active(st, 'caozhi', 'cao'),
     make: () => ({
       title: '七步诗', portrait: '曹植',
-      body: '（演义）曹丕命曹植七步之内作诗一首，作不出就要治罪。曹植应声吟道：“煮豆燃豆萁，豆在釜中泣。本是同根生，相煎何太急！”曹丕面有愧色。',
+      body: '曹丕令曹植七步之内成诗，不成则治罪。曹植应声作成：“煮豆燃豆萁，豆在釜中泣。本是同根生，相煎何太急！”（据《三国演义》）',
       options: [
         { id: 'away', label: '徙封外藩，不使预政', effects: ['曹植不再任官职，忠诚 −15', '大义 −3'] },
         { id: 'amity', label: '兄弟和睦', effects: ['曹植忠诚 +20，大义 +3'] },
@@ -800,8 +803,8 @@ export const HISTORY: EventDef[] = [
       return {
         title: '定军山', portrait: '黄忠', data: { b: b.id, g: g.id },
         body: xhy
-          ? '夏侯渊与刘备军在山下对峙。法正说：“可以出击了。”黄忠居高临下，擂鼓呐喊杀下山去，鼓声震天，欢呼声响彻山谷。'
-          : `${g.name}引兵屯于${county(st, b.loc).name}，与黄忠隔山对峙。部将请战：“可以出击了。”黄忠居高临下，擂鼓呐喊杀下山去，鼓声震天，欢呼声响彻山谷。`,
+          ? '夏侯渊与刘备军在定军山对峙。法正判断时机已到，称“可击矣”。黄忠居高临下，待命出击。'
+          : `${g.name}引兵屯于${county(st, b.loc).name}，与黄忠隔山对峙。黄忠居高临下，待命出击。`,
         options: [
           { id: 'go', label: '令黄忠出击', effects: [xhy ? '胜算七成：阵斩夏侯渊，其军折损两成半、士气 −30' : `胜算七成：阵斩${g.name}，其军折损两成半、士气 −30`, '名望 +15'] },
           { id: 'no', label: '按兵不动', effects: ['无事'] },
@@ -829,9 +832,9 @@ export const HISTORY: EventDef[] = [
       const t = floodTarget(st, f)!;
       return {
         title: '水淹七军', portrait: '关羽', data: { t },
-        body: `秋天，大雨连绵，汉水暴涨，平地水深数丈。${county(st, t).name}的守军扎营在低洼处，关羽乘大船前来攻打。`,
+        body: `入秋后大雨连绵，汉水暴涨，平地水深数丈。${county(st, t).name}守军营于低处，关羽乘大船进攻。`,
         options: [
-          { id: 'flood', label: '乘水势急攻', effects: [`${county(st, t).name}守军折损六成，主将被擒（庞德那样的忠勇之将宁死不降）`, '名望 +20：威震华夏'] },
+          { id: 'flood', label: '乘水势急攻', effects: [`${county(st, t).name}守军折损六成，主将被擒（忠义之将不降而死）`, '名望 +20'] },
           { id: 'no', label: '不为', effects: ['无事'] },
         ],
       };
@@ -864,17 +867,17 @@ export const HISTORY: EventDef[] = [
     },
     make: (st, f) => f === 'sunce' ? {
       title: '白衣渡江', portrait: '吕蒙',
-      body: '关羽北攻樊城，江陵空虚。吕蒙称病回建业，由陆逊接替，陆逊以谦卑的言辞、厚重的礼物使关羽骄傲轻敌。吕蒙把精兵藏在船舱里，让摇橹的人穿白衣、扮成商人，昼夜兼程，把关羽沿江设置的哨所全部拿下。',
+      body: '关羽北攻樊城，江陵守备空虚。吕蒙称病还建业，由陆逊接替，陆逊致书关羽以示谦卑。吕蒙伏精兵于船中，令摇橹者白衣作商贾装束，昼夜兼行，沿江哨所尽被擒获。',
       options: [
-        { id: 'strike', label: '白衣渡江，袭取荆州', effects: ['南郡、公安等地归你，与关羽之主开战', '糜芳、士仁若在，多半开城迎降', '关羽腹背受敌，可能败走麦城'] },
+        { id: 'strike', label: '白衣渡江，袭取荆州', effects: ['南郡、公安等地归属本方，与关羽之主开战', '糜芳、士仁若在，很可能开城归降', '关羽腹背受敌，可能败走麦城'] },
         { id: 'keep', label: '维持盟好', effects: ['好感 +10'] },
       ],
     } : {
       title: '江东异动', portrait: '陆逊',
-      body: '细作来报：东吴吕蒙称病回建业，由年轻的陆逊接替。陆逊写信给关羽，言辞极为谦卑。关羽大为放心，不再提防，把江陵的兵马抽去一部分赶赴樊城。',
+      body: '谍报：吕蒙称病还建业，由陆逊接替。陆逊致书关羽，言辞谦卑，关羽因此放松戒备，抽调部分江陵守军增援樊城。',
       options: [
-        { id: 'guard', label: '分兵回守江陵', effects: ['关羽所部抽 3 营回守南郡', '东吴多半不敢动手'] },
-        { id: 'keep', label: '陆逊孺子，何足虑哉', effects: ['东吴有六成可能袭取江陵'] },
+        { id: 'guard', label: '分兵回守江陵', effects: ['关羽所部抽 3 营回守南郡', '东吴很可能不会出兵'] },
+        { id: 'keep', label: '不以陆逊为虑，维持原议', effects: ['东吴有六成可能袭取江陵'] },
       ],
     },
     apply: (st, f, opt) => {
@@ -894,10 +897,10 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => !!st.facs[f]?.revenge && year(st) >= 214 && st.facs[f].ruler !== 'zhangfei' && rand(st) < 0.25,
     make: (st, f) => ({
       title: '张飞', portrait: '张飞',
-      body: `张飞得知关羽死讯，日夜痛哭，泪湿衣襟。张飞敬重君子却不体恤下人，常鞭打士卒，又把他们留在身边。${char(st, st.facs[f].ruler)?.name ?? '主公'}常告诫他：“你刑罚太重，又天天鞭打士卒，还让他们留在身边，这是取祸之道啊。”`,
+      body: `张飞得知关羽死讯，日夜悲泣。张飞敬重君子而不恤士卒，${char(st, st.facs[f].ruler)?.name ?? '主公'}常告诫：“卿刑杀既过差，又日鞭挝健儿，而令在左右，此取祸之道也。”`,
       options: [
-        { id: 'warn', label: '严令张飞宽待士卒', effects: ['张飞仍有两成可能遭帐下所害'] },
-        { id: 'ignore', label: '急于复仇，不以为意', effects: ['张飞有六成可能被帐下张达、范强所害', '进攻 +10%（4 季）'] },
+        { id: 'warn', label: '严令张飞宽待士卒', effects: ['张飞仍有两成可能为部下所害'] },
+        { id: 'ignore', label: '急于复仇，不加约束', effects: ['六成可能：张飞为帐下张达、范强所害', '进攻 +10%（4 季）'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -925,14 +928,14 @@ export const HISTORY: EventDef[] = [
       const wu = orig ? '吴军' : facName(st, p.a);
       return f === p.a ? {
         title: '火烧连营', portrait: '陆逊', data: { a: p.army.id, A: p.a, B: p.b },
-        body: `${host}连营七百里，屯在${at}一带，扎栅连营。时值盛夏，敌军移营到树林中避暑。陆逊说：“我已想出破敌之法。”于是令士卒各拿一把茅草，以火攻之。`,
+        body: `${host}在${at}一带连营七百里。时值盛夏，敌军移营林中避暑。陆逊称已得破敌之法，令士卒各持茅草一束，以火攻之。`,
         options: [
           { id: 'fire', label: '火烧连营', effects: ['胜算七成：大破敌军，这支军团折损七成，主将可能被擒', '名望 +20'] },
           { id: 'wait', label: '坚守不出', effects: ['无事'] },
         ],
       } : {
         title: '夷陵', portrait: '陆逊', data: { a: p.army.id, A: p.a, B: p.b },
-        body: `大军屯在${at}，${wu}坚守不出，已相持七八个月。时值盛夏，将士苦热，诸将请求移营到林中，依山傍水。`,
+        body: `大军屯于${at}，${wu}坚守不出，已相持七八月。时值盛夏，将士苦热，诸将请求移营林中，依山傍水。`,
         options: [
           { id: 'fire', label: '依山傍林结营', effects: ['陆逊在敌营，七成可能遭火攻：这支军团折损七成'] },
           { id: 'wait', label: '移营平地，严加戒备', effects: ['这支军团士气 −15'] },
@@ -955,7 +958,7 @@ export const HISTORY: EventDef[] = [
       st.facs[A].prestige += 20; loyUp(st, 'luxun', 10);
       if (B === facOf(st, 'liubei')) st.flags.yiling = st.turn;
       log(st, `陆逊火烧连营七百里，${facName(st, B)}大败`);
-      tell(st, B, '夷陵之败', `${facName(st, A)}用火攻连破四十余营，我军土崩瓦解，死者上万。残部弃了辎重，连夜退走。`, '陆逊', ['这支军团折损七成', '名望 −20']);
+      tell(st, B, '夷陵之败', `${facName(st, A)}以火攻连破四十余营，本军溃散，死者数万，余部弃辎重，连夜撤退。`, '陆逊', ['这支军团折损七成', '名望 −20']);
     },
     ai: () => 'fire',
   },
@@ -971,12 +974,12 @@ export const HISTORY: EventDef[] = [
       return {
         title: '白帝托孤', portrait: '刘备', data: { best: best?.id ?? '' },
         body: zg
-          ? `刘备病重，在永安召丞相诸葛亮托付后事：“你的才能十倍于曹丕，必能安定国家，成就大事。我儿若可辅佐，就辅佐他；若他不成器，你可自取。”诸葛亮流泪道：“臣必竭尽全力，忠贞到底，死而后已！”${heir ? `又嘱咐${heir.name}：“你与丞相共事，要待他如父亲一般。”` : ''}`
-          : `刘备病重于永安宫，召群臣托付后事：“勿以恶小而为之，勿以善小而不为。唯有贤德，才能服人。”`,
+          ? `刘备病重，于永安召丞相诸葛亮托以后事：“君才十倍曹丕，必能安国，终定大事。若嗣子可辅，辅之；如其不才，君可自取。”诸葛亮答：“臣敢竭股肱之力，效忠贞之节，继之以死！”${heir ? `又诫${heir.name}：“汝与丞相从事，事之如父。”` : ''}`
+          : `刘备病重于永安宫，召群臣托以后事，遗诏称：“勿以恶小而为之，勿以善小而不为。惟贤惟德，能服于人。”`,
         options: zg ? [
           { id: 'zg', label: '托孤于诸葛亮', effects: ['刘备驾崩，储君继位', '诸葛亮受托孤：忠诚长期 +30，任长史', '大义 +5'] },
           ...(ly ? [{ id: 'two', label: '托孤于诸葛亮、李严', effects: ['刘备驾崩，储君继位', '诸葛亮、李严同受托孤：忠诚长期各 +30', '大义 +3'] }] : []),
-        ] : [{ id: 'best', label: best ? `托孤于${best.name}` : '驾崩', effects: ['刘备驾崩，储君继位', best ? `${best.name}受托孤：忠诚长期 +30` : '无人可托'] }],
+        ] : [{ id: 'best', label: best ? `托付于${best.name}` : '驾崩', effects: ['刘备驾崩，储君继位', best ? `${best.name}受托孤：忠诚长期 +30` : '无人可托'] }],
       };
     },
     apply: (st, f, opt, ev) => {
@@ -998,7 +1001,7 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => year(st) >= 216 && (st.facs[f].rank === 2 || (st.facs[f].rank === 1 && year(st) >= 222)),
     make: (st, f) => ({
       title: '汉帝禅让', portrait: '汉献帝',
-      body: `汉帝见众望都归于${st.facs[f].title ?? facName(st, f)}，于是召集公卿百官，祭告宗庙，派使者捧着玉玺绶带前来禅位。诏书说：“天命已在你身上，望你秉持中道。汉家的天禄就此终结。”`,
+      body: `汉帝以众望归于${st.facs[f].title ?? facName(st, f)}，召集公卿百官，告祭高庙，遣使持节奉玺绶禅位。册文称：“天之历数在尔躬，允执其中，天禄永终。”`,
       options: [
         { id: 'yes', label: '受禅即皇帝位', effects: ['进位为帝，汉亡', '大义 +10'] },
         { id: 'no', label: '三让而不受', effects: ['大义 +5，名望 +10'] },
@@ -1014,7 +1017,7 @@ export const HISTORY: EventDef[] = [
     when: (st) => year(st) >= 218 && alive(st, 'liubei') && (st.facs.liubei.rank >= 1 || seats(st, 'liubei') >= 10) && st.facs.liubei.rank < 3 && (st.flags.emperor === 'gone' || Object.values(st.facs).some((o) => o.alive && o.rank === 3)),
     make: () => ({
       title: '群臣劝进', portrait: '诸葛亮',
-      body: '传闻汉帝遇害，刘备为他发丧，追谥为孝愍皇帝。群臣上书：“曹丕篡位弑君，灭亡汉室……大王应即帝位，承续高祖、光武的基业，天下幸甚。”',
+      body: '传闻汉帝遇害，刘备为之发丧，追谥孝愍皇帝。群臣以曹丕篡位、汉统断绝为由，上书请刘备即帝位，承续高祖、光武之业。',
       options: [
         { id: 'yes', label: '即皇帝位，以续汉统', effects: ['进位为帝，国号汉', '大义 +10'] },
         { id: 'no', label: '服丧，不即帝位', effects: ['大义 +5'] },
@@ -1031,7 +1034,7 @@ export const HISTORY: EventDef[] = [
       && ['ailao', 'gouding', 'zuodu'].some((t) => { const o = county(st, t).owner; return o !== f && (o === 'none' || st.facs[o]?.minor); }),
     make: () => ({
       title: '七擒孟获', portrait: '孟获',
-      body: '南中诸郡纷纷叛乱，孟获素来为夷人、汉人所敬服。马谡说：“南中仗着地险路远，很久不服了。用兵之道，攻心为上，攻城为下；心服为上，兵服为下。”（演义：七擒七纵）',
+      body: '南中诸郡叛乱，孟获为夷汉所服。马谡进言：“用兵之道，攻心为上，攻城为下，心战为上，兵战为下。”',
       options: [
         { id: 'heart', label: '攻心为上，七擒七纵', effects: ['粮 −200，钱 −80', '哀牢、句町、筰都诸部归附', '南中诸郡民心 +25，孟获来投'] },
         { id: 'force', label: '以兵威之', effects: ['南中诸郡民心 −10', '名望 +5'] },
@@ -1057,7 +1060,7 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => year(st) >= 225 && st.facs[f].ruler !== 'zhugeliang' && st.facs[f].ruler !== 'liubei' && alive(st, 'cao') && f !== 'cao' && borders(st, f, 'cao'),
     make: () => ({
       title: '出师表', portrait: '诸葛亮',
-      body: '诸葛亮上表出师：“臣本布衣，躬耕于南阳，在乱世中只求保全性命，不求在诸侯间扬名。先帝不嫌臣出身卑微，屈尊三顾臣于草庐之中……如今南方已定，兵甲已足，当率三军北定中原，兴复汉室，还于旧都。”',
+      body: '诸葛亮上表请求出师：“臣本布衣，躬耕于南阳，苟全性命于乱世，不求闻达于诸侯。……今南方已定，兵甲已足，当奖率三军，北定中原，庶竭驽钝，攘除奸凶，兴复汉室，还于旧都。”',
       options: [
         { id: 'go', label: '准其北伐', effects: ['诸葛亮领最大的军团', '与魏开战（若未开战），进攻 +10%（12 季）', '粮 −150'] },
         { id: 'rest', label: '休养生息', effects: ['各郡民心 +5', '诸葛亮忠诚 −5'] },
@@ -1086,9 +1089,9 @@ export const HISTORY: EventDef[] = [
     },
     make: () => ({
       title: '街亭', portrait: '马谡',
-      body: '诸葛亮出祁山，南安、天水、安定三郡叛魏归蜀。需派一员大将督领前锋，守住街亭。当时魏延、吴懿等老将都在，众人都说应让他们当先锋，诸葛亮却力排众议，提拔了马谡。',
+      body: '诸葛亮出祁山，南安、天水、安定三郡叛魏应汉，前锋须守住街亭。时有魏延、吴懿等宿将，众议皆以为宜用为先锋，诸葛亮违众拔马谡。',
       options: [
-        { id: 'masu', label: '用马谡', effects: ['五成：马谡违亮节度，舍水上山，大败：主力折损三成', '五成：守住街亭，名望 +10'] },
+        { id: 'masu', label: '用马谡', effects: ['五成：马谡违亮节度，舍水上山，大败，主力折损三成', '五成：守住街亭，名望 +10'] },
         { id: 'old', label: '用宿将', effects: ['稳守，无事'] },
       ],
     }),
@@ -1110,10 +1113,10 @@ export const HISTORY: EventDef[] = [
       return {
       title: '空城计', portrait: '诸葛亮',
       body: k
-        ? `（演义）${facName(st, k.foe)}引大军望${county(st, k.loc).name}蜂拥而来。孔明身边别无大将，只有一班文官，城中兵马不过数千。`
-        : `（演义）街亭既失，${active(st, 'simayi') ? '司马懿' : '魏军'}引大军望西城蜂拥而来。孔明身边别无大将，只有一班文官，所引五千兵已分一半先运粮草去了。`,
+        ? `${facName(st, k.foe)}大军逼近${county(st, k.loc).name}。诸葛亮身边并无大将，仅有文官随从，城中兵力不过数千。（据《三国演义》）`
+        : `街亭失守后，${active(st, 'simayi') ? '司马懿' : '魏军'}大军进逼西城。诸葛亮身边并无大将，仅有文官随从，所率五千兵已分一半运送粮草。（据《三国演义》）`,
       options: [
-        { id: 'bluff', label: '大开城门，抚琴城楼', effects: ['胜算八成：敌军疑有伏兵而退，邻近敌军士气 −30，名望 +15', '若被识破：诸葛亮所在军团折损一半'] },
+        { id: 'bluff', label: '大开城门，于城楼抚琴', effects: ['胜算八成：敌军疑有伏兵而退，邻近敌军士气 −30，名望 +15', '若被识破：诸葛亮所在军团折损一半'] },
         { id: 'flee', label: '弃城退兵', effects: ['诸葛亮所在军团士气 −15'] },
       ],
       };
@@ -1135,10 +1138,10 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => st.flags.jieting === 'lost' && active(st, 'masu', f),
     make: () => ({
       title: '挥泪斩马谡', portrait: '马谡',
-      body: '诸葛亮回到汉中，斩马谡以谢众将。蒋琬说：“天下未定就杀掉足智多谋的人，岂不可惜！”诸葛亮流泪道：“孙武之所以能制胜天下，在于执法严明……若连法都废了，还拿什么讨贼！”',
+      body: '诸葛亮还汉中，拟斩马谡以谢众。蒋琬认为“天下未定而戮智计之士，岂不惜乎”。诸葛亮答：“孙武所以能制胜于天下者，用法明也。……若复废法，何用讨贼邪！”',
       options: [
         { id: 'zhan', label: '挥泪斩之', effects: ['马谡伏法', '大义 +5，诸将忠诚 +3'] },
-        { id: 'spare', label: '念其才，赦之', effects: ['马谡忠诚 +15', '诸将忠诚 −5'] },
+        { id: 'spare', label: '惜其才，赦免', effects: ['马谡忠诚 +15', '诸将忠诚 −5'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -1154,9 +1157,9 @@ export const HISTORY: EventDef[] = [
     when: (st) => { const z = char(st, 'zhugeliang')!; return year(st) >= z.dies; },
     make: (st, f) => ({
       title: '星落五丈原', portrait: '诸葛亮',
-      body: `诸葛亮屡次挑战，${active(st, 'simayi') ? '司马懿' : '敌军'}坚守不出。这年八月，诸葛亮病重，死于军中，终年${year(st) - 181}岁。${active(st, 'simayi') && facOf(st, 'simayi') !== f ? '（演义：蜀军调转旗帜、擂响战鼓，似要回击，司马懿急忙退兵，不敢追赶。百姓传言：“死诸葛吓走活仲达。”）' : ''}`,
+      body: `诸葛亮屡次挑战，${active(st, 'simayi') ? '司马懿' : '敌军'}坚守不出。八月，诸葛亮病重，卒于军中，年${year(st) - 181}。${active(st, 'simayi') && facOf(st, 'simayi') !== f ? '（《汉晋春秋》载，蜀军反旗鸣鼓，司马懿不敢追逼，时谚称“死诸葛走生仲达”。）' : ''}`,
       options: [
-        { id: 'secret', label: '秘不发丧，整军而还', effects: ['诸葛亮病逝', '各军安然撤回，邻近敌军士气 −15'] },
+        { id: 'secret', label: '秘不发丧，整军而还', effects: ['诸葛亮病逝', '各军安全撤回，邻近敌军士气 −15'] },
         { id: 'mourn', label: '举军发丧', effects: ['诸葛亮病逝', '大义 +5，本方军团士气 −10'] },
       ],
     }),
@@ -1173,10 +1176,10 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => st.fired.includes('wuzhang') && active(st, 'yangyi', f) && st.facs[f].ruler !== 'weiyan' && st.facs[f].ruler !== 'yangyi',
     make: () => ({
       title: '魏延之乱', portrait: '魏延',
-      body: '诸葛亮死后，长史杨仪整军撤回。魏延不服，抢先领兵南归，烧毁栈道，与杨仪互相上表指责对方谋反，一天之内告急文书接连送到。（演义：“谁敢杀我？”马岱应声斩之。）',
+      body: '诸葛亮死后，长史杨仪整军撤回。魏延不服，率部先行南归，烧毁栈道，与杨仪互相上表指控对方谋反。',
       options: [
-        { id: 'yi', label: '信杨仪：令马岱斩魏延', effects: ['魏延被杀', '杨仪忠诚 +10'] },
-        { id: 'yan', label: '信魏延：黜杨仪为民', effects: ['杨仪被放逐', '魏延忠诚 +15'] },
+        { id: 'yi', label: '信杨仪，令马岱斩魏延', effects: ['魏延被杀', '杨仪忠诚 +10'] },
+        { id: 'yan', label: '信魏延，废杨仪为民', effects: ['杨仪被放逐', '魏延忠诚 +15'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -1192,10 +1195,10 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => year(st) >= 247 && active(st, 'caoshuang', f) && !['simayi', 'caoshuang'].includes(st.facs[f].ruler),
     make: () => ({
       title: '高平陵之变', portrait: '司马懿',
-      body: '大将军曹爽专权，太傅司马懿称病不出。曹爽兄弟陪天子去拜谒高平陵，司马懿趁机关闭城门，领兵占据武库，上奏罢免曹爽兄弟。大司农桓范逃到曹爽营中，劝他护着天子去许昌，召集四方兵马。曹爽犹豫不决，说：“就算罢官，我也不失做个富家翁。”',
+      body: '大将军曹爽专权，太傅司马懿称病不出。曹爽兄弟随天子谒高平陵，司马懿闭城门、据武库，奏免曹爽兄弟。大司农桓范建议奉天子至许昌，征召四方兵马；曹爽犹豫，称“不失为富家翁”。',
       options: [
-        { id: 'yield', label: '曹爽交出兵权', effects: ['曹爽被诛，司马懿专政', '大义 −10', '司马氏日后可能代你而立'] },
-        { id: 'fight', label: '用桓范之计，奉天子讨司马', effects: ['五成：讨平司马懿', '五成：仍归失败，曹爽被诛，大义 −20，司马氏专政'] },
+        { id: 'yield', label: '曹爽交出兵权', effects: ['曹爽被诛，司马懿专政', '大义 −10', '司马氏日后可能代魏而立'] },
+        { id: 'fight', label: '从桓范之计，奉天子讨伐司马懿', effects: ['五成：讨平司马懿', '五成：失败，曹爽被诛，大义 −20，司马氏专政'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -1205,7 +1208,7 @@ export const HISTORY: EventDef[] = [
         kill(st, char(st, 'simayi')!, '兵败被诛');
         for (const id of ['simashi', 'simazhao']) { const c = char(st, id); if (c && c.status === 'active' && c.fac === f) c.loyalty = 10; }
         F.legit = Math.min(100, F.legit + 5);
-        log(st, '桓范之计得行，司马懿兵败被诛');
+        log(st, '桓范之计奏效，司马懿兵败被诛');
         return;
       }
       kill(st, char(st, 'caoshuang')!, '被夷三族');
@@ -1225,10 +1228,10 @@ export const HISTORY: EventDef[] = [
       const s = simaHeir(st, f)!;
       return {
         title: '禅位于晋', portrait: s.name,
-        body: `${s.name}功盖天下，群臣劝${char(st, st.facs[f].ruler)?.name ?? '主上'}禅位。当年尧把天下让给舜，舜又让给禹，天命从来不会永远留在一家。`,
+        body: `${s.name}功高权重，群臣以尧舜禅让为例，劝${char(st, st.facs[f].ruler)?.name ?? '主上'}让位。`,
         options: [
           { id: 'cede', label: '禅位于晋', effects: [`${s.name}成为新主公，国号改为晋`, '大义 +5'] },
-          { id: 'resist', label: '诛除司马氏', effects: ['五成：司马氏伏诛，大义 +10', '五成：反为所弑，司马氏照样即位'] },
+          { id: 'resist', label: '诛除司马氏', effects: ['五成：司马氏伏诛，大义 +10', '五成：反为所弑，司马氏仍然即位'] },
         ],
       };
     },
@@ -1258,9 +1261,9 @@ export const HISTORY: EventDef[] = [
     when: (st, f) => year(st) >= 242 && active(st, 'sunhe', f),
     make: () => ({
       title: '二宫之争', portrait: '孙和',
-      body: '太子孙和与鲁王孙霸争宠，满朝文武分成两派。陆逊上书力陈嫡庶之分，孙权却屡次派人去责备他。',
+      body: '太子孙和与鲁王孙霸争储，朝臣分为两派。陆逊上疏陈嫡庶之分，孙权屡遣使者责备陆逊。',
       options: [
-        { id: 'fei', label: '废太子，赐死鲁王', effects: ['大义 −10，部下忠诚 −8', '陆逊有五成可能愤恚而卒'] },
+        { id: 'fei', label: '废太子，赐死鲁王', effects: ['大义 −10，部下忠诚 −8', '五成可能：陆逊愤恚而卒'] },
         { id: 'keep', label: '坚立太子孙和', effects: ['孙和为储，大义 +3', '附鲁王的三位大臣忠诚 −15'] },
       ],
     }),
@@ -1290,9 +1293,9 @@ export const HISTORY: EventDef[] = [
     },
     make: () => ({
       title: '偷渡阴平', portrait: '邓艾',
-      body: '邓艾从阴平小道穿越七百余里无人之地，凿山开路，架设栈桥。山高谷深，极为艰险，粮草又将耗尽，屡陷绝境。邓艾用毛毡裹住身子，从山崖上滚下。将士们攀着树木、贴着山崖，一个接一个前进。',
+      body: '邓艾自阴平行无人之地七百余里，凿山通道，造作桥阁。山高谷深，粮运将匮，屡濒于危。邓艾以毡自裹，推转而下，将士皆攀木缘崖，鱼贯而进。',
       options: [
-        { id: 'go', label: '偷渡阴平', effects: ['六成：奇兵夺取涪县，直逼成都，守方士气 −20', '四成：困于山谷，奇兵折损大半'] },
+        { id: 'go', label: '偷渡阴平', effects: ['六成：奇兵攻取涪县，进逼成都，守方士气 −20', '四成：困于山谷，奇兵折损大半'] },
         { id: 'no', label: '与诸军合攻剑阁', effects: ['无事'] },
       ],
     }),
@@ -1309,14 +1312,14 @@ export const HISTORY: EventDef[] = [
     },
     ai: () => 'go',
   },
-  // —— 王濬楼船 ——
+  // —— 楼船伐吴 ——
   {
     id: 'louchuan',
     who: (st) => facOf(st, 'wangjun'),
     when: (st, f) => year(st) >= 268 && Object.keys(st.facs).some((g) => g !== f && atWar(st, f, g) && countiesOf(st, g).some((c) => c.zhou === '扬州')),
     make: () => ({
-      title: '王濬楼船', portrait: '王濬',
-      body: '王濬造大船，船船相连，方圆一百二十步，每艘可载两千余人。船上用木头筑起城墙，建起望楼，四面开门，上面可以骑马往来。船队之盛，自古未有。（“王濬楼船下益州，金陵王气黯然收。”）',
+      title: '楼船伐吴', portrait: '王濬',
+      body: '王濬建造大船连舫，方百二十步，可载二千余人，以木为城，起楼橹，开四出门，其上可驰马往来。舟楫之盛，自古未有。',
       options: [
         { id: 'go', label: '楼船顺流东下', effects: ['渡江作战 +20%（12 季）', '敌国江东诸郡民心 −20'] },
         { id: 'no', label: '缓图之', effects: ['无事'] },
@@ -1419,5 +1422,5 @@ function baiyi(st: GameState, g: FacId) {
     const gp = char(st, 'guanping'); if (gp && gp.status === 'active' && gp.fac === g) kill(st, gp, '与父同死', true, S);
     st.flags.maicheng = st.turn;
   }
-  tell(st, g, '大意失荆州', `东吴吕蒙白衣渡江，袭取江陵${st.flags.maicheng === st.turn ? '。关羽腹背受敌，败走麦城，被吴将擒获，宁死不降，遇害身亡' : '，关羽所部军心离散'}。`, '吕蒙', ['南郡一带归东吴', '与东吴开战']);
+  tell(st, g, '荆州失守', `东吴吕蒙白衣渡江，袭取江陵${st.flags.maicheng === st.turn ? '。关羽腹背受敌，败走麦城，被吴将擒获，不降而死' : '，关羽所部军心离散'}。`, '吕蒙', ['南郡一带归属东吴', '与东吴开战']);
 }

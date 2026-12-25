@@ -1,0 +1,242 @@
+8723c062	Lady Ding
+e90dc7ff	The Ding of Pei
+eaa5d84b	Cao Cao's first wife, who raised Cao Ang as her own
+04ddce24	Lady Bian
+33754d7e	The Bian of Langya
+e957d685	Frugal and averse to finery, praised for the conduct of an empress
+a6b51103	Cao Jie
+4783f194	The Cao of Pei
+d03ebc4b	Daughter of Cao Cao; rebuked the envoys who came to seize the imperial seal and threw it to the floor
+b90af21e	Lady Zhen
+b56c8986	The Zhen of Zhongshan
+ecfe5301	Daughter of the magistrate Zhen Yi; fond of books at nine, she persuaded her family to give out grain to the neighborhood
+84bb02f0	Lady Guo
+1d81eeaf	The Guo of Anping
+ab9e482c	Her father thought her exceptional and styled her “Queen”; shrewd, she often offered counsel
+9ec85a28	Zhang Chunhua
+e339f0ec	The Zhang of Henei
+bcd227a1	Virtuous from an early age and of uncommon insight
+7e6a4a82	Wang Yuanji
+29db1afa	The Wang of Donghai
+9161ee2f	Granddaughter of Wang Lang; recited the Odes and Analects at eight, and warned early that Zhong Hui put gain before duty
+4f5ef6bc	Xin Xianying
+40b57249	The Xin of Yingchuan
+4fb3be86	Daughter of Xin Pi; clear-minded and discerning, her judgment of events often proved right
+09166da7	Xiahou Lingnü
+7e7d8a2b	The Xiahou of Pei
+2aadc1ff	Refused to remarry, cutting off her hair and ears to show her resolve
+5630a067	Lady Xiahou
+783e1cb3	Cousin of Xiahou Ba; met Zhang Fei while gathering firewood
+a1fb7ec7	Lady Liu
+68aef8de	The Liu of Bohai
+c2598653	Second wife of Yuan Shao and mother of Yuan Shang; recorded as fiercely jealous
+0082f4f1	Lady Cai
+b06bb57f	The Cai of Xiangyang
+4b62a054	Sister of Cai Mao; with her brother she praised Liu Cong and spoke against Liu Qi
+dd302c5b	Lady Lü
+6c190548	The Lü of Wuyuan
+56580f71	Daughter of Lü Bu, who tied her to his horse in an attempt to break out for aid
+5470ae64	Lady Yan
+28174d8c	The Yan of Wuyuan
+47e5bb02	Wife of Lü Bu; urged him not to leave the besieged city
+52599b04	Lady Gan
+ff0a5ffe	The Gan of Pei
+e8dee7dd	Followed Liu Bei in Jing Province and managed his household; mother of Liu Shan
+ce6db373	Lady Mi
+e54ea3c1	The Mi of Donghai
+9f7a4226	Sister of Mi Zhu; married Liu Bei when his army was short of supplies
+98fa6f04	Lady Wu
+d808d363	The Wu of Chenliu
+1a79b6ef	Sister of Wu Yi; a physiognomist foretold that she would rise to high rank
+7a956ec9	Lady Huang
+4dcc2dd4	The Huang of Miannan
+c4e77b4d	Daughter of Huang Chengyan; fair-haired and dark-skinned, and judged a match for Kongming in talent
+9dffc8d5	Lady Zhang
+3b709882	The Zhang of Zhuo
+e16c5289	Zhang Fei's eldest daughter, later Liu Shan's empress
+8de79eb8	Lady Guan
+357d84a0	The Guan of Hedong
+5ea72591	Daughter of Guan Yu; Sun Quan once asked for her on behalf of his son
+19a354ef	Lady Wu of Wu
+b9b0afad	The Wu of Wu Commandery
+267eda15	Mother of Sun Ce and Sun Quan; assisted in military and state affairs to good effect
+494c73bb	Da Qiao
+a2bc532e	The Qiao of Lujiang
+42561555	Elder daughter of Lord Qiao, noted for her beauty
+5ce22f54	Xiao Qiao
+3968d535	Younger daughter of Lord Qiao, noted for her beauty
+9752f3f5	The Sun of Wu Commandery
+a93da4cf	Sister of Sun Ce and Sun Quan; quick and bold, attended by over a hundred armed maids
+8f5e53ac	Lady Bu
+dbc5b9c4	The Bu of Linhuai
+eb0ae3da	Kinswoman of Bu Zhi; free of jealousy, she recommended many others
+7187805d	Lady Xu
+4f1ed9e0	The Xu of Wu Commandery
+455e48e1	Wife of Sun Yi; planned the killing of the rebel officers who had murdered him
+ad4a4e53	Sun Luban
+a598f0d3	Eldest daughter of Sun Quan, the Quan Princess; repeatedly involved in court politics
+25d91d87	Sun Luyu
+8da01fcf	Youngest daughter of Sun Quan, the Zhu Princess; refused to side with her sister
+3a09ac09	The Yuan of Runan
+9a69327f	Daughter of Yuan Shu, noted for her integrity
+ab33050c	Empress He
+02ab04db	The He of Nanyang
+da1d314d	From a family of butchers, sister of He Jin; recorded as proud and jealous
+8de53d64	Cai Yan
+57bdc6f1	The Cai of Chenliu
+26518cc9	Daughter of Cai Yong; learned, eloquent and accomplished in music
+a3b4d41c	Wang Yi
+df36b0a1	The Wang of Tianshui
+2b383ddd	Wife of Zhao Ang; took up arms to help him hold the city and proposed nine stratagems
+ffe4b1e5	Zhao Ang
+bc67775f	Xun
+a958cc83	Descended from Xun Shu; the House of the Eight Dragons
+d54cf3b4	The family of Chen Shi, respected for its conduct
+9923d64a	Zhong
+fcd38335	Masters of criminal law, father to son
+f7d4611c	Descended from Han Shao
+505646da	Yuan
+ecebcc7f	Excellencies in four generations, with pupils and former subordinates across the realm
+b3480eb0	Ying
+9df3d62d	Hereditary scholars, versed in precedent
+91959850	Xu
+1c91d31a	Known for the “First of the Month” appraisals of public figures
+48229032	Yang
+18d6a9b3	Grand Commandants for four generations since Yang Zhen
+d67112dd	Wei
+e4870aae	A family of the classics
+9e3afca3	Du
+9705e3ac	The great name south of the city
+b63bf92d	Geng
+8e15dd0e	A family of generals
+7a0e2015	Dou
+bfa54f3e	Descended from an empress's kin
+41297edf	Calligraphers for generations
+769f4e85	Pei
+3a2150f1	An old clan of Wenxi
+d0245afa	A strict upbringing
+29e28bde	The family of Wang Ze and Wang Rou
+85453135	Guo
+7c128c2a	Of Guo Tai's clan
+7a6d6c08	Cui
+cc023ec4	The clan of Cui Yan, foremost in Ji Province
+d45aa3e0	Zhen
+18460da8	Officials of the two-thousand-bushel rank for generations, with large grain stores
+b4ecbd5e	Lu
+49cc981a	The family of Lu Zhi
+9273cc90	Zhang
+4a2fc8db	A great name of the commandery
+b096b3f5	Gao
+384866dc	The Gao of Bohai
+2380e671	Tian
+f0cd555d	Of Tian Chou's clan
+74829549	A great name of the frontier
+9ae0f6ca	The family of Wang Xiang, known for filial devotion
+7342da4c	Descended from Zhuge Feng
+de338f83	Yang
+994d6602	Two-thousand-bushel officials for nine generations
+3f464bce	Mi
+a94368ba	A household of ten thousand dependents and an immense fortune
+dc732cf2	The family of Chen Gui and Chen Deng
+cfa36720	Kong
+bbe6aa39	Descended from the Sage
+4994bf40	Hua
+d432340c	Of Hua Xin's clan
+6a1661ff	Sun
+60221784	The family of Sun Song, known for sheltering the persecuted
+72b4020d	Cai
+1220575b	Held its property in common for three generations
+586e4f0c	Bian
+0f4b7186	The clan of Bian Rang, skilled in verse
+71e78b6e	Man
+b73537f4	The Man of Shanyang
+2632e15e	Foremost of the magnates of Jing Province
+dd2603c9	Kuai
+48936328	Descended from Kuai Tong
+9022c90f	Pang
+bea844aa	The family of Master Pang Degong
+b047fcdc	Xi
+42ff3b2c	A large and wealthy clan, locally powerful for generations
+cc6cbbb3	Deng
+6cb064fd	Descended from Deng Yu
+ae381eda	Yin
+9b9d340a	Of the Empress Guanglie's clan
+7720f8ea	Huang
+37bf982d	Descended from Huang Xiang
+51dc3ce4	The family of Huan Jie
+5ed246c2	Gu
+6b85697f	The family of Gu Yong
+87644e68	Lu
+c4493de7	Long a great clan of Jiangdong
+8f4837f6	Zhu
+3842c034	The fighting family of Wu
+37b18bc8	The family of Zhang Wen
+b656baca	Yu
+51367cc7	Five generations at the Book of Changes
+4c0d7627	He
+3b63a9ea	Keepers of the learning of the Rites
+451b8670	Zhou
+8961123c	Great-uncle: Zhou Jing, Grand Commandant
+91e3def7	Hu
+395b23a0	A great name of Shouchun
+ea38fe60	Xu
+01cea69d	Descended from Xu Zhi
+78c483e7	The family of Zhang Su and Zhang Song
+8e287b4a	Descended from Zhao Jie; an Excellency in each of two generations
+dcf74183	Peng
+c6a3dc5c	The Peng of Guanghan
+f07ab143	Fei
+7dfc9ad2	Of Fei Shi's clan
+405fd8c3	The family of Huang Quan
+14232f50	Yan
+caacc4ab	The Yan of Baxi
+8135a2ce	Yong
+c4675277	Descendants of the Marquis of Shifang and a great clan of Nanzhong
+0df0f943	A house of generals
+c055c88f	Fu
+39762d47	Descended from Fu Jiezi
+cdd2c6d4	Li
+bdbb981d	Descended from Li Guang
+fdfae0a5	Jiang
+0634d72f	Tianshui
+fe5879ea	One of the four great names of Tianshui
+b8194391	Hexi
+1a3e32db	An old name of Liang Province
+3955785d	Shi
+81b6b343	Of Lu origin; the family took refuge in Jiao Province
+b6cdfecb	Ou
+c6707d3f	An old name beyond the southern ranges
+6d87cc89	Wan
+d0da8744	Yan
+9bd8db9d	Jin
+d7d1b734	Lan
+f75fe10c	Jing
+b0b84b26	Zhen
+014b304e	Hui
+30d1607d	Xian
+9044735f	Jie
+a8cbaf24	Wan
+45eda49c	Hui
+4fe26c7e	Shu
+70e7a111	Ning
+bf4c968b	Zhi
+5faa133f	Heng
+849c3cd5	Yuan
+cc1eaa24	Shao
+bd2871e6	Yi
+e577cd81	Qing
+2ea617b5	Yun
+82ec01b7	Cai
+ca612ecb	Xiu
+d9b59879	Yue
+c7acd3b0	Ying
+bd65e37c	Ling
+597f864e	Su
+5c0390b7	Qi
+39a4be94	Ling
+95679c6b	Luan
+12a4ac00	Yao
+8857ed68	Jing
+90717bac	eldest daughter
+76c0aabc	second daughter
+22d9b9af	youngest daughter

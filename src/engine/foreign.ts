@@ -1,24 +1,20 @@
 // 外国：遣使、通商、册封、来贡。使者真的在路上一站一站走，路远、风涛、敌境都会误事；
 // 别家诸侯也会派人去，两家使者有时就在同一座王庭里撞见。
-import { REALM } from '../data/realms';
-import { isFar, TRIBE, TRIBE_DEFS } from '../data/tribes';
-import { borders } from './diplo';
+import { realmOf } from '../data/realms';
+import { isFar, strange, TRIBE } from '../data/tribes';
 import { tellWorld } from './evkit';
 import { kill } from './life';
 import { addBuff } from './mods';
 import { roadTo, roadOpen } from './roads';
-import { isTribe, martsOf } from './tribe';
 import type { Character, FacId, GameState, Trip } from './types';
-import { allied, atWar, char, facName, isFree, log, rand, rel, tale, yearOf } from './util';
+import { allied, atWar, char, facName, isFree, log, rand, rel, tale } from './util';
+import { borders, isTribe, martsOf, FAR_IDS, metList, fiefOf } from './facts';
 
 export const FX = { coin: 40, perSeason: 15, prestige: 4, trips: 2, again: 6, fief: { coin: 80, prestige: 8, need: 30 } };
-export const FAR_IDS = TRIBE_DEFS.filter((d) => d.far).map((d) => d.id);
 const like = (st: GameState, f: FacId, t: FacId, v: number) => { const r = rel(st, f, t); r.opinion = Math.max(-100, Math.min(100, r.opinion + v)); };
 
 // —— 遣使 ——
 export const met = (st: GameState, f: FacId, t: FacId) => rel(st, f, t).envoy !== undefined;
-/** 已通使的外国 */
-export const metList = (st: GameState, f: FacId) => FAR_IDS.filter((t) => st.facs[t]?.alive && st.rels[[f, t].sort().join('|')]?.envoy !== undefined);
 export const tripTo = (st: GameState, f: FacId, t: FacId) => st.facs[f].trips?.find((x) => x.to === t);
 const road = (st: GameState, f: FacId, t: FacId) => roadTo(st, f, st.facs[f].capital, st.facs[t].capital);
 /** 往返几季 */
@@ -48,10 +44,10 @@ export function whyTrip(st: GameState, f: FacId, t: FacId): string | null {
   if (!T?.alive) return '其国已亡';
   if (atWar(st, f, t)) return '正在交战';
   if (tripTo(st, f, t)) return '使者已在途中';
-  if ((F.trips?.length ?? 0) >= FX.trips) return `同时只能派出${FX.trips}路使者`;
+  if ((F.trips?.length ?? 0) >= FX.trips) return `同时至多派出${FX.trips}路使者`;
   if (!road(st, f, t)) return '无路可通';
   const at = rel(st, f, t).envoy;
-  if (at !== undefined && st.turn - at < FX.again) return `使者才回，${FX.again - (st.turn - at)} 季后再去`;
+  if (at !== undefined && st.turn - at < FX.again) return `使者新近归来，${FX.again - (st.turn - at)} 季后可再遣`;
   const k = tripCost(st, f, t);
   if (F.prestige < k.prestige) return '名望不足';
   if (F.coin < k.coin) return '钱不足';
@@ -78,10 +74,11 @@ export function tripAt(st: GameState, x: Trip): { id: string; back: boolean; to?
 export function contact(st: GameState, f: FacId, t: FacId, who?: string, warm = 12) {
   const F = st.facs[f], r = rel(st, f, t), first = r.envoy === undefined, ch = who ? char(st, who) : undefined;
   r.envoy = st.turn;
+  if (first && !r.opinion) r.opinion = TRIBE[t]?.temper ?? 0;
   like(st, f, t, warm + (ch ? Math.max(0, ch.pol - 10) : 0));
   if (first) {
     F.prestige += 4 + tripSeasons(st, f, t); F.legit = Math.min(100, F.legit + 1);
-    if (f !== st.player) tellWorld(st, `使通${facName(st, t)}`, ch ? `${F.name}遣${ch.name}出使${facName(st, t)}，历${tripSeasons(st, f, t)}季而还，自此信使往来。` : `${F.name}的使者到了${facName(st, t)}，自此信使往来。`, facName(st, t), [], false);
+    if (f !== st.player) tellWorld(st, `使通${facName(st, t)}`, ch ? `${F.name}遣${ch.name}出使${facName(st, t)}，历${tripSeasons(st, f, t)}季而还，两国自此通使。` : `${F.name}的使者抵达${facName(st, t)}，两国自此通使。`, facName(st, t), [], false);
   }
   if (ch) { ch.loyalty = Math.min(100, ch.loyalty + 5); tale(st, ch, `奉使${facName(st, t)}而还`); }
 }
@@ -91,21 +88,20 @@ export function contact(st: GameState, f: FacId, t: FacId, who?: string, warm = 
 export const reach = (st: GameState, f: FacId, t: FacId) => borders(st, f, t) || (met(st, f, t) && roadOpen(st, f, t));
 
 // —— 册封 ——
-export const fiefOf = (st: GameState, t: FacId): FacId | undefined => { const f = st.flags[`feng_${t}`]; return typeof f === 'string' && f && st.facs[f]?.alive ? f : undefined; };
 /** 王号：奉汉天子的封“亲汉”，自己称了帝的用自家国号 */
 export function fiefTitle(st: GameState, f: FacId, t: FacId): string {
-  const F = st.facs[f], w = REALM[t]?.wang ?? '';
+  const F = st.facs[f], w = realmOf(t).wang ?? '';
   return F.rank >= 3 && F.title ? `亲${F.title}${w}` : `亲汉${w}`;
 }
 export function whyFief(st: GameState, f: FacId, t: FacId): string | null {
   const F = st.facs[f], r = rel(st, f, t), old = fiefOf(st, t);
-  if (!REALM[t]?.wang) return '其国自大，不受封号';
-  if (old === f) return '已受你的册封';
-  if (r.envoy === undefined) return '还没有通使';
+  if (!realmOf(t).wang) return '其国自视甚高，不受册封';
+  if (old === f) return '已受本方册封';
+  if (r.envoy === undefined) return '尚未通使';
   if (r.war) return '正在交战';
-  if (st.flags.emperor !== f && F.rank < 3) return '须奉天子，或已称帝';
-  if (r.opinion < FX.fief.need) return `好感要到 ${FX.fief.need}（现 ${Math.round(r.opinion)}）`;
-  if (old && r.opinion < rel(st, old, t).opinion + 10) return `已受${facName(st, old)}册封，待你更亲厚才肯改受`;
+  if (st.flags.emperor !== f && F.rank < 3) return '须奉天子或已称帝';
+  if (r.opinion < FX.fief.need) return `好感须达 ${FX.fief.need}（现 ${Math.round(r.opinion)}）`;
+  if (old && r.opinion < rel(st, old, t).opinion + 10) return `已受${facName(st, old)}册封，好感更高时方肯改受`;
   if (F.prestige < FX.fief.prestige) return '名望不足';
   if (F.coin < FX.fief.coin) return '钱不足';
   return null;
@@ -141,12 +137,12 @@ export function foreignTick(st: GameState, aiAll = false) {
     for (const x of [...F.trips]) {
       const drop = () => { F.trips = F.trips!.filter((y) => y !== x); };
       const ch = x.ch ? char(st, x.ch) : undefined;
-      if (!st.facs[x.to]?.alive || atWar(st, f, x.to) || (x.ch && (!ch || ch.fac !== f || ch.status !== 'active'))) { drop(); if (f === P) log(st, `出使${facName(st, x.to)}的使团半途而返`); continue; }
+      if (!st.facs[x.to]?.alive || atWar(st, f, x.to) || (x.ch && (!ch || ch.fac !== f || ch.status !== 'active'))) { drop(); if (f === P) log(st, `出使${facName(st, x.to)}的使团中途折返`); continue; }
       // 到了王庭：若敌家的使者也在，先有一番较量（玩家的在事件里处置）
       const mid = x.at + Math.floor((x.until - x.at) / 2);
       if (f === P && !x.met && st.turn >= mid) {
         x.met = true;
-        const foe = Object.keys(st.facs).filter((o) => o !== f && !isTribe(o) && st.facs[o].alive && !allied(st, f, o) && rel(st, o, x.to).envoy !== undefined && (atWar(st, f, o) || rel(st, f, o).opinion < 20)).sort((a, b) => rel(st, b, x.to).opinion - rel(st, a, x.to).opinion)[0];
+        const foe = isTribe(f) ? undefined : Object.keys(st.facs).filter((o) => o !== f && !isTribe(o) && st.facs[o].alive && !allied(st, f, o) && rel(st, o, x.to).envoy !== undefined && (atWar(st, f, o) || rel(st, f, o).opinion < 20)).sort((a, b) => rel(st, b, x.to).opinion - rel(st, a, x.to).opinion)[0];
         if (foe && st.turn >= Number(st.flags.fx_hx_next ?? 0) && rand(st) < 0.6) { flagAdd(st, 'fx_hx', `${x.to}|${foe}`); st.flags.fx_hx_next = st.turn + 10; }
       }
       if (st.turn < x.until) continue;
@@ -155,16 +151,16 @@ export function foreignTick(st: GameState, aiAll = false) {
         const first = rel(st, f, x.to).envoy === undefined;
         drop();
         contact(st, f, x.to, x.ch);
-        if (f === P) { flagAdd(st, 'fx_gui', `${x.to}|${x.ch ?? ''}|${first ? 1 : 0}`); log(st, `出使${facName(st, x.to)}的使者回来了`); }
+        if (f === P) { flagAdd(st, 'fx_gui', `${x.to}|${x.ch ?? ''}|${first ? 1 : 0}`); log(st, `出使${facName(st, x.to)}的使者已归来`); }
         else if (!first) like(st, f, x.to, 4);
         continue;
       }
       const u = rand(st), sea = (road(st, f, x.to)?.sea ?? 0) > 0, who = ch?.name ?? '译长';
-      if (u < 0.3) { x.until += 2; x.b = (x.b ?? 0) + 0.12; if (f === P) log(st, `${who}出使${facName(st, x.to)}，道路阻绝，迟迟未归`); continue; }
+      if (u < 0.3) { x.until += 2; x.b = (x.b ?? 0) + 0.12; if (f === P) log(st, `${who}出使${facName(st, x.to)}，道路阻绝，逾期未归`); continue; }
       drop();
-      if (u > 0.85 && ch) { kill(st, ch, sea ? '溺于风涛' : '殁于绝域', f !== P, undefined); if (f === P) tellWorld(st, '使者不返', `${who}出使${facName(st, x.to)}，${sea ? '海舶遇风，沉于大洋。' : '行至绝域，病殁于道。'}随从数人辗转而还，捧着他的节杖。`, who, [], true); continue; }
+      if (u > 0.85 && ch) { kill(st, ch, sea ? '溺于风涛' : '殁于绝域', f !== P, undefined); if (f === P) tellWorld(st, '使者不返', `${who}出使${facName(st, x.to)}，${sea ? '海船遇风沉没，使者遇难。' : '途中染病，卒于道。'}随从数人辗转归国，携回其节杖。`, who, [], true); continue; }
       if (f === P) {
-        log(st, `${who}出使${facName(st, x.to)}，未能到达，折返而还`);
+        log(st, `${who}出使${facName(st, x.to)}，道路不通，中途折返`);
         if (sea && !st.fired.includes('fx_danzhou') && rand(st) < 0.5) st.flags.fx_dan = x.ch ?? 'y';
       }
     }
@@ -173,8 +169,8 @@ export function foreignTick(st: GameState, aiAll = false) {
   // 互市的好处、来贡
   const spring = (st.turn - 1) % 4 === 0;
   for (const F of Object.values(st.facs)) {
-    if (!F.alive || isTribe(F.id)) continue;
-    for (const t of martsOf(st, F.id)) if (REALM[t]) addBuff(st, F, 'fxm_' + t, REALM[t].boon.label, REALM[t].boon.mods, 2);
+    if (!F.alive || (isTribe(F.id) && !isFar(F.id))) continue;
+    for (const t of martsOf(st, F.id)) if (strange(F.id, t)) addBuff(st, F, 'fxm_' + t, realmOf(t).boon.label, realmOf(t).boon.mods, 2);
     if (!spring) continue;
     const from: string[] = [];
     let coin = 0, pres = 0;
@@ -182,23 +178,12 @@ export function foreignTick(st: GameState, aiAll = false) {
       const r = rel(st, F.id, t), fief = fiefOf(st, t) === F.id;
       if (r.war || !(fief ? r.opinion >= 0 : r.opinion >= 45) || !roadOpen(st, F.id, t)) continue;
       from.push(facName(st, t));
-      coin += REALM[t].tribute * (fief ? 1 : 0.5); pres += fief ? 2 : 1;
+      coin += realmOf(t).tribute * (fief ? 1 : 0.5); pres += fief ? 2 : 1;
       if (fief) F.legit = Math.min(100, F.legit + 0.5);
     }
     if (!from.length) continue;
     F.coin += coin; F.prestige += pres;
     if (F.id === P) log(st, `${from.join('、')}遣使来贡`);
-  }
-  // 安息为波斯所并：建安以后二十余年的事，中原只是听说
-  const A = st.facs.anxi;
-  if (A?.alive && yearOf(st.turn) >= 226 && !st.flags.bosi && rand(st) < 0.15) {
-    st.flags.bosi = st.turn;
-    const old = char(st, A.ruler);
-    A.name = '波斯'; A.fixed = '波斯';
-    if (old) { old.name = '波斯王'; old.born = yearOf(st.turn) - 40; old.dies = yearOf(st.turn) + 20; old.note = '本安息属国之王，起兵灭安息而代之'; }
-    for (const o of Object.keys(st.facs)) if (o !== st.player && !isTribe(o) && st.rels[[o, 'anxi'].sort().join('|')]?.envoy !== undefined) like(st, o, 'anxi', -10);
-    if (!aiAll && met(st, st.player, 'anxi')) st.flags.fx_bosi = 1;
-    else tellWorld(st, '安息易主', '西域胡商传言：安息属国波斯起兵，杀其王而代之，国号从此改作波斯。', '安息', [], false);
   }
 }
 
@@ -216,4 +201,4 @@ export function aiForeign(st: GameState, f: FacId) {
   }
 }
 /** 是不是可以打交道的外国（界面用） */
-export const isRealm = (t: FacId) => isFar(t) && !!REALM[t];
+export const isRealm = (t: FacId) => isFar(t);

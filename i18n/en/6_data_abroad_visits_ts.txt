@@ -1,0 +1,174 @@
+c2b236d9	Pearls, green jade, white silk
+4d259087	The harbor at Ito
+9e9d309b	King of Ito
+9804a270	Ask for sailors and guides
+f8de7a35	Envoys of the Han commandery stay here on their journeys. An officer at the harbor opens and checks every document and gift that crosses the sea, and no error is allowed.
+aa95df6e	Sea salt and pearls
+1a3ea9cf	Boats of the Inland Sea
+a0e21fe9	King of Toma
+8d943dfd	Ask for sea salt
+09c394a2	It is reached after twenty days by water. With more than fifty thousand households it is one of the great lands of Wa. Hills line both sides of the inland sea, and boats pass constantly.
+4f4f3271	Iron arrowheads and hides
+51d6de09	Strong bows of the Kumaso
+42df44e7	King of Kuna
+58b762ba	Ask for archers
+8cccba5e	Its king is a man and does not acknowledge the queen. The furnaces stand at the foot of a volcano, and ash often falls.
+95afe2f4	Green jasper and curved jewels
+4776f32d	The jewels of Izumo
+304f46a1	King of Izumo
+78df61a6	Ask for green jasper
+40d8c40b	From the sea one can see a mountain, said to be the post to which the gods tied the land. In the tenth month of every year the gods of all the lands gather here.
+4fed3b8f	Large chestnuts, and long-tailed fowl
+0e463c2a	The rule of the sodo
+2c7b7ea3	Ask for rice farmers
+17c9dc63	They have few rules. They live in houses of grass and earth shaped like mounds, with the door on top. After the sowing in the fifth month, dozens of people follow one another stamping the ground, and sing and dance day and night.
+231488d9	Rice, and horses that go under fruit trees
+357a8901	Rice of the Han River
+45f6dbc3	Ask for small horses
+064f99a1	The capital stands beside the Han River. The king claims descent from Buyeo and has many dealings with the countries of the north.
+a8c8c673	Silk cloth and iron ingots
+ecf8cc1d	The iron of Jinhan
+e8aeb2fe	King of Silla
+9ebd63c6	Ask for iron ingots
+456f80f7	The country has six districts, each with its own chief. According to tradition, kings were once chosen by counting teeth to find the elder, who then took the throne.
+bd18e8d8	King of Garak
+ad41bfe1	Ask for ironworkers
+010710e3	The country produces iron, and the Han, the Ye and the Wa all come for it. In the markets everything is priced in iron ingots, tied in bundles of ten.
+0a2a6316	Maek bows and ginseng
+fdbd1385	The Maek bow
+01e04580	Ask for Maek bows
+82a14318	It is a land of great mountains and deep valleys, without plains or marshes. The people go everywhere at a run. In the tenth month they sacrifice to Heaven at a national assembly called Dongmaeng.
+8e36981b	Famous horses, red jade, and sable
+150205a4	The horses of Buyeo
+0ac89a0d	Ask for famous horses
+071015b8	It is the flattest and most open of the eastern countries. It has a king, and its offices are named after the six domestic animals. The people are large, strong and brave, careful and honest, and do not raid.
+6bfac633	Sable, and the famous rat skins
+27c9c441	The lances of the Alans
+dff92a0b	King of Yancai
+3b5fad91	Ask for furs
+b145bd41	It lies on a great water without shores, which some say is the Northern Sea. Customs and dress are the same as in Kangju, and all the men wear long swords.
+767711a2	Sable and iron swords
+b3e2bf23	Sharp blades of the Jiankun
+b214e53c	King of the Jiankun
+984fee67	Ask for sharp swords
+991af2cd	The people are tall, with red hair, white faces and green eyes. Some have black hair and black eyes and say that they are descended from the Han commandant Li Ling.
+5996603c	Jade, reeds, donkeys and horses
+5682826a	Guides over the White Dragon Dunes
+97d646ab	Hire camel guides
+5beff22d	The soil is sandy and salt, with few fields, and the people farm in neighboring countries and depend on them for grain. Two li from the city there is no more water.
+8013b5d4	Horses and white cotton
+7fe4fcbe	The grain colony at Jiaohe
+8b1d4e3b	Borrow grain from the colony
+4e31ca75	The river divides and flows around the city, which is therefore called Jiaohe, the meeting of rivers. Its streets were dug down into the earthen cliff.
+03f09852	Fish, salt and good horses
+b702b977	Fish and salt of Yanqi
+dfd4596b	Ask for fish and salt
+dfa6711b	It has high mountains on every side, and its steep roads are easily held. Among the mountains lies a great lake, more than four hundred li around, which yields fish and salt.
+ab35e06d	Iron, gold and good horses
+f9ac6615	The music of Kucha
+8ed55c21	Ask musicians to come back with the envoys
+ddc785e6	The city has three walls and a thousand Buddhist stupas and temples. Many of the people work iron, and music is heard by day and night.
+6296acd6	Fine jade and woollen rugs
+063020fb	The jade of Khotan
+b378a1a8	Ask for a jade disc
+8d8bfc0b	Jade is found in the river. The people look by night for the place where the moonlight is brightest and always find fine jade there. They believe in shamans, and the king often consults them before deciding.
+39683e87	Face powder, good horses, and rock sugar
+2156da9c	The market of the Pamirs
+83150249	Bring their merchants to market
+fa41cff9	It has a regular market, and caravans from east and west change their animals here. Outside the city is an old fort where Ban Chao was stationed as Protector-General.
+fd30be92	Incense, pearls and tin
+fcc662de	Bring their traders to market
+c2aec314	It lies on a cape with sea to the east and west. More than ten thousand people come to the market every day, and every kind of rare goods is found there. There is a wine tree: the juice of its flowers is kept in jars and becomes wine in a few days.
+c98a01d5	Amber and white cotton
+985cc79d	The music of Pyu
+ce50e82c	King of the Pyu
+707faa2a	Ask for good seed rice
+af75f9b8	The city is built of brick and is round like a ring. The people do not kill living things, and they wear no silk, because taking the cocoon costs the worm its life.
+41eeb480	Good bows and cotton cloth
+b7bec27e	The warriors' pact
+56f1694e	Recruit warriors
+184d93b7	The country has no king. The envoy was received by an assembly of warriors wearing swords, any of whom could speak.
+c8cb4f3a	Cotton cloth and sandalwood
+4957db5e	Ask for their medical books
+4cb3e724	It stands where two rivers meet and has a very deep moat. In a temple is a sandalwood image of the Buddha, said to have been made for King Udayana.
+b0869a67	Silver coin, agate and cotton cloth
+62a266ad	The ships of Barygaza
+c47a0164	Ask for their calendar
+05fc014d	The king is a Shaka by descent and composes verse in Sanskrit. The coins bear dates. There are many sandbanks at the port, and ships must be guided in by official boats.
+76d6925d	Fine cloth and agate
+92ed7e50	Fine cloth of the southern road
+37520d55	Ask for fine cloth
+3e774c21	The king's name is preceded by his mother's family name. Many chambers have been cut in the cliffs, with the donors' names over the doors, from queens to perfume merchants.
+4617672a	Fine cloth and coral
+19c75ed4	Ships for the Land of Gold
+fcdea170	Ask how they build dams
+1e5cda19	A great stone dam lies across the river. No mortar was used, and it has settled more firmly with every flood.
+dfa6dc4f	Pearls
+3983dd15	Ask for large pearls
+15ea48b2	There is a bay where pearls are found, and convicts are made to dive for them. The capital supports many poets, who have the seats of honor when the king entertains.
+f7febc5e	Pepper
+d9368b71	Ask for several hundred measures of pepper
+2066ee89	Merchant ships from Daqin anchor at the river mouth, bringing gold and carrying away pepper. The merchants of Daqin have built a temple to their emperor on the shore.
+5b3b43ad	Pearls, gems and elephants
+af0a5849	The gems of the Lion Country
+def26f17	The country is an island with many linked reservoirs. It has a great stupa several hundred feet high, at which the king makes offerings daily. The monks keep a chronicle of the good works of every king.
+3309980d	Woollen rugs and good horses
+413e597f	The riders of Persis
+1f1cab82	Ask how their armor is made
+be47483e	The people worship fire. The sacred fire is never allowed to go out, and those who tend it cover their mouths with cloth. The king comes from a family of priests and is in name subject to Parthia.
+598246de	Copper coin and rock oil
+6b221005	Rock oil
+575737ff	Ask for rock oil
+967812c3	A black oil flows from cracks in the rocks of the mountains and burns when lit. The king strikes copper coins of his own, which bear an anchor, a device taken over from the Seleucids.
+7a582a59	Camels and horses
+ebeca03a	Hire camel riders to guard the trade
+7fc499a6	The city is round and has a double wall. There is no water or grass for tens of li outside it. An emperor of Daqin once attacked it with an army and failed.
+d3956318	Good horses and scarlet dye
+ee62d770	Riders of the mountains
+05b20e91	Ask for good horses
+f8cd8a1d	The mountains are high and the snow is deep. The people live in underground houses together with their animals. The king has two crowns, one given by Daqin and one by Parthia.
+54e09e93	Gold and grape wine
+e2a97114	Ask for gold dust
+11a3c2e7	The people lay sheepskins on the beds of streams to collect gold dust. An iron gate closes the pass against the tribes of the steppe.
+0bb52333	Lions and rhinoceros
+aa4c5926	Riders of the Suren
+1f2cfe11	Ask for a lion for the people to see
+2c862da9	The land is several thousand li across and has lately been renamed Paite. It has lions and rhinoceroses, and peacocks and the beasts called taoba are kept in its gardens. Its lord belongs to the family with the hereditary right to crown the king of Parthia.
+22e8affd	Syrian brocade and medicines
+ef66a61a	The book-copyists of Edessa
+79396680	Copy their books
+6c053644	There is a pond of sacred fish in the city, which may not be eaten. The king asked about the laws of the Han, and a scholar present took them as proof that the customs of each country are set by law and not by the stars.
+f20f59a6	Amber and ox-hides
+b54e3390	Ask for amber
+c0220136	The forests are so deep that little daylight enters. The people are tall, with fair hair. They face the camps of Daqin across a great river, and the horns of each side can be heard by the other.
+04056811	Amber, furs and goose down
+6301ed08	German warriors
+ed571ebe	Recruit strong men
+c0743ba3	They have no walled towns, and their houses stand apart. Great matters are decided at an assembly in the forest: those in favor beat their shields, and those against raise a clamor.
+775daa19	Gothic warriors
+61b638ff	They live on the shore of the northern sea, where winter days are very short. Their ancestors are said to have crossed the sea in three ships. One arrived late, and its people became a separate tribe.
+e7ebed19	Good horses and scale armor
+2f5cf7e9	Scale-armored riders
+bf5a320d	Ask for armored horses
+2ed64c25	Man and horse wear scale armor made from slices of horse hoof sewn together. In winter they live not in tents but in wagons.
+14d44f52	Wheat and salt fish
+44fa5c47	Black Sea wheat
+614d04e2	Buy wheat
+be1ef872	It lies on a narrow strait between two seas. Greek is spoken in the city, but dress largely follows the fashion of the steppe. Grain ships sail south without a break.
+d0fcfeda	Frankincense and myrrh
+cae417c7	Frankincense
+3ae7225a	Ask for frankincense for the altars
+2efe77ea	A great dam in the hills holds water for the gardens on both banks. Eight stone pillars stand before the temple, where many bronze votive figures are displayed.
+906acfe2	Myrrh and ambergris
+3688f182	The profits of the incense sea
+d7d71edc	Bring their shipmasters to market
+a427b38e	The castle stands on a rocky hill, and its windows are thin sheets of stone that let in the light. The envoy reported having been three years on the road and was generously received by the king.
+79348672	The incense coast
+ceb77aae	Ask for a hundred catties of frankincense
+dfe2fb6e	The incense tree is low and thorny, and a white resin flows when its bark is cut. Frankincense may enter the capital by a single gate only, on pain of death.
+c76cf412	Ivory, tortoiseshell and rhinoceros horn
+094f7004	Ask for ivory and horn
+6103c83a	They raise stelae over a hundred feet high, carved in the form of storied houses with false doors and windows. The king received the envoy in a carriage drawn by four elephants.
+09f88625	Iron, ivory and gold
+f6a7bb4d	The iron of Meroe
+97353df9	More than a hundred narrow, pointed pyramids stand in the desert. Slag from ironworking lies in great heaps. The queen mother ranks highest in the country and is called the Kandake.

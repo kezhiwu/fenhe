@@ -1,0 +1,12 @@
+a3e380b2	Hold {1} places in {0}
+603444d7	{0} {1} in store
+6adcf5ee	Send envoys to {0} distant realms
+da000627	Hold {0} cities
+90c688c8	Hold {0} places of the Great Design
+4da34f2c	Take the title of {0}
+8bcb5b2b	Coin {0} in store
+c96066e9	Prestige {0}
+5478015b	Legitimacy {0}
+a4b09ce6	Trade with {0} realms
+8bcdec11	Exchange envoys with any realm of Han China, or reach Favor 25 with one
+7eb8b5c7	On good terms with {0} (Favor 20)

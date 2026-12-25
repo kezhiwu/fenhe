@@ -1,5 +1,6 @@
 // 总提示：仿 P 社的提示框。手机长按、电脑悬停任何带 data-tip 的东西弹出；提示里带虚线的词可以再点开一层（最多三层），可以钉住。
 // 界面上不写说明小字，解释都放这里；词条正文统一写在 codex.ts（典籍就是它的目录）。
+import { EN } from '../i18n/lang';
 import { tr } from '../i18n/tr';
 import type { ComponentChildren } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -67,7 +68,7 @@ export function TipBody({ d }: { d: TipData }) {
 }
 
 interface Layer { el: Element; d: TipData; x: number; y: number; up: boolean; pin: boolean; sticky: boolean }
-const W = 844, H = 390, TW = 250;
+const W = 844, H = 390, TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
 const MAX = 3;
 
 /** 挂在舞台上的提示层 */
@@ -184,7 +185,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       {live.map((L, i) => {
         const d = (L.el.isConnected && read(L.el)) || L.d;
         return (
-          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')} style={{ left: `${L.x + i * 6}px`, ...(L.up ? { bottom: `${L.y}px` } : { top: `${L.y}px` }) }}>
+          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')} style={{ left: `${Math.min(L.x + i * 6, W - TW - 4)}px`, ...(L.up ? { bottom: `${L.y}px` } : { top: `${L.y}px` }) }}>
             <button class="tip-pin" aria-label="钉住" onClick={() => setStack(stack.map((x) => (x === L ? { ...x, pin: !x.pin } : x)))}>{L.pin ? '钉' : '钉'}</button>
             {(L.pin || L.sticky) && <button class="tip-x" aria-label="关闭" onClick={() => { onClose?.(L.el); setStack(stack.filter((x) => x !== L)); }}>×</button>}
             <TipBody d={d} />

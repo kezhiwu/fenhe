@@ -1,30 +1,6 @@
 a76103ad	Han Fu Yields Ji Province
-bcd82940	Pang Ji lays out a plan: secretly invite Gongsun Zan to march south, and Han Fu is sure to panic; then send a silver-tongued envoy to explain where his interests lie, and Ji Province will be ours without a fight. Xun Chen and Gao Gan go to see Han Fu. Timid as he is, Han Fu will not listen even as his Chief Clerk Geng Wu and Attendant Officer Min Chun beg him to stop, and he hands Ji Province over to you.
-e65cf145	Take the governorship of Ji Province
-e92a8114	Han Fu's lands, troops and officers join ours
-17ff2590	Ju Shou, Tian Feng, Shen Pei, Zhang He and others come to you
-bd660065	We will not stoop to such trickery
-fd881229	Ji Province Changes Hands
-a3434008	Following Pang Ji's plan, Yuan Shao forces Han Fu to yield Ji Province. Geng Wu and Min Chun draw their swords to stop it, but too late. Yuan Shao becomes Governor of Ji Province, and his power north of the river takes shape.
-463ccf54	Administrator of Dongjun
-c13bf3a6	At odds with Qiao Mao, Liu Dai kills him and puts Wang Gong in charge of Dongjun. Yu Du, Bai Rao and the Black Mountain bands, more than a hundred thousand strong, invade Dongjun, and Wang Gong cannot hold them. You lead your troops into Dongjun and break Bai Rao at Puyang. Yuan Shao memorializes the throne to make you Administrator of Dongjun, with your seat at Dongwuyang.
-ebf8ef86	Accept Dongjun
-0f80762f	The cities of Dongjun become yours
 07d8b1d2	Killed by Liu Dai
-d49cc62f	Killed
 8d1ab369	Cao Cao Takes Dongjun
-0ff4df80	Liu Dai kills Qiao Mao, Administrator of Dongjun. The Black Mountain army invades Dongjun; Cao Cao leads his troops to break it, and Yuan Shao memorializes the throne to make Cao Cao Administrator of Dongjun.
-55f40bda	Master of Yan Province
-347f703c	The Qing Province Yellow Turbans, a million strong by their own count, pour into Yan Province. Its Inspector, Liu Dai, rashly gives battle and dies in defeat. Chen Gong goes to win over the provincial officials, and together with Bao Xin, Chancellor of Jibei, they invite you to be Governor of Yan Province. {0}
-ebfeab61	The Yellow Turbans are near Shouzhang; break them, and the surrendered can be formed into an army.
-0b3f66cc	Become Governor of Yan Province and pursue the Yellow Turbans
-6e983ad9	The lands and troops of Liu Dai (and Bao Xin) join ours
-3d9b8ba1	The Qing Province Yellow Turbans surrender and become the "Qingzhou Army"
-9fe0294c	We will not profit from another's misfortune
+b9f6b67e	Take no part
 a28aa1b6	Killed by the Yellow Turbans
-1412815c	Fell in battle
-40fda209	Died fighting to the last
-b67a8f66	Yellow Turban chief
-57a3eb19	Beaten, they beg to surrender
 65de0a85	Cao Cao Becomes Master of Yan Province
-92fa4a67	Liu Dai dies at the hands of the Qing Province Yellow Turbans, and Chen Gong and Bao Xin invite Cao Cao to be Governor of Yan Province. Cao Cao pursues the Yellow Turbans to Jibei, takes the surrender of more than three hundred thousand, and forms the best of them into the "Qingzhou Army."

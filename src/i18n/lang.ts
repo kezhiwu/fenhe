@@ -24,4 +24,4 @@ export function setLang(l: Lang) {
 }
 
 /** 已经译好的几段拼在一起时用的分隔号 */
-export const SEMI = EN ? '; ' : '；';
+export const SEMI = EN ? ' · ' : '；';

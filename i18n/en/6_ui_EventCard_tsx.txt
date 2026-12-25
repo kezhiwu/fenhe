@@ -1,0 +1,2 @@
+75d615db	See the map first
+ded3dd6e	Folds this event away. Tap “Pending events” at the lower right to reopen it. Time stays paused until it is resolved.

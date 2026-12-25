@@ -1,8 +1,8 @@
 # How *Fenhe* was made — a design log
 
-I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–22 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records every round of that conversation: what I asked for, what was built, what we found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–24 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
 
-Quotes are my own messages, translated from Chinese. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
+Quotes are my own messages, translated from Chinese and shortened; many were voice messages, so slips of the transcription have been corrected. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
 ---
 
@@ -14,7 +14,7 @@ Every version went through the same loop:
 2. **Options.** When a request could go several ways, the assistant laid out choices and a recommendation, and I picked one (style mock-ups, game names, "which system next").
 3. **Build.** The assistant implemented the change in TypeScript.
 4. **Check.** Unit tests, then batch simulations in which the computer plays every faction for 20–60 games, then a headless browser that plays through the interface and takes screenshots.
-5. **Publish.** A playable build went to the same link every time, so I could play the newest version on my phone.
+5. **Publish.** A playable build went to the same link every time, so I could play the newest version on my phone. The calendar version (v3.0) had a second link of its own until it was approved, and v2.4 stayed untouched.
 6. **Review.** I played, looked at the screenshots, and gave the next round of feedback. Nothing that changed the direction of the game was merged before I approved it.
 
 Facts and decisions that had to outlive one session (my preferences, balance numbers, what each version contained) were written to a shared project memory, so that later sessions picked up exactly where earlier ones stopped.
@@ -31,7 +31,7 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 14 Dec | v0.5 | A guided tutorial, start from the Yellow Turbans (184), more events and people, abilities from the *Records* and the *Romance*, Xiongnu and Nanman | 3 scenarios, 242 places, 349 people, rating rubric, 15-step tutorial |
 | 14 Dec | v0.6 | Hide enemy troops; one-tap army templates; a tech tree as long as the game; EU4-style ideas; HOI4-style mission trees; connect GitHub | Fog of war, muster templates, 36 techs over 12 tiers, 12 idea groups, ~90 missions |
 | 14 Dec | v0.7 | Continue | 33 events for 184–200, balance passes |
-| 14 Dec | v0.8 | Sound effects and music | Everything synthesised live with Web Audio, no audio files |
+| 14 Dec | v0.8 | Sound effects and music | Everything synthesized live with Web Audio, no audio files |
 | 14 Dec | v0.9 | Character portraits | Procedural woodcut portraits for every character |
 | 14–15 Dec | v1.0 | "What should we add or change next, following EU4, Victoria 3, HOI4 and Civ 6?" → picked "the war trio" | Supply lines, field hosts, peace terms, threat |
 | 15 Dec | v1.1 | "Continue with B" | Great clans and edicts |
@@ -51,6 +51,14 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 22 Dec | v2.2 | B: a hand in the battles | A council before big battles, 13 battle plans, written accounts of each fight |
 | 22 Dec | v2.3 | Prompts for the characters still without a painting, and for the great cities; then 139 pictures from me | 64 portraits, 75 city pictures, some of which change with events |
 | 22 Dec | v2.4 | "Write prompts for the events that need pictures too"; then 136 pictures from me | 98 event scenes, 38 portraits for unnamed people, a new event card |
+| 23 Dec | v3.0, builds 1–2 | "How should we improve the game next?" On a card: "a calendar that can be paused; make a small sample first"; then "events should not take over the whole screen" | Time runs day by day; events, councils and battle accounts become windows over the map |
+| 23 Dec | builds 3–4 | "The tutorial comes last"; the satisfaction of farming; marriage and character interaction in the manner of CK3 | A city and farm screen, governors who manage a city; marriages, children, tutors, temperament, ties and favors |
+| 23 Dec | builds 5–6 | "All of these foreign countries", each with its own character and missions from the sources, divided as finely as possible; then their offices, troops, late events and English | 57 realms beyond the Han border playable; 525 places; 260 events of their own; 70 offices, 43 elite troops |
+| 23 Dec | build 7 | "Test it again and again, optimize the code, and look for gaps, as a player, as a game designer and as a complete game company" | Layered architecture guarded by a test, a map twice as fast on slow processors, a list of gaps before a release |
+| 23 Dec | builds 8–10 | "The animation inside the cities looks too cheap"; 246 pictures, later 276 more; "the city looks rather blurry" | Painted, moving cities; sharp rendering; all portraits redone; three difficulty levels |
+| 23 Dec | build 11 | "Events pop up in a heap"; "if the prerequisites are not met, the mission has to be locked" | Events spread over the whole campaign, 68 new everyday events, missions with visible locks |
+| 23–24 Dec | build 12 | "The focus now is the mission trees of each country and region"; sample first; "each country can have only one tree" | 82 mission trees, one for each realm, with 3,769 missions |
+| 24 Dec | build 13 | "All of the copy is very colloquial … it should be neutral and objective"; then the rest of the game in the same voice | About 14,000 strings rewritten in Chinese and English; this repository updated |
 
 ---
 
@@ -83,15 +91,15 @@ Before writing any game code, the assistant built two **balance spreadsheets** t
 - **v0.5.** I asked for *"a guided tutorial, starting from the Yellow Turban Rebellion; more historical events and people; abilities set by how well-known each person is in the* Romance *plus what the* Records of the Three Kingdoms *say; territories that match history in each period; a bigger map; and the Xiongnu and Nanman, who were really there."* The result: three scenarios (184, 190, 200), 242 places, 349 characters, and a written **rating rubric** — a person with a biography in the *Records* can reach 20, someone only mentioned in passing 18, an invention of the *Romance* 17, and 19+ requires real fame in the *Romance*. A test checks every character against it. The tutorial walks Liu Bei through 15 steps of 184.
 - **v0.6.** *"Don't show neutral or hostile troop positions on the main map."* → fog of war. I also asked for one-tap army templates (EU4-style), a tech tree as long as the game with a penalty for racing ahead, EU4-style idea groups and HOI4-style mission trees that can follow history or go fantasy. GitHub was connected here.
 - **v0.7.** 33 events covering 184–200 and a balance pass on Yuan Shao.
-- **v0.8.** *"Add sound effects and background music."* Every sound — guqin and pipa (Karplus–Strong plucked strings), xiao flute, bells, gongs, war drums — is synthesised live in the browser; the music improvises on the pentatonic scale and changes between peace, tension and war.
+- **v0.8.** *"Add sound effects and background music."* Every sound — guqin and pipa (Karplus–Strong plucked strings), xiao flute, bells, gongs, war drums — is synthesized live in the browser; the music improvises on the pentatonic scale and changes between peace, tension and war.
 - **v0.9.** *"Give the characters portraits."* Procedural woodcut portraits, seeded by each person's id, that age, and change with office and rank.
 
 ## Phase 4 — Systems, one at a time (v1.0–v1.3, 14–15 Dec)
 
 I asked: *"Following EU4, Victoria 3, HOI4 and Civ 6, what do you suggest we add or change next?"* The assistant proposed four packages on a decision card. I took them in order:
 
-- **v1.0 — the war trio** (my pick): supply lines traced from granaries, *field hosts* that command several armies toward one goal, negotiated peace terms (land, indemnity, vassalage, hostages), and a *threat* score that makes neighbours band together against a runaway power.
-- **v1.1 — "continue with B": great clans and edicts.** Five interest groups (scholar-gentry, local magnates, military families, kin and consorts, Daoist sects), each with influence and favour; fifteen edicts in five categories; clans that riot when angry; a granary cap so grain cannot pile up forever.
+- **v1.0 — the war trio** (my pick): supply lines traced from granaries, *field hosts* that command several armies toward one goal, negotiated peace terms (land, indemnity, vassalage, hostages), and a *threat* score that makes neighbors band together against a runaway power.
+- **v1.1 — "continue with B": great clans and edicts.** Five interest groups (scholar-gentry, local magnates, military families, kin and consorts, Daoist sects), each with influence and favor; fifteen edicts in five categories; clans that riot when angry; a granary cap so grain cannot pile up forever.
 - **v1.2 — "continue with C": goods, trade routes and wonders.** Salt, iron, horses, silk and copper; trade routes whose value depends on distance, markets and what the other side lacks; 13 wonders, six ancient sites to restore and seven to build.
 - **v1.3.** Two problems I found while playing: a mission ("The Little Conqueror Does Not Die") still completed after Sun Ce had died, and late in the game the computer sat on huge treasuries and prestige climbed past 3,000. Missions now cancel the moment they become impossible; army pay rises with the years and with technology; prestige above a rank-based cap decays.
 
@@ -100,7 +108,7 @@ Each of these was checked by running the computer against itself: for example, a
 ## Phase 5 — Identity (v1.4–v1.4.1, 15–16 Dec)
 
 - *"Name every faction the way history names it. Don't start yet — first redesign the game's name and the title screen, and generate images for me to choose."* The assistant produced four title-screen designs and four names. I chose **A, the ink-wash scroll**, and the name **分合 (*Fenhe*)**, from the opening line of the *Romance*: "The empire, long divided, must unite; long united, must divide."
-- *"Call separatist factions 'lord + host', e.g. Liu Bei's Host. Change the in-game UI to match. In some periods several warlords share a small area and their names overlap on the map, which looks bad — optimise the logic."* Rebel and tribal groups keep their historical names; kingdoms take their historical dynastic titles; the map labels are laid out along each territory's main axis and shrink, move or hide rather than overlap.
+- *"Call separatist factions 'lord + host', e.g. Liu Bei's Host. Change the in-game UI to match. In some periods several warlords share a small area and their names overlap on the map, which looks bad — optimize the logic."* Rebel and tribal groups keep their historical names; kingdoms take their historical dynastic titles; the map labels are laid out along each territory's main axis and shrink, move or hide rather than overlap.
 - *"Give me the AI image prompts for every historical figure; I'll have another AI generate them."* → 352 prompts in a spreadsheet, about 56 famous figures described from the sources. I generated the first three packs (126 portraits), and they went into the game as v1.4.1; the fourth pack (226 more, 16 Dec) completed all 352. To stay under the hosting limit on file count, the round heads were then packed into four sprite atlases.
 
 ## Phase 6 — Interface redesign, UI2 (16 Dec)
@@ -111,8 +119,8 @@ I sent 13 reference designs and wrote: *"For reference — you don't need to acc
   My feedback: *"Overall it works, but the fonts aren't unified and feel odd. I like the brush font on big event titles and names, but the other default fonts are strange. The round 'Next season / Handle events' button in the lower right doesn't fit the overall style."*
 - **Round 2.** One rule for type — brush calligraphy only for titles, names, faction names, era names and large map labels, one regular script face for everything else; the round button became a square cinnabar seal.
 - **Round 3.** My feedback, in full: historical actions such as "Feast the Court" keep the brush font, the rest uses a regular *kai* script; people without a post should read "unemployed" (赋闲); the reward/ennoble buttons were too big; probabilities should read like **"odds eight in ten"** (胜算八成), not "success rate about 80%"; text slightly classical but easy to read; **no extra hints scattered on the UI — fold all of them into one Paradox-style tooltip**; no decimals anywhere; grain, horses, cavalry and troops on the real scale of the late Han. *"Think first; start only after I confirm."*
-  The assistant wrote a proposal; I chose the free AR PL UKai typeface (the system Kaiti font's licence does not allow embedding in an app) and added: *"Don't over-emphasise balance and the historical course. This is a single-player PvE historical fantasy, not a history simulator."*
-  The result: a display layer that converts engine numbers into historical units (one battalion = 1,000 men, one grain point = 10,000 bushels), a single tooltip system with nested keywords and pinning, about 100 codex entries, and about 120 events rewritten in plain classical-flavoured prose. I approved this round.
+  The assistant wrote a proposal; I chose the free AR PL UKai typeface (the system Kaiti font's license does not allow embedding in an app) and added: *"Don't over-emphasize balance and the historical course. This is a single-player PvE historical fantasy, not a history simulator."*
+  The result: a display layer that converts engine numbers into historical units (one battalion = 1,000 men, one grain point = 10,000 bushels), a single tooltip system with nested keywords and pinning, about 100 codex entries, and about 120 events rewritten in plain classical-flavored prose. I approved this round.
 
 ## Phase 7 — English and this portfolio (16 Dec)
 
@@ -121,13 +129,13 @@ I sent 13 reference designs and wrote: *"For reference — you don't need to acc
 The game's engine keeps writing its records in Chinese; English is applied at display time. The pipeline:
 
 1. A script walks the TypeScript syntax tree and extracts every Chinese literal and template — **4,508 strings, about 36,000 characters** — each with a stable id.
-2. Names of 352 people and 372 places are romanised with Hanyu Pinyin and then hand-corrected where convention differs (Lü Bu, Langya, Goguryeo, Lake Dongting).
-3. All strings were translated by hand in a consistent register: offices as the field translates them (Administrator, Inspector, Governor), resources in period units (bushels, cash, men), event prose kept close to the cadence of the original, and *"odds eight in ten"* rather than percentages.
+2. Names of 352 people and 372 places are romanized with Hanyu Pinyin and then hand-corrected where convention differs (Lü Bu, Langya, Goguryeo, Lake Dongting).
+3. The assistant translated the strings one by one in a consistent register, following my rules for terms: offices as the field translates them (Administrator, Inspector, Governor), resources in period units (bushels, cash, men), event prose kept close to the cadence of the original, and *"odds eight in ten"* rather than percentages.
 4. At runtime a translator looks up whole sentences first, then templates with placeholders (with backtracking when two placeholders sit side by side), then splits multi-sentence text at sentence boundaries that respect brackets and quotes.
 5. A headless browser played five scenarios in English and collected any Chinese left on screen. The first pass found **3,174** leftovers (mostly text the UI assembled from pieces); the last found **none** apart from deliberate cases, and a reverse pass checked that the Chinese interface shows no English.
 6. English got its own typography (EB Garamond and Cormorant Garamond), a title screen with the calligraphy painted out of the background and the name set in Latin capitals, and compact numbers (2,660k) that fit the top bar without decimals.
 
-Then: *"Put together a public GitHub portfolio repository for admissions officers and interviewers, not for sale. No open-source licence. README based on our conversation and the product, with the tech stack and how to run it, and fill in whatever else is missing. Emphasise information design and user experience. Describe my role clearly. Check for keys, accounts and private files. Attach a playable build to a Release."* That request produced this repository and this log.
+Then: *"Put together a public GitHub portfolio repository for admissions officers and interviewers, not for sale. No open-source license. README based on our conversation and the product, with the tech stack and how to run it, and fill in whatever else is missing. Emphasize information design and user experience. Describe my role clearly. Check for keys, accounts and private files. Attach a playable build to a Release."* That request produced this repository and this log.
 
 ## Phase 8 — Polish, rivals, people (v1.6–v1.9, 21 Dec)
 
@@ -136,7 +144,7 @@ Then: *"Put together a public GitHub portfolio repository for admissions officer
 - **v1.6 — polish.** Every season opens with a report that separates *ours* from *the realm*. Five automatic season saves, three manual slots, and a button to step back a season. A check before the season ends lists what has been left undone. Each page explains itself the first time it is opened, and never again.
 - **v1.7 — rivals and people.** A strategist and a chief clerk bring proposals; taking or refusing them moves their loyalty. Sworn brotherhood, betrayal, regents for a child lord, in-laws and heirs became chains of events. Rare moments such as Mount Dingjun, Yiling and Jieting now depend on the situation rather than on a fixed year, and turned up in most simulated games instead of almost none.
 - **v1.8 — towards the iPhone.** A Capacitor project, bundled fonts so nothing loads from the network, and safe areas for the notch. That project is not in this repository and has not been confirmed on a device.
-- **v1.8.1 — a bug that looked like balance.** The computer's Cao Cao rarely rose from the 184 start, and tuning did not fix it. The cause was the order of two lines: an event killed a lord before handing over his land, so the "no heir" rule gave it to a neighbour first. With that fixed, Cao Cao became the largest power in 15 of 24 simulated games instead of 1 of 12.
+- **v1.8.1 — a bug that looked like balance.** The computer's Cao Cao rarely rose from the 184 start, and tuning did not fix it. The cause was the order of two lines: an event killed a lord before handing over his land, so the "no heir" rule gave it to a neighbor first. With that fixed, Cao Cao became the largest power in 15 of 24 simulated games instead of 1 of 12.
 - **v1.9 — more people.** Eight more character events, two proposals a season, and a *Past* section on each character card that remembers what happened to them.
 
 ## Phase 9 — The world beyond the wall (v2.0, 21–22 Dec)
@@ -161,14 +169,65 @@ I asked again how the game could be better. This time the assistant played eight
 - **v2.3 — people and cities.** *"The newer characters still use the pictures you made yourself. Write up what each picture needs, and the great historical cities too … I'll have another AI generate them."* I came back with 139 pictures the same night. Some cities change with history: Luoyang before and after the fire, Ye before and after the Bronze Bird Terrace, Xiapi under water.
 - **v2.4 — scenes.** *"Good. Now write prompts for the events that need pictures too."* I returned 136 more. The event card was rebuilt around them: a full-height painting on the left, a column of text on the right, and one tap to see the picture alone.
 
+## Phase 11 — A calendar (v3.0, builds 1–4, 22–23 Dec)
+
+I asked again how the game should be improved, and then sent a long voice message. The historical sources should be checked first; the overseas regions should be playable, with their own places and native titles; marriage partners should have portraits; and the seasonal turns felt strange, so perhaps time should run in years, months and days as in *Europa Universalis IV*. *"Think it over, make suggestions, and let's discuss."*
+
+The assistant came back with a proposal, the sources behind it, and a card with the options for time. I chose **"a calendar that can be paused; make a small sample first"**.
+
+- **Build 1.** A season became 90 days. An army covers thirty *li* a day, so neighboring cities are mostly 8 to 20 days apart; a siege assaults every ten days; orders can be given at any time, also while the calendar is paused. In twelve simulated years, cities changed hands at about the same rate as before, so the balance held.
+  My feedback: *"Good, this direction is right. From now on an event should not take over the whole screen. Let it pop up around the middle, as in Europa Universalis. See whether anything else needs the same change."*
+- **Build 2.** Events, proposals, councils and battle accounts became windows over the map. They can be folded to look at the map first. A double click on a city highlights its whole commandery, which I had asked for in between. Income and army pay are settled each month.
+- *"No hurry with the tutorial. I want to do it after everything else is in place."* In the same message I asked for richer marriages in the manner of *Crusader Kings III*, for the satisfaction of farming, and for every foreign country.
+- **Build 3.** The city page became a picture of the land: plots to improve, buildings to raise, a monthly yield, and a governor who can be put in charge.
+- **Build 4.** Marriage partners became people with a family, a temperament and a portrait. Children grow up with tutors. Every relationship lists its reasons, and there are open and covert ways to act on it.
+
+## Phase 12 — Every realm playable (v3.0, builds 5–6, 23 Dec)
+
+- **Build 5.** 57 peoples and states beyond the Han border became playable. The map grew from 319 to 525 places, with local names for the people who live there and the names of the Chinese histories for everyone else. The realms received 184 events of their own. Where history split a state, the game does as well: the Year of the Five Emperors can break Rome into three. A ruler whose name is not recorded is called by title; no names were invented. The sources are listed in [海外史料.md](海外史料.md).
+- I asked: *"The events of the later years: not only China's. Have you added them for the other countries too?"* They ended early, so **build 6** added 76 late events overseas (Ardashir and Shapur, the Goths on the Danube, Himiko's successors), late wars, 70 offices and 43 elite troops with their own names, and English for all of it.
+
+## Phase 13 — Testing, speed and pictures (v3.0, builds 7–10, 23 Dec)
+
+While I prepared pictures, I asked for a full review: *"Test it again and again, optimize the code, and look for gaps … From the point of view of a player, a game designer and a complete game company, what is the game still missing? Improve the architecture as well."*
+
+- **Build 7.** The code was sorted into four layers; a test now fails if rules or data refer to the interface, or if modules refer to each other in a circle. All cached figures live in one place. On a processor slowed to a quarter of its speed, dragging the map rose from 25 to 49 frames per second and the running calendar from 20 to 40. The assistant also wrote a list of what a commercial release would still need: a tutorial, tests on a device and with outside players, a privacy page, and more.
+- *"The animation inside the cities looks too cheap. Does it need textures? Give me prompts and I'll generate the pictures."* I returned 246 pictures the same evening. **Build 8** composes a city from them as one scene, with travelers, herds, smoke, water, weather, night, building sites, and a hostile camp during a siege.
+- *"The city is fine, but it looks low in resolution, rather blurry."* The pictures were being reduced in three separate places and then enlarged. **Build 9** draws at the real resolution of the screen, and adds three difficulty levels.
+- Then came another 276 pictures. **Build 10** redid all 657 portraits from the originals at a larger size, and gave the streets local people: togas and legionaries in Rome, camels in Persia, elephants in India.
+- I postponed the phone version again: *"Don't package it for iPhone yet. Keep developing the prototype; I'll tell you when to move to iPhone."*
+
+## Phase 14 — Pace and locks (v3.0, build 11, 23 Dec)
+
+Two things bothered me while playing. *"Events pop up in a heap right after the start of each month. Spread them out evenly … Don't throw a pile of events at the player early on and have none left later. Only specific ones, such as the Three Visits, belong to a fixed time."* And: *"Some missions could be pursued although their prerequisites were not met. That can't be. The mission has to be locked, and unlock only when the prerequisites are met."*
+
+- The assistant counted first: more than sixty events in the first five years, and barely a dozen later on. Events now pass through a pacing layer: at least eight days apart, urgent ones two, about seven a year through 280, with those that depend on history or on earlier choices keeping their place. 68 new everyday events fill the quiet decades.
+- Every mission lists its prerequisites, and what is missing is written in red. A mission under way pauses when a prerequisite is lost, and is canceled only when it has become impossible.
+
+## Phase 15 — Mission trees and one voice (v3.0, builds 12–13, 23–24 Dec)
+
+*"The focus now is the mission trees of each country and region. They have to be interesting and fun; they give the player a direction for the later game … Don't start yet. Do the research first, then pick some of the main powers, design a sample and show it to me."* I named two references for the richness I wanted: a large mission mod for *Europa Universalis IV* and the national focus trees of *Hearts of Iron IV*.
+
+The assistant studied how those trees are built, read the sources again, and made a sample with three realms: Cao Cao, Goguryeo and Rome. I reviewed it at midnight:
+
+- The direction and the structure were right.
+- *"Rewards such as claims or permanent modifiers would be better."*
+- The endings were unclear. *"Does the game simply end when it is completed, with a different closing screen, or what is it?"*
+- *"All of the copy is very colloquial. It does not read like the neutral, objective statements of a game … it sounds very much like AI."*
+
+The second sample followed written rules: third-person statements, the historical fact first and the effect second, fixed terms, no address to the player. Rewards were divided into six kinds, each with its own seal. Endings became two kinds with a label. I approved it an hour later: *"Good. The writing is fine now."* I added one more rule: *"Each country can have only one tree."*
+
+- **Build 12.** 82 trees, one for each playable realm: 131 missions for Cao Cao and for Liu Bei, 114 for the Sun family, 96 for Yuan Shao, 71 for Rome, 67 for Goguryeo, and at least 31 for the smallest. Altogether 3,769 missions, 405 endings, 3,213 permanent modifiers and 632 claims. The targets were set by measurement: the computer played all realms for decades, and missions that would have been completed within a year or two were raised.
+- **Build 13.** I asked for the rest of the game's text to be rewritten in the same voice, and for this repository to be updated afterwards. About 14,000 strings changed in both languages: events, battle accounts, tooltips, biographies, openings. The English pages were laid out again, and random clicking (more than 10,000 clicks) confirmed that no page breaks and nothing is left untranslated.
+
 ---
 
 ## Decisions that shaped the game
 
 | Decision | Made by | Why |
 |---|---|---|
-| Three Kingdoms, turn-based, commercial ambition | Me | Era I know and care about; turn-based suits a phone |
-| History as skeleton, *Romance* scenes as branching events | Me | Recognisable moments without locking the player into history |
+| Three Kingdoms, commercial ambition | Me | Era I know and care about |
+| History as skeleton, *Romance* scenes as branching events | Me | Recognizable moments without locking the player into history |
 | Borrow Paradox's interaction logic, not its look | Me | Proven way to show a lot of state; the look should be our own |
 | Woodcut / ink-wash style | Me (from four mock-ups) | Fits the period and stays readable on a small screen |
 | One TypeScript codebase | Me | iPhone first, Mac/Android/Windows later |
@@ -181,13 +240,20 @@ I asked again how the game could be better. This time the assistant played eight
 | Events open doors; they do not hand out provinces | Me | A campaign should be the player's own |
 | Frontier peoples and distant realms as real powers | Me | The period did not end at the Great Wall |
 | Fix the ending before adding anything new | Assistant measured, I chose | Eight simulated games showed where the game ran dry |
-| Fantasy over simulation | Me | It's a PvE game; fun beats strict historical accuracy |
+| From seasonal turns to a calendar that can be paused | Me (decision card), after a sample | Seasonal turns felt strange: an army moved one commandery a season, and everything happened at the same moment |
+| Every realm beyond the border playable, with native titles | Me | The overseas regions should offer an experience of their own |
+| Events in a window in the middle of the screen | Me | An event should not take over the whole screen |
+| One mission tree for each realm, and only one | Me | A Han warlord should not carry missions that belong to another realm |
+| Missions reward mainly permanent claims and modifiers | Me | The reward lasts for the rest of the campaign |
+| Neutral, objective text throughout | Me | Colloquial text read oddly in a game of this kind |
+| The tutorial comes last | Me | Everything it teaches should be in place first |
+| Fantasy over simulation | Me | It is a PvE game; enjoyment comes before strict historical accuracy |
 
 ## Problems we found and how they were solved
 
 - **Stalemate in the paper prototype** → three fronts and Yuan Shao's succession crisis.
 - **Money and grain with nothing to buy** → buildings and policies (v0.2), then clans and edicts, a granary cap, trade, wonders, and rising army pay.
-- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended up the largest power in 18 of 21 computer-only games from 200 CE, and Xu You defected to him in 19.
+- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended as the largest power in China in 15 of 21 computer-only games from 200 CE and Yuan Shao's in 5, and Xu You defected to Cao Cao in 17.
 - **Missions completing after they became impossible** → explicit failure conditions.
 - **Faction names like "荀和"** (random names inherited by a dynasty) and anachronistic Warring States titles → historical naming rules.
 - **Map labels overlapping** in crowded periods → a label layout that rotates, shrinks, moves and finally hides labels.
@@ -197,17 +263,29 @@ I asked again how the game could be better. This time the assistant played eight
 - **A long game with nothing at the end of it** → state works, late events, early endings and a verdict (v2.1).
 - **Distant lands squashed on the map** → one scale for the whole world (v2.0.1).
 - **Round portraits out of line for 52 people**, among them Zhao Yun and Zhuge Liang, in the public v1.5.1 → the last sprite sheet was shorter than the others and was being stretched; every sheet now has the same size.
-- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet; 305 files with 136 more pictures than before.
+- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet, later nine; the game now has more than a thousand pictures in 504 files.
+- **Everything happened on the first day of a season** → a calendar, with its own day for each siege, each decision of the computer players and each event (v3.0).
+- **Events in heaps early on and none later** → a pacing layer and everyday events (build 11).
+- **Missions that could be started too early** → prerequisites, years and conditions are all checked in one place, and the reason is shown (build 11).
+- **Slow map on weak processors** → while a finger moves the map, the finished picture is moved, and it is drawn again when the finger stops (build 7).
+- **Blurry cities** → pictures were reduced three times before being enlarged; now they are drawn once at the resolution of the screen (build 9).
+- **Overseas scenes painted with Han clothing**, because the prompts had not named the place → prompts now open with the place and the local dress, and every picture is looked at before it is assigned.
+- **Text that sounded colloquial or machine-written** → written rules, a sample approved by me, a script that flags forbidden phrases, then a full rewrite (builds 12–13).
+- **A blank page on slow connections** while several megabytes of script arrived → the page now shows the title first and loads the script last.
 
 ## Numbers
 
-- 319 places (104 commanderies, 76 counties, 12 passes, 6 forts, 121 beyond the frontier), 406 named characters, 3 scenarios (184, 190, 200 CE) that open with 37 to 58 powers on the map, play to 280 CE
-- 18 frontier peoples and oasis states, 12 distant realms
-- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 111 missions, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works, 13 battle plans, over 230 scripted events
-- 454 painted portraits, 98 event scenes, 75 city pictures
-- 7,541 interface and content strings, all available in English
-- 206 automated tests; batch simulation of whole games; headless-browser QA in both languages
+- 525 places: 211 commandery seats, 212 counties, 12 passes, 6 forts and 84 settlements of frontier peoples; 281 of them lie outside Han China
+- 760 named characters; 3 scenarios (184, 190, 200 CE) that open with 73 to 93 powers on the map; play to 280 CE
+- 82 playable realms: 25 powers of Han China across the three scenarios, 57 beyond the border
+- 82 mission trees: 3,769 missions, 405 endings (243 that let the campaign go on, 162 that close it), 431 crises, 36 hidden missions, 3,213 permanent modifiers, 632 claims
+- 595 scripted events, 261 of them overseas
+- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
+- 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
+- 14,055 interface and content strings, all available in English
+- About 65,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
+- 805 automated tests in 35 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 
-The iPhone build, once the prototype has settled. Under consideration: play-tests with people who have never seen the game.
+A new guided start, now that the content is settled, and then the iPhone build. Under consideration: play-tests with people who have never seen the game.

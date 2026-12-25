@@ -1,0 +1,161 @@
+# The capital of Himyar is Zafar on the high plateau, and its ports are Muza and Aden. It has shared one royal title with Saba, and fought over it, for more than a century, and Aksum now holds part of its coast. The third volume has three exclusive routes: the king of four titles, fields and dams of the highlands, or ships of two seas. The fourth covers Marib, Shabwa, Sanaa and the ports across the water.
+M Reach of the Title | How many tribes of South Arabia name the lord of Himyar as King of Saba and Dhu Raydan in their inscriptions. Above 50, the force limit and loyalty gain by it; below 50, both suffer.
+A New Year at Raydan | The tribal lords gather at the palace of Raydan at the new year. The king feeds them and hears their suits.
+A Tax on Shipping | The duty on ships at Muza goes up by a tenth, and the shipowners resent it.
+A New Terraces | Every tribe sends men to build stone fields on the hillsides, and the king feeds them. | New Steps on the Hill
+O Steward of Raydan | Keeps the palace of Raydan and the hostages of the tribes.
+O Harbor Master of Muza | Collects the duties of the two ports and keeps the lists of what goes in and out.
+O Qayl of Maafir | Lives at Saua and leads the men of the coast.
+== Raydan and Muza | It broke away from Qataban, cut fields into the mountains, destroyed Aden, and took the title of Saba | before 184
+* a0 Himyar
+" The capital of Himyar is Zafar, high on the plateau. Its people cut fields into the mountains and hold the ports of Muza and Aden. An earlier king took Marib and with it the title King of Saba. Saba has now recovered, and neither house's inscriptions admit the other.
+* a1 The Palace of Raydan
+" Zafar stands on a mountain more than nine thousand feet high, inside two and a half miles of wall. Inscriptions name five royal palaces: Raydan first, then Hargab, Kallanum, Kawkaban and Shawhatan. The king calls himself lord of Raydan.
++ Five Palaces
+* a2 Oath by the Sun
+" Among the gods of Himyar the sun goddess Shams stands highest, and every tribe has its own shrine to her. Treaties and shares of water are sworn in her name. The king's decrees are placed under her too, and cut in stone in the market.
++ Sworn under the Sun
+* a3 The Market of Muza
+" The Periplus says that Muza has no harbor but a good roadstead. The whole place is crowded with Arab shipowners and sailors, who send their own ships to the far shore and to Barygaza. It sells myrrh, alabaster, and goods brought over from the other side.
++ A Town of Shipowners
+* a4 Fields on the Mountains
+" The plateau has two rainy seasons. Its people build stone fields up the slopes from the valley floor to the summit, each step three feet or so high, and the rain runs down from one to the next with no need of great canals. They grow wheat, sorghum and vines.
++ Two Rains a Year
+* a5 The Break with Qataban
+" Nearly three hundred years ago the tribes of Himyar broke away from Qataban, set up for themselves between the plateau and the coast, and began to count their years from that one. They took Zafar first, and then fought the king at Marib.
++ The First Year
+* a6 The Destruction of Aden
+" Aden was once called Arabia the Blessed, and the goods of India and Egypt met there. The Periplus says that Charibael destroyed the place not long before its own time. Ships can still anchor in the harbor, but the great market is at Muza.
++ Trade Moves to Muza
+* a7 Friend of the Emperors
+" The Periplus says that Charibael lives at Zafar, is lawful king of two tribes, the Homerites and the Sabaites, and through constant embassies and gifts is a friend of the emperors. Tharan has inherited his title and disputes it with the king at Marib.
++ King of Two Tribes
+== Two Houses and the Far Shore | Aksum takes the coast, Saba asks for peace, and a prince enters Zafar
+* b1 Landing from the Far Shore
+" Men of Aksum have crossed the sea and hold the shore of the Tihama. Inscriptions in the highlands tell of tribes agreeing to build forts against the Abyssinians who had reached their land. The qayls ask the king to march, and the merchants of Muza would sooner trade.
+1 Help the tribes build | Forts at the Passes
+2 Let them stay, and tax them | The Shore Tax
+* b2 The Names of the Gates
+" Al-Hamdani records the gates of Zafar, most of them named after the town they face. The wall is now raised. The qayl of one tribe holds each gate with his men, it is shut at night, and whoever goes through must show a seal.
++ One Tribe, One Gate
+* b3 Ships to Azania
+" The Periplus says that Rhapta, on the coast of Azania, is by ancient right under the chief of Maafir, and that the people of Muza send large ships there. The captains are Arabs who marry among the people of the place and know the whole coast and its language.
++ Tribute of Rhapta
+* b5 Eighty Dams
+" Al-Hamdani copied out an old verse about the green plain of Yahsub, where eighty dams pour out their water. They stand between the hills, of stone faced with lime plaster, with a hole at the foot that is opened in the dry months.
++ The Green Plain of Yahsub
+* b6 Saba Asks for Peace
+" The father of Shair Awtar of Saba once made a pact with Aksum to hold down Himyar. Now that the men of the far shore have reached the highlands, Shair sends to Zafar, asking that the two houses leave their quarrel and drive them out together.
+1 Set the quarrel aside | The Quarrel Set Aside
+2 Refuse, and guard our own land | Each to His Own Border
+* b8 The Coins of Raydan
+" The silver coins of Himyar have the king's head on one side and the name Raydan on the other. The first were copied from Athens, with an owl on a jar, and later ones from Rome. The weight is now fixed. Duties at Muza are paid in this coin, and so are the men who build the terraces.
++ Struck at Raydan
+* b4 Beygat Enters Zafar
+" Prince Beygat of Aksum has come with an army. His camp is outside the walls and his vanguard already holds the hill in the middle of the city. The king and the men of Riyam hold the other streets. Help from Damar is three days away and there is not much food.
++ The Third Night
+- The Hill Lost
+! A neighboring state sends an army
+* b7 The Land of Qataban
+" The kingdom of Qataban is gone. Its land lies between Himyar and Hadramawt, and the old canals of Wadi Bayhan are silting up. The qayls ask for shares of it as a reward for holding the city. The merchants ask for a border with Hadramawt and an open incense road.
+1 Share it out | Fields in Bayhan
+2 Draw a border and trade | The Border at Bayhan
+== Title, Terrace and Ship | Three exclusive routes: the king of four titles, fields and dams, or ships of two seas
+* c1 One King on Every Stone
+" Two houses have called themselves kings of Saba and Dhu Raydan for more than a century. The qayls meet in the palace of Raydan and ask the king to take both Marib and Shabwa, so that every inscription in South Arabia shall name one man only.
++ One Name Only
+* c2 The Garrison of Damar
+" An inscription of Saba claims that its king, with fifteen hundred men and forty riders, beat sixteen thousand men of Himyar before Damar. They were many, but called up in haste. The best men of each tribe are now kept at Damar all year, fed and drilled.
++ Standing Troops at Damar
+* c3 Kinda Comes Over
+" The tribes of Kinda follow grass and water along the south of the desert. Saba once held their king at Marib until he gave horses and camels. They now come over to Zafar and ask to ride in front, and the king gives them a banner and wells.
++ Riders of Kinda
+* c4 The Army of Ilsharah
+" Ilsharah Yahdib of Saba reigns together with his brother. He has brought down Najran in the north and taken forts in the south, and now stands before Damar. At court one party wants a truce and another wants help from Aksum, and the tribes have begun to waver.
++ The Fight before Damar
+- The Forts Lost
+! A neighboring state sends an army
+* z1 King of Four Titles
+" The king's inscriptions call him King of Saba, Dhu Raydan, Hadramawt and Yamnat, four titles in a row, and nobody disputes them. The dam at Marib is kept up by officers sent from Zafar, and the lords of every country come to the palace of Raydan at the new year.
++ Four Titles in a Row
+* d1 The Plain of Yahsub
+" Below Zafar lies the plain of Yahsub, with good soil and plenty of rain. The king calls off the war in the north and puts the men to building dams and terraces. New fields pay no tax for five years, and water goes first to the old fields below and then to the new ones above.
++ Dams Instead of War
+* d2 Plastered Cisterns
+" Fields on a slope dry out quickly. Cisterns are now cut in the rock above every village and lined with polished plaster. They fill in the rains and are opened in the dry months. One serves thirty households. It has a stone lid, and the village elder keeps the key.
++ One for Thirty Houses
+* d3 The Month of Sowing
+" In the calendar of Himyar many months are named for farm work: there is a month of sowing, a month of autumn and a month of harvest. The temple officers who keep count of the years now send the calendar to every village, with the days for sowing and for opening the dams.
++ Months Named for the Fields
+* d4 Locusts from the Desert
+" At the end of spring locusts come out of the desert and hide the sun for three days. The wheat and sorghum of the plateau are gone overnight. The villages beat bronze basins to drive them off and burn them in ditches. The field officers say that there are eggs in the sand and they may be back next year.
++ Digging Up the Eggs
+- Bare Wheat Fields
+* z2 Fields on Every Hill
+" From Zafar down to the coast every hill has fields and every field has steps, and at night the village fires look like a staircase. Three years of grain are stored in the rock, and hungry neighbors come to buy. The poem speaks of eighty dams, and there are now more than three hundred.
++ Three Years of Grain in the Rock
+* e1 Aden Rebuilt
+" The market of Aden has been gone for more than a century. Its harbor lies in the mouth of a dead volcano, deep enough for great ships and safe from the wind. The king proposes to rebuild the wall and move a hundred merchant houses there from Muza, so that ships from India can sell without entering the Red Sea.
++ The Blessed Harbor
+* e2 Sewn Boats
+" Arab ships are sewn together with coconut cord and have no iron nails, and they give a little when they strike a reef. The sailors know the monsoon. They go to India with the wind in July and come home with it in winter. A shipyard is now set up at Aden to build six large ships a year.
++ The July Wind
+* e3 Horses for the King
+" The Periplus lists goods brought to Muza for the king and the chief: horses, mules, vessels of gold and silver, fine cloth and copper ware. Envoys now go to Alexandria with myrrh to settle how much is to be given, and the ships that bring it pay half duty.
++ Gifts for King and Chief
+* e4 The Strait Is Closed
+" Ships of Aksum lie at Ocelis and hold the mouth of the strait. They seize the cargo of any vessel that is not bound for Adulis. Ships from India have heard of it and go to Dioscorida instead, and in one season the duties at Muza have fallen by half.
++ The Strait Open Again
+- Ships Go Elsewhere
+! A neighboring state sends an army
+* z3 Ships of Two Seas
+" From Rhapta to Barbaricum every port has shipowners from Himyar and takes the coins of Raydan. Hundreds of great ships anchor at Aden each year. Those from the east bring pepper and cotton, those from the west gold, silver and wine, and all of them leave with myrrh.
++ The Coin of Every Port
+== Plateau, Desert and Far Shore | Sanaa and Marib to the north, Shabwa to the east, and Adulis and Avalites across the water
+* f1 Marib
+" Marib is the old capital of Saba. Its great dam waters the plains to north and south, and the temple of Awwam lies to the southeast. An earlier king of Himyar held it and took the title King of Saba. The city was lost, but the title was never given up.
+? Hold Marib, or bring relations with Saba to 40
++ Where the Title Came From
+* f2 Shabwa
+" Shabwa, capital of Hadramawt, lies on the edge of the desert. Pliny says that it has sixty temples within its walls. All incense is brought here, and a tenth goes to the god before any is sold. Whoever holds it holds the start of the incense road.
+? Hold Shabwa, or bring relations with Hadramawt to 40
++ Head of the Incense Road
+* f3 Adulis
+" Adulis lies at the inner end of a bay. Trading ships anchor at Mountain Island outside, for fear of attack from the land. Ivory comes from Coloe, three days inland. Every army that Aksum sends across the sea sails from here.
+? Hold Adulis, or bring relations with Aksum to 40
++ Where the Armies Sail
+* f4 Sanaa
+" Sanaa is on the north of the plateau, and Shair Awtar gave it walls. In later times people told of its palace, Ghumdan, twenty stories high, with a bronze lion at each corner. With Sanaa in hand the highland road runs through to the desert, and Marib has no cover on its west.
+? Hold Sanaa, or reach 600 Prestige
++ The Highland Road
+* f5 Avalites
+" Avalites is on the south side of the strait. Its people bring ivory, tortoiseshell and a little myrrh across the water on rafts to sell at Ocelis and Muza. The Periplus says that there is not much of the myrrh but it is better than the rest, and that the people are unruly.
+? Hold Avalites, or reach 600 Prestige
++ Rafts across the Strait
+* f6 Alabaster Windows
+" Craftsmen split alabaster into thin sheets and set them in windows, so that sunlight comes in and wind and rain do not. All the palaces of Zafar have them, and merchants from Rome and India ask for them. The stoneworkers are now on a list of their own and free of labor service, and the quarries belong to the king.
++ Light through Stone
+* f7 The Seal of Isaac
+" A seal stone found at Zafar is cut with Aramaic letters and belonged to Isaac son of Hanina. Scholars think it early evidence of Jews in South Arabia. People from abroad may now keep their own laws, and their elders are the first to judge their cases.
++ Each by His Own Law
+* f8 Shops in Two Ports
+" Muza has plenty of sesame oil and fine cloth, and Aden has fish and pearls. Anyone who opens a shop in either port is free of tax for three years. Merchants must say where their goods come from. The harbor master checks the scales every five days and expels cheats.
++ Scales Checked Every Five Days
+* f9 War and Peace Together
+" Saba and Aksum once swore to make war together and peace together, and the inscription is still in the temple of Awwam. They have now renewed it. One is coming south from Marib and the other up from the coast, and they mean to meet at Zafar.
++ They Never Met
+- Terraces Pulled Down
+! A neighboring state sends an army
+* z8 A Name as Far as Samarkand
+" The Arabs of later times said that Shammar king of Himyar marched far to the northeast and destroyed a city, which was then called Samarkand after him. The king's armies have now been across the sea and north of the desert, and wherever they went a stone stands with his titles on it.
++ A Stone Wherever He Went
+* z9 The Gates Stay Open
+" Each gate of Zafar faces a city, and none of them is shut now. People from Marib come in at the north, from Shabwa at the east, from the far shore at the west, and the officers who used to check seals only count heads. Three more steps have been added at the top of the terraces.
++ The gates of Zafar stand open day and night, and the officers only count heads
++ Open Day and Night
+V Himyar helped the highland tribes build forts at the passes.
+V Zafar and Marib set their quarrel aside to drive out the men of the far shore.
+V The land of Qataban was shared among the qayls who held the city.
+V The four titles of South Arabia belonged to one king.
+V From Zafar to the coast there were fields on every hill.
+V From Rhapta to Barbaricum every port took the coins of Raydan.

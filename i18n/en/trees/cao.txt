@@ -1,0 +1,517 @@
+# Cao Cao rose from Commandant of Cavalry to hold Yan, Yu, Xu and Ji, and by receiving Emperor Xian he came to speak in the name of the court. The first three volumes follow the record. The fourth divides into four exclusive routes, according to the house of Cao's dealings with the Han. The fifth covers government, frontiers and the sea roads once the state is settled.
+M Han Authority | The force carried by Emperor Xian's edicts. Above 50, diplomacy and Legitimacy rise with it; only below 50 can the routes that replace the Han be taken.
+A Audience at Court | Attend Emperor Xian at Xu, report on the affairs of army and state, and affirm the duty of subject to sovereign.
+A Summon by Edict | Call scholars who serve elsewhere to the capital in the name of the court.
+A Edict Against the Rebels | Denounce the enemy by imperial edict and send the armies out under its authority. | Under Imperial Orders
+A Edict of Concord | Mediate between the lords by imperial edict and set their quarrels aside for a time.
+A Civil Farming Colonies | Recruit displaced people to open waste land under the Directors of Agriculture.
+O Commandant of Agriculture | Governs the colonist households, outside the authority of commanderies and kingdoms.
+O Chancellor of Wei | Head of the officials of Wei, with charge of all affairs of state.
+O Commander of the Central Guard | Commands the palace guard of Wei.
+O Director of the Secretariat of Wei | Keeps confidential papers and collates the archives.
+S Poems of the Jian'an Era | There are five poems by Cao Cao, placed in the first and third volumes. Each grants a permanent modifier; with all five collected, “Literature of the Jian'an Era” can be pursued.
+== Raising the Banner | From the Yellow Turbans and the muster at Chenliu to the revolt of Yan Province
+* a0 Commandant of Cavalry
+" In the second month of 184 the Yellow Turbans rose on one day across seven provinces and twenty-eight commanderies. The court named the Gentleman-Consultant Cao Cao Commandant of Cavalry and sent him to relieve Yingchuan beside Huangfu Song and Zhu Jun.
+* a2 The Monthly Assessments
+" Xu Shao of Runan was known for his judgement of men and issued new verdicts each month. Cao Cao once sought him out and was told that he would be “an able minister in an age of order, a crafty hero in an age of chaos.”
+1 Accept the name of crafty hero | Craft and Counsel
+2 Resolve to be the able minister | Able Minister
+* a19 The Battle of Changshe
+" Huangfu Song was besieged at Changshe by the Yellow Turbans of Bo Cai and set fire to their camp by night. Cao Cao arrived with his cavalry in time to join the pursuit, in which tens of thousands were killed.
++ Commandant of Cavalry
+* a20 Chancellor of Jinan
+" Cao Cao was promoted to Chancellor of Jinan for his service. The magistrates of its ten-odd counties leaned on powerful patrons and took bribes openly. He had eight of them dismissed and banned unlicensed cults, and the commandery fell quiet.
++ Corrupt Officials Dismissed
+* a21 Wang Fen's Plot Refused
+" Wang Fen, Inspector of Ji Province, planned with Xu You and Zhou Jing to depose Emperor Ling in favor of the Marquis of Hefei, and sent word to Cao Cao. He replied that to depose a sovereign was “the most ill-omened act under Heaven.” The plot failed and Wang Fen killed himself.
+1 Refuse in writing | No Part in Depositions
+2 Report it to the court in secret | Rewarded Informant
+* a22 Colonel of the Western Garden
+" In the eighth month of 188 Emperor Ling created eight colonels of the Western Garden. The eunuch Jian Shuo held the highest post, Yuan Shao commanded the Central Army, and Cao Cao, as Colonel Who Directs the Army, led newly raised guards.
++ Colonel Who Directs the Army
+* a23 East to Chenliu
+" Dong Zhuo entered the capital, deposed the Young Emperor and enthroned the Prince of Chenliu. He offered Cao Cao the post of Colonel of Resolute Cavalry. Cao Cao declined it, changed his name and went east to Chenliu.
+* a1 A Fortune Spent on Soldiers
+" At Chenliu Cao Cao sold his family property and, with funds from the Filial and Incorrupt Wei Zi, raised five thousand men. He took up arms at Jiwu against Dong Zhuo.
++ Volunteers of Chenliu
+* a14 A Night at Chenggao
+" On his way east Cao Cao lodged at Chenggao with the family of his old friend Lü Boshe. Hearing the clatter of vessels at night, he suspected them of plotting against him. The sources disagree on what followed, and the Romance built its scene on miscellaneous accounts.
+1 Strike first | Better to Wrong Than Be Wronged
+2 Find out the truth | Clear Judgement
+* a15 Generals of the Clan
+" Xiahou Dun, Xiahou Yuan, Cao Ren, Cao Hong and other kinsmen joined him with their retainers. From then on the main commands of the army stayed in the hands of the clan.
++ Generals of the Clan
+* a3 The Battle of the Bian River
+" In 190 the eastern armies gathered at Suanzao, more than a hundred thousand strong, and none dared advance against Dong Zhuo. Cao Cao marched west to seize Chenggao and met Dong Zhuo's general Xu Rong on the Bian River at Xingyang.
+1 Advance and give battle | First to Take Up the Cause
+2 Withdraw to Suanzao | Strength in Reserve
+* a17 Administrator of Dongjun
+" In 191 the Black Mountain chiefs Yu Du, Bai Rao and Sui Gu overran Dongjun with a hundred thousand men, and the Administrator Wang Gong could not resist them. Cao Cao entered the commandery and beat Bai Rao at Puyang, and Yuan Shao recommended him as Administrator.
++ Administrator of Dongjun
+* a16 The Xun Clan Arrives
+" Xun Yu of Yingchuan judged that Yuan Shao would never accomplish great things. At twenty-nine he left Ji Province for Cao Cao, who called him “my Zhang Liang” and made him a major.
++ Talent Fit for a King's Aide
+* a4 Chen Gong's Proposal
+" In 192 the Yellow Turbans of Qing entered Yan Province and its Inspector, Liu Dai, fell in battle, leaving the province without a master. Chen Gong of Dongjun urged Cao Cao to take the governorship and went to persuade the provincial officials.
++ Liu Dai's old followers come over, and his seat in Yan Province passes under our rule
++ The Province Comes Over
+* a5 Graveyard Song
+" The eastern armies distrusted one another and soon turned to fighting among themselves, and the people of the central plain died in great numbers. Cao Cao recorded this in “Graveyard Song,” which later readers called a true record of the end of Han.
++ A True Record of the End of Han
+& “Graveyard Song”: White bones lie bare upon the plain; for a thousand li no cock is heard to crow.
+* a6 Master of Yan Province
+" Bao Xin, Chancellor of Jibei, came to Dongjun with the provincial officer Wan Qian and asked Cao Cao to govern Yan Province. The province lies in the heart of the plain with strong neighbors on all sides, and its foundations had to be secured first.
++ Governor of Yan
+* a18 The Battle of Shouzhang
+" The Yellow Turbans of Qing, said to number a million, entered Yan Province. Cao Cao and Bao Xin met them east of Shouzhang. Bao Xin fought to the death; his body was never found, and a wooden likeness was carved and buried in its place.
++ Dread of the Yellow Turbans
+* a7 Champion of the Tent
+" Dian Wei of Jiwu in Chenliu was a man of great size and strength who fought with a pair of heavy halberds. The soldiers had a saying: “In the tent there is Master Dian, who carries twin halberds of eighty catties.”
++ The Night Guard
+* a8 A Plan for Supremacy
+" The provincial officer Mao Jie advised: “Uphold the Son of Heaven to command those who will not submit; restore farming and lay up stores for the army. In this way the work of a hegemon may be done.” Cao Cao made it the foundation of his policy.
++ Two groups of missions: “Receiving the Son of Heaven” and “Farming Colonies at Xu”
++ The Work of a Hegemon
+* a9 The Qingzhou Army
+" After Shouzhang more than three hundred thousand Yellow Turban soldiers surrendered with over a million of their people. The best could form an army of their own, and the rest had to be settled.
+1 Form the best into one army | The Qingzhou Army
+2 Spread them through every unit | Slack Discipline
+3 Send them back to the land | Hands for the Colonies
++ The remaining Yellow Turbans of Qing disband
+* a10 The Xu Province Campaign
+" Cao Cao's father Cao Song was killed within Xu Province. Cao Cao held its Governor, Tao Qian, responsible and marched east. The histories record widespread slaughter along his path, and say that the Si River was choked with the dead.
++ An Army of Vengeance
+- The Grievance of Xu Province
+* a11 Tao Qian Alone to Blame
+" Cao Song was killed by Tao Qian's officer Zhang Kai. Cao Cao ordered that Tao Qian alone be held to account and forbade his soldiers to harm the people on the eastern campaign. Tao Qian appealed to Liu Bei, who moved to Xiaopei.
++ Not a Hair Harmed
+* a12 The Revolt of Yan Province
+" In 194, while Cao Cao was again attacking Xu Province, Zhang Miao, Administrator of Chenliu, and Chen Gong invited Lü Bu into Yan Province, and most of its counties followed them. Only Juancheng, Fan and Dong'e, held by Xun Yu and Cheng Yu, stood firm.
++ Defense of the Three Cities
+! Cities of Yan Province without strong garrisons go over to Lü Bu, who is now at war with us
+* a13 Chen Gong Stays
+" Chen Gong had seen no needless killing by Cao Cao and bore him no distrust. He refused Zhang Miao's invitation and stayed to guard Dongjun, and the revolt of Yan Province lost its planner.
++ The time to hold out in “The Revolt of Yan Province” is cut to half a year
++ Counselor of Dongjun
+== Xu, the Capital | From receiving the Emperor at Xu to the battle of Guandu
+* b1 Receiving the Son of Heaven
+" In 196 Emperor Xian returned from Chang'an to Luoyang. The palaces were burned, officials went out to gather wild grain, and some starved to death among the walls. Xun Yu urged Cao Cao to receive the Emperor and so answer the hopes of the people.
++ Emperor Xian moves to our capital
++ A new measure: “Han Authority”
++ Command in the Emperor's Name
+* b2 Capital Moved to Xu
+" Luoyang lay in ruins and could not be supplied. Xu was close to Yan Province and easily provisioned, so Cao Cao escorted the Emperor there and restored the ancestral temples and altars.
++ The Capital at Xu
+* b3 Head of the Government
+" Cao Cao became Excellency of Works and acting General of Chariots and Cavalry, and all officials answered to him. Xun Yu, as Palace Attendant and acting Director of the Secretariat, was consulted on every matter of army and state.
++ All Offices Answer to Him
+* b4 The Rank of General-in-Chief
+" The court made Cao Cao General-in-Chief and Yuan Shao Grand Commandant. Yuan Shao thought it shameful to rank below Cao Cao and refused. His armies north of the river were far stronger than those at Xu.
+1 Yield the title to Yuan Shao | The Title Yielded
+2 Keep the title | General-in-Chief
+* b8 Yuan Shu Put Down
+" In 197 Yuan Shu declared himself emperor at Shouchun and called his dynasty Zhong. Famine struck his lands year after year and his followers scattered, and any lord could attack him in the name of punishing a rebel.
+? Yuan Shu destroyed, or Shouchun held
++ The Seal Returns to Han
+* b5 The Court's Summons
+" Emperor Xian had no real power, yet scholars still honored an imperial edict. Summoning noted men from every province in the name of the court would strengthen the government and weaken the rival lords.
++ Summoned by Official Carriage
+* b6 The Edict in the Belt
+" Dong Cheng, General of Chariots and Cavalry, claimed to have received a secret edict sewn into the Emperor's belt, and plotted with Chong Ji and Wu Zilan to kill Cao Cao. The plot was exposed in the first month of 200.
+1 Execute Dong Cheng's party and their clans | A Court Cowed
+2 Execute Dong Cheng alone | Only the Ringleader Punished
+3 Keep the matter quiet | One hidden mission
+* b7 Audience Within the Palace
+" Cao Cao did not pursue the secret edict. He entered the palace, saw the Emperor and declared that he had no wish to usurp the throne. Relations between ruler and minister grew easier, and the old officials felt more secure.
++ Ruler and Minister at Ease
+* c1 Without the Emperor
+" Some argued that whoever received the Emperor would have to submit every matter for approval: to obey would weaken his power, and to refuse would be defiance. Cao Cao agreed. He did not receive Emperor Xian and relied on his own strength.
++ The Right to Make War
+- “Han Authority” and the missions tied to it are closed
+* c2 Living off the Enemy
+" The lords usually claimed to be punishing rebels or aiding the throne. Cao Cao, who did not serve the Emperor, put conquest first and drew his supplies from the enemy.
++ Living off the Enemy
+* c3 The Five-Colored Rods
+" At twenty Cao Cao was Commandant of the Northern District of Luoyang. He hung rods painted in five colors beside the gate and had offenders beaten to death with them, however powerful their families. The same rule was now applied in every commandery he held.
++ No Favor to the Mighty
+* c4 Luoyang Rebuilt
+" When Dong Zhuo moved the court west he burned Luoyang, and no house was left standing for two hundred li around. The city commands the passes and the river at the center of the realm; once rebuilt, it could give orders to all four quarters.
++ The city of Luoyang is restored
++ The Center of the World
+* c5 The Lords Combine
+" Cao Cao held Luoyang and did not serve the Han. Yuan Shao, Liu Biao and the house of Sun exchanged envoys and set a date to march together.
+? Hold no fewer commanderies than when the crisis began
++ A Match for All the Lords
+* d1 Farming Colonies at Xu
+" After years of war every army was short of grain. On the advice of Zao Zhi and Han Hao, Cao Cao recruited people to farm around Xu. The first harvest brought in a million bushels, and the system spread to other provinces.
++ The Colony System
+* d2 The Question of Rent
+" When the colonies began, most advisers wanted a fixed rent according to the number of government oxen hired. Zao Zhi objected that this gained nothing in good years and had to be waived in bad ones, and argued again and again for a share of the crop.
+1 Fixed rent by the ox | Rent by the Ox
+2 A share of the harvest | Sharing the Fields
+* d3 Director of Agriculture
+" Directors and Colonels of Agriculture were appointed to run the colonies outside the authority of the commanderies. Zao Zhi became Commandant of Colonies and Ren Jun Director of Agriculture, and within a few years every granary was full.
++ Independent Farm Officials
+* d6 Zhong Yao in Guanzhong
+" The Palace Attendant Zhong Yao was given charge of the armies in Guanzhong and kept Ma Teng and Han Sui loyal. While the armies faced each other at Guandu he sent more than two thousand horses.
+* d4 Hair for a Head
+" On the march through wheat fields Cao Cao ordered death for anyone who trampled the crop. His own horse shied into a field. Holding that the order must stand, he cut off his hair and laid it on the ground in place of his head.
++ Orders Like a Mountain
+* d5 The Suiyang Canal
+" In 202 Cao Cao advanced to Junyi and repaired the Suiyang Canal, joining the Bian to the Sui so that grain could be shipped southeast.
++ The Suiyang Canal
+* e1 The Surrender of Wan
+" In 197 Cao Cao marched south to the Yu River and Zhang Xiu surrendered with his whole army. The histories record that Cao Cao took the widow of Zhang Xiu's uncle Zhang Ji, and that Zhang Xiu in his anger attacked the camp by night.
+1 Take Zhang Ji's widow | Never to Be Beaten So Again
+2 Treat the surrendered with courtesy
+3 Arrest Zhang Xiu | Zhang Xiu's followers join our army | Taking Over the Surrendered
+* e2 The Siege of Xiapi
+" In 198 Cao Cao marched east against Lü Bu, surrounded Xiapi and turned the Yi and Si rivers against the city. After three months Lü Bu's officers Hou Cheng, Song Xian and Wei Xu bound Chen Gong and surrendered.
++ Rivers Against the Walls
+* e3 White Gate Tower
+" Xiapi fell and Lü Bu was taken at the White Gate Tower. He offered to lead the cavalry for Cao Cao. Liu Bei recalled what had become of Ding Yuan and Dong Zhuo and advised against sparing him.
+1 Execute Lü Bu | Xu Province Settled
+2 Spare Lü Bu | The Flying General
+3 Execute Lü Bu and win over Gao Shun
+* e4 Green Plums and Wine
+" After losing Xu Province Liu Bei took refuge with Cao Cao and became General of the Left. Talking of the heroes of the age, Cao Cao told him that there were “only you, sir, and I.” Cheng Yu thought that Liu Bei would never remain below another and urged action against him.
+= Liu Bei holds two or more commanderies, or is dead
+1 Send Liu Bei to intercept Yuan Shu | A Talk of Heroes
+2 Put Liu Bei to death | Liu Bei is killed; Guan Yu, Zhang Fei and his old followers become our enemies | Trouble Removed at the Root
+3 Keep him at court | Liu Bei submits with all his followers | General of the Left | Han Authority at 50 or more
+* e5 The Battle of Guandu
+" Yuan Shao marched south with a hundred thousand picked men and ten thousand horses. Cao Cao, short of men and grain, held Guandu. Xun Yu wrote that whichever side withdrew first would lose the advantage, and urged him to stand firm and wait.
++ The Weak Against the Strong
+* e6 The Raid on Wuchao
+" Yuan Shao's adviser Xu You deserted and reported that more than ten thousand supply wagons stood at Gushi and Wuchao under a weak guard. If they were burned in a sudden raid, Yuan Shao's army would collapse.
+1 Lead five thousand men in person | Light Troops, Distant Raid
+2 Send a general | Directing from the Center
+3 Refuse to believe him | Caution
+* e7 The Letters Burned
+" Yuan Shao abandoned his army and fled north. Among the captured papers and baggage were letters to him from officials at Xu and from officers of Cao Cao's own army.
+1 Burn them all and ask no questions | The Past Forgiven
+2 Investigate by the letters | Pursued to the End
+* f1 Ten Victories, Ten Defeats
+" Xun Yu recommended Guo Jia of Yingchuan. Guo Jia weighed the two sides, named ten causes of defeat in Yuan Shao and ten of victory in Cao Cao, and advised taking Lü Bu first while Yuan Shao was attacking Gongsun Zan in the north.
++ The Ten Victories
+* f2 The Eldest Son, Cao Ang
+" Cao Ang, the eldest son, was raised by Lady Ding and recommended as Filial and Incorrupt at twenty. No revolt broke out at Wan, and he returned north with the army.
++ Candidate for heir: Cao Ang
++ The Eldest Son at Home
+* f3 The Seal Hung Up
+" Guan Yu was captured, made a Lieutenant General and treated generously. After killing Yan Liang he sealed up all he had been given, left a letter and went to rejoin Liu Bei. Cao Cao's men wished to pursue him, but he said that “each man serves his own lord.”
+= Guan Yu does not serve us
+1 Let him return to Liu Bei | Guan Yu leaves to rejoin Liu Bei | Each Serves His Own Lord
+2 Send men to bring him back | Guan Yu remains in the camp | No Leave Without Orders
+* f5 Guan and Zhang Seek Revenge
+" After Liu Bei's death Guan Yu and Zhang Fei gathered his old followers and fought across Xu and Yu, attacking Cao Cao alone.
+? Hold no fewer commanderies than when the crisis began
++ Xu and Yu Made Quiet
+* f4 The Inspecting Agents
+" Cao Cao set up inspecting agents such as Lu Hong and Zhao Da to spy on his officials. The army had a saying: “Fear not Lord Cao, fear Lu Hong; Lu Hong may be borne, but Zhao Da will kill us.”
++ The Inspecting Agents
+- Every Man Afraid
+== Ye | Settling the north, marching on Jing Province and securing Guanzhong
+* g1 The Capture of Ye
+" In 204 Cao Cao turned the Zhang River against Ye. The siege lasted from the fifth month to the eighth and more than half of those inside starved. Ye was the capital of Ji Province, strongly walled and populous, and a fit base for the north.
++ Foundation North of the River
+* g2 At Yuan Shao's Grave
+" After entering Ye Cao Cao went to Yuan Shao's grave, made an offering and wept. He comforted the widow, returned the family's treasures and had the government supply them with grain.
+1 Make the offering and provide for the family | The North Won Over
+2 Make no offering | One Law for All
+3 Confiscate the Yuan estates | The Great Clans Checked
+* h1 The Tax Decree
+" After the north was settled a decree fixed the land tax at four pints per mu and the household levy at two bolts of silk and two catties of floss, and forbade any other demand. Great families were not to hide households or pass their taxes on to the poor.
++ The Household Levy
+* h2 The White Ditch and the Pinglu Canal
+" In 204 the Qi River was dammed into the White Ditch to open a grain route north of the Yellow River. In 206 the Pinglu and Quanzhou canals carried shipping as far as the coast of You Province, in readiness for a march beyond the frontier.
++ Northern Waterways
+* h3 Talent Alone
+" In 210 Cao Cao issued a call for men of ability: “Recommend talent alone, that I may find it and use it.” Family and conduct were no longer to limit appointments.
++ “Appointment by Examination” (Volume 5)
++ Talent Alone
+* h4 The Nine Ranks
+" Chen Qun, head of the Ministry of Personnel, proposed an Impartial Judge in every commandery to grade candidates in nine ranks by family and conduct, as a basis for appointment.
++ The Nine Ranks
+- The Barrier of Birth
+* h5 The Bronze Bird Terrace
+" In the winter of 210 Cao Cao built the Bronze Bird Terrace in the northwest of Ye, and later added the Golden Tiger and Ice Well terraces. He and his sons often feasted there and composed verse with men of letters.
++ The Literary Circle of Ye
+* h6 Short Song
+" In “Short Song” Cao Cao lamented the passing of time and the rarity of talent. He likened himself to the Duke of Zhou, who broke off his meals to greet his guests, and declared his wish to gather men of worth.
++ The Duke of Zhou's Welcome
+& “Short Song”: The Duke of Zhou put down his food, and all the world gave him its heart.
+* i1 The Campaign Against the Wuhuan
+" Yuan Shang and Yuan Xi fled to Tadun of the Liaoxi Wuhuan, who often raided the frontier. With Tian Chou as guide Cao Cao marched out through the Lulong Pass, cut a road of more than five hundred li through the mountains and made straight for Liucheng.
+= The Wuhuan destroyed or made vassals
+1 Take Guo Jia with the army | Light Troops by Forced March
+2 Leave Guo Jia at Ye
+3 Stay within the frontier | The Frontier Held
+* i2 The Three Wuhuan Commanderies
+" After Liucheng more than ten thousand Wuhuan households were moved inside the frontier. Their chiefs led them on campaign, and “from this time the Wuhuan of the three commanderies were famed as cavalry throughout the realm.”
++ Famed Cavalry of the Realm
+* i3 Viewing the Blue Sea
+" On the march home from Liucheng Cao Cao passed Jieshi, climbed it to look out over the ocean, and wrote “Viewing the Blue Sea.”
++ East to Jieshi
+& “Viewing the Blue Sea”: Sun and moon upon their course seem to rise from its midst.
+* i4 Guo Jia Recovers
+" Guo Jia did not go beyond the frontier. He rested at Ye, was treated by Hua Tuo and recovered, and so was able to help plan the southern campaign.
++ A new option in “The Battle of Red Cliffs”
++ A Rare Aide
+* i5 Song of Bitter Cold
+" In the first month of 206 Cao Cao crossed the Taihang Mountains to attack Gao Gan in Bing Province. “Song of Bitter Cold” describes the hardships of the march.
++ North Over the Taihang
+& “Song of Bitter Cold”: I think with grief of the Eastern Hills, and long is the sorrow it brings.
+* k1 Hua Tuo's Treatment
+" Cao Cao had long suffered from headaches and sent for Hua Tuo. In the Romance Hua Tuo proposes to give a numbing draught and open the skull. In the histories he makes excuses not to return and is thrown into prison.
+1 Imprison and question him | The Law Allows No Exception
+2 Allow him to go home | The Book of the Green Bag
+3 Undergo the operation
+* k2 Cao Chong Weighs the Elephant
+" Sun Quan sent an elephant as a gift. Cao Cao wished to know its weight and none of his officers could find a way. Cao Chong, then five or six years old, proposed putting it on a boat, marking the waterline, and loading the boat with weighed goods to the same mark.
++ A Child of Early Wisdom
+* k3 Cao Chong Falls Ill
+" In 208 Cao Chong fell ill at the age of thirteen, and Cao Cao himself prayed for his life. When the boy died he said to Cao Pi: “This is my misfortune, and good fortune for you brothers.”
+1 Send for Hua Tuo | Candidate for heir: Cao Chong | Hua Tuo is living
+2 Send for other physicians | The Succession Grows Clear
+* k4 Cai Yan Returns to Han
+" Cai Yan, daughter of Cai Yong, had been among the Southern Xiongnu for twelve years and had borne two sons there. Cao Cao, mindful that Cai Yong had left no heir, sent envoys with gold and jade to ransom her.
+1 Ransom Cai Yan | Lost Books Recited
+2 Ransom her two sons as well | Lost Books Recited
+* j1 The Xuanwu Pool
+" In the first month of 208 Cao Cao returned to Ye and dug the Xuanwu Pool to train a navy for the campaign against Jing and Yang.
++ Naval Drill
+* j2 Jing Province Taken
+" In the eighth month of 208 Liu Biao died, and his younger son Liu Cong surrendered the province. Its navy, and men such as Kuai Yue and Wen Ping, could now serve Cao Cao.
+* j3 The Battle of Red Cliffs
+" Cao Cao sailed down from Jiangling and met the allied forces of Sun and Liu at Red Cliffs. His northern soldiers were unused to fighting on water and sickness had broken out. The Wu general Huang Gai sent a letter with a feigned offer of surrender.
+1 Chain the ships and accept Huang Gai's surrender | The Lesson of Red Cliffs
+2 Fall back on Jiangling and fight next year | Jiangling Held
+3 Follow Guo Jia: refuse the offer and attack | Horses Watered in the Yangtze | Guo Jia is living
+* j4 The Huarong Trail
+" Cao Cao withdrew on foot along the Huarong Trail. The road was deep in mud, and his weakest soldiers were made to fill it with grass so that the cavalry could pass. In the Romance Guan Yu has orders to hold the pass.
+1 Speak of old kindness | Beaten Yet Whole | Guan Yu was once allowed to return to Liu Bei
+2 Break through by force | Life Out of Death
+* j5 The Battle of Tong Pass
+" In 211 ten armies of Guanzhong under Ma Chao and Han Sui took up arms and held Tong Pass. Jia Xu advised setting the two at odds, and Cao Cao sent Han Sui a letter full of erasures that aroused Ma Chao's suspicion.
+1 Sow discord between them
+2 Meet them in open battle | The Battle South of the Wei
+* j6 The Battle of Hefei
+" In 215 Sun Quan besieged Hefei with a hundred thousand men. Its defender Zhang Liao picked eight hundred volunteers and charged at dawn. By noon the spirit of the Wu army was broken, and after ten days it withdrew without taking the city.
++ Dread of the Southland
+* j7 Though the Tortoise Lives Long
+" Back from the northern campaign at the age of fifty-three, Cao Cao wrote “Though the Tortoise Lives Long,” on the ambitions of his later years.
++ A Heart Set on a Thousand Li
+& “Though the Tortoise Lives Long”: The old steed lies in the stable, yet its heart is set on a thousand li.
+== The Tripod | The house of Cao and the Han, and the choice of an heir | From 210
+* l0 The Statement of Intent
+" In the twelfth month of 210 Cao Cao issued a statement on yielding his counties. He wrote that in youth he had hoped only “to be enfeoffed as a marquis and made General Who Conquers the West,” denied any wish to replace the Han and returned three counties of his fief.
++ Three exclusive routes: “Power Returned to Han,” “Duke of Wei” and “The Tall One on the Road”
++ His Intent Made Plain
+* m1 Power Returned to Han
+" Cao Cao gives up supreme power over army and state and serves Emperor Xian as Imperial Chancellor. This may settle the hearts of the people, but many of the generals who rose with him are displeased.
++ Upholding the House of Han
+* n1 Duke of Wei
+" In the fifth month of 213 Emperor Xian made Cao Cao Duke of Wei with the Nine Bestowals and ten commanderies of Ji Province as his fief, served by a chancellor and a full body of officials.
++ The State of Wei Founded
+* o1 The Tall One on the Road
+" A prophecy of the late Han said: “He who replaces Han stands tall upon the road.” Officials read this as the gate towers called wei, and urged Cao Cao to follow Heaven's mandate and take the throne in his own lifetime.
+? Han Authority below 50, or the Son of Heaven not received
++ Answering Heaven's Mandate
+* m2 Director Xun
+" Xun Yu had urged Cao Cao to keep his loyalty true and his modesty real. After power is returned to the throne he remains Director of the Secretariat for many years, in charge of appointments and policy.
++ Director Xun
+* m3 The Emperor Rules in Person
+" Emperor Xian begins to decide affairs of state himself, and memorials from the Chancellor's office must be settled in his presence. The authority of court edicts is restored.
++ Edicts Obeyed Everywhere
+* m4 Liu Bei Returns to Court
+" Liu Bei has lived at Xu for many years. With power returned to the throne nothing divides him from Cao Cao, and he serves the court together with Guan Yu and Zhang Fei.
++ Hope of the Imperial Clan
+* m5 The Emperor's Progress
+" Since the capital moved to Xu, Emperor Xian has never travelled. The court asks him to tour the provinces as a sign that the realm has returned to the Han.
+1 Tour the provinces | The Emperor's Progress
+2 Go no farther than the capital region | Ruling with Folded Hands
+* m6 General Who Conquers the West
+" Cao Cao is named Senior General Who Conquers the West. He marches west, settles Liang Province and reopens the road through the Hexi Corridor.
++ The Four Commanderies of Hexi
+* z1 The House of Han Restored
+" All the provinces return to the Han, and Emperor Xian governs in person. Cao Cao ends his days as Chancellor and Senior General Who Conquers the West, and his tomb is inscribed: “Tomb of the Marquis Cao, late General Who Conquers the West of Han.”
++ The dynasty remains Han, and the house of Cao holds the chancellorship by inheritance
++ Founder of the Restoration
+* n2 The Death of Director Xun
+" Xun Yu opposed Cao Cao's elevation to duke. In 212 he was sent to encourage the army and kept at Shouchun. The Annals of the Wei House say that Cao Cao sent him an empty food box, and that Xun Yu drank poison and died.
+1 Send an empty food box | No Dissent Remains
+2 Go in person and ask him to stay | Honor to an Old Minister
+* n3 King of Wei
+" In the fifth month of 216 Cao Cao was raised from duke to king. In the same year the Wuhuan of Dai and Huchuquan, Chanyu of the Southern Xiongnu, came to pay court.
++ The Tribes Come to Court
+* n4 Sun Quan Urges the Throne
+" In 219 Sun Quan sent envoys to declare himself a subject and wrote of Heaven's mandate. Cao Cao showed the letter to his officials and said: “This boy wants to set me on top of a stove!”
+1 “If the mandate is mine, I shall be King Wen of Zhou” | Serving with Two Parts in Three
+2 Return the letter and refuse his homage | The Throne Declined
+* n5 Cao Cao's Last Orders
+" In the first month of 220 Cao Cao lay dying. As the realm was not yet at peace, he ordered that ancient custom need not be followed: mourning was to end with the burial, garrisons were not to leave their posts, and he was to be buried in ordinary clothes.
++ The Last Orders
+* z2 Wei Receives the Han Throne
+" In the tenth month of 220 Emperor Xian gave up the throne. The King of Wei ascended the altar, received the seal, changed the era to Huangchu and honored Cao Cao as Emperor Wu. The house of Cao succeeded the Han by abdication.
++ Emperor Xian abdicates and is made Duke of Shanyang
++ The Abdication
+* o2 A Name for the Dynasty
+" Ministers and academicians debate the name of the dynasty. Those for Wei cite the prophecy, those for Zhou hold that the Cao descend from its royal house, and others note that the ancient state of Cao lay at Dingtao and would simply use Cao.
+1 Choose Wei | The realm will take the name Wei on accession | The Prophecy of the Road
+2 Choose Zhou | The realm will take the name Zhou on accession | The Institutions of Zhou
+3 Choose Cao | The realm will take the name Cao on accession | A New Beginning
+* o3 The Altar to Heaven
+" An altar of three tiers is built south of the capital, where the accession will be announced to Heaven and Earth.
++ The Mandate Proclaimed
+* o4 The Accession
+" Cao Cao ascends the altar, announces himself to Heaven and takes the imperial throne. A general amnesty is declared and a new era begins. The other lords break with him in the name of punishing a usurper.
++ The realm takes the chosen name
++ Founding Emperor
+- The court of Han comes to an end
+* o5 The Rising at Xu
+" In the first month of 218 the Court Physician Ji Ben, the Privy Treasurer Geng Ji and the Rectifier Wei Huang attacked Xu by night with more than a thousand retainers and servants, and burned the camp of Wang Bi, Chief Clerk to the Chancellor.
++ Enemies Within Removed
+* z3 The Martial Founder of Wei
+" Cao Cao took the throne in his own lifetime and died a founding emperor, with the temple name Taizu. Emperor Xian abdicated and was made Duke of Shanyang.
++ The house of Cao rules under the chosen name; the house of Han is no more
++ The Work of the Founder
+* z4 All Under Cao
+" Cao Cao never served Emperor Xian and received no abdication. He subdued the lords by force of arms and founded a state. Later historians compared the way he won the realm with that of the founder of Han.
++ The house of Cao rules under the chosen name; the house of Han is no more
++ A State Won by Arms
+* p1 The Choice of an Heir
+" Cao Pi and Cao Zhi each had their supporters and the succession stayed open for years. Cao Cao asked Jia Xu, who was silent for a long while and then said: “I was thinking of Yuan Shao and Liu Biao, and of their sons.”
++ An heir may be chosen from up to four exclusive candidates
+* p2 Cao Pi Named Heir
+" In the tenth month of 217 Cao Pi, General of the Household for All Purposes, was made Crown Prince of Wei. He was skilled in government and backed by the great families.
++ Succession of the Eldest
+- The Princes Confined
+* p3 Cao Zhi Named Heir
+" Cao Zhi's writing was brilliant and Cao Cao more than once wished to name him heir. He acted on impulse and drank without restraint, and so lost favor.
++ A Master of Letters
+- Unrestrained in Drink
+* p4 Cao Ang Named Heir
+" Cao Ang is the eldest. Recommended as Filial and Incorrupt at twenty, he has long served on campaign and held independent commands. None of his brothers objects to his being named heir.
++ Brothers Undivided
+* p5 Cao Chong Named Heir
+" Cao Chong was perceptive and kind. Cao Cao praised him to his ministers several times and meant to pass the succession to him.
++ A Discerning Lord
+- Ruled by Regents
+* p6 Brothers at Odds
+" The succession is settled, yet Cao Pi and Cao Zhi still distrust each other. A New Account of the Tales of the World says that Cao Pi ordered Cao Zhi to compose a poem within seven paces, and that he answered with one about beans and beanstalks.
+1 Reconcile them | Brotherly Affection
+2 Do not intervene | The Princes Shut In
+* p7 Three Horses at One Trough
+" The Book of Jin records that Cao Cao dreamed of three horses feeding at one trough and came to distrust Sima Yi. He told his heir: “Sima Yi is not one to remain a subject. He is sure to meddle in the affairs of your house.”
+1 Put Sima Yi to death | Danger Stopped at Its Source
+2 Keep him, and warn the heir | A Frontier Command
+3 Keep him, but give the guards to kinsmen | Kinsmen in Command
+* p8 The Gaoping Tombs
+" In the first month of 249 the Emperor visited the Gaoping Tombs. Sima Yi closed the gates of Luoyang, seized the arsenal and had the General-in-Chief Cao Shuang dismissed.
+? Kinsmen command the palace guard, or average Support of 60 across commanderies
++ Power Returns to the Throne
+- A Minister Rules
+== The Four Seas | Reform at home and roads by land and sea | After a route ending
+* q0 Rest for the People
+" The wars are over. An edict grants five days of feasting, remits half the year's land tax and orders the commanderies to resettle the displaced.
++ All the missions of Volume 5
++ Rest and Recovery
+* q1 The Land Survey
+" In 39 CE Emperor Guangwu ordered a survey of fields and households. The great clans rose in revolt and it was never fully carried out. The land is now to be measured again on the same plan.
++ The Land Survey
+* q2 Land by the Head
+" Fields left without owners by the wars are taken over by the government and granted to the people according to the number in each household. The existing estates of the great families are left untouched.
++ Land by the Head
+- The Great Clans Unchanged
+* q3 Ma Jun's Water-Lift
+" Ma Jun of Fufeng improved the chain pump, so that a child could turn it and water would rise of itself. He also proposed improvements to the repeating crossbow and the stone-thrower.
++ The Chain Pump
++ Improved Crossbows
+* q4 Soldiers Back to the Land
+" The standing army is reduced and the men are sent home to farm. Those who remain receive larger rations.
++ Arms Laid Down
+- Fewer Soldiers
+* q5 Appointment by Examination
+" Following the decree of “talent alone,” candidates are examined by written questions without regard to family, and those who pass are given office.
++ Written Examination
+* q6 The Zhengshi Stone Classics
+" In 241 the Documents and the Spring and Autumn Annals were carved in three scripts, ancient, small seal and clerical, and set up at the Imperial Academy in Luoyang to fix the text of the classics.
++ Classics in Three Scripts
+* q7 The Great Plague of Jian'an
+" In the great plague of 217, Cao Zhi wrote, “every house knew the pain of the dead, and every room the grief of weeping.” Xu Gan, Chen Lin, Ying Yang and Liu Zhen all died of it.
+? Academies built in 5 cities, or Hua Tuo's medical writings survive
++ Medical Administration
+* q8 Five Divisions of the Xiongnu
+" Cao Cao kept the Chanyu Huchuquan at Ye and divided his people into five divisions, each under a noble as commander with a Han officer to supervise him.
+1 Settle the five divisions in Bing Province | The Five Divisions
+2 Send them back north of the desert | A Quiet Northern Border
+3 Enter them on the registers | Registered Subjects
+* q9 The River Dikes
+" After Wang Jing's works of 69 CE the Yellow River kept its course for more than a century. The dikes were neglected at the end of the Han. Conscripts now raise them again and clear the gates of the Bian Canal.
++ River Defenses
+* q10 The Six Principles of Maps
+" In his Regional Maps of the Tribute of Yu, Pei Xiu set out six principles of map-making: scale, bearing, distance, relief, angle and the straightness of roads.
++ The whole map is revealed
++ The Six Principles of Maps
+* q11 Literature of the Jian'an Era
+" Cao Cao's five poems are collected and circulate with the works of Cao Pi, Cao Zhi and the Seven Masters. Their verse is direct and full of force, a manner later known as the “Jian'an style.”
++ The Jian'an Style
+* s1 The Authoritative Discourses
+" In his Authoritative Discourses Cao Pi called literature “a great work in the governing of a state, a splendor that does not decay.” In 230 the text was carved in stone and set up outside the temple gate.
++ The Authoritative Discourses
+* s2 The Goddess of the Luo
+" On his way home from court Cao Zhi crossed the Luo River. Recalling Song Yu's account of the King of Chu and the goddess, he wrote “The Goddess of the Luo.”
++ Eight Pecks of Talent
+* s3 Lady Ding Returns
+" Lady Ding brought up Cao Ang. The histories record that she left Cao Cao over Cao Ang's death. As he has lived, husband and wife grow old together.
++ Harmony in the House
+* s4 The Institute of Inquiry
+" Cao Chong founds an institute at Ye and gathers craftsmen and mathematicians to test old teachings by measurement.
++ The Institute of Inquiry
+* r1 The Western Regions Reopened
+" In 222 the kings of Shanshan, Kucha and Khotan sent tribute. Relations with the Western Regions were restored, and a colonel was stationed at Gaochang.
++ The Silk Road
+* r2 A Merchant from Rome
+" The histories record that in 166 the King of Da Qin, Andun, sent envoys from beyond Rinan. A merchant from Da Qin has now reached Dunhuang by way of the Western Regions and offers to guide envoys west.
+1 Send envoys with him | The Road of Gan Ying
+2 Keep him and ask about his country | Accounts of Foreign Lands
+* r3 Zhu Shixing Seeks the Sutras
+" In 260 Zhu Shixing, finding the old translation of a sutra incomplete, crossed the desert to Khotan. He copied a Sanskrit text of ninety chapters and sent it home to Luoyang with a disciple.
++ Buddhism Moves East
+* r4 Seagoing Ships
+" Shipyards are set up along the coasts of Qing and Ji to build vessels able to cross the open sea.
++ Sea Trade
+* r5 Envoys of the Queen of Wa
+" In 239 Himiko, Queen of Wa, sent Nashime to the commandery of Daifang to seek an audience with the Emperor, with ten slaves and two bolts of patterned cloth. The court named her Queen of Wa Friendly to Wei and granted her a gold seal.
+1 Enfeoff her with a gold seal and a hundred bronze mirrors | A Vassal Across the Sea
+2 Send envoys in return | A Mission in Wa
+* r6 The Heirs of Xu Fu
+" The Records of the Three Kingdoms tell of Danzhou in the sea, where Xu Fu, sent by the First Emperor to seek the immortals, is said to have settled. His people had grown to tens of thousands of households.
++ Ships of Danzhou
+* z5 The Realm United
+" All the provinces are joined under one rule, the Yellow River keeps its course, the Western Regions are open and the population recovers. The division that began with the eastern rising of 190 is at an end.
+? Hold the commanderies needed to unite the realm
++ The World Made One
+V The affair at Chenggao became widely known, and later historians often cite it as proof of Cao Cao's suspicious nature.
+V The population of Xu Province fell sharply and many gentry fled to the Southland and Jing Province, among them the Zhuge of Langya.
+V Xu Province was spared massacre, and many of the gentry of Pengcheng and Langya joined the house of Cao.
+V Cao Ang went on campaign with the army and held several independent commands.
+V Cao Ang and Dian Wei fell on the Yu River, and Lady Ding left Cao Cao for good.
+V The letters to Yuan Shao were all destroyed, and the names of the officials concerned were never recorded.
+V The inspecting agents remained in use for decades and were abolished only in the Jiaping era.
+V Liu Bei stayed at Xu as General of the Left and never founded a state of his own.
+V Guo Jia died of illness at thirty-eight. After Red Cliffs Cao Cao sighed: “Had Guo Jia been here, I should not have come to this.”
+V After Red Cliffs Sun Quan declared himself a subject, and the six commanderies of the Southland came over without a major battle.
+V Guan Yu let Cao Cao pass at Huarong and so repaid his old kindness.
+V Cao Chong directed the revision of weights and measures and had them issued to every province.
+V Cao Chong died young. Cao Cao betrothed him in death to a deceased daughter of the Zhen family, buried them together and granted him the seal of a Commandant of Cavalry.
+V Cai Yan's two sons lived at Ye, and one of them later served as interpreter to the General of the Household in charge of the Xiongnu.
+V Xun Yu died at Shouchun at the age of fifty and received the posthumous title Marquis Jing.
+V The five divisions of the Xiongnu were settled in Bing Province. Their descendant Liu Yuan took up arms in 304 and founded a state called Han.
+V The Xiongnu were entered on the registers, and after a few generations could not be told from the Han people.
+V The dynasty was still called Han, and the house of Cao held the chancellorship by inheritance.
+V Emperor Xian was made Duke of Shanyang. He kept the Han calendar and sacrificed to Heaven with the rites of an emperor.
+V Emperor Xian abdicated and was made Duke of Shanyang, and the ancestral temples of the Han were preserved.
+V The members of the Han imperial clan were scattered among the provinces and never again claimed a throne.

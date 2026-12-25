@@ -1,0 +1,17 @@
+6537954f	Not enough Grain
+618f4fcc	Not enough Iron
+e03cec5c	Not enough Horses
+54881590	Not enough Manpower
+e3ef9393	the capital
+7c545277	{0}: unknown {1}
+0a02f34f	{0}: incomplete
+dee96bbe	Unknown realm: {0}
+198beb3d	not {0}
+5a2e7f6f	{0} · {1} CE
+081b6756	{0}. {1}.\nRuler: {2}. {3}\nNational goal: {4}. There are {5} places to be won, and holding {6} of them completes the goal.
+d0b7bb52	Neighbors: {0}.
+2fbb7fc6	Win over the people
+93be92f3	Fill the treasury and granaries
+5cd09fd0	Coin +80, Grain +80
+088deae1	Train the army
+7d2accc8	Manpower +3, Iron +4, Morale of all armies +10

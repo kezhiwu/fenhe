@@ -1,0 +1,160 @@
+# The name Marcomanni means men of the border. They hold the old country of the Boii, ringed by mountains, with the Danube and Rome to the south, and are allied with the Quadi and Hermunduri. Their king Ballomar once led eleven tribes to besiege Aquileia, and has lately made peace. The third volume has three exclusive routes: across the Danube again, the king's daughter Pipa, or the amber road. The fourth covers the cities on the river and the tribes of the north.
+M Pact of Eleven Tribes | How far the Quadi, the Hermunduri and the smaller tribes still take the Marcomanni as their leader. Above 50, the force limit and foreign opinion gain by it; below 50, both suffer.
+A Feast for the Chiefs | The king gives Roman wine to the chiefs of the tribes at Marobodunum.
+A Tax at the Crossing | Roman merchants pay a tenth more, and the king does not share it with the tribes.
+A Winter Muster | When the Danube is about to freeze, the men of every tribe gather on the north bank and learn to walk on ice. | The Ice Will Bear
+O Captain of the King's Men | Leads the king's household troops and drills them in the Roman way.
+O Master of the Border Market | Fixes the days and places of trade and collects the toll at the river.
+O Chief Interpreter | Has charge of envoys to Rome and of the hostages who live there.
+== The Border Men | Maroboduus leads his people east, envoys of eleven tribes swear peace, and an army reaches Aquileia | before 184
+* a0 The Marcomanni
+" The name Marcomanni means men of the border. They once lived on the Main, and nearly two hundred years ago moved east to the old country of the Boii. Wooded mountains stand on every side of it. The Danube is a hundred miles to the south, with the Quadi to the east and the Hermunduri to the west.
+* a1 Maroboduus
+" Maroboduus lived in Rome as a young man, and Augustus favored him. He came home, led his people east, joined many tribes into one kingdom, and drilled seventy thousand foot and four thousand horse in the Roman way. Rome marched against him with twelve legions, but Illyria rebelled and the war was called off.
++ Drilled like Romans
+* a2 Iron of the Cotini
+" The Cotini live in the mountains to the east and speak another language. They mine iron and pay tribute to the Quadi and the Sarmatians. Tacitus thought it shameful that men who dig iron should not use it for themselves. A third of what they dig now goes to the king's store.
++ Iron in the Hills
+* a3 Merchants Who Stayed
+" Roman merchants have long lived at the king's town. Tacitus says that trading rights brought them, money kept them, and in the end they forgot their own country. There is a great market every year across from Carnuntum, where hides, honey and amber are traded for wine, glass and bronze.
++ They Forgot Their Country
+* a4 The Head of Varus
+" When Arminius had destroyed three legions he sent the head of their general Varus to Maroboduus, and proposed that they attack Rome together. Maroboduus passed the head on to Augustus, and stayed out of the war.
++ Sent Back to Its Master
+* a5 Kings Who Take Money
+" The exile Catualda drove Maroboduus out, and he lived at Ravenna for eighteen years until he died. Later kings mostly leaned on Rome. Tacitus says that they seldom get Roman troops and often get Roman money, and are no weaker for it.
++ More Often Money
+* a6 Envoys of Eleven Tribes
+" Early in the reign of Marcus Aurelius six thousand Langobardi and Obii crossed the river and were beaten. The tribes then sent envoys from eleven peoples, with Ballomar king of the Marcomanni at their head, to Bassus the governor of Pannonia. They swore oaths and made peace.
++ Chosen to Lead
+* a7 To Aquileia
+" Before long the tribes crossed the Danube again, beat a Roman army at Carnuntum, destroyed Opitergium and besieged Aquileia. Rome fought them for more than ten years. Marcus Aurelius died with his army, and his son Commodus made peace.
++ The Besiegers
+== After the Peace | Meetings with a centurion present, closed markets, and Caracalla kills the king of the Quadi
+* b1 One Meeting a Month
+" By the treaty of Commodus the Marcomanni may meet once a month, in one place, with a Roman centurion present. They may not make war on the Iazyges, the Buri or the Vandili. The chiefs feel it as an insult. The merchants say that the markets can open again.
+1 Keep it, and reopen the markets | With a Centurion Present
+2 Meet in the forest at night | Night Meetings
+* b2 Stones of the Empty Forts
+" Rome once kept twenty thousand men in forts among the Marcomanni and Quadi. They had baths and stores, and the people could neither plow nor graze. Peace was made and the garrisons left. The stone and tile now go to repair the walls of Marobodunum.
++ Roman Tiles
+* b3 Captives Who Stayed
+" Tens of thousands of Romans were taken in the war, and many have married and had children north of the river. The treaty says that all must go back. The king lets those who wish to stay work as craftsmen and farmers, with cattle and land, and their children are Marcomanni like any others.
++ Craftsmen Who Stayed
+* b5 War on a Stone Column
+" Rome has put up a column a hundred feet high, with its war on the Marcomanni and Quadi carved round it from bottom to top. A rain god pours water from his wings, soldiers burn houses, and women walk away with their children. The envoys come home and describe it, and the old men say nothing.
++ The People on the Column
+* b6 Death of the Quadi King
+" Caracalla has put Gaiobomarus king of the Quadi to death. He also boasts of having made enemies of the Vandili and the Marcomanni, who used to be friends. The Quadi have no king. An envoy of the Vandili has come to Marobodunum to explain himself.
+1 Make it up with the Vandili | Friends Again in the East
+2 Take the Quadi under our king | One King for Two Peoples
+* b8 Learning to Walk on Ice
+" The Danube freezes in winter and will bear wagons. Dio tells how Roman soldiers put their shields under their feet, stood firm on the ice and beat the horsemen of the Iazyges. When the river closes, the men of every tribe now gather on the north bank and drill in line on the ice.
++ Shields underfoot
+* b4 The Markets Closed
+" Rome says that the tribes are sheltering deserters, and has closed every market north of the Danube. No salt, iron or grain may cross. Dio gives the reason: tribesmen were mixing with the crowd to spy and to buy supplies. Grain costs three times as much this winter.
++ Our Own Salt and Iron
+- No Salt, No Iron
+* b7 Empty Fields in the South
+" After the plague and the wars there are many empty fields in Pannonia. Rome invites families from the north bank to farm them, free of tax for ten years, if their young men join the auxiliaries. The king's advisers say that people who leave are soldiers lost. Some small tribes ask to go, whole cantons at a time.
+1 Let a thousand households go | Kin on the South Bank
+2 Forbid the crossing | Not One Household
+== River, Marriage and Road | Three exclusive routes: across the Danube again, the king's daughter Pipa, or the amber road
+* c1 Across the Danube Again
+" Many legions have been sent east, and the garrison of Carnuntum is at less than half strength. The chiefs meet at Marobodunum. Last time, they say, the army got to Aquileia and ran out of food. This time the cities on the river must be taken first.
++ The River Cities First
+* c2 Timber for a Siege
+" The tribes fight well in the open and badly at walls, and Aquileia held out against them. Roman deserters and captive craftsmen now teach them to build ladders, rams and catapults. The timber is oak from Boiohaemum, and it all lies hidden in the woods north of the river.
++ Taught by Deserters
+* c3 Terms with the Iazyges
+" The Iazyges live east of the Quadi. Their men and horses wear scale armor, and they carry long lances. When the two peoples last fought Rome neither knew the other's timing, and both were beaten in turn. This time the signal is the ice: they go against Aquincum and the Marcomanni against Carnuntum.
++ When the River Freezes
+* c4 Three Columns
+" Rome sends three columns from Raetia, Noricum and Pannonia. They bridge the Danube and come up the valleys, burning villages and driving off cattle. Some of the Quadi are asking for terms. The Hermunduri have closed their passes and are waiting to see.
++ A Country Ringed by Hills
+- The Valleys Burned
+! Three Roman columns cross the river to the north
+* z1 Marcomannia
+" Marcus Aurelius meant to make a province north of the Danube and call it Marcomannia, but died before it was done. The name now belongs to a kingdom, and its border runs south of the river. Roman envoys who come over the water see the master of the market first.
++ A Border South of the River
+* d1 The King's Daughter Pipa
+" Roman historians record that Gallienus took Pipa, daughter of Attalus king of the Marcomanni, and gave her father land in Pannonia. Rome is fighting itself, and an envoy has come here too. He offers land south of the river for soldiers from the Marcomanni.
++ Land for a Bride
+* d2 Fields in Pannonia
+" The land south of the river has Roman canals, mills and stone roads, and nobody has farmed it for years. Three thousand households move there. Their headman takes orders from the king, and also pays grain to the stores at Carnuntum. Marcomanni are judged by their own custom and Romans by their law.
++ Three Thousand Households
+* d3 The Emperor's Guard
+" Roman emperors like to have northerners as guards, since they take no part in the quarrels of the generals. Five hundred sons of good families now go for ten years. They come home knowing the language and the art of war, and the king makes them captains.
++ Home after Ten Years
+* d4 Emperors in Pannonia
+" The legions of Pannonia have raised two emperors one after another, and the one at Rome is marching against them. Both armies offer gold for Marcomanni soldiers. The three thousand households are caught between them with their fields trampled, and some are driving their cattle back north.
++ For Neither Emperor
+- Trouble in the South
+* z2 One King on Both Banks
+" Pipa's brother is king of the Marcomanni and also holds a Roman general's rank in Pannonia. Nobody guards the bridges. Wheat from the south bank and cattle from the north are sold in one market. The emperor's edicts and the king's orders are both carved on the stone at the bridge.
++ Two Scripts at the Bridge
+* e1 The Amber Road
+" Amber comes from the shore of the eastern sea, through the lands of the Vandili and Quadi, to Carnuntum and so into Rome, and ends in the workshops of Aquileia. Pliny tells of a Roman knight in Nero's time who went up the whole road and came back with wagonloads.
++ Where the Knight Went
+* e2 Lodges on the Road
+" From the Danube to the Vistula the road runs for thirty days, mostly through forest with few people. Twelve lodges now stand at the fords and passes, each with keepers, boats and fresh horses. Travelers pay three parts in a hundred, and the lodge makes good what is lost.
++ Twelve Lodges
+* e3 Goods for the North
+" Roman bronze pails, glass cups and silver coins are found in the graves of chiefs all over the north, and all of them went up this road. Workshops at the king's town now copy the pails and brooches and sell them to the Vandili and the Goths at half the price.
++ Pails and Brooches
+* e4 The Goths Move South
+" The whole people of the Goths is moving south from the coast, and the tribes in the way join them or leave. The Historia Augusta says that when the tribes broke into Rome years ago, they too were being pushed by others from the north. Beyond the Vistula the amber road is cut.
++ Stopped at the Mountains
+- The Road Cut in the North
+! A neighboring state sends an army
+* z3 From Sea to Sea
+" Amber travels from the eastern sea to the Adriatic, and all the way the lodges and measures are those of the Marcomanni. The craftsmen of Aquileia send a man to Marobodunum every year to choose their stones, and in the king's treasury amber is counted as money.
++ Amber for Money
+== The Danube and the North | Carnuntum and Aquileia to the south, the Semnones to the north, the Vandali and Aquincum to the east
+* f1 Carnuntum
+" Carnuntum on the south bank of the Danube is the chief city of Upper Pannonia, with a legion and a fleet. Marcus Aurelius lived here for three years and wrote part of his book to himself in camp. Severus was made emperor here by the legions before he marched on Rome.
+? Hold Carnuntum, or reach 500 Prestige
++ The Legion's Harbor
+* f2 The Semnones
+" The Semnones live to the north and call themselves the eldest of the Suebi. They belonged to the kingdom of Maroboduus until his war with Arminius, when they left him. With them back, the Marcomanni would preside at the sacred grove.
+? Hold Semnones, or bring relations with the Suebi to 40
++ President of the Grove
+* f3 The Vandali
+" The Vandali live on the upper Oder, with silver mines and iron furnaces, and ride well. One branch, the Astingi, once asked to settle in Dacia and guard it for Rome, got no land, and attacked their neighbors. The amber road passes through their country, which borders the Quadi on the south.
+? Hold Vandali, or bring relations with the Goths to 40
++ Furnaces on the Oder
+* f4 Aquileia
+" Aquileia, on the north shore of the Adriatic, is the northeastern gate of Italy, and makes glass, worked amber and wine. Since the Marcomanni failed to take it Rome has strengthened the garrison and built forts in the passes of the Alps.
+? Hold Aquileia, or reach 800 Prestige
++ The Gate of Italy
+* f5 Aquincum
+" Aquincum stands at the bend of the Danube. It is the chief city of Lower Pannonia, with baths, a water organ and an arena. The plain of the Iazyges begins on the other bank. In winter one can walk across, so watchtowers stand in sight of each other, with fires at night.
+? Hold Aquincum, or reach 600 Prestige
++ Fires in the Towers
+* f6 Wheat of Boiohaemum
+" The soil of the central plain is black and deep. Wheat and millet grow there, and pigs live in the woods. Plows used to have wooden points. The cantons now get Roman iron plows, one for every three households, paid for in wheat at harvest and theirs after five years.
++ One Plow for Three Houses
+* f7 Land for the King's Men
+" The king's men used to eat at his table and live on plunder. Since the peace there is little war and little reward, and many have left to join the Roman auxiliaries. They now get the land around the empty forts. A son inherits it, and whoever does not answer the call loses it.
++ They Come When Called
+* f8 Pasture in the Forest
+" The mountains round the country are full of oak and beech. Pigs feed on the acorns, and cattle and horses can graze in the clearings. The cantons are told to open more pasture in the woods. Each new one lowers their grain tax, and the best horses go to the king's stables for the river guard.
++ The King's Stables
+* f9 The Pact Breaks
+" Rome has spent gold among the tribes, telling them that the Marcomanni keep all the profit of the river for themselves. The Semnones, the Chatti and the Burgundiones are coming together. A chief of the Hermunduri has opened the passes to them, and the Quadi are split in two.
++ A Share for Everyone
+- Two Parties among the Quadi
+! A neighboring state sends an army
+* z8 Both Sides of the Alps
+" Marcomanni guard the gates of Aquileia, and the fleet on the Danube flies their flag. Rome once carved its victory round a column of stone. The column is still there, and most of those who come to look are grandchildren of the people on it.
++ Grandchildren of the Column
+* z9 The Queen's Letter
+" In later times Fritigil, queen of the Marcomanni, wrote to the bishop of Milan about his faith, and persuaded the king to keep peace with Rome. The queen of today also sends a letter to Aquileia, asking how to get vines through the winter. People on the bridge no longer know why they are called men of the border.
++ No guard is kept on the bridges of the Danube by day or night
++ Nobody Knows Where the Border Is
+V The Marcomanni kept the treaty of Commodus and met with a centurion present.
+V The Marcomanni and the Vandili were friends again.
+V A thousand households crossed the Danube to farm in Pannonia.
+V Marcomannia became the name of a kingdom with its border south of the Danube.
+V Pipa's family were kings on both banks.
+V The amber road ran from sea to sea by the lodges of the Marcomanni.

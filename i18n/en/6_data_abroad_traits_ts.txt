@@ -1,0 +1,218 @@
+6594fd60	Sorcery
+76b1dbb6	The queen rules by divination, and the many lands obey without war
+f82f7bac	Unite the hundred lands of Wa under one ruler
+b79a52ba	The hundred lands of Wa now serve one ruler, and seventy or eighty years of war are at an end.
+f3a8a3ec	Port of the Crossing
+7490301d	Han envoys, iron ingots and bronze mirrors all come ashore here
+d3d8f3f1	Hold the chief port of the crossing and go on to unite Wa
+34b0fe03	Iron and mirrors pass through Ito to all of Wa, and the many lands come here to receive their titles.
+5b6c1473	The Inland Sea
+b6fbe60e	It commands the route through the Inland Sea, and every ship passes through its waters
+1287de56	Control the Inland Sea from Yamato in the east to Tsukushi in the west
+9e40daf2	The whole of the Inland Sea belongs to Toma.
+09f77e97	Iron Arrowheads
+9405caf0	Well supplied with iron arrowheads, and led in war by the king in person
+e7c6ce4d	Replace the queen and become king of Wa
+48847053	The king of Kuna has replaced the queen and rules Wa.
+ff0fe232	Eight Million Gods
+8aa207c1	The gods of all the lands are said to gather at Izumo every autumn
+ebe4ba49	Bring every land to worship at Izumo
+972df3ff	The kings of every land worship at Izumo and acknowledge it as their overlord.
+f8204e32	The Name of King of Jin
+864c1e9b	The other lands honor the title and accept its mediation
+45777e2c	Turn an elective kingship into true rule over the Three Han
+c37990bc	The seventy-eight lands of the Three Han are united under the king of Jin.
+98ffeb67	A Branch of Buyeo
+8a10c0e6	A people of northern horsemen who hold the good fields along the Han River
+d1257223	Take Mahan in the south and Daifang in the north
+aca8dea5	From the Han River to the southern sea, all use the calendar of Baekje.
+54239786	The Six Districts
+8c73ea0c	The royal city has six districts, each with its own chief; strong in defense
+92c27538	Absorb Jinhan and Byeonhan into one country
+f6673e2e	Saro has grown from a small land into the master of the Three Han.
+b30e3a15	The Land of Iron and Sea
+344a800a	It lives by ironworking and shipping; the Han, the Ye and the Wa all come for its iron
+f5c8d872	Control the Three Han through the iron trade
+a06f297f	All the iron of the Three Han comes from Guya, and every land obeys it.
+71791009	Mountain Forts
+e9a95aa8	They live along the valleys; against a strong enemy they clear the fields and withdraw to mountain forts
+2e176207	Leave the valleys, take Liaodong and win Lelang
+6a6fde65	Everything from the Liao River to the Han River belongs to Goguryeo.
+c94355e5	The Old Country of Dongmyeong
+91a1be75	Known for its horses and well supplied with grain; the great clans each lead one of the four roads
+9920fcd1	Restore the Four Roads and reach the sea
+48229798	The territory of Buyeo reaches from the Sungari to the sea.
+19750439	Heavenly Horses of the Far West
+26fe1036	A hundred and eighty thousand archers; the richest own four or five thousand horses each
+576e64c2	Recover both banks of the Ili and bring in the cities of the Western Regions
+2e0746cb	The Kunmi has set up court at Chigu again, and the Thirty-Six Kingdoms send horses in tribute.
+d470a6f9	The Horses That Sweat Blood
+d8e971da	It breeds the finest horses known, which have more than once brought war upon it
+7b5e67ac	Keep the horses and control the trade routes on both sides of the Onion Range
+a3166022	Dayuan holds the trade routes on both sides of the Onion Range as far west as Merv.
+e335e7c1	A Country on the Move
+8b51b909	The court winters at Yueyueni and summers at Fannei, moving with the seasons
+eb4c1ebb	Unite the cities of Sogdia with the tribes of the steppe
+dbce8dba	From the Syr Darya to the Aral Sea, every caravan pays its taxes to Kangju.
+b5ea973e	Man and horse wear heavy armor and charge with a long lance held in both hands
+84843b74	Hold the land from the Aral Sea to the Black Sea
+e5931991	The Alans hold the land from the Aral Sea to the Black Sea.
+282a1b0c	High-wheeled Carts
+07b8dc3f	Whole clans travel in carts with very tall wheels
+745c3a1b	Drive out the Xiongnu and Xianbei and hold the land south of the Northern Sea
+0d15d1f4	The Dingling hold the land from the Northern Sea south to the plains of Chile.
+7631d229	Red Hair, Green Eyes
+6cb648d9	Unite the valley of the Kem
+d199cf44	The whole valley of the Kem belongs to the Jiankun.
+b1779b71	The Loulan Road
+00a1d671	It controls water and camels and deals with both the Han and the Xiongnu
+5a581c09	Unite the kingdoms of the southern road
+ab5675dd	All the kingdoms of the southern road are under Shanshan.
+ef4b2fe4	A Country with Two Masters
+fc8fda78	The Han and the Xiongnu contended for it for two hundred years, and it dealt with both
+1035f694	End its double allegiance and stand alone
+e6df5495	Jushi is no longer subject to any other power and holds the northern road in its own right.
+a0a4d3aa	Mountains on Four Sides
+ffe7110a	The roads are steep and easily held, and there is fish, salt and reed enough
+dec8d29c	Control the key points of the northern road
+2d3f6afb	Yanqi controls the northern road, and no one passes without its leave.
+332b09e3	The Land of the Forge
+a9d1f62e	Much of the iron used in the Western Regions comes from Kucha, which is also famed for its music
+e8fa19e3	Become the leader of the kingdoms of the northern road
+b922e476	The kingdoms of the northern road acknowledge Kucha as their leader, and there are a thousand stupas and temples in the city.
+c49d8819	The River of Jade
+da16cae0	Jade is found in the river, and the temples support many monks
+f4e47747	Unite the southern road east and west of Khotan
+5bbd23e5	From Loulan to Yarkand, the kingdoms of the southern road belong to Khotan.
+b72470cd	The Gate of the Pamirs
+992a22f9	The roads to the west meet here, and there is a regular market
+3e112276	Control the passes on both sides of the Onion Range
+35b75e10	Kashgar controls the passes on both sides of the Onion Range.
+91c9fe3e	The Old Ground of Xianglin
+60d1de8c	It often takes advantage of disorder in the Han lands to raid the commanderies to the north
+cf39da17	Take Rinan and Jiuzhen in the north and hold Funan in check in the south
+2533cc3d	The territory of Linyi reaches Jiuzhen in the north, and Funan is held in check in the south.
+6e8da783	Great Ships of the Swelling Sea
+34c7f6fb	Ships eighty or ninety feet long carry six or seven hundred people across the Swelling Sea
+68a2b981	Take Qudukun, Takkola and Dunxun, and win five or six thousand li of land
+171732ac	All the countries south of the Swelling Sea acknowledge the Great King of Funan.
+c696c0e6	Both Ends of the Strait
+b5cd2f22	Ships from east and west exchange cargoes here, and more than ten thousand people come to market every day
+2171a59d	Control both ends of the strait
+54eacf57	Goods from east and west all pay duty at Dunxun.
+174c9343	Conjurers and Music
+c49960e9	It deals with other countries through its musicians and conjurers
+7480f233	Open the trade road from Yongchang to the sea
+02309eee	The whole trade road from Yongchang to the sea belongs to the Shan.
+dd326c16	Brick Cities
+f3791568	Unite the valley of the Irrawaddy
+0905c58c	The whole valley of the Irrawaddy belongs to the Pyu, and stupas line its banks.
+dfd0def2	Meeting Place of Peoples
+b2172af8	It draws on Greek, Iranian and Indian custom and has the horses of the steppe
+28135eca	Restore the borders of Kanishka, from Pataliputra in the east to Merv in the west
+b3dc56cf	The old realm of Kanishka has been restored in full, and the gold coins again bear the title King of Kings.
+c1633099	A Republic of Warriors
+0a3a9b3b	An assembly of warriors decides affairs of state. The coins read “Victory to the Yaudheya host”
+d03c07f7	Drive the Kushans out of the Five Rivers
+aab58ebd	The land of the Five Rivers is no longer ruled by foreign kings.
+00fad0f7	The Mouth of the Yamuna
+c775d187	It lies where two holy rivers meet, with a large population and plenty of grain
+bc6e688a	Unite the middle Ganges
+23ae22dc	The countries of the middle Ganges are united under Kaushambi.
+012d5101	The Old Capital of Magadha
+2aae5f83	Pataliputra was the capital of the Mauryas, and the pillars of Ashoka still stand
+9b3a3be2	Be a wheel-turning king once more and unite the Five Indias
+a102b8ac	The Five Indias are united, and their ruler is honored as a wheel-turning king.
+f7744fa5	Coins and Inscriptions
+a3ff23ae	Expand from Ujjain to the Godavari
+0da2b4f7	The Shakas hold everything from Ujjain to the Godavari, and their silver is current all along the west coast.
+8056e991	Lords of the Southern Road
+e3e1a2da	The kings place their mothers' family names before their own and claim that their horses drink from three seas
+ec4045e4	Unite the Deccan and reach the three seas
+ff88e224	The Deccan is united, and its borders reach the three seas.
+6de3a74b	The Dam on the Kaveri
+4f5f7d83	Unite the three kingdoms of the south
+57f8c192	The three kingdoms of the south are united under the Cholas.
+75f4c737	Pearls and Poets
+66afd1a0	Korkai has its pearls, and Madurai its academy of poets
+9f405b39	Defeat two kings and five chiefs and lead the south
+83ef66fe	The Pandyas have defeated two kings and five chiefs, and poets have written songs in praise of the victory.
+22a223bb	The Pepper Coast
+1a1d49fa	At the port of Muziris pepper is exchanged for Roman gold
+fb3513ca	Unite the pepper coast and the interior
+a88be804	The pepper coast and the interior belong to the Cheras. The epic relates that a Chera king carved the sign of the bow on a rock of the Himalaya.
+4e12af77	The Great Stupa and the Tanks
+c01ec218	Guard the island and its relics and win land across the strait
+30f885c7	Both sides of the strait belong to the Lion Country.
+9ec1258d	The Parthian Shot
+be2767d3	Horsemen feign retreat and turn in the saddle to shoot at their pursuers
+5fdfa8fe	Drive Rome from the lands east of the Euphrates
+f00b1163	The vassal kings come to Ctesiphon once more, and both banks of the Euphrates belong to the King of Kings.
+32096b8b	The Sacred Fire
+09239288	The people honor the sacred fire and mean to restore the old Persian empire
+cf6331b1	Replace Parthia and rebuild the Persian Empire
+ef545f88	The sacred fire burns from Istakhr to Ctesiphon, and the Persian Empire has been rebuilt.
+45fc4715	Silver from the Mountains
+4130083f	It holds the hills of the Zagros and strikes its own silver coins
+6517690f	Rebuild a kingdom with its capital at Susa
+fdea177e	Susa is a royal capital once more.
+a59178cf	The City of the Sun
+dad61bb6	It stands in a waterless desert, and Trajan once failed to take it
+6f1d3b69	Become overlord of the desert tribes
+b0d7fc36	The desert tribes acknowledge Hatra as their overlord, and neither empire ventures to attack it.
+29840b5d	Between Two Emperors
+34defcf7	A high country with difficult roads that deals with both Rome and Parthia
+01fa4002	Restore the borders of Tigranes the Great, from the Caspian to the Black Sea
+73e3f3c3	Armenia has recovered the borders of Tigranes the Great.
+2c181153	It controls the passes that lead from the steppe to the south
+87ec2ed8	Hold every pass between the Black Sea and the Caspian
+9bed6844	Every pass between the Black Sea and the Caspian belongs to Iberia.
+4c1c8e6e	Sistan
+4916a6f6	The hereditary lands of the house of Suren on the eastern border of Parthia
+f3400ea4	Raise the house of Suren above the king of Parthia
+73e4ea7e	Everything from the Helmand to the Indian Ocean belongs to the house of Suren.
+545da82c	Legions and Roads
+9987b3d6	Roads reach every province; the legions are excellent soldiers but constant in their demands for money
+dce22dd4	Hold the frontiers and restore the empire of Trajan
+b0fe7423	Rome has recovered the empire of Trajan, and the doors of the temple of Janus are closed.
+665f6670	Remain independent between two empires and expand
+ffb3179e	Edessa is no longer subject to any empire.
+b2ab004e	The Grain Ships of the Strait
+b3e5c080	Greek cities and Sarmatian horsemen side by side, living by the export of grain
+956a617a	Unite the north shore of the Black Sea
+fe5c7fcc	The north shore of the Black Sea is united, and all its grain is shipped from Panticapaeum.
+4e59215d	Across the River
+2946fe21	Long years of war with Rome have taught them its methods
+9d9b7d42	Cross the Danube and take the provinces along it
+dd972b65	Both banks of the Danube belong to the Marcomanni.
+398a757b	The Many Tribes
+b850ced4	The tribes are many and independent of one another, and are hard to subdue
+7c92f388	Unite the tribes on both banks of the Rhine
+b303b8a0	The tribes on both banks of the Rhine are united.
+0668921c	The Road South
+8f9e8e3c	The whole people is on the move, and young and old travel with the army
+c7565030	Reach the Black Sea coast and found a kingdom
+03b3ae0c	The Goths have founded a kingdom on the Black Sea coast.
+6691583a	Iron Riders of the Plain
+0eac7941	The cavalry wear scale armor of horn and carry dragon-headed standards
+361cc587	Hold the land from the Hungarian plain to the Don
+2545b947	The Sarmatians hold the land from the Hungarian plain to the Don.
+a9f3e35b	The Dam at Marib
+76f1c9c9	The great dam stores the mountain floods and waters the gardens on both banks
+e00d88b4	Reunite South Arabia
+ee865322	Saba has reunited South Arabia, and the dam at Marib is in good repair.
+6d31b289	Mountains and Harbors
+d9c89b47	Unite Saba, Dhu Raydan and Hadramawt
+a72387d1	The kingdoms of South Arabia are united under Himyar.
+13654a3d	The Valley of Frankincense
+fd17be0c	It produces the greater part of the world's frankincense
+b112689d	Control the whole of the incense road
+572e84fe	The whole of the incense road belongs to Hadramawt, and all goods pay their taxes at Shabwa.
+80542ad5	Ivory on the Red Sea
+e98574b7	Ivory and rhinoceros horn are shipped from Adulis, and great stelae are raised in the country
+d8a62980	Cross the Red Sea and hold both its shores
+69524cc2	Both shores of the Red Sea belong to Aksum.
+2c25374f	The Iron of Meroe
+a2e823be	There are many iron furnaces at Meroe, and queens may also lead armies
+257862d6	Advance north along the Nile and recover Egypt
+6bac657d	The whole of the Nile is ruled by the pharaohs of Kush once more.

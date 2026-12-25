@@ -1,6 +1,7 @@
 // 显示时把中文换成英文。查找顺序：整句 → 模板（{0}{1} 占位，按字面最长的优先）→ 年号季节 → 拆句再译 → 人名拼音。
 // 译文表 en.gen.json 由 scripts/i18n-build.cjs 从 i18n/en/*.json 生成：e 整句，p 模板，c 单字拼音（给随机生成的人名用）。
 import CAT from './en.gen.json';
+import { foreignEn } from './foreign';
 import { EN } from './lang';
 
 const CJK = /[㐀-鿿]/;
@@ -10,6 +11,16 @@ interface Pat { re: RegExp; parts: string[]; en: string; hint: string; spec: num
 const cat = CAT as unknown as { e: Record<string, string>; p: [string, string][]; c: Record<string, string>; s: string[]; n: string[] };
 let PEOPLE: Set<string> | null = null;
 const people = () => (PEOPLE ??= new Set(cat.n ?? []));
+const REALM = new Set<string>();
+const PLACE = new Set<string>();
+/** 开局时登记：海外人物、女子的名字（认“人名 + 动作”用），各国的名字（认“某某人”用），各城的名字（认“某地 + 营建”用） */
+export function knowNames(who: string[], realms: string[], places: string[] = []) {
+  const P = people();
+  for (const n of who) if (n.length > 1) P.add(n);
+  for (const n of realms) REALM.add(n);
+  for (const n of places) PLACE.add(n);
+}
+const known = (zh: string) => (people().has(zh) ? cat.e[zh] : undefined) ?? foreignEn(zh);
 let PATS: Pat[] | null = null;
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function pats(): Pat[] {
@@ -71,6 +82,9 @@ export function cnNum(s: string): number | null {
 }
 
 const ERA: Record<string, string> = { 建安: "Jian'an", 兴平: 'Xingping', 初平: 'Chuping', 中平: 'Zhongping' };
+const SIDE: Record<string, string> = { 东: 'Eastern', 西: 'Western', 南: 'Southern', 北: 'Northern' };
+const STEM = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
+const BRANCH = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
 const SEASON: Record<string, string> = { 春: 'Spring', 夏: 'Summer', 秋: 'Autumn', 冬: 'Winter' };
 
 /** 人名、地名兜底：每个字查拼音；复姓连写 */
@@ -94,7 +108,7 @@ function arg(a: string): string {
 
 const PUNCT: [RegExp, string][] = [
   [/，\s*/g, ', '], [/、\s*/g, ', '], [/；\s*/g, '; '], [/：\s*/g, ': '], [/。\s*/g, '. '], [/！\s*/g, '! '], [/？\s*/g, '? '],
-  [/\s*（/g, ' ('], [/）/g, ')'], [/[“”「」『』]/g, '"'], [/[‘’]/g, "'"], [/《/g, '‹'], [/》/g, '›'], [/　/g, ' '], [/……/g, '…'],
+  [/\s*（/g, ' ('], [/）/g, ')'], [/[「『]/g, '“'], [/[」』]/g, '”'], [/《/g, '‹'], [/》/g, '›'], [/　/g, ' '], [/……/g, '…'],
 ];
 function tidy(s: string): string {
   let t = s;
@@ -162,6 +176,39 @@ function trCore(s: string, record = true): string {
   return r;
 }
 
+/** 郡望和娘家：颍川钟氏、平原华氏华琬、袁术之妹袁淑、帕提亚王家某某；也认“某人娶某氏为妻” */
+function kinPhrase(t: string): string | null {
+  const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+  const clan = (x: string): [place: string, sur: string] | null => {
+    const had = cat.e[x + '氏']?.match(/^[Tt]he (\S+) of (.+)$/);
+    if (had) return [had[2], had[1]];
+    for (const n of [1, 2]) { const p = cat.e[x.slice(0, -n)], z = [...x.slice(-n)]; if (p && x.length - n > 1 && (n === 1 || cat.s.includes(x.slice(-n))) && z.every((c) => cat.c[c])) return [p, cap(z.map((c) => cat.c[c]).join(''))]; }
+    return null;
+  };
+  let m = t.match(/^(.+?)(娶|纳)([㐀-鿿]{3,6})氏(为妻|为侧室)$/);
+  if (m) { const c = clan(m[3]), a = trCore(m[1], false); if (c && !CJK.test(a)) return m[2] === '娶' ? `${a} marries Lady ${c[1]} of ${c[0]}` : `${a} takes Lady ${c[1]} of ${c[0]} as a second consort`; }
+  m = t.match(/^([㐀-鿿]{3,6})氏([㐀-鿿]{2,3})?$/);
+  if (m) { const c = clan(m[1]); if (c && !m[2]) return `the ${c[1]} of ${c[0]}`; const n = c && m[2] ? trCore(m[2], false) : ''; if (c && n && !CJK.test(n)) return `${n} of ${c[0]}`; }
+  m = t.match(/^([㐀-鿿·]{2,12})(之女|之妹|王家)([㐀-鿿·]{2,8})$/);
+  if (m) { const a = known(m[1]) ?? (m[2] === '王家' && REALM.has(m[1]) ? trCore(m[1], false) : ''), n = known(m[3]) ?? pinyinName(m[3]) ?? ''; if (a && n && !CJK.test(a + n)) return m[2] === '王家' ? `${n} of the house of ${a}` : `${n}, ${m[2] === '之女' ? 'daughter' : 'sister'} of ${a}`; }
+  m = t.match(/^宗女([㐀-鿿]{2,4})$/);
+  const n = m && (known(m[1]) ?? pinyinName(m[1]));
+  return n ? `${n}, a royal kinswoman` : null;
+}
+
+/** 照模板译：挑出字面字数合要求的，从具体到宽泛挨个试 */
+function byPats(t: string, want: (spec: number) => boolean): string | null {
+  for (const p of pats()) {
+    if (!want(p.spec) || (p.hint && !t.includes(p.hint)) || !p.re.test(t)) continue;
+    const args = fill(p.parts, t);
+    if (!args || args.some((a, i) => !a && p.en.includes(`'s {${i}}`))) continue; // “某国王”后面没人名：不能译成 King's
+    return p.en.replace(/\{(\d+)\}/g, (_x, i, off: number) => headCase(midCase(args[+i] ?? '', p.en.slice(0, off)), p.en, off)).replace(/ {2,}/g, ' ').trim();
+  }
+  return null;
+}
+/** 紧跟在人名后面时，开头要改小写的身份说法：“Rudrasimha, great satrap” */
+const WHO_IS = /^(A|An|The|One|Lord|King|Queen|Son|Daughter|Grandson|Granddaughter|Nephew|Brother|Sister|Heir|Chief|First|Second|Once) |^Great satrap\b/;
+
 function trRaw(s: string): string | null {
   if (!CJK.test(s)) return s;
   const lead = s.match(/^\s*/)![0], tail = s.match(/\s*$/)![0];
@@ -169,6 +216,11 @@ function trRaw(s: string): string | null {
   if (t !== s) { const r = trRaw(t); return r === null ? null : lead + r + tail; }
   const e = cat.e[t];
   if (e !== undefined) return e;
+  // 整个包在引号里、里面有定译的，先于模板：「屯田制」「奉袁氏之约」
+  const q = t.match(/^[「“『《]([^「」“”『』《》]+)[」”』》]$/);
+  if (q && cat.e[q[1]]) return `“${cat.e[q[1]]}”`;
+  const far = foreignEn(t);
+  if (far) return far;
   // 句末标点不同：“……索贿。”查不到就查“……索贿”
   const endP = t.match(/^([\s\S]+?)([。！？；，、：])$/);
   if (endP) {
@@ -183,16 +235,58 @@ function trRaw(s: string): string | null {
   m = t.match(/^公元\s*(\d+)\s*年?([春夏秋冬])?$/);
   if (m) return `${m[1]} CE${m[2] ? ', ' + SEASON[m[2]] : ''}`;
   if (SEASON[t]) return SEASON[t];
-  // 模板
-  for (const p of pats()) {
-    if (p.hint && !t.includes(p.hint)) continue;
-    if (!p.re.test(t)) continue;
-    const args = fill(p.parts, t);
-    if (!args) continue;
-    return p.en.replace(/\{(\d+)\}/g, (_x, i, off: number) => headCase(midCase(args[+i] ?? '', p.en.slice(0, off)), p.en, off)).replace(/ {2,}/g, ' ').trim();
+  // 干支纪年：癸酉年 → Water Rooster
+  m = t.match(/^([甲乙丙丁戊己庚辛壬癸])([子丑寅卯辰巳午未申酉戌亥])年$/);
+  if (m) return `${STEM['甲乙丙丁戊己庚辛壬癸'.indexOf(m[1]) >> 1]} ${BRANCH['子丑寅卯辰巳午未申酉戌亥'.indexOf(m[2])]}`;
+  // 精兵的长处：攻 +55%，守 +25%，平野再 +15%
+  m = t.match(/^攻 \+(\d+%)，守 \+(\d+%)(?:，(.+))?$/);
+  if (m) { const r = (m[3] ?? '').split('，').filter(Boolean).map((x) => trCore(x, false)).join(', '); if (!CJK.test(r)) return `Attack +${m[1]}, Defence +${m[2]}${r ? ', ' + r : ''}`; }
+  // 逗号起头的半句：“，正中下怀” → , exactly the right thing
+  m = t.match(/^([，；：、])([\s\S]+)$/);
+  if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return `${PUNCT_EN[m[1]]} ${/^[A-Z][a-z]+(,| [a-z])/.test(r) ? r.charAt(0).toLowerCase() + r.slice(1) : r}`; }
+  // 某国人 → of Rome
+  if (t.length > 1 && t.endsWith('人') && REALM.has(t.slice(0, -1))) { const r = trCore(t.slice(0, -1), false); if (!CJK.test(r)) return `Of ${r.replace(/^The /, 'the ')}`; }
+  // 月日：七月二十四 → 7th month, day 24
+  m = t.match(/^(正|[二三四五六七八九十]|十一|十二|腊|冬)月初?([一二三四五六七八九十]{1,3})$/);
+  if (m) { const mo = m[1] === '正' ? 1 : m[1] === '冬' ? 11 : m[1] === '腊' ? 12 : cnNum(m[1])!; return `${mo}${['', 'st', 'nd', 'rd'][mo] ?? 'th'} month, day ${cnNum(m[2])}`; }
+  // 纪年连着季节：罗马建城 953 年夏
+  m = t.match(/^(.*(?:年|回|冬天))([春夏秋冬])$/);
+  if (m) { const r = trCore(m[1], false); if (!CJK.test(r)) return `${r}, ${SEASON[m[2]]}`; }
+  // 人名带一项本事：尼格尔 统14、尼格尔 CMD14（有职）
+  m = t.match(/^(.+?)\s*(统|武|谋|政|CMD|VAL|WIT|POL)\s?(\d+)(（有职）)?$/);
+  if (m) { const r = trCore(m[1], false); if (!CJK.test(r)) return `${r} ${{ 统: 'CMD', 武: 'VAL', 谋: 'WIT', 政: 'POL' }[m[2]] ?? m[2]} ${m[3]}${m[4] ? ' (in office)' : ''}`; }
+  // 数目带着万、亿：钱 +100 万、粮 −50 万斛、人口 +5 万
+  m = t.match(/^([\s\S]*?)\s*([+−-]?)([\d,]+)\s*([万亿])\s*([斛人匹口钱]?)$/);
+  if (m) {
+    const r = m[1] ? trCore(m[1], false) : '', n = Number(m[3].replace(/,/g, '')) * (m[4] === '亿' ? 1e8 : 1e4);
+    if (!CJK.test(r)) return `${r ? r + ' ' : ''}${m[2]}${n < 1e7 ? n.toLocaleString('en-US') : `${Math.round(n / 1e6).toLocaleString('en-US')} million`}${{ 斛: ' bushels', 人: ' men', 匹: ' horses', 口: ' souls', 钱: ' cash' }[m[5]] ?? ''}`;
   }
-  // 前缀：✗ ✓ · + 永久：
-  m = t.match(/^([✗✓·•+]\s*|永久[：:]\s*)([\s\S]+)$/);
+  // 某郡、属某郡：用得着的郡名都在表里，海外的只差一个“郡”字
+  m = t.match(/^(属)?([㐀-鿿·]{2,12})郡$/);
+  if (m) { const r = cat.e[m[2]]; if (r && /^[A-Z]/.test(r)) return `${m[1] ? 'In ' : ''}${/ Commandery$/.test(r) ? r : `${r} Commandery`}`; }
+  const kin = kinPhrase(t);
+  if (kin) return kin;
+  // 前缀：✗ ✓ · 先摘下来，不然会被当成模板里的插值（“✗ 230 年之后方可提出”）
+  m = t.match(/^([✗✓·•]\s*)([\s\S]+)$/);
+  if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return m[1] + r; }
+  // 模板：字面只有两三个字的（{0}王{1}、{0}之子）太宽，放到“某人，何许人也”和名字清单后面再试
+  const byPat = byPats(t, (n) => n > 3);
+  if (byPat !== null) return byPat;
+  // 东某国、西某国：一家分成两家时的叫法
+  if (/^[东西南北]/.test(t) && REALM.has(t.slice(1))) return `${SIDE[t[0]]} ${(cat.e[t.slice(1)] ?? t).replace(/^The /, '')}`;
+  // 并列的条件：“甲，且乙”“甲，或乙”
+  m = t.match(/^([\s\S]+?)，([且或])([\s\S]+)$/);
+  if (m) { const a = trCore(m[1], false), b = trCore(m[3], false); if (!CJK.test(a + b)) return `${a}, ${m[2] === '且' ? 'and' : 'or'} ${b.charAt(0).toLowerCase()}${b.slice(1)}`; }
+  // “某人，何许人也”：康茂德，马可·奥勒留之子……
+  const cm = t.indexOf('，');
+  if (cm > 1 && cm < 14) { const who = known(t.slice(0, cm)); if (who) { const b = trCore(t.slice(cm + 1), false); if (!CJK.test(b)) return `${who}, ${WHO_IS.test(b) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; } }
+  // 名字清单：女王国、伊都国、投马国
+  const list = t.includes('、') && !/[，。；：\s]/.test(t) ? t.split('、').map((x) => cat.e[x] ?? known(x) ?? '') : [];
+  if (list.length > 1 && list.every((x) => x && !CJK.test(x))) return list.map((x) => x.replace(/^The /, 'the ')).join(', ');
+  const loose = byPats(t, (n) => n < 4);
+  if (loose !== null) return loose;
+  // 前缀：+ 永久：
+  m = t.match(/^(\+\s*|永久[：:]\s*)([\s\S]+)$/);
   if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return (m[1].startsWith('永久') ? 'Permanent: ' : m[1]) + r; }
   // 后缀：✓ ✗
   m = t.match(/^([\s\S]+?)\s*([✗✓])$/);
@@ -202,7 +296,7 @@ function trRaw(s: string): string | null {
   if (m) { const r = trCore(m[1], false); if (!CJK.test(r)) return `“${r}”`; }
   // 名目（说明）：马政（马/季 +500）
   m = t.match(/^([^（）]+?)\s*（([^（）]+)）$/);
-  if (m) { const a = trCore(m[1], false), b = trCore(m[2], false); if (!CJK.test(a + b)) return `${a} (${b})`; }
+  if (m) { const a = trCore(m[1], false), b = trCore(m[2], false); if (!CJK.test(a + b)) return a === b ? a : `${a} (${b})`; }
   // “名目 + 数字”：骑兵战力 +10%、守方+10%、名望 50、城墙 1 级
   m = t.match(/^([\s\S]*?[㐀-鿿）)])\s*([+\-−±×]?\s*\d[\d,.]*\s*%?)$/);
   if (m) { const r = trCore(m[1], false); if (!CJK.test(r)) return `${r} ${m[2].replace(/\s+/g, '')}`; }
@@ -231,17 +325,23 @@ function trRaw(s: string): string | null {
   // 多句：按句末切分点做动态规划，尽量用表里的整句（几句连成一条的原文也认得出）
   const sents = sentDP(t);
   if (sents !== null) return sents;
+  // “地名 + 营建”：河南尹矿冶、邺城墙二级 → Henan mines and forges
+  for (let k = Math.min(8, t.length - 2); k > 0; k--) {
+    if (!PLACE.has(t.slice(0, k))) continue;
+    const w = t.slice(k).match(/^(.+?)(?:([一二三四五六七八九十]+)级)?$/), what = w && cat.e[w[1]];
+    const at = what ? trCore(t.slice(0, k), false) : '';
+    if (w && what && !CJK.test(what + at)) return `${at} ${what.charAt(0).toLowerCase()}${what.slice(1)}${w[2] ? ` (level ${cnNum(w[2])})` : ''}`;
+  }
   // “人名 + 动作”：曹操病逝 → Cao Cao dies of illness（动作的动词形式写在 ~ 开头的条目里）
-  for (const k of [4, 3, 2]) {
-    if (t.length <= k) continue;
-    const who = t.slice(0, k);
-    if (!people().has(who)) continue;
+  for (let k = Math.min(12, t.length - 2); k > 1; k--) {
+    const who = t.slice(0, k), name = known(who);
+    if (!name) continue;
     const restZh = t.slice(k);
     if (restZh.length < 2) continue;
     let rest = cat.e['~' + restZh] ?? cat.e[restZh];
     if (rest === undefined || CJK.test(rest)) continue;
     if (cat.e['~' + restZh] === undefined && /^[A-Z][a-z]/.test(rest)) rest = rest.charAt(0).toLowerCase() + rest.slice(1);
-    return `${cat.e[who] ?? who} ${rest}`;
+    return `${name} ${rest}`;
   }
   for (const sep of [/(?<=[，、：])/]) {
     const parts = t.split(sep).filter((x) => x);
@@ -257,14 +357,27 @@ function trRaw(s: string): string | null {
   return null;
 }
 
+/** 登记一批整句译文（各国任务树的文字，用到哪一国才登记哪一国）。人名已有定译的不动 */
+export function learn(zh: string[], en: string[]) {
+  zh.forEach((z, i) => { if (en[i] && !(z in cat.e && people().has(z))) cat.e[z.trim()] = en[i]; });
+  cache.clear(); fail.clear();
+}
+
 /** 只换标点（没有汉字、只剩全角标点的零碎文字） */
 export const FWP = /[，。：；、（）「」『』《》“”！？]/;
 export const punctOnly = (s: string) => (EN && FWP.test(s) ? tidy(s) : s);
 
+/** 1 matters waiting → 1 matter waiting */
+const NOT_PLURAL = /^(is|was|has|as|its|this|us|his|across|less|always|perhaps)$|(ss|us)$/;
+const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: string, w: string) => (!w.endsWith('s') || NOT_PLURAL.test(w) ? m : `${a}1 ${w === 'horses' ? 'horse' : w.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')}`));
+
+/** 英文排印：直的引号、撇号换成弯的 */
+const curl = (s: string) => s.replace(/(^|[\s(“‘/])"/g, '$1“').replace(/"/g, '”').replace(/([\p{L}\p{N}.)%])'/gu, '$1’');
+
 /** 译成当前语言：中文界面原样返回 */
 export function tr(s: string): string {
   if (!EN || !s || !CJK.test(s)) return s;
-  return tidy(trCore(s));
+  return curl(one(tidy(trCore(s))));
 }
 /** 不论界面语言都译（调试、测试用） */
 export function trForce(s: string): string {

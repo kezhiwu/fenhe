@@ -1,0 +1,19 @@
+06778246	Killed at Wuchao
+bcedb21f	has died
+37c77274	has left office
+ec56ec03	The save could not be written, possibly because storage is full. Keep the game open until space has been cleared.
+ac012799	Saving works again.
+1f3629c9	@skip
+96d8338a	Abandon it for good?
+8d0a0591	Ends this campaign. Saves in the book of saves are kept.
+1ae3b388	The Historian Lays Down the Brush
+e79dcb2c	The game has run into an error and cannot continue. It is saved automatically every season and can be resumed from the latest save.
+9423c660	Open the saves
+f5e5967b	The error details stay on this device and are never sent automatically. They can be copied and sent to the author to help with a fix.
+544d1180	Copy the error details
+e381a576	Copied
+f2c6b516	Could not copy
+fc224de7	Error details
+71813a17	This save cannot be read; writing may have been interrupted. Please choose another.
+645f0c7f	The save could not be written, possibly because storage is full.
+f4b0288b	The save could not be written

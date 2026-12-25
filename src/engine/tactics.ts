@@ -3,7 +3,7 @@
 import { crossing } from './map';
 import type { Army, Character, County, FacId, GameState } from './types';
 import { armiesAt, allied, char, county, hasTrait, rand, size } from './util';
-import { canEnter, garrison } from './war';
+import { atGate, canEnter, garrison, onRoad, stormToday } from './field';
 
 export type AttId = 'zheng' | 'ye' | 'duan' | 'you' | 'huo' | 'shui' | 'xin';
 export type DefId = 'jian' | 'ying' | 'fu' | 'jie' | 'qing' | 'kong';
@@ -33,73 +33,73 @@ const wooded = (x: Ctx) => ['forest', 'mountain', 'hills', 'marsh'].includes(x.c
 
 export const TACTICS: TacDef[] = [
   {
-    id: 'zheng', role: 'att', name: '正攻', sure: true, brief: '列阵而前，不弄巧，也不冒险。',
-    win: '按实力见分晓',
+    id: 'zheng', role: 'att', name: '正攻', sure: true, brief: '列阵正面进攻。',
+    win: '依双方实力决定胜负',
   },
   {
-    id: 'ye', role: 'att', name: '夜袭', base: 0.46, by: 'war', me: 1.3, bad: 0.82, brief: '选死士衔枚夜进，乱其营伍。',
-    win: '我军战力 +30%，敌军士气 −10', lose: '中了埋伏，我军战力 −18%',
-    sway: (_st, x) => [{ label: '冬夜长', v: x.season === 3 ? 0.06 : 0 }, { label: '敌军人困马乏', v: x.D.morale < 50 ? 0.1 : 0 }, { label: '夏夜短', v: x.season === 1 ? -0.05 : 0 }],
+    id: 'ye', role: 'att', name: '夜袭', base: 0.46, by: 'war', me: 1.3, bad: 0.82, brief: '挑选精锐，夜间袭击敌营。',
+    win: '本军战力 +30%，敌军士气 −10', lose: '遭遇埋伏，本军战力 −18%',
+    sway: (_st, x) => [{ label: '冬夜长', v: x.season === 3 ? 0.06 : 0 }, { label: '敌军疲惫', v: x.D.morale < 50 ? 0.1 : 0 }, { label: '夏夜短', v: x.season === 1 ? -0.05 : 0 }],
   },
   {
-    id: 'duan', role: 'att', name: '断粮', base: 0.5, by: 'lead', foe: 0.84, bad: 0.92, brief: '不急攻城，先遣轻骑截其粮道。',
-    win: '敌军战力 −16%，士气 −12，围城进度 +12%', lose: '分兵无功，我军战力 −8%',
-    sway: (_st, x) => [{ label: '骑兵多', v: x.A.cav / Math.max(1, x.A.n) >= 0.2 ? 0.1 : x.A.cav < 0.5 ? -0.12 : 0 }, { label: '城中人马多，吃得快', v: x.D.field >= 6 ? 0.1 : 0 }, { label: '敌军已经缺粮', v: x.D.armies.some((a) => (a.supply ?? 1) < 0.8) ? 0.12 : 0 }],
+    id: 'duan', role: 'att', name: '断粮', base: 0.5, by: 'lead', foe: 0.84, bad: 0.92, brief: '暂缓攻城，遣轻骑截断敌军粮道。',
+    win: '敌军战力 −16%，士气 −12，围城进度 +12%', lose: '分兵无功，本军战力 −8%',
+    sway: (_st, x) => [{ label: '骑兵多', v: x.A.cav / Math.max(1, x.A.n) >= 0.2 ? 0.1 : x.A.cav < 0.5 ? -0.12 : 0 }, { label: '城中兵马众多，耗粮较快', v: x.D.field >= 6 ? 0.1 : 0 }, { label: '敌军缺粮', v: x.D.armies.some((a) => (a.supply ?? 1) < 0.8) ? 0.12 : 0 }],
   },
   {
-    id: 'you', role: 'att', name: '诱敌', base: 0.42, by: 'wit', bad: 0.86, brief: '佯败而走，引他离开城墙。',
-    win: '城墙、关隘的便宜全没了', lose: '假败成了真败，我军战力 −14%',
-    need: (x) => (x.D.field < 1 ? '城中只有守备，引不出来' : null),
-    sway: (_st, x) => [{ label: '敌将勇猛好战', v: hasTrait(x.D.gen, '勇猛') ? 0.12 : 0 }, { label: '敌将骄傲', v: hasTrait(x.D.gen, '骄傲') ? 0.12 : 0 }, { label: '敌将善守，不肯轻出', v: hasTrait(x.D.gen, '善守') ? -0.14 : 0 }, { label: '敌众我寡，他敢来追', v: x.D.n > x.A.n ? 0.08 : 0 }],
+    id: 'you', role: 'att', name: '诱敌', base: 0.42, by: 'wit', bad: 0.86, brief: '佯装败退，诱敌离开城墙。',
+    win: '城墙与关隘的加成失效', lose: '佯败失控，本军战力 −14%',
+    need: (x) => (x.D.field < 1 ? '城中仅有守备，不会出城' : null),
+    sway: (_st, x) => [{ label: '敌将勇猛好战', v: hasTrait(x.D.gen, '勇猛') ? 0.12 : 0 }, { label: '敌将骄傲', v: hasTrait(x.D.gen, '骄傲') ? 0.12 : 0 }, { label: '敌将善守，不肯轻出', v: hasTrait(x.D.gen, '善守') ? -0.14 : 0 }, { label: '敌军兵力占优，倾向追击', v: x.D.n > x.A.n ? 0.08 : 0 }],
   },
   {
-    id: 'huo', role: 'att', name: '火攻', base: 0.4, by: 'wit', me: 1.36, bad: 0.84, brief: '等一场顺风，烧他的营栅粮草。',
-    win: '我军战力 +36%，敌军多折三成', lose: '风向一转烧到自己，我军战力 −16%',
-    need: (x) => (x.season === 1 ? '夏日多雨，点不着' : x.c.terrain === 'desert' ? '满目黄沙，无物可烧' : null),
-    sway: (_st, x) => [{ label: '秋冬干燥', v: dry(x) ? 0.08 : 0 }, { label: '草木茂密', v: ['forest', 'steppe'].includes(x.c.terrain) ? 0.1 : 0 }, { label: '敌军连营而处', v: x.D.field >= 6 ? 0.08 : 0 }, { label: '隔水可用火船', v: x.cross ? 0.06 : 0 }],
+    id: 'huo', role: 'att', name: '火攻', base: 0.4, by: 'wit', me: 1.36, bad: 0.84, brief: '待顺风时纵火，焚烧敌军营栅与粮草。',
+    win: '本军战力 +36%，敌军伤亡 +30%', lose: '风向逆转，火势反及本军，战力 −16%',
+    need: (x) => (x.season === 1 ? '夏季多雨，难以引火' : x.c.terrain === 'desert' ? '沙漠之地，无可燃之物' : null),
+    sway: (_st, x) => [{ label: '秋冬干燥', v: dry(x) ? 0.08 : 0 }, { label: '草木茂密', v: ['forest', 'steppe'].includes(x.c.terrain) ? 0.1 : 0 }, { label: '敌军连营而处', v: x.D.field >= 6 ? 0.08 : 0 }, { label: '隔水作战，可用火船', v: x.cross ? 0.06 : 0 }],
   },
   {
     id: 'shui', role: 'att', name: '水攻', base: 0.44, by: 'lead', foe: 0.76, bad: 0.94, brief: '壅河筑堰，决水灌城。',
-    win: '敌军战力 −24%，围城进度 +30%；民心 −15，大义 −2', lose: '水没过来，我军战力 −6%',
-    need: (x) => (!x.river ? '城下无河可引' : x.season === 3 ? '冬日水浅' : null),
+    win: '敌军战力 −24%，围城进度 +30%；民心 −15，大义 −2', lose: '引水未成，本军战力 −6%',
+    need: (x) => (!x.river ? '附近无河可引' : x.season === 3 ? '冬日水浅' : null),
     sway: (_st, x) => [{ label: '夏秋水涨', v: x.season === 1 || x.season === 2 ? 0.1 : 0 }, { label: '人手充足', v: x.A.n >= 12 ? 0.06 : x.A.n < 5 ? -0.1 : 0 }],
   },
   {
-    id: 'xin', role: 'att', name: '攻心', base: 0.3, by: 'heart', foe: 0.8, bad: 0.95, brief: '放还俘虏，射书入城，不战而屈其志。',
-    win: '敌军士气 −20，两军都少折一半，围城进度 +15%', lose: '白费口舌，我军战力 −5%',
-    sway: (st, x) => [{ label: '城中民心不附', v: x.c.order < 50 ? 0.12 : x.c.order > 75 ? -0.08 : 0 }, { label: '敌军士气低落', v: x.D.morale < 55 ? 0.12 : 0 }, { label: '围城已久', v: x.siege >= 0.5 ? 0.12 : 0 }, { label: '我方大义在先', v: (st.facs[x.A.fac]?.legit ?? 0) >= 60 ? 0.06 : 0 }, { label: '敌将忠义', v: hasTrait(x.D.gen, '忠义') ? -0.12 : 0 }],
+    id: 'xin', role: 'att', name: '攻心', base: 0.3, by: 'heart', foe: 0.8, bad: 0.95, brief: '放还俘虏，射书入城，动摇守军斗志。',
+    win: '敌军士气 −20，双方伤亡减半，围城进度 +15%', lose: '劝降无果，本军战力 −5%',
+    sway: (st, x) => [{ label: '城中民心不附', v: x.c.order < 50 ? 0.12 : x.c.order > 75 ? -0.08 : 0 }, { label: '敌军士气低落', v: x.D.morale < 55 ? 0.12 : 0 }, { label: '围城已久', v: x.siege >= 0.5 ? 0.12 : 0 }, { label: '本方大义较高', v: (st.facs[x.A.fac]?.legit ?? 0) >= 60 ? 0.06 : 0 }, { label: '敌将忠义', v: hasTrait(x.D.gen, '忠义') ? -0.12 : 0 }],
   },
   {
-    id: 'jian', role: 'def', name: '坚守', sure: true, brief: '深沟高垒，任他骂阵。',
-    win: '守军战力 +6%，少折一成半',
+    id: 'jian', role: 'def', name: '坚守', sure: true, brief: '深沟高垒，坚守不出。',
+    win: '守军战力 +6%，伤亡 −15%',
   },
   {
-    id: 'ying', role: 'def', name: '出城迎战', base: 0.45, by: 'war', me: 1.24, bad: 0.8, brief: '趁他立足未稳，开门一战。',
-    win: '守军战力 +24%；打赢了，围城进度清零', lose: '离了城墙，守军战力 −20%',
-    need: (x) => (x.D.field < 1.5 ? '城中没有能野战的兵马' : null),
+    id: 'ying', role: 'def', name: '出城迎战', base: 0.45, by: 'war', me: 1.24, bad: 0.8, brief: '趁敌军立足未稳，出城迎战。',
+    win: '守军战力 +24%；获胜则围城进度清零', lose: '失去城墙掩护，守军战力 −20%',
+    need: (x) => (x.D.field < 1.5 ? '城中无可野战之兵' : null),
     sway: (_st, x) => [{ label: '敌军远来疲惫', v: x.A.morale < 60 ? 0.12 : 0 }, { label: '骑兵多', v: x.D.cav > x.A.cav ? 0.08 : 0 }, { label: '寡不敌众', v: x.D.n < x.A.n * 0.6 ? -0.12 : 0 }],
   },
   {
-    id: 'fu', role: 'def', name: '设伏', base: 0.44, by: 'wit', me: 1.34, bad: 0.9, brief: '藏兵于山谷林间，等他半渡、半过。',
-    win: '守军战力 +34%', lose: '伏兵白等一场，守军战力 −10%',
-    need: (x) => (x.D.field < 1 ? '城中只有守备，分不出伏兵' : !wooded(x) && !x.cross ? '四野平旷，藏不住人' : x.siege > 0.3 ? '城已被围，伏兵出不去' : null),
-    sway: (_st, x) => [{ label: '山深林密', v: ['mountain', 'forest'].includes(x.c.terrain) || x.c.kind === 'pass' ? 0.1 : 0 }, { label: '敌军要渡水', v: x.cross ? 0.08 : 0 }, { label: '敌将骄傲', v: hasTrait(x.A.gen, '骄傲') ? 0.1 : 0 }, { label: '敌将勇猛，冲在前头', v: hasTrait(x.A.gen, '勇猛') ? 0.06 : 0 }],
+    id: 'fu', role: 'def', name: '设伏', base: 0.44, by: 'wit', me: 1.34, bad: 0.9, brief: '伏兵于山谷林间，待敌军半渡或半过时出击。',
+    win: '守军战力 +34%', lose: '伏兵未遇敌军，守军战力 −10%',
+    need: (x) => (x.D.field < 1 ? '城中仅有守备，无兵可设伏' : !wooded(x) && !x.cross ? '地势平旷，无法设伏' : x.siege > 0.3 ? '城已被围，伏兵无法出城' : null),
+    sway: (_st, x) => [{ label: '山深林密', v: ['mountain', 'forest'].includes(x.c.terrain) || x.c.kind === 'pass' ? 0.1 : 0 }, { label: '敌军须渡水', v: x.cross ? 0.08 : 0 }, { label: '敌将骄傲', v: hasTrait(x.A.gen, '骄傲') ? 0.1 : 0 }, { label: '敌将勇猛，常冒进', v: hasTrait(x.A.gen, '勇猛') ? 0.06 : 0 }],
   },
   {
-    id: 'jie', role: 'def', name: '劫营', base: 0.44, by: 'war', me: 1.12, foe: 0.88, bad: 0.85, brief: '夜里缒城而下，直扑他的中军。',
-    win: '守军战力 +12%，敌军战力 −12%、士气 −15', lose: '劫了个空营，守军战力 −15%',
-    need: (x) => (x.D.field < 1 ? '城中只有守备，出不得城' : null),
-    sway: (_st, x) => [{ label: '敌军人困马乏', v: x.A.morale < 55 ? 0.1 : 0 }, { label: '围城已久，敌军懈怠', v: x.siege >= 0.4 ? 0.1 : 0 }, { label: '冬夜长', v: x.season === 3 ? 0.05 : 0 }],
+    id: 'jie', role: 'def', name: '劫营', base: 0.44, by: 'war', me: 1.12, foe: 0.88, bad: 0.85, brief: '夜间缒城而出，突袭敌军中军。',
+    win: '守军战力 +12%，敌军战力 −12%、士气 −15', lose: '敌营已有防备，守军战力 −15%',
+    need: (x) => (x.D.field < 1 ? '城中仅有守备，无法出城' : null),
+    sway: (_st, x) => [{ label: '敌军疲惫', v: x.A.morale < 55 ? 0.1 : 0 }, { label: '围城已久，敌军懈怠', v: x.siege >= 0.4 ? 0.1 : 0 }, { label: '冬夜长', v: x.season === 3 ? 0.05 : 0 }],
   },
   {
-    id: 'qing', role: 'def', name: '坚壁清野', sure: true, foe: 0.88, brief: '填井割麦，把百姓都迁进城。',
+    id: 'qing', role: 'def', name: '坚壁清野', sure: true, foe: 0.88, brief: '填井割麦，迁城外百姓入城。',
     win: '敌军战力 −12%，围城进度 −10%；此地民心 −12，人口增长清零',
   },
   {
-    id: 'kong', role: 'def', name: '空城计', base: 0.26, by: 'wit', bad: 0.55, brief: '大开四门，登楼抚琴，赌他不敢进。',
-    win: '敌军自退，不折一人', lose: '被看穿了，守军战力 −45%',
-    need: (x) => (x.D.n > x.A.n * 0.45 ? '兵还够守，用不着行险' : (x.D.gen?.wit ?? 0) < 14 ? '主将没有这份胆识' : x.spent ? '这一计他用过了，没人再上当' : null),
-    sway: (_st, x) => [{ label: '敌将多疑', v: hasTrait(x.A.gen, '多疑') ? 0.25 : 0 }, { label: '敌将也善用奇谋，反倒多想一层', v: hasTrait(x.A.gen, '奇谋') ? 0.1 : 0 }, { label: '敌将勇猛，不管这些', v: hasTrait(x.A.gen, '勇猛') ? -0.12 : 0 }],
+    id: 'kong', role: 'def', name: '空城计', base: 0.26, by: 'wit', bad: 0.55, brief: '大开城门，登楼抚琴，使敌军疑有伏兵。',
+    win: '敌军退兵，本军无伤亡', lose: '计策被识破，守军战力 −45%',
+    need: (x) => (x.D.n > x.A.n * 0.45 ? '兵力足以守城，无须冒险' : (x.D.gen?.wit ?? 0) < 14 ? '主将谋略不足 14' : x.spent ? '此计已用过，不再有效' : null),
+    sway: (_st, x) => [{ label: '敌将多疑', v: hasTrait(x.A.gen, '多疑') ? 0.25 : 0 }, { label: '敌将善用奇谋，易生疑虑', v: hasTrait(x.A.gen, '奇谋') ? 0.1 : 0 }, { label: '敌将勇猛，不为所动', v: hasTrait(x.A.gen, '勇猛') ? -0.12 : 0 }],
   },
 ];
 export const TAC = Object.fromEntries(TACTICS.map((t) => [t.id, t])) as Record<TacId, TacDef>;
@@ -147,15 +147,15 @@ export function oddsBase(st: GameState, x: Ctx, id: TacId): { p: number; parts: 
   const T = TAC[id];
   if (T.sure) return { p: 1, parts: [] };
   const [me, foe] = T.role === 'att' ? [x.A, x.D] : [x.D, x.A];
-  const parts: { label: string; v: number }[] = [{ label: '打法本来的把握', v: T.base! }];
+  const parts: { label: string; v: number }[] = [{ label: '基础胜算', v: T.base! }];
   const add = (label: string, v: number) => { if (Math.abs(v) >= 0.005) parts.push({ label, v }); };
   add(STAT_LABEL[T.by!], Math.max(-0.2, Math.min(0.2, (stat(me, T.by) - stat(foe, T.by === 'heart' ? 'wit' : T.by)) * 0.025)));
-  if (me.gen && FORTE[me.gen.id]?.includes(id)) add(`${me.gen.name}的拿手好戏`, 0.14);
+  if (me.gen && FORTE[me.gen.id]?.includes(id)) add(`${me.gen.name}擅长此法`, 0.14);
   if (hasTrait(me.gen, '奇谋') && T.by === 'wit') add(`${me.gen!.name}善用奇谋`, 0.05);
   if (hasTrait(me.gen, '骑将') && (id === 'duan' || id === 'ying')) add(`${me.gen!.name}善用骑兵`, 0.06);
   for (const s of T.sway?.(st, x) ?? []) add(s.label, s.v);
   const w = worn(st, me.fac, foe.fac, id);
-  if (w) add('故技重施，敌人见过', -0.12 * w);
+  if (w) add('此法近期已用，敌军有备', -0.12 * w);
   return { p: parts.reduce((s, y) => s + y.v, 0), parts };
 }
 const clamp = (p: number) => Math.max(0.05, Math.min(0.92, p));
@@ -198,7 +198,7 @@ export function odds(st: GameState, x: Ctx, id: TacId): { p: number; parts: { la
   if (T.sure) return { p: 1, parts: [] };
   const foes = leanings(st, x, T.role === 'att' ? 'def' : 'att');
   const m = foes.reduce((s, f) => s + f.w * (T.role === 'att' ? meet('att', id as AttId, f.id as DefId) : meet('def', f.id as AttId, id as DefId)), 0);
-  const parts = Math.abs(m) >= 0.005 ? [...b.parts, { label: '对方多半的应对', v: m }] : b.parts;
+  const parts = Math.abs(m) >= 0.005 ? [...b.parts, { label: '敌方可能的应对', v: m }] : b.parts;
   return { p: clamp(b.p + m), parts };
 }
 const draw = (st: GameState, L: { id: TacId; w: number }[]): TacId => { let r = rand(st); for (const y of L) { r -= y.w; if (r <= 0) return y.id; } return L[0].id; };
@@ -224,7 +224,7 @@ export function ctxOf(st: GameState, c: County, attackers: Army[]): Ctx {
   const m = new Map<FacId, number>();
   for (const a of attackers) m.set(a.fac, (m.get(a.fac) ?? 0) + size(a));
   const af = [...m.entries()].sort((p, q) => q[1] - p[1])[0][0];
-  const defs = armiesAt(st, c.id).filter((a) => (a.fac === c.owner || allied(st, a.fac, c.owner)) && a.order.k !== 'attack' && size(a) > 0.05);
+  const defs = armiesAt(st, c.id).filter((a) => (a.fac === c.owner || allied(st, a.fac, c.owner)) && a.order.k !== 'attack' && !onRoad(a) && size(a) > 0.05);
   const A = host(st, af, attackers, 0), D = host(st, c.owner, defs, garrison(st, c));
   if (!D.gen) { const g = char(st, c.governor); if (g?.status === 'active' && g.fac === c.owner) D.gen = g; } // 没有野战军，太守上城
   return { c, A, D, season: (st.turn - 1) % 4, siege: c.siege?.by === af ? c.siege.p : 0, river: c.terrain === 'river' || c.tiles.some((t) => t.t === 'river'), cross: attackers.some((a) => !!crossing(a.loc, c.id)), owner: c.owner, spent: !!D.gen && st.flags[`kong_${D.gen.id}`] !== undefined };
@@ -239,12 +239,13 @@ export function isBig(st: GameState, x: Ctx): boolean {
   const r = x.A.n / x.D.n;
   return r < 5 && r > 0.3 && !!st.facs[x.owner];
 }
-/** 本季要开打的地方 */
+/** 本季（日历制是今天）要开打的地方 */
 function clashes(st: GameState): Ctx[] {
   const by = new Map<string, Army[]>();
   for (const a of st.armies) {
     if (a.order.k !== 'attack' && a.order.k !== 'move') continue;
     const to = a.order.to;
+    if (st.day !== undefined && !(atGate(a) && stormToday(st, to))) continue; // 日历制：兵到城下、轮到这座城的日子才算
     if (canEnter(st, a, to) !== 'attack' || size(a) < 0.3 || a.morale < 15) continue;
     by.set(to, [...(by.get(to) ?? []), a]);
   }
@@ -302,7 +303,7 @@ export function engage(st: GameState, c: County, attackers: Army[], edge: number
   if (okA) {
     if (T.me) put(`攻方${T.name}得手`, T.me, 'att');
     if (T.foe) put(`攻方${T.name}得手`, T.foe, 'def');
-    if (a === 'you') put('攻方诱敌得手', 1 / Math.max(1.12, edge), 'def');
+    if (a === 'you') put('攻方诱敌成功', 1 / Math.max(1.12, edge), 'def');
     if (a === 'ye') o.morD -= 10;
     if (a === 'duan') { o.morD -= 12; o.siege += 0.12; }
     if (a === 'huo') o.lossD *= 1.3;

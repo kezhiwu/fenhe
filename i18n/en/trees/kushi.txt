@@ -1,0 +1,160 @@
+# Meroe lies between the Nile and the Atbara. Its kings are heirs of the kings of Kush, and trade iron, gold and ivory to Egypt. Roman posts are to the north and Aksum to the southeast. The third volume has three exclusive routes: the three towns, water and iron, or the embassy to Philae. The fourth goes north to Memphis and east to the Red Sea.
+M Choice of Amun | How far the priests and governors still take the king as the one Amun chose. The priests once could order a king to die in the name of the god, until Ergamenes ended it. Above 50, support and grain gain by it; below 50, both suffer.
+A Gold for the Gods | Gold is given to Amun at Napata, and men are sent to worship Isis at Philae.
+A More Furnaces | The furnaces burn day and night and all the iron is sold, while the woods grow thinner.
+A Land of the Bow | Archers from every district gather in the capital. The king shoots before the temple, and arrows are given out. | Land of the Bow
+O Peseto | Governs Lower Nubia for the king, from Maharraqa to the Second Cataract.
+O High Priest of Amun | In charge of worship at the holy mountain. A new king goes to the god at Napata first.
+O Corn-Measurer | Measures the grain of every district and keeps separate books for the king and the temples.
+== Holy Mountain and Furnaces | Piye takes Memphis, a Candace fights Rome on the Nile, and iron slag piles up outside Meroe | before 184
+* a0 Meroe
+" Meroe is on the east bank of the Nile. Pliny gives the distance from Syene as eight hundred and seventy-one Roman miles. In the sand to the east are the pyramids of kings and queens, more than two hundred in all, small and steep. Herodotus never came here, but had heard that it was a great city.
+* a1 The God Picks the King
+" Diodorus describes how a king was chosen. The priests picked out the best of their own number, and the god was carried round in procession. The man he took was king, and the people bowed to him. The king then lived by fixed rules, and could not reward or punish as he pleased.
++ Taken by the God
+* a2 Piye Goes North
+" In the eighth century BC Piye king of Kush marched north from Napata and took Hermopolis and Memphis. The kings of Egypt submitted. He went home to the south and never came back. He was buried at el-Kurru, with his four favorite horses close by.
++ Four Horses
+* a3 Hills of Slag
+" The slag outside Meroe is piled in hills, and the city has been called the Birmingham of Africa. Five furnaces have been dug up. They burned charcoal at about eleven hundred degrees, and the oldest iron is from the sixth century BC. The kingdom makes its own spears and hoes.
++ Furnaces Kept Burning
+* a4 Ergamenes
+" The priests once could send a king the word of the god that he must die, and no king had dared refuse. In the time of the second Ptolemy, Ergamenes, who had a Greek education, went with his soldiers into the shrine of gold, put the priests to the sword, ended the custom and ruled as he thought best.
++ The Shrine Entered
+* a5 War of the Candace
+" In 25 BC, when many of the troops in Egypt had gone to Arabia, the Candace Amanirenas took Syene, Elephantine and Philae and pulled down the statues of Augustus. Strabo calls her a masculine sort of woman, blind in one eye. Petronius came with fewer than ten thousand foot and took Napata.
++ Three Towns Taken
+* a6 A Bow Four Cubits Long
+" Their bows are of wood, four cubits long, hardened in the fire. Women serve as well, most of them with a copper ring through the lip. Herodotus says that when Cambyses sent spies, the king gave them a great bow and told them to come back when Persians could draw it as easily as he did.
++ Wood Hardened by Fire
+* a7 The Terms at Samos
+" Petronius left four hundred men at Primis with food for two years. The Candace attacked it again without success and sent envoys to Augustus on Samos. They got all they asked for, and the tribute was remitted. The bronze head of one of his statues stayed buried under the steps of a temple at Meroe until 1910.
++ The Head under the Steps
+== Waterwheels and Bows | Grain from the Twelve-Mile Land, the festival of Isis at Philae, and Aksum's road for ivory
+* b1 The Twelve-Mile Land
+" For twelve schoinoi along the river south of Syene the grain belongs to Isis of Philae. The corn-measurer collects taxes for Rome and for Meroe too, and his name is in the records of both. The court is debating whether to share this grain with Philae or put all of it in the king's barns.
+1 Share it with Philae | In Both Records
+2 All to the king's barns | Grain in the King's Barns
+* b2 Oxen at the Waterwheel
+" The banks of the Nile are high and the water low, and a man with a sweep can water only a few beds. An ox can turn a wheel with a ring of clay pots on a rope day and night, so that fields on the high bank can be farmed. Every royal farm is now to have one. The king's carpenters build them, and villages pay in grain.
++ Pots on a Rope
+* b3 Eggshell Pottery
+" The pottery of Lower Nubia is as thin as an eggshell, and its cups and bowls are painted with crocodiles and ostriches. Most of it used to be made for the villages themselves. Kilns are now built at Faras, and the best pieces go to Egypt with the grain boats in return for oil and wine.
++ Crocodiles and Ostriches
+* b5 Twenty-three Signs
+" Meroe has a script of its own with twenty-three signs, in one form for quick writing and another of pictures, cut on stelae and offering tables. It can now be read aloud, but the language is hardly understood. What is known of the kings comes mostly from Greek books. Their own stones give little more than names and titles.
++ Read but Not Understood
+* b6 The Festival at Philae
+" The island of Philae belongs to Isis, and her great festival is in the month of Choiak. Nubians come every year, some for themselves and some for their king, and cut their prayers on the temple walls. This year's envoys are about to leave, and the priests at Napata ask to keep the gold for their own old temple.
+1 Send it to Isis | Prayers on the Wall
+2 Keep it at Napata | Gold at the Holy Mountain
+* b8 Archers' Rings
+" Kings and queens of Meroe are often shown with a ring on the thumb. It hooks the string and saves the hand in long shooting. Rings of stone, bone or metal are found in graves with bows and arrows. Stone ones are now to be cut and given to all who can draw the four-cubit bow, and their names are kept in the temple.
++ Rings for the Thumb
+* b4 Aksum's Road
+" The king of Aksum has subdued the peoples to the north and made a road to Egypt, and less ivory and gold now comes by way of Meroe. His men have been seen on the Atbara, taking cattle. The tolls on the river fall every year, and the priests say that the god has turned from the king.
++ Guard on the Atbara
+- Trade Moves East
+! A neighboring state sends an army
+* b7 Who Shall Succeed
+" In Meroe the queens make a king lawful. They are called Candace, and some have ruled as kings and led armies. The succession is now being debated. The priests want the god carried round to choose, as in the old days. The Candace wants her daughter's son. The governors are divided.
+1 Let the god choose | The God in Procession
+2 Follow the Candace | Seat of the Candace
+== Three Towns, Rain Ponds and a Holy Island | Three exclusive routes: the three towns, water and iron, or the embassy to Philae
+* c1 The Three Towns Again
+" The Candace once took Syene, Elephantine and Philae and could not hold them. The Roman posts are now thinly manned, and Primis belongs to Meroe. The officers want to go beyond the First Cataract again, with archers in boats going downstream, to take the customs posts first and then Coptos.
++ Going Downstream
+* c2 The Fort at Primis
+" Strabo says that Petronius made Primis stronger and left food there for two years. Later it came to Meroe. The walls are now mended, and arrows and grain are stored inside. Every boat coming down from the Second Cataract stops here, and the fort is the base for the war in the north.
++ Food for Two Years
+* c3 The Peseto's Office
+" The peseto governs Lower Nubia for the king, and many of them are buried at Karanog and Faras. His office now takes charge of the new districts as well, with their taxes and their troops. The priests in the temples stay in their places. At the end of each year he comes to Meroe and shows the king his books.
++ Books at Year's End
+* c4 Romans on the River
+" The prefect of Egypt has reported the loss of the border to Rome. The legion at Alexandria and mounted archers are coming up the river, with twice as many men as Petronius had. There is little food along the banks, so all their supplies come by boat, and boats cannot pass the Second Cataract.
++ Cataracts for Walls
+- Napata Sacked Again
+! The Romans come up the river, and the villages on its banks are empty
+* z1 Lord of the Two Lands
+" At Philae the king receives the double crown of Upper and Lower Egypt. He is shown on the temple wall in the old manner, standing with his bow, while one man for each district brings what it grows. Grain from the First Cataract to Coptos goes to Napata, and the Roman customs post moves north.
++ The Double Crown
+* d1 Rain on the Island
+" The ancients called the country between the Nile and the Atbara the island of Meroe. It rains there in summer and the grass comes up. Herders drive their cattle out, and go back to the river when the rains stop. Strabo says that the people live on millet and barley, and that some are made kings for their skill with cattle.
++ Kings for Their Cattle
+* d2 Ponds for the Rain
+" At Musawwarat there is a great pond, over eight hundred feet across and twenty deep. It holds the rain of one season, and cattle still drink there in the dry months. Ponds like it are now dug along every herding road, with banks made of the earth taken out. Each has two keepers, and notched sticks show whose cattle drink first.
++ One Season's Rain
+* d3 Acacia Woods
+" Iron is smelted with charcoal. The woods around the capital are gone, and men go farther every year for timber. The furnaces are now spread along the river in the south. A wood that has been cut is closed for ten years behind a hedge of thorns to keep cattle out. Slag goes on the roads and ash on the fields.
++ Cut Once in Ten Years
+* d4 Grass Gone, Sand Coming
+" In a few years the grass along the herding roads has been eaten bare. The north wind blows sand onto the fields, and some old wells are dry. Herders and farmers are killing each other over land by the river. The priests say that the rain stays away because the temple of the lion god Apedemak has been neglected.
++ Three Years without Grazing
+- Sand on the Fields
+* z2 Land of Water and Iron
+" From Meroe to Naqa and Musawwarat there is a pond at the end of each day's journey, and cattle and iron go by the same road. At night one furnace can be seen from the next, and there are trees around the capital again. The peoples of the south bring gold and ivory for hoes and spears.
++ A Pond for Every Day
+* e1 Envoys to Philae
+" In 253 Pasan, the envoy of King Teqorideamani, cut an inscription at Philae. It says that he had come two years running to the festival of Isis on the king's behalf, with Abratoye the peseto. An envoy is now sent ahead with gold and a letter from the king, to fix a day for meeting every year.
++ On the King's Behalf
+* e2 One Family, Two Offices
+" The Wayekiye family came from the south of Lower Nubia. They were priests of Isis at Philae, and later also represented the king of Meroe in the Twelve-Mile Land, for nearly two hundred years in all. They are now made envoys, and all letters between the king and the temple go through them.
++ Envoys of Temple and King
+* e3 A Jar in the North Cemetery
+" The tomb of Teqorideamani is in the North Cemetery at Meroe. An oil jar was found in it, and the writing on it says that it came from Tubusuctu in Africa. Egyptian merchants may now come up the river as far as Primis with oil and wine, and take away ivory, ebony and hides.
++ Oil from Tubusuctu
+* e4 The Blemmyes
+" The Blemmyes live in the desert east of the river. They have come on camels, plundered the Twelve-Mile Land and robbed the envoys who were carrying the gold. The Roman posts keep their gates shut. The priests of Philae have written to the king for help, and fear there will be no festival this year.
++ Guard of the Festival
+- No Festival
+* z3 The Temple Is the King's
+" In 260 Abratoye the peseto and Tami the corn-measurer made an agreement with the priests of Philae, by which the temple recognized the authority of the king of Meroe. This is now done early. Roman troops stay to the north, but the worship on the island and the taxes on the river follow the king's letters.
++ Worship on the Island
+== The Nile and the Red Sea | Coptos and Memphis to the north, Aksum and Adulis to the southeast, Berenice on the coast
+* f1 Coptos
+" In 205 BC Upper Egypt broke away from the Ptolemies for about twenty years, with help from Meroe. Coptos is where the road from the Red Sea meets the Nile. Whoever holds it can send Egyptian grain and Indian pepper south.
+? Hold Coptos, or bring relations with Rome to 40
++ Where Road Meets River
+* f2 Aksum
+" Aksum is on the highlands to the southeast, and its king says that his land reaches west to Ethiopia. Around 330 its army entered Meroe, and pieces of its Greek inscriptions have been found in the city. The south cannot be safe while its capital is hostile.
+? Hold Aksum, or bring relations with Aksum to 40
++ Passes to the Highlands
+* f3 Adulis
+" The Periplus says that ivory, tortoiseshell and rhinoceros horn are sold at Adulis, and that the ivory comes from beyond the Nile. Iron from Meroe shipped from here would pass no Egyptian customs and could go straight to Arabia and India.
+? Hold Adulis, or reach 700 Prestige
++ Past No Customs House
+* f4 Memphis
+" Piye took Memphis and set up a stone at the holy mountain which says that he had done more than his ancestors. After him the kings of Kush ruled both Upper and Lower Egypt for several reigns, until the Assyrians came. The kings of Meroe still use their crowns and titles.
+? Hold Memphis, or reach 1200 Prestige
++ Beyond the Ancestors
+* f5 Berenice
+" The Ptolemies built Berenice to bring in war elephants, and Meroe too once sold elephants to Egypt. It is the southernmost port of Egypt, twelve days by camel from Coptos, and ships from Arabia and India land there.
+? Hold Berenice, or reach 1000 Prestige
++ Ships for Elephants
+* f6 The Great Enclosure
+" The Great Enclosure at Musawwarat covers about eleven acres. Its courts are joined by walls and ramps, and elephants are carved all over it. Some think that elephants were trained there. The ramps and pens are now repaired, and old elephant hunters live there and teach the young how to drive them.
++ Elephants on the Walls
+* f7 The Lion Temple at Naqa
+" Naqa is about thirty miles from the river. On the gate of the temple of the lion god Apedemak, King Natakamani and Queen Amanitore strike down prisoners, he with an axe and she with a sword. On the back wall the god has three heads and four arms. The rites are now restored, and new soldiers are given their spears there.
++ Three Heads, Four Arms
+* f8 Fields on the High Bank
+" The Nile rises and falls each year and leaves its mud on the bank, and the low fields give one crop. With waterwheels the high fields can give two, barley in winter and millet in summer. Homeless families are now given land near the Third Cataract, with one wheel for every ten households and no taxes for three years.
++ Two Crops a Year
+* f9 Alarm on Both Banks
+" An army from Aksum is coming down the Atbara, and the Noba have come out of the sands in the west and settle in every empty village. Both banks call for help in the same month. Some at court want to hold the capital, others to strike one of the two first.
++ Guard of the Two Rivers
+- The Noba Move In
+! A neighboring state sends an army
+* z8 The Whole River
+" From Meroe to Coptos the king's letter is good for every boat on the river. Goods from the Red Sea reach Napata without passing a Roman customs post. At the holy mountain a new stone stands beside the stone of Piye with the names of the cities on it, and the archers stand round it and are rewarded.
++ Two Stones Side by Side
+* z9 The Table of the Sun
+" Herodotus tells of a meadow outside the city of the long-lived Ethiopians. Roast meat is put there at night, and by day anyone may come and eat. It is called the Table of the Sun. Now the king sets it out beyond the walls of Meroe each year when the rains stop, and envoys and the priests of Philae sit beside it.
++ When the rains stop, the king sets the Table of the Sun in the meadow
++ Anyone May Eat
+V Meroe and Philae shared the grain of the Twelve-Mile Land.
+V Envoys from Meroe took gold to Philae every year and cut their prayers on the temple walls.
+V The image of Amun chose the king in procession, as in the old days.
+V The king of Meroe was again called lord of Upper and Lower Egypt, and the Roman customs post moved north.
+V There was a pond for every day's journey on the island of Meroe, and at night one furnace could be seen from the next.
+V The temple of Philae recognized the authority of the king of Meroe.

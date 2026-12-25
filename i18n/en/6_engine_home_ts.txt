@@ -1,0 +1,129 @@
+4b8c923e	self
+cfd45f5d	@skip
+26bc8496	daughter
+6fad24c0	elder sister
+28f89497	younger sister
+1b60f62f	elder brother
+276330ed	younger brother
+f6f43bfb	a subordinate
+44b42c4b	Living among the Southern Xiongnu, unable to return
+728c0abd	Lady {0}
+a5fb4131	Lady {0}
+287871fd	Lady {0}{1}
+cdee9339	{0}'s wife
+f3659881	A great family
+c7e57b04	The gentry are better disposed, and notables are easier to recruit
+b6d6aaf6	The consort's family grows in influence
+a32de58f	An officer's family
+8bd65ae2	Higher Loyalty from her father and brothers
+c3e030a2	Other officers may be displeased
+5c32f15a	A lord's family
+456683d9	A firm bond between the two houses
+e4d91978	She remains attached to her own family
+89a86374	A foreign people
+52219cf7	Brings horses, and troops are easier to borrow later
+0e6b34f3	Some senior ministers object
+97636990	Our own family
+648927d6	A mark of special favor from the ruler
+0b9e47a6	She joins her husband's family
+136a0f21	@skip
+8d285c39	{0}'s {1}
+7a0aca3d	A Xiongnu princess
+4700102e	{0} King's {1}
+f6696373	The royal house of {0}
+73bded9c	The {0} king's {1}
+01b1160e	a daughter of the clan
+6fc7ec92	a daughter of the {0} clan
+86d5ffd1	a girl of the {0} clan
+37647345	a girl of the clan
+7de8177c	the house of
+b64b8b6f	In service
+bd9628cc	Modest gifts
+36fdbd84	A pair of geese and a few bolts of silk
+bc54bd9e	The usual gifts
+8acf4dd1	Bolts of silk and a pair of deerskins
+0a6c0b04	Rich gifts
+5c18d419	A hundred catties of gold and twelve horses
+5b525559	Recently refused; can be proposed again in {0} seasons
+22893ac4	The matchmaker has set out; awaiting a reply
+26704006	Already negotiating with this family for someone else
+ba66a25f	{0} already has a principal wife
+517404f5	Already has four wives
+986cbc42	Standing of the family
+ea924443	The lord's Prestige
+d84dbe58	The Gentry Won Over
+ecaefedf	The gentry disapprove
+b1c6f6d8	One of our own officers
+51dec348	{0}'s Loyalty
+f5c36d9f	The ruler decides
+053f055c	No one to give consent
+8cf70d22	At war with {0}
+f706974b	The two houses are at peace
+d80a384f	Ties
+a083a499	Old grudges
+5a0bdccd	A common enemy
+68371b12	Our forces are stronger
+a5811180	Our forces are weaker
+16a94a22	Already related by marriage
+8115f459	Not of the ruler's own family
+c257b5d4	Only a secondary wife's place
+75eb619f	The ages do not match
+f0cab277	Known for learning
+2053b3b9	A person of rare ability
+eec74cd8	Keeps house: {0}
+46b5b3d8	Scholar-Gentry Favor +{0}
+06855281	{0} enters our service
+e11bfb38	The family gains influence through the marriage
+c7e4b94c	{0}: Loyalty +15, and higher for good
+13512bbb	{0}: Loyalty +12, now kin to {1}
+9d0b636c	{0} and {1} are kin by marriage
+3d78027e	Suspicious or vain officers may be displeased
+5de943d0	Kin by marriage to {0}: Favor +{1}
+12c07972	Horses +{0}
+6aacebb8	Scholar-Gentry Favor −6
+a935630a	{0} marries away from home
+7c97023d	War with her family later: Legitimacy −10 and a loss of Friendship with her
+18fad6d5	A secondary wife in her husband's house
+cb3fa076	Her sons rank after those of the principal wife
+92d1d46a	{0} may be displeased
+2b737288	Circumstances have changed; the match is called off and half the gifts are returned
+895c1271	{0} marries {1}
+32f612a9	Accepted only as a secondary wife
+7b436c1e	{0} asks for {1}{2}{3}, and is refused
+bf088e29	weds
+d021afad	takes to wife
+5f10843c	{0} has politely declined
+82a51526	A son of the house of {0}, married to {1}
+61278eae	Kin by marriage
+75c16d6f	A match between two houses
+8f8f9ce6	Given a relative of the ruler in marriage
+1c30f609	Arranged the marriage
+de3ccd5a	Favors in-laws
+12e155d1	Rose through marriage ties
+7f218e27	takes
+10caea14	as principal wife
+0eb9525e	as secondary wife
+244777e5	, and is now kin to {0}
+6178b11f	Newly married
+6f57492e	Arrived later but ranks higher
+f165251b	{0} marries into the house of {1}
+7b6b4f21	{0} has been sent home
+89a3637f	Yan
+ef551ec7	Heng
+4f69065f	Hui
+46e8c9fd	Xun
+2b07a92b	{0}'s {1}{2}
+1bb9ed85	, born to {0}
+8f6cf85e	{0} has a {1}{2}
+72c27191	A child together
+bf0228ca	Husband
+28b6b9e3	{0} has died
+d4bf51aa	{0} keeps the house
+e9b975d3	{0}, mother of the house
+51935f1e	{0} marries {1}
+387ae5ac	Head of a household already
+030e065b	No wish to serve
+09356c2d	Allowed to take part in government
+5761e6eb	Takes part in government
+78216181	{0} now takes part in government, over the objections of some senior ministers
+ef6895b9	Removed from public duties

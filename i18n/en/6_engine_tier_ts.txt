@@ -1,0 +1,5 @@
+ad0fa5d9	Waste settlement
+4ef81360	Small town
+acfcfe6f	Prosperous town
+43ffd00c	Great town
+7ec11581	Famous city

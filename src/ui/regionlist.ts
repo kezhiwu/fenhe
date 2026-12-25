@@ -1,0 +1,2 @@
+// 自动生成（scripts/city-import.py）：public/regions/ 里有的州郡风物图
+export const REGION_IDS = ['aegyptus', 'africa', 'babylonia', 'bingzhou', 'danubia', 'deccan', 'gallia', 'gandhara', 'ganga', 'graecia', 'haidong', 'hispania', 'iran', 'italia', 'jiaozhou', 'jingzhou', 'jizhou', 'liangzhou', 'nanhai', 'qingzhou', 'saiwai', 'sili', 'syria', 'xiyu', 'xuzhou', 'yangzhou', 'yanzhou', 'yizhou', 'youzhou', 'yuzhou'] as const;

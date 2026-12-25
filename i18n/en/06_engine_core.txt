@@ -13,17 +13,17 @@ e060b741	Pacifying the newly joined
 50f624b3	Buildings
 e764a276	Already queued
 e055e70e	At maximum level
-9ea38104	Requires statecraft "{0}"
+9ea38104	Requires statecraft “{0}”
 37054671	Already has {0}
-c9479559	Another improvement is already queued
+d4188092	Another improvement is already queued
 c78f39f9	Tier {0}
 9958a7aa	Realm of {0} commanderies
 e4fc43d7	{0} years ahead of its time
-ce75e3ce	{0} years behind; others have shown the way
+e4109729	{0} years behind; earlier work can be followed
 5f7858f6	Inspiration
 4f370623	Statecraft cost
-a5fe0c75	Inspiration: "{0}" costs {1}% less to study
-c993bb52	Surplus grain sent up from the commanderies ({0} harvest ×{1})
+a5fe0c75	Inspiration: “{0}” costs {1}% less to study
+c993bb52	Surplus grain from the commanderies ({0} harvest ×{1})
 3e450648	Spring
 ce0a21de	Summer
 8d8f4aec	Autumn
@@ -31,10 +31,10 @@ d5ca75a9	Winter
 a7b84be1	Army rations
 5245a4f0	Over the troop quota ({0}/{1})
 77cfa0b7	Hauling beyond our borders
-14830435	Old grain spoils (granary limit {0})
+c42ac7b2	Spoilage (granary limit {0})
 4146e7d8	Taxes and trade of the commanderies
-e4d03d1f	Idle Works turned to Coin
-03d5e7be	Army pay (military system +{0}%)
+352fb834	Idle Works converted to Coin
+5520d3ae	Army pay (military system +{0}%)
 d62d8cf7	Army pay (military system ×{0})
 90365b67	Army pay
 f01130ea	Over the troop quota
@@ -48,16 +48,15 @@ d1ead48b	Commanderies
 b7d9c386	Counsel of lord and strategist
 30042273	Holding the Emperor
 01b608e9	Legitimacy settling back
-c319b0c8	Great fame does not last (above {0}, fades {1}% per season)
-2ee79775	Grain exhausted: morale collapses in every army and a tenth desert
-0e1058a7	The treasury is empty and pay is owed: morale −10 in every army
-0de70fa2	Statecraft complete: "{0}"
+a17f00eb	Prestige fades (above {0}, {1}% per season)
+2ee79775	Grain exhausted: Morale falls sharply in every army and a tenth of the troops desert
+0e1058a7	Treasury empty, pay overdue: Morale −10 in every army
+0de70fa2	Statecraft complete: “{0}”
 318c64a6	Masterless
 6fa117ab	Relief already given this season
-df4e6865	Not enough grain
 2d24af0f	Support is already full
-5b664ed4	Can settle more in {0} seasons
-4a8f8908	Population is at its limit (build a granary to raise it)
+cfde63c7	Settlers can be recruited again in {0} seasons
+4c44bda3	Population is at its limit (a granary raises it)
 # war
 5934d192	Defender
 3013ef24	Terrain ({0})
@@ -89,9 +88,6 @@ a70384f5	{0} was defeated and taken by {1}
 2c770109	Not our commandery
 fea39c20	This commandery has already raised its quota this season
 67eb90e5	Under siege
-d07cac19	Not enough Manpower
-74f8321e	Not enough Iron
-6487f5fa	Not enough Horses
 # trade
 2b1cc4f1	No such place
 adc9bb9c	The start is not ours
@@ -102,9 +98,9 @@ bb354727	The start needs a market
 81e93d79	Relations are too poor
 f25e67f4	Farther than {0} stages
 9c48f7ce	All route slots in use ({0})
-8c18f863	This route already exists
+9ecd1d31	This route is already open
 a7dbcd5e	A route already runs here
-d5c30e32	This market already has a route (one per level)
+e8be488f	This market has no free route (one per level)
 c43bd6d3	Trade route opened: {0} → {1}
 8262e59d	Goods
 7bdbbe59	Trade routes
@@ -119,45 +115,42 @@ bd7b8bbd	Foreign merchants
 7cb585ef	Requires an emperor
 240886bb	Restore {0}
 7f7b8a57	Restore
-a5a232ad	Build
-c7387e37	{1} finished {0} first; {2} Coin refunded
+d1bc9042	{1} has completed {0} first; {2} Coin refunded
 # court
 eb645ab4	No effect
 6b029b91	Already sworn brothers
-790837a6	Already close kin
+30e99f71	Already a blood relative
 91df0e86	Loyalty must reach {0}
 8568ef77	At most {0} sworn brothers
-efa784fb	Not enough Prestige
-08b6d767	{0} and {1} burn incense and swear brotherhood, to live and die as one
+08b6d767	{0} and {1} have sworn brotherhood, to live and die as one
 20936504	Already related by marriage
 5037572a	Same clan; marriage forbidden
-2d006c37	Not enough Coin
 7150583e	{0} gives a woman of the clan in marriage to {1}; the houses are joined
 4ea2ad6a	Already an adopted son
 4b311925	Their father still lives
 ae9a6326	Older than {0}
 5521ec75	{0} adopts {1} as a son
-db669f81	Past {0}; too old to learn
+4c6b882f	Past {0}; no longer able to study
 2316d790	Can study again in {0} seasons
-e855639f	Nothing left to learn
+cf0d245d	Abilities are at their limit
 d2a71abd	WIT +1
 4951da4b	CMD +1
 e1aef05a	POL +1
-b7cd56da	Learned "Cunning Plans"
+b7cd56da	Learned “Cunning Plans”
 2db20772	{0} turns humbly to the books: {1}
-e998c798	{0} is banished and drifts to {1}
+e998c798	{0} has been banished and is now at {1}
 95c1de65	the common folk
-d7a1c676	Not enough Legitimacy
+b0965eba	Not enough Legitimacy
 719ecb66	Ordered to die
-4ca5f4a2	Can feast again in {0} seasons
-b82cd975	{0} holds a great feast for the court, and all rejoice
+7361a9ed	A feast can be held again in {0} seasons
+bbdbdb17	{0} has held a feast for the court, and Loyalty rises
 0091333c	{0} surrenders to {1}
 bc501331	Went over to the enemy
 e3dc556a	{0} refuses to surrender
 eeba094b	{0} releases {1}
 caabd5e2	Beheaded
 9fc24ffa	At war
-7ad9cfbc	Willing to seal a marriage alliance
+7625dfa7	Willing to form a marriage alliance
 e37615b6	Willingness {0}, needs {1}
-04fb4ecc	{0} and {1} are joined by marriage
-1e5f2f46	{0} slips the guards and escapes back to {1}
+d8a42d6b	{0} and {1} are now allied by marriage
+2c7d7e60	{0} has escaped custody and returned to {1}

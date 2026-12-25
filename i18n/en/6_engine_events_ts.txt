@@ -1,0 +1,3 @@
+c90e30c3	Tap a place for details; double-tap to see the whole commandery
+1b6951fb	Tap an army, then its destination, to give an order
+cac8ca51	Press “Go” at the lower right to advance the date

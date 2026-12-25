@@ -1,0 +1,349 @@
+# For four generations the Yuan held the highest offices, and their former students and officers were found everywhere. Yuan Shao rose as leader of the league against Dong Zhuo and took Ji, Qing, You and Bing. Volume three divides into two exclusive courses, a long war or a quick decision. The fourth has three exclusive routes, according to the family's dealings with the Han. The fifth covers the government of Hebei and the frontiers.
+M Accord of the Staff | How well the advisers from Hebei work with those from Yingchuan and Nanyang. Above 50, loyalty and attack gain by it; below 50, both suffer.
+A Council of War | Call the generals and advisers together and hear the men of Hebei and of Yingchuan in turn.
+A Receive the Scholars | Open the guest halls to men from every quarter and treat high and low as equals.
+A Market at Shanggu | Open the market at Ningcheng and trade silk and grain for the horses of the Wuhuan and Xianbei. | Market at Shanggu
+O Overseer of the Armies | Oversees the generals and all forces in the capital and the field. Held by Ju Shou.
+O Attendant Officer of Ji | Rides in a carriage of his own behind the governor and has charge of all business. Held by Tian Feng.
+O Commander of Wuhuan Horse | Qian Zhao led the Wuhuan shock cavalry for Yuan Shao.
+== Leader of the League | Yuan Shao, from his flight out of Luoyang to his entry into Ye
+* a0 Four Generations of Excellencies
+" Yuan Shao, styled Benchu, came from Ruyang in Runan. His ancestor Yuan An was Minister over the Masses, and the family held the highest offices for four generations. Yuan Shao was handsome and dignified, treated scholars with courtesy, and drew many to him.
+* a1 Friends of the Road
+" During the Proscriptions He Yong hid in Runan, and Yuan Shao joined him in what was called the friendship of the road, with Zhang Miao, Xu You and Wu Qiong. They found help for men in danger, and very many escaped.
++ Friends of the Road
+* a2 Colonel of the Western Garden
+" In 188 Emperor Ling created the eight colonels of the Western Garden. The eunuch Jian Shuo was Colonel of the Upper Army, Yuan Shao of the Central Army and Cao Cao of the Standard Army, all under Jian Shuo's command.
++ Veterans of the Western Garden
+* a3 The Eunuchs Destroyed
+" In 189 the eunuchs killed General-in-Chief He Jin. Yuan Shao led troops into the palace, seized the eunuchs and killed them all, young and old. “Some who had no beards died by mistake,” and more than two thousand were killed.
++ The Palace Cleansed
+* a4 A Bow and a Drawn Sword
+" When Dong Zhuo proposed to depose the Emperor, Yuan Shao gave no assent. He bowed with his sword held crosswise, hung his staff of office on the Upper East Gate and fled to Ji. Dong Zhuo feared the family's following and made him Administrator of Bohai to quiet him.
++ No Friend of Dong Zhuo
+* a5 The Rising in Bohai
+" In 190 the eastern provinces rose against Dong Zhuo. Han Fu, Governor of Ji, had set officers to watch Yuan Shao and keep him from raising troops, and gave way only when Qiao Mao's letter reached the provinces.
++ Volunteers of Bohai
+* a6 Leader of the East
+" The armies met and chose Yuan Shao as their leader. He styled himself General of Chariots and Cavalry and camped with Wang Kuang in Henei. Han Fu stayed at Ye to supply grain, and the other armies lay at Suanzao, Luyang and Yingchuan.
+1 Send the call to the provinces | Leader of the East
+2 Keep to the borders and gather strength | Strength in Reserve
+* a7 A Crown for Liu Yu
+" Since Dong Zhuo controlled Emperor Xian, Han Fu and Yuan Shao proposed to enthrone Liu Yu, Governor of You, and sent Zhang Qi with the offer. Cao Cao and Yuan Shu refused to join, Liu Yu rebuked the envoys, and the plan was dropped.
+1 Send the offer | Elder of the Imperial House
+2 Hold to the Emperor at Chang'an | The Calendar of Chang'an
+* a13 The Ruin of the Yuan Clan
+" When Dong Zhuo heard that the east had risen, he killed the Grand Tutor Yuan Wei and all the Yuan in Luoyang. Men of spirit rallied to Yuan Shao to avenge them, and every rising in the provinces used his name.
++ The Provinces Rise
+* a8 Pang Ji's Plan
+" Yuan Shao's army in Henei lived on grain from Ji. Pang Ji said that a general who “undertakes a great affair and depends on others for supplies cannot keep himself whole without a province.” He proposed to draw Gongsun Zan south and so frighten Han Fu.
++ No Man's Dependent
+* a9 The Taking of Ji
+" Gao Gan and Xun Chen urged Han Fu to step aside. His chief clerk Geng Wu called Yuan Shao “a lone guest with a starving army, waiting on our breath like a babe in the hand that dies when the milk is stopped.” Han Fu did not listen, and moved out.
+1 Send Gao Gan and Xun Chen into Ye | {…}Han Fu may give up Ye, six chances in ten; if he refuses, the two houses fall out | Won Without a Battle
+2 Take it by force | March on Ji
+3 Ally with Han Fu against Dong Zhuo | Two Houses Allied
+* a10 The City of Ye
+" Yuan Shao became Governor of Ji, a province with “a million men in armor and grain for ten years.” Ye, the seat of Wei Commandery, lies south of the Zhang, with roads north to You and Bing and the great river to the south. It is the chief city of Hebei.
++ Governor of Ji
+* a11 The Worthies of Hebei
+" Shen Pei and Tian Feng were too upright to prosper under Han Fu. Yuan Shao made Tian Feng his Attendant Officer and Shen Pei his Headquarters Officer and trusted both. Ju Shou oversaw the generals, and Xu You, Pang Ji and Xun Chen were his planners.
++ The Upright in Office
+* a12 The Four Provinces
+" Ju Shou said, “March east, and Qing can be settled. Turn on the Black Mountains, and Zhang Yan can be destroyed. Wheel north, and Gongsun is lost. Awe the tribes, and the Xiongnu must follow.” Yuan Shao answered, “This is what I have at heart.”
++ The Plan of Four Provinces
+== Four Provinces | Yuan Shao destroys Gongsun Zan and holds Ji, Qing, You and Bing
+* b1 Gongsun Zan Comes South
+" Gongsun Zan blamed Yuan Shao for the death of his cousin Gongsun Yue and camped on the Pan River, and many cities of Ji went over to him. In the spring of 192 the two armies met twenty li south of Jie Bridge.
++ Terror of Jie Bridge
+- Hebei Shaken
+* b2 First to Climb
+" Qu Yi went first with eight hundred men and a thousand crossbows on his flanks. They lay still under their shields until the enemy horse was a few dozen paces off, then rose together. They killed Yan Gang, Gongsun Zan's inspector for Ji, and took over a thousand heads.
++ Crossbows Under the Shields
+* b3 To Die Facing the Enemy
+" Yuan Shao had only a few dozen crossbows and a hundred halberdiers with him when over two thousand horsemen surrounded them. Tian Feng tried to lead him behind a wall. He threw his helmet down and said, “A man should die fighting to the front. Can he live by creeping behind walls?”
++ The Halberdiers
+* b4 Zhao Qi Makes Peace
+" In 193 Emperor Xian sent the Minister Coachman Zhao Qi to make peace in the east and have the armies disband. Yuan Shao went several hundred li to receive him, Gongsun Zan wrote to propose a marriage tie, and both withdrew.
+1 Obey the edict and disband | Peace by Edict
+2 Receive the edict and stay in arms | The North Under Arms
+* b5 The Third Day of the Third Month
+" Yuan Shao was entertaining guests at Boluo Ford when word came that the troops of Wei Commandery had mutinied and seized Ye together with tens of thousands of the Black Mountain men under Yu Du. Guests with families in Ye turned pale. Yuan Shao “kept his countenance and his manner did not change.”
++ No Change of Manner
+* b6 Deer Gut Mountain
+" In the sixth month Yuan Shao entered Deer Gut Mountain at Zhaoge, besieged it for five days, and killed Yu Du and over ten thousand of his men. He went on north along the range and destroyed the stockades of Zuozi Zhangba, Liu Shi, Qingniu Jiao and the rest.
+? Hold the Black Mountains, or see Zhang Yan destroyed
++ Stockades of the Black Mountains
+* b7 Lü Bu Comes to Hebei
+" Lü Bu left Chang'an for the east and joined Yuan Shao against Zhang Yan in Changshan. With Cheng Lian, Wei Yue and a few dozen riders he charged Zhang Yan's lines three or four times a day and broke them. He then asked for more troops on the strength of it, and Yuan Shao grew uneasy.
+1 Treat him well and give him cavalry | Charging the Lines of Yan
+2 Let him go his way | No Room for Turncoats
+* b8 Yuan Tan in Qing
+" Yuan Shao made his eldest son Yuan Tan commandant of Qing. At first his land “west of the river was no more than Pingyuan.” Later he drove off Tian Kai in the north, attacked Kong Rong in the east, and “showed his arms on the shore of the sea.”
++ Arms on the Shore of the Sea
+* b9 Headquarters Officer of Qing
+" In Qing, Yuan Tan made Wang Xiu of Yingling in Beihai his Headquarters Officer. As magistrate of Gaomi, Wang Xiu had curbed the great families and given clear rewards and punishments, and the people praised him.
++ The Great Families Curbed
+* b10 The Stand of Zang Hong
+" Zhang Chao was besieged at Yongqiu. Zang Hong, Administrator of Dongjun, asked for troops to save him, was refused, and broke with Yuan Shao, who besieged him for a year. Seven or eight thousand men and women in the city “died pillowed on one another, and none deserted.”
+1 Besiege him and uphold the chain of command | Orders Will Be Obeyed
+2 Send troops to Yongqiu and honor his duty | A Man's Duty Honored
+* b11 The Battle of Baoqiu
+" After Liu Yu's death his old officer Xianyu Fu had Yan Rou made major over the Wuhuan, and they gathered tens of thousands of tribesmen and Chinese. Yuan Shao sent Qu Yi and Liu He to join them. They broke Gongsun Zan at Baoqiu and took over twenty thousand heads.
++ Liu Yu's Old Followers
+* b12 Seals for the Chanyu
+" Tadun of the Wuhuan sent more than once to ask for a marriage tie and helped Yuan Shao against Gongsun Zan. Yuan Shao forged an edict giving Tadun, the King of Qiao and the King of Hanlu seals as chanyu, and gave a girl of his household to a chief as his own daughter.
++ Friends Beyond the Wall
+* b13 Qian Zhao
+" Qian Zhao of Guanjin in Anping was Yuan Shao's army inspector and also led the Wuhuan shock cavalry. When a retainer of Yuan Shao broke an order, Qian Zhao executed him first and reported afterward. Yuan Shao admired it and did not blame him.
++ Executed First, Reported After
+* b14 Gao Gan in Bing
+" Yuan Shao gave Bing to his nephew Gao Gan. The Taihang range covers the province on the east, with Hu Pass at its key. It borders the Xiongnu and Wuhuan in the north, and to the south lie Hedong and Henei.
++ The Strength of Hu Pass
+* b15 The Siege of Yijing
+" Gongsun Zan built dozens of towers above the Yi River, stored three million hu of grain, and said, “By the time we have eaten it, we shall know how the world goes.” Yuan Shao tunneled beneath the towers and burned the props. They fell, and Gongsun Zan burned himself to death.
+? Hold Yijing, or see Gongsun Zan destroyed
++ The Art of Mining
+* b16 The Fate of Qu Yi
+" Qu Yi had lived long in Liang and knew the Qiang way of fighting, and his men were all picked. After Jie Bridge and Baoqiu he presumed on his merits and grew lawless. Yuan Shao summoned and killed him, and took over his men.
+1 Summon and kill him, and take over his men | One Command
+2 Take away his command and keep him at Ye | Merit Spared
+* b17 Whether to Receive the Emperor
+" Emperor Xian was returning east. Ju Shou asked to receive him at Ye, “to hold the Son of Heaven and command the lords, and to raise men and horses against those who do not come to court.” Guo Tu and Chunyu Qiong said that every act would then need a memorial: “to obey is to be weak, to disobey is to rebel.” Nothing was done.
+1 Follow Guo Tu and Chunyu Qiong | Master of Hebei
+2 Follow Ju Shou and send troops west | {…}The Emperor moves to the seat of the Yuan | The Imperial Carriage Received
+* b18 The Quarrel over Rank
+" Cao Cao made himself General-in-Chief and Yuan Shao Grand Commandant. Ashamed to rank below him, Yuan Shao said, “Cao Cao should have died several times, and each time I saved him. Does he now forget it and use the Emperor to command me?” Cao Cao yielded him the title.
+1 Decline in a memorial and rebuke the court at Xu | General-in-Chief
+2 Accept and feign goodwill | Feigned Goodwill
+* b19 Four Provinces, Four Heirs
+" Yuan Shao gave Qing to Yuan Tan, You to Yuan Xi and Bing to Gao Gan, saying that he would “let my sons each hold a province, to see what they can do.” Ju Shou argued that when a hare is caught the chase ends, and said as he left, “Here the trouble begins.”
+1 Let each son hold a province | A Province for Each Son
+2 Follow Ju Shou and settle the heir first | {…}A quarrel between Yuan Shang and Yuan Tan becomes less likely | The Succession Settled
+* b20 Bury the Bones
+" Yuan Shao's soldiers were violent and dug up graves. Cui Yan said, “Bones lie bare along the roads and the people have seen no kindness. Order the counties to bury the dead and show compassion.” Yuan Shao made him a commandant of cavalry.
++ The Bones Buried
+* b21 Zheng Xuan at the Feast
+" Yuan Shao gave a great reception. Zheng Xuan arrived last and was led to the seat of honor. The guests raised every kind of difficult question, and his answers “went beyond what was asked, told them what they had never heard, and left all in admiration.”
++ The Master at the Table
+* b22 Summer Wine in Hebei
+" “Classical Discourses” records that Liu Song, sent north to Yuan Shao's army, feasted daily with his sons and nephews. In the hottest weeks they drank day and night to escape the heat, and this was the origin of the summer wine of Hebei.
++ Wine Against the Heat
+* b23 Mulberries for Bread
+" In the first years of Jian'an grain was short everywhere. The “Book of Wei” says that “in Hebei Yuan Shao's soldiers ate mulberries, and between the rivers Yuan Shu's lived on clams.” In places the people ate one another, and the towns stood empty.
+1 Grant land by the head and return the people to farming | The People Back to the Fields
+2 Quarter the troops on the commanderies | Fed by the Commanderies
+== Southward | Yuan Shao and Cao Cao contend for the land south of the river
+* c1 The Long War
+" Ju Shou and Tian Feng said that the armies had been out for years and the granaries were empty. They would rest the people, camp at Liyang and win the south by degrees: “Send picked horse to raid his borders, so that he has no peace and we take our ease. In three years the matter can be settled sitting down.”
++ The Three-Year Plan
+* d1 The Quick Decision
+" Shen Pei and Guo Tu said, “By the rules of war, surround with ten to one, attack with five to one, and fight when equal. With your genius for war and the strong hosts of Hebei, to strike the house of Cao is like turning over a hand.” Yuan Shao agreed, and chose a hundred thousand men and ten thousand horse.
++ The Hosts of Hebei
+* c2 News of Victory for the Throne
+" Ju Shou asked that news of the victory be sent to the Emperor first. If the road was closed, a memorial would accuse the house of Cao of cutting the ruler's highway, and only then would the army march. It would have a just cause, and no one in the east could take Cao's part.
++ The Ruler's Highway
+* c3 Camp at Liyang
+" Liyang faces White Horse Ford across the great river and is the key to the northern bank. Ju Shou asked to encamp there, “build more boats and mend the engines,” and take the south in good time.
++ Boats and Engines at Liyang
+* c4 Raids by Turns
+" Tian Feng's plan: “Choose the best men, divide them into flying columns, and strike by turns where he is empty. When he saves the right, hit the left; when he saves the left, hit the right. The enemy will wear himself out running, and his people will have no peace at their work.”
++ Flying Columns
+* c5 Farming and War
+" Tian Feng also asked to “make friends with heroes abroad and see to farming and war at home.” After years of levies the burden on Ji was heavy. Yuan Shao stopped all works that could wait and sent the troops home to plow by turns.
++ Home to Plow by Turns
+* c6 Moving the Capital
+" Yuan Shao sent word to Cao Cao that Xu was low and damp and Luoyang a ruin, and that the Emperor should move to Juancheng, where there was plenty. Cao Cao refused. Tian Feng urged an early move on Xu, to receive the Emperor and act in the name of his edicts.
+1 Memorialize again for Juancheng | A Place of Plenty
+2 Win over ministers at Xu in secret | {…}The people of Yingchuan waver | Friends Inside Xu
+* c7 Settled in Three Years
+" The grain of four provinces lies at Ye, and the armies of Cao are worn out marching east and west. Ju Shou had said, “The north gains by a slow struggle. Hold on, and let the days and months go by.” Now the commanderies south of the river waver.
++ The Gain of a Slow Struggle
+* d2 The Call to Arms
+" Yuan Shao had Chen Lin write a proclamation to the provinces that listed Cao Cao's crimes. It called him “a eunuch's leavings without a virtue to his name,” spoke of “a million long halberds and a thousand troops of tribal horse,” and set a great price on his head.
++ Proclaimed to the Provinces
+* d3 Three Commands
+" Guo Tu and others said of Ju Shou that he “oversees all within and without and awes the three armies; if he grows greater, how will he be held?” Yuan Shao split his command in three and gave one army each to Ju Shou, Guo Tu and Chunyu Qiong.
+1 Divide the command among three | The Three Commands
+2 Leave the armies to Ju Shou | One Overseer
+* d4 Tian Feng Objects
+" Tian Feng said that Cao Cao was skilled in war and not to be slighted though his numbers were few: “To throw away a plan sure of victory and stake all on one battle is to repent too late if it fails.” Yuan Shao held that he was disheartening the troops and put him in chains.
+1 Put him in chains for disheartening the troops | {…}Tian Feng goes to prison, and the army is spurred to attack | The Plan Is Fixed
+2 Accept it and advance camp by camp | Camp by Camp
+* d5 The Child's Illness
+" Cao Cao went east in person against Liu Bei. Tian Feng urged Yuan Shao to fall on his rear with the whole army, and Yuan Shao declined because his son was ill. Tian Feng struck the ground with his staff: “To meet a chance that hardly ever comes and lose it for a child's illness! What a pity!”
+1 Decline for the boy's sake | Strength Kept Back
+2 March south and strike the rear | Strike While It Is Empty | A Chance That Hardly Comes
+* d6 White Horse and Yan Ford
+" Yuan Shao sent Yan Liang against Liu Yan, Administrator of Dongjun, at White Horse, and himself crossed the river from Liyang. Guan Yu killed Yan Liang in the midst of his army, Wen Chou was killed south of Yan Ford in the pursuit, and the army was shaken.
++ The Army Across the River
+* d7 Face to Face at Guandu
+" Yuan Shao closed on Guandu, raised earth mounds and dug tunnels, and shot into Cao Cao's camp until men could move only under shields. Cao Cao built stone-throwers that smashed the towers, and the troops called them thunder carts. The armies faced each other for over a hundred days.
++ Mounds and Tunnels
+- Ji Shaken
+* d8 Xu You's Household
+" Xu You was greedy, and his family broke the law. Shen Pei, in charge at Ye, put his wife and children in prison. Xu You went over to Cao Cao in anger and told him that the stores lay at Gushi and Wuchao under a weak guard.
+1 Pardon the family and comfort him | Small Faults Forgiven
+2 Let the law take its course | {…}Xu You may go over to Cao Cao | Law and Order at Ye
+* d9 The Grain at Wuchao
+" Chunyu Qiong went with over ten thousand men to bring in the grain carts and camped at Wuchao, forty li from Yuan Shao's camp. Ju Shou asked to “send the general Jiang Qi with a separate force on the outside to stop Lord Cao's raids.” Yuan Shao refused.
+1 Send Jiang Qi with a separate force | {…}Three battalions leave the main army to guard Wuchao | A Force on the Outside
+2 Trust Chunyu Qiong with it | {…}No troops are detached | Trust in Old Generals
+* d10 Guo Tu's Slander
+" Zhang He asked to rescue Chunyu Qiong at once, and Guo Tu to attack Cao's camp. Yuan Shao tried both by halves and failed in both. Guo Tu said that Zhang He was “pleased at the defeat and spoke insolently.” Zhang He took fright, burned the engines with Gao Lan, and surrendered.
+1 Dismiss Guo Tu and reassure the generals | Deaf to Slander
+2 Believe Guo Tu and call Zhang He to account | Strike the Main Camp
+* e1 The Fall of Xu
+" Xu had been the imperial capital since 196, and its walls and palaces were the work of the house of Cao. The army of Yuan marches south from Guandu past Weishi and Changshe and surrounds it. Many of the great families of Yingchuan have kin and old officers on Yuan's side.
++ The South Submits
+* e2 The Captured Letters
+" After Guandu, Cao Cao burned the letters that his own people had sent to Hebei and set their minds at rest. Now Xu has fallen, and several chests of letters between the eastern commanderies and the house of Cao are found in the offices. The generals ask to punish the writers by name.
+1 Burn them all and ask nothing | The Letters Burned
+2 Go through them and dismiss the leaders | Names on File
+* e3 The Old Home in Runan
+" Ruyang in Runan was the home of the Yuan, and there the family had been buried since Yuan An. When Cao Cao held Yu, their students and clients were spread through its counties, and more than twenty strongholds held out against him.
++ The Clients of Runan
+== The Succession | The house after Yuan Shao, and its choice toward the Han
+* f0 Brothers at War
+" In the fifth month of 202 Yuan Shao fell ill and died. Shen Pei and Pang Ji forged his last orders and raised Yuan Shang. Yuan Tan, passed over, called himself General of Chariots and Cavalry and camped at Liyang, and the brothers became enemies.
+? No rival branch of the Yuan holds land of its own
++ Brothers of One Mind
+- A House Divided
+* f1 The Two Hands
+" When Yuan Tan meant to attack Yuan Shang, Wang Xiu said, “Brothers are the left and the right hand. If a man about to fight cuts off his right hand and says that he is sure to win, can that be?”
++ Left Hand and Right
+* f2 Shen Pei Holds Ye
+" In 204 Cao Cao besieged Ye, dug a moat forty li around it and let in the waters of the Zhang, and more than half the people starved. Shen Pei held out from spring to autumn. When Cao Cao rode the lines, Shen Pei's hidden crossbows nearly hit him.
++ The walls of Ye are repaired and the garrison enlarged
++ Shen Pei on the Walls
+* g1 Receive the Imperial Carriage
+" At their first meeting Ju Shou asked Yuan Shao to “receive the imperial carriage from the western capital, restore the ancestral temples at Luoyang, and command the empire to punish those who have not submitted.” The Yuan, who owed the Han four generations of favor, receive Emperor Xian in Hebei and govern as General-in-Chief.
++ The Imperial Carriage
+* g2 The General-in-Chief's Staff
+" As General-in-Chief with control of the Secretariat, the head of the Yuan sets up a staff with its clerks and majors. The men of Hebei want business done at Ye and the court steered from there. The men of Yingchuan want him at court, to show that he seeks nothing for himself.
+1 Keep the staff at Ye | The Staff at Ye
+2 Go to court and assist | At the Emperor's Side
+* g3 The Temples at Luoyang
+" When Dong Zhuo moved west in 190 he burned the palaces and temples of Luoyang, and “within two hundred li nothing was left.” The Yuan call up laborers from Ji and Bing, rebuild the Southern Palace and the Ancestral Temple, and bring back the people, so that the Emperor may return.
++ The Temples Restored
+* g4 Students and Old Officers
+" From Yuan An onward the family held every one of the highest offices, and the men they had appointed were in every province. Now they are summoned in the Emperor's name, some to govern commanderies and some to the Secretariat, and the provinces hear of it and come over.
++ Students and Old Officers
+* g5 To Punish the Unsubmitted
+" With the Emperor back in the old capital, the Yuan march by edict against those who do not come to court, and Qing, Xu, Yan and Yu return one by one. Jing, Yang and Yi remain. The court would secure the central plain first and turn to the Yangzi and the Han afterward.
++ War by Edict
+* z1 Command of the Realm
+" The temples of Han stand again at Luoyang, and the Yuan hold the post of General-in-Chief from father to son, with control of the Secretariat. The historians compare them with Huo Guang and note that their armies are greater.
++ The Han continues, and the Yuan govern as hereditary General-in-Chief
++ Five Generations Serving Han
+* h1 Heirs of the Yellow Emperor
+" The Yuan held that their name “came from Chen, and Chen from the line of Shun, and that earth follows fire,” which matched the doctrine of how the Han would be succeeded. Diviners in Hebei use it to say that the red virtue is spent and the yellow must rise, and the talk spreads through Ye.
++ Earth Follows Fire
+* h2 The Words of Geng Bao
+" The clerk Geng Bao said in secret, “The red virtue is spent, and the Yuan are heirs of the yellow. Follow the will of Heaven.” Yuan Shao showed the words to his staff. All called them wicked nonsense that deserved death, and he killed Geng Bao to clear himself.
+1 Kill Geng Bao and wait | Cleared Before the Staff
+2 Accept it and prepare the forms by degrees | The Forms Prepared
+* h3 The Title Offered by Yuan Shu
+" Yuan Shu, in distress between the rivers, offered the imperial title to Yuan Shao. “The mandate left the Han long ago,” he wrote; “the Yuan have received the decree to rule, and the signs are bright. You now hold four provinces with a million households.” Yuan Shao privately agreed.
++ Bright Signs
+* h4 The Rites of Earth
+" The Yuan order the academicians to discuss the cycle of the five virtues, change the color of court dress to yellow, and build an ancestral temple and altars south of Ye. The four generations from Yuan An receive sacrifice, with Shun and Duke Hu of Chen as founders.
++ Yellow Is Honored
+* h5 The Charge of Usurpation
+" The officials submit memorials urging him to the throne, and the lords send proclamations against the traitor, charging that the Yuan were always in league with Yuan Shu. Some scholars of Hebei ask for delay and some for a quick accession, and the commanders on the borders watch one another.
++ The Officials' Petition
+- The World Against the Traitor
+* z2 The Mandate of the Yuan
+" The head of the Yuan takes the throne at Ye. The state is named Chen, after the line of Shun. Emperor Xian becomes Duke of Shanyang, and the temples of Han are kept. Old families of Hebei fill most of the offices, and those of Yingchuan come next.
++ The House of Chen
+* i1 Hold the North
+" Those who judged the Yuan said that the brothers could not bear each other, and that they would quarrel as soon as they were left alone. The sons take warning, end their dispute, and hold the four provinces behind the great river.
++ The River as Border
+* i2 The Defense of Liyang
+" In the ninth month of 202 Cao Cao crossed the river against Liyang. Yuan Tan and Yuan Shang joined forces and held it from autumn to the second month of the next year, through dozens of fights large and small, before they fell back on Ye.
++ The Works at Liyang
+* i3 Letters from Liu Biao
+" While Yuan Tan and Yuan Shang fought, Liu Biao wrote to both. He reproached Yuan Tan as a man “by nature harsh and hasty, and confused about right and wrong.” To Yuan Shang he said that Cao Cao should be removed first to satisfy their father's hatred, and the quarrel judged afterward.
+1 Return the embassy and conclude an alliance | North and South Together
+2 Thank him and make no alliance | Each to His Own Border
+* i4 Walls and Stores
+" Shen Pei says that Hebei is flat and has no strong places, and asks for forts and stores in every county. When raiders come the people clear the fields and go inside, and when they leave they are struck from behind. Men of the north keep the practice for generations.
++ Forts in Sight of Forts
+* i5 Horsemen of You and Bing
+" You and Bing border the lands of the tribes, and their people are used to riding and shooting. The Yuan form their men into shock cavalry to support the foot of Hebei, and hold a review every year on the Yi River.
++ Shock Cavalry of You and Bing
+* z3 Lord of the North
+" The Yuan hold Ji, Qing, You and Bing with several hundred thousand men in arms, the great river as their southern border and the tribes as their allies in the north. Later states founded in Hebei resembled this one in extent and in arms.
+? Hold Wei Commandery, Bohai and Zhongshan
++ The Yuan hold Hebei from father to son and take no orders from Xu
++ Lord of the North
+== North of the River | The government of Hebei and the campaigns beyond
+* j0 Government in Hebei
+" Yuan Shao's rule was lenient, and the people of Hebei loved him for it. The “Annals of Emperor Xian” say that on the day he died “the men and women of Hebei all mourned, and in the markets and lanes they wept as if they had lost a parent.”
++ A Lenient Hand
+* j1 The Great Landowners
+" After he took Hebei, Cao Cao issued an order: “Under the Yuan the strong did as they pleased and their kinsmen swallowed up the land, while the poor and weak paid the taxes for them.” The clan of Shen Pei, it said, even hid criminals.
+1 Survey the fields and punish encroachment | The Law on Encroachment
+2 Keep to leniency and the great families | A Lenient Rule
+* j2 The White Ditch
+" The Qi once ran into the great river. In 204 it was dammed and turned into the White Ditch to carry grain, and later the Pinglu and Quanzhou canals took boats from the Yellow River to You. Here the Yuan carry out the work first.
++ Granaries and transport advance together
++ The White Ditch Canal
+* j3 Schools in Every Commandery
+" Hebei had many masters of the classics, and the learning of Zheng Xuan was followed in Qi and Zhao. The Yuan have every commandery appoint an officer of letters under Cui Yan, correct the texts of the Five Classics, and bring the sons of the four provinces to study at Ye.
++ Classical Learning of Qi and Zhao
+* j4 The Three Terraces of Ye
+" At the northwest corner of Ye the wall itself can serve as the base of high terraces above the Zhang. The Yuan bring in the craftsmen of Ji to build them, a hundred feet high, with grain, ice and an armory inside, joined to the palaces to the south.
++ The Three Terraces of Ye
+* j5 The Horse Markets of You
+" When Liu Yu governed You he “opened the profits of the tribal market at Shanggu and drew on the salt and iron of Yuyang, and the people were glad and the harvests good.” Yuan Xi, now in charge of the province, restores the practice and trades salt, iron and silk for horses at the frontier.
++ The Tribal Market
+* j6 The Chanyu at Pingyang
+" Yufuluo, chanyu of the Southern Xiongnu, once joined arms with Yuan Shao. His brother Huchuquan succeeded him and lived at Pingyang. In 202 Yuan Shang sent Guo Yuan and Gao Gan with Huchuquan to attack Hedong.
+1 Pay the chanyu well and march on Hedong together | In Arms with the Chanyu
+2 Enroll his people as registered households | The Tribes Enrolled
+* j7 The Gongsun of Liaodong
+" Gongsun Du held Liaodong, set up new commanderies, crossed the sea to take counties in Donglai, and called himself Governor of Ping. When the Yuan have settled You their lands meet his, and they send envoys to demand tribute.
++ The East Comes In
+* j8 The Tribes Beyond the Wall
+" After Tanshihuai died the Xianbei broke up, and Budugen and Kebineng each held a part. The Yuan give their chiefs seals as they had the Wuhuan, send silk every year, and have them promise to leave the frontier alone.
++ Bound by Seals
+* j9 The Salt Lake of Hedong
+" Anyi in Hedong has a salt lake whose profits had gone to the state since the Han. If the Yuan come down from Bing and take Hedong, the generals of Guanzhong lose their shield, and the salt can support an army.
++ The Salt of Anyi
+* j10 The Generals of Guanzhong
+" Ma Teng, Han Sui and a dozen others divided Guanzhong among them, each with a strong force. The Yuan had long exchanged envoys with Ma Teng. Now they cross the river at Puban to take the three metropolitan districts and cut the roads to Shu and Liang.
++ The Metropolitan Districts Submit
+* j11 The Coast of Qing and Xu
+" South of Donglai along the coast, Langya, Donghai and Guangling all live by fish and salt. Yuan Tan had dealings with Liu Bei when he was in Qing. With the land south of the river in hand, the Yuan send the men of Qing south to take Xu.
++ Fish and Salt of the Coast
+* j12 The Yangzi and the Han
+" Since Liu Biao's time Jing had been called a land of peace. Xiangyang controls the upper Han, and Jiangling the middle of the great river. Northerners do not know fighting on water, so the Yuan build ships on the Han and hire the sailors of Jing as guides.
++ Ships on the Han
+* j13 The Refugees Come Home
+" After the wars came to Ji, many of its people fled to Liaodong and Jing. The “Records of the Three Kingdoms” say that when Ye was newly settled the registers of Ji could still yield three hundred thousand men. The Yuan offer oxen and seed to bring the people back.
++ The registers are put in order as the people return
++ The Registers of Ji
+* j14 Princes at Their Posts
+" As the lands of the Yuan grow, sons and nephews hold the regions, each with his own troops and officers, and keep most of the revenue. There is talk at Ye of cutting down their armies, and none of them feels safe.
++ Commands Returned to the Center
+- Commands Out of Hand
+* j15 A Shrine to Ju Shou and Tian Feng
+" Sun Sheng wrote of the two, “Look at the plans of Tian Feng and Ju Shou. How could even Zhang Liang and Chen Ping surpass them?” The people of Hebei build a shrine west of Ye and sacrifice there every year, to encourage those who speak the truth.
++ The Shrine of Plain Speech
+* z8 All Within the Seas
+" Since the Chuping era the warlords had risen together and fallen one after another. The Yuan led the men of Hebei to settle the central plain, took the lands of the Yangzi and the Han, and pacified Ba and Shu. The nine provinces are one again. The historians trace the plan to Ju Shou's first answer.
+? Hold the number of commanderies required for unification
++ All Under the Yuan
+* z9 First Among the North
+" The Yuan no longer aim at unification. They hold Hebei and half the land south of the river, the Wuhuan, Xianbei and Xiongnu obey them, and the states of the south send envoys every year. The empire regards Ye as the capital of the north.
++ The Yuan lead the north, and tribes and states attend them in season
++ First Among the North
+V When Emperor Xian came east, Yuan Shao followed Ju Shou and received him, and Cao Cao lost the first move.
+V Yuan Shao settled the succession in his lifetime, and the danger of brothers in arms was lessened.
+V Xu You's family was pardoned, and the place of the stores at Wuchao was never told to Cao Cao.
+V The Yuan kept their staff at Ye, and most orders of the court were written there.
+V The Yuan went to court to assist the Emperor, and many of their old officers moved to Luoyang.
+V Emperor Xian lived out his years, and the line of Han continued with the support of the Yuan.
+V The Yuan founded the state of Chen, and Emperor Xian became Duke of Shanyang.
+V The brothers of the Yuan ended their quarrel, held the four provinces of Hebei and faced the lords of the south across the river.

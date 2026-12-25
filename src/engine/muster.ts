@@ -1,17 +1,12 @@
 // 征兵编制（参考欧陆风云的编制模板）：先定一支部队几步几弓几骑，再从全境能征兵的郡县一次征齐，在集结地成军
 import { UNITS } from './content';
 import { mod } from './mods';
-import { setGeneral } from './diplo';
 import type { Army, County, FacId, GameState, Template, UnitType } from './types';
 import { char, countiesOf, county, size } from './util';
-import { recruitCost, recruitLimit } from './war';
+import { setGeneral } from './posts';
+import { recruitCost, recruitLimit } from './field';
 
 export const UNIT_ORDER: UnitType[] = ['inf', 'arc', 'cav'];
-export const DEFAULT_TEMPLATES: Template[] = [
-  { id: 't1', name: '中军', inf: 6, arc: 3, cav: 1 },
-  { id: 't2', name: '先锋', inf: 2, arc: 0, cav: 4 },
-  { id: 't3', name: '守军', inf: 3, arc: 3, cav: 0 },
-];
 export const tplSize = (t: { inf: number; cav: number; arc: number }) => t.inf + t.cav + t.arc;
 
 /** 能当集结地：本方的、没被围 */
@@ -59,13 +54,13 @@ export function planMuster(st: GameState, f: FacId, need: { inf: number; cav: nu
   }
   const morale = Math.min(90, 55 + (n ? bar / n : 0) + mod(st, F, 'fresh'));
   let why: string | null = null;
-  if (n <= 0) why = '编制是空的';
-  else if (!at || !canMusterAt(st, f, at)) why = '集结地须是本方未被围的郡县';
-  else if (n > cap) why = `本季全境只能再征 ${cap} 营（每郡每季 1 营，军营多 1）`;
-  else if (F.coin < cost.coin) why = `钱不够（要 ${cost.coin}）`;
-  else if (F.manpower < cost.man) why = `兵源不够（要 ${cost.man}）`;
-  else if (F.iron < cost.iron) why = `铁不够（要 ${cost.iron}）`;
-  else if (F.horse < cost.horse) why = `马不够（要 ${cost.horse}）`;
+  if (n <= 0) why = '编制为空';
+  else if (!at || !canMusterAt(st, f, at)) why = '集结地须为本方未被围的郡县';
+  else if (n > cap) why = `本季全境仅可再征 ${cap} 营（每郡每季 1 营，军营加 1）`;
+  else if (F.coin < cost.coin) why = `钱不足（需 ${cost.coin}）`;
+  else if (F.manpower < cost.man) why = `兵源不足（需 ${cost.man}）`;
+  else if (F.iron < cost.iron) why = `铁不足（需 ${cost.iron}）`;
+  else if (F.horse < cost.horse) why = `马不足（需 ${cost.horse}）`;
   return { need, n, cap, cost, from, morale, why };
 }
 function pay(st: GameState, f: FacId, p: MusterPlan) {

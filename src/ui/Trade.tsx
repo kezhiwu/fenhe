@@ -2,7 +2,7 @@
 import { enqueue } from '../engine/econ';
 import { modsText } from '../engine/mods';
 import { RULES } from '../engine/rules';
-import { closeRoute, goodCounties, goodsOf, MAX_HOPS, openRoute, priceOf, routeCandidates, routeRaided, routeSlots, routesOf, routeValue, siteOf, tradeLedger, whyOpen, whyWonder, WONDER_HELP, wonderAt } from '../engine/trade';
+import { closeRoute, goodCounties, goodsOf, MAX_HOPS, openRoute, priceOf, routeCandidates, routeRaided, routeSlots, routesOf, routeValue, siteOf, tradeLedger, whyOpen, whyWonder, wonderAt } from '../engine/trade';
 import { GOOD_IDS, GOODS, WONDERS, type WonderDef } from '../engine/tradedata';
 import type { GameState } from '../engine/types';
 import { county, facName } from '../engine/util';
@@ -26,10 +26,10 @@ export function TradeSheet({ st, act, onCounty }: { st: GameState; act: ActFn; o
     <div>
       <div class="cur">
         <I n="trade" s={16} /><span style={{ flex: '1 1 300px' }}>工商岁入</span>
-        <span class="tr-sum">{lines.length ? lines.map((l) => <span key={l.label}>{l.label} <b>{dq('coin', l.v)}</b></span>) : <span class="muted">尚无工商之利</span>}<small>钱/季</small></span>
+        <span class="tr-sum">{lines.length ? lines.map((l) => <span key={l.label}>{l.label} <b>{dq('coin', l.v)}</b></span>) : <span class="muted">尚无工商收入</span>}<small>钱/季</small></span>
       </div>
 
-      <div class="sub-h" {...tip({ h: '物产行情', b: '天下按供需定价：产地落在越少人手里、想要的诸侯越多，价钱越高。', g: 'goods' })}>物产行情</div>
+      <div class="sub-h" {...tip({ h: '物产行情', b: '价格随供需变动：产地越集中、需求越多，价格越高。', g: 'goods' })}>物产行情</div>
       <div class="goods">
         {GOOD_IDS.map((g) => {
           const d = GOODS[g];
@@ -39,7 +39,7 @@ export function TradeSheet({ st, act, onCounty }: { st: GameState; act: ActFn; o
           return (
             <div key={g} class={'gd' + (held.has(g) ? ' on' : '')} data-good={g} style={{ borderColor: d.color }}>
               <div class="good-h" {...tip({ h: d.name, b: d.note, g: 'goods' })}><I n={d.icon} s={16} c={d.color} /><b>{d.name}</b><span class="good-p" {...tip({ h: '行情', s: `现价 ${p}，常价 ${d.base}` })}><I n="coin" s={10} />{p}<small class={p > d.base ? 'up' : p < d.base ? 'down' : ''}>{p > d.base ? '▲' : p < d.base ? '▼' : ''}</small></span></div>
-              <div class="good-r">产地{hz(all.length)}处 · 我有 <b>{mine.length}</b></div>
+              <div class="good-r">产地{hz(all.length)}处 · 本方 <b>{mine.length}</b></div>
               <div class={'good-fx' + (held.has(g) ? ' on' : ' muted')}>{modsText(d.mods)}</div>
               <div class="good-src">{mine.slice(0, 4).map((c) => <a key={c.id} onClick={() => onCounty(c.id)}>{c.name}</a>)}{mine.length > 4 && <small>等</small>}{!mine.length && <small class="muted">{d.note}</small>}</div>
             </div>
@@ -76,7 +76,7 @@ export function TradeSheet({ st, act, onCounty }: { st: GameState; act: ActFn; o
             </div>
           );
         })}
-        {!cands.length && <div class="muted">{markets ? '眼下无路可开。' : '须先修市坊。'}</div>}
+        {!cands.length && <div class="muted">{markets ? '当前无可开设的商路。' : '须先修建市坊。'}</div>}
       </div>
 
       <div class="sub-h" {...tip('wonder')}>奇观与古迹</div>

@@ -1,41 +1,25 @@
 // 世家豪族与政令：五个集团各有影响力和好感，政令让一些人高兴、一些人不满。
 // 好感每季向“目标好感”回归一成二；赏赐、借重、抑制和新政会立刻拉动好感。
 // 拥戴给加成、不满给减益（mods.ts 按影响力缩放），怨望的集团会闹事。
-import { CLAN_ALIAS, DEFAULT_POLICY, EST, EST_IDS, ORIGIN, POL_CATS, POL_COOLDOWN, POL_RAMP, POLICY, POLICIES, surnameOf, tierOf, type EstId, type PolCat, type PolDef } from './estdata';
-import { incomeFrom, ledger } from './econ';
+import { setOwner } from './land';
+import { DEFAULT_POLICY, EST, EST_IDS, POL_CATS, POL_COOLDOWN, POL_RAMP, POLICY, POLICIES, tierOf, type EstId, type PolCat, type PolDef } from './estdata';
+import { ledger } from './econ';
 import type { EventDef } from './evkit';
-import { heirCandidates, vacate } from './life';
-import { dropMods } from './mods';
+import { vacate } from './life';
+import { dropMods, mod } from './mods';
 import { neighbors } from './map';
 import type { Army, Character, FacId, Faction, GameState } from './types';
-import { armiesOf, atWar, char, countiesOf, county, enemiesOf, hasTrait, log, rand, size, yearOf } from './util';
+import { armiesOf, char, countiesOf, county, enemiesOf, hasTrait, log, rand, size, yearOf } from './util';
+import { incomeFrom } from './facts';
+import { heirCandidates } from './family';
+import { estateOf } from './posts';
 
 export const estatesOn = (F: Faction | undefined) => !!F && F.alive && !F.court && !F.rebel;
 export const polOf = (F: Faction, cat: PolCat): string => F.policies?.[cat]?.id ?? DEFAULT_POLICY[cat];
 
 // —— 人物出身 ——
-function isKin(st: GameState, ch: Character, rulerId: string): boolean {
-  const R0 = char(st, rulerId);
-  if (!R0 || R0.id === ch.id) return false;
-  if (ch.father === R0.id || R0.father === ch.id || (!!ch.father && ch.father === R0.father)) return true;
-  if (ch.inlaw === R0.id || ch.adopted === R0.id) return true;
-  const a = surnameOf(ch.name), b = surnameOf(R0.name);
-  return a === b || !!CLAN_ALIAS[b]?.includes(a);
-}
-/** 人物属于哪个集团：道门、主公宗亲姻亲、史有明文的出身，其余按文武才具推断 */
-export function estateOf(st: GameState, ch: Character): EstId {
-  const o = ORIGIN[ch.id];
-  if (o === 'daomen') return o;
-  const F = st.facs[ch.fac];
-  if (F && F.ruler !== ch.id && isKin(st, ch, F.ruler)) return 'waiqi';
-  if (o) return o;
-  const civ = ch.pol + ch.wit, mil = ch.lead + ch.war;
-  if (civ >= mil + 4) return ch.pol >= 11 || ch.wit >= 13 ? 'shizu' : 'haoqiang';
-  if (ch.lead >= 10 || ch.war >= 12) return 'jiangmen';
-  return 'haoqiang';
-}
 
-/** 本势力任职（主将、太守、军师、长史）的人物 */
+/** 本势力任职（主将、太守、军师、长史、各职官）的人物 */
 function postHolders(st: GameState, f: FacId): Set<string> {
   const F = st.facs[f];
   const s = new Set<string>();
@@ -43,6 +27,7 @@ function postHolders(st: GameState, f: FacId): Set<string> {
   for (const c of st.counties) if (c.owner === f && c.governor) s.add(c.governor);
   if (F.advisor) s.add(F.advisor);
   if (F.steward) s.add(F.steward);
+  for (const x of Object.values(F.offices ?? {})) s.add(x);
   return s;
 }
 const members = (st: GameState, f: FacId) => st.chars.filter((c) => c.fac === f && c.status === 'active' && c.id !== st.facs[f].ruler);
@@ -105,12 +90,12 @@ export function estateTarget(st: GameState, f: FacId, g: EstId, ctx = ctxOf(st, 
   }
   const n = ctx.mem.filter((m) => m.g === g && ctx.posts.has(m.ch.id)).length;
   if (n) parts.push({ label: `${n} 人任职`, v: Math.min(8, Math.round(n * 1.5)) });
-  else if ((E?.sh ?? 0) >= 0.15) parts.push({ label: '朝中无人', v: -5 });
+  else if ((E?.sh ?? 0) >= 0.15) parts.push({ label: '朝中无人任职', v: -5 });
   const seats = countiesOf(st, f).filter((c) => c.kind === 'seat').length;
   const greed = Math.min(12, Math.round(seats / 4));
-  if (greed) parts.push({ label: '家大业大，所求日增', v: -greed });
+  if (greed) parts.push({ label: '势力扩大，要求随之增加', v: -greed });
   const sh = E?.sh ?? 0.2;
-  if (sh > 0.3) parts.push({ label: '势大难制', v: -Math.round((sh - 0.3) * 80) });
+  if (sh > 0.3) parts.push({ label: '势力过大', v: -Math.round((sh - 0.3) * 80) });
   if (g === 'shizu') {
     const lg = Math.round((F.legit - 50) / 5);
     if (lg) parts.push({ label: '名分', v: lg });
@@ -119,11 +104,11 @@ export function estateTarget(st: GameState, f: FacId, g: EstId, ctx = ctxOf(st, 
     if (F.exhaustion > 20) parts.push({ label: '兵役繁重', v: -Math.round((F.exhaustion - 20) / 4) });
   } else if (g === 'jiangmen') {
     if (enemiesOf(st, f).length) parts.push({ label: '用武之时', v: 5 });
-    else if ((F.calm ?? 0) > 16) parts.push({ label: '马放南山', v: -8 });
+    else if ((F.calm ?? 0) > 16) parts.push({ label: '长期无战事', v: -8 });
   } else if (g === 'waiqi') {
     const h = char(st, F.heir);
     if (h && h.status === 'active' && h.fac === f) parts.push({ label: '储位已定', v: 5 });
-    else if (ruler && !heirCandidates(st, f, ruler.id).length) parts.push({ label: '国本未定', v: -8 });
+    else if (ruler && !heirCandidates(st, f, ruler.id).length) parts.push({ label: '储位未定', v: -8 });
     if (F.rank) parts.push({ label: '封爵', v: 3 * F.rank });
   } else if (g === 'daomen') {
     if (F.grain <= 0) parts.push({ label: '饥馑', v: -10 });
@@ -171,7 +156,7 @@ export function estateTick(st: GameState) {
     dropMods(F);
     if (F.id === st.player) continue; // 玩家的由事件 estate_crisis 处理
     const g = crisisCandidate(st, F);
-    if (g && rand(st) < CRISIS_P) {
+    if (g && rand(st) < crisisP(st, F)) {
       if (canConcede(st, F.id, g)) concede(st, F.id, g);
       else refuse(st, F.id, g);
     }
@@ -187,7 +172,7 @@ export function giftCost(st: GameState, f: FacId, g: EstId): { coin: number; gra
   return EST[g].giftRes === 'grain' ? { coin: 0, grain: Math.round(25 + inc.grain * 1.0) } : { coin: Math.round(15 + inc.coin * 1.0), grain: 0 };
 }
 export function policyCost(st: GameState, f: FacId): number {
-  return Math.round(40 + incomeOf(st, st.facs[f]).coin * 2);
+  return Math.round((40 + incomeOf(st, st.facs[f]).coin * 2) * Math.max(0.3, 1 + mod(st, st.facs[f], 'edict')));
 }
 const afford = (F: Faction, c: { coin: number; grain: number }, k = 1) => F.coin >= c.coin * k && F.grain >= c.grain * k;
 const pay = (F: Faction, c: { coin: number; grain: number }, k = 1) => { F.coin -= Math.round(c.coin * k); F.grain -= Math.round(c.grain * k); };
@@ -198,8 +183,8 @@ export function whyGift(st: GameState, f: FacId, g: EstId): string | null {
   const F = st.facs[f], E = F.estates?.[g];
   if (!E) return '无此集团';
   if (E.gift !== undefined && st.turn - E.gift < GIFT_CD) return `${GIFT_CD - (st.turn - E.gift)} 季后可再赏`;
-  if (E.app >= 95) return '已极尽恩宠';
-  if (!afford(F, giftCost(st, f, g))) return EST[g].giftRes === 'grain' ? '粮不够' : '钱不够';
+  if (E.app >= 95) return '无须再加恩赏';
+  if (!afford(F, giftCost(st, f, g))) return EST[g].giftRes === 'grain' ? '粮不足' : '钱不足';
   return null;
 }
 export function gift(st: GameState, f: FacId, g: EstId) {
@@ -236,7 +221,7 @@ export function ask(st: GameState, f: FacId, g: EstId): string {
     const n = Math.min(6, 2 + Math.floor(countiesOf(st, f).filter((c) => c.kind === 'seat').length / 6));
     const loc = county(st, F.capital)?.owner === f ? F.capital : countiesOf(st, f)[0]?.id;
     if (loc) st.armies.push({ id: 'a' + st.nextId++, fac: f, inf: n, cav: 0, arc: 0, morale: 70, loc, order: { k: 'hold' } });
-    msg = `${loc ? county(st, loc).name : ''}立得步军 ${n} 营`;
+    msg = `${loc ? county(st, loc).name : ''}组建步军 ${n} 营`;
   } else if (g === 'waiqi') {
     F.legit = Math.min(100, F.legit + 8); F.prestige += 10;
     msg = '大义 +8，名望 +10';
@@ -269,6 +254,8 @@ export function curb(st: GameState, f: FacId, g: EstId) {
 
 // —— 闹事 ——
 export const CRISIS_P = 0.12, CRISIS_CD = 12, CRISIS_SHARE = 0.12, CONCEDE_K = 1.5;
+/** 集团闹事的胜算：叛乱概率有修正的，跟着增减 */
+export const crisisP = (st: GameState, F: Faction) => CRISIS_P * Math.max(0.2, 1 + mod(st, F, 'unrest'));
 export function crisisCandidate(st: GameState, F: Faction): EstId | null {
   let best: EstId | null = null;
   for (const g of EST_IDS) {
@@ -294,17 +281,17 @@ export function refuse(st: GameState, f: FacId, g: EstId): string {
   let msg = '';
   const lowest = () => countiesOf(st, f).filter((c) => c.id !== F.capital && c.kind !== 'pass' && c.kind !== 'fort').sort((a, b) => a.order - b.order)[0];
   const secede = (c: NonNullable<ReturnType<typeof lowest>>) => {
-    c.owner = 'none'; c.governor = undefined; c.siege = undefined; c.queue = []; c.order = 40; c.captured = st.turn;
+    setOwner(st, c, 'none'); c.governor = undefined; c.siege = undefined; c.queue = []; c.order = 40; c.captured = st.turn;
   };
   if (g === 'shizu') {
     const leave = members(st, f).filter((c) => estateOf(st, c) === 'shizu').sort((a, b) => a.loyalty - b.loyalty).slice(0, 2);
     for (const c of leave) { vacate(st, c.id); c.fac = 'none'; c.status = 'free'; c.loc = F.capital; }
     F.sci = Math.round(F.sci * 0.7);
     F.legit = Math.max(0, F.legit - 5);
-    msg = leave.length ? `${leave.map((c) => c.name).join('、')}挂冠而去` : '名士裹足不前';
+    msg = leave.length ? `${leave.map((c) => c.name).join('、')}辞官离去` : '名士不愿出仕';
   } else if (g === 'haoqiang') {
     const c = lowest();
-    if (c) { secede(c); msg = `${c.name}大姓据坞自守`; } else { F.coin = Math.round(F.coin * 0.7); msg = '大姓抗租，府库三成落空'; }
+    if (c) { secede(c); msg = `${c.name}大姓据坞自守`; } else { F.coin = Math.round(F.coin * 0.7); msg = '大姓抗租，府库收入损失三成'; }
   } else if (g === 'jiangmen') {
     const gens = st.armies.filter((a) => a.fac === f && a.gen).map((a) => char(st, a.gen)!).filter((c) => c && c.id !== F.ruler && estateOf(st, c) !== 'waiqi').sort((a, b) => a.loyalty - b.loyalty);
     const who = gens[0];
@@ -312,7 +299,7 @@ export function refuse(st: GameState, f: FacId, g: EstId): string {
     if (who) {
       const a = st.armies.find((x) => x.gen === who.id)!;
       if (to) { defectTo(st, who, a, to); msg = `${who.name}带兵投奔${st.facs[to].name}`; }
-      else { vacate(st, who.id); st.armies = st.armies.filter((x) => x !== a); who.fac = 'none'; who.status = 'free'; who.loc = a.loc; msg = `${who.name}拥兵散去`; }
+      else { vacate(st, who.id); st.armies = st.armies.filter((x) => x !== a); who.fac = 'none'; who.status = 'free'; who.loc = a.loc; msg = `${who.name}率部离散`; }
     }
     for (const a of armiesOf(st, f)) a.morale = Math.max(0, a.morale - 15);
     msg = (msg ? msg + '；' : '') + '全军士气 −15';
@@ -355,7 +342,7 @@ export function whyPolicy(st: GameState, f: FacId, id: string): string | null {
   if (p.year && yearOf(st.turn) < p.year) return `${p.year} 年后可行`;
   const cur = F.policies?.[p.cat];
   if (cur && cur.at >= 0 && st.turn - cur.at < POL_COOLDOWN) return `新政初行，${POL_COOLDOWN - (st.turn - cur.at)} 季内不宜再改`;
-  if (F.coin < policyCost(st, f)) return '钱不够';
+  if (F.coin < policyCost(st, f)) return '钱不足';
   return null;
 }
 /** 推行政令；free 为事件推行，不花钱 */
@@ -432,7 +419,7 @@ export const ESTATE_EVENTS: EventDef[] = [
   {
     id: 'estate_crisis', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => estatesOn(st.facs[f]) && !!crisisCandidate(st, st.facs[f]) && rand(st) < CRISIS_P,
+    when: (st, f) => estatesOn(st.facs[f]) && !!crisisCandidate(st, st.facs[f]) && rand(st) < crisisP(st, st.facs[f]),
     make: (st, f) => {
       const F = st.facs[f];
       const g = crisisCandidate(st, F)!;
@@ -443,8 +430,8 @@ export const ESTATE_EVENTS: EventDef[] = [
         title: EST[g].crisis.title, portrait: EST[g].name, data: { g },
         body: `${EST[g].crisis.text}（${EST[g].name}好感 ${Math.round(F.estates![g]!.app)}，影响力 ${Math.round(F.estates![g]!.sh * 100)}%）`,
         options: [
-          { id: 'concede', label: `${EST[g].giftName}，好言抚慰`, effects: [cost, `${EST[g].name}好感 +40`], disabled: canConcede(st, f, g) ? undefined : EST[g].giftRes === 'grain' ? '粮不够' : '钱不够' },
-          { id: 'refuse', label: '置之不理', effects: [EST[g].crisis.refuse, `${EST[g].name}好感 +20（怨气稍泄）`] },
+          { id: 'concede', label: `${EST[g].giftName}，好言抚慰`, effects: [cost, `${EST[g].name}好感 +40`], disabled: canConcede(st, f, g) ? undefined : EST[g].giftRes === 'grain' ? '粮不足' : '钱不足' },
+          { id: 'refuse', label: '不予处理', effects: [EST[g].crisis.refuse, `${EST[g].name}好感 +20（怨气稍泄）`] },
         ],
       };
     },
@@ -461,10 +448,10 @@ export const ESTATE_EVENTS: EventDef[] = [
     when: (st, f) => yearOf(st.turn) >= 196 && estatesOn(st.facs[f]) && polOf(st.facs[f], 'land') !== 'tuntian' && countiesOf(st, f).filter((c) => c.kind === 'seat').length >= 3,
     make: (st) => ({
       title: '屯田许下', portrait: char(st, 'zaozhi')?.status === 'active' ? '枣祗' : '屯田',
-      body: '连年兵荒，饿殍遍地，各军缺粮。羽林监枣祗、骑都尉韩浩建议：招募流民屯田，官府出耕牛种子，按成收租，以充军用。',
+      body: '连年战乱，粮食匮乏，各军补给不足。羽林监枣祗、骑都尉韩浩建议招募流民屯田，由官府提供耕牛种子，按收成分租，以供军用。',
       options: [
-        { id: 'adopt', label: '从之，置典农官', effects: ['推行「屯田制」（不花钱，4 季见全效）：粮 +12%，军屯每级粮 +1', '豪强好感 −10，将门、道门好感 +5'] },
-        { id: 'no', label: '天下未定，无暇及此', effects: ['照旧'] },
+        { id: 'adopt', label: '采纳，设置典农官', effects: ['推行「屯田制」（无须花费，4 季后完全生效）：粮 +12%，军屯每级粮 +1', '豪强好感 −10，将门、道门好感 +5'] },
+        { id: 'no', label: '暂不施行', effects: ['照旧'] },
       ],
     }),
     apply: (st, f, opt) => { if (opt === 'adopt') { setPolicy(st, f, 'tuntian', true); st.facs[f].grain += 60; } },
@@ -476,10 +463,10 @@ export const ESTATE_EVENTS: EventDef[] = [
     when: (st, f) => yearOf(st.turn) >= 210 && estatesOn(st.facs[f]) && polOf(st.facs[f], 'office') !== 'weicai',
     make: () => ({
       title: '求贤令', portrait: '求贤',
-      body: '「若一定要廉洁之士才肯任用，齐桓公又凭什么称霸！……诸位要帮我把埋没在下层的人才找出来，唯才是举，我得到就重用。」',
+      body: '拟颁布求贤令，不论出身品行，唯以才能取士：「二三子其佐我明扬仄陋，唯才是举，吾得而用之。」',
       options: [
-        { id: 'adopt', label: '下令州郡，唯才是举', effects: ['推行「唯才是举」（不花钱）：征辟花费 −30%，学 +5%', '名望 +10', '士族好感 −15，将门 +8，豪强 +5'] },
-        { id: 'no', label: '仍循察举旧制', effects: ['士族好感 +5'] },
+        { id: 'adopt', label: '颁布此令', effects: ['推行「唯才是举」（无须花费）：征辟花费 −30%，学 +5%', '名望 +10', '士族好感 −15，将门 +8，豪强 +5'] },
+        { id: 'no', label: '沿用察举旧制', effects: ['士族好感 +5'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -495,10 +482,10 @@ export const ESTATE_EVENTS: EventDef[] = [
     when: (st, f) => yearOf(st.turn) >= 220 && estatesOn(st.facs[f]) && polOf(st.facs[f], 'office') !== 'jiupin',
     make: (st) => ({
       title: '九品官人', portrait: char(st, 'chenqun')?.status === 'active' ? '陈群' : '九品',
-      body: '尚书陈群建议：各州郡设中正官，按家世和才德把人分为九等，吏部据此授官。名门大族无不叫好。',
+      body: '尚书陈群建议，在各州郡设中正官，按家世才德将士人分为九等，由吏部据以授官。名门大族普遍支持。',
       options: [
-        { id: 'adopt', label: '准奏，立九品中正', effects: ['推行「九品官人」（不花钱）：民心 +3，大义 +0.15/季', '士族好感 +25、影响力 ×1.4，豪强 −8，将门 −5'] },
-        { id: 'no', label: '恐启门阀之渐，不许', effects: ['士族好感 −10'] },
+        { id: 'adopt', label: '批准，设立九品中正', effects: ['推行「九品官人」（无须花费）：民心 +3，大义 +0.15/季', '士族好感 +25、影响力 ×1.4，豪强 −8，将门 −5'] },
+        { id: 'no', label: '以助长门阀为由拒绝', effects: ['士族好感 −10'] },
       ],
     }),
     apply: (st, f, opt) => {

@@ -1,0 +1,90 @@
+# 任务树请来的人物：名字和小传
+ed7c15b3	Liu Ba
+2dbe7a9e	Of Zhengyang in Lingling. He cast hundred-cash coins and leveled prices, and the treasuries were full within months.
+bdcdf182	Huo Jun
+758c689a	Of Zhijiang in Nanjun. With a few hundred men he held Jiameng for a year and routed more than ten thousand.
+68386561	Li Hui
+66b07268	Of Yuyuan in Jianning. Area Commander of Laixiang, with the greatest share of merit in the southern campaign.
+c192349c	Ma Zhong
+cdc138a6	Of Langzhong in Baxi. He governed the south for many years with authority and kindness, and the tribes feared and loved him.
+b26cefd4	Zhang Yi
+fcc69824	Of Wuyang in Qianwei. Area Commander of Laixiang and later Senior General Who Guards the South.
+73225f0c	Wang Lian
+8fbd4933	Of Nanyang. As Colonel of the Salt Office he greatly raised the revenue from salt and iron.
+1158e89e	Xiang Chong
+3c04d7f9	Of Yicheng in Xiangyang. His camp alone came through Yiling intact, and he later commanded the palace guard.
+d4702858	Qin Mi
+21b630a2	Of Mianzhu in Guanghan. He answered the Wu envoy Zhang Wen with ready wit.
+52c7059f	Zhang Bao
+03660b97	Eldest son of Zhang Fei. He died young; in the Romance he follows the eastern and northern campaigns.
+9f778266	{0} handed over to {1}.
+5b3ddf03	{0} marries {1}.
+=蓟城	Jicheng
+866ac0ef	Gu Yong
+1d6d0a1c	Of Wu County in Wujun. He learned the zither and calligraphy from Cai Yong and was Chancellor for nineteen years.
+922ce624	Kan Ze
+c2366cc4	Of Shanyin in Kuaiji. Poor and fond of learning, he copied books for hire to pay for paper and brushes.
+db565387	He Qi
+0efaa0ff	Of Shanyin in Kuaiji. He put down the hill peoples and founded Xindu Commandery.
+f9c0887f	Dong Xi
+5fc21ae7	Of Yuyao in Kuaiji. In double armor he cut the cables of Huang Zu's warships.
+fad10349	Chen Wu
+7749f010	Of Songzi in Lujiang. Kind and generous, he fell in battle at Hefei.
+5ae20523	Kang Tai
+245a0fd2	Gentleman of the Household of Wu. He went as envoy to Funan and wrote “Foreign Countries in the Time of Wu.”
+1ac14506	Kang Senghui
+e6f533db	His family came from Kangju and settled in Jiaozhi. In 247 he went to Jianye to teach the Way.
+=武昌	Wuchang
+=夏口	Xiakou
+a5b89b5e	Wang Xiu
+f4d8a7c9	Of Yingling in Beihai. He twice went to Kong Rong's rescue, and he asked for Yuan Tan's body and buried it.
+a89a7e37	Dong Zhao
+48c842f9	Of Dingtao in Jiyin. He first served Yuan Shao and later advised Cao Cao to receive the Emperor at Xu.
+9d5e4a4a	Gao Rou
+df6aa115	Of Yu in Chenliu, a cousin of Gao Gan. He had charge of the law for twenty-three years.
+4be08486	Han Meng
+874ce58f	An officer of Yuan Shao who brought up the grain, “keen and careless of the enemy.”
+1419da2a	Guan Ning
+b4ef3983	Bing Yuan
+1f236986	Of Zhuxu in Beihai; lived in Liaodong for over thirty years in a hut against the hill, teaching the classics
+7fc5e946	Of Zhuxu in Beihai; took refuge in Liaodong with Guan Ning and later served Cao Cao as chief clerk to his heir
+de402db0	Xu Jing
+c896f37e	Cheng Bing
+4831c7ec	Xue Zong
+883bdcf1	Of Pingyu in Runan; he and his cousin Xu Shao were known for judging men. Took refuge in Jiao and later became Grand Tutor in Shu
+d0337b49	Of Nandun in Runan; studied with Zheng Xuan, took refuge in Jiao, knew the Five Classics, and later tutored the heir of Wu
+5c2e7517	Of Zhuyi in Pei; studied with Liu Xi in Jiao, quick in debate, and later junior tutor to the heir of Wu
+abfe4f39	Xieguini
+a7c471e6	Tuoba Liwei
+cbb0f109	Son of Fuluohan; he fell to Kebineng when his father died, went back to Budugen, and was made King Who Turned to Right
+791be196	Founder of the house of Tuoba; he took over the Moluhui people, moved to Shengle in Dingxiang, and made peace with Wei by marriage
+88987ed5	Yayako
+f027cb81	Zhang Zheng
+259f9eb1	Grandee of Wa; went twice to Wei and was made a general of the household, then saw Zhang Zheng home with pearls and brocade
+93963151	Border clerk of Daifang; carried the edict and yellow banner to Wa and spoke by proclamation to Himiko and Iyo
+6a1886f0	Samuel of Nehardea
+f3f39894	Head of the school at Nehardea, learned in the stars and in medicine; held that the law of the kingdom is law
+642e0a12	Amgoka
+21a3e96d	Somjaka
+39b6ea7c	Long An
+18974c42	Long Hui
+f7fb53b8	Bai Shan
+6c84fc3f	Bo Yan
+c488d3b1	Zhu Shixing
+da46ac92	Furutan
+22133ea6	King of Shanshan. The Kharosthi documents call him Great King and King of Kings; he reigned over thirty years and later used the Chinese title of Palace Attendant
+925691ee	Governor of Jingjue; many of the royal letters found at Niya are addressed to him
+803f3433	King of Yanqi; sent a son to serve at the Jin court, and was once shamed by Bai Shan, king of Kucha
+1eab981c	Son of Long An, a man of courage and cunning; he struck down Bai Shan of Kucha, and “east of the Pamirs all obeyed him”
+4889c3c3	King of Kucha; the “Book of Jin” says that he once shamed Long An, king of Yanqi
+28dcb83b	Monk of Kucha; translated scriptures at the White Horse Temple in Luoyang under Wei
+8d35a5ea	Of Yingchuan; the first Han monk to go west for the Law, he copied out ninety chapters of scripture in Khotan
+f3a9eb63	Disciple of Zhu Shixing; carried the scripture his master had copied from Khotan to Luoyang
+da5da200	Lanyu
+3b3446ad	King of Dayuan, invested by an envoy of Emperor Wu of Jin; after him his son Mozhi sent blood-sweating horses
+fd89f561	Nabi
+30904466	Of the royal house of Kangju; as king he sent the Jin court a sealed letter and good horses
+aeca5241	Kang Zhi
+5e620ad1	A marquis of the Hu in Liang Province, from Kangju; in 227 he went with Zhi Fu and others to take orders from Shu Han
+13298817	Erchan
+5ad2afa5	A Dingling chief who went with Kebineng to You Province in 231 to offer fine horses

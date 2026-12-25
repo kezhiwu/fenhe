@@ -1,5 +1,5 @@
 7e58052b	Sold offices and titles, and doted on the eunuchs
-7dece092	Eldest son of Emperor Ling; deposed five months after taking the throne
+7dece092	Eldest son of Emperor Ling, deposed five months after his accession
 aa6476ad	General-in-Chief, kin of the empress
 065f9940	General of Chariots and Cavalry, He Jin's brother
 9f411306	Burned the rebels at Changshe; broke Zhang Liang at Guangzong
@@ -13,10 +13,10 @@ f32410c0	One of the Ten Regular Attendants
 ec718b42	Colonel of the Upper Army of the Western Garden
 1dead03d	Minister of Works, led the campaign in Liang Province
 ae348c6c	Held Hanyang to the death
-03e9615c	Dared to rebuke Dong Zhuo to his face
+b82042a2	Once rebuked Dong Zhuo to his face
 cd17e4bc	A colonel; Liu Bei followed him against the Yellow Turbans
 6b95b5fb	Famed general of Bing Province, Lü Bu's adoptive father
-82cffd36	Among men, Lü Bu; among horses, Red Hare
+f38c422e	A saying of the time ran, “Among men, Lü Bu; among horses, Red Hare”
 b532c685	His Formation Breakers swept all before them
 1b4c0ad9	Military officer of Bing Province, kind and gentle by nature
 8ee18cdc	Of the imperial clan; urged replacing inspectors with governors
@@ -33,7 +33,7 @@ bf1c4ff1	Liu Dai's brother, later Inspector of Yang Province
 c2fe542d	Yuan Shao's elder cousin, studious even in his later years
 aacee387	Saw Cao Cao's worth early
 4184f62f	Later Administrator of Henei
-725cb5f4	Lofty in talk; his breath could wither or revive
+5f455ebb	Known for his talk, said to “breathe life into the withered”
 3a05d9a9	Prince of Chen, a fine crossbowman
 9f80a23c	Master of ceremonies when the lords swore in blood at Suanzao
 5252119b	Spent his family fortune to raise troops for Cao Cao
@@ -41,17 +41,17 @@ aacee387	Saw Cao Cao's worth early
 224cd777	General of Earth
 8da78e65	General of Men
 70f33abf	Yellow Turban chief of Yingchuan
-ae036b34	"Divine Envoy" of the Nanyang Yellow Turbans
+ae036b34	“Divine Envoy” of the Nanyang Yellow Turbans
 85a8b9ad	Yellow Turban of Nanyang
 c71486ab	Yellow Turban of Runan
 94ee66be	Yellow Turban of Dongjun
-d1609e41	Romance: raided Zhuo and was cut down by Guan Yu
-26ecf78d	Romance: Cheng Yuanzhi's lieutenant, speared by Zhang Fei
-2cf931f1	Yellow Turban of Qing Province, who once besieged Kong Rong
-ebb7f8e3	Romance: a Yellow Turban remnant turned mountain bandit
-399c44d4	Romance: bore Guan Yu's blade
+b3927e1f	In the Romance, he attacks Zhuo and is killed by Guan Yu
+711a0700	In the Romance, lieutenant to Cheng Yuanzhi, killed by Zhang Fei
+2cf931f1	Yellow Turban of Qing Province who once besieged Kong Rong
+d105ab67	In the Romance, a Yellow Turban remnant turned mountain bandit
+a27acff9	In the Romance, he carries Guan Yu's blade
 387f1e9c	Yellow Turban of Runan and Yingchuan
-ea4c7dd5	Romance: called the "Sky-Cutting Yaksha"
+24f3b339	In the Romance, known as the “Sky-Cutting Yaksha”
 9c73f925	Yellow Turban of Runan, who later followed Liu Bei
 6907e2af	A lesser chief of the Black Mountains
 fb37ecec	A strongman of Liang Province who later seized the court
@@ -61,9 +61,9 @@ e66e5e16	Dong Zhuo's son-in-law
 10068db9	Dong Zhuo's younger brother
 894bd6b8	A great man of Liang Province
 eb554931	Beat Cao Cao at the Bian River and Sun Jian at Liangdong
-e025c778	Dong Zhuo's commander; in the Romance, slain by Guan Yu while the wine was still warm
+43a7e644	A commander under Dong Zhuo; in the Romance, killed by Guan Yu
 3778e875	Dong Zhuo's chief strategist, who poisoned the young emperor
-056374da	Lü Bu's countryman, who talked him into joining Dong Zhuo
+b1376fa9	From Lü Bu's home commandery; persuaded him to join Dong Zhuo
 349d8683	Garrisoned Huayin and tended to farming and mulberries
 2db404f1	Lü Bu's lieutenant
 d043b5a6	Leader of the Huangzhong Auxiliary tribesmen
@@ -80,11 +80,11 @@ ef6204f7	Later Inspector of Qing Province
 d5dc529b	Gongsun Zan's Chief Clerk
 067ef5b8	Aide to Liu Yu, later served Cao Cao
 18633108	Lived among the Wuhuan as a youth; trusted by the tribes
-55d246e4	Hermit of Mount Xuwu who knew the old Lulong road
-8dcf3c69	His vanguard of death-defiers broke the White Horse Followers at Jieqiao
+55d246e4	Lived in seclusion on Mount Xuwu; knew the old Lulong road
+e9350123	His vanguard broke the White Horse Followers at Jieqiao
 c8f15bab	Han Fu's Chief Clerk
 e8bbf451	Han Fu's Attendant Officer
-029ea86a	Romance: a top general of Ji Province, slain by Hua Xiong
+7d9d9f80	In the Romance, a leading general of Ji Province, killed by Hua Xiong
 5fd599b0	Xun Yu's elder brother
 3798ffc8	Later served Wei, known for frank remonstrance
 e9b89e49	Later followed Cao Cao
@@ -92,7 +92,7 @@ eda51cf1	An Elai of our time
 df456a11	Commanded the Tiger and Leopard Cavalry
 cfcf647d	First proposed the military farms
 a7727544	Cao Cao's early chief strategist
-39aeb3b6	"Uphold the Son of Heaven to command the disloyal"
+39aeb3b6	“Uphold the Son of Heaven to command the disloyal”
 6d3256ef	Built the military farms with Zao Zhi
 6c844f31	Upright and fierce; later followed Lü Bu
 e20fd3b1	The Tiger of Jiangdong
@@ -125,16 +125,16 @@ badd7ce8	Son of Qiangqu
 0c758409	Wuhuan chieftain of Shanggu
 8a4c5022	Wuhuan chieftain of the Liaodong Dependency
 08d91336	Wuhuan chieftain of Youbeiping
-f34bbbb0	Romance: Meng Huo's younger brother
-2abda8c1	Romance: Meng Huo's wife, deadly with throwing knives
-b9069edf	Romance: Zhurong's younger brother
-1d8c4502	Romance: lord of Wuge, with his rattan-armored warriors
-14d1de55	Romance: drove tigers, leopards, jackals and wolves into battle
-3ae3a2e3	Romance: lord of the Bald Dragon Caves, master of the poisoned springs
+0cd69a40	In the Romance, younger brother of Meng Huo
+16decbf7	In the Romance, wife of Meng Huo, skilled with throwing knives
+2d98d12a	In the Romance, younger brother of Lady Zhurong
+8a5738eb	In the Romance, ruler of Wuge and commander of the rattan-armored troops
+641ccf09	In the Romance, he drives tigers, leopards and wolves into battle
+d5b802e3	In the Romance, lord of the Bald Dragon Cave, guarded by poisoned springs
 bd90439f	Of a great family of Yizhou Commandery
 fbeb8e88	King of the Yi of Yuexi
 bfc2ad7a	Administrator of Zangke
-cd1c28ce	Romance: a singing girl in Minister Wang Yun's house, whose interlocking stratagem set Dong Zhuo and Lü Bu against each other
+ea97766a	In the Romance, a singing girl in the house of Minister Wang Yun, used to set Dong Zhuo and Lü Bu against each other
 8fbda5ce	Cao Cao's eldest son, who gave his horse at Wancheng and died saving his father
 a9b97282	General of Chariots and Cavalry, who claimed to have the Edict in the Girdle
 03f6fc0f	Biography in the Records of the Three Kingdoms

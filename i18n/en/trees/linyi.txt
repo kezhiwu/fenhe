@@ -1,0 +1,161 @@
+# Linyi was the Han county of Xianglin until Qu Lian, a clerk's son, killed the magistrate and made himself king. It lies between the mountains and the sea and has aloeswood, cotton and elephants. The third volume has three exclusive routes: north to Rinan, south against Funan, or the temples of the gods. The fourth covers Rinan, Jiuzhen, Zhenla, Tangming and the states over the sea.
+M Peace of the Two Clans | How well the Coconut and Areca clans agree. Above 50, support and trade gain by it; below 50, both suffer.
+A Marriages Between the Clans | The heads of the Coconut and Areca clans betroth their children and feast together in the king's city.
+A Into the Hills for Aloeswood | People of the valleys go into the hills, cut the heart from fallen trees, and hand it over to the ships.
+A Raids Along the Coast | A hundred light boats go north by night, empty the granaries of the coastal counties, and return. | Raids Along the Coast
+O Keeper of Aromatics | Has charge of the aloeswood, cotton and tortoiseshell that go out to the ships. Invented.
+O Commander of Elephants | Leads the elephants. In battle men with rattan shields guard their feet. Invented.
+O Clerk of Foreign Letters | The “Book of Jin” says that the memorial Linyi sent “was all in Hu writing.” This clerk keeps the letters in Indian script and interprets. Invented.
+== The Old County of Xianglin | South of the bronze pillars, between the mountains and the sea, a clerk's son takes a county and a crown | before 192
+* a0 Champa
+" The “Book of Jin” says that Linyi “was the county of Xianglin under Han, where Ma Yuan cast his pillars, three thousand li from Nanhai.” It has the long mountains to the west and the sea to the east, Rinan to the north, and Dianchong and Kauthara to the south. Later books call it Zhanbulao, or Champa.
+* a1 The Clerk's Son
+" The “Book of Jin” says, “At the end of Later Han the county clerk, whose name was Qu, had a son called Lian. He killed the magistrate and made himself king, and his line followed him.” The “Commentary on the Water Classic” puts this in the troubles of 190 to 193. Jiao Province was far away, and Han never punished him.
++ The Magistrate Slain
+* a2 Doors That Face the Sun
+" “They all open their doors to the north to face the sun, though some houses look east or west as they please.” The land “is warm in all four seasons and has neither frost nor snow.” Black skin is thought beautiful, people live in raised houses called ganlan, and leaves serve them for paper.
++ Neither Frost nor Snow
+* a3 At Home in Hills and on Water
+" The “Book of Jin” says that the people “are bold in battle, and at home in the hills and on the water, but not on the plains.” The “Book of Sui” says that they “make crossbows of bamboo and put poison on the bolts,” and that they “beat drums to rouse the men and blow conches when they go to war.”
++ Poisoned Bolts
+* a4 The Earlier Qu Lian
+" In 137 another Qu Lian, written with other characters, came from beyond the border with several thousand men. They “attacked the county of Xianglin, burned its offices and killed its officers.” The inspector of Jiaozhi called up the men of two commanderies, who feared the long march and turned on him instead. It took more than a year to settle.
++ They Feared the Long March
+* a5 Women Above Men
+" “Women are honored above men. People of one name marry, and it is the woman who asks for the man. At her wedding she wears a jiapan robe, a length of cloth sewn like the frame of a well, with jeweled flowers on her head.” Later ages spoke of two clans, the Coconut and the Areca, who always married each other, and of a throne that passed through the women.
++ The Woman Asks
+* a6 South of the Bronze Pillars
+" In 43 Ma Yuan pacified Jiaozhi and set up two pillars of bronze on the southern border of Xianglin to mark the edge of Han. South of them lived the Xitu, who had a king of their own. The coast has shifted since then, the pillars are under the sea, and no one knows where they stood.
++ Land of the Xitu
+* a7 The Stone of Vo Canh
+" A stone came to light in 1885 at Vo Canh, near the shore of Kauthara. It stands more than eight feet high. The Sanskrit on it tells how a descendant of King Sri Mara shared his goods among his kin. Some take Sri Mara for Qu Lian and others for Fan Man of Funan, and the date of the stone is also in dispute.
++ A Stone in Sanskrit
+== King in Linyi | Setting up the state, walling Dianchong, opening a market by the sea, and taking in craftsmen from the north
+* b1 The Form of the State
+" Qu Lian is king, and the old county clerks ask for offices on the Han model. Merchants from over the sea say that the kings of India wear gold crowns and serve the gods, and that such kings are obeyed. The headmen have gathered at Xianglin and wait to hear which it will be.
+1 Keep the offices of the Han county | Clerks of the Old County
+2 Take the gold crown and the temples of India | Crown of Golden Flowers
+* b2 The Walls of Dianchong
+" Dianchong lies south of Linyi with hills behind it and water in front. The “Commentary on the Water Classic” gives its wall as eight li and a hundred paces round, of brick more than fifteen feet high, with a parapet, halls and towers above. Bricks are now being fired and the first wall raised, for a capital in the south.
++ Walls of Brick
+* b3 The Hills of Aloeswood
+" The tree of aloeswood is “cut by the people and left for years. It rots until only the heart and knots are left, and these sink when put in water.” The ships of the north come for it, and for tortoiseshell and cowries. Every valley now sends a share of it each year.
++ It Sinks in Water
+* b4 Jiao Province Demands an Answer
+" To the commanderies of Jiao Province Qu Lian is a rebel clerk who killed a magistrate and took a county. Troops of Jiuzhen and Rinan come down the coast with local chiefs for guides, to strike at the northern edge of Linyi. They are not used to the climate, and all their grain comes by sea.
++ The Northern Edge Held
+- The North Laid Waste
+! A neighboring state sends an army
+* b5 Gubei Cloth
+" The “History of the Southern Dynasties” says, “Gubei is the name of a tree. When its flowers are ready they look like goose down. The threads are drawn out, spun, and made into cloth.” The cloth is as white as ramie, and some is dyed in five colors. The people of Linyi wear it in one length, and ships bring iron and silk for it.
++ Cloth of Five Colors
+* b6 Ships in the Bay
+" “States beyond the border used to bring treasures by sea to trade, but the inspectors of Jiao Province and governors of Rinan were greedy and cheated them, and took two or three parts in ten.” Foreign ships now anchor in the bay of Xianglin and ask whether they may trade here and sail no farther north.
+1 Open a market at Xianglin and take one part in ten | One Part in Ten
+2 Send envoys to Jiao Province to agree on the duty | An Agreed Duty
+* b7 Craftsmen from the North
+" The inspectors of Jiao Province are changed again and again, and there has been no quiet for years. Craftsmen, soldiers and dismissed clerks come south in boats, several hundred families in all. Some can build walls and towers and cast weapons, and every headman wants them.
+1 Keep them at the king's city to build | Halls and Walls
+2 Send them out to teach the making of engines | Engines of War
+* b8 Crown and Strings of Jewels
+" “The king wears a crown of heaven and strings of jewels. When he hears affairs of state neither his sons nor his attendants may come near.” The “Book of Sui” says that golden flowers adorn the crown, which is shaped like an old Chinese ceremonial cap, and that some two hundred sons of good families guard him with gilded swords.
++ Gilded Swords
+== Rinan, Funan and the Gods | Three exclusive routes: north to Rinan, south against Funan, or the temples of the gods
+* c1 North to Rinan
+" Only a river parts Linyi from the south of Rinan. The “Book of Jin” says that “Linyi had few fields and coveted the land of Rinan.” The governors there cheated the merchants of the sea and made every state angry. Jiao Province has changed hands again and again, and the troops of its counties are scattered.
++ A State with Few Fields
+* c2 The Fortress of Qusu
+" Qusu stands in the south of Rinan with hills on three sides and two rivers under its walls. The “Commentary on the Water Classic” gives it thirteen gates and more than two thousand houses, and says that Linyi kept all its arms and engines there. The site is now being fortified as the gate of the north.
++ All the Engines in One Place
+* c3 Elephants in Armor
+" When the armies of Song came south in 446 the king of Linyi “covered his elephants with armor, and there was no end to them before or behind.” Zong Que had figures of lions made, and the elephants took fright and ran. A hundred tame elephants are now trained daily to drums and conches, so that neither fire nor strange shapes will scare them.
++ No End Before or Behind
+* c4 Battle in the Bay
+" The “Commentary on the Water Classic” records that in 248 Jiao Province fought Linyi in the bay and lost Qusu for the first time. The fleets of Jiaozhi and Hepu now sail south with Wuhu tribesmen in the van. The ships of the north are tall, and the boats of Linyi are light and quick.
++ Victory in the Bay
+- The Fleet Lost
+! A neighboring state sends an army
+* z1 The Border at Mount Heng
+" In 347 Fan Wen took Rinan and told the inspector of Jiao Province that he “asked for Mount Heng, on the northern edge of Rinan, to be the border.” All the fields of Rinan now belong to Linyi. A stone stands on Mount Heng to mark the line, and half of the county clerks are the men who served there before.
++ The Border at Mount Heng
+* d1 South Against Funan
+" The “Book of Southern Qi” says that the people of Funan “are no fighters. Linyi was always raiding them, and they could not reach Jiao Province, so their envoys seldom came.” Ships going north from Funan must pass the coast of Linyi. Whoever takes the river mouths holds the trade of every state on that sea.
++ The Northern Road Blocked
+* d2 Their Great Ships
+" The ships of Funan are “eight or nine zhang long but only six or seven chi wide, with bow and stern like the head and tail of a fish.” They carry twice what the boats of Linyi can. Shipwrights of Funan are now hired, timber is cut in the long mountains, and twenty such ships are built, with men of the coast at the oars.
++ Bow and Stern Like a Fish
+* d3 The Goddess of Kauthara
+" The people of Kauthara serve the goddess Po Nagar. She is said to have come down from the moon, taught people to plow and weave, and been the mother of Champa. In later times brick towers were built for her on the hill at the river mouth. Her shrine is now repaired, and sailors from north and south may pray in it.
++ Mother of the Country
+* d4 Ships That Hide the Sea
+" The king of Funan learns that his northern road is cut. He calls up the ships of every town and the men of Dunxun and Zhenla, and comes out of the mouths of the great river to take Kauthara and cut off the south of Linyi. He has many ships, and few men who have ever stood in a line of battle.
++ The South Secured
+- Kauthara Ravaged
+! A neighboring state sends an army
+* z2 Mouths of the Great River
+" Oc Eo is the great market of that sea, with canals running through the town to the shore. Roman gold medals, Indian seals and Han mirrors have been dug up there in later times. Linyi now holds it, and every ship from Rinan to the mouths of the great river sails by its leave.
++ Market of the Southern Sea
+* e1 The Temples of the Gods
+" The “Book of Southern Qi” says that Linyi “followed the teaching of the Nigantas and cast figures of men in gold and silver ten spans round,” and that “their teachers were called Brahmans.” Every year some of these teachers come with the ships, and headmen go to them about the calendar, weddings and funerals.
++ Teachers Called Brahmans
+* e2 The Valley of My Son
+" At the end of the fourth century King Bhadravarman built a timber temple at My Son for a stone of Shiva. He joined his own name to that of the god and called it Bhadresvara, and gave the whole valley to it. Trees are now felled there for a first shrine, and families are settled to keep it.
++ The Whole Valley to the God
+* e3 The Serpent of the King
+" A stone at Dong Yen Chau, cut about the fourth century, is the oldest writing in Cham. It says, “This is the divine serpent of the king.” Jewels fall from heaven for whoever respects it, and whoever insults it lies a thousand years in hell with seven generations of his kin. Laws are now cut in stone here too, in the language of the country.
++ Stones in Cham
+* e4 The Clans Fight over the Rites
+" The Coconut clan in the north keeps the temple at My Son, and the Areca clan in the south serves the goddess of Kauthara. On the day of the great rite each wants to go in first behind the king. Their followers fight before the shrine, a frightened elephant tramples several people, and towns in north and south close their markets.
++ One Rite for North and South
+- Markets Closed North and South
+* z3 The City of the Lion
+" The city at Tra Kieu, about six miles from My Son, was called Simhapura in Sanskrit, the City of the Lion, and was the capital of Champa from about the beginning of the fifth century. The king now keeps the gods of both clans in one city. Teachers from India and Funan come to live there, and there are festivals through the year.
++ The City of the Lion
+== Neighbors by Hill and Sea | Rinan and Jiuzhen in the north, Zhenla and Tangming in the west, Funan and Dunxun over the sea
+* f1 The Shouling River
+" The Shouling River is the line between Rinan and Xianglin, with five counties of Han to the north. The fields there are richer than those of Linyi, but Jiaozhi is more than a thousand li away. Few governors ever arrive, and clerks and people trade with Linyi on their own.
+? Hold Rinan, or bring relations with Shi Xie's Host to 40
++ Fields North of the River
+* f2 West of the Long Mountains
+" Over the long mountains to the west is Zhenla, on the middle reaches of the great river, subject to Funan. It has many elephants, and its hill people trade elephants and wax for salt. Several valleys lead across, and in the dry season an elephant train makes the journey in ten days.
+? Hold Zhenla, or bring relations with Funan to 40
++ Elephants of the Passes
+* f3 States of the Southern Sea
+" On the western shore of the sea lie Dunxun and Funan, and beyond them India and the Lion Country. Ships go south on the winter wind and north on that of summer. The bay of Xianglin is deep, and those who come and go wait there for the wind to change.
+? Open trade with 2 states, or bring relations with Dunxun to 40
++ Where Ships Wait for the Wind
+* f4 Mount Jufeng
+" Jiuzhen lies north of Rinan. There is a hill in its county of Jufeng that is said to hold gold. In 248 the counties of Jiuzhen fell and all Jiao Province was in disorder, until Wu sent Lu Yin, who won over the chiefs one after another.
+? Hold Jiuzhen or Jufeng, or reach 700 Prestige
++ The Gold of Jufeng
+* f5 Envoys of Tangming
+" The “Records of the Three Kingdoms” tells how Lu Dai settled Jiao Province and sent officers south. “The kings of Funan, Linyi and Tangming beyond the border each sent envoys with tribute.” Tangming lies west of the long mountains, ten days from Linyi.
+? Hold Tangming, or establish relations with 2 states
++ Kings Who Send Tribute
+* f6 Two High Officers
+" “There are two high officers, one called senapati and the other sarvadhikara.” Below them are three ranks at court. Outside it the land is divided into more than two hundred districts, with chiefs called fuluo and kelun, like the governors and magistrates of Han.
++ Two Hundred Districts
+* f7 Rice Twice a Year
+" The “Commentary on the Water Classic” says that there are white fields and red. White rice is sown in the white after burning in the seventh month and cut in the tenth. Red rice is sown in the red in the twelfth and cut in the fourth, and this is called rice twice a year. Streams are now led to the fields of the valleys.
++ White Fields and Red
+* f8 The Mountain of Gold
+" The “History of the Southern Dynasties” says, “There is a mountain of gold in that state. All its stones are red, and gold grows in them. At night the gold comes out and flies about like fireflies.” When the army of Song entered the capital in 446 it melted down the golden images, and is said to have had gold by the hundred thousand catties.
++ Gold That Flies at Night
+* f9 The Sons Dispute the Throne
+" The “Book of Jin” says that the line of Qu Lian went on until “there was a king without an heir, and Pham Hung, the son of a daughter, took his place.” The king is old and his sons quarrel. A nephew through the women has one of the clans behind him, and the commanders of Dianchong and Kauthara each close their gates for a different lord.
++ A Daughter's Son May Follow
+- Two Towns Shut Their Gates
+* z8 Great King of Linyi
+" In later times Fan Wen “attacked Great Qijie, Little Qijie, Shipu, Xulang, Qudu, Ganlu, Fudan and other states, and joined them to his own,” and had forty or fifty thousand men. Linyi now reaches Jiaozhi in the north and the mouths of the great river in the south, and every state on both sides of the long mountains takes its seal.
++ Every State Takes the Seal
+* z9 The Ships of Every State
+" Ships of Jiao Province, Funan, Dunxun and India lie together in the bay of Xianglin, and each people has its own lodging there. The duty is fixed at one part in ten, and quarrels are heard by the king's officer together with the headman of that state. No raiders trouble the coast, and both clans live by trade.
++ The ships of every state meet at Xianglin all year round
++ A Lodging for Each People
+V Qu Lian kept the offices of the Han county.
+V Qu Lian took a crown of golden flowers and the rites of India.
+V Ships of every state traded at Xianglin.
+V Craftsmen from the north built halls and walls for Linyi.
+V Rinan went to Linyi, and the border stood at Mount Heng.
+V The mouths of the great river were taken, and the market of the southern sea with them.
+V The City of the Lion was founded, and the gods of both clans shared one rite.

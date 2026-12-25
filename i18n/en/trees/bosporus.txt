@@ -1,0 +1,160 @@
+# The kingdom lies on both sides of the strait, with its capital at Panticapaeum. Half its people are Greek and half come from the steppe. Its kings call themselves friends of the Romans, take their yearly gifts, and guard the north of the Black Sea for them. The third volume has three exclusive routes: the open sea, king of the Tauri, or the gate of Asia. The fourth covers the west and south shores and the Don.
+M Weight of the Royal Line | How far the cities and the tribes of the steppe still accept the descendants of Aspurgus as kings. Zosimus says that the country could hold off the Scythians while the royal line lasted, and that when it died out, worthless men took power and carried the enemy over in their own ships. Above 50, support and trade gain by it; below 50, both suffer.
+A Sacrifice at Apaturum | The king crosses the strait to the temple of Aphrodite at Phanagoria and sacrifices with the magistrates of the cities.
+A Debase the Gold | More silver and copper go into the gold coins. The weight stays the same, and the color turns from yellow to white.
+A Cavalry over the Ice | The strait freezes, and wagons and horses go across. Cavalry can reach the east shore in a day. | Cavalry over the Ice
+O Governor of the Island | In charge of the cities and garrisons on the east shore of the strait, which was called the Island.
+O Governor of the Kingdom | Governs for the king when he is at war.
+O Hellenarch | Lives at Tanais, and is in charge of the Greeks there and of the market.
+== Both Sides of the Strait | They ship grain to Athens, fall to Pontus, become kings again as friends of Rome, and reform the coinage for war | before 184
+* a0 The Bosporus
+" Panticapaeum is a hill with houses all around it, twenty stadia in circuit, with a citadel on top and a harbor below. Phanagoria is across the strait, Chersonesus to the southwest, and Tanais and Olbia to the north.
+* a1 Grain for Athens
+" Strabo says that the soil here yields thirtyfold, whatever it is dug with. In the fourth century BC king Leucon once sent 2,100,000 medimni of grain from Theodosia to Athens. The Athenians made him a citizen.
++ Thirtyfold
+* a2 The Death of Mithridates
+" Mithridates VI of Pontus held the country and took 180,000 medimni of grain and two hundred talents of silver from it every year. In 63 BC his son Pharnaces rebelled and the soldiers made him king. The father killed himself in the citadel of Panticapaeum.
++ Heirs of Mithridates
+* a3 Friends of the Romans
+" In AD 14 Tiberius confirmed Aspurgus as king and gave him Roman citizenship. Every king since has been called Tiberius Julius, and styled himself friend of Caesar, friend of the Romans, the pious.
++ Friend of Caesar
+* a4 Buried Vines
+" Winters are hard here and summers hot. Strabo says that people heap earth over the vines in autumn, that bronze jars burst with the water in them, and that fish nearly as big as dolphins are dug out of the ice. Nobody breeds asses, which cannot bear the cold.
++ Fish out of the Ice
+* a5 Asander's Wall
+" When Asander was king he built a wall across the neck of the peninsula, three hundred and sixty stadia long and set with towers, against the horsemen of the steppe. Farmers inside it could work in peace, and many nomads let out land for a small rent.
++ A Wall across the Neck
+* a6 The Two Halves of Tanais
+" Around 8 BC king Polemon burned Tanais because it would not obey him. The city recovered. Its people were in two bodies, the Hellenes and the Tanaitai, each with its own head. In 192 the two repaired a tower together and put up a stone about it.
++ One Tower, Two Peoples
+* a7 New Coinage
+" Sauromates II became king in about 172. He cut the weight of the bronze coins and struck more gold, to pay for war. The Siraces in the east and the Scythians in the west raid the fields and the roads, and he means to deal with one after the other.
++ Gold for the Army
+== Enemies on Both Sides | War on the Siraces and Scythians, Taurica joined by treaty, and the Alans moving west
+* b1 Which War First
+" A stone set up at Tanais in 193 says that the king had beaten the Siraces and the Scythians. The Siraces live south of the eastern shore, with many horses, and are quick to run. The Scythians hold the inland of Taurica and have fields and towns. One of the two must come first.
+1 The Siraces first | Horse from the East Shore
+2 The Scythians first | Fields of Taurica
+* b2 The Highest God
+" Most men of Tanais belong to associations that worship the Highest God. Each has a priest, a father of the synod, a leader of the gathering, a head of the youths and a head of the gymnasium. The lists of members are cut in stone, and half the names are Greek and half Iranian.
++ Names of the Members
+* b3 Vats of Salt Fish
+" In the towns on the west shore stand rows of stone vats for salting fish. The juice is boiled down into sauce, and both go south in jars to the cities and to the garrisons. The old vats are now repaired, and fishermen and salt makers each get their price.
++ Fish Sauce Goes South
+* b5 Rich in Two Friends
+" Lucian tells of a Bosporan king who feasted the suitors of his daughter, and each named what he owned. Some spoke of gold cups, wagons and herds. The Scythian Arsacomas said that he had two friends. The king laughed and refused him, and the three of them together carried off the girl.
++ The Tale of Two Friends
+* b6 Title and Portrait
+" The inscriptions of Rhescuporis call him king of all the Bosporus and of the Tauri. His gold coins have the king on one side and the head of Caracalla on the other. The court is debating which matters more, the title for the tribes to hear or the portrait for Rome to see.
+1 The title | King of Two Lands
+2 The portrait | The Emperor on the Coins
+* b8 The Strait Freezes
+" In winter the strait freezes, and wagons go from Panticapaeum to Phanagoria. Neoptolemus, a general of Mithridates, beat the barbarians here with ships in summer, and with cavalry in the winter on the same strait.
++ Ships in Summer, Horse in Winter
+* b4 East of the Don
+" The Alans from east of the Don are moving west. First they sent to Tanais for wine and cloth, and the next year for people and grain. The Greeks of the city want to shut the gates and wait for the king. The head of the Tanaitai has married into the Alans, and would give them half.
++ Watch on the Don
+- The Northern Market Closed
+! A neighboring state sends an army
+* b7 Heirs on Both Shores
+" After Rhescuporis, coins of Cotys and of Sauromates III were struck in the same years, and perhaps the two ruled one shore each. City magistrates and army commanders ask for the succession to be settled beforehand: one line, or a king on each shore.
+1 One line | Kings of One Line
+2 A king on each shore | Two Shores, Two Kings
+== The Sea, Taurica and the Gate of Asia | Three exclusive routes: the open sea, king of the Tauri, or the gate of Asia
+* c1 The Open Sea
+" The stone at Tanais says that Sauromates made the sea free for those who sail to Pontus and Bithynia. The Achaei, Zygi and Heniochi on the east coast live by piracy. They are at it again, and merchant ships stay in harbor.
++ Free Passage
+* c2 Boats into the Woods
+" Strabo says that the boats of the eastern tribes are light and narrow and hold about twenty-five men. The Greeks call them camarae. After a raid the men carry them into the forest, and bring them out again when the season comes. They are now hired for the fleet, and may keep half of what they take.
++ Camarae
+* c3 Thirty Docks
+" The harbor of Panticapaeum has docks for about thirty ships. Old timber and iron fittings lie below the citadel. The docks are now rebuilt, and big ships are made with wood from the east shore, to guard the grain fleet on its way south.
++ Escorts for the Grain Fleet
+* c4 They Want Our Ships
+" Zosimus says that the Borani and Goths forced the people of the Bosporus to give them ships and steersmen, and crossed the sea to plunder. Gothic envoys have now come to the strait. They say that the docks will burn if they get no ships, and their people are camped north of Olbia.
++ Not One Ship
+- Ships and Steersmen Gone
+! A neighboring state sends an army
+* z1 Lord of the Black Sea
+" Ships from Tanais to Sinope carry the royal sign. Roman garrisons eat Bosporan grain and no longer send escorts of their own. Mithridates once had this sea. In the two hundred years since, no state has been able to guard all of it.
++ The Sign on Every Ship
+* d1 King of the Tauri
+" Taurica joined Sauromates by treaty, but the Scythian nobles kept their own forts. The fields there are now untilled and the people scattered. The nobles ask the king to live among them, share their winter pasture, and hear cases with them in summer.
++ Pasture in Winter, Court in Summer
+* d2 The Old Scythian Capital
+" The old capital of the Scythian king Scilurus lies inland on the peninsula. It has stone walls, grain pits and tombs of nobles, and most of the houses are empty. The walls are repaired, and homeless people from Tanais and Olbia are settled there with seed grain.
++ The Walls of Scilurus
+* d3 The Royal Sign
+" Every king has a sign, something like a fork with a ring, which is put on gates, buckles and harness. People of the steppe brand their horses with marks of the same kind. The signs of the Taurican nobles are now written beside the king's, and each man who joins the army gets a buckle.
++ A Buckle for Each Man
+* d4 The Great Cold
+" Snow falls from early winter until the first month of summer, and six in ten of the animals on the peninsula die. The Scythian nobles blame Greek merchants for the price of grain, and the merchants shut their stores. Chersonesus says that it used to be a free city, and will take in no refugees and pay no tax.
++ Stores Open, Prices Fixed
+- Half the Herds Dead
+* z2 A Kingdom of Two Customs
+" The king wears trousers in winter and a robe in summer. Decrees are written in Greek, and army orders are given in the language of the steppe. In the tombs of Panticapaeum one room has paintings of wagons and tents, and of Demeter looking for her daughter. The dead are buried with their armor and their books.
++ Decrees in Greek, Orders in Scythian
+* e1 Priest of the Caesars
+" The kings are priests of the Caesars for life and sacrifice at their temple in Panticapaeum. Zosimus says that the country kept the Scythians out of Asia for generations, for the sake of its trade and of its friendship with Rome.
++ Priest for Life
+* e2 The Yearly Gifts
+" Rome sends the kings gold every year. It is called a gift, and pays for the frontier. It is now agreed with the governor of Lower Moesia that the commander at Chersonesus will hand it over, and that the king will spend half on stray Alan and Gothic horsemen to guard the Don.
++ Money for the Frontier
+* e3 Catapults on Wagons
+" The book of Constantine VII tells how the men of Chersonesus hid catapults on wagons outside a city and beat the Bosporan army, and how Rome then sent them sinew, hemp, iron and oil every year. An agreement is now made with the city, and both train with the machines.
++ Machines on Wheels
+* e4 Upstarts at the Palace
+" The king is ill and his heir is a child. A man called Pharsanzes, known only from coins, has the treasury in the citadel and gives gold to the soldiers. He says that he can make peace with the people of the north. The magistrates are afraid, and want to turn to a woman of the royal house and ask Rome to make her husband king.
++ The Line Not Broken
+- A Name Known Only from Coins
+* z3 The Gate of Asia
+" There is a chain across the mouth of the strait, and no boat from the north may go south without the king's seal. The cities of Bithynia and Pontus have had no alarm for twenty years, and put up stones to thank him. Roman road lists place the kingdom after the provinces and before all other countries.
++ A Chain across the Strait
+== Four Shores of the Black Sea | Tomis and Byzantium to the west, Sinope to the south, the steppe to the north, the Don to the east
+* f1 Tomis
+" Tomis is first among the Greek cities on the west shore of the Black Sea. The poet Ovid was exiled there and wrote his laments. Its harbor does not often freeze, and ships going south from Panticapaeum put in there to wait out the north wind.
+? Hold Tomis, or reach 600 Prestige
++ Harbor from the North Wind
+* f2 Roxolani
+" The Roxolani live between the Dnieper and the Don, and some have moved west. They once helped the Scythians against the army of Mithridates, light horsemen in hide armor against a wall of heavy foot, and were beaten in spite of their numbers. The northern road now belongs to them.
+? Hold the Roxolani, or bring relations with the Iazyges to 40
++ The Northern Road
+* f3 Sinope
+" Sinope stands on the neck of a peninsula and has a harbor on each side. Mithridates was born there and made it his capital. Pompey sent his body home, and some say that he was buried there. With a good wind a ship from Panticapaeum arrives in two or three days.
+? Hold Sinope, or bring relations with Rome to 40
++ A Harbor on Each Side
+* f4 Byzantium
+" Byzantium controls the mouth of the Black Sea, and all the grain going south passes under its walls. Severus took it in 196 after a siege of three years and pulled down the walls, and later had the city rebuilt. Its customs take a share from every ship, most of all from fish and grain.
+? Hold Byzantium, or reach 900 Prestige
++ Mouth of the Black Sea
+* f5 The Don Steppe
+" Strabo says that nomads of Asia and Europe meet Bosporan merchants at Tanais. They bring slaves and hides, and take away clothing and wine. The nomads tell nobody about the road up the Don.
+? Hold the Don Steppe, or bring relations with Yancai to 40
++ The Road up the Don
+* f6 Painted Tombs
+" The nobles of Panticapaeum have burial chambers of stone, with paintings of horsemen fighting, of the family at table, and of Pluto carrying off the girl. The horsemen wear scale armor and hold long lances, and perhaps they show what the dead man did in life. Soldiers who have earned it may now have the same.
++ Deeds on the Wall
+* f7 Granaries of Theodosia
+" Theodosia has good soil on the plain and a harbor for a hundred ships. Leucon used to let Athenian merchants off the duty of one thirtieth and load first. The granaries are now repaired and the measures fixed, and any ship with the king's seal may load first.
++ First to Load
+* f8 Land for Rent
+" Strabo says that the people of the steppe are warriors and no robbers. They give land to anyone who will farm it for a small rent, and fight only when it is not paid. New fields are now opened on these terms at Tanais and Chersonesus, and the terms are cut in stone.
++ Land for a Small Rent
+* f9 The Steppe United
+" Chiefs of the Roxolani, Alans and Goths have met on the Dnieper and agreed how to divide the Bosporan cities. Olbia goes to the west and Tanais to the east, and the peninsula to whoever gets in first. No gift has come from Rome for two years.
++ Walls and Ships
+- Every City for Itself
+! A neighboring state sends an army
+* z8 The Sea of Mithridates
+" The four shores of the Black Sea belong to one king again. One coinage is used from Tomis to Tanais and from Sinope to Olbia, with the head of Mithridates behind the king's. Roman ships declare their cargo before they pass the mouth of the sea.
++ One Coinage on Four Shores
+* z9 Both Shores at Market
+" In the lists of the associations at Tanais, Greek, Alan and Gothic names are written side by side. Grain goes south from Theodosia, wine and cloth go north. When the strait freezes, people from both shores meet on the ice and sell from their wagons, and the envoy of Rome is there too.
++ When the strait freezes, both shores hold a market on the ice
++ Market on the Ice
+V Sauromates beat the Siraces first and had all the horses of the east shore.
+V The kings of the Bosporus were also called kings of the Tauri.
+V The descendants of Aspurgus went on ruling in one line.
+V Ships on the Black Sea carried the sign of the Bosporan kings.
+V Decrees of the kingdom were in Greek, and its army orders in the language of the steppe.
+V A chain was put across the strait, and nobody from the north came through.

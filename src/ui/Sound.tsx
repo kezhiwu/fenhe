@@ -21,7 +21,7 @@ export function SoundCtl() {
         <input type="range" min="0" max="100" step="5" value={Math.round(s.sfx * 100)} onInput={(e) => upd({ sfx: +(e.currentTarget as HTMLInputElement).value / 100 })} onChange={() => sfx('choose')} />
         <b>{Math.round(s.sfx * 100)}</b></label>
       <button class={'btn ghost mute' + (s.mute ? ' on' : '')} data-sfx="none" onClick={() => upd({ mute: !s.mute })}><I n={s.mute ? 'mute' : 'sound'} s={14} />{s.mute ? '已静音（点此恢复）' : '全部静音'}</button>
-      <p class="info">配乐和音效都是现场合成的：太平时是古琴和箫，开战后换成战鼓和琵琶。iPhone 的静音键打开时听不到声音。</p>
+      <p class="info">音乐与音效均为实时合成：和平时为古琴与箫，交战时为战鼓与琵琶。iPhone 开启静音键后无声。</p>
     </div>
   );
 }

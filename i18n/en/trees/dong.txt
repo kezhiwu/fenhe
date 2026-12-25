@@ -1,0 +1,214 @@
+# Dong Zhuo rose from Longxi, brought the armies of Liang into Luoyang, and set up and deposed emperors. The second volume divides into two exclusive courses, west to Chang'an or a stand at Luoyang. The third has three exclusive routes, according to whether Dong Zhuo lives and how he treats the Han. The fourth covers Liang, Guanzhong and the campaigns beyond.
+M Temper of the Realm | How far ministers and commoners will bear the Dong family. Above 50, support and policy costs gain by it; below 50, both suffer.
+A The Search | Let the soldiers into the mansions of the capital to take gold and silk. People of the time called it “the search.”
+A Summon the Scholars | Summon by edict men of the Proscriptions and others long passed over, and make them ministers and administrators.
+A Horses from the Qiang | Send men to the Huang and the bend of the river to trade silk with the Qiang chiefs for horses.
+O Commandant of Cavalry | Leads the armored horse of the guard and attends the lord. Held by Lü Bu.
+O General of the East | Dong Yue, Niu Fu and others held Mianchi, Huayin and Anyi against the east.
+O Clerk of the Grand Preceptor | In charge of all business in the Grand Preceptor's office. Held by Liu Ai.
+== West of Long | Dong Zhuo, from the Liang frontier to the summons to Luoyang
+* a0 The Dong of Lintao
+" Dong Zhuo, styled Zhongying, came from Lintao in Longxi. He was a man of honor in his youth and strong, and could shoot from horseback on either side. He entered the Plumed Forest guard, and served as magistrate of Guangwu, colonel in the Western Regions and Administrator of Hedong.
+* a1 The Plow Ox
+" In his youth Dong Zhuo traveled among the Qiang and made friends of their chiefs. When some came to visit him on his farm he killed his plow ox to feast them. They were moved, and sent him over a thousand head of stock.
++ Friends Among the Qiang
+* a2 To the Men Who Did It
+" Dong Zhuo served under Zhang Huan against the Qiang of Hanyang and was rewarded with nine thousand bolts of silk. “I did the work,” he said, “but it belongs to the men.” He gave it all to his officers and soldiers and kept nothing.
++ It Belongs to the Men
+* a3 In Place of Lu Zhi
+" In 184 the court made Dong Zhuo General of the East to replace Lu Zhi against Zhang Jue in Ji. He attacked Xiaquyang for two months without success and was dismissed, and Huangfu Song was sent in his place.
+1 Storm the walls | Storming the Walls
+2 Dig in and wait for hunger | Deep Ditches
+* a4 The Battle of Meiyang
+" In 185 Bian Zhang and Han Sui raided the metropolitan districts. One night in the eleventh month a meteor lit their camp, and all the donkeys and horses cried out. They took it for a bad sign and meant to go home. Dong Zhuo and Bao Hong attacked together and routed them.
++ Victory at Meiyang
+* a5 The Dam at Wangyuan
+" Dong Zhuo took thirty thousand men against the Xianlian Qiang. North of Wangyuan he was surrounded and out of food. He dammed the river as if to catch fish and led his army across below the dam. When the pursuers came the water had been let go and was too deep to cross.
++ The Fishing Dam
+* a6 The Relief of Chencang
+" In 188 Wang Guo besieged Chencang. Huangfu Song, General of the Left, went to its relief with Dong Zhuo under him. He judged the walls sound, let the enemy tire, and destroyed them in the retreat. From then on the two were at odds.
++ General of the Van
+* a7 The Summons Declined
+" The court called Dong Zhuo to be Minister Steward, and he would not come. When Emperor Ling fell ill he was made Governor of Bing and told to hand his troops to Huangfu Song. He wrote that his men “cling to the kindness with which I kept them,” asked to take them north, and halted in Hedong to watch events.
+1 Decline and stay in Hedong with the army | Kindness to the Troops
+2 Hand over the army and go to Bing | Governor of Bing
+* a8 He Jin's Call
+" General-in-Chief He Jin and Yuan Shao planned to destroy the eunuchs, and the Empress Dowager refused. They called Dong Zhuo to the capital with his troops to force her hand. He set out at once, and before he arrived the eunuchs had killed He Jin.
++ The March on Luoyang
+== The Chancellor | Dong Zhuo, from the seizure of Luoyang to the plot of Wang Yun
+* b1 The Emperor on Mount Mang
+" Duan Gui and other eunuchs carried off the young Emperor and the Prince of Chenliu to Xiaoping Ford. Dong Zhuo saw the fires, hurried forward and met them on Mount Mang. The Emperor wept in terror at the soldiers. The Prince told the whole story from first to last and left nothing out.
+1 Depose the Emperor and enthrone the Prince | {…}Luoyang passes to Dong Zhuo, Emperor Xian is enthroned, and the houses of the east turn against him | Terror of the Deposition
+2 Keep the young Emperor and assist him | {…}Luoyang passes to Dong Zhuo, who has charge of the court | The Emperor's Helper
+3 Take the Emperor back to Hedong | {…}The Emperor moves to Hedong, and Luoyang is left to the ministers | Away from Danger
+* b2 Out by Night, Back by Day
+" Dong Zhuo had no more than three thousand men when he entered Luoyang, and feared that no one would respect them. Every four or five nights he sent them out in secret, and in the morning they marched back with flags and drums as if fresh troops had come from the west. No one in the city knew.
++ He Jin's Troops Absorbed
+* b3 Lü Bu Comes Over
+" Ding Yuan, Bearer of the Mace, had his army at Luoyang and treated his clerk Lü Bu with great favor. Dong Zhuo induced Lü Bu to kill him and took over his men. He made Lü Bu Commandant of Cavalry, trusted him greatly, and swore to be as father and son.
++ As Father and Son
+* b4 Scholars in Office
+" Dong Zhuo curbed himself and gave office to scholars. Xun Shuang became Minister of Works, men of the Proscriptions such as Chen Ji and Han Rong became ministers, and Cai Yong passed through three bureaus in three days. “His own favorites were given no high posts, only commands in the army.”
+1 Raise those long passed over | The Neglected Raised
+2 Put the old officers of Liang in the key posts | Old Officers in Key Posts
+* b5 The Small Coins
+" Dong Zhuo broke up the five-zhu coins and cast small ones, taking the bronze men, bells, Flying Lian and bronze horses of Luoyang and Chang'an for metal. The coins had no rims or characters and were awkward to use. Money fell, prices rose, and grain cost tens of thousands a measure.
+1 Break the old coins and cast small ones | Grain at Tens of Thousands | Bronze Men in the Furnace
+2 Keep the five-zhu coin | The Old Coin Kept
+* b6 The East in Arms
+" In the first month of 190 the provinces of the east all rose against Dong Zhuo, with Yuan Shao as leader and tens of thousands of men each. Dong Zhuo sent Xu Rong, Hu Zhen, Lü Bu and others to meet them and stayed at Luoyang himself.
++ The East Loses Heart
+- The League of the East
+* b7 The Battle of the Bian River
+" Cao Cao marched west to take Chenggao. On the Bian River at Xingyang he met Xu Rong and was beaten with heavy loss, and was himself hit by an arrow. Xu Rong also defeated Sun Jian east of Liang.
++ Victory on the Bian
+* b8 Heyang Ford
+" Wang Kuang camped at Heyang Ford to strike at Dong Zhuo. Dong Zhuo made a show of crossing at Pingyin, sent picked troops over in secret at Xiaoping, and took him in the rear. North of the ford almost all of Wang Kuang's men died.
++ The Secret Crossing
+* b9 Luoyang Burned
+" Because the armies of the east were strong, Dong Zhuo moved the Emperor to Chang'an and drove the millions of Luoyang after him. Horse and foot trampled them, and bodies filled the road. He “burned the palaces, temples, offices and houses, and within two hundred li nothing was left.”
++ The seat and the Emperor move to Chang'an, and the wealth of the tombs goes to the treasury
++ The Passes of Xiao and Han
+* b10 The Stand at Luoyang
+" Minister Yang Biao and Grand Commandant Huang Wan argued against the move: “To stir up the empire is very easy, to settle it very hard.” Dong Zhuo listens, stays at Luoyang, mends the walls, and sends his armored horse out of the pass to meet the east.
++ The defenders of Luoyang are strengthened
++ Out Through the Pass
+* b11 The Title of Shangfu
+" Dong Zhuo was Grand Preceptor, ranked above the princes, and wished to be called Shangfu, as the Duke of Tai had been. He asked Cai Yong, who said, “It should wait until the east is wholly settled and the Emperor has gone home; then let it be discussed.” Dong Zhuo let it drop.
+1 Take Cai Yong's advice and wait | The Title Deferred
+2 Take the title and the blue-canopied carriage | The Carriage That Scrapes the Sky
+* b12 The Fort of Ten Thousand Years
+" Dong Zhuo built a fort at Mei with walls seventy feet high and thick, called it the Fort of Ten Thousand Years, and stored grain for thirty. He said, “If I succeed, I shall hold the empire; if I fail, I can hold this and grow old here.”
++ Thirty Years of Grain
+* b13 The Thrown Halberd
+" Dong Zhuo was hard and quick to anger. Over some trifle he once threw a hand halberd at Lü Bu, who dodged it. Lü Bu was also in love with one of his maids and afraid of being found out. Uneasy, he went to Minister Wang Yun and told him.
+1 Forget the quarrel and reward him richly | The Quarrel Forgotten
+2 Take him off the guard and post him outside | New Men on the Guard
+3 Do nothing | Hard and Quick to Anger
+* b14 The Minister's Plot
+" In the fourth month of 192 Emperor Xian had recovered from an illness, and there was a great audience in Weiyang Palace. Wang Yun, Shisun Rui and Lü Bu had plotted together, and Li Su and others waited at the northern side gate in guards' uniforms for Dong Zhuo to come.
++ The Plot Uncovered
+- Wang Yun and Lü Bu strike at the northern side gate, and Li Jue and Guo Si take over what is left of the army
+- Chaos in Chang'an
+* b15 Three Camps Against the East
+" Dong Zhuo posted Dong Yue at Mianchi, Duan Wei at Huayin and Niu Fu at Anyi, spread the other generals through the counties to hold off the east, and went back inside the passes himself.
++ Three Camps in Sight
+== The Metropolitan Districts | Chang'an after 192, and the choice between Han and Dong
+* c1 Vengeance for Lord Dong
+" Li Jue and the rest meant to disband and go home. Jia Xu stopped them: “Lead your men west, gather troops as you go, and attack Chang'an to avenge Lord Dong. If it succeeds, serve the ruler and conquer the empire.” They agreed, and were over a hundred thousand when they reached Chang'an.
++ The Remnant of Liang
+* c2 Li Jue Against Guo Si
+" Li Jue, Guo Si and Fan Chou shared the government and distrusted one another. Li Jue killed Fan Chou and fought with Guo Si. One held the Emperor and the other the ministers, and tens of thousands died in Chang'an.
+1 Strike first and seize the Emperor | {…}Guo Si takes Pingyi and Hongnong for himself, and the two are at war | The Emperor as Hostage
+2 Exchange sons and divide the land | {…}Guo Si takes Pingyi, and the fighting stops | Sons Exchanged
+* c3 Famine in the Districts
+" A great drought came to the metropolitan districts. “A measure of grain cost five hundred thousand, of beans or wheat two hundred thousand; people ate one another, and white bones lay in heaps.” There had been several hundred thousand households when Dong Zhuo died, and in two years of plunder they were almost gone.
++ Gruel for the Hungry
+* c4 The Emperor Goes East
+" In 195 Zhang Ji came from Shan to make peace, and Emperor Xian begged to go home. After a dozen exchanges Li Jue allowed it. The carriages left Chang'an by Xinfeng and Huayin, and then the generals regretted it and gave chase.
+1 Let the Emperor go and see him off with honors | The Emperor Seen Off
+2 Keep the Emperor in Chang'an | The Emperor in the Districts
+* c5 Zhang Ji Seeks Food
+" In 196 Zhang Ji's men were hungry. He went south from Hongnong to attack Rang and was killed by an arrow, and his nephew Zhang Xiu took over his men. Liu Biao sent condolences and let them camp at Wan to guard the north.
++ The Northern Fence at Wan
+* c6 Duan Wei at Huayin
+" General Duan Wei at Huayin looked after the farming and did not plunder. “More than a thousand families came to him from all sides.” When the Emperor passed he supplied the imperial table and the ministers, and was faithful throughout.
++ No Plunder
+* z1 The Generals of Liang
+" The generals of Liang divide the districts and Hongnong among them under Li Jue and Duan Wei. Each keeps his own troops, and all resist the east together. The orders of the court do not run outside, but Guanzhong has some peace.
++ The generals of Liang govern in council and hold Guanzhong
++ Council of Generals
+* d1 The Mandate of Dong
+" Dong Zhuo has escaped and puts to death all who plotted with Wang Yun. He grows prouder, and his carriages and robes copy the Emperor's. Li Ru and others quietly collect prophecies that the Han is spent and that a new power must rise in the west.
++ Robes Like the Emperor's
+* d2 Kinsmen in Command
+" Dong Zhuo made his brother Dong Min General of the Left and his nephew Dong Huang Palace Attendant and Colonel of the Central Army, both with troops. All his kin stood at court. Even the small children had titles, the boys as marquises and the girls as ladies of estates.
++ Kinsmen in Command
+* d3 The Building of Chang'an
+" Chang'an had been burned bare in the time of the Red Eyebrows, and after the move the Emperor lived in the commandery offices. The Dong call up laborers from the districts and Longyou, rebuild palaces on the old foundations of Weiyang and Changle, and repair the Zhengbai Canal.
++ On the Foundations of Weiyang
+* d4 Scholars of the West
+" The great families of the east hate the Dong, who can employ only men of the west. They open schools at Chang'an and call in the sons of the old houses of Duling and Maoling to study the classics and administration beside the sons of the officers of Liang.
++ Scholars of the West
+* d5 The Debate on the Succession
+" The Dong have the officials discuss the succession. Some ministers plead illness, and some leave office and go east. The lords of the east renew their old league and send proclamations through the passes, and generals on the Liang frontier resent being left out.
++ The Ministers Cowed
+- Denounced on All Sides
+* z2 The House of Dong
+" Dong Zhuo takes the throne at Chang'an. Since he holds the land of Qin, the state is named Qin, and Emperor Xian becomes Prince of Hongnong. The historians record it plainly and soften nothing. The western commanderies are excused taxes for three years, and the people slowly come round.
++ The State of Qin
+* e1 Amends to the Han
+" Dong Zhuo had always respected Cai Yong, whose advice did some good. Warned by Wang Yun's plot, he listens now, ends the searches, pardons the proscribed, stops the opening of tombs, and asks to assist Emperor Xian until he comes of age, as the Duke of Zhou once did.
++ The Precedent of the Duke of Zhou
+* e2 Cai Yong's History
+" Cai Yong had once worked on the history of the Later Han in the Eastern Pavilion with Lu Zhi and Han Yue, and exile left it unfinished, with the plan of the “Ten Treatises” drawn up. Now he is allowed to complete it, and it is kept in the Orchid Terrace.
++ The History of Han Completed
+* e3 The Five-Zhu Coin Restored
+" Under the small coins the people went back to barter, and most of the shops of Guanzhong closed. Now the small coins are called in, five-zhu coins are struck again, the land tax is halved, and the refugees of the districts go home with seed and food.
++ Five-Zhu Again
+* e4 The Words of Huangfu Song
+" Dong Zhuo had long been at odds with Huangfu Song. As Grand Preceptor he asked whether Huangfu Song submitted now. If punishment ran wild, he answered, “the whole empire would be afraid, not only I.” Dong Zhuo was silent, and the two were reconciled.
+1 Give him the armies of Guanzhong | Reconciled with Huangfu Song
+2 Make him Grand Commandant without troops | Honor Without Power
+* e5 The Emperor Returns East
+" Cai Yong had said that the Emperor would return when the east was wholly settled. Now the Dong come out through Hangu Pass again, repair the temples and tombs of Luoyang, and take Emperor Xian to sacrifice there, while the provinces of the east watch.
++ Sacrifice at the Tombs
+* z3 Shangfu of the Han
+" With the Emperor back in the old capital the lords of the east send tribute one after another. Dong Zhuo receives the title Shangfu, returns the government to Emperor Xian, and holds Liang as a hereditary command. The historians, weighing the first part of his life and the last, praise and blame him equally.
++ The Han is preserved, and the Dong hold Liang from father to son
++ Shangfu
+== Guanzhong and Longyou | Liang, the passes and the campaigns beyond
+* f0 The West Knows War
+" Zheng Tai said of the strength of the west, “The western commanderies are used to war. They have fought the Qiang so often of late that even the women wear halberds, carry spears and sling bows and arrows. What then of the strong and the brave?”
++ The West Knows War
+* f1 The Qiang Come In
+" Many in Dong Zhuo's army were Qiang and loyal auxiliaries. “The bravest men left under Heaven are those of Bing and Liang, the Chuge of the Xiongnu, the auxiliaries of Huangzhong and the eight tribes of the Western Qiang,” and he had them all.
++ The Auxiliaries of Huangzhong
+* f2 Ma Teng and Han Sui
+" In 192 Han Sui and Ma Teng came to Chang'an with their men. Han Sui was made General Who Guards the West and sent back to Jincheng, and Ma Teng General Who Conquers the West with his camp at Mei. Later Ma Teng was refused grain, and they fought again.
+1 Give them titles and let them guard the west | The Western Fence
+2 March and take their men | Liang Absorbed
+* f3 The Old Canals
+" The Zhengguo and Bai canals once watered more than ten thousand qing between the Jing and the Wei: “Raise the spades and there are clouds, open the channel and there is rain.” Since the Qiang wars the dikes have fallen, and the grain of the districts cannot feed an army.
++ Channels for Rain
+* f4 The Commanderies of Longyou
+" In the three commanderies of Longyou, Hanyang, Longxi and Jincheng, Chinese and Qiang live side by side, and good horses and hard soldiers come from there. The Dong are of Lintao, and most of their men and their men's sons are from these parts.
++ Horses of Longyou
+* f5 The Four Commanderies West of the River
+" Emperor Wu of Han opened Wuwei, Zhangye, Jiuquan and Dunhuang to cut off the right arm of the Xiongnu. Since the Qiang wars the road has been closed, and the great families there choose their own administrators.
++ The Four Commanderies
+* f6 The Colonel at Turfan
+" As a young man Dong Zhuo was Wuji Colonel in the Western Regions. Now that the road is open again a colonel goes out to the wall of Gaochang with the staff of office, wins over Karasahr, Kucha and Kashgar, and brings the tribute missions back.
++ The Tribute Road Reopened
+* f7 Hanzhong
+" Hanzhong lies south of the Qinling, controls the Baoxie and Ziwu roads on the north, and is the gate of Ba and Shu on the south. Zhang Lu has cut the plank roads and killed the envoys of Han, and the Dong want the land to secure their southern side.
++ The Baoxie Road
+* f8 The Troops of Bing
+" Dong Zhuo was once named Governor of Bing and never took up the post. The soldiers of Bing are fierce, and Ding Yuan, Lü Bu and Zhang Liao all came from there. The Dong go north from Hedong to take Shangdang and Taiyuan and shut out the armies of Hebei.
++ Bing and Liang Together
+* f9 Out of the Pass Again
+" The lords of the east have turned on one another, and their league is long dead. The Dong have rested their men and stored their grain. They come out of Hangu again and take Xingyang and Chenliu first, to part the north of the river from the south.
++ Out of the Pass Again
+* f10 South of Jiange
+" King Huiwen of Qin took Sima Cuo's advice, annexed Ba and Shu, and grew rich and strong. With Hanzhong in hand the Dong go south by the old Golden Ox Road. The full storehouses of Shu can support the armies of the west.
++ The Storehouses of Shu
+* f11 The Generals Quarrel
+" The generals of Liang rose from the ranks, and none obeys another. As land and armies grow they fight over merit and towns, and some make secret terms with the enemy. The old officers would bring in the generals' sons as pages. Newer men ask that the commands be given up.
++ Sons at Court
+- Generals Estranged
+* z8 The West Takes All
+" Qin once conquered the six states from Guanzhong, and the founder of Han took the three Qin from Hanzhong and then the empire. From the strongholds of Guanzhong, Long, Ba and Shu the Dong come east and pacify the nine provinces, as others did before them.
+? Hold the number of commanderies required for unification
++ The West Takes All
+* z9 The State of Guanlong
+" The Dong shut Hangu and Dasan and hold the metropolitan districts, Longyou and the Hexi corridor. Qiang and Hu horsemen are their army and the silk road their living, and they contend no more with the east.
++ The Dong hold Guanlong, and the states of the Western Regions send tribute each year
++ The State of Guanlong
+V Dong Zhuo deposed one emperor and enthroned another, and the provinces of the east made this their reason to rise.
+V The young Emperor kept his throne, and Dong Zhuo styled himself his helper.
+V The palaces and temples of Luoyang were destroyed, and for decades the city was not what it had been.
+V Dong Zhuo did not move the capital, and Luoyang escaped the fire.
+V Dong Zhuo died at the northern side gate. The people sang and danced in the roads, and men and women sold jewels and clothes to buy wine and meat for the feast.
+V The generals of Liang held the metropolitan districts, and later most of their men went over to Ma Teng, Han Sui and Cao Cao.
+V The Dong founded the state of Qin, and Emperor Xian became Prince of Hongnong.
+V Dong Zhuo returned the government to Emperor Xian and ended his days at Mei with the title Shangfu.

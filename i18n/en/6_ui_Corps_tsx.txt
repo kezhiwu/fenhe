@@ -1,0 +1,6 @@
+540fa4b0	Famous Corps
+50dad7e3	{0} raised, {1} at most
+4d159daa	/{0} men
+adc052d3	Raise
+d0f11fc3	Raise the {0}
+66d40914	{0} men, forming a battalion of their own at the muster point

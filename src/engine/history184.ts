@@ -1,8 +1,9 @@
 // 184–190：黄巾之乱到群雄割据。正史为骨架，但不替谁送城：
 // 黄巾平定后按战功封赏一次（一到四处，自选去处），此后的大事只给机会——告急、缺主、人心、内应——城要自己去取。
 // 初平元年朝廷解体，各家打下的地方都留在手里，只有朝廷直辖的州郡各自为政。
+import { setOwner } from './land';
 import { cheng } from './units';
-import { ownerIn, scenarioById, type FacSpec } from '../data/scenarios';
+import { scenarioById, type FacSpec } from '../data/scenarios';
 import { active, addMod, alive, anfu, claim, type EventDef, hurtPct, largest, tellWorld as say } from './evkit';
 import { enlist, eraTechs, junOf, makeFaction, raise, raiseFrom, sitesFor, spawnArmy, transfer, postName } from './factions';
 import { kill } from './life';
@@ -124,7 +125,7 @@ export function partition(st: GameState) {
   // 朝廷：天子落入人手则名存实亡，否则守着司隶
   if (st.facs.han?.alive) {
     const H = st.facs.han;
-    for (const c of countiesOf(st, 'han')) if (!court || c.zhou !== '司隶') { c.owner = 'none'; c.core = 'none'; c.governor = undefined; c.siege = undefined; }
+    for (const c of countiesOf(st, 'han')) if (!court || c.zhou !== '司隶') { setOwner(st, c, 'none'); c.core = 'none'; c.governor = undefined; c.siege = undefined; }
     if (!court) {
       H.alive = false;
       st.armies = st.armies.filter((a) => a.fac !== 'han');
@@ -211,9 +212,9 @@ export function postsFor(st: GameState, f: FacId): { jun: string; ids: string[];
     if (ids.length) out.push({ jun, ids, note });
   };
   const byD = (l: string[]) => l.filter((j) => junOf(st, j, ['han']).length).sort((a, b) => dist(county(st, a), here) - dist(county(st, b), here));
-  add(HIST[f], '朝廷原议的去处');
-  add(byD(RICH)[0], '近处的富庶之地');
-  add(byD(FRONTIER)[0], '边郡，胡马在侧，也最易建功');
+  add(HIST[f], '朝廷原定的任所');
+  add(byD(RICH)[0], '邻近的富庶之地');
+  add(byD(FRONTIER)[0], '边郡，邻近胡马产地，亦易立军功');
   for (const j of byD(RICH).slice(1)) { if (out.length >= 3) break; add(j, '户口殷实'); }
   return out.slice(0, 3);
 }
@@ -226,10 +227,10 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 184, 2) && st.facs.huangjin.ruler === 'zhangjiao' && active(st, 'zhangjiao', 'huangjin'),
     make: () => ({
       title: '大贤良师病逝', portrait: '张角',
-      body: '张角在广宗病死。帐外数万人头裹黄巾，跪在雨里诵他传下的《太平经》，声音越来越低。张梁、张宝红着眼睛走出来，等你拿主意：瞒，还是不瞒？往哪里去？',
+      body: '张角病死于广宗，数万信众跪诵《太平经》致哀。汉军围城未解，张梁、张宝请示：是否公布死讯，以及由何人统领余众。',
       options: [
-        { id: 'ok', label: '发丧誓师：黄天当立，死战不降', effects: ['由张梁或张宝继位', '全军士气 +5', '汉军知主将已死，一年内攻势 +10%'] },
-        { id: 'hide', label: '秘不发丧，照常升帐', effects: ['由张梁或张宝继位', '军心暂稳；日后难免走漏风声：名望 −5'] },
+        { id: 'ok', label: '发丧誓师：黄天当立，死战不降', effects: ['由张梁或张宝继位', '全军士气 +5', '汉军得知主将已死，一年内攻势 +10%'] },
+        { id: 'hide', label: '秘不发丧，照常升帐', effects: ['由张梁或张宝继位', '军心暂稳；死讯日后泄露时，名望 −5'] },
         { id: 'san', label: '化整为零，散入乡里传道', effects: ['由张梁或张宝继位', '兵员 +8 营', '全军士气 −15'] },
       ],
     }),
@@ -243,7 +244,7 @@ export const HISTORY184: EventDef[] = [
         if (opt === 'ok' && alive(st, 'han')) addMod(st, 'han', 'att+', '乘丧进讨', 4);
         if (opt === 'hide') F.prestige = Math.max(0, F.prestige - 5);
         if (opt === 'san') F.manpower += 8;
-      } else say(st, '张角病死', '黄巾首领张角病死于广宗，皇甫嵩开棺斩尸，把首级送往洛阳。黄巾余众由张梁、张宝统领，声势大减。', '张角');
+      } else say(st, '张角病死', '黄巾首领张角病死于广宗。皇甫嵩开棺戮尸，将首级送往洛阳。黄巾余众由张梁、张宝统领，声势大减。', '张角');
     },
   },
   // —— 中平元年秋：奉诏从征，往哪一路 ——
@@ -253,10 +254,10 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 184, 2) && alive(st, 'huangjin') && alive(st, 'han'),
     make: (st, f) => ({
       title: '两路告急', portrait: ruler(st, f)?.name,
-      body: '入秋以来，两路都在催兵。河北这边，张角新死，张梁、张宝仍守着广宗、下曲阳，皇甫嵩要趁势合围；南阳那边，黄巾据宛城死守，朱儁攻了两个月不下，朝中已有人说他养寇。你手里这点人马，去哪一路都算一份力；也有乡老来劝：流民遍地，不如先收拢起来。',
+      body: '入秋以来，朝廷两路征兵。河北方面，张角病死，张梁、张宝仍据广宗、下曲阳，皇甫嵩拟趁势合围；南阳方面，黄巾据守宛城，朱儁围攻两月未克，朝中已有非议。各地流民亦众，可就近收编。',
       options: [
-        { id: 'north', label: '北上广宗，助皇甫嵩', effects: ['主力开赴广宗城外', '记一功（日后论功行赏）', '名望 +4，兵马略有折损'] },
-        { id: 'south', label: '南下宛城，助朱儁', effects: ['主力开赴宛城城外', '记一功（日后论功行赏）', '名望 +4，兵马略有折损'] },
+        { id: 'north', label: '北上广宗，助皇甫嵩', effects: ['主力开赴广宗城外', '记功一次（计入日后论功）', '名望 +4，兵马略有折损'] },
+        { id: 'south', label: '南下宛城，助朱儁', effects: ['主力开赴宛城城外', '记功一次（计入日后论功）', '名望 +4，兵马略有折损'] },
         { id: 'folk', label: '就地收拢流民，编练成军', effects: ['主力加兵 2 营', '大义 +4', '不记战功'] },
       ],
     }),
@@ -274,7 +275,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_huangtian',
     who: (st) => (alive(st, 'huangjin') && st.player !== 'huangjin' ? 'huangjin' : null),
     when: (st) => at(st, 184, 3) && alive(st, 'han'),
-    make: () => ({ title: '黄巾主力覆灭', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '黄巾主力覆灭', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const lost = countiesOf(st, 'huangjin').map((c) => c.id);
       for (const [id, how] of [['zhangliang', '战死于广宗'], ['zhangbao', '战死于下曲阳'], ['zhaohong', '战死于宛城'], ['hanzhong', '降后被杀'], ['sunzhong', '战死于宛城'], ['bocai', '败死于阳翟'], ['pengtuo', '战死于西华'], ['buji', '被擒于仓亭'], ['zhangmancheng', '战死于宛城']] as const) {
@@ -294,7 +295,7 @@ export const HISTORY184: EventDef[] = [
         for (const k of Object.keys(st.rels)) if (k.split('|').includes('huangjin')) { st.rels[k].war = false; st.rels[k].ally = false; }
       }
       log(st, '皇甫嵩破张梁于广宗、斩张宝于下曲阳，朱儁克宛城，黄巾主力覆灭');
-      say(st, '黄巾主力覆灭', `十月，皇甫嵩趁夜出兵，在广宗大破张梁，斩首三万，投河而死者五万。十一月又在下曲阳斩杀张宝。朱儁也攻克了宛城。余党散入山谷，日后还会复起。${got.length ? `你正围着的${got.join('、')}开城请降，归你镇守。` : ''}`, '皇甫嵩', got.length ? [`得${got.join('、')}`] : [], got.length > 0);
+      say(st, '黄巾主力覆灭', `十月，皇甫嵩乘夜出兵，于广宗大破张梁，斩首三万，投河而死者五万；十一月，于下曲阳斩张宝。朱儁亦攻克宛城。余党散入山谷，日后仍有复起。${got.length ? `本军所围的${got.join('、')}开城请降，归本军镇守。` : ''}`, '皇甫嵩', got.length ? [`得${got.join('、')}`] : [], got.length > 0);
     },
   },
   {
@@ -303,11 +304,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 184, 3) && alive(st, 'han'),
     make: (st) => ({
       title: '官军大至', portrait: '皇甫嵩',
-      body: '朝廷倾天下之兵来讨：皇甫嵩、朱儁、卢植诸将合兵，昼夜攻城。广宗、下曲阳首当其冲。营中三种说法，各有人跪着请命。',
+      body: '朝廷调集大军来攻，皇甫嵩、朱儁、卢植诸将合兵，昼夜攻城，广宗、下曲阳首当其冲。营中对去留意见不一：死战、西入太行、遣使请降，各有主张者。',
       options: [
-        { id: 'fight', label: '黄天当立，死战到底', effects: ['你的军团士气 +10', '汉军一年内攻势 +10%'] },
-        { id: 'hill', label: '弃平原，入太行，与张燕合兵', disabled: alive(st, 'zhangyan') ? undefined : '张燕已不在了', effects: ['与张燕同盟，得他两营兵', '守城不易：两年内进攻 −10%，军粮省两成', '名望 −5'] },
-        { id: 'plead', label: '遣使请降，求一条活路', effects: ['成为汉室附庸，与朝廷罢兵', '大义 +15，名望 −15', '张氏旧部不平：众将忠诚 −10'] },
+        { id: 'fight', label: '黄天当立，死战到底', effects: ['各军团士气 +10', '汉军一年内攻势 +10%'] },
+        { id: 'hill', label: '弃平原，入太行，与张燕合兵', disabled: alive(st, 'zhangyan') ? undefined : '张燕势力已不存在', effects: ['与张燕同盟，得他两营兵', '利守不利攻：两年内进攻 −10%，军粮消耗 −20%', '名望 −5'] },
+        { id: 'plead', label: '遣使请降，以求保全', effects: ['成为汉室附庸，与朝廷罢兵', '大义 +15，名望 −15', '张氏旧部不满：众将忠诚 −10'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -318,7 +319,7 @@ export const HISTORY184: EventDef[] = [
       } else if (opt === 'hill') {
         const r = rel(st, f, 'zhangyan'); r.ally = true; r.war = false; r.opinion = Math.max(r.opinion, 60);
         const a = largest(st, f); if (a) a.inf += 2;
-        addBuff(st, F, 'x_taihang', '据太行之险', { att: -0.1, def: 0.15, abroad: -0.2 }, 8);
+        addBuff(st, F, 'x_taihang', '太行据险', { att: -0.1, def: 0.15, abroad: -0.2 }, 8);
         F.prestige = Math.max(0, F.prestige - 5);
       } else {
         F.rebel = false; F.overlord = 'han'; F.vassalSince = st.turn;
@@ -334,14 +335,14 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_liangzhou',
     who: world,
     when: (st) => at(st, 184, 3) && !alive(st, 'hansui'),
-    make: () => ({ title: '凉州之乱', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '凉州之乱', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const ok = raise(st, spec('hansui', { name: '凉州叛军', ruler: 'beigongboyu', rebel: true, capital: 'jincheng' }), {
         sites: [...hanSites(st, ['jincheng']), 'huangzhong'], from: ['han', 'none'], officers: ['bianzhang', 'hansui'],
         armies: [['hansui', 'beigongboyu', 'jincheng', 2, 3, 0], ['hansui', 'bianzhang', 'jincheng', 2, 1, 0], ['hansui', 'hansui', 'huangzhong', 1, 2, 0]],
         wars: ['han', ...vassalsOfHan(st).map((F) => F.id)],
       });
-      if (ok) say(st, '凉州之乱', '湟中归附的胡人北宫伯玉与先零羌造反，劫持凉州名士边章、韩遂为首领，杀护羌校尉、金城太守，攻掠长安一带。朝廷又多了一路叛军。', '韩遂', [], st.player === 'dong');
+      if (ok) say(st, '凉州之乱', '湟中归附的胡人北宫伯玉与先零羌起兵，劫持凉州名士边章、韩遂为首领，杀护羌校尉与金城太守，攻掠三辅。朝廷再添一路叛军。', '韩遂', [], st.player === 'dong');
     },
   },
   // —— 中平二年春：论功行赏。整个剧本只封这一次 ——
@@ -353,10 +354,10 @@ export const HISTORY184: EventDef[] = [
       const F = st.facs[f], m = merit(st, f), ps = postsFor(st, f), n = postSize(m);
       return {
         title: '论功行赏', portrait: '皇甫嵩', data: Object.fromEntries(ps.map((p, i) => ['p' + i, p.ids.join(',')])),
-        body: `黄巾主力已破，朝廷论功：皇甫嵩为左车骑将军，朱儁为右车骑将军。轮到你时，尚书翻开簿册：胜仗${F.wins}场，攻下${F.caps}处，${m >= 11 ? '功在诸将之上' : m >= 7 ? '功次甚高' : m >= 3 ? '略有斩获' : '仅录微劳'}，可授${['', '一处', '两处', '三处', '四处'][n]}地方。去哪里上任，可以自己开口；朝廷往后再没有这样的恩典，要地盘，得靠自己。`,
+        body: `黄巾主力已破，朝廷论功行赏：皇甫嵩为左车骑将军，朱儁为右车骑将军。本军胜仗${F.wins}场，攻取${F.caps}处，${m >= 11 ? '功在诸将之上' : m >= 7 ? '功次甚高' : m >= 3 ? '略有斩获' : '仅录微劳'}，可授${['', '一处', '两处', '三处', '四处'][n]}地方，任所可自行择定。此为朝廷最后一次大规模授官，日后扩地须凭自力。`,
         options: [
           ...ps.map((p, i) => ({ id: 'p' + i, label: `领命出任${postName(st, p.ids)}`, effects: [`得${p.ids.map((id) => county(st, id).name).join('、')}`, p.note] })),
-          { id: 'no', label: '辞官不受，愿以白身报国', effects: ['名望 +20，大义 +8', '四方豪杰慕名来投：主力加兵 3 营，钱 +100', '仍无寸土'] },
+          { id: 'no', label: '辞官不受，愿以白身报国', effects: ['名望 +20，大义 +8', '四方豪杰来投：主力加兵 3 营，钱 +100', '仍无寸土'] },
         ],
       };
     },
@@ -383,11 +384,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => between(st, T(185, 1), T(186, 3)) && st.facs.liubei.ruler === 'liubei' && st.facs.liubei.overlord === 'han' && String(st.flags.post_liubei ?? '').split(',').some((id) => id && county(st, id).owner === 'liubei'),
     make: (st) => ({
       title: '鞭督邮', portrait: '张飞',
-      body: '朝廷下诏：凡因军功当上地方官的，一律裁汰。督邮来到你的任所，称病不见，意在索贿。' + (active(st, 'zhangfei', 'liubei') ? '张飞大怒，把督邮绑在县前马桩上，折柳条鞭打。' : '') + '（《三国志》记作刘备亲自鞭杖二百，《演义》改成张飞。）',
+      body: '朝廷下诏，凡因军功授官的地方长吏一律裁汰。督邮抵达本县，称病不见，意在索贿。' + (active(st, 'zhangfei', 'liubei') ? '张飞大怒，将督邮缚于县前马桩，折柳条鞭打。' : '') + '（据《三国志》，鞭杖督邮者为刘备本人；《三国演义》改作张飞。）',
       options: [
-        { id: 'whip', label: '解下印绶，挂在督邮颈上，弃官而去', effects: ['论功所得的地方归还朝廷', '名望 +15，大义 +5', '义勇随行：主力加兵 2 营；张飞忠诚 +10'] },
-        { id: 'bear', label: '忍下这口气，花钱打点', effects: ['保住任所', '钱 −40，大义 −5', '张飞忠诚 −5'] },
-        { id: 'argue', label: '上书自陈军功，请朝廷查验', effects: ['一半可能：保住任所，名望 +8', '一半可能：被斥为狡辩，任所照样收回'] },
+        { id: 'whip', label: '解印绶系督邮之颈，弃官而去', effects: ['论功所得地方归还朝廷', '名望 +15，大义 +5', '义勇随行：主力加兵 2 营；张飞忠诚 +10'] },
+        { id: 'bear', label: '隐忍不发，以财货打点', effects: ['保住任所', '钱 −40，大义 −5', '张飞忠诚 −5'] },
+        { id: 'argue', label: '上书自陈军功，请求查验', effects: ['五成可能：保住任所，名望 +8', '五成可能：陈请被驳，任所照旧收回'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -422,7 +423,7 @@ export const HISTORY184: EventDef[] = [
       for (const k of Object.keys(st.rels)) if (k.split('|').includes('zhangyan')) st.rels[k].ally = false;
       rel(st, 'zhangyan', 'han').opinion = 20;
       log(st, '张燕遣使乞降，拜平难中郎将，领河北诸山谷事');
-      say(st, '张燕降汉', '黑山张燕号称部众百万，朝廷无力征讨。张燕遣使请降，被拜为平难中郎将，还能向朝廷举荐人才。', '张燕');
+      say(st, '张燕降汉', '黑山张燕号称部众百万，朝廷无力征讨。张燕遣使请降，受拜平难中郎将，并获准向朝廷举荐人才。', '张燕');
     },
   },
   // —— 中平二年秋：征凉州 ——
@@ -432,11 +433,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 185, 2) && alive(st, 'han') && alive(st, 'hansui'),
     make: (st, f) => ({
       title: '西征凉州', portrait: '张温',
-      body: '边章、韩遂引数万骑犯三辅，烧到了园陵近旁。朝廷拜张温为车骑将军，发诸郡兵十余万西征，点名要你从军。此去陇西千里，羌胡骑兵来去如风；可是满朝公卿都看着这一仗。',
+      body: '边章、韩遂率数万骑进犯三辅，逼近园陵。朝廷拜张温为车骑将军，发诸郡兵十余万西征，本军亦在征调之列。陇西路远，羌胡骑兵行动迅速，朝中对此战极为关注。',
       options: [
-        { id: 'go', label: '领兵从征，与诸将同进美阳', effects: ['名望 +10', '得马 6，兵马折损一成', ...(alive(st, 'dong') && f !== 'dong' ? ['在军中与董卓共事：好感 +10'] : [])] },
-        { id: 'plan', label: '献计：断其粮道，不与争锋', effects: ['谋略出众者名望 +12，否则 +3', '兵马无损'] },
-        { id: 'stay', label: '称本处未安，不赴征调', effects: ['大义 −4', '所据诸城民心 +6'] },
+        { id: 'go', label: '领兵从征，与诸将同进美阳', effects: ['名望 +10', '得马 6，兵力折损一成', ...(alive(st, 'dong') && f !== 'dong' ? ['与董卓同军共事：好感 +10'] : [])] },
+        { id: 'plan', label: '献策：断其粮道，避免决战', effects: ['有善谋之士者名望 +12，否则 +3', '兵马无损'] },
+        { id: 'stay', label: '称本地未安，不赴征调', effects: ['大义 −4', '所据诸城民心 +6'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -451,7 +452,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_shixie',
     who: world,
     when: (st) => at(st, 187, 0) && alive(st, 'han') && !alive(st, 'shixie'),
-    make: () => ({ title: '士燮守交趾', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '士燮守交趾', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => { raiseFrom(st, S190(), 'shixie', { overlord: 'han', sites: hanSites(st, ['jiaozhi']) }); },
   },
   // —— 中平四年：韩遂杀边章、北宫伯玉；马腾、王国起兵 ——
@@ -459,7 +460,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_liangzhou2',
     who: world,
     when: (st) => at(st, 187, 1),
-    make: () => ({ title: '凉州再乱', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '凉州再乱', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const H = st.facs.hansui;
       if (H?.alive && active(st, 'hansui', 'hansui') && H.ruler !== 'hansui') {
@@ -471,7 +472,7 @@ export const HISTORY184: EventDef[] = [
         armies: [['mateng', 'mateng', 'hanyang', 2, 3, 0], ['mateng', 'wangguo', 'hanyang', 2, 1, 0]],
         wars: ['han', ...vassalsOfHan(st).map((F) => F.id)], allies: alive(st, 'hansui') ? ['hansui'] : [],
       });
-      say(st, '凉州再乱', `韩遂杀了边章、北宫伯玉，吞并其众。${ok ? '凉州刺史耿鄙前去讨伐，兵败身死；他手下的司马马腾也反了，与韩遂共推汉阳人王国为首，劫掠长安一带。' : ''}`, '马腾', [], st.player === 'dong');
+      say(st, '凉州再乱', `韩遂杀边章、北宫伯玉，兼并其众。${ok ? '凉州刺史耿鄙率兵讨伐，兵败身死；其军司马马腾亦反，与韩遂共推汉阳人王国为首，劫掠三辅。' : ''}`, '马腾', [], st.player === 'dong');
     },
   },
   // —— 中平四年：张纯、张举引乌桓反 ——
@@ -479,14 +480,14 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_zhangchun',
     who: (st) => (alive(st, 'wuhuan') && st.player !== 'wuhuan' ? 'wuhuan' : null),
     when: (st) => at(st, 187, 2) && alive(st, 'han'),
-    make: () => ({ title: '张纯之乱', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '张纯之乱', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const W = st.facs.wuhuan;
       W.overlord = undefined;
       makeWar(st, 'wuhuan', 'han');
       for (const F of vassalsOfHan(st)) makeWar(st, 'wuhuan', F.id);
       log(st, '张纯、张举引乌桓丘力居反，张举自称天子');
-      say(st, '张纯之乱', '前中山相张纯与泰山太守张举，勾结乌桓首领丘力居造反，劫掠青、徐、幽、冀四州。张举竟自称天子。公孙瓒以骑都尉身份领兵征讨。', '丘力居');
+      say(st, '张纯之乱', '前中山相张纯与前泰山太守张举联合乌桓首领丘力居起兵，劫掠青、徐、幽、冀四州，张举自称天子。朝廷命骑都尉公孙瓒领兵征讨。', '丘力居');
     },
   },
   // —— 中平五年：石门之战（公孙瓒） ——
@@ -496,11 +497,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 188, 0) && rel(st, 'gongsunzan', 'wuhuan').war && st.facs.gongsunzan.ruler === 'gongsunzan',
     make: () => ({
       title: '石门之战', portrait: '公孙瓒',
-      body: '你在属国石门大破张纯，夺回被掠的百姓。敌军丢下妻子儿女，翻过边塞往北逃去。白马义从个个请战，说再追三日，就能把丘力居的首级带回来。只是塞外大雪将至，粮车还在三百里外。',
+      body: '公孙瓒于属国石门大破张纯，夺回被掠百姓，敌军弃妻子越塞北走。白马义从请求继续追击。塞外大雪将至，粮车尚在三百里外。',
       options: [
         { id: 'chase', label: '出塞穷追', effects: ['乌桓各军折损三成，名望 +12', '六成可能：反被围于管子城，主力折损三成'] },
-        { id: 'stop', label: '见好就收，安置百姓', effects: ['名望 +6', '兵员 +4 营，所据诸城民心 +5'] },
-        { id: 'talk', label: '放还俘虏，与丘力居通好', effects: ['与乌桓罢兵，好感 +35', '得马 8', '朝中有人非议：大义 −4'] },
+        { id: 'stop', label: '收兵，安置百姓', effects: ['名望 +6', '兵员 +4 营，所据诸城民心 +5'] },
+        { id: 'talk', label: '放还俘虏，与丘力居通好', effects: ['与乌桓罢兵，好感 +35', '得马 8', '朝中有所非议：大义 −4'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -525,10 +526,10 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 187, 3) && hanSites(st, ['changsha']).length > 0,
     make: (st, f) => ({
       title: '长沙告急', portrait: ruler(st, f)?.name,
-      body: '长沙人区星自称将军，聚众万余，攻陷城邑，周朝、郭石在零陵、桂阳响应。朝中没有人愿意去：路远，水土恶，兵又少。诏书只写了一句——能平长沙者，即为长沙太守。',
+      body: '长沙人区星自称将军，聚众万余攻陷城邑，周朝、郭石于零陵、桂阳响应。荆南路远兵少，朝中无人请行。诏书许诺：平定长沙者，授长沙太守。',
       options: [
-        { id: 'go', label: '请命南下，亲自讨贼', effects: ['主力开赴长沙城外；长沙诸城已不归朝廷管，要自己打下来', '宣称长沙，两年内进攻 +10%、围城 +25%', '名望 +5'] },
-        { id: 'praise', label: f === 'sunce' ? '举荐别人' : '举荐孙坚', effects: ['名望 +4，大义 +2', ...(f !== 'sunce' && alive(st, 'sunce') ? ['孙坚领兵南下，与你好感 +25'] : [])] },
+        { id: 'go', label: '请命南下，亲自讨贼', effects: ['主力开赴长沙城外；长沙诸城已脱离朝廷，须自行攻取', '宣称长沙，两年内进攻 +10%、围城 +25%', '名望 +5'] },
+        { id: 'praise', label: f === 'sunce' ? '举荐别人' : '举荐孙坚', effects: ['名望 +4，大义 +2', ...(f !== 'sunce' && alive(st, 'sunce') ? ['孙坚领兵南下，好感 +25'] : [])] },
         { id: 'mercy', label: '上书请免荆南赋税，以安民心', effects: ['大义 +6', '钱 −30（打点中官）'] },
       ],
     }),
@@ -555,9 +556,9 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_taoqian',
     who: world,
     when: (st) => at(st, 187, 3) && alive(st, 'han') && !alive(st, 'taoqian'),
-    make: () => ({ title: '陶谦刺徐州', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '陶谦刺徐州', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
-      if (raiseFrom(st, S190(), 'taoqian', { overlord: 'han' })) say(st, '陶谦刺徐州', '徐州黄巾复起，朝廷以陶谦为徐州刺史。陶谦到任，击破黄巾，以臧霸、孙观为将，徐州暂安。', '陶谦');
+      if (raiseFrom(st, S190(), 'taoqian', { overlord: 'han' })) say(st, '陶谦刺徐州', '徐州黄巾复起，朝廷以陶谦为徐州刺史。陶谦到任后击破黄巾，任用臧霸、孙观为将，徐州暂告安定。', '陶谦');
     },
   },
   // —— 中平五年：白波、废史立牧、羌渠被杀、青州黄巾、宋建 ——
@@ -565,7 +566,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_baibo',
     who: world,
     when: (st) => at(st, 188, 0) && !alive(st, 'baibo'),
-    make: () => ({ title: '白波起事', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '白波起事', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const from = ['han', 'none', ...(st.player === 'dong' ? [] : ['dong'])];
       const ok = raiseFrom(st, S190(), 'baibo', { from, wars: ['han', ...vassalsOfHan(st).map((F) => F.id)] });
@@ -576,12 +577,12 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_mu',
     who: world,
     when: (st) => at(st, 188, 1) && alive(st, 'han'),
-    make: () => ({ title: '废史立牧', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '废史立牧', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const got: string[] = [];
       if (!alive(st, 'liuzhang') && raiseFrom(st, S190(), 'liuzhang', { overlord: 'han' })) got.push('刘焉为益州牧');
       if (!alive(st, 'liuyu') && raiseFrom(st, S190(), 'liuyu', { overlord: 'han' })) got.push('刘虞为幽州牧');
-      if (got.length) say(st, '废史立牧', `太常刘焉建议：四方盗贼蜂起，是因为刺史权轻，应改设州牧，选有声望的重臣担任。朝廷采纳：${got.join('，')}。州牧手握一州军政，日后群雄割据，便由此开始。`, '刘焉');
+      if (got.length) say(st, '废史立牧', `太常刘焉认为，四方叛乱频起，原因在于刺史权轻，建议改设州牧，由有声望的重臣出任。朝廷采纳其议：${got.join('，')}。州牧总揽一州军政，群雄割据之势由此开端。`, '刘焉');
     },
   },
   {
@@ -592,11 +593,11 @@ export const HISTORY184: EventDef[] = [
       const c = countiesOf(st, f)[0] ?? county(st, largest(st, f)?.loc ?? st.facs[f].capital);
       return {
         title: '废史立牧', portrait: '刘焉', data: { z: c.zhou },
-        body: `太常刘焉上书：四方盗贼蜂起，是因为刺史权轻，应改设州牧。朝廷采纳，刘焉、刘虞各领一州。你也有人在洛阳走动，带话说：${c.zhou}还没有定人，只要肯花钱、有名望，未必不能争一争。州牧的印绶只是一张名分，城里的人认不认，要看你自己的本事。`,
+        body: `太常刘焉上书，认为四方叛乱频起在于刺史权轻，应改设州牧。朝廷采纳，刘焉、刘虞各领一州，${c.zhou}人选未定。州牧之任可凭财力与名望争取，但仅为名分，州中诸城是否归附仍取决于实力。`,
         options: [
           { id: 'bid', label: `使钱求领${c.zhou}`, effects: ['钱 −150，大义 −3', `宣称${c.zhou}最富的三个郡`, `三年内在${c.zhou}招抚更易成`] },
-          { id: 'praise', label: '力陈州牧权重难制，请罢此议', effects: ['大义 +8，名望 +5', '朝廷不听，但士人记住了你的名字'] },
-          { id: 'none', label: '不争虚名，埋头经营', effects: ['所据诸城民心 +5', '钱 +40'] },
+          { id: 'praise', label: '力陈州牧权重难制，请罢此议', effects: ['大义 +8，名望 +5', '朝廷未予采纳，但士林称许'] },
+          { id: 'none', label: '不争名位，专务经营', effects: ['所据诸城民心 +5', '钱 +40'] },
         ],
       };
     },
@@ -616,13 +617,13 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_qiangqu',
     who: (st) => (alive(st, 'xiongnu') && st.player !== 'xiongnu' ? 'xiongnu' : null),
     when: (st) => at(st, 188, 1) && active(st, 'qiangqu', 'xiongnu') && active(st, 'yufuluo', 'xiongnu'),
-    make: () => ({ title: '羌渠被杀', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '羌渠被杀', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const X = st.facs.xiongnu;
       X.heir = 'yufuluo';
       kill(st, char(st, 'qiangqu')!, '为国人所杀');
       X.overlord = undefined;
-      say(st, '羌渠被杀', '朝廷屡次征发南匈奴兵帮助平叛，匈奴人怕出兵没完没了，杀了单于羌渠。其子於夫罗留在汉地，自立为单于，与白波各部往来劫掠。', '於夫罗');
+      say(st, '羌渠被杀', '朝廷屡次征发南匈奴兵助战，匈奴部众忧虑征发无已，杀单于羌渠。其子於夫罗滞留汉地，自立为单于，与白波各部共同劫掠。', '於夫罗');
     },
   },
   // —— 中平五年秋：西园八校尉 ——
@@ -632,10 +633,10 @@ export const HISTORY184: EventDef[] = [
     when: (st, f) => at(st, 188, 2) && alive(st, 'han') && st.facs[f].prestige >= 20,
     make: (st, f) => ({
       title: '西园八校尉', portrait: ruler(st, f)?.name,
-      body: `灵帝设西园八校尉，以宦官蹇硕为上军校尉，统领诸将。袁绍为中军校尉，${f === 'cao' ? '你为典军校尉' : '名单上还空着一个位子，有人提了你的名字'}，同列的还有鲍鸿、淳于琼等。入列，便是天子近臣；可是替宦官站队，天下人也都看得见。`,
+      body: `灵帝设西园八校尉，以宦官蹇硕为上军校尉，统领诸将。袁绍为中军校尉，${f === 'cao' ? '曹操为典军校尉' : '尚有一席空缺，朝中有人举荐本方'}，同列者另有鲍鸿、淳于琼等。入列者可接近天子，但亦将被视为依附宦官。`,
       options: [
-        { id: 'take', label: '受命入列，结交诸校尉', effects: ['名望 +8', '日后与袁绍、鲍信相见，好感 +15'] },
-        { id: 'buy', label: '走蹇硕的门路，多领一部禁军', effects: ['钱 −80，大义 −5', '主力加兵 2 营、骑 1 营'] },
+        { id: 'take', label: '受命入列，结交诸校尉', effects: ['名望 +8', '日后与袁绍、鲍信好感 +15'] },
+        { id: 'buy', label: '交结蹇硕，多领一部禁军', effects: ['钱 −80，大义 −5', '主力加兵 2 营、骑 1 营'] },
         { id: 'home', label: '辞以边事，归镇练兵', effects: ['大义 +2', '全军士气 +15'] },
       ],
     }),
@@ -650,7 +651,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_qingzhou',
     who: world,
     when: (st) => at(st, 188, 2),
-    make: () => ({ title: '青州黄巾', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '青州黄巾', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const sites = [...hanSites(st, ['lean']), ...['yangan'].filter((id) => ['han', 'none'].includes(county(st, id).owner))];
       if (alive(st, 'huangjin')) {
@@ -666,7 +667,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_songjian',
     who: world,
     when: (st) => at(st, 188, 3) && !alive(st, 'songjian'),
-    make: () => ({ title: '河首平汉王', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '河首平汉王', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const from = ['han', 'none', ...(st.player === 'hansui' ? [] : ['hansui'])];
       if (raiseFrom(st, S190(), 'songjian', { from, wars: alive(st, 'han') ? ['han'] : [] })) log(st, '宋建在枹罕自号河首平汉王，改元，置百官');
@@ -677,7 +678,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_zhangchun_end',
     who: (st) => (alive(st, 'wuhuan') && st.player !== 'wuhuan' ? 'wuhuan' : null),
     when: (st) => at(st, 189, 0) && alive(st, 'han') && rel(st, 'wuhuan', 'han').war,
-    make: () => ({ title: '张纯授首', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '张纯授首', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       for (const o of ['han', ...vassalsOfHan(st).map((F) => F.id)]) if (o !== st.player && o !== 'wuhuan') { endWar(st, 'wuhuan', o); rel(st, 'wuhuan', o).truce = 8; }
       st.facs.wuhuan.overlord = 'han';
@@ -689,7 +690,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_lingdi',
     who: world,
     when: (st) => at(st, 189, 1) && alive(st, 'han') && st.facs.han.ruler === 'lingdi',
-    make: () => ({ title: '灵帝崩', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '灵帝崩', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const H = st.facs.han;
       if (active(st, 'shaodi', 'han')) H.heir = 'shaodi';
@@ -703,12 +704,12 @@ export const HISTORY184: EventDef[] = [
     who: (st) => mine(st),
     when: (st) => at(st, 189, 1) && alive(st, 'han') && active(st, 'hejin'),
     make: (st, f) => ({
-      title: '大将军的密信', portrait: '何进',
-      body: `灵帝驾崩，少帝年幼。大将军何进要诛宦官，何太后不许，他便想召外兵进京，吓一吓太后。密信也送到了你手里。${f === 'dong' ? '你上表说：“臣率众就道，如律令。”' : '陈琳、曹操都说：几个宦官，一个狱吏就够了，何必召外将？'}信使在门外等着回话。`,
+      title: '大将军密信', portrait: '何进',
+      body: `灵帝驾崩，少帝年幼。大将军何进欲诛宦官，何太后不许，遂密召各地将领率兵入京，以向太后施压。密信已送达本镇，使者等候答复。${f === 'dong' ? '董卓上书称：“今臣辄鸣钟鼓如洛阳，请收让等，以清奸秽。”' : '陈琳、曹操均持异议，认为诛除宦官仅需一名狱吏，不必召外将。'}`,
       options: [
-        { id: 'go', label: '即日点兵，开赴洛阳', effects: ['主力开到洛阳近旁', '入秋若洛阳有变，你就在场'] },
-        ...(f === 'dong' ? [] : [{ id: 'advise', label: '回信力劝：诛首恶即可，勿召外兵', effects: ['大义 +4', '谋略越高，越可能劝住何进；劝住了，董卓便进不了京'] }]),
-        { id: 'watch', label: '按兵不动，整顿本处', effects: ['粮 +60，全军士气 +8', ...(f === 'dong' ? ['洛阳之事与你无涉'] : [])] },
+        { id: 'go', label: '即日点兵，开赴洛阳', effects: ['主力进至洛阳附近', '入秋若洛阳有变，可就近介入'] },
+        ...(f === 'dong' ? [] : [{ id: 'advise', label: '回信力劝：仅诛首恶，勿召外兵', effects: ['大义 +4', '谋略越高，劝阻成功的可能越大；若成功，董卓不入京'] }]),
+        { id: 'watch', label: '按兵不动，整顿本地', effects: ['粮 +60，全军士气 +8', ...(f === 'dong' ? ['不介入洛阳之变'] : [])] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -718,8 +719,8 @@ export const HISTORY184: EventDef[] = [
       else if (opt === 'advise') {
         legit(st, f, 4);
         const w = Math.max(...st.chars.filter((c) => c.fac === f && c.status === 'active').map((c) => c.wit));
-        if (rand(st) < 0.2 + Math.max(0, w - 10) * 0.045) { st.flags.dongStay = true; F.prestige += 8; log(st, `何进听了${ruler(st, f)?.name ?? F.name}的话，不召外兵`); }
-        else log(st, `${ruler(st, f)?.name ?? F.name}上书劝何进勿召外兵，不听`);
+        if (rand(st) < 0.2 + Math.max(0, w - 10) * 0.045) { st.flags.dongStay = true; F.prestige += 8; log(st, `何进听从${ruler(st, f)?.name ?? F.name}之言，未召外兵`); }
+        else log(st, `${ruler(st, f)?.name ?? F.name}上书劝何进勿召外兵，未获采纳`);
       } else { F.grain += 60; for (const a of armiesOf(st, f)) a.morale = Math.min(100, a.morale + 8); }
     },
   },
@@ -733,11 +734,11 @@ export const HISTORY184: EventDef[] = [
       const p = Math.round(Math.max(0.15, Math.min(0.75, 0.25 + n * 0.03 + (ruler(st, f)?.lead ?? 10) * 0.012)) * 10);
       return {
         title: '洛阳火起', portrait: ruler(st, f)?.name, data: { p },
-        body: `何进独自入宫，人头从宫墙里掷了出来。袁绍、袁术纵火攻南宫，见没有胡须的就杀；张让挟着少帝和陈留王，出北门往河边去了。你的兵就在城外。${alive(st, 'dong') && !st.flags.dongStay ? '西边尘头大起，那是董卓的凉州兵，也正往北邙赶。' : ''}`,
+        body: `何进独自入宫，为宦官所杀。袁绍、袁术纵火攻南宫，诛杀宦官两千余人；张让挟少帝与陈留王出北门，奔往黄河。本军驻于城外。${alive(st, 'dong') && !st.flags.dongStay ? '董卓的凉州兵亦自西面赶往北邙。' : ''}`,
         options: [
-          { id: 'save', label: '星夜驰往北邙，迎回天子', effects: [`${cheng(p / 10)}把握抢先：奉天子入洛阳，得洛阳一城`, '抢先了，便与董卓结仇；落空了，折兵两成'] },
-          { id: 'guard', label: '入城弹压，收拢北军散卒', effects: ['主力加兵 3 营、骑 1 营', '名望 +6'] },
-          { id: 'treasure', label: '封府库、护图籍，全师而退', effects: ['钱 +200，学 +60', '大义 −3'] },
+          { id: 'save', label: '星夜赶赴北邙，迎回天子', effects: [`${cheng(p / 10)}把握抢先抵达：奉天子入洛阳，得洛阳一城`, '若成功，与董卓结怨；若失败，折兵两成'] },
+          { id: 'guard', label: '入城弹压，收编北军散卒', effects: ['主力加兵 3 营、骑 1 营', '名望 +6'] },
+          { id: 'treasure', label: '封存府库，保全图籍，率军退出', effects: ['钱 +200，学 +60', '大义 −3'] },
         ],
       };
     },
@@ -752,7 +753,7 @@ export const HISTORY184: EventDef[] = [
           F.overlord = undefined; F.prestige += 20; legit(st, f, 10);
           if (alive(st, 'dong')) { rel(st, f, 'dong').opinion = -60; }
           log(st, `${ruler(st, f)?.name ?? F.name}迎天子于北邙，奉还洛阳`);
-        } else { hurtPct(a, 0.2); F.prestige += 4; log(st, `${F.name}赶到北邙，天子已被董卓迎走`); }
+        } else { hurtPct(a, 0.2); F.prestige += 4; log(st, `${F.name}赶至北邙，天子已被董卓迎走`); }
       } else if (opt === 'guard') { if (a) { a.inf += 3; a.cav += 1; } F.prestige += 6; }
       else { F.coin += 200; F.sci += 60; legit(st, f, -3); }
     },
@@ -764,11 +765,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 189, 2) && !st.flags.dongStay && st.flags.emperor === 'han' && (st.player !== 'dong' || st.flags.hejin === 'go'),
     make: () => ({
       title: '董卓进京', portrait: '董卓',
-      body: '何进入宫，被张让等宦官杀害。袁绍、袁术领兵冲入宫中，诛杀宦官两千余人；张让劫持少帝出逃，投河而死。你引兵到北邙迎回天子，进入洛阳，吞并何进兄弟的部众，又诱使吕布杀了执金吾丁原，收编其军。京城兵权，尽在你手。只是这兵权能不能变成天下，要看下一步怎么走。',
+      body: '何进入宫，为宦官张让等所杀。袁绍、袁术领兵入宫，诛宦官两千余人；张让劫少帝出逃，投河而死。董卓于北邙迎回天子，进入洛阳，兼并何进兄弟部众，又诱使吕布杀执金吾丁原，收编其军，京城兵权尽归董卓。',
       options: [
-        { id: 'feili', label: '废少帝，立陈留王，自为相国', effects: ['得洛阳一带与天子', '吕布、张辽、高顺来投', '名望 +15，大义 −15；关东必起兵'] },
-        { id: 'fuzheng', label: '奉少帝辅政，徐图大事', effects: ['得洛阳一带与天子', '吕布、张辽、高顺来投', '名望 +5，大义 +5'] },
-        { id: 'hedong', label: '奉天子还镇河东，不居险地', effects: ['天子随你到河东，洛阳留给朝中诸公', '吕布、张辽、高顺来投', '名望 +8，兵马加骑 2 营'] },
+        { id: 'feili', label: '废少帝，立陈留王，自任相国', effects: ['得洛阳一带与天子', '吕布、张辽、高顺来投', '名望 +15，大义 −15；关东州郡必将起兵'] },
+        { id: 'fuzheng', label: '奉少帝辅政，徐图后计', effects: ['得洛阳一带与天子', '吕布、张辽、高顺来投', '名望 +5，大义 +5'] },
+        { id: 'hedong', label: '奉天子还镇河东，避开险地', effects: ['天子移驾河东，洛阳交由公卿留守', '吕布、张辽、高顺来投', '名望 +8，兵马加骑 2 营'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -792,7 +793,7 @@ export const HISTORY184: EventDef[] = [
         else { D.prestige += 5; legit(st, 'dong', 5); }
       }
       for (const o of Object.keys(st.facs)) if (o !== 'dong' && st.facs[o].alive && !st.facs[o].rebel) rel(st, 'dong', o).opinion -= opt === 'feili' ? 20 : 10;
-      if (f !== st.player) say(st, '董卓进京', '何进为宦官所杀，袁绍尽诛宦官。董卓引凉州兵入洛阳，诱吕布杀丁原、并其众，废少帝、立陈留王，自任相国，佩剑着履上殿，入朝不必趋行。袁绍、曹操先后出逃，天下侧目。', '董卓', [], true);
+      if (f !== st.player) say(st, '董卓进京', '何进为宦官所杀，袁绍尽诛宦官。董卓引凉州兵入洛阳，诱吕布杀丁原而并其众，废少帝，立陈留王，自任相国，剑履上殿，入朝不趋。袁绍、曹操先后出逃。', '董卓', [], true);
     },
     ai: () => 'feili',
   },
@@ -801,14 +802,14 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_luanzheng',
     who: world,
     when: (st) => at(st, 189, 2) && st.flags.emperor === 'han' && alive(st, 'han') && !st.fired.includes('hj_dongzhuo'),
-    make: () => ({ title: '宫中之变', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '宫中之变', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       if (!st.flags.dongStay) for (const [id, how] of [['hejin', '为宦官所杀'], ['zhangrang', '投河而死'], ['zhaozhong', '为袁绍所杀']] as const) {
         const c = char(st, id);
         if (c && c.status !== 'dead' && c.fac !== st.player) kill(st, c, how, true);
       }
       st.facs.han.legit = Math.max(0, st.facs.han.legit - 20);
-      if (st.flags.dongStay) say(st, '何进诛宦官', '何进不召外兵，只令狱吏收捕张让、赵忠等首恶。宦官伏诛，外戚独大，可是京师没有强兵，州郡也不再听朝廷的话。', '何进', [], true);
+      if (st.flags.dongStay) say(st, '何进诛宦官', '何进未召外兵，仅令狱吏收捕张让、赵忠等首恶。宦官伏诛，外戚专权，但京师缺乏强兵，州郡渐不听命于朝廷。', '何进', [], true);
       else say(st, '宫中之变', '何进为宦官所杀，袁绍尽诛宦官。京师无强兵可依，朝廷威令不出洛阳，州牧郡守各自拥兵。', '袁绍', [], true);
     },
   },
@@ -819,11 +820,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => at(st, 189, 3) && hanSites(st, ['jingzhao', 'fufeng', 'pingyi']).length > 0,
     make: () => ({
       title: '三辅未附', portrait: '皇甫嵩',
-      body: '长安一带还有皇甫嵩的三万兵。长史梁衍劝他：“奉诏讨逆，与袁绍东西夹攻，董卓可擒。”你与他素有旧怨。眼下天子在你手里，一纸诏书，他接是不接？',
+      body: '皇甫嵩率三万兵驻扎三辅，与董卓素有旧怨，其长史梁衍劝其奉诏讨逆，与袁绍东西夹击。当前天子在董卓手中，可下诏征召皇甫嵩入朝。',
       options: [
-        { id: 'zheng', label: '以诏书征他入朝', effects: ['七成可能：他奉诏而来，京兆归你', '宣称三辅，三年内在司隶招抚更易成'] },
+        { id: 'zheng', label: '以诏书征其入朝', effects: ['七成可能：皇甫嵩奉诏入朝，京兆归属本方', '宣称三辅，三年内在司隶招抚更易成'] },
         { id: 'bing', label: '发兵入关，先取长安', effects: ['宣称三辅，两年内围城 +25%', '主力加兵 2 营，大义 −4'] },
-        { id: 'he', label: '折节下交，请他共守关中', effects: ['皇甫嵩来投，大义 +5', '宣称三辅'] },
+        { id: 'he', label: '折节下交，请其共守关中', effects: ['皇甫嵩来归，大义 +5', '宣称三辅'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -842,7 +843,7 @@ export const HISTORY184: EventDef[] = [
     id: 'hj_liebu',
     who: world,
     when: (st) => at(st, 190, 0),
-    make: () => ({ title: '天下分裂', body: '', options: [{ id: 'ok', label: '知道了', effects: [] }] }),
+    make: () => ({ title: '天下分裂', body: '', options: [{ id: 'ok', label: '确认', effects: [] }] }),
     apply: (st) => {
       const sd = char(st, 'shaodi');
       if (sd && sd.status !== 'dead' && sd.fac !== st.player && st.flags.emperor === 'dong') kill(st, sd, '为李儒所鸩', true);
@@ -857,11 +858,11 @@ export const HISTORY184: EventDef[] = [
       const n = countiesOf(st, f).length, e = String(st.flags.emperor ?? '');
       return {
         title: '天下分裂', portrait: ruler(st, f)?.name,
-        body: `${e === 'dong' && f !== 'dong' ? '初平元年正月，关东州郡起兵讨董卓，推渤海太守袁绍为盟主。韩馥、孔伷、刘岱、王匡、张邈、桥瑁、袁遗、鲍信、袁术各拥数万之众。董卓挟天子西望长安。' : e === f ? '天子在你手里，诏书却只在城门之内管用。关东州郡各拥兵马，嘴上称臣，脚下不动。' : '初平元年，朝廷威令不行，州牧郡守各据一方。'}从此州郡各自为政：${n ? `你打下的${n}处地方仍是你的` : '你手里没有一座城'}，别人的也仍是别人的；朝廷丢下没人管的城，谁先到谁得。这第一步，怎么走？`,
+        body: `${e === 'dong' && f !== 'dong' ? '初平元年正月，关东州郡起兵讨董卓，推渤海太守袁绍为盟主。韩馥、孔伷、刘岱、王匡、张邈、桥瑁、袁遗、鲍信、袁术各拥数万之众。董卓挟天子，有意西迁长安。' : e === f ? '天子在董卓手中，但诏令不出洛阳。关东州郡各拥兵马，名为汉臣，实则观望。' : '初平元年，朝廷威令不行，州牧郡守各据一方。'}州郡各自为政，${n ? `此前攻取的${n}处城邑仍归本方` : '本方尚无城邑'}。朝廷已无力统辖的城邑，可由先至者占据。各方均在确定初步方略。`,
         options: [
           { id: 'bing', label: '散家财，募义兵', effects: ['主力加兵 4 营', '钱 −60'] },
-          { id: 'xi', label: '传檄州郡，自明心迹', effects: ['名望 +12，大义 +6', '关东各家好感 +8'] },
-          { id: 'min', label: '闭境安民，先固根本', effects: ['所据诸城民心 +12', '粮 +120，钱 +60'] },
+          { id: 'xi', label: '传檄州郡，表明立场', effects: ['名望 +12，大义 +6', '关东各家好感 +8'] },
+          { id: 'min', label: '闭境安民，巩固根本', effects: ['所据诸城民心 +12', '粮 +120，钱 +60'] },
         ],
       };
     },
@@ -878,11 +879,11 @@ export const HISTORY184: EventDef[] = [
     when: (st) => in184(st) && st.turn === T(190, 0) && st.flags.emperor === 'dong' && !rel(st, st.player, 'dong').war,
     make: () => ({
       title: '关东会盟', portrait: '袁绍',
-      body: '东郡太守桥瑁假托三公的名义，传檄各州郡，历数董卓罪状。诸侯会盟于酸枣，设坛歃血，推袁绍为盟主。盟主派人来邀你共讨国贼。同一天夜里，另一个使者从洛阳来，带着董卓的印绶和一箱金子。',
+      body: '东郡太守桥瑁假托三公名义传檄州郡，历数董卓罪状。关东诸侯会盟于酸枣，推袁绍为盟主，并遣使邀请本方共同讨董。董卓亦派使者前来，赠以印绶与黄金。',
       options: [
-        { id: 'join', label: '歃血为盟，共讨国贼', effects: ['与董卓开战', '名望 +10，大义 +5', '与关东诸侯好感 +20', '讨董立功者，日后论功有赏'] },
-        { id: 'stay', label: '按兵不动，坐观成败', effects: ['大义 −5', '粮 +60'] },
-        { id: 'dong', label: '暗受董卓印绶，两边都不得罪', effects: ['钱 +150，与董卓好感 +40', '大义 −8；三成可能走漏风声，关东诸侯好感 −20'] },
+        { id: 'join', label: '歃血为盟，共讨董卓', effects: ['与董卓开战', '名望 +10，大义 +5', '与关东诸侯好感 +20', '讨董有功者，日后论功受赏'] },
+        { id: 'stay', label: '按兵不动，静观其变', effects: ['大义 −5', '粮 +60'] },
+        { id: 'dong', label: '暗受董卓印绶，两不开罪', effects: ['钱 +150，与董卓好感 +40', '大义 −8；三成可能事泄，关东诸侯好感 −20'] },
       ],
     }),
     apply: (st, f, opt) => {
@@ -896,7 +897,7 @@ export const HISTORY184: EventDef[] = [
       } else if (opt === 'stay') { legit(st, f, -5); F.grain += 60; }
       else {
         F.coin += 150; legit(st, f, -8); rel(st, f, 'dong').opinion += 40;
-        if (rand(st) < 0.3) { for (const o of east) rel(st, f, o).opinion -= 20; log(st, `${F.name}私受董卓印绶，事泄，关东侧目`); }
+        if (rand(st) < 0.3) { for (const o of east) rel(st, f, o).opinion -= 20; log(st, `${F.name}私受董卓印绶，事泄，关东诸侯不满`); }
       }
     },
   },

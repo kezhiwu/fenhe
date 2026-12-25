@@ -1,0 +1,30 @@
+52944236	Enter the city
+fc200f70	A full-screen view of the city. Tap a plot to begin work there.
+faf6925d	Leave the city
+76fce467	Fewer
+a3c0639a	More
+03601610	At Ease
+8889c2ca	Even Odds
+5aeb2600	Uphill
+a3c9e078	Difficulty: {0}
+e7b9b607	{0} · {1} · {2} seasons · {3} of {4} commanderies
+205aff99	Difficulty
+bfbe0607	{0} Cities {1}  Troops {2}  Grain {3}  Coin {4}  Opening {5}
+a3e9c38a	The realm is united when one side and its vassals hold 85% of the commanderies, not counting lands beyond the Wall (70% on At Ease, 90% on Uphill). The game is lost if another side does so first or if our realm is destroyed. In the winter of 280 the realms are ranked by commanderies. The game can also be [[closing|ended early]].
+a9412e15	Our Grain, Coin and Manpower +20%, stronger city defense, fewer attacks by others; 70% of the realm wins
+ab5a29a5	Equal conditions for every realm; 85% of the realm wins
+a8da96ed	Other realms draw 15% more Grain, Coin and Manpower, fight better and exploit weakness more often; 90% of the realm wins
+18cf93fb	The Lady on the Walls
+675078ed	While the ruler is away with the army, {0} is besieging {1}. {2} has put on armor, is carrying arrows to the defenders on the wall and refuses to leave the city.
+b077ef64	Entrust the defense to her
+54163b66	The defense of {0} is strengthened: siege progress −30%
+58ffff5a	Bond with {0} +15, renown +4
+1f4ce2d0	Reward the garrison from the treasury
+6bba4f57	Siege progress at {0} is halved, Support +12
+e3fb4347	Send picked men to bring her out of the city
+6a7c5175	Bond with {0} +6
+e2454fb7	The people of {0} −12
+409b8fc0	Entrusted with the defense
+3853a614	Took to the walls in armor during the siege of {0}
+3fef3190	Brought safely out of the city
+8d4b9099	Tap to read the historian's verdict

@@ -1,0 +1,159 @@
+# Tao Qian held Xu with soldiers from Danyang. His province was rich, and he made an enemy of Cao Cao. The third volume has three exclusive routes by whom he leaves it to: to yield the province, to serve the throne, or to stand alone. The fourth covers Guangling, Qing, Yan and his home in Danyang.
+M Refugees Settled | How far the homeless who come to Xu are settled and at work. Above 50, population and Grain gain by it; below 50, both suffer.
+A Feed the Homeless | Open the granaries of Pengcheng and Xiapi to refugees.
+A The Bathing of the Buddha | Bathe the Buddha at the shrine, lay mats along the road, and give food and drink to all who come.
+A Survey the Fields | Send the agricultural officer round the fields to mend the ditches.
+O Colonel of Agriculture | Held by Chen Deng, who opened every channel he could, and rice piled up.
+O Provincial Aide | Held by Mi Zhu, of an old trading house with hundreds of millions in property.
+O Commandant of Cavalry at Kaiyang | Held by Zang Ba, who gathered his men in Xu and camped at Kaiyang.
+== A Man of Danyang | Inspector of Xu, with Danyang soldiers and the officers of Taishan
+* a0 Hobby-Horses and Banners
+" Tao Qian, styled Gongzu, came from Danyang and lost his father young. At fourteen he “still sewed silk into banners and rode a hobby-horse, with all the children of the town behind him.” Gan, Administrator of Cangwu, was struck by his looks and promised him his daughter.
+* a1 If I Turn, I Surpass
+" When Tao Qian was Prefect of Shu the Administrator Zhang Pan, his father's friend, danced and called on him to follow. He would not rise. Pressed, he danced but did not turn. “Should you not turn?” asked Zhang Pan. “I must not. If I turn, I rise above others.”
++ Hard and Straight
+* a2 West Against Han Sui
+" Tao Qian served on the staff of Zhang Wen in the west against Han Sui. At the feast on their return Zhang Wen asked him to pass the wine, and he insulted him before everyone. Zhang Wen sent him to the frontier in anger, then called him back and treated him as before.
++ Tried in the West
+* a3 Inspector of Xu
+" The Yellow Turbans rose in Xu, and the court made Tao Qian its Inspector. He “attacked them and drove them off.” At that time “the people of Xu were many and prosperous, grain was plentiful, and the homeless came in numbers.”
++ Grain in Plenty
+* a4 Soldiers of Danyang
+" Danyang is “steep hills, its people bold and strong, fond of arms and used to war,” and its soldiers were known everywhere. Tao Qian raised his guard among his own countrymen, and Cao Bao and Ze Rong both came to him from there.
++ Recruits from Danyang
+* a5 The Officers of Taishan
+" Zang Ba helped to break the Yellow Turbans and was made Commandant of Cavalry. He “gathered troops in Xu, and with Sun Guan, Wu Dun, Yin Li and others built up a following.” He led them and camped at Kaiyang, an officer in name with an army of his own.
+1 Let them be an army of their own | The Camp at Kaiyang
+2 Break up their troops and put them under the province | One Command
+* a6 Serve the King First
+" Wang Lang and Zhao Yu advised Tao Qian: “The ‘Spring and Autumn’ teaches that he who would lead the lords can do no better than serve the king. The Son of Heaven is far off in the western capital. You should send an envoy and take his orders.”
+1 Send Zhao Yu to Chang'an with a memorial | General Who Calms the East
+2 The roads are cut; keep the province safe | The Province First
+* a7 Colonel of Agriculture
+" In a time of want and hunger Tao Qian had Chen Deng made Colonel of Agriculture. He “went round to see what suited each field, opened every channel for water, and rice piled up.”
++ Rice Piled High
+== Plenty | The Buddhist shrine, the refugees, the Mi fortune, and Cao Cao's march east
+* b1 The Buddhist Shrine
+" Ze Rong had charge of the grain boats of Guangling and Pengcheng, “kept for himself what three commanderies sent, and built a great Buddhist shrine, with a man of bronze coated in gold and dressed in brocade.” Its galleries held more than three thousand people, all set to read the sutras. More than five thousand households came.
+1 Let him build and free the faithful from labor | The Shrine of the Buddha
+2 Take back the grain boats for the province | The Dues of Three Commanderies
+* b2 The Homeless of Every Quarter
+" When Dong Zhuo brought ruin, many people of Luoyang and the Three Adjuncts came east to Xu. Tao Qian gave them fields, houses and seed to go back to their work. Zhang Zhao and Xu Shao also took refuge here for a time.
++ The Homeless at Work Again
+* b3 The Fortune of the Mi
+" Mi Zhu of Qu in Donghai came from a house “in trade for generations, with ten thousand servants and tenants and hundreds of millions in property.” Tao Qian made him his aide. Qu lies on the sea, and its fish, salt and shipping served Qing, Xu and Yang.
++ The Harbor of Qu
+* b4 Que Xuan
+" Que Xuan of Xiapi gathered several thousand men and called himself the Son of Heaven. The histories say that Tao Qian “at first joined with him in raiding, and later killed him and took his followers,” seized Hua and Fei in Taishan, and plundered Rencheng.
+1 Join him and take Hua and Fei | Partners in Raiding
+2 Put him down and behead him | A False Emperor Killed
+* b5 Near and Far
+" The “Book of Wei” says that Tao Qian “left the right way and followed his feelings.” Zhao Yu, Administrator of Guangling and a famous man of Xu, “was kept at a distance because he was loyal and plain,” while Cao Hong and others, “slanderers and small men, were close to him and trusted.”
+1 Bring Zhao Yu near and send Cao Hong away | The Famous Men of Xu
+2 Use Cao Hong to watch the officers | Eyes and Ears
+* b6 The Killing at Fei
+" Cao Cao's father Cao Song had taken refuge in Langye and set out for Yan with more than a hundred carts. Tao Qian sent Zhang Kai with horsemen to escort him. The “Book of Wu” says that Zhang Kai killed him between Hua and Fei, took the goods, and fled to Huainan.
+1 Hunt down Zhang Kai and send the body to Yan | The Body Returned
+2 Make no apology and prepare for war | Ready and Waiting
+* b7 The Si Stops Flowing
+" Cao Cao attacked Xu, took more than ten towns, and fought a great battle at Pengcheng. Tao Qian lost, “the dead were counted by ten thousands, and the Si stopped flowing.” He fell back on Tan. The next year Cao Cao came again and overran Langye and Donghai.
++ The Defense of Tan
+- The Grief of the Si
+! A neighboring state sends an army
+* b8 Tian Kai and Liu Bei to the Rescue
+" Tao Qian sent to Tian Kai, Inspector of Qing, for help, and Tian Kai and Liu Bei both came. Tao Qian “gave Liu Bei four thousand Danyang soldiers, and he left Kai and came over to Qian,” who had him made Inspector of Yu and camped at Xiaopei.
+1 Give Liu Bei Danyang soldiers and post him at Xiaopei | Liu Bei comes to us | The Camp at Xiaopei
+2 Reward the army and send it home | Qing and Xu Together
+* b9 Tao Qian Falls Ill
+" Tao Qian is past sixty, worn with worry and ill, and has no one to leave the province to. His sons Tao Shang and Tao Ying hold no office. Opinion is divided: some look to Liu Bei, some would serve the court, and some would keep things as they are.
++ The Province in Good Hands
+== The Province | Three exclusive routes: yield the province, serve the throne, or stand alone
+* c1 None but Liu Bei
+" On his sickbed Tao Qian told his aide Mi Zhu: “None but Liu Bei can bring peace to this province.” The histories say that when he died Mi Zhu led the people of Xu to receive Liu Bei, who did not dare accept until Chen Deng and Kong Rong had both urged him.
++ Liu Bei comes to us
++ A Better Man Named
+* c2 A Hundred Thousand Horse and Foot
+" Chen Deng told Liu Bei: “The house of Han sinks and the realm is overturned. This is the day to do great things. I would gather a hundred thousand horse and foot for you. At best you can restore our lord and save the people; at least you can hold a land of your own and have your deeds written down.”
++ A Hundred Thousand Horse and Foot
+* c3 The Last Command
+" Tao Qian leaves his last command with Mi Zhu. Cao Bao, Xu Dan and the other old officers are Danyang men, and fear for their power if Liu Bei comes in. Chen Deng and Mi Zhu ask to have it settled soon.
+1 Leave the province to Liu Bei | The Seal of Xu
+2 Set up his son, with Liu Bei to guide him | A Son Entrusted
+* c4 Lü Bu Seeks Shelter
+" Beaten by Cao Cao, Lü Bu fled east to Xu. The histories say that Liu Bei took him in at Xiaopei. Zhang Fei and Cao Bao came to blows, the Danyang soldiers opened the gates to Lü Bu, and Xiapi was lost.
++ No Gap at Xiapi
+- The Danyang Mutiny
+* z1 Xu Finds Its Man
+" Everyone in the province has his work: Chen Deng the farms, Mi Zhu the money, Zang Ba the north, and Guan and Zhang the army in the field. The histories say that Tao Qian gave his province to a better man, which no other governor of the age did.
++ Xu Finds Its Man
+* d1 Zhu Jun for Grand Preceptor
+" When Li Jue and Guo Si seized power Tao Qian held that the famous minister Zhu Jun “could be trusted with great matters.” With Kong Rong, Ying Shao, Zheng Xuan and others he named him Grand Preceptor and called on the governors “to attack Li Jue together and bring the Son of Heaven back.”
++ The Letter of the League
+* d2 A Call to the Governors
+" More than ten men signed the letter: the heads of Yang, Langye, Donghai, Pengcheng, Beihai, Pei, Taishan and Runan, with the scholar Zheng Xuan at the end. Envoys now go out to renew the pact.
++ The Call
+* d3 Bringing the Emperor East
+" The Son of Heaven returns east by Anyi and Luoyang, his officials starving. Xu has grain and is near. It can send troops to receive him; if another has been first, it can send grain.
+1 Send troops and receive him at Xiapi | The Son of Heaven is brought to our seat | The Court at Xiapi | The Son of Heaven has no one to turn to, or the one who kept him is gone
+2 Send the grain of Xu to feed the court | Grain for the Court
+* d4 Allies of Many Minds
+" Zhu Jun has answered Li Jue's summons and gone to court, and the league has lost its head. Some of the administrators fear Cao Cao, others lean to Yuan Shao, and the pact is about to dissolve.
++ A Pact That Holds
+- The League Dissolved
+* z2 Leader of the East
+" Tao Qian leads the league of Qing, Xu and Yang. Each year the administrators meet at Xiapi, send tribute to the Son of Heaven, and swear not to attack one another. For some years the east is spared war.
++ Leader of the East
+* e1 Left to His Sons
+" The histories say that Tao Shang and Tao Ying held no office. Here Cao Bao, Xu Dan and the other old officers carry out Tao Qian's wish. The province passes to his sons, with the Danyang guard to protect them, and no outsider is brought in.
++ The Old Danyang Officers
+* e2 King Yan of Xu
+" Of old there was a state of Xu. “King Yan of Xu had a land of five hundred li and practiced humanity and right, and thirty-six states gave land and came to his court.” He found a red bow and red arrows and took them for a sign. A shrine is now raised on his ruins.
++ The Legacy of King Yan
+* e3 The Strength of Pengcheng
+" Pengcheng was the capital of Western Chu, “ringed by hills, where the Bian and the Si meet,” and every army from north or south must fight for it. Its walls are raised and the Si led round them.
++ The Strength of Pengcheng
+* e4 Enemies on Four Sides
+" Xu can be attacked from every side, with Cao Cao to the west, Yuan Shu to the south and Yuan Shao to the north. All three hear that the Tao have set up for themselves, and think it theirs for the taking.
++ Still Standing
+- Beset on All Sides
+! A neighboring state sends an army
+* z3 The State of Xu
+" The Tao take the title of king at Pengcheng and call their state Xu, after King Yan. It reaches Mount Tai in the north, the Yangzi in the south and the sea in the east. It keeps itself by humanity and right, and attacks no one first.
++ The State of Xu
+== The Huai and the Sea | Guangling, Qing, Yan and the old home in Danyang
+* f1 Guangling and the River
+" Guangling stands on the Yangzi across from Wu and Danyang. Chen Deng later held it, “won every heart between the Yangzi and the Huai, and had the ambition to swallow the south.”
++ The Hearts of the Jianghuai
+* f2 The Farms of Haixi
+" When Chen Deng was in charge at Haixi he “cared for the old and raised the orphans, and looked on the people as if they were wounded,” and the pirate Xue Zhou surrendered with ten thousand households. The marshes between the Huai and the Si are drained and farmed.
++ The Farms of Haixi
+* f3 The Commanderies of Qing
+" Qing had been ruined by the Yellow Turbans. Tian Kai and Yuan Tan fought over it, and Kong Rong held Beihai. Zang Ba and his fellow officers came from Taishan and Langye and knew the country well.
++ The Soldiers of Qing
+* f4 A Gap in Yan
+" In 194 Zhang Miao and Chen Gong turned against Cao Cao and brought in Lü Bu. All of Yan answered them, and Cao Cao had three towns left. The army of Xu can use the moment to march west.
++ Pengcheng Avenged
+* f5 Home to Danyang
+" Fearing that Cao Cao would come again, Tao Qian “wished to flee home to Danyang.” Now he crosses the Yangzi and takes his old home. The elders meet him on the road, and good soldiers come in greater numbers.
++ Soldiers from Home
+* f6 The Harbor and the Sea
+" Qu stands on the eastern sea, where the First Emperor set up stones as the “Eastern Gate of Qin.” From here ships sail north to Donglai and Liaodong, south to Wu and Kuaiji, and east as far as the Three Han.
++ The Eastern Gate of Qin
+* f7 Dissent in the Province
+" The people of Xu have seen much war and do not want distant campaigns. The Danyang soldiers and the men of the province have old quarrels, and the new commanderies are not yet settled.
++ One Body
+- Longing for Home
+* z8 Risen from the Huai and the Sea
+" The host of Xu settles Yan and Yu in the west, Qing and Ji in the north and the lands across the Yangzi, and the empire is one again. It is said that it began with nothing but refugees and rice, and won because the people came.
+? Hold the number of commanderies required for unification
++ The People Came
+* z9 The Happy Land of Xu
+" Grain is piled high in Xu, and the homeless come by the million. In his old age Tao Qian rides hobby-horses with the children of the town, and the people paint the scene on the walls of the government hall.
++ Xu is known to the world for its care of the homeless and makes no more war
++ The Happy Land of Xu
+V Ze Rong built a Buddhist shrine at Pengcheng, and on the day of the bathing ten thousand people came to eat.
+V Tao Qian once joined with Que Xuan and took Hua and Fei in Taishan.
+V Tao Qian left Xu to Liu Bei.
+V The Son of Heaven kept his court at Xiapi.
+V Tao Qian led the league of the east, and for some years Qing, Xu and Yang did not attack one another.
+V The Tao took the title of king at Pengcheng, and their state was Xu.

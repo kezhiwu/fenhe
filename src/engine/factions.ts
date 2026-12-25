@@ -1,14 +1,14 @@
 // 势力的生成与改换门庭：开局建势力、剧中新起一家、按某剧本的格局重排地盘人物
+import { setOwner } from './land';
 import type { ArmyRow, FacSpec, Scenario } from '../data/scenarios';
 import { ownerIn } from '../data/scenarios';
 import { SITES } from '../data/sites';
-import { setGeneral } from './diplo';
 import { TECHS } from './content';
-import { canResearch } from './econ';
-import { DEFAULT_TEMPLATES } from './muster';
 import type { Army, Character, FacId, Faction, GameState } from './types';
 import { armiesOf, char, countiesOf, county, log, rel, size, yearOf } from './util';
 import { initName } from './names';
+import { setGeneral } from './posts';
+import { canResearch, DEFAULT_TEMPLATES } from './facts';
 
 /** 新建一家。year：当年，比当年早的方略各家都已具备（前代旧制） */
 export function makeFaction(d: FacSpec, startCounties: number, techs: string[] = [], year = 184): Faction {
@@ -17,8 +17,8 @@ export function makeFaction(d: FacSpec, startCounties: number, techs: string[] =
     id: d.id, name: d.name, ruler: d.ruler, color: d.color, capital: d.capital, minor: d.minor, alive: true,
     grain: d.grain, coin: d.coin, manpower: d.manpower, iron: d.iron, horse: d.horse, sci: 0,
     prestige: d.prestige, legit: d.legit, exhaustion: 0, research: null, techs: all, boosts: [],
-    groups: [], ideas: {}, buffs: [], mission: null, missions: [], templates: DEFAULT_TEMPLATES.map((t) => ({ ...t })), claims: [],
-    startCounties, caps: 0, wins: 0, scheme: null, mods: [], rank: 0,
+    groups: [], ideas: {}, buffs: [], missions: [], templates: DEFAULT_TEMPLATES.map((t) => ({ ...t })), claims: [...(d.claims ?? [])],
+    startCounties, caps: 0, wins: 0, scheme: null, mods: [], rank: d.rank ?? 0,
     court: d.court, rebel: d.rebel,
   };
   F.research = TECHS.filter((t) => canResearch(F, t.id)).sort((a, b) => a.year - b.year)[0]?.id ?? null;
@@ -32,7 +32,7 @@ export function transfer(st: GameState, id: string, to: FacId) {
   const c = county(st, id);
   if (c.owner === to) return;
   const old = c.owner;
-  c.owner = to; c.core = to; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
+  setOwner(st, c, to); c.core = to; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
   for (const a of st.armies.filter((x) => x.loc === id && x.fac === old)) {
     const back = countiesOf(st, old).sort((p, q) => Math.hypot(p.lon - c.lon, p.lat - c.lat) - Math.hypot(q.lon - c.lon, q.lat - c.lat))[0];
     if (back) a.loc = back.id; else st.armies = st.armies.filter((x) => x !== a);
@@ -136,7 +136,7 @@ export function breakUp(st: GameState, from: FacId, to: FacId | 'none', o: { sit
   st.armies = st.armies.filter((a) => a.fac !== from);
   for (const c of countiesOf(st, from)) {
     const w = give.includes(c.id) ? to : 'none';
-    c.owner = w; c.core = w; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
+    setOwner(st, c, w); c.core = w; c.siege = undefined; c.queue = []; c.governor = undefined; c.captured = st.turn;
     if (o.order !== undefined) c.order = o.order;
   }
   F.alive = false; F.overlord = undefined; F.guest = undefined;

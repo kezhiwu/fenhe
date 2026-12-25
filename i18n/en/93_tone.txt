@@ -1,0 +1,69 @@
+169d9475	Iron Ingots
+edaf0d79	The Festival of Heaven
+1806f87f	@skip
+b56d9ac6	OK
+00c9ef28	No envoys exchanged yet
+0e7e44c2	Securing the Throne
+77f1d538	Throne Secured
+1687c8cf	A new ruler must first secure the support of kin and followers.
+93be92f3	Filling the Treasury
+e774d8fd	Full Treasury
+4841548a	Taxes and customs are reorganized to build up funds for later policies.
+e30a4e0d	New Fields and Full Stores
+1f396568	More land is brought under the plow to feed the people and the army.
+772a7685	First Victories
+8e4d116c	Success in battle establishes the standing and Morale of the army.
+0079aba0	Opening Trade Routes
+a25d4a5f	Trade with neighboring states supplies goods not produced at home.
+9e0f39ce	Recruiting Talent
+9bb72a52	People versed in government and war are brought into the court.
+349596fc	Expanding the Borders
+a10c54bb	Expansion provides new sources of Manpower and taxes.
+a32d257e	Embassies Abroad
+35eba60f	Envoys are sent to establish relations with distant states.
+1970b331	Written Institutions
+293bfe44	Written institutions give officials a consistent basis for government.
+54a893a3	A Higher Title
+5efdd4d2	With its power established, the realm takes a higher title to mark its rank among its neighbors.
+ecd16e3d	Supplied by the Court
+85d22b70	The army makes one assault every ten days. Siege progress grows while the attacker has the advantage, and the city falls at 100%. Reports list the numbers, strength and losses of both sides. Walls protect the defenders, so a siege may last more than one season.
+70f36307	Temperament {0}: {1}
+1813aa78	View {0}
+96381ddc	Tutorial {0}/{1}: {2} (tap to open)
+99cb15bd	The Isle Beyond the Sea
+f86d95b1	A native of Leptis Magna, proclaimed emperor by the legions of Pannonia in 193. He defeated Niger and then Albinus, and on his deathbed told his sons to enrich the soldiers
+f19763de	King of Parthia, on the throne since 147. He reigned forty-four years, and in his last years a rival also claimed the title
+e8da129d	Great satrap, son of Rudrasimha; the western realm was at peace for the twenty years and more of his rule
+bef5b3a1	King of Armenia, son of King Vologases of Parthia
+9cdeecf8	An officer of Kuna, at war with the queen's country
+91f9ca81	Tarekeniwal
+3e935715	King of Kush, known only from his pyramid at Meroe. Reliefs on the pylon of its chapel show him triumphing over his enemies
+ac7238e3	An Arab royal house at Edessa, between Rome and Parthia
+baf2c145	Both powers court its favor, and several languages are spoken at its court
+7d78483a	It has castles in the highlands and taxes sea trade at the port of Muza
+3751305a	The first great power of South Arabia and, by tradition, the land of the Queen of Sheba
+4bed156e	A rising power on the west shore of the Red Sea, with a highland capital and a seaport
+70072385	Famed for its archers; it has more pyramids than Egypt
+f6c50c0d	Once Xianglin County in the Han commandery of Rinan; it broke away in the last years of the Han
+63d3b1f4	They live along the Kem and hunt deer on skis in winter; the land yields iron
+6a345317	Skilled ironworkers whose blades are sharp
+f96d8175	In the valley of the Irrawaddy. The Account of the Strange Lands of the Southwest says that ruler and subject observe the proper rites
+437115cc	They build round brick cities, dig canals for their rice fields and do not favor war
+7e2b951c	The Shakas are good archers and write their inscriptions in Sanskrit
+14a88f09	Its banner is a tiger. It holds both banks of the Kaveri, with its capital at Uraiyur
+639f1f6c	The stone dam of King Karikala waters the fields, and rice is harvested twice a year
+77315f10	A great island in the sea with a mild climate, where grain can be sown in any season
+092b6f3d	Reservoirs are linked across the island, and its history is kept by the monks
+6ce8f49a	The Satavahana house has held the Deccan for four hundred years
+f1d51e4f	King of the Pandyas, who came to the throne young and defeated two kings and five chiefs at Talaiyalanganam
+c7e57ca3	Commanderies {0}
+97ff85f4	Cities {0}
+dad8081a	Troops {0}
+1f406620	Start {0}
+bdf54382	Tap a place for details, or double-tap for the whole commandery. Tap an army and then its destination to give an order. Press Advance at the lower right to move the date forward.
+e06f5660	was sent into exile
+1b1a011d	Strength ours/theirs {0}%
+10545f99	 sites · ours
+2278dc41	Rewards on success
+293751ac	If it fails
+dcee0940	Calendar build · No. 13

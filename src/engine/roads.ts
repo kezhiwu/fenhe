@@ -1,5 +1,6 @@
 // 往远方去的路：不必占着沿途，只要不与路上的人家打仗。海上另有商舶往来的航路。
 import { crossing, neighbors, P } from './map';
+import { memoBy } from './memo';
 import { SITES } from '../data/sites';
 import type { FacId, GameState } from './types';
 import { atWar, county } from './util';
@@ -15,7 +16,6 @@ interface Road { path: string[]; len: number; sea: number; foes: FacId[] }
 let NET: { at: Map<string, number>; out: { to: number; d: number }[][] } | null = null;
 let XY: Map<string, [number, number]> | null = null;
 let LANE: Map<string, string[]> | null = null;
-const memo = new WeakMap<GameState, Map<string, Road | null>>();
 
 function net() {
   if (NET) return NET;
@@ -31,12 +31,9 @@ function net() {
 }
 
 /** 从一地到另一地最稳妥的路：绕开敌境，绕不开才硬闯 */
-export function roadTo(st: GameState, f: FacId, from: string, to: string): Road | null {
-  let m = memo.get(st);
-  if (!m) memo.set(st, (m = new Map()));
-  const key = `${st.turn}|${f}|${from}|${to}`;
-  const hit = m.get(key);
-  if (hit !== undefined) return hit;
+export const roadTo = (st: GameState, f: FacId, from: string, to: string): Road | null => roads(st, `${f}|${from}|${to}`);
+const roads = memoBy((st, key): Road | null => {
+  const [f, from, to] = key.split('|');
   const { at, out } = net(), N = SITES.length, A = at.get(from)!, B = at.get(to)!;
   const dist = new Float64Array(N).fill(Infinity), prev = new Int32Array(N).fill(-1), done = new Uint8Array(N);
   const toll = new Map<FacId, number>(); // 过谁家的地要多绕多少
@@ -84,8 +81,7 @@ export function roadTo(st: GameState, f: FacId, from: string, to: string): Road 
     const foes = path.slice(1, -1).map((id) => county(st, id).owner).filter((o) => atWar(st, f, o));
     r = { path, len, sea, foes };
   }
-  m.set(key, r);
   return r;
-}
+});
 /** 路通不通：沿途没有敌境 */
 export const roadOpen = (st: GameState, f: FacId, t: FacId): boolean => { const r = roadTo(st, f, st.facs[f].capital, st.facs[t].capital); return !!r && !r.foes.length; };

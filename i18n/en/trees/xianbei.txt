@@ -1,0 +1,156 @@
+# Budugen follows Tanshihuai, but his people have dwindled, and Kebineng and Suli each lead their own. The third volume has three exclusive routes: to keep the border as a loyal king, to restore Tanshihuai's realm, or to found a state inside the passes. The fourth covers Liaodong, Hexi, Bing and Ji, and the empire.
+M Allegiance of the Tribes | How far the tribes beyond the passes hold to Budugen. Above 50, Manpower and tribal output gain by it; below 50, both suffer.
+A The Raole Gathering | In the last month of spring the tribes gather on the Raole, feast, and make their marriages.
+A Share the Spoils | Divide what is won before all the tribes, with nothing kept back by the chief.
+A Gift of Horses | Send horses to the passes as tribute through the border commanderies.
+O Chief of the East | Leads the twenty-odd settlements from Youbeiping east to Liaodong.
+O Chief of the West | Leads the twenty-odd settlements from Shanggu west to Dunhuang.
+O Interpreter Envoy | Speaks Chinese, and rides along the border with messages and terms of trade.
+== Mount Danhan | The rise of Tanshihuai and the parting of the tribes after him | before 200
+* a0 Chief Budugen
+" Budugen was a grandson of Tanshihuai and became chief when his elder brother Kuitou died. The history says that “once he was set up his people slowly weakened.” His brother Fuluohan led tens of thousands of his own, and Kebineng, Suli and others were lords in their own right.
+* a1 Moving onto Their Land
+" In the Yongyuan years Dou Xian sent Geng Kui, who broke the Xiongnu, and the northern chanyu fled. “The Xianbei therefore moved onto their land. More than a hundred thousand tents of Xiongnu who stayed all called themselves Xianbei, and from this the Xianbei grew strong.”
++ They Called Themselves Xianbei
+* a2 The Court at Mount Danhan
+" Tanshihuai was “brave, strong and shrewd,” “made laws, judged right and wrong, and no one dared offend,” and so was chosen chief. He set up his court at Mount Danhan, three hundred li north of Gaoliu, and the chiefs of east and west all came to him.
++ Laws Made, Wrongs Judged
+* a3 Three Divisions
+" Tanshihuai divided his land into three: the east from Youbeiping to Liaodong, the center from Youbeiping west to Shanggu, and the west from Shanggu to Dunhuang and the Wusun, “each with a chief set over it.”
++ Three Divisions, Three Chiefs
+* a4 The Seal Refused
+" The Han court, troubled by him, “sent an envoy with seal and ribbon to make Tanshihuai a king and offered a marriage. Tanshihuai would not take them, and raided all the more.” His land ran fourteen thousand li from east to west and seven thousand from north to south.
++ He Would Not Take Them
+* a5 Three Roads out of the Passes
+" In 177 Xia Yu marched by Gaoliu, Tian Yan by Yunzhong and Zang Min by Yanmen, each with ten thousand horse. Tanshihuai sent the chiefs of the three divisions to meet them. They were routed, “fled home with a few dozen riders each, and seven or eight in ten were dead.”
++ Three Divisions Give Battle
+* a6 Fishing the Qin Water
+" The people multiplied, and herds and hunting no longer fed them. Tanshihuai saw fish in the Wuhouqin water and could not catch them. “Hearing that the Wa were skilled with nets, he struck the land of the Wa in the east, took more than a thousand families, and settled them on the Qin.”
++ Nets to Feed the Tribes
+* a7 The Tribes Part
+" When Tanshihuai died, his son Helian “judged unfairly, and half his people left him.” He was shot dead attacking Beidi. His son Qianman fought his cousin Kuitou for the rule, and “the people scattered.”
++ Chiefs by Inheritance
+* a8 The Sky Is a Round Tent
+" In a later age Hulü Jin sang the “Song of the Chile” in Xianbei: “By the Chile River, under the Yin Mountains, the sky is a round tent that covers the plain on every side. Blue is the sky and wide the wild; the wind blows, the grass bends, and there are the cattle and sheep.”
++ The Chile River
+== Rivals South of the Desert | Budugen, Fuluohan, Kebineng, Suli and their tribes
+* b1 Tribute through Yan Rou
+" When Cao Cao had settled You, Budugen, Kebineng and others “sent tribute through Yan Rou, Colonel of the Wuhuan.” As a boy Rou had been taken by the Wuhuan and Xianbei, and he had come to be trusted by their people.
+1 Send tribute and trade at the passes | Trade Opened
+2 Send no envoy and keep to the pastures | Keeping the Pastures
+* b2 Chief of a Small Tribe
+" Kebineng was “of a small tribe of the Xianbei. He was brave and strong, judged fairly and did not covet goods, and the people chose him as chief.” His tribe lives near the passes and grows by the day, and the chiefs discuss what place to give him.
+1 Let him lead a division near the passes | The Tribe by the Passes
+2 Call him to court and divide his people | His People Divided
+* b3 The Chiefs of the East
+" Suli, Mijia and Jueji were all chiefs “beyond the passes of Liaoxi, Youbeiping and Yuyang. They lived far off and at first were no trouble to the border, but their people were more than Kebineng's.”
++ More Than Kebineng's
+* b4 Runaways from the Central States
+" “From the time Yuan Shao held Hebei, many people of the central states ran away to them, taught them to make weapons, armor and shields, and they learned some writing.” Kebineng “ruled his people after the model of the central states” and “moved them forward and back by the drum.”
++ Weapons, Armor and Shields
++ By the Beat of the Drum
+* b5 The Oath on the Sanggan
+" The Wuhuan of Dai under Nengchendi rebelled, asked to join Fuluohan, and also called for Kebineng. He came with more than ten thousand horse to swear the oath and “at the meeting killed Fuluohan.” Fuluohan's son Xieguini and all his people went to Kebineng.
++ Flesh and Blood
+- The People Divided
+* b6 Cattle and Horses to Market
+" In 222 Kebineng came with his tribes and the Wuhuan of Dai, more than three thousand riders, “drove more than seventy thousand cattle and horses to market, and sent more than a thousand families of Wei people to live in Shanggu.” The border commanderies of You and Bing trade silk and grain for horses every year.
++ Seventy Thousand Head
+* b7 The Common Oath
+" The chiefs “divided the land and ruled it, each with his own bounds, and then swore together that none would sell horses to the central states.” Tian Yu, Colonel of the Wuhuan, held that the tribes as one were no gain to the empire. He “first set them apart and made them enemies of one another.”
++ Each within His Bounds
+- Enemies of One Another
+* b8 The Siege of Macheng
+" In 228 Tian Yu went out against Kebineng's son-in-law Yuzhujian. On his way back, at Macheng, Kebineng “with thirty thousand horse surrounded him for seven days.” Yan Zhi, Governor of Shanggu, long trusted by the Xianbei, comes to speak for him.
+1 Hear Yan Zhi and lift the siege | The Siege Lifted
+2 Storm Macheng and take its arms | Thirty Thousand Horse
+* b9 The Great Meeting at Court
+" The chiefs meet at Mount Danhan to settle the way ahead. Some ask to take a king's title from the central states and keep the border, some to restore the three divisions of Tanshihuai, and some to move inside the passes and found a state on the Han model.
++ The Great Meeting
+== The Work of the Xianbei | Three exclusive routes: the loyal king, Tanshihuai's realm restored, or a state inside the passes
+* c1 The King Who Kept Faith
+" When Cao Pi took the throne Budugen sent horses, and “the emperor made him a king.” In 224 he came to court with tribute and was richly rewarded. “After that he kept the border with one heart and did no harm.”
++ Keeping the Border with One Heart
+* c2 Taiyuan and Yanmen
+" Budugen and Kebineng fought again and again. “His people grew few and weak, and he led more than ten thousand tents to hold Taiyuan and Yanmen.” From then on he lived inside the passes among the people of Bing.
++ Ten Thousand Tents
+* c3 A Call to Xieguini
+" Budugen sent word to Xieguini: “You and I are flesh and blood; how can I be the same as your enemy?” Xieguini then fled back to Budugen with his tribe, and Kebineng chased him and could not catch him.
+1 Give him his father's people | His Father's People
+2 Divide his people among the lesser chiefs | The Lesser Chiefs
+* c4 Kebineng's Lure
+" In 233 Kebineng “lured Budugen into a close bond of marriage.” Budugen took Xieguini and all his people over to him and raided Bing. Qin Lang marched against them, Xieguini submitted again, and in the end Kebineng killed Budugen.
++ Not to Be Lured
+- Raids on Bing
+* z1 Banner, Canopy and Drums
+" Xieguini later became the King Who Turned to Right, “was given banner, curved canopy, drums and pipes, and lived in Bing as before.” Budugen's house keeps the border for generations, trades horses and furs for silk, and for more than ten years there is no alarm in the commanderies.
++ King Who Turned to Right
+* d1 The Three Divisions Again
+" The history says of Kebineng that men would die for him, “yet he never equaled Tanshihuai.” The chiefs ask to restore the three divisions, meet at Mount Danhan every year, and have every settlement of east and west take orders from one court.
++ Three Divisions Made One
+* d2 Nothing for Himself
+" “Whenever he took goods in a raid he shared them out evenly, settled it on the spot, and never kept anything for himself. So the people would die for him, and the other chiefs all honored and feared him.” The court makes this the law in all three divisions.
++ Nothing for Himself
+* d3 The Horn Bow
+" Beyond the passes there are “wild horses, argali and the horn-nosed ox, whose horn makes the bow men call the jueduan. There are also sable, na and marmot, whose fur is so soft that all the world prizes the coats.”
++ The Horn Bow
+* d4 Enemies on Four Sides
+" Tanshihuai “raided the border in the south, held off the Dingling in the north, drove back the Buyeo in the east and struck the Wusun in the west.” Now that the three divisions are one, the neighbors arm, the commanderies send more troops to the passes, and the tribes are in the field every year.
++ Enemies Held on Four Sides
+- The Tribes Scattered
+! A neighboring state sends an army
+* z2 All the Old Land of the Xiongnu
+" The three divisions are one again, from the Buyeo in the east to the Wusun in the west, “fourteen thousand li from east to west and seven thousand from north to south, with all its mountains, rivers, marshes and salt lakes.” The chiefs meet at Mount Danhan every year and take no seals from the central states.
++ Fourteen Thousand Li
+* e1 After the Model of the Central States
+" Later Tuoba Yilu was made King of Dai by the Jin, “set up officials, and had the revenues of Dai and Changshan.” The chiefs ask to do so first: to move into the north of Dai, appoint officials, collect taxes, and be registered households with the Han.
++ Officials Appointed
+* e2 The Walls of Shengle
+" Tuoba Liwei “moved to Shengle in Dingxiang. In the fourth month, in summer, he sacrificed to Heaven, and the lords of the tribes all came to help.” Yilu later walled Shengle as his northern capital and rebuilt old Pingcheng as his southern one.
++ The Tribes at the Sacrifice
+* e3 Land Divided and Settled
+" Tuoba Gui “broke up the tribes, divided the land and settled them, let them move no more, and made their lords and chiefs the same as registered households.” The people are given fields around Pingcheng, plow in spring, reap in autumn, and drill in winter.
++ The Same as Registered Households
+* e4 The Tribes Disobey
+" “Before this the ways of the country were easy and the people knew no prohibitions. Now punishments were made plain and the law severe, and many of the tribes fell under it for disobeying orders.” Some of the old men who love the former ways lead whole tribes away to the north.
++ Punishments Made Plain
+- Whole Tribes Gone North
+* z3 King of Dai
+" Budugen takes the title of King of Dai, with Pingcheng as his southern capital and Shengle as his northern. Hu and Han officials serve together, the sons of the tribes study the classics, and the fields of northern Dai run down to the Sanggan.
++ Two Capitals
+== The Steppe and the Central Plain | East to the Buyeo, west to Dunhuang, south to the great river
+* f1 The Buyeo Driven Back
+" Tanshihuai “drove back the Buyeo in the east,” and the twenty-odd settlements of the eastern division “touched the Buyeo and Yemaek.” Later the Murong Xianbei came from Liaoxi, took Liaodong, and twice broke the capital of the Buyeo.
++ The Buyeo Driven Back
+* f2 The Commanderies by the Passes
+" Dai, Shanggu and Yuyang face the Xianbei to the north. “East of Gaoliu and west of the Yemaek there were dozens of Xianbei tribes,” all near their passes. The three have salt, iron and trade, and the steppe depends on them.
++ Salt and Iron
+* f3 The Settlements of the West
+" “From Shanggu west to Dunhuang and the Wusun, more than twenty settlements made the western division.” Later the Tufa and Qifu lived in Hexi and Longyou, and the Tuoba in their turn held all of Hexi.
++ West to Dunhuang
+* f4 The Old Walls of Yunzhong
+" In 215 Cao Cao “did away with the commanderies of Yunzhong, Dingxiang, Wuyuan and Shuofang, set up one county for the people of each, and joined them as Xinxing.” The four commanderies by the wall stood empty, and the tribes moved in.
++ Under the Yin Mountains
+* f5 The Emperor Shenyuan
+" Tuoba Liwei lived under Dou Bin, chief of the Moluhui, and later joined those people to his own: “more than two hundred thousand who could draw the bow.” His mother was said to be a daughter of Heaven, and people had a saying: “The Emperor Jiefen has no wife's family; the Emperor Liwei has no mother's.”
+1 Call him to court to lead the north | Chief of the North
+2 Make a marriage and let each keep his land | Two Tribes in Marriage
+* f6 Between Bing and Ji
+" Later the Murong came from Longcheng into Ji and moved their capital to Ye, and the Tuoba came out by Jingxing and took Zhongshan. When people from beyond the passes hold Hebei, their grain, silk and households are doubled.
++ Hebei Taken
+* f7 The Six Garrisons
+" The Northern Wei set six garrisons along the Yin Mountains against the Rouran. When the capital had moved south the men stayed on at their posts, “worked like menials.” In the Zhengguang years Poliuhan Baling of the Woye garrison raised a revolt, and all the northern border answered.
++ Garrisons Relieved
+- The Whole Border Answers
+* z8 One inside and outside the Passes
+" The lord of the Xianbei rules the central plain, with provinces and commanderies within and the tribes without. North and south of the Long Wall serve one lord, the bans at the markets are ended, and cattle, horses, grain and silk pass freely.
+? Hold the number of commanderies required for unification
++ North and South of the Long Wall
+* z9 No More Raids
+" Tuoba Liwei told the chiefs: “In former ages the Xiongnu, Tadun and their like coveted goods and raided the people of the border. They gained something, but it did not make up for their dead and wounded.” The tribes followed his words and made peace with the central states by marriage.
++ The Xianbei keep the border quiet by marriage and trade and make no more war
++ Marriage and Trade
+V Budugen sent tribute through Yan Rou and traded with the border commanderies.
+V Budugen took a king's title from the central states and kept the passes of Taiyuan and Yanmen.
+V Three divisions were set up again at Mount Danhan, from the Buyeo to the Wusun.
+V Budugen was King of Dai, with his capitals at Pingcheng and Shengle.

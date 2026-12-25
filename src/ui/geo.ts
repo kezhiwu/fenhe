@@ -62,6 +62,8 @@ function clipX(r: Pt[], x0: number, x1: number): Pt[] {
   return cut(cut(r, x0, (v) => v >= x0), x1, (v) => v <= x1);
 }
 
+const ridge = (x: number, y: number, w: number, h: number, tip: number) => `M${f1(x - w)},${f1(y)}Q${f1(x - w * 0.62)},${f1(y - h * 0.3)} ${f1(x - w * 0.36)},${f1(y - h * 0.62)}Q${f1(x - w * 0.12)},${f1(y - h * 0.97)} ${f1(x + tip)},${f1(y - h)}Q${f1(x + w * 0.2)},${f1(y - h * 0.86)} ${f1(x + w * 0.42)},${f1(y - h * 0.52)}Q${f1(x + w * 0.7)},${f1(y - h * 0.18)} ${f1(x + w)},${f1(y)}`;
+
 export interface Site { kind: 'county' | 'wild'; id: string; name: string; x: number; y: number }
 export interface Geo {
   sites: Site[];
@@ -75,7 +77,8 @@ export interface Geo {
   lakes: { d: string; x: number }[];
   oldLakes: { name: string; x: number; y: number; rx: number; ry: number }[];
   rivers: { d: string; w: number; name: string; label?: Pt; x0: number; x1: number }[];
-  peaks: { x: number; y: number; c: string; cs: string; cun: string; h: number }[];
+  /** 墨线山：c 山脊，cs 阴面，cun 皴笔，cap(k) 从山尖往下 k 成的一块 */
+  peaks: { x: number; y: number; h: number; c: string; cs: string; cun: string; cap: (k: number) => string }[];
 }
 let GEO: Geo | null = null;
 export function geo(): Geo {
@@ -169,8 +172,8 @@ export function geo(): Geo {
           const h = 9 * s, w = 6.5 * s, tip = (rand() - 0.5) * 2 * s;
           peaks.push({
             x, y,
-            // 墨线山：曲线山脊、阴面淡墨、两三笔皴
-            c: `M${f1(x - w)},${f1(y)}Q${f1(x - w * 0.62)},${f1(y - h * 0.3)} ${f1(x - w * 0.36)},${f1(y - h * 0.62)}Q${f1(x - w * 0.12)},${f1(y - h * 0.97)} ${f1(x + tip)},${f1(y - h)}Q${f1(x + w * 0.2)},${f1(y - h * 0.86)} ${f1(x + w * 0.42)},${f1(y - h * 0.52)}Q${f1(x + w * 0.7)},${f1(y - h * 0.18)} ${f1(x + w)},${f1(y)}`,
+            c: ridge(x, y, w, h, tip),
+            cap: (k) => ridge(x + tip * (1 - k), y - h * (1 - k), w * k, h * k, tip * k) + 'Z',
             cs: `M${f1(x + tip)},${f1(y - h)}Q${f1(x + w * 0.2)},${f1(y - h * 0.86)} ${f1(x + w * 0.42)},${f1(y - h * 0.52)}Q${f1(x + w * 0.7)},${f1(y - h * 0.18)} ${f1(x + w)},${f1(y)}L${f1(x + w * 0.05)},${f1(y)}Q${f1(x + tip * 0.4)},${f1(y - h * 0.5)} ${f1(x + tip)},${f1(y - h)}Z`,
             cun: `M${f1(x + w * 0.12)},${f1(y - h * 0.62)}q${f1(w * 0.12)},${f1(h * 0.18)} ${f1(w * 0.06)},${f1(h * 0.4)}M${f1(x + w * 0.42)},${f1(y - h * 0.32)}q${f1(w * 0.1)},${f1(h * 0.12)} ${f1(w * 0.02)},${f1(h * 0.28)}M${f1(x - w * 0.42)},${f1(y - h * 0.4)}q${f1(-w * 0.08)},${f1(h * 0.14)} ${f1(-w * 0.18)},${f1(h * 0.26)}`,
             h,

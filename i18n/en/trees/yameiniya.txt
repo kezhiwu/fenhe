@@ -1,0 +1,159 @@
+# Armenia stands on its mountains between Parthia and Rome. Its kings come from the house of Arsaces, their crowns come from the emperor, and Artaxata is their capital. The third volume has three exclusive routes: the heirs of Arsaces, the crown of two empires, or the country of the great houses. The fourth covers Nisibis, Mtskheta, Ganzak, Edessa and Kabala.
+M The Great Houses | How far the great houses of the valleys follow the king. Above 50, cavalry and loyalty gain by it; below 50, both suffer.
+A The King's Table | Places are laid by rank, every house in the seat it has always had, and the king pours the wine himself.
+A Envoys Both Ways | Good horses and red cloth go every year to Rome and to Ctesiphon alike.
+A The New Year at Bagavan | On the day of Navasard the king and the lords meet at Bagavan for sacrifice, hunting and horse races. | The New Year at Bagavan
+O The Sparapet | The hereditary commander of the lords' cavalry, an office kept in the house of Mamikonian.
+O The Coronant | The aspet, of the house of Bagratuni, who puts the crown on every new king.
+O The Hazarapet | In charge of the king's own fields and of the taxes of the farmers.
+== Between Two Empires | Four kings on foot beside Tigranes, and Tiridates nine months on the road to his crown | before 184
+* a0 Armenia
+" Armenia is a land of high mountains where the Euphrates, the Tigris and the Araxes all begin. Its kings are of the Parthian house of Arsaces, but the Roman emperor gives them the crown. Whenever the two empires quarrel over the throne, it is here that the armies come first.
+* a1 Four Kings on Foot
+" Tigranes the Great was called King of Kings and ruled from the Caspian to the Mediterranean. When he rode out, four kings in short tunics ran beside his horse. When he sat in judgment, they stood round him with folded hands. Rome beat him in the end, but he kept his own country.
++ Four Kings Beside Him
+* a2 Nine Months by Land
+" Tiridates was a priest as well as a king and would not foul the sea by crossing it. He rode to Rome with three thousand horsemen in nine months. Nero put the crown on his head, gave him fifty million sesterces, and shut the gates of Janus to show that the whole world was at peace.
++ He Would Not Cross the Sea
+* a3 Hannibal's City
+" Artaxata lies in a bend of the Araxes. The story goes that Hannibal came here after his defeat, chose the ground for the king, and drew the plan. The Greeks called it the Armenian Carthage. It has a customs house, a mint and a theater, and merchants come from every country.
++ Merchants of Every Country
+* a4 The Seats of the Houses
+" The great families, called nakharars, have castles, land and soldiers of their own. At the king's table each sits in the seat it inherits, and the order of the seats is the order of the houses. The king is first among them, and must take counsel with them on every great matter.
++ Taken in Counsel
+* a5 The Hall of Garni
+" When Tiridates came home from Rome he built a hall in the mountain fortress of Garni with twenty-four Ionic columns and no mortar between the stones. A Greek inscription calls him Helios Tiridates and says that it was built in the eleventh year of his reign.
++ The Eleventh Year
+* a6 The Burned City and the New
+" In 163 the Roman general Priscus marched east and burned Artaxata. He left a garrison to the west of it at Vagharshapat, which people call the New City. Sohaemus, the king whom Rome set up, had been a senator and a consul.
++ Old Capital, New City
+* a7 Valarsh
+" After Sohaemus a Parthian prince, Valarsh, came to the throne. His father was King of Kings in Ctesiphon, and he was king of Armenia in Artaxata. Rome had its hands full with the war on the Danube and asked no questions.
++ Father and Son, Both Kings
+== Khosrov | A son for a neighbor's throne, hostages for Severus, and a friendly letter that ends in prison
+* b1 The Iberians Ask for a King
+" The lords of Iberia are at war with their king Amazasp. They send to say that they would take Rev, a son of the king of Armenia, for their lord. His mother is Amazasp's own sister. The Alans have promised soldiers too, and an answer is wanted soon.
+1 Send the son to be their king | A Son on the Next Throne
+2 Take their yearly tribute and stay at home | Tribute from the North Gate
+* b2 The Red Worm
+" A grass grows in the salt marshes by the Araxes with a tiny insect on its roots. At the end of summer it comes out before sunrise, and when it is gathered and dried it dyes cloth a red that every country prizes. The king now buys the whole harvest, and the people of the marsh pay no other tax.
++ Armenian Red
+* b3 Six Thousand in Mail
+" Strabo says that it is a fine land for horses. It used to send the Persian king twenty thousand foals a year, and King Artavasdes once drew up six thousand mailed riders for Antony to see. Every house is now to furnish horsemen by the size of its land, and they are reviewed at Artaxata at the year's end.
++ The Yearly Review
+* b4 Peoples of the Northern Mountains
+" Moses of Chorene says that the Khazars and the Barsils came through the Caucasus together and crossed the Kura, and that the king of Armenia drove them back over the river and was killed there by their archers. Now they are gathering again on the north bank, and most of the lords have not come.
++ The Pillar on the Kura
+- Trouble from the North
+* b5 The Song of Vahagn
+" The song says that “heaven was in labor, earth was in labor, the purple sea too was in labor.” In the sea stood a red reed. Smoke came out of the reed, and then flame, and out of the flame ran a boy with fire for hair, flame for a beard, and eyes that were suns. This is Vahagn, who kills dragons.
++ The Dragon Slayer's Song
+* b6 Severus Marches East
+" Parthia backed Niger, who lost. Severus has now crossed the Euphrates and is marching on Ctesiphon past the south of Armenia. Envoys of both sides come to Artaxata on the same day to ask for soldiers, and the lords have argued for three days.
+1 Send gifts and hostages and stay in the hills | Gifts and Hostages
+2 Open the southern road to the Parthian horse | Horsemen on the Southern Road
+* b7 A Letter from Caracalla
+" Caracalla writes that he would like to make peace between the king and his sons, in the friendliest words. King Abgar of Edessa had just such a letter. He went, was put in prison, and his kingdom became a Roman province. Some of the lords tell the king to go, and others tell him to say that he is ill.
+1 The king goes, and the houses take up arms | The Houses on Their Own
+2 Plead illness and hold the passes | Waiting in the Passes
+* b8 The Feast of Bagavan
+" Navasard is the first day of the year. The king and the lords meet at the sanctuary of Bagavan, sacrifice to Aramazd, hunt and race, and singers tell of the old kings. The road and the guest houses are now repaired so that people can come from the farthest valleys.
++ Songs of the Old Kings
+== Heirs, Crowns and Houses | Three exclusive routes: the heirs of Arsaces, the crown of two empires, or the country of the great houses
+* c1 The Heirs of Arsaces
+" Ardashir of Fars has risen against Parthia, and the kings of the house of Arsaces fall one after another. Many of their kinsmen and servants come to Armenia. The king here is of the same blood, they say, and he should take up the family's name and strike.
++ Head of the Family
+* c2 Families in Flight
+" The whole house of Kamsarakan has come over from Parthia, and the Mamikonians say that they are from the land of the Chinese in the east. The king gives each a valley where they can build a castle and graze horses. They pay nothing for three years, and ride in front when there is war.
++ A Valley for Each
+* c3 The Median Alliance
+" The people of Atropatene hold Ganzak and will not obey the lord of Fars either. The two countries agree on the Araxes for a border and guard the passes together. When one is attacked it lights fires on the mountains, and the other marches within three days.
++ Fires on the Mountains
+* c4 Ardashir Attacks
+" Dio says that when Ardashir had taken Parthia he marched on Armenia and was beaten by the people of the country, some Medes, and the sons of the dead Parthian king, and drew back to raise a larger army. Now it stands on the Araxes, to make an end of the house of Arsaces.
++ The People's Victory
+- The Passes Lost
+! A neighboring state sends an army
+* z1 Head of the House of Arsaces
+" The tombs at Nisa and the family rolls from the palace in Ctesiphon now give the king of Armenia as head of the house of Arsaces. Lords from the east ask after his health first, and then when they may go home. He gives each a horse and a bow.
++ A Horse and a Bow
+* d1 The Crown of Two Empires
+" The treaty of Rhandeia said that the king of Armenia should be an Arsacid and have his crown from Rome. Both empires have changed masters since, and nobody keeps it. The king proposes to send envoys to both and have Armenia recognized as neutral ground.
++ A Treaty Both Accept
+* d2 Three Customs Houses
+" Merchants of the two empires may not enter each other's land, but they may meet at Artaxata. Three customs houses are opened. One takes Roman money, one takes Parthian, and one is for barter. Each takes a tenth, and lawsuits between merchants are settled the same day.
++ Settled the Same Day
+* d3 Babylonian Tales
+" In the time of Sohaemus the author of the “Babylonian Tales,” Iamblichus, lived in this country, and his book is still in the palace. Sons of the royal house are now sent to school in Rome and in Ctesiphon. After ten years one comes home with Greek letters and the other with Persian manners.
++ Home After Ten Years
+* d4 Two Empires, Two Kings
+" Rome and the master of the east have each named a prince king of Armenia and sent soldiers with him. Both princes are of the house of Arsaces. One comes from Satala and one from Ganzak. The lords are divided too, and some have taken gold from both on the same day.
++ Both Sent Home with Courtesy
+- Two Kings in One Land
+* z2 Two Crowns in One Hall
+" The Roman crown and the eastern crown stand side by side in the hall of Garni, and a new king has both put on his head. No soldier of either empire has come into Armenia for ten years. For treaties, prisoners and borders alike, the envoys arrange to meet at Artaxata.
++ The Place to Meet
+* e1 The Country of the Great Houses
+" The king's orders are obeyed in his own domain, and the valleys belong to the houses. The Mamikonians have the army, the Bagratuni the crown, and the lords of Siunik the eastern border. They ask for a settled law by which offices pass from father to son and the king has a fixed revenue.
++ Offices from Father to Son
+* e2 The Roll of Seats
+" The seats of the lords are written on one roll, seventy houses from the first place to the last, with the number of horsemen each must send. Quarrels over a seat are settled by the roll and not by fighting. It is kept in the king's treasury and read aloud at every new year.
++ Seventy Houses
+* e3 The Temple of Three Gods
+" At Ashtishat stands the temple of Vahagn, Anahit and Astghik, whose priests inherit their office and have land and soldiers. Half of the temple rents is now to go to orphans, the poor and wounded soldiers, and the rest still pays for the sacrifices.
++ Half the Temple Rents
+* e4 The Plot of Anak
+" The Parthian noble Anak has come over with his whole family, and the king treats him like a brother. The lord of Persia has promised him his old lands if he kills the king of Armenia. The day of the hunt is near. A servant reports that Anak and his brother sharpen daggers at night, and the lords beg the king not to ride.
++ Daggers Sharpened at Night
+- The Day of the Hunt
+* z3 The Country of Seventy Houses
+" Every castle guards its own valley, and when the fires are lit seventy houses come. There is a roll for quarrels and a number for levies. A foreign envoy who has lived here for years goes home and writes that the king of this country sits in the first seat and reads from the same roll as the lords.
++ Reading from One Roll
+== The Old Lands of Tigranes | Nisibis and Edessa to the south, Iberia to the north, Ganzak and Kabala to the east
+* f1 Nisibis
+" Nisibis was the southern capital of Tigranes. His brother Gouras held it, and Lucullus climbed the wall on a night of rain. It stands where two empires meet, once Parthian and now a Roman camp, and all the wine and cloth of Armenia goes through its gate.
+? Hold Nisibis, or bring relations with Rome to 40
++ The Southern Capital
+* f2 Mtskheta
+" Iberia holds the meeting of the Kura and the Aragvi and the gorge of Darial to the north. Its kings have married into the house of Armenia for generations, and have feasted with it and fought it by turns. When the mountain gate is opened the Alans come down.
+? Hold Mtskheta, or bring relations with Iberia to 40
++ Kinsmen at the North Gate
+* f3 Ganzak
+" Ganzak is the capital of Atropatene, with an ancient fire that the Medes have tended for generations. It is all pasture, across the Araxes from Armenia. In summer the herdsmen of both sides go up into the mountains and their flocks get mixed together.
+? Hold Ganzak, or reach 800 Prestige
++ Summer Pastures
+* f4 Edessa
+" Edessa lies west of Nisibis, and most of its kings are called Abgar. Armenian historians say that they came from Armenia in the first place, so the two courts write to each other as brothers. The city has fish pools and a house of records, and caravans cross the Euphrates from here.
+? Hold Edessa, or bring relations with Osrhoene to 40
++ Brothers in Letters
+* f5 Kabala
+" Kabala is the capital of the Albanians of the Caucasus. Strabo calls them handsome and honest and says that they do not count beyond a hundred. They have twenty-six languages, and once had a king for each. The grass is rich, and one sowing gives two or three harvests.
+? Hold Kabala, or reach 900 Prestige
++ Twenty-Six Languages
+* f6 Poles in the Snow
+" From Ganzak over the Araxes and through Artaxata to the Black Sea is a journey of more than twenty days. Stones are set up to count the miles, with water in summer and firewood in winter, and where the snow lies deep there are poles to show the way.
++ Water and Firewood
+* f7 The Old Canal of Van
+" East of Lake Van there is an ancient canal more than a hundred and thirty li long, which brings spring water to the town. People say that Queen Semiramis dug it, and nobody can read the wedge-shaped letters on the stones any more. It is now cleared, and vines are planted along it again.
++ Vines Along the Canal
+* f8 Mountain Pastures
+" When Xenophon marched through, the people lived in houses under the ground with their animals and drank barley wine through reeds, and their horses were small and strong. The king's pastures are now shared out for the houses to keep studs on. Every horse is branded and entered in a book, and none may be sold abroad in private.
++ The Stud Book
+* f9 When the Snow Melts
+" Armenia grows, and neither empire can rest. The Roman army gathers at Melitene and the eastern cavalry at Arbela. They have agreed to march in together when the snow melts and to divide the country along the Araxes.
++ Before the Snow Melted
+- Divided Along the River
+! A neighboring state sends an army
+* z8 The Realm of Tigranes
+" The flag of Armenia has come to the Mediterranean again, and Tigranocerta has its wall of fifty cubits once more. Four kings used to go on foot beside Tigranes. Now the lords of the nations ride their own horses into the city, behind the king of Armenia.
++ A Wall of Fifty Cubits
+* z9 Where Three Rivers Begin
+" There is no sound of war where the three rivers begin, and envoys of east and west drink together at Artaxata. On the day of Navasard the horses of seventy houses meet at Bagavan. The singers begin with Tigranes and go on to the present king, and at sunset they are not halfway through.
++ The singers begin with Tigranes, and at sunset they are not halfway through
++ Not Halfway by Sunset
+V A son of the king of Armenia became king of Iberia.
+V When Severus marched east, Armenia sent gifts and hostages and kept to its mountains.
+V The king was put in prison in Rome, and the houses rose and beat a Roman army.
+V The head of the house of Arsaces lived at Artaxata.
+V The crowns of Rome and of the east stood side by side at Garni.
+V The king and seventy houses read from one roll.

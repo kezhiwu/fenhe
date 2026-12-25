@@ -9,7 +9,7 @@
 a1c702d5	Sou, Pu and Kunming peoples, scattered through the valleys of Nanzhong
 a14fa2d5	Great Chief of the Five Streams
 a703564f	Five Streams Captain
-7dbc2f2a	The people of the five streams of Wuling; their king Shamoke is the bravest of them all
+900f3a6b	The people of the five streams of Wuling, whose king is Shamoke
 380e93b4	Shanyue Clan Chief
 0a5a01d9	Shanyue Captain
 406e73b2	Clans of the deep hills of Danyang, Poyang and Kuaiji, who forge their own arms and pay no king's tax
@@ -19,7 +19,7 @@ c16b5d35	Di Captain
 741f5198	Western Qiang
 65ce1743	Great Chief of the Qiang
 b7959a4b	Qiang Chief
-183eb484	Shaodang, Shenlang and Maoniu clans, living by their herds: raiders when they join, plain folk when they part
+6834eea5	The Shaodang, Shenlang and Maoniu Qiang, who live by herding and by turns submit and rebel
 9ea76929	Wuhu
 b95e554b	Great Chief of the Wuhu
 6d55a793	Wuhu Captain
@@ -29,7 +29,7 @@ fc49e179	King of Goguryeo
 99caf313	The Maek people, dwelling along their mountain valleys and bred to war; Okjeo and Dongye answer to them
 8d84ec59	King of Buyeo
 e6fb3fad	Buyeo Daega
-70f54299	The broadest plains of the eastern peoples, known for fine horses, red jade and sable; loyal to Han for generations
+1e979eb1	The broadest plains of the eastern peoples, known for fine horses, red jade and sable; allied with Han for generations
 5776deb7	King of Shanshan
 ce86584f	Shanshan Marquis of State
 1cc535ff	The great state on the southern road of the Western Regions, with Qiemo, Xiaoyuan and Jingjue beneath it
@@ -42,9 +42,9 @@ ea226fe4	Yanqi General of the Left
 e2fe4687	Ringed by great mountains, rich in fish, salt and reeds; Yuli and Weixu answer to it
 22591b29	His name is not recorded in the histories
 6622893f	Shamoke
-3e3ad79f	King of the Wuxi Man, called "the barbarian king Shamoke" in the Records; in the Romance he wields an iron-thorned mace and fells Gan Ning with one arrow
+b9f67cd9	King of the Wuxi Man, called “the barbarian king Shamoke” in the Records; in the Romance he wields an iron-thorned mace and kills Gan Ning with an arrow
 e2fea690	Zu Lang
-18868099	A clan chief of Danyang who once surrounded Sun Ce and nearly took his life; captured later, he served him as an officer of the gate
+b18c29f7	A clan chief of Danyang who once surrounded Sun Ce and nearly killed him; later captured and made an officer of Sun Ce's household
 b7b69183	Fei Zhan
 a6c465f3	A Shanyue chief of Danyang who took Cao Cao's seal and stirred the hills to rise from within; broken by Lu Xun
 baaba7a8	Jin Qi
@@ -64,11 +64,11 @@ e6c865e8	Di King of Xingguo, with ten thousand tents; he followed Ma Chao and wa
 604fd702	Dou Mao
 8dcd179b	Di King of Hechi, who trusted in his crags and would not submit; Cao Cao stormed him on the road to Zhang Lu
 59f9b6ca	Cheliji
-db443e68	Romance: king of the Western Qiang
+41baa5a0	King of the Western Qiang (from the Romance)
 84f8efa8	Yadan
-dcda39da	Romance: chancellor of the Western Qiang and Cheliji's chief adviser
+6bb82b95	Chancellor of the Western Qiang and chief adviser to Cheliji (from the Romance)
 5f38941c	Yueji
-0a7f68c5	Romance: marshal of the Western Qiang, who swings an iron hammer and commands the iron carts
+63b66abe	Marshal of the Western Qiang, who wields an iron hammer and commands the iron carts (from the Romance)
 a5d27307	Midang
 cb2b82de	A great chief among the Qiang who often rose in answer to Jiang Wei
 f00e23ab	Baekgo
@@ -94,15 +94,14 @@ f36979fa	Yiduoza
 a3f7e166	Every man a soldier
 3ebb4e80	to punish their raids
 6b7c080b	Border markets
-18e859aa	{0} {1}; his people have raised a new chief
+18e859aa	{0} {1}, and the tribe has chosen a new chief
 45512888	Raised by his own people
-8b15f837	Needs War Score 20 (now {0}), or 6 times their strength
-0e3885f2	With our army at the stockade gate, they are ready to submit
-ba80cd4d	We need twice their strength
-1c55cd4c	Needs Prestige {0} (now {1})
+18997e32	Requires War Score 20 (now {0}) or six times their strength
+88095968	With our army at the gates, they are willing to submit
+76bf51b9	Requires twice their strength
 dc831de0	Ready to honor our calendar and take our seal
-27e68f41	They may be annexed only after {0} seasons as a vassal ({1} to go)
-658d9b3e	Needs Favor {0} (now {1})
+cbb5f30b	Can be annexed after {0} seasons as a vassal ({1} more to go)
+e51b1eeb	Requires Favor {0} (now {1})
 c2cde776	Devoted
 cd07f949	Friendly
 b1939e69	Watchful
@@ -114,68 +113,67 @@ bb2a5a31	sheep, horses and patterned cloth
 c53ebf44	copper, iron and timber
 58843b12	sable, red jade and fine horses
 83656968	scented rugs, grapes and good horses
-1acde384	Our lands must touch theirs
-c99ecd77	{0} opens a border market with {1}
+6f465b52	Must border its territory
+c99ecd77	{0} and {1} open a border market
 ea224862	{0} closes its market with {1}
 60120a7c	They already answer to {0}
-6a426ffc	The men they lent are still in our camp
-ed9754f9	Their men have only just gone home; ask again in {0} seasons
-13e442dd	They have hardly any men left themselves
-72f967b0	{0} sends men to help {1}, quartered at {2}
-57ce4d71	The {0} warriors have served their term and gone home
-04a1918a	None of our enemies lie near them
-0b06d1c9	We have only just stirred them up; try again in {0} seasons
-07190eaa	{0} sends a seal to {1}; they keep the gifts and do not stir
-cd891993	{1} has given {0} a seal, and they rise against {2}
-b2d91de0	{0} revolts, and {1} takes up arms again
-0efa0d89	Our market with {0} has been cut off
-d007e199	{0} has turned on {1}; the borrowed warriors melt away overnight
+6eec4557	The troops last borrowed are still in camp
+34fc6f4b	Troops were returned only recently; available again in {0} seasons
+120a777a	It has too few troops to lend
+72f967b0	{0} has sent troops to aid {1}, stationed at {2}
+57ce4d71	The {0} troops have completed their term and returned home
+cf3a70a1	None of our enemies lies near it
+ef9ba205	Incited only recently; available again in {0} seasons
+38e8e8d1	{0} sent a seal of office to {1}, which accepted the gifts but did not march
+cd891993	{0} has accepted a seal of office from {1} and marched against {2}
+d8b9d433	{0} has revolted, and {1} is in arms again
+a5a3c7fa	The border market with {0} has closed
+d1ac7a37	{0} has turned against {1}, and the troops on loan have dispersed
 9f1dc9ba	The peoples of Nanzhong acclaim Meng Huo as their lord
-49227699	{0} raids {1}, and {2} marches to punish them
+b45358ee	{0} has raided {1}, and {2} is sending troops in response
 fe0ca9db	sheep, horses and cloth
 1732f9b3	cattle, horses and hides
 6eeed018	sable and fine horses
 be57b1a2	scented rugs and good horses
-f90bd1c7	Autumn is high and the horses are fat. Three beacons flare in a row; thousands of riders have crossed the wall, driving off cattle and people, and their hoofprints run right up to the gates.
-dc2c31f1	Qiang riders pour out of the pass, seize the autumn grain, burn two watch posts, and are already driving the herds home.
-2d0f4542	The Di come down the mountain by night, ring the border forts, and carry off every grain of millet in the stores.
-15b3b68f	Man warriors, barefoot with their hair unbound, slip downstream in small boats, plunder the granary, and go back into the hills beating their bronze drums.
-04c28480	Hill men burst from the deep woods, storm two village posts, take the plow oxen and the iron tools, and are gone among the trees again.
-8b686674	Eastern horse and foot have crossed the river. The border counties bar their gates while the fields and the people outside are swept away.
-01fce953	Raiders have cut the post road and plundered a caravan. The border beacons are calling for help.
-86d03ea0	Alarm on the Border
+2dd7232c	In autumn several thousand horsemen crossed the frontier, carried off livestock and people, and rode up to the city walls.
+8774e822	Qiang horsemen came through the pass, took the autumn grain, burned two outposts and drove off the livestock.
+470286f1	The Di came down from the hills at night, surrounded a frontier stronghold and emptied its granary.
+c9e1b09e	Man warriors came down the streams in small boats, plundered a government granary and returned to the mountains.
+994f7011	Hill people broke into two post stations, took oxen and iron tools and withdrew.
+76faadb1	Eastern Yi foot and horse crossed the river to raid. The border counties shut their gates, and crops and people outside the walls were lost.
+bd5f684a	Horsemen cut the post road and robbed a merchant caravan. The border city has lit its beacons for help.
+86d03ea0	Raid on the Border
 f9829da7	{0} raids {1}. {2}
 9532c668	Send {0} beyond the wall in pursuit
-dd6dc6a5	Muster troops and give chase
-e9223982	{0}: recover what was taken and cut down their vanguard; Prestige +5
-6aa7f4ae	If they slip away, we lose 15% of the men and the border folk still suffer
-0d86e5eb	No troops near the border
-40e54571	Bar the gates, clear the fields, let them loot
-6cd1fca4	Some Grain and Coin lost
+59789d4c	Send troops in pursuit
+8f96cc79	{0}: people and goods are recovered, Prestige +5
+55f650a6	On failure: 15% of the force is lost and the raid goes unpunished
+c69fa65b	No troops available on the frontier
+0d3853f4	Clear the countryside and do not pursue
+6cd1fca4	Slight losses of Grain and Coin
 621cfb5b	Support −4 in the border city
-197df6a0	Send an envoy with reproaches and with silk
-a95f0e97	Most of the captives come home; Favor +18
-f788af63	Grant them a market, goods for goods
-4fd03a76	Coin −40; a border market opens
-8d150ed1	Favor +25; no raids while the market stands
+e62c4a9d	Send an envoy with silk to negotiate
+ba07fc4a	Most of the captives are returned, Favor +18
+40abf703	Allow them to trade
+0cfa8af3	Coin −40, open a market
+f13e1d5e	Favor +25; no raids while the market is open
 edfeb28c	There is a market already
-1fe0a0b7	{0} rides out in pursuit, routs {1}, and brings back the people and the herds
+66041e38	{0} has pursued and defeated {1}, recovering people and livestock
 be1bd14d	The border captain
-ad9f8c55	The pursuit of {0} came too late and cost us men besides
-f1a336b1	Settling the Tribe
-dc4c9f35	{0} is now ours. The old men of the stockade bring you wine with both hands, while the young ones stand well off, still gripping their knives. How they are to be ruled waits on your word. Where hearts are not won and no garrison stands, revolt is only a matter of time.
-fa79cf56	Keep their customs, and their own chiefs
+dc6c4cbe	The pursuit of {0} has failed with some losses
+f1a336b1	A Policy for the Tribes
+6987f3d4	{0} is now part of our territory, but its people are not yet reconciled. Without a garrison the area may rebel again. A policy must be chosen.
+cc283bb4	Keep their customs and their chiefs
 35929826	Support here +35
-1e358719	Favor +10 with their kin; revolt unlikely
-bb4de082	Take the strongest for soldiers
+9e83efa9	Favor +10 with kindred tribes, less risk of revolt
+a781c60c	Conscript their warriors
 7df94ea3	Gain {0} battalions of tribal troops, Manpower +{1}
-bd4a4153	Support here −15; they may come to hate us
-a23046d5	Move the tribe inland as settled folk
+4db60fce	Local Support −15, greater risk of unrest
+c7961b2f	Resettle them inland as registered households
 cbec131f	Population +1 in the nearest city, Manpower +1
 f3a461fa	Population here halved, Support +15
-43423887	Asking for Grain in a Lean Year
-b5049a65	Snow has lain for thirty days, and half the herds of {0} are dead. {1} sends men to the wall: the old and the young are boiling hide ropes to eat, and they beg one season's grain. Your border captain says beside you: refuse, and come spring they will help themselves.
-c683a5e5	Open the granaries
+43423887	A Request for Grain
+c2a7ccbc	Heavy snow for a month has killed half the herds of {0}. {1} has sent to the frontier to ask for a season's loan of grain. The frontier commander warns that, if refused, they may raid in spring.
 99961e16	Grain −80
 4910dcf1	Favor +28, Prestige +4
 d73669d7	Trade grain for iron
@@ -183,289 +181,284 @@ b7462094	Trade grain for horses
 ec6cd96c	Grain −60, Iron +8
 7a411277	Grain −60, Horses +8
 727e7ddf	Favor +8
-081c35b9	Let the hungry inside the wall as registered folk
+99224f89	Admit the hungry and register them as households
 881f94c4	Population +1 in a border city, Manpower +1
-de3a71ec	Their army shrinks by 20%; Favor −8
-5daece32	Shut the pass
+04b25e08	Their forces −20%, Favor −8
+5daece32	Close the pass
 f46acdde	Favor −20
-d2a4dc2b	They will likely come raiding in spring
-2067209c	A Divided Tribe
-0242ca8c	The old chief of {0} is barely cold. {1} has taken his place, but some of the clan will not have it; each side has gathered its tents, and they curse one another across the river. Both have sent envoys to you, one on the heels of the other, each swearing he is the true heir.
+50bbb9c5	A raid in spring is likely
+2067209c	A Contested Succession
+bff6b381	The old ruler of {0} has died and {1} has succeeded, but another branch of the family refuses to accept this. The two sides face each other across a river, and both have sent envoys to ask for recognition.
 96cc8f8c	Send an envoy to invest {0}
 1ce1aff3	Favor +28, Legitimacy +2
-1fd2f333	Secretly aid the other side
-1ce48374	Coin −70; {0}: the tribe splits and its army is halved
-2f6d2bdd	If it comes out, Favor −35
-dd46297b	March while they are divided
-90972f4c	War against them, with just cause
-7ed94907	Their morale −30, our morale +8
-c59e7b54	Take neither side, and watch
+14c00aef	Secretly support the other branch
+e580780e	Coin −70, {0}: the tribe splits and its forces are halved
+cc9cacff	If exposed: Favor −35
+c2fe419a	Attack while they are divided
+c6d35a67	War on them, with a valid cause
+3d808d60	Their Morale −30, our Morale +8
 fb819eea	Prestige +2
-3a0c3fbd	{0} marches on {1} while they are divided
-8e5f90e1	The two halves of {0} fall on each other and are badly weakened
-25ec955b	Our secret aid to the rebels of {0} has come to light
-c3e422f8	Quarrel at the Market
-9e96653e	A man lies dead at the border market. The {0} came with {1} to trade for salt and iron; a Han merchant measured the millet in a short peck and packed mud into the iron pot to make its weight. The man drew his knife then and there. Now hundreds stand on either side, facing each other across the market gate.
-960cba61	Punish the cheat first, then weigh the killing
+81e5ccb7	{0} has attacked {1} during its internal conflict
+f0c7cac7	The two branches of {0} have fought each other, with heavy losses
+a862cdfb	The secret support for a rival branch of {0} has been exposed
+5049d2cb	A Killing at the Market
+6f92e7aa	There has been a killing at the frontier market. Tribesmen of {0}, trading {1} for salt and iron, found that a Han merchant had given short measure and adulterated his ironware, and one of them cut him down. Several hundred people from each side are confronting one another at the gate.
+efc80f60	Punish the fraud first, then try the killing
 30e10c44	Coin −20
 be03b8b7	Favor +14, Prestige +2
-18e9afa5	A life for a life, and the tribe must pay
+815ee613	Prosecute the killing and demand compensation
 17bf12f6	Coin +50
-65a6b801	Have {0} judge by their own custom: cattle for a life
-d78c4dbe	Judge by their own custom: cattle for a life
+2031606b	Have {0} settle it by their customary compensation
+d3acaa0a	Settle it by their custom, with livestock as compensation
 6774b686	Favor +6, Grain +20
 7f72f45f	Legitimacy −1
-d633b726	Close the market and let both sides cool
-369c4871	The market ends; Favor −10
-e8e387c9	A Son Sent to Serve
-3c378f15	Now that {0} has submitted, he sends a son to wait on you, as custom asks. The boy is fifteen or sixteen, speaks little Chinese, and the first thing he looks at in your tent is the bow on the wall. The old minister who came with him lies face down on the floor, waiting for your word.
-25915158	Keep him close and teach him to read
+efcd6495	Close the market for three years
+7522fef6	The market is closed, Favor −10
+e8e387c9	A Hostage Prince
+2c31b429	After submitting, {0} has followed custom and sent a son to attend at court. He is about fifteen and speaks little Chinese. The elder accompanying him awaits instructions.
+f749da1c	Keep him in the household and educate him
 56c86792	Favor +20, Legitimacy +3
-11a94b1b	Enroll him in the guard with his own riders
-7c7d2819	Gain a tribal officer and 1 battalion of picked cavalry
-4b5e87ae	Give him robes and a cap, and send him home
+c78b49a6	Enroll him in the guard with his own horsemen
+83436dbb	Gain a tribal officer and 1 battalion of picked cavalry
+79e355d7	Send him home with rich gifts
 1b50adc4	Prestige +8, Favor +30
 c0200f3e	Prince of the {0}
-e45b2764	Son of {0}, serving at our court as a hostage
-52771b2e	Their Term Is Up
-9346aced	The day agreed with {0} has come. Their men have rolled up the tents and fed the horses, and wait only for a word from you. The one who leads them says: "It is time to sow the fields at home."
-969adacc	Feast them, reward them, and see them off
-a9b3c448	Favor +14; easier to borrow again
-58ca33fc	Pay them more to stay a year and a half
+e45b2764	Son of {0}, at court as a hostage
+52771b2e	The Auxiliaries' Term Ends
+ca4f9e6d	The troops borrowed from {0} have served their agreed term and are ready to return. Their leader asks for a decision.
+cb3781c9	Reward them generously and send them home
+3676a71d	Favor +14, easier to borrow troops again
+6a9272b8	Pay more and keep them for another year and a half
 46e5b68c	They stay 6 more seasons; Favor −3
-0e0793e8	Let them go as agreed, nothing owed
+29eb16ac	Send them back as agreed
 42b20ff0	The warriors go home
-fa30a16f	Take their horses and enroll them as our own
-d5496b26	The warriors are ours for good
+9c2be257	Refuse, and enroll them in our own army
+a6561478	The auxiliaries become our troops
 7631243b	Favor −40, Legitimacy −4
-d0c16587	{0} holds back the men of {1} and enrolls them as its own
+d0c16587	{0} has kept the troops of {1} and enrolled them in its own army
 c493afff	King of the Five Streams
-ba90e1ac	Five streams feed the upper Yuan River, and the stockades along them listen to one man, Shamoke. His face is red and his eyes are green; he swings an iron-thorned mace and wears two bows at his belt, and no county troops dare enter his hills. {0} comes to you and says: "This man can be won by good faith, never by force. Give me gold, silk and a seal, and I will go."
-4aa65b0b	Send {0} into the Five Streams with a seal
-b35edf83	Coin −80; {0}: the Wuxi Man submit and take our orders
-9b97f059	Even if it fails, Favor +15
-e6a2c88d	Go in person with {0} and match him at archery
-1f93dcc3	{0}: win his respect; Favor +45, and an alliance
-157266b5	Lose, and it is three bowls of wine; Favor +10, Prestige −3
-5819c2ee	March up the Yuan River against him
-d7f694a5	War on the Wuxi Man, with a claim to their land
-11646bda	Leave the hills to themselves
-e0b71157	{0} marches up the Yuan River against the Wuxi Man
-fb67452f	{0} matches bows with Shamoke and hits with all three arrows; the Wuxi Man and {1} are friends
-b5eed118	{0} loses to Shamoke at archery, drinks three bowls, and rides home
+481e1363	The Man of the Five Streams live on the upper Yuan River under Shamoke, where commandery troops can hardly penetrate. {0} advises against an attack, proposes to win them over with gifts and a seal, and offers to go in person.
+6a08dc64	Send {0} to the Five Streams with a seal
+2e538918	Coin −80, {0}: the Man of the Five Streams submit to us
+9150a93c	On failure: Favor +15 all the same
+f54818d5	Go in person with {0} for an archery contest with Shamoke
+91fd1fc8	{0}: victory, Favor +45 and an alliance
+491bf38d	On defeat: Favor +10, Prestige −3
+fa59c325	March up the Yuan River against them
+aeb86521	War on the Five Streams, with a claim on their land
+310204de	{0} is marching up the Yuan River against the Five Streams
+e5aaa250	{0} has won an archery contest with Shamoke, and the Five Streams are now friends of {1}
+3f27f042	{0} has lost an archery contest with Shamoke
 69a075d3	The envoy
-dae6bfe2	{0} goes into the Five Streams to win over the tribes, and Shamoke takes the seal of {1}
+87db1589	{0} has visited the Five Streams, and Shamoke has accepted a seal from {1}
 8c861e05	The Wuxi Man Submit
-be3e0993	{0} went into the Five Streams with gold, silk and seals, and Shamoke brought all the captains of the streams over to {1}.
-20439ee6	{0} went into the Five Streams; Shamoke kept the gold and silk and said he would think about it
-e5119809	The King Asks for War
-a0d5c195	Word of your war with {0} has reached the Five Streams. Shamoke comes down from the hills with several thousand warriors and drops his iron-thorned mace on the ground so hard it leaves a pit. "I hear you are going to war. Why did nobody call me?" His men stand barefoot with bows at their waists, lining the river for a mile.
-b98d73bf	Make him the vanguard of the main army
+297bdd0c	{0} went to the Five Streams with gifts and a seal, and Shamoke and the lesser chiefs have submitted to {1}.
+5b80fe50	{0} has visited the Five Streams; Shamoke accepted the gifts but made no commitment
+e5119809	Shamoke Offers to Fight
+8f5651a2	On learning of our war with {0}, Shamoke has come down from the mountains with several thousand warriors and asks to join the campaign.
+060bb470	Appoint him to the vanguard
 674bed08	Shamoke himself brings {0} battalions for 10 seasons
-3af58e3e	Ask him to strike their flank on his own
+5217ec5f	Have him operate independently against the enemy's flank
 b9ed01e0	The Wuxi Man go to war with {0}
 5e5f0017	Their morale +20
-041d422e	Ask him to guard our rear and feed the army
+6a32f679	Have him guard the rear and help with supplies
 9a366621	Grain +90
 a7afe118	Favor +5
 0b6f41ba	Shamoke leads the Wuxi Man to harry {0}
-0de77b4d	Shamoke brings his Wuxi warriors to {0} and asks to lead the van
+0b533948	Shamoke has joined {0} in the vanguard with the warriors of the Five Streams
 f65742ca	Shamoke Joins the War
-f35f3e25	{0} and {1} are at war, and Shamoke, king of the Wuxi Man, has led his own people out of the hills to fight.
-917dec20	The King in the Firelight
-080ef892	The camps have become one long dragon of fire, and men and horses trample each other in the dark. Shamoke's hair is half burnt away. He bursts out of the smoke with his mace and plants himself across the road: "{0}, go! My men know the mountain paths. When they come after you, I will hold them a while."
-b3a03b96	Have him hold the rear while the army falls back
-235f0e89	The main army recovers two battalions; morale +25
-79c78555	Shamoke will most likely die; Favor −15 with the Wuxi Man
-aa4c1f4d	Take his arm, and go by the mountain path together
-ac3a9d59	The main army loses another tenth
-f454c5a6	Shamoke lives; Favor +30 with the Wuxi Man
-0a6d9308	Join forces, turn, and fight
-25049d0d	{0}: drive off the pursuit; Prestige +15, all morale +20
-c0619183	If it fails, the main army is halved and Shamoke dies in the press
+1fde4a88	{0} is at war with {1}, and Shamoke, king of the Five Streams, has come down from the mountains with his people to help.
+49c49b73	Fire in the Camps
+1c07d52a	The camps are on fire and the army is in confusion. Shamoke says that his men know the mountain paths and offers to hold the rear while {0} withdraws.
+b39ede53	Let him hold the rear while the army withdraws
+c130a426	The main force recovers two battalions, Morale +25
+5f65a29e	Shamoke will probably be killed, Favor −15 with the Five Streams
+e05e64bb	Withdraw together by the mountain paths
+c14dc96e	The main force loses another 10%
+f454c5a6	Shamoke survives, Favor +30 with the Five Streams
+7faae184	Join forces and counterattack
+8c0709ab	{0}: the pursuers are driven off, Prestige +15, Morale +20 across the army
+80185b77	On failure: half the main force is lost and Shamoke is killed
 b9243b35	The Death of Shamoke
-feaef842	On the night of the fire Shamoke, king of the Wuxi Man, held the rear for {0} and died fighting.
-4d0f4a17	Shamoke held the rear and cut his way out
-da75bb24	Shamoke leads {0} to safety by the mountain paths
-676e799d	{0} and Shamoke turn together and drive off the pursuit
-3df7fa57	A Visitor from the Five Streams
-0f3a9d44	An old man has come from the Five Streams, twenty days on foot, with Shamoke's bow on his back, its string broken. He does not weep or shout. He only asks: "Our king died for {0}. The people in the hills would like to know whether anyone still remembers."
-abfb998e	Offer the sacrifice in person and provide for his family
+ce5c7e39	On the night of the fire Shamoke, king of the Five Streams, held the rear for {0} and died fighting.
+d063083d	Shamoke held the rear and fought his way out
+2c272683	Shamoke has led {0} out by the mountain paths
+32b8115b	{0} and Shamoke have counterattacked together and driven off the pursuers
+6e8bf508	An Elder from the Five Streams
+1ff2fc9f	The people of the Five Streams have sent an elder with the bow Shamoke left behind, to ask what {0} will do in his memory.
+4c594294	Hold a memorial in person and provide for his family
 b10823a9	Coin −60, Grain −40
 1b05f175	Favor +40 with the Wuxi Man, Prestige +6
-6b83ee17	Honor him with a seal, and set his son over the streams
-f389a96e	The Wuxi Man submit; Favor +20
-3c0c2333	Promise revenge, and ask them to march again
+6b83ee17	Grant him posthumous honors and confirm his son as chief
+f389a96e	The Five Streams submit, Favor +20
+894a9f17	Promise revenge and ask for more troops
 d58fa4c1	2 battalions of warriors join us for 8 seasons
-ffb8e686	We have just lost a war; there is no time for this
+0659adce	No attention to spare at present
 264de6b0	Favor −30 with the Wuxi Man, Legitimacy −2
-172e6cb6	A Seal in the Hills
-adf5176a	{0} has sent men into the hills to hang a seal around the neck of {1}, urging every stockade to rise behind your back. In the mountains they are already whetting their blades. {2} says: "They are many, but they are only a crowd. Set out banners, drums and horns by night, raise a din from several valleys at once, and they will break by themselves."
-dc492075	Send {0} into the valleys by night with drums and banners
-99536b4a	{0}: the Shanyue scatter; gain three battalions of picked men, Manpower +4
-ebde203b	If it fails it becomes a hard fight, and the Shanyue attack
-e83f44a1	Get in first with a seal of our own
+d804008f	A Seal for the Shanyue
+9a21b579	{0} has sent agents into the hills with a seal for {1} and is inciting the Shanyue to rise. {2} notes that they are numerous but poorly organized, and proposes setting out banners, drums and horns in several valleys at night to throw them into confusion.
+de1c798b	Send {0} into the valleys by night with banners and drums
+99536b4a	{0}: the Shanyue scatter; gain three battalions, Manpower +4
+337af45a	On failure: the Shanyue attack
+3b074576	Offer a seal of our own first
 a8fb1bed	Coin −90
-71b59c58	Favor +35 with the Shanyue; outsiders cannot stir them
-20c5a63c	Post men at every pass and stand guard
-1271390b	War with the Shanyue, but they cannot leave the hills
+5aee0a32	Favor +35 with the Shanyue; they can no longer be incited
+6b27ed41	Post troops at the mountain passes
+fa5b34d8	War with the Shanyue, who are kept in the hills
 ba9312bb	All morale +5; Support −5 in the border counties
-8bd23030	The Shanyue rise, and {0} mans the passes
-7fd3b34d	{0} sets out drums and banners by night and the Shanyue scatter; the strong become soldiers, the weak are put on the registers
-a209ee29	The Shanyue Broken by Night
-3f48df53	The Shanyue had taken a foreign seal and were ready to rise from within. {0} multiplied his standards, spread out his drums and horns, went into the valleys by night, and broke them at a stroke, gaining several thousand picked men.
-c9d0829c	The night attack on the Shanyue failed, and every stockade has risen
+260589ca	The Shanyue have risen, and {0} has posted troops at the passes
+77ee4d57	{0} has scattered the Shanyue by night with banners and drums, enlisting the able-bodied and registering the rest as households
+a209ee29	The Shanyue Defeated by Night
+32feb315	The Shanyue had accepted a foreign seal and were preparing to rise. {0} set out banners and drums at night, attacked through several valleys at once and scattered them, gaining several thousand able-bodied men.
+f2af4c81	The night attack on the Shanyue has failed, and the strongholds have risen
 a67615bf	The Hill Folk of Danyang
-e7d040cd	Danyang is steep country. Its hill folk forge their own arms and take to the cliffs like fish to deep water, and every campaign against them has come home empty-handed. {0} offers a plan that needs no fighting: let each county hold its bounds and refuse battle, then, just as their millet ripens, send men to cut it all and leave not a grain. With nothing left to eat in the hills, they will have to come out.
-b0417bce	Follow the plan: starve them, do not fight
+be2994bf	Danyang is mountainous, its hill people forge their own arms, and every campaign against them has failed. {0} proposes to avoid battle: the counties would hold their borders, and troops would cut the grain in the hills just before it ripens, forcing the people to come out for lack of food.
+45968a12	Adopt the plan
 1cadec56	Grain −70
-d79ed642	Shanyue army −40%; gain four battalions of Danyang troops, Manpower +5
-d334db1e	Trade salt and iron, teach them the plow, win them slowly
+e4e321e6	Shanyue forces −40%; gain four battalions of Danyang troops, Manpower +5
+01a84dbe	Open trade in salt and iron and teach farming
 fa4981e7	Coin −80; a market with the Shanyue
 95f50c3f	Favor +30
-148b560d	We cannot wait; send the army into the hills
-5816f325	War with the Shanyue, with a claim to their land
-77c69984	Too cruel a plan; refuse it
-e1e09345	{0} trades salt and iron with the Shanyue at the mouth of the hills
-be1eb0da	{0} sends an army into the hills to root out the Shanyue
-79510e11	{0} has penned the Shanyue in Danyang; the hill folk, starving, come out hand in hand to surrender
-10e147a0	The Shanyue Penned In
-0e25a33e	{0} had each county hold its bounds, waited for the millet to ripen, and sent men to cut it. The hill folk came out starving, hand in hand, and {1} gained several thousand men-at-arms.
+db5ad999	Send an army into the hills
+f555b58f	War with the Shanyue, with a claim on their land
+42b8f6f5	Reject the plan
+44e85a75	{0} has opened trade in salt and iron with the Shanyue, with a market at the pass
+c072bb59	{0} has sent an army into the hills against the Shanyue
+d3075a4b	{0} has blockaded the Shanyue in Danyang, and the hill people have come out for lack of food
+9d0dbc82	The Shanyue of Danyang Surrender
+997daba1	{0} had the counties hold their borders and cut the grain just before it ripened. The hill people came out for lack of food, and {1} gained several thousand soldiers.
 3fbac49b	Balgi Seeks Refuge
-752120e9	The king of Goguryeo is dead. That night the queen left the palace and knocked first at the door of Balgi, the elder brother, who told her she forgot herself; so she turned and went to Yeonu's house. By dawn Yeonu was king. Balgi, passed over though he was the elder, has come with thirty thousand people of the Yeonno clan. He kneels before {0} and begs for an army to take him home.
-d67e553a	Take him in, and help him to his throne
+471142ed	The king of Goguryeo has died. The queen first approached the eldest brother, Balgi, who rebuked her, and she then supported his younger brother Yeonu, who has taken the throne. Balgi refuses to accept this. He has come over to {0} with the Yeonno chief and more than thirty thousand people, asking for military help.
+bc739e70	Accept and provide troops
 87ea23e2	War with Goguryeo; Balgi leads three battalions as our guide
-cfbb7aeb	A claim to all the lands of Goguryeo
-1a714fcb	Settle him on the Biryu River as a check on the king
+475949f2	Gain claims on the land of Goguryeo
+e2b86ad1	Settle them on the Biryu River as a check on the king
 4037c7e7	Balgi joins us; Goguryeo's army −30%
 fdd3b8ce	Favor −20 with Goguryeo, Manpower +2
-29f0167f	Hand Balgi over, and make friends with Yeonu
+3f44b0dd	Hand Balgi over and make friends with Yeonu
 05732e12	Favor +45 with Goguryeo, and a border market
 ccf439ef	Another family's quarrel; stay out of it
-7f8740da	was handed over, and cut his own throat above the Liang River
-c9db7c9d	{0} hands Balgi over and makes friends with Goguryeo
+7a7c2d08	Handed over to his own country; took his own life on the bank of the Liang River
+d4b2fed3	{0} has handed Balgi over and made friends with Goguryeo
 53d570a3	Balgi and the Yeonno clan join {0} and settle on the Biryu River
-266462dd	{0} marches on Goguryeo for Balgi
+7232d045	{0} is supporting Balgi against Goguryeo
 693fd06e	Brothers at War
-acdf9871	The king of Goguryeo died and Yeonu took the throne. His elder brother Balgi fled in anger to {0} to borrow an army against his own country.
-eed301be	Hobbled Horses, Hanging Carts
-0de422c7	Wigung, king of Goguryeo, was born with his eyes open, staring at whoever held him, and he has grown up as fierce as they feared, raiding Xi'anping again and again. {0} asks leave to march: "He trusts in the crags of Hwando and thinks we cannot climb. Hobble the horses, sling up the carts, and we shall see."
-8774bdd0	Send {0} straight up to Hwando
-3f049efd	{0}: a crushing victory; Coin +150, Horses +10, Prestige +15
-063243d9	And he must submit; if it fails, we lose 20% of the men and are at war
-826e1650	Strike from both sides with Buyeo
-2647712f	Buyeo and we both go to war with Goguryeo
-36cba82c	Buyeo cannot help us
-fb9a5591	Send an envoy to rebuke him and demand a hostage
+93c20b90	The king of Goguryeo has died and Yeonu has succeeded. His elder brother Balgi refuses to accept this and has gone to {0} to borrow troops against his own country.
+eed301be	The Road to Hwando
+a1e46593	King Wigung of Goguryeo has repeatedly raided Xi'anping. {0} asks to lead a punitive expedition and believes that Hwando can be reached despite the steep road, with horses hobbled and wagons roped.
+5edb1484	Send {0} straight to Hwando
+b4f6689c	{0}: their army is broken; gain 150 Coin and 10 Horses, Prestige +15
+2efa0e52	and they become our vassal; on failure 20% of the force is lost and war begins
+ee148fb7	Attack from both sides together with Buyeo
+8eb28b31	We and Buyeo both go to war with Goguryeo
+919ca699	Buyeo cannot take part
+651818e0	Send an envoy to protest and demand a hostage
 e15cec32	Favor −10 with Goguryeo, Prestige +4
-29c99e01	Their king holds back; no raids for two years
-ce257858	Strengthen the walls of Xuantu and wait for him
+6d59f193	No raids by Goguryeo for two years
+9d455834	Strengthen the walls of Xuantu
 dcd80280	Coin −60; walls +1 in a border city
-b4911e7d	{0} and Buyeo strike Goguryeo from two sides
+527b53f1	{0} and Buyeo are attacking Goguryeo from both sides
 23151a28	The general
-a1f65c9c	{0} hobbled the horses, slung up the carts, climbed Mount Hwando, and carved the victory in stone
+cd236f73	{0} has taken Hwando and returned after setting up an inscription
 9bae91a0	The Fall of Hwando
-e2385ab2	{0} hobbled the horses, slung up the carts, climbed Mount Hwando and sacked the capital. Wigung fled with only his wife and children, and afterwards sent a memorial calling himself a subject.
-8d2482e4	{0} could not take Hwando and has come back with heavy losses
-dd1a389a	A Match for Buyeo
-a960ce29	Buyeo lies between Goguryeo and the Xianbei, and neither is an easy neighbor. {0} sends red jade and sable coats, and asks to join his house to {1} by marriage, so that the trouble of one shall be the trouble of both. Among the envoy's horses is a dappled grey; it stands tied at the gate, and every rider in camp has come to look.
-da0c797b	Give him a daughter of our house
+90957eea	{0} has taken Hwando. King Wigung of Goguryeo fled with his wife and children and later submitted as a vassal.
+7f756b91	{0} has failed to take Hwando and returned with losses
+dd1a389a	A Marriage Proposal from Buyeo
+95649ccf	Buyeo lies between Goguryeo and the Xianbei and is hard pressed. {0} has sent an envoy with red jade and sable furs to propose a marriage with the house of {1} and a promise of mutual aid.
+1f259755	Agree, and send a daughter of the clan
 b284ccbd	The houses are joined; Favor +30
 086455e8	Coin −40, Horses +8
-3c822601	Send a seal and a jade burial suit; let him hold the north
+24506438	Grant a seal and a jade burial suit and recognize its hereditary rule
 7893884b	Coin −60, and a border market
 b7d75981	Legitimacy +3, Favor +18
-926d78d8	No wedding yet, but an alliance
+c1608c25	Decline the marriage but form an alliance
 6ef90000	An alliance; Favor +10
-afb2a915	A dependent cannot make alliances of its own
-870232bb	Decline with thanks, and keep the horses
+9d1f528b	As a vassal we cannot form alliances of our own
+92700866	Decline the marriage and keep the horses
 be0defdb	Horses +4, Favor −15
-52c7b81e	{0} gives a daughter of the house to the king of Buyeo
+dd43260d	{0} has given a daughter of the clan in marriage to the king of Buyeo
 52e3d56c	Marriage with Buyeo
-75328c55	Buyeo lies between Goguryeo and the Xianbei. {0} has married a daughter of the house to its king, to have a friend in the north.
+e066d879	Buyeo lies between Goguryeo and the Xianbei. {0} has given a daughter of the clan in marriage to its king, gaining an ally in the north.
 10b5c91a	{0} and Buyeo are allies
-73595230	The Di King at the Gate
-26ad4904	The Di of Wudu live on Mount Chouchi, a hundred qing of level ground above the cliffs. They grow hemp and weave it; they speak Chinese, and at home they speak their own tongue. {0} has come to your gate with a few captains. The lords below the mountain take turns to demand their grain and horses, he says, and they are tired of standing in front of other men's arrows. He would like to hear what you intend.
-d9489029	Move his people down into Fufeng and Tianshui
+73595230	The Di King at the Pass
+9bad94a5	The Di of Wudu hold Mount Chouchi, and some of them speak Chinese. {0} has come with several lesser chiefs. They complain that the neighboring lords take turns requisitioning grain and horses, no longer wish to serve them, and ask for a settlement.
+e3e37895	Resettle the tribe in Fufeng and Tianshui
 2227dfdd	Population +2 in the nearest city, Manpower +3
 8752b37d	Di army −40%, Favor −15
-591b20fd	Win the king with gifts, and let him guard beyond San Pass
+6ec4dcea	Honor the king and have him guard the land beyond San Pass
 b9c19ce4	Coin −70
 7c694acd	Favor +35, and a border market
-e339cd3f	Pick the strongest for a Green Di Corps
+e339cd3f	Form their best warriors into the Green Di Corps
 086c7e69	3 battalions of warriors join us for 10 seasons
-3e315e11	Let them come or go, and touch nothing of theirs
 487ed124	Favor +10, Legitimacy +2
-ac5c3b71	Three battalions of picked Di join {0} as the Green Di Corps
-39717117	{0} moves tens of thousands of Di households inland from Wudu
+93eb6931	Three battalions of Di warriors have joined the army of {0} as the Green Di Corps
+0cad4d07	{0} has moved tens of thousands of Di households from Wudu to the interior
 151507b0	The Di Moved from Wudu
-e939e386	{0}, fearing the enemy would make use of the Di, has moved more than fifty thousand households down into Fufeng and Tianshui.
-f69758d1	The Meeting at Cizhi Bend
-9c604819	The Qiang clans spend most years killing one another. This year they have suddenly buried their feuds, traded hostages, and gathered at Cizhi Bend to slaughter oxen and swear an oath. The old border clerks go pale at the news: when the Qiang make peace, it means war. The tent of {0} stands on the highest ground among the chiefs of dozens of clans, and an invitation has come for you too.
-0128e3ed	Go in person, and swear over the ox's blood
+f9f81aed	To keep the Di from being used by the enemy, {0} has moved more than fifty thousand of their households to Fufeng and Tianshui.
+f69758d1	The Meeting at the Cizhi Bend
+9d9ba76a	The Qiang tribes, usually at feud, have settled their quarrels, exchanged hostages and are meeting at the Cizhi bend of the river. Frontier officials report that such meetings have always preceded a joint campaign. {0} is presiding and has invited our ruler.
+d9d35c14	Attend in person and join the oath
 8bc1ee28	Favor +38, Prestige +5
-14b0d6b9	Have {0} set the clans against each other
-a5aeea6a	{0}: the clans fall to fighting; Qiang army −35%
-403f0efc	If it comes out, Favor −30
-38a7e391	Dismiss the greedy border officials, and tell the Qiang so
+b2aeb44b	Send {0} to divide the tribes
+ace9e9a3	{0}: the tribes resume their feuds, Qiang forces −35%
+3524002e	If exposed: Favor −30
+d2c57094	Dismiss corrupt frontier officials to conciliate the Qiang
 a3ce4d55	Coin −40, Legitimacy +4
 726c855b	Favor +22
-d3fb21cc	Strike first, while they are at the feast
+eeb3b6ce	Attack the meeting first
 43a84c2b	War with the Western Qiang; their morale −25
-f5aaf689	{0} goes to Cizhi Bend and swears an oath with the Qiang over the blood of an ox
-4bdfd346	{0} falls on the gathering of the Qiang
-13102c8a	The Qiang have taken the bait and are killing one another again
-c0656561	Our plot to divide the Qiang has come to light
+77818935	{0} has gone to the Cizhi bend and sworn an oath with the Qiang
+2b3da626	{0} has attacked the meeting place of the Qiang
+f1ecfca8	The plan has worked, and the Qiang tribes are fighting one another again
+1f86bc21	The plan to divide the Qiang has been exposed
 e296f919	Merchants from the West
-1507f1e2	A caravan from the Western Regions has led its camels through the pass, with scented rugs, grape wine, and pearls that glow in the dark, hoping to go on east. The great families of the border have always stopped such men outside the walls and forced down their prices, and the merchants went home in tears. Now they have come again, and wait at the gate to see your face.
-cb5ab6f9	Give them passes, a fair price, and an escort
+968c3519	Merchants from the Western Regions have come through the pass with scented rugs, grape wine and jewels, bound for the east. The great families of the border commandery have always held such caravans outside the walls and forced them to sell cheaply, and complaints are common.
+c201f786	Issue passes, buy at fair prices and provide an escort
 d09a0cd2	Markets with the western states on our border; Favor +15
-732ba1e6	Set a customs post: one part in thirty
+732ba1e6	Set up a customs post and tax one part in thirty
 9a6402ec	Coin +60
 18362a65	Prestige +1
-a13f101b	Leave it to the great families, as before
+12bb9e21	Leave the trade to the great families
 9940b4d2	Coin +120
 75bcdf3c	Favor −18 with the western states, Legitimacy −2
-14688bed	We only want their horses
+d56a386e	Buy only their horses
 57ca690f	Coin −60, Horses +12
 f7c925b6	Favor +4
-30bc5db6	{0} opens the road to the west, and Han and Hu alike speak of its kindness
-139c5331	Restoring the Chief Clerk of the West
-cc541f8c	West of Dunhuang the beacon towers of Han still stand, though no one has lit them for years. Since Ban Yong the post of Chief Clerk of the Western Regions has come and gone, and Shanshan, Jushi and Yanqi each have their own king. Now your banners have reached the Jade Gate. {0}
-340d44eb	{0} asks to go: "Ban Chao won the Western Regions with thirty-six men. Why not again today?"
-00cdfcbf	Everyone about you says that Ban Chao's work is waiting for someone to take it up.
-be991682	Send a Chief Clerk to farm and garrison Haitou
+d41bd66c	{0} has opened the road to the Western Regions, to the approval of merchants on both sides
+139c5331	A Chief Clerk for the Western Regions
+88f657f7	The Han beacon towers still stand west of Dunhuang but have long been abandoned. Since the time of Ban Yong the office of Chief Clerk has existed only at intervals, and Shanshan, Jushi and Yanqi govern themselves. Our authority now reaches the Jade Gate. {0}
+952b3afb	{0} asks to go, citing Ban Chao, who secured the Western Regions with thirty-six men.
+31e0a6c3	The ministers advise restoring the office.
+2e2193ca	Appoint a Chief Clerk and set up farming colonies at Haitou
 ca24d650	Coin −150, Manpower −2
-b7f1712f	Every western state that bears us no ill will submits
-25a7be28	Envoys only, and not one soldier
+50f6a2d5	States of the Western Regions with Favor of 0 or more submit
+038c6e2a	Exchange envoys only, without a garrison
 c25cd8a7	Favor +25 with the western states; markets with those on our border
-d9846f82	Take Yanqi first, and let the rest take note
-7adc5658	War with Yanqi, with a claim to it
+e13f5b61	Take Yanqi first
+cad58289	War with Yanqi, with a claim on its land
 2dd89868	Favor +8 with the other states
 79be2b19	Yanqi is no more
-280cdf82	The heartland is not settled yet; another day
-0250a8e8	{0} names {1} Chief Clerk of the Western Regions, with a garrison farm at Haitou
-e4039700	{0} has sent {1} out through the Jade Gate to restore the Chief Clerk of the Western Regions. Shanshan, Jushi and their neighbors send envoys with tribute.
+a25eb769	Postpone the matter
+0250a8e8	{0} has appointed {1} Chief Clerk of the Western Regions, with farming colonies at Haitou
+16c73f09	{0} has sent {1} beyond the Jade Gate to restore the office of Chief Clerk, and Shanshan, Jushi and other states have sent envoys.
 794a655b	Horses {0}
 3e0a152c	Iron {0}
 8ac29e99	Open a Market
 c055239d	They sell {0}
 ad9b356d	{0} each season
 e5d20ab8	Close the Market
-5ca29c7f	Trading: {0}
 b4109e83	Borrow Troops
-a163b38a	They can lend {0} men for eight seasons
+8f4184c0	Can lend {0} men for eight seasons
 091d17c5	Turn Them on {0}
 47170e2e	Incite a Raid
-dbfa737e	 warriors on loan
+aee14bcb	 Tribal troops on loan
 91c042dd	, home in {0} seasons
 a23ff36a	, their term is up
 a04a6ff8	Send Them Home
-4419de72	Beyond the wall and up in the hills every people has its own chief: Xiongnu, Wuhuan, Xianbei, Qiang, Di, Wuxi Man, Shanyue, Goguryeo, Buyeo, and the states of the Western Regions. They do not covet commanderies; they watch how you treat them. The friendly will [[mart|trade]] and [[borrow|lend troops]], and with enough Prestige they can be talked into submission. The bitter come raiding in autumn and winter, when the horses are fat. Tribal land you have conquered will sooner or later revolt if Support is low and no garrison stands there.
-63d5ae92	Open a border market with a tribe that touches your lands, and both sides gain each season: horses from the riders and the Qiang, iron from the Shanyue, wealth from the Western Regions. While the market stands, Favor grows and they do not raid. It ends if war breaks out or your lands no longer touch.
-b96bcb58	With enough Favor, a tribe on your border will lend warriors for two years. They keep their own camp and cannot be merged with your troops. When the term is up you may reward them and send them home, or pay them to stay. Keep them by force and you make an enemy.
+59187d1e	A border market with a neighboring tribe benefits both sides each season: horses from the nomads and the Qiang, iron from the Shanyue, goods from the Western Regions. While it is open, Favor rises and the tribe does not raid. It ends with war or when the two lands no longer touch.
+4a500ce8	With enough Favor, a neighboring tribe will lend warriors for two years. They form a separate unit and cannot be merged with other troops. At the end of the term they may be rewarded and sent home or paid to stay. Keeping them by force makes an enemy.
 c28c830a	Incite
-09ec9926	Send a seal from afar and set a tribe on a neighbor you are at war with. It turns on how they feel about each side, and on the wits of your Strategist. Your enemies will play the same trick on you.
+7b83726c	A seal of office is sent to a tribe so that it attacks a neighbor with whom we are at war. Success depends on its Favor toward both sides and on the Strategist's Wit. Enemies can do the same.
 51665114	died holding the rear
 4d9e1c84	Chief
 2d24e87a	 · Tribe

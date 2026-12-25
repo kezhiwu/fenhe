@@ -1,0 +1,181 @@
+# The Arsacids sit in the middle of the road between east and west, with the arms of Rome outside and the great houses at odds within. The third volume has three exclusive routes: to put down Persis, to win back the realm of Cyrus, or to hold the markets of east and west. The fourth covers Armenia, Syria, the eastern border and the land between two seas.
+M Support of the Houses | How far the Suren, the Karen and the other houses stand by the crown. Above 50, force limit and cavalry gain by it; below 50, both suffer.
+A The New Year Court | At Nowruz the kings and heads of houses come to Ctesiphon with gifts and are given gifts.
+A Tribute from the Kings | Envoys press the eighteen kingdoms for tribute and horses.
+A The Silk Market | Buy silk from the land of Han and sell it on to Roman merchants.
+O Bearer of the Crown | Held by the head of the Suren, who sets the crown on every new king.
+O Warden of the Marches | Called bidaxsh. Holds one border of the realm and may make war on his own word.
+O Chief Scribe | Keeps the king's letters, written crosswise on leather.
+== The House of Arsaces | From the kingdom of the Parni to the border on the Euphrates | before 184
+* a0 King of Kings
+" The king of Parthia calls himself King of Kings and lives at Ctesiphon in winter and Ecbatana in summer. The “Book of Later Han” says that Anxi is “several thousand li across, with hundreds of small towns, and the richest of all in households and troops.”
+* a1 King of the Parni
+" In the middle of the third century BC Arsaces, chief of the Parni, took Parthia from the Seleucids and made himself king. Every king after him took the name Arsaces. The tombs and wine cellars of the house are at Nisa.
++ The Name of Arsaces
+* a2 Coins with the King's Face
+" The “Records of the Historian” says: “They make coins of silver with the face of their king. When a king dies they change the coins at once for the face of the new one. They write crosswise on leather.” The mints are at Ecbatana, Seleucia and elsewhere.
++ Silver Coin
+* a3 Carrhae
+" In 53 BC the Suren, with ten thousand horse, broke Crassus at Carrhae. About twenty thousand Romans died, and their eagles were taken. The mounted archers feigned flight and shot behind them, and the heavy horse charged with long spears.
++ The Parthian Shot
+* a4 Gan Ying at the Sea
+" In 97 Ban Chao sent Gan Ying to Da Qin, and he reached Tiaozhi. The sailors of the western border of Anxi said: “The sea is wide. With a good wind it can be crossed in three months, but with a slow wind it may take two years.” When Ying heard this he went no farther.
++ The Sailors' Words
+* a5 Eighteen Kingdoms
+" Pliny counts eighteen kingdoms of the Parthians, eleven upper and seven lower. Adiabene, Characene, Elymais and Persis each have a king who strikes his own coins and owns the lord at Ctesiphon.
++ Kings Who Bring Tribute
+* a6 Trajan in the East
+" In 116 Trajan took Ctesiphon and the golden throne and set up a king of his own. Next year he failed before Hatra, the Romans withdrew, and the lands were soon regained. The Euphrates was again the border.
++ The Lands Regained
+* a7 The Two Councils
+" Strabo, after Posidonius, says that the Parthians have two councils, one of the king's kinsmen and one of wise men and magi, and that kings are appointed by both. This is where the power of the great houses comes from.
++ Kings by Two Councils
+* a8 The Assyrian Tree
+" The Parthian poem “The Assyrian Tree” is a contest between a date palm and a goat. The palm says that it gives planks, brooms, ropes and sweet fruit. The goat says that it gives milk and leather, and that scripture is written on its skin. In the end the goat wins.
++ The Gosan Minstrels
+== The War for the Two Rivers | Rome comes east again and again, and two brothers divide the realm
+* b1 Suren and Karen
+" The Suren hold Sistan and the Karen Nahavand. Each has ten thousand riders of his own, and they have long distrusted each other. When the king marches, one house must lead and one stay behind, and the others judge by this whom he favors.
+1 Let the Suren lead and the Karen hold Media | The Suren in Command
+2 Let the Karen lead and the Suren hold the east | The Karen in Command
+3 Keep the sons of both at court | Sons at Court
+* b2 The Envoy of Niger
+" In 193 the generals of Rome fight for the throne, and Niger, governor of Syria, sends to Parthia for help. The king of Hatra has already promised archers, and the army of Severus is coming from the west.
+1 Promise archers and help Niger | Archers for Niger
+2 Watch the fight and take the towns of the Two Rivers | Towns of the Two Rivers
+* b3 Mail and Bow
+" Parthia keeps no standing army. When there is war each house comes with its own horse. The rich ride in iron mail, man and horse, with the long spear. Their followers ride light with the bow, ten for every one in mail.
++ Man and Horse in Mail
+* b4 The Parthian Stations
+" Isidore of Charax wrote “The Parthian Stations.” It lists the posts and distances from the crossing of the Euphrates at Zeugma, by Seleucia and Ecbatana, to Arachosia.
++ Posts and Distances
+* b5 Severus Marches East
+" When he had beaten Niger, Severus came east. His fleet went down the Euphrates and took Seleucia and Ctesiphon, with a hundred thousand captives. Media and Persis rose at the same time.
++ Ctesiphon Held
+- The Capital Burned
+! Rome sends an army
+* b6 The Round City of Hatra
+" Hatra lies in the desert, a round city that serves the sun god. Severus besieged it twice. The defenders threw jars of burning naphtha on his engines, the Romans went thirsty, and in the end they could not take it.
+? Hold Hatra, or bring relations with it to 40
++ Burning Naphtha
+* b7 The Crown of Armenia
+" By custom a younger son of the Arsacids sits on the throne of Armenia, and Rome gives the crown. Vologases V was king there first, and when he took the greater throne he gave it to his son Khosrov.
+1 Keep a prince on the throne of Armenia | The Younger Son's Kingdom
+2 Make it a province of our own | Men of the Highlands
+* b8 Ctesiphon Rebuilt
+" Ctesiphon stands on the east bank of the Tigris, across from Greek Seleucia. In a hundred years Rome took it three times, and each time it soon filled again and was the winter seat of the kings.
++ The Winter Capital
+* b9 Two Kings
+" When Vologases V died his elder son held Ctesiphon, and the younger, Artabanus, rose in Media. Each struck coins and called himself King of Kings. The houses took sides, and there was war within the realm.
+1 Name the elder, Vologases VI, as heir | Elder before Younger
+2 Name the abler, Artabanus, as heir | The Host of Media
+* b10 Caracalla Asks for a Bride
+" Caracalla sends to ask for the king's daughter. He says that if the two empires are one the world cannot stand against them, and that spices, cloth, bronze and iron will no longer be kept apart by customs posts. Some think that he wants the Two Rivers, not a wife.
+1 Refuse, since speech and custom differ | The Match Refused
+2 Accept, and make peace with Rome | Bound by Marriage
+* b11 Three Days at Nisibis
+" The Romans entered Arbela, opened the tombs of the Parthian kings and threw out the bones. Artabanus gathered the horse of the houses, crossed the Tigris, and fought Macrinus before Nisibis for three days. The dead lay in mounds, and Rome bought peace for two hundred million sesterces.
++ Three Days of Battle
+- The Royal Tombs Opened
+! Rome sends an army
+* b12 The Fire in Persis
+" Pabag, a priest of Persis, killed its king Gochihr, held Istakhr, and asked for his son to be made king without an answer. His younger son Ardashir has taken Kerman and Susa and no longer obeys Ctesiphon.
++ The Houses in Council
+== The Way of the King of Kings | Three exclusive routes: Persis put down, the realm of Cyrus, or the markets of east and west
+* c1 Against Ardashir
+" The “Deeds of Ardashir” says that he wrote to the kings that Iran cannot be at peace under so many. The king wrote back to reproach him for wearing a crown and building cities unbidden, and called out the hosts of the houses.
++ War on the Disobedient
+* c2 A League of Kings
+" What Ardashir has taken belonged to the kings of Elymais, Characene and Kerman. Their sons have fled to Media and would follow the king to win their lands back, and the other kings fear that they will be next.
++ The Host of Kings
+* c3 Armor for the Riders
+" In the rock carving of Hormozdgan at Firuzabad the Sasanian riders wear supple mail and many Parthians stiffer plates. Mail is now given out in their place, so that the heavy horse can fight longer.
++ Coats of Mail
+* c4 Hormozdgan
+" On 28 April 224 the armies met at Hormozdgan. Ardashir came first, held the spring and dug a ditch. History records that Artabanus died on the field and that the line of the Arsacids ended.
++ The Line Not Broken
+- The Houses Turn Away
+! Persis and its allies march on us
+* z1 Lord of All the Houses
+" With Persis put down the king ends the rule of hereditary kings, sets wardens over the four sides, and has the horse of the houses serve at Ctesiphon by turns. It is more than four hundred and seventy years since the house of Arsaces was founded.
++ Wardens of Four Sides
+* d1 The Realm of Cyrus
+" Tacitus records that Artabanus II claimed the old bounds of Persia and Macedon and said that he would take what Cyrus and Alexander had held. Rome now changes emperors year after year, its legions mutiny, and the west lies open.
++ The Realm of Cyrus
+* d2 The Way of Pacorus
+" In 40 BC the prince Pacorus crossed the Euphrates and took all Syria, Judea and half of Asia Minor. Many cities opened to him because he was mild and just. Two years later he fell in battle, and Rome had the lands again.
++ The Way of Pacorus
+* d3 Builders among the Captives
+" The Parthian horse is strong in the field and weak before walls. A siege seldom lasted a month before the fodder ran out. Craftsmen of the Two Rivers and Roman captives are now hired to build ladders, rams and a floating bridge.
++ Siege Engines
+* d4 The Emperor Comes in Person
+" With Syria lost the emperor of Rome gathers the legions of the Danube and the Rhine and comes east. He can land at Antioch and its harbor, and the armies will settle it west of the Euphrates.
++ Across the River for Good
+- Nothing Won in the West
+! Rome sends an army
+* z2 The Shore of the Middle Sea
+" The border of Parthia is again on the Middle Sea. The king gathers the houses at Antioch and speaks to the cities in Greek, Syriac and Persian. Each keeps its own law, and tribute is set as Darius once set it.
++ The Order of Darius
+* e1 Markets of East and West
+" The “Book of Later Han” says that the king of Da Qin “always wished to send envoys to Han, but Anxi wanted to trade Han silk to them, and so blocked the way and they could not come through.” The goods of east and west must cross its land, and the customs bring twice the land tax.
++ Trade is raised for good, and half the garrisons of the Two Rivers are stood down
++ Between East and West
+* e2 The Ships of Charax
+" Charax stands on the Persian Gulf. Merchants of Palmyra keep warehouses there. Their ships sail to the mouth of the Indus and come back every year with pepper, ivory and silk, and camels take the goods overland to Palmyra.
++ The Ships of Charax
+* e3 Lesser Anxi
+" The “Book of Later Han” says: “On its eastern border is the city of Mulu, called Lesser Anxi, twenty thousand li from Luoyang. In 87 it sent envoys with a lion and a fuba.” Envoys are sent again to renew the old tie.
++ Lion and Fuba
+* e4 The Quarrel over the Roads
+" Roman ships sail straight from the Red Sea to India, and the silk of the Kushans can go west without crossing Parthia. The houses are angry that the customs all go to the crown and meet in Media.
++ A Share for the Houses
+- The Roads Choked
+* z3 The Middle of the World
+" In the market of Ctesiphon the silk of Han, the pepper of India and the glass of Rome lie side by side, and the envoys of every state have a house there. The king makes treaties of trade with Rome, the Kushans and Han, and for thirty years there is no great war.
++ The Middle of the World
+== Between Two Seas | Armenia, Syria, Persis, Sistan and the eastern border
+* f1 The Highlands of Armenia
+" Armenia lies between the two empires, steep and rich in horses. Whoever holds it looks down on Mesopotamia and Asia Minor. Without it the north gate of Media stands open.
+? Hold Artaxata, or be allied with Armenia, or have it as a subject
++ Horses of Armenia
+* f2 The Plain of Susa
+" Susa was the winter capital of old Persia, and its plain grows wheat, rice and sugar cane. The kings of Elymais hold it from father to son and strike their own coins. The temples in the hills are rich in gold, and kings have often robbed them.
+? Hold Susa, or bring relations with Elymais to 40
++ The Fields of Susa
+* f3 Sistan
+" Wuyishanli is “hot, overgrown and flat,” with lions and rhinoceros. It is the home of the Suren. The heirs of the Indo-Parthian kings hold it, now loyal and now not.
+? Hold Sistan, or bring relations with its lord to 40
++ The Home of the Suren
+* f4 Mesopotamia
+" Nisibis and Edessa are the lock of the upper Two Rivers. Severus made the land a province with two legions to hold it. With these towns ours, a Roman army cannot march straight down on Ctesiphon.
++ The Upper Two Rivers
+* f5 The Road to Palmyra
+" Palmyra is the caravan city of the desert. Its people write in Greek and Aramaic and keep mounted archers of their own to guard their trade. With the city ours, all the gain of the caravans comes to Parthia.
++ The Caravans
+* f6 The Land of a Thousand Cities
+" Bactra was once a kingdom of the Greeks, called the land of a thousand cities, and the Yuezhi took it. The “Wei Lüe” says that Bactria, Jibin and Tianzhu all belong to the Yuezhi. Parthia meets them at Mulu, and they fight from time to time.
++ A Thousand Cities
+* f7 The School of Nehardea
+" Nehardea is a city of the Jews, and the Exilarch lives there. Samuel, learned in the stars and in medicine, heads its school, and held that the law of the kingdom is law. In 219 Rav came from Palestine and founded another school at Sura.
++ The Law of the Kingdom
+* f8 North of the Oxus
+" The “Records of the Historian” says that Anxi “stands on the Gui River, has markets, and its merchants go by cart and boat to other states, even thousands of li away.” North of the river are the cities of Sogdiana, good at trade and few in arms.
++ Markets on the Oxus
+* f9 The Houses Rebel
+" The realm is wide, and the heads of the houses each hold a part of it. Some strike coins of their own and some deal with foreign states. The king wants their troops in his own hand, and the houses meet at Rhagae and swear to depose him.
++ Troops in the King's Hand
+- Coins of Their Own
+* z8 From Sea to Sea
+" From the Middle Sea to the Indus, from the Caucasus to the Persian Gulf, all obey the King of Kings. The envoys of Rome and the Kushans stand side by side in the hall of Ctesiphon. There has been no such realm since Darius.
++ Between Two Seas
+* z9 Peace on the Euphrates
+" Parthia and Rome still meet at the Euphrates. Their lords come together on an island in the river, as Phraates V and Gaius Caesar once did, send each other their sons, and stand down the armies of the border.
++ Parthia and Rome are bound as brothers and make no more war
++ The Oath on the Island
+V Parthia sent archers to Niger, and Severus marched east.
+V Vologases VI followed on the throne at Ctesiphon.
+V Artabanus followed as King of Kings.
+V The king refused Caracalla's match.
+V Persis was put down, and the line of Arsaces was not broken.
+V The border of Parthia reached the Middle Sea again.
+V Ctesiphon was the middle of the markets of east and west.

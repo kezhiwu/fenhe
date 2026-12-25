@@ -1,0 +1,192 @@
+ad4f0ab2	Visit
+943cd4cd	Call at the person's home and get better acquainted
+b13848fd	The friendship deepens, and the person's temper becomes known
+1c6167d8	Drink Together
+82b58b35	Drink together and talk in private
+9e881e58	The friendship deepens; the guest may let a secret slip
+3f532dba	The talk turns to quarreling, and the friendship suffers slightly
+85c512e3	Hunt Together
+c16a5be3	Ride out hunting together
+0405c8e9	The friendship deepens greatly, above all with warriors
+34f78762	Someone may fall and be injured
+ecbdd99d	Give a Gift
+3f8f7fce	Choose a gift to suit the person's taste
+f762d4fb	The effect doubles if the gift suits
+7f7b14ec	The upright may refuse it
+60643e41	Ask for Teaching
+c8a3ef40	Study the person's special skill as a pupil
+0cd2236c	The friendship deepens, and the ruler may improve the corresponding skill
+df9eb237	Make Peace
+1073694a	Hold a banquet to reconcile two officers who are at odds
+dca00646	They are reconciled and can serve together without penalty
+6f914a1b	The attempt fails, and both resent the ruler
+74999f47	Call In a Favor
+98b8ad78	Ask for an old favor to be repaid
+7d7d2596	The request is always granted, and the debt is settled
+709bc4e7	Investigate
+ec15b090	Bribe members of the household to learn its secrets
+5d137187	The person's temper becomes known, and any offense gives leverage
+141d1036	Discovery causes resentment
+24b76d0e	Use a forged letter to make the lord suspicious
+a12b5988	Lord and officer fall out, and Loyalty drops sharply
+67cbfd21	If exposed, relations between the two factions worsen
+d3199c80	Entice
+e96ffb25	Offer high office to win the person over
+63b9cae3	The person joins us
+05f93856	Coerce
+700f856b	Use the leverage to force compliance
+9d4663f6	Loyalty rises sharply, but the person bears a grudge
+517e170e	Expose
+0ef4a623	Publish the evidence and punish the offense
+38848ff0	Dismissal without loss of Legitimacy; the Loyalty of the other officers rises
+e570a921	Conceal
+407f6c42	Destroy the evidence in the person's presence and take no action
+18479f72	The person owes a favor
+d142ad71	gold and silk
+2028a010	a fine horse
+50630b7d	books
+995e1d11	a sword
+6039917c	a brocade robe
+d5e06b01	Already under way in secret: “{0}”
+ae6c58f3	The ruler is occupied with “{0}”
+60de9b9d	Already done this season; available again next season
+0456e64c	Tried recently; available again in {0} seasons
+a54c2b21	Temper: {0}
+82200b9f	Temper unknown
+32123227	A career soldier
+e387baf9	Unskilled with bow and horse
+c1fb3cfb	The ruler's Wit
+0969b9d1	Existing friendship
+5def2379	Existing ill feeling
+6b90cfb4	Gifts cannot be sent in wartime
+28adc225	A courteous gift
+bda183fd	Is fond of {0}
+cb857582	Not at odds with any colleague
+d0dd51c6	The ruler hosts in person
+49ba449d	The ruler's standing
+d6587d68	The old grudge between them
+5c52665f	Their regard for the ruler
+d501e346	A suspicious temper
+15135abc	An old favor owed
+a31566ac	They are our vassal
+5f22feb6	The trait “Loyal and Righteous” rules this out
+37bc2f16	Sworn brother of the lord
+5916abd8	Work through agents
+bbad161b	Wit of {0}
+92eecf04	The target's Wit
+71cdb45d	The target's Loyalty ({0})
+e21aa55b	Regard for the ruler
+b614c3ca	{0} serves with us
+012dcaee	Our Prestige is higher
+1a1a41a7	Our Prestige is lower
+a4b1b138	Values honor
+a09bf986	We hold leverage
+5772cf95	A favor is owed
+c9728187	Leverage in hand
+fff2ba3c	The road is long
+08ae43f6	Called but found no one at home
+d92800e1	{0} called on {1} but found no one at home
+ac2fd5a7	The friendship grows slightly
+e488115d	The ruler called in person
+3a34c274	{0} calls in person
+338bb9e5	{0} called on {1}; {2}
+97d01f6b	they said little and understood each other
+59a9cfc0	they talked until nightfall
+b26f0d6c	the conversation went well
+ecb37ee8	The friendship deepens; temper: {0}
+65f6471f	Quarreled over wine
+a9ad974d	{0} and {1} drank together and quarreled
+4a933faa	The friendship cools a little
+fa1e9e58	Enjoyed drinking together
+871ae93c	{0} drank too much and let a secret slip: {1}
+d8d10af1	Leverage gained
+7c3e08c7	{0} and {1} drank and talked late into the night
+c23a991f	The friendship deepens
+e22116f0	Injured while hunting
+c761904d	{0} fell from a horse while hunting and was injured
+9e87ea7c	The friendship suffers slightly, and life expectancy may fall
+6c0dd358	Saved while hunting
+c8765c91	A life saved while hunting
+f468a996	Saved {0} after a fall while hunting
+cc2204b3	{0} fell from a horse while hunting and was saved by {1}
+7525f7c9	The ruler now owes a favor
+346aeaf9	Rode out hunting together
+b9b1914e	{0} and {1} hunted for three days with good results
+5058459d	The friendship deepens greatly
+a749e253	Slighted by a gift of money
+ed873437	The gift did not suit
+9916ae88	{0} returned the gift of {1}, declining private presents
+47726d0b	{0} accepted the gift of {1} without enthusiasm
+8ab40933	An upright person who dislikes such gifts
+3a11f972	Received {0}
+4d818d0c	{0} gave {2} {1}{3}
+7a6521a7	, a welcome choice
+af6f3fe6	The gift suited, and the friendship deepened greatly
+ec7183ee	Asked for advice
+eb57e717	{0} consulted {1} but learned nothing
+23c73915	Asked to be taught
+288a36ae	{0} studied with {1} for several days and learned much
+f54865df	Ruler: {0} +1
+23c5c684	{0} consulted {1}, as a pupil would, on {2}
+0ea08866	strategy
+d6c4bd7c	archery and riding
+b0743b55	the command of troops
+cafc0796	Pressed to make peace
+2f1c8203	{0} tried to reconcile {1} and {2} without success
+3ebc76ba	Both are dissatisfied
+5e2de733	Reconciled by the ruler
+a06d591c	Settled an old quarrel
+f85df57a	Reconciled with {0} by the ruler
+61a2d544	{0} and {1} were reconciled at the banquet
+07ea435e	They can now serve together without penalty
+0381f3db	Repaid an old favor
+5855e2fe	{0} agreed to the request in return for an old favor ({1})
+5110632a	Loyalty +25
+7bb6153b	{0} has joined us in return for an old favor
+1faf5be0	Joins us at no cost
+ec4231a7	{0} has withdrawn in return for an old favor
+6d2dff66	Truce for six seasons
+0f28e44a	{0} has sent a friendly embassy in return for an old favor
+ae3b21b0	Favor +35
+d861af97	{0} has secretly sent money in return for an old favor
+8c8b7597	Coin received
+86d9130f	Had my affairs investigated
+fd9678fe	The agents sent to watch {0} were discovered
+0276bbaa	The target knows and resents it
+b9dc58ea	The household of {0} was discreet, and nothing was learned
+2bd1ab2d	Confirmed against {0}: {1}. {2}
+d835b385	Several weeks of inquiry found nothing against {0}
+5b2f6f45	Temper: {0}; no leverage
+cba4c4d7	The plan to estrange {0} was exposed when the letter reached {1}
+a6acb5da	Favor with {0} −15
+adc9e86c	{0} read the letter and took no notice
+70a0887e	Suspicion caused by rumors
+194f87f4	{0} suspects {1} of disloyalty, and {2} is uneasy
+005564fb	{0}: Loyalty −24
+ba35cba0	Refused an outside offer
+bce554e7	{0} had the messenger arrested and sent to {1}
+c70b617a	Favor with {0} −18
+5b1e9038	{0} declined the offer, and it was never made public
+0481120c	Offered high office
+01a58970	Enticed {0} away
+25090a25	Left {0} for {1}
+78769b69	{0} has left {1} and joined us
+d42047fc	Joins us
+a545df43	Coerced with a secret
+7e2aac4d	{0} secretly handed over money to keep the matter quiet
+14192d9a	Coin received; Loyalty to the present lord falls
+da65d612	{0} has submitted
+6795333a	Loyalty +35, lasting +12; bears a grudge
+73c8717b	Exposed: {0}
+4617b93a	Charges against {0} have become public in {2}: {1}
+1eef0052	{0}: Loyalty −35
+b88b1857	Humiliated in public
+1eb62700	Dismissed from office. Charge: {0}
+1d6e3d7e	{0} was dismissed in open court. Charge: {1}
+40d33ece	Legitimacy +3, Loyalty +2 for the other officers
+eb345405	Destroyed the evidence and took no action
+78fc3980	A past offense forgiven
+8f249858	{0} destroyed the evidence and took no action
+5de3f8f4	{0} destroyed the evidence in front of {1}, who bowed in thanks and left
+73966087	Friendship +35{0}; a favor is owed
+02170b0d	, Loyalty +15

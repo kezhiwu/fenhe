@@ -1,11 +1,7 @@
 f2e42993	The provinces east of the passes rise against Dong Zhuo, and from this day the realm is divided
 7f55d5e7	The Great Worthy Teacher Dies
-06c86347	Zhang Jue has died of illness at Guangzong. Huangfu Song later opens the coffin, mutilates the body, and sends the head to the capital. Zhang Liang and Zhang Bao gather the remnants, still calling themselves the "Yellow Heaven," but half their followers' hearts have already gone.
-399b9ead	The Yellow Heaven shall rise; we will die before we surrender
-c983ffbf	Zhang Jue is dead; Zhang Liang or Zhang Bao takes his place
-2932d8be	Yellow Turban morale −10 across the army
 f7609dc9	Zhang Jue Dies of Illness
-f34faa53	The Yellow Turban leader Zhang Jue dies of illness at Guangzong. Huangfu Song opens the coffin, beheads the corpse, and sends the head to Luoyang. The remnants follow Zhang Liang and Zhang Bao, much diminished.
+f9c2a2aa	The Yellow Turban leader Zhang Jue has died of illness at Guangzong. Huangfu Song opened the coffin, beheaded the corpse and sent the head to Luoyang. The remaining forces follow Zhang Liang and Zhang Bao, much weakened.
 e1562933	The Yellow Turban Host Is Destroyed
 19df0127	falls in battle at Guangzong
 0e1bd732	falls in battle at Xiaquyang
@@ -15,105 +11,76 @@ e1562933	The Yellow Turban Host Is Destroyed
 5777185e	falls in battle at Xihua
 3c06e686	is captured at Cangting
 65492100	Huangfu Song breaks Zhang Liang at Guangzong and slays Zhang Bao at Xiaquyang; Zhu Jun takes Wan; the Yellow Turban host is destroyed
-8d7ccc14	In the tenth month, Huangfu Song sallies by night and routs Zhang Liang at Guangzong: thirty thousand beheaded, fifty thousand drowned in the river. In the eleventh month he slays Zhang Bao at Xiaquyang, and Zhu Jun takes Wan. {0}The survivors scatter into the hills and valleys, and will rise again one day.
-fcc9565f	The {0} cities the Yellow Turbans still held{1} all return to the court. 
-22bbffbe	: the {0} under siege surrender to the nearest besieging general, and the rest
 aaee5725	The Imperial Armies Arrive
-bf3647db	The court sends every soldier in the realm against us: Huangfu Song, Zhu Jun and Lu Zhi join forces and storm the cities day and night. Guangzong and Xiaquyang bear the brunt.
-2bcb89c3	The Yellow Heaven shall rise; fight to the death
+2bcb89c3	The Yellow Heaven shall rise: fight to the end
 01d7a0c8	Han attack +10% for a year
-a98feebe	Your armies' morale +10
+26d14e35	All armies: morale +10
 f646cdfc	Against the rebels
 62c6f553	The Liang Province Rebellion
 78e4432f	Liang Province rebels
-e0977127	Beigong Boyu, of the tribes who submitted at Huangzhong, rises with the Xianling Qiang. They seize the Liang Province notables Bian Zhang and Han Sui as their leaders, kill the Protector of the Qiang and the Administrator of Jincheng, and raid around Chang'an. The court has one more rebellion on its hands.
+677ce16a	Beigong Boyu, of the submitted tribes at Huangzhong, has risen with the Xianling Qiang. They forced the Liang Province notables Bian Zhang and Han Sui to lead them, killed the Protector of the Qiang and the Administrator of Jincheng, and are raiding the Three Adjuncts.
 31d4e8ae	Rewards for Merit
-a861e678	made Commandant of Anxi
-52288385	made Chancellor of Jinan
-d2c58507	made Major of a Separate Command
-73f91849	made Magistrate of Zhuo
-52b56797	Your deeds: {0} battles won, {1} places taken; Prestige +{2}{3}.
-6f3cf00a	With the Yellow Turban host broken, the court hands out rewards: Huangfu Song becomes General of Chariots and Cavalry of the Left and Governor of Ji Province; Zhu Jun becomes General of Chariots and Cavalry of the Right. {0}
 5c36e183	Flogging the Inspector
-d3dc3f19	An imperial edict orders that all who won local office through military merit be dismissed. The inspector arrives at Anxi and refuses to see you, pleading illness: he wants a bribe.
-bb72d3be	In a fury, Zhang Fei ties the inspector to the hitching post before the county hall and thrashes him with willow switches.
-b54c98f9	(The Records of the Three Kingdoms say Liu Bei himself gave him two hundred strokes; the Romance gives the deed to Zhang Fei.)
-0df11892	Hang your seal of office around the inspector's neck and walk away from your post
-9cbbf888	Anxi returns to the court
+635836a5	Zhang Fei, enraged, tied the inspector to the hitching post in front of the county office and beat him with willow branches.
+6104d98e	(According to the Records of the Three Kingdoms, Liu Bei himself beat the inspector; the Romance attributes the act to Zhang Fei.)
+2ac88a7c	Hang the seal of office on the inspector and abandon the post
 2142be7b	Prestige +10, Legitimacy +5
-a15ce782	Zhang Fei Loyalty +10
-cb089e71	Swallow your pride and pay him off
-6a5253f8	Keep Anxi
-0ad53468	Coin −30, Legitimacy −5
+831c7ee8	Exercise restraint and pay him off
 56d68eb9	Zhang Fei Loyalty −5
 bb517c62	Liu Bei flogs the inspector, abandons his post and flees
 b1950476	Zhang Yan Submits to Han
 7c805a89	Submits
 a7326ab3	Zhang Yan sends envoys to surrender and is made General of the Household Who Pacifies Disorder, in charge of the valleys north of the river
-beb60e8b	Zhang Yan of the Black Mountains claims a million followers, and the court has no strength to subdue him. He sends envoys to surrender, is made General of the Household Who Pacifies Disorder, and may even recommend men to the court.
+e3e2d134	Zhang Yan of the Black Mountains claims a million followers, and the court lacks the strength to subdue him. He sent envoys to submit, was appointed General of the Household Who Pacifies Disorder, and may recommend men for office.
 191404a4	Shi Xie Holds Jiaozhi
 f3c5e010	Liang Province Rises Again
 9779fae6	Killed by Han Sui
-6e9aae9a	Han Sui kills Bian Zhang and Beigong Boyu and takes over their followers. {0}
-45e3fae1	Geng Bi, Inspector of Liang Province, marches against him and dies in defeat; his own major, Ma Teng, rebels too, and with Han Sui raises Wang Guo of Hanyang as leader to raid around Chang'an.
+8bc96296	Han Sui has killed Bian Zhang and Beigong Boyu and absorbed their followers. {0}
+2b1dfae7	Geng Bi, Inspector of Liang Province, marched against him and was defeated and killed. His major Ma Teng also rebelled and, together with Han Sui, acknowledged Wang Guo of Hanyang as leader and raided the Three Adjuncts.
 fe7d2da6	Zhang Chun's Rebellion
 ce1099b9	Zhang Chun and Zhang Ju lead Qiuliju of the Wuhuan in revolt; Zhang Ju proclaims himself Son of Heaven
-7ba63b90	Zhang Chun, former Chancellor of Zhongshan, and Zhang Ju, Administrator of Taishan, conspire with the Wuhuan chieftain Qiuliju and rise in revolt, plundering Qing, Xu, You and Ji. Zhang Ju even proclaims himself Son of Heaven. Gongsun Zan, as Cavalry Commandant, leads troops against them.
-61b78b49	Administrator of Changsha
-241c515f	The Changsha bandit Ou Xing calls himself a general, gathers ten thousand men and besieges the towns. The court makes Sun Jian Administrator of Changsha. On arrival he leads the troops himself and crushes Ou Xing within a month.
-a96fe61a	Take up the post at Changsha
-6a8572b6	Gain {0} places in Changsha
+2d849c7c	Zhang Chun, former Chancellor of Zhongshan, and Zhang Ju, former Administrator of Taishan, have risen in alliance with the Wuhuan chieftain Qiuliju and are plundering Qing, Xu, You and Ji. Zhang Ju has proclaimed himself Son of Heaven. The court has ordered Cavalry Commandant Gongsun Zan against them.
 f5cd0721	Tao Qian in Xu Province
-90195fd1	The Yellow Turbans of Xu Province rise again, and the court makes Tao Qian Inspector of Xu Province. He crushes them on arrival, takes Zang Ba and Sun Guan as generals, and Xu Province is quiet for a time.
+d3e27891	The Yellow Turbans have risen again in Xu Province, and the court has appointed Tao Qian as its Inspector. He defeated them on arrival, took Zang Ba and Sun Guan into service, and restored order for the time being.
 d11b2092	The White Wave Rising
 be20d5b2	The White Wave bandits rise
-ae66e4a4	Guo Tai and other Yellow Turban remnants rise in the White Wave Valley of Xihe. Calling themselves the White Wave Army, more than a hundred thousand strong, they plunder Taiyuan and Hedong.
+ae66e4a4	Guo Tai and other Yellow Turban survivors have risen in the White Wave Valley in Xihe. Known as the White Wave Army and numbering more than one hundred thousand, they are plundering Taiyuan and Hedong.
 5217f547	From Inspectors to Governors
 d3f28fe2	Liu Yan becomes Governor of Yi Province
 9fc0bdb7	Liu Yu becomes Governor of You Province
-c4d44e57	The Minister of Ceremonies, Liu Yan, argues that bandits rise everywhere because inspectors carry too little authority; governors should be appointed instead, chosen from ministers of standing. The court agrees: {0}. A governor holds a province's army and government in one hand, and here begins the age of warlords.
+374e767a	The Minister of Ceremonies, Liu Yan, attributes the spread of rebellion to the limited powers of the inspectors and proposes appointing ministers of standing as governors instead. The court agrees: {0}. Governors control both the army and the administration of a province, which opens the way to regional warlords.
 c063b0c7	Qiangqu Is Killed
 08d7d5ca	is killed by his own people
-1c35fcbc	The court has called on the Southern Xiongnu again and again to help put down rebellions. Fearing the levies will never end, the Xiongnu kill their chanyu, Qiangqu. His son Yufuluo, left in Han lands, proclaims himself chanyu and raids alongside the White Wave bands.
+5c4a9b35	The court has repeatedly levied Southern Xiongnu troops. Fearing that the levies would never end, the Xiongnu killed their chanyu Qiangqu. His son Yufuluo, stranded in Han territory, has proclaimed himself chanyu and raids together with the White Wave bands.
 aa1dc669	The Eight Colonels of the Western Garden
-b6f82995	Emperor Ling creates the Eight Colonels of the Western Garden, with the eunuch Jian Shuo as Colonel of the Upper Army over the rest. Yuan Shao is Colonel of the Center Army, you are Colonel Who Leads the Army, and Bao Hong, Chunyu Qiong and others share the rank.
-ef5686e4	Accept the command
 919ff28b	Prestige +8
-8e594a8f	You come to know Yuan Shao and Bao Xin
 9667a87e	The Yellow Turbans Rise Again
-66596d5f	The remnant Yellow Turbans of Qing and Xu rise once more, storming commanderies with hundreds of thousands.
+66596d5f	The remaining Yellow Turbans of Qing and Xu have risen again. They number in the hundreds of thousands and are overrunning commanderies and counties.
 ebf879d5	At Fuhan, Song Jian styles himself King Who Pacifies Han, proclaims a reign title and appoints a court
 eb155fbe	Zhang Chun's Head Is Taken
 6a2f961f	Liu Yu sends envoys to win over the Wuhuan, and Qiuliju submits; Zhang Chun is killed by his retainer Wang Zheng, who sends the head to Liu Yu
 96bbb18e	Emperor Ling Dies
 fe95a5ad	dies in the Southern Palace
-11179b88	In the fourth month of Zhongping 6, Emperor Ling dies in the Hall of Excellent Virtue in the Southern Palace. Prince Liu Bian takes the throne with Empress Dowager He presiding at court, assisted by General-in-Chief He Jin and Grand Tutor Yuan Wei. He Jin and Yuan Shao plot to destroy the eunuchs; the Empress Dowager forbids it. He Jin summons Dong Zhuo, Governor of Bing Province, Qiao Mao, Administrator of Dongjun, and others to march on the capital and force her hand.
+11179b88	In the fourth month of Zhongping 6, Emperor Ling died in the Hall of Excellent Virtue in the Southern Palace. Prince Liu Bian succeeded him under the regency of Empress Dowager He, assisted by General-in-Chief He Jin and Grand Tutor Yuan Wei. He Jin and Yuan Shao planned to destroy the eunuchs, but the Empress Dowager refused. He Jin then summoned Dong Zhuo, Governor of Bing Province, Qiao Mao, Administrator of Dong, and others to march on the capital and put pressure on her.
 c2e3f9a3	Dong Zhuo Enters the Capital
-a60ea41c	He Jin enters the palace and is murdered by Zhang Rang and the eunuchs. Yuan Shao and Yuan Shu storm the palace and slaughter more than two thousand eunuchs; Zhang Rang flees with the young emperor and drowns himself in the river. You march to Beimang to bring back the Son of Heaven, enter Luoyang, absorb the troops of He Jin and his brother, and lure Lü Bu into killing Ding Yuan, Bearer of the Gilded Mace, and taking over his army. The capital's armies are all in your hands.
-defc0be5	Depose the young emperor, raise the Prince of Chenliu, and become Chancellor of State
-8d76579e	Gain the commanderies of Sili and the Son of Heaven
-15c41490	Lü Bu, Zhang Liao and Gao Shun join you
-2607cd92	Prestige +15, Legitimacy −15
-b23d89ac	Serve the young emperor as regent and bide your time
+68a98039	Depose the young emperor, enthrone the Prince of Chenliu and become Chancellor of State
+15c41490	Lü Bu, Zhang Liao and Gao Shun enter our service
+63868382	Serve the young emperor as regent for the time being
 2de8afe6	Prestige +5, Legitimacy +5
 8b46dbd2	is killed by the eunuchs
 085a5ff7	drowns himself in the river
 dd978d05	is killed by Yuan Shao
 2111ec3d	is killed by Lü Bu
 43f8a0de	Dong Zhuo deposes the young emperor as Prince of Hongnong and raises Liu Xie, Prince of Chenliu, who becomes Emperor Xian
-91547d7d	He Jin is murdered by the eunuchs, and Yuan Shao slaughters the eunuchs in turn. Dong Zhuo leads the Liang Province army into Luoyang, lures Lü Bu into killing Ding Yuan and absorbing his men, deposes the young emperor, raises the Prince of Chenliu, and makes himself Chancellor of State, entering the hall with sword and shoes and no need to hurry before the throne. Yuan Shao and Cao Cao flee one after the other, and the realm looks on aghast.
+78b479a2	He Jin was killed by the eunuchs, and Yuan Shao put all the eunuchs to death. Dong Zhuo entered Luoyang with the Liang Province army, induced Lü Bu to kill Ding Yuan and absorbed his troops. He deposed the young emperor, enthroned the Prince of Chenliu and made himself Chancellor of State, with the privilege of entering the hall armed and shod. Yuan Shao and Cao Cao both fled the capital.
 5748aea0	Upheaval in the Palace
-4860c048	He Jin is murdered by the eunuchs, and Yuan Shao slaughters the eunuchs in turn. The capital has no strong army to rely on, the court's orders go no farther than Luoyang, and governors and administrators keep their own troops.
+4860c048	He Jin was killed by the eunuchs, and Yuan Shao put all the eunuchs to death. The capital has no strong army, the court's orders carry no further than Luoyang, and governors and administrators keep armies of their own.
 baef7fd5	The Realm Divides
 50c09ab9	is poisoned by Li Ru
-26edac22	In the first month of Chuping 1, the provinces east of the passes rise against Dong Zhuo and name Yuan Shao, Administrator of Bohai, their leader. Han Fu, Kong Zhou, Liu Dai, Wang Kuang, Zhang Miao, Qiao Mao, Yuan Yi, Bao Xin and Yuan Shu each command tens of thousands. Dong Zhuo drags the Son of Heaven west to Chang'an and burns the palaces of Luoyang. From now on every province governs itself: you are no longer anyone's subject, and your lands, officers and armies are yours to plan for.
-429adc71	In Chuping 1 the court's orders carry no weight, and governors and administrators each hold their own ground. From now on every province governs itself: you are no longer anyone's subject, and your lands, officers and armies are yours to plan for.
-62fc05a5	Every house's lands are redrawn as they stood in Chuping 1; your {0} places remain yours
 ff67273d	The Eastern Coalition
-043b464c	Qiao Mao, Administrator of Dongjun, forges a proclamation in the name of the Three Excellencies and sends it to every province, listing Dong Zhuo's crimes. The lords meet at Suanzao, raise an altar, smear their lips with blood, and name Yuan Shao their leader. He sends to invite you to join the war against the traitor.
-3ffb7b12	Swear in blood and march against the traitor
+06d8fccd	Swear the oath and join the war against Dong Zhuo
 5a0418cd	War with Dong Zhuo
 0fd40ca4	Favor +20 with the eastern lords
-46466f03	Hold back and watch who wins
+d9ba0704	Take no part and await developments
 2297d77f	Legitimacy −5
 426f6aa6	{0} joins the oath at Suanzao

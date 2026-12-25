@@ -1,0 +1,26 @@
+9a82e237	Ask for nominations
+a1d6fc0f	Learning +4 seasons' output; notables out of office within the realm take service
+21bae740	Denounced to His Face
+bac043aa	Its members gather in public and list the failings of the government point by point. The charges have spread through the city.
+6a63f82c	Two people of standing leave; Learning −30%, Legitimacy −5
+a712121d	Send rich gifts
+2c26f5ed	Ask for Coin and Grain
+42d36a46	Doors Shut Against the Tax
+c66b7d5f	The great houses have shut their gates, hidden their grain and refused entry to the tax officers.
+f077967c	The city with the lowest Support shuts its gates and breaks away
+b9519586	Lighten the rents
+64e167da	Ask for private troops
+deb067d9	The generals give up their private troops, which form an infantry army in the capital (no Manpower used)
+35c7fd3f	The Soldiers Are Shouting
+1ef6a519	The troops are dissatisfied with their pay. They have gathered outside the command tent and refuse to disperse.
+c0836586	Hand out bounties
+0d0ee837	Ask the royal family for support
+d43c7d88	Trouble in the Palace
+ee08646f	The royal family has split into two factions, and private meetings are frequent.
+70cd2ab7	Honor the royal kin
+7464d866	Ask for prayers
+852db501	Support everywhere +8
+079d1868	A Bad Oracle
+356ee854	The priests declare that the gods no longer favor the realm.
+ebd8c7db	The city with the lowest Support rises and breaks away; Support −15 in neighboring cities, Manpower −20%
+58148138	Sacrifices and alms

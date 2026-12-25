@@ -7,23 +7,22 @@ fcc9e32a	Lakes and sea
 40344445	Steppe
 cdbdaa98	Desert
 9c386973	Farmland
-f5798ef5	Clearing and irrigation to feed more people
+58e2d74f	Land clearing and irrigation, which raise grain output
 1899c5b3	Pasture
-b10b380d	Breeds horses, needed for cavalry
+6b68e1e3	Produces horses for the cavalry
 5f5b76e0	Mines and forges
-d084f2d7	Yields Iron and Works; needed for bows and crossbows
+c623ee1d	Produces Iron and Works; archers need Iron
 3ac7620b	Timber yard
-04363fc1	Felling timber speeds building
+41ae8298	Produces timber and speeds construction
 fde7fbf0	Fisheries and salt
-baf9bb0f	Fishing grounds and salt works; yields Coin
+92aa8dcf	Fisheries and salt works; yields Coin
 4f026438	Market town
-b5ee8013	Merchants gather; yields Coin
+8b355f4e	Merchants gather here; yields Coin
 4e7dc0ef	Military farm
-aa7c5c82	Soldiers who farm; yields Grain and Manpower
+fc836b63	Soldiers who farm; yields Grain and Manpower
 05c6f347	Walls
 8e1cf725	Per level: defender strength +12%, garrison +1 battalion (county towns at most level 2)
 b9dc897f	Barracks
-018e762b	Per level: Manpower +0.4/season, +1 battalion may be raised here each season, recruit morale +10
 cc95b273	Market
 53ab6ca8	Per level: Coin +4
 73a3f055	Granary
@@ -31,11 +30,11 @@ b8b0ed94	Per level: Grain +2, population limit +2
 4914035f	Academy
 f7bdbc17	Per level: Learning +2, Support +3
 4166d87d	Government office
-78a5de28	Support +10; the administrator's bonus is raised by half
+50ec344d	Support +10; the administrator's bonus is raised by half
 5274e916	Foot
 20ad788b	Infantry, balanced in attack and defense
 c058471d	Horse
-57962c34	Strongest charge on plains and steppe; weaker in mountains, forest and marsh
+5d2d2edf	Strongest on plains and steppe; weaker in mountains, forest and marsh
 a0ec11cd	Bow
 fb5abf2a	Archers and crossbowmen, strongest on the walls
 # statecraft branches & techs
@@ -47,7 +46,7 @@ fe83e31f	Hold 2 farmlands
 d1fbf4ab	Hold 5 farmlands
 54a6e5da	Unlocks military farms
 21118ef4	Reservoirs and Irrigation
-7e1d4d5e	Farmland can be cleared in river valleys
+ebafb3b4	Clear farmland in a river valley
 6f46a3b0	Household Levy
 82f63fbd	Total Population reaches 60
 431af398	Ever-Normal Granaries
@@ -66,7 +65,7 @@ f2cd5f96	Civilian Farms
 24198840	Total Population reaches 300
 59e51f47	Assessed Fields
 70c86e88	Drill
-f5e2271b	Win a battle
+836ca6d0	Win a battle
 1adfb0da	Strong Crossbows
 13be14aa	Field 6 battalions of archers
 0054ccc5	Mounted Archery
@@ -100,7 +99,7 @@ c1541545	Relay Posts
 415a6e1d	Open a Ducal Office
 ba274c84	Rise to Duke
 5ce3e958	Codified Ordinances
-c2c8c31c	Average Support across commanderies reaches 60
+91d7fc60	Average Support across commanderies reaches 60
 ba772144	Rites
 f7f273cd	Prestige reaches 100
 95eb02b2	Nine Ranks
@@ -114,7 +113,7 @@ c9f45479	Build 6 academies
 542db797	The Taishi Code
 # ideal schools and ideals
 03de01a5	Farming and War
-7063fcc3	Tillage and war are the root; soldiers spring from the fields
+7063fcc3	Farming and war are the foundation; soldiers are drawn from the fields
 331dacc1	Diligent Tilling
 1fad826a	Encourage Farming
 edd3342a	Household Registers
@@ -134,14 +133,14 @@ f462a30b	City Walls
 00835bb7	Granaries
 35cacc25	Roads
 48430efc	Conciliation
-c940c69c	Loose rein on the four barbarians: border markets and marriage ties
+c940c69c	Peoples of the frontier are managed through markets and marriage ties
 832e59b6	Loose Rein
 9d8f35ba	Marriage Ties
 4c3586ef	Border Trade
 67cb6e21	Pacify the Frontier
 7b2aa623	Hu and Han as One Family
 81e171d2	The Art of War
-98fd401c	Strike where they are unprepared; appear where you are not expected
+98fd401c	Strike where they are unprepared and appear where they do not expect it
 10176a0b	Surprise Attack
 89dcf89d	Inspection of Troops
 96c57dbf	Generalship
@@ -153,13 +152,13 @@ c940c69c	Loose rein on the four barbarians: border markets and marriage ties
 e1e563e6	High Ramparts
 fee14c7b	Strong Walls
 66a41847	Frontier Garrisons
-6500ba1d	Riding and shooting like flight, coming and going like the wind
+9846456f	Mounted archery, shock charges and rapid movement
 7ae832e1	Horse Administration
 dcfc80f4	Shock Cavalry
 0137a889	Light Horse
 da45fb67	Hu Cavalry
 09d7eebe	River Fleets
-80b5587e	Towered ships and war junks; the rivers are our moat
+73f0a15f	Towered ships and warships to hold the rivers
 52c09e77	Towered Ships
 144cb9e6	Barge Hauling
 1e3454f9	War Junks
@@ -169,7 +168,7 @@ f39c41e1	Stratagem
 ebeda550	Spies
 fea3b49e	Double Agents
 3ca87196	Ambush
-5e3c1dd8	Sowing Discord
+5e3c1dd8	Sow Discord
 1aeb3f07	Rites and Teaching
 12c5c5ea	Honor ritual and music; govern with benevolence
 c2ec3710	Filial and Incorrupt

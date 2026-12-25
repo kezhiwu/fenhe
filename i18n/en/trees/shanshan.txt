@@ -1,0 +1,158 @@
+# Shanshan, once called Loulan, lies west of the White Dragon Mounds, the first state on the road from China into the Western Regions. The third volume has three exclusive routes: palace attendant of the Chinese court, king of kings, or head of the southern road. The fourth covers Yanqi, Yiwu, Khotan, Jushi and Yumen Pass.
+M Water in the Canals | How well the weirs on the great river and the Zhubin are filled. Above 50, grain and growth gain by it; below 50, both suffer.
+A Prayers to the River | Before the spring water comes the king and his people pray on the bank and clear the old canals.
+A Guides through the Mounds | Men with water and grain on their backs lead envoys and caravans through the White Dragon Mounds.
+A Royal Letters to the Towns | Sealed wooden tablets go out to the governors and press them on lawsuits long delayed.
+O Governor of a Town | The cozbo of the Kharosthi letters. Hears suits, collects the tax, and sends out scouts.
+O Marquis Who Repels the Hu | An office of Shanshan named in the “Book of Han.” Keeps raiders off the border.
+O Chief Interpreter | Shanshan keeps two of them. They speak for the king with guests from abroad.
+== West of the White Dragon Mounds | Once Loulan, between Han and the Xiongnu; later the capital was moved to Yuni | before 184
+* a0 Once Called Loulan
+" In 77 BC Fu Jiezi stabbed the king of Loulan. The Han set up his brother Weituqi, “changed the name of the state to Shanshan, and had a seal cut for him.” It had fifteen hundred and seventy households and some twenty-nine hundred men under arms.
+* a1 Water and Grain on Their Backs
+" Loulan “faces the White Dragon Mounds, where water and grass are scarce. It always had to supply guides, carry water and grain, and see the Han envoys in and out.” Its people know the ways of the sand, and traders from Yumen to Kucha depend on them.
++ Guides of the Desert
+* a2 The Fields of Yixun
+" Weituqi asked the Han: “In my country is the town of Yixun, and its land is rich. I would have the Han send an officer to farm there and store grain, so that I may lean on his authority.” The canals remain, and the fields yield twice what others do.
++ The Fields of Yixun
+* a3 Tablets in Kharosthi
+" Records are kept in the Kharosthi script of India, written in ink on wedges of wood. Two pieces are laid face to face, tied with cord and sealed with clay. The loan of a camel, a share of water, the tax in butter and wine: each has its tablet.
++ Proof on Wood
+* a4 Between Two Great States
+" Loulan sent one son to the Xiongnu as hostage and one to the Han. When Emperor Wu called the king to account he said: “A small state between great ones cannot be safe unless it belongs to both.” The emperor thought it honest and sent him home.
++ Belonging to Both
+* a5 Qiemo Annexed
+" When King Xian of Yarkand was dead the states fell on one another, and “Xiaowan, Jingjue, Ronglu and Qiemo were annexed by Shanshan.” Some rose again later. Qiemo has grapes and other fruit, Jingjue sits in a narrow place, and both are on the southern road.
++ Towns on the Southern Road
+* a6 Three Ribbons
+" In 124 Ban Yong, Chief Clerk of the Western Regions, came to Loulan. Because Shanshan had joined him he gave its king three ribbons. Bai Ying of Kucha then came with Aksu and Wensu, bound himself and gave in, and the Western Regions were open again.
++ Three Ribbons
+== The River Turns South | Envoys from China grow few, and the great river no longer reaches Loulan
+* b1 Few Envoys Come
+" “After 132 the prestige of the court slowly waned. The states grew proud and willful and attacked one another.” Since the Yellow Turbans rose, no one tends the beacons west of Dunhuang. Some of the farming soldiers went home and some stayed, and many in Loulan are of Chinese descent.
+1 Mend the beacons and wait for the envoys | Beacons Still Lit
+2 Take over the farms and enroll the men | Of Chinese Descent
+* b2 The Zhubin Silts Up
+" The great river carries sand, and its lower bed rises every year. The water has begun to turn south, and the weirs on the Zhubin break again and again. Some fields outside Loulan have had no water for three years, and their people have left their houses to find food at Yixun.
++ The Weirs Rebuilt
+- Drought at Loulan
+* b3 Jingjue
+" Jingjue lies west of Qiemo, with houses, a Buddhist temple and orchards, and its head is called the cozbo. It stands between Shanshan and Khotan. The men of Khotan raid its camels and horses every year, and at times hold the town.
+? Hold Jingjue, or bring relations with Khotan to 30
++ The District of Jingjue
+* b4 The Supis Raid
+" The Kharosthi letters speak again and again of the Supis, who come down from the southern mountains and carry off horses and people from Qiemo and Jingjue. The king orders the governors to send out more scouts and to report any alarm by tablet, day or night.
++ Scouts on the Southern Mountains
+- Trouble from the Mountains
+* b5 No Living Tree to Be Cut
+" By the law of the state, whoever cuts down a living tree pays a horse, and whoever cuts its branches pays a cow. The roots of poplar and tamarisk hold the sandy banks. When the trees are gone the sand comes, and no wall keeps it out.
++ The Law on Trees
+* b6 Gifts from the States
+" In 222 “the kings of Shanshan, Kucha and Khotan each sent envoys with gifts.” The emperor of Wei sent men to thank them, and “after this the Western Regions were open, and the Wuji Colonel was set up.” Monks and traders from the Kushan lands were also living in Shanshan in numbers.
+1 Send a memorial to the eastern court | The Memorial
+2 Make friends with the Kushans | Envoys over the Pamirs
+* b7 Damming the Zhubin
+" The “Commentary on the Water Classic” tells how Suo Mai of Dunhuang came to farm at Loulan with a thousand men, called up a thousand each from Shanshan, Yanqi and Kucha, and dammed the Zhubin. The water would not be held. He drew up his ranks and had them stab and shoot at it, and “after three days of battle the water drew back.”
++ Fields of the White House
+* b8 Suits over Water
+" The Kharosthi tablets are full of suits: a camel lent and not returned, water unfairly shared, the milk fee for an adopted child, runaways. What a governor cannot settle he sends up with the words of both sides, and the king orders a new hearing by tablet. Suits over water now fill a room.
+1 The king judges in person and sends the rulings to every town | Rulings Sent Out
+2 Leave it to the governors and the elders | Elders on the Bench
+== The Way of Loulan | Three exclusive routes: palace attendant, king of kings, or head of the southern road
+* c1 Acting Palace Attendant
+" A slip of the Jin dynasty found at Niya is headed: “The edict has come, copied and sent down by the acting Palace Attendants, Grand Commandants, Great Marquises who serve Jin, the kings friendly to Jin of Shanshan, Yanqi, Kucha, Shule and Yutian.” Shanshan stands first and takes its seal and ribbon from the east.
++ Seal of a Great Marquis
+* c2 The Garrison at Haitou
+" The camp of the Chief Clerk was in the old city of Loulan and later moved to Haitou. Chinese slips found there list the soldiers' rations, their oxen and tools, and the hours of the couriers. Many date from 268 and after.
++ Camp of the Chief Clerk
+* c3 A Son at Court
+" In 283 “the state of Shanshan sent a son to attend at court, and he was made Marquis Who Has Come to Right.” Such hostages learned Chinese letters and law, and came home to be interpreters and commandants. So the officers of Shanshan knew the ways of both lands.
++ Marquis Who Has Come to Right
+* c4 The Great Clans of Dunhuang
+" Before Cang Ci came to Dunhuang, “when the various Hu of the Western Regions wished to come with tribute, the great clans often stopped them. In trade they cheated and insulted them, and most got no justice.” Now the clans have shut the market again, and the caravans wait at Loulan.
++ Passports Issued
+- Dunhuang Shuts Its Market
+* z1 Shield beyond Yumen
+" From Yumen to the Pamirs the passports of envoys and traders are checked and sent on by Shanshan. The Chief Clerk is at Haitou and the king at Yuni. The grain of the farms can feed ten thousand men a year, and the historians put the state first in the Western Regions.
++ Shield beyond Yumen
+* d1 King of Kings
+" At the head of every Kharosthi document stand the king's titles: great king, king of kings, the victorious, who holds to the true law, son of heaven. Then comes the year. The titles are those of the Kushans, and Shanshan uses them with only a few towns.
++ King of Kings
+* d2 Somjaka the Governor
+" Somjaka was governor of Jingjue. Dozens of the king's letters to him survive. They blame him for taxes that come late, tell him to give an envoy camels and a guard, or order him to try a case of witchcraft. Nothing is too small for a tablet.
++ Letters of Command
+* d3 Rules for the Monks
+" The monks of the capital made rules for those of Jingjue. One who stays away from the fast-day rite pays a bolt of silk, one who comes to it in layman's dress pays a bolt, and one who strikes another pays from five to fifteen. Many of these monks had land, houses and wives.
++ Fines in Silk
+* d4 Runaways and Witches
+" Runaways come in from Khotan, people of Jingjue run off to Qiemo, and each master comes with a tablet to claim his own. Others accuse their neighbors of witchcraft. The towns distrust one another, and the governors, who cannot keep order, ask the king for soldiers.
++ The Pact on Runaways
+- Towns in Distrust
+* z2 The Realm of the Great King
+" Shanshan, Qiemo, Jingjue and the other towns obey the letters of one king. The state uses the Kharosthi script, the titles of the Kushans and the silk of China. The camp of the Chief Clerk remains but has no part in the government, and envoys of every neighbor learn its script.
++ The Realm of the Great King
+* e1 Head of the Southern Road
+" After Xian died “the king of Shanshan also began to grow strong. From then on only these two states were great on the southern road east of the Pamirs.” One is Shanshan and one is Khotan. One road will not bear two heads, and it goes to the first to move.
++ Two Great States
+* e2 The Camel Corps
+" The people “follow their herds after water and grass. They have donkeys and horses and many camels, and can make weapons, as the Ruoqiang do.” On a march through the sand one camel carries water for ten days, and the enemy does not expect it.
++ Carrying Their Water
+* e3 The Old House of Keriya
+" Khotan broke Keriya twice and killed two of its kings, until “the people numbered barely a thousand.” Shanshan takes in the family of the old kings, promises to restore them, and has their men lead the way to cut off the east of Khotan.
++ Fallen Houses Restored
+* e4 War in the Sands
+" Khotan has thirty thousand men, ten times as many as Shanshan. They come east from Keriya to fight at Jingjue in winter, when the rivers are dry. The army of Shanshan has camped by the water and grass and waits for them to thirst.
+? Hold Jingjue and Keriya, or see Khotan destroyed or made subject
++ Waiting for Thirst
+- Jingjue Abandoned
+* z3 Lord of the Southern Road
+" From Qiemo to Pishan the states of the southern road serve Shanshan. Jade, silk and monks all pass through Yuni. The house of Khotan sends a son as hostage and brings fine jade every year.
+? Hold Khotan, or see it destroyed or made subject
++ Lord of the Southern Road
+== The Neighbors | Yanqi, Yiwu, Khotan, Jushi and Yumen Pass
+* f1 The Valley of Yanqi
+" The land of Shanshan is sand and salt with few fields, and it “rents land and buys grain in the states beside it.” Yanqi is the nearest. That state “has great mountains on every side and joins Kucha, by roads steep and narrow and easy to hold,” and waters its fields from its lake.
+? Hold Yanqi, or bring relations with it to 40
++ Rented Fields
+* f2 The Fields of Yiwu
+" “The land of Yiwu suits the five grains, mulberry, hemp and grapes. North of it is Liuzhong, and both are rich land. So Han and the Xiongnu always fought for Jushi and Yiwu in order to command the Western Regions.” It touches the steppe in the north and Dunhuang in the east.
++ Rich Land
+* f3 Khotan
+" Khotan “has thirty-two thousand households, eighty-three thousand people and over thirty thousand men under arms,” and no state on the southern road is larger. Its jade goes east through Shanshan. Its soldiers come east through Jingjue.
+? Hold Khotan, or bring relations with it to 45
++ The Jade Road East
+* f4 Angels with Wings
+" In the old town of Yixun is a temple. On the wall around its stupa are painted angels with wings and a prince in his chariot, with a note that Tita made them and was paid three thousand coins. The manner is not that of China or India, and is close to that of Rome.
++ The Paintings of Tita
+* f5 The Gate of Jushi
+" In Jushi “the nearer division leads west to the northern road at Yanqi, and the further one west to the Wusun,” with the Xiongnu to the north. A road runs north from Loulan through the desert to its towns of Liuzhong and Jiaohe.
+? Hold Nearer Jushi, or bring relations with Jushi to 40
++ Gate of the Northern Road
+* f6 Yumen and Dunhuang
+" Dunhuang is “a great city where Chinese and foreigners meet,” full of Hu traders, camels, horses and clerks. Whoever holds it opens and shuts the two passes at will and can bring the grain of the Gansu corridor to Loulan.
++ The Two Passes
+* f7 The Forges of Kucha
+" Two hundred li north of Kucha is a mountain that glows at night and smokes by day. “People take coal from this mountain and smelt its iron, and it always supplies the thirty-six states.” Shanshan has no iron and gets its blades and arrowheads from there.
+? Hold Kucha, or bring relations with it to 40
++ Coal in the Mountain
+* f8 A Post Every Fifty Li
+" The “Record of Faxian” says of the river of sand: “There is no bird above and no beast below. One looks as far as the eye can see for a place to cross and knows of none.” Travelers steer by the bones of the dead. Markers are now set up there, wells dug, and shelters built for the night.
++ Markers and Wells
+* f9 Three States Attack
+" Shanshan now holds the mouths of both roads. Khotan, Kucha and Jushi agree to divide its markets. One will come through Jingjue, one through Yanqi and one from Jiaohe, to meet at Yuni in the month when the canals are full.
++ Three States Thrown Back
+- Trade Moves North
+! Neighboring states send an army
+* z8 Lord of Both Roads
+" For a hundred years after the Bans left, the walled states had no common lord. Shanshan holds both the southern and the northern road. No Protector General raises his banner, but the kings meet at Yuni every year and treat the great river as the canal of one state.
++ Lord of Both Roads
+* z9 Loulan Does Not Fall
+" In the histories Loulan was given up in the end for want of water. Now the states send ten thousand men together to dredge the great river every year and keep the weirs on the Zhubin. The water of Lop Nor does not shrink, and the fields of the city are not buried in sand.
++ The states keep the river together and make no more war
++ The Pact of the River
+V Few envoys came from China, but the beacons were kept lit.
+V A memorial was sent to the eastern court.
+V The king judged the suits over water himself and sent out his rulings.
+V Shanshan stood guard beyond Yumen, first of the states of the Western Regions.
+V Every town obeyed the king's letters in Kharosthi.
+V From Qiemo to Pishan all served Shanshan.

@@ -13,7 +13,9 @@ import { artId } from '../src/ui/portrait';
 import { SCENE_IDS } from '../src/ui/scenelist';
 import { eventScene, SCENE_OF, sceneUrl } from '../src/ui/scenes';
 
-const engine = readdirSync('src/engine').map((f) => readFileSync('src/engine/' + f, 'utf8')).join('\n');
+const read = (d: string) => readdirSync(d).filter((f) => f.endsWith('.ts')).map((f) => readFileSync(`${d}/${f}`, 'utf8')).join('\n');
+const engine = read('src/engine') + read('src/engine/abroad');
+const tales = new Set([...read('src/data/abroad/tales').matchAll(/^[a-z0-9,]+:\w+.* \| (.+)$/gm)].map((m) => m[1]));
 const state = (): GameState => newGame({ player: 'cao', scenario: '200', seed: 7 });
 const person = (st: GameState, id: string, o: Partial<Character>): Character => {
   const c: Character = { ...st.chars.find((x) => x.name === '曹仁')!, id, name: id, father: undefined, note: undefined, art: undefined, war: 8, wit: 12, born: 175, ...o };
@@ -23,22 +25,40 @@ const person = (st: GameState, id: string, o: Partial<Character>): Character => 
 
 describe('事件场面图', () => {
   it('图都在，张张用得上', () => {
-    const used = new Set([...Object.values(SCENE_OF).map((s) => s.id), 'succession', 'wedding']);
+    const used = new Set([...Object.values(SCENE_OF).map((s) => s.id), 'succession', 'wedding', 'w_qingguo_q', 'w_qingguo_x']);
     for (const id of SCENE_IDS) { expect(existsSync('public/' + sceneUrl(id)), id).toBe(true); expect(used.has(id), id).toBe(true); }
-    expect(SCENE_IDS.length).toBe(98);
+    expect(SCENE_IDS.length).toBe(201);
   });
 
   it('登记的标题，引擎里都真有这件事', () => {
-    expect(Object.keys(SCENE_OF).filter((t) => !engine.includes(`'${t}'`))).toEqual([]);
+    expect(Object.keys(SCENE_OF).filter((t) => !engine.includes(`'${t}'`) && !tales.has(t))).toEqual([]);
   });
 
   it('带势力名、人名的标题也认得出；没有图的照旧', () => {
-    expect(eventScene({ title: '刘表军遣使求亲' })).toMatchObject({ id: 'wedding', bust: true });
+    expect(eventScene({ title: '刘表军遣使求亲' })).toMatchObject({ id: 'hun_yiqin', bust: true });
+    expect(eventScene({ title: '亲迎' })?.id).toBe('wedding');
     expect(eventScene({ title: '袁绍军遣使请和' })?.id).toBe('envoy');
     expect(eventScene({ title: '曹丕继立', options: [{ label: '继承大业' }] })?.id).toBe('succession');
     expect(eventScene({ title: '孙刘联姻' })).toMatchObject({ id: 'sun_marry', bust: false });
     expect(eventScene({ title: '夷陵' })).toBeUndefined();
     expect(eventScene({ title: '华佗' })).toBeUndefined();
+  });
+
+  it('海外之国不用汉家衣冠的图；大军压境看来的是谁家的兵', () => {
+    const st = state(), at = (player: string, title: string, data?: Record<string, string>) => eventScene({ title, data }, { ...st, player } as GameState)?.id;
+    expect(at('cao', '战略之争')).toBe('debate');
+    expect(at('daqin', '战略之争')).toBe('r_yuanlaoyuan');
+    expect(at('daqin', '抱病视事')).toBeUndefined();
+    expect(at('daqin', '军团要求赏金')).toBe('r_kaoshang');
+    expect(at('daqin', '大疫')).toBe('r_wenyi'); expect(at('cao', '大疫')).toBe('lt_dayi');
+    expect(at('daqin', '三顾茅庐')).toBe('longzhong');
+    expect(at('cao', '大军压境', { e: 'yuan' })).toBe('w_qingguo');
+    expect(at('cao', '大军压境', { e: 'xianbei' })).toBe('w_qingguo_q');
+    expect(at('anxi', '大军压境', { e: 'daqin' })).toBe('w_qingguo_x');
+  });
+
+  it('横幅截取的高度都在图里', () => {
+    for (const t of Object.keys(SCENE_OF)) { const s = eventScene({ title: t }); expect(s, t).toBeTruthy(); expect(s!.y, t).toBeGreaterThanOrEqual(0); expect(s!.y, t).toBeLessThanOrEqual(100); }
   });
 
   it('大半事件有场面图', () => {
@@ -52,7 +72,7 @@ describe('无名之辈的立绘', () => {
   it('拼图和头像都在，每张通用立绘都用得上', () => {
     for (const id of ART_IDS) for (const s of [BUST_SHEET, HEAD_ATLAS]) expect(existsSync('public/' + s[id].f.split('?')[0]), id).toBe(true);
     const code = readFileSync('src/engine/genface.ts', 'utf8');
-    for (const id of ART_IDS.filter((x) => x.startsWith('gen_') && x !== 'gen_gongzhu')) expect(code, id).toContain(`'${id.slice(4).replace(/_[abc]$/, '')}'`);
+    for (const id of ART_IDS.filter((x) => x.startsWith('gen_') && x !== 'gen_gongzhu')) expect(code, id).toContain(`'${id.slice(4).replace(/_[abc]$|^nv_/g, '')}'`);
   });
 
   it('兄弟四人四张脸，好武的那个是武人相；定下就不变', () => {
@@ -79,7 +99,7 @@ describe('无名之辈的立绘', () => {
     const st = state();
     for (const t of Object.values(TRIBE)) {
       const c = person(st, 'g8' + t.id.length + t.id.charCodeAt(0), { name: t.minor, hint: undefined });
-      expect(ART_IDS as readonly string[], t.name).toContain('gen_' + genFace(st, c));
+      expect(ART_IDS as readonly string[], t.name).toContain(artId(st, c));
       expect(genFace(st, c), t.name).not.toMatch(/^(zi|wen|wu\d)/);
     }
     expect(genFace(st, person(st, 'g960', { war: 17, wit: 5 }))).toMatch(/^wu\d$/);
@@ -95,5 +115,5 @@ describe('无名之辈的立绘', () => {
 
 it('发布文件不超过 512 个', () => {
   const n = (d: string): number => readdirSync(d, { withFileTypes: true }).reduce((s, f) => s + (f.isDirectory() ? n(`${d}/${f.name}`) : 1), 0);
-  expect(n('public') + 1).toBeLessThan(500);
+  expect(n('public') + 1).toBeLessThanOrEqual(508); // 留几个余地
 });

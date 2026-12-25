@@ -1,0 +1,170 @@
+# The Ma of Fufeng rose in the Longyou hills, came to hold the three districts around Chang'an, and had the hearts of the Qiang and the Hu. The third volume has three exclusive routes, turning on whether Ma Teng goes to court: to enter the guard, to hold the West, or to join the cause of Han. The fourth covers Hexi, the Western Regions and the campaigns beyond.
+M Hearts of the Qiang | How far the Qiang, Di and Hu of Longyou follow the house of Ma. Above 50, cavalry and manpower gain by it; below 50, both suffer.
+A Gifts to the Qiang | Send envoys among the Qiang of Longxi with silk and make agreements with their chiefs.
+A A Place for the Worthy | Receive the scholars of the three districts, appoint the able ones, and spare the lives of the people.
+A Call Up the Qiang Horse | Summon the best riders of the Qiang and Di to the army and promise them the spoil. | Qiang Horse in the Ranks
+O Army Attendant of Liang | A post created by Geng Bi, Inspector of Liang, to command his levies. Ma Teng held it.
+O Attendant Overseeing the Army | On the staff of the Colonel-Director of Retainers, set over troops in the field. Ma Chao held it.
+O General of the Household | The rank Pang De won for his part in the battle at Pingyang.
+== Longyou | Ma Teng rises in Longxi and shares Liang Province with Han Sui
+* a0 Heirs of the Wave-Queller
+" Ma Teng, styled Shoucheng, came from Maoling in Fufeng and was descended from Ma Yuan, the General Who Quells the Waves. His father Ma Ping lost his post, stayed on in Longxi among the Qiang, and married a Qiang woman, who bore Ma Teng.
+* a1 Firewood from Mount Zhang
+" Ma Teng was poor as a young man and had no property. He cut timber on Mount Zhang and carried it to the towns to sell. He was over eight feet tall and of a kind and generous nature, and people respected him.
++ The Days of Firewood
+* a2 Answering the Levy
+" Late in the reign of Emperor Ling, the Inspector Geng Bi trusted corrupt officers, and Wang Guo and others rebelled with the Di and Qiang. The province called for strong men to fight them. Ma Teng answered, was made army attendant, and rose by his merits to lieutenant general.
++ Answering the Levy
+* a3 The Fall of Geng Bi
+" In 187 Geng Bi led the troops of six commanderies against Jincheng. At Didao his own aide went over to the rebels, killed Cheng Qiu and then Geng Bi. His major Ma Teng kept the troops, rebelled, and joined Han Sui.
++ Troops in Longyou
+* a4 The Siege of Chencang
+" The chiefs made Wang Guo their leader with the title General Who Unites the Multitude. They raided the three districts and besieged Chencang for over eighty days without taking it. Wang Guo was put aside after the defeat, and the chiefs fell to quarreling.
++ The Siege of Chencang
+* a5 Camped on the Long Slopes
+" Ma Teng camped as a rule along the slopes of Long, and many Qiang and Di of Longxi and Hanyang followed him. His eldest son Ma Chao, with Qiang blood in him, was fierce and brave, and the tribes looked up to him.
++ The Camp on the Slopes
+* a6 The Summons to the Passes
+" In 192 Dong Zhuo, facing the lords of the east, called Han Sui and Ma Teng into the passes. They came to Chang'an with their men. Han Sui was made General Who Guards the West and sent back to Jincheng, and Ma Teng General Who Conquers the West, to camp at Mei.
+1 Go to Chang'an and camp at Mei | General Who Conquers the West
+2 Stay away and keep to Longyou | Longyou First
+* a7 Changping Lookout
+" In 194 Ma Teng asked something of Li Jue, was refused, and with the palace attendant Ma Yu and the general Liu Fan planned to attack Chang'an. Li Jue sent Guo Si and Fan Chou, who beat him below Changping Lookout. Over ten thousand were killed.
++ The Field of Changping
+- The Flight to Liang
+* a8 Sworn Brothers
+" After the troubles in the three districts Ma Teng and Han Sui, General Who Guards the West, “became sworn brothers of different names and were at first very close.” Their followers lived mixed together in Longshang, and each took pastures and people from the other.
+1 Renew the bond and mark out the pastures | Brothers of Different Names
+2 Hold the men back and keep to the border | The Followers Restrained
+* a9 Followers at War
+" The followers of the two houses trespassed on each other until they were enemies. Ma Teng attacked Han Sui, who fled, came back with more men, and killed Ma Teng's wife and children. The fighting did not stop.
++ Two Houses at Peace
+- War Without End
+== The Three Districts | Back to Huaili, on guard against the Hu in the north and Baiqi in the east
+* b1 The Return to Huaili
+" Early in the Jian'an years the Colonel-Director Zhong Yao and the Governor of Liang, Wei Duan, reconciled the two houses. Ma Teng was called back to camp at Huaili, made General of the Van with the staff of command, and Marquis of Huaili.
++ Marquis of Huaili
+* b2 Sparing the People
+" After Li Jue and Guo Si, “for two or three years there was no trace of man within the passes.” At Huaili Ma Teng gave places to the worthy and spared the lives of the people, and the three districts were at peace and loved him.
++ Peace in the Three Districts
+* b3 On Guard Against Baiqi
+" Zhang Sheng of Henei had over ten thousand men, rode a white horse and was called Zhang Baiqi. He raided Hongnong and Mianchi. Ma Teng joined the campaign against him, and Pang De broke his force in the Xiao hills.
++ Victory in the Xiao Hills
+* b4 Sons at Court
+" Zhong Yao, with authority over the armies within the passes, wrote to Han Sui and Ma Teng of what they stood to gain and lose, and each sent a son to attend at court. The court had its hostages, and the two kept their troops.
+1 Send a son to court | A Son at Court
+2 Reply that the boys are too young | No Hostages
+* b5 The Battle of Pingyang
+" Yuan Shang sent Guo Yuan and Gao Gan with the Southern Xiongnu into Hedong and asked Ma Teng and Han Sui to join them. Zhong Yao sent Fu Gan and Zhang Ji to talk to Ma Teng, who sent Ma Chao with over ten thousand picked men. Pang De killed Guo Yuan in the battle.
+1 Send Ma Chao to help Zhong Yao | Victory at Pingyang
+2 Join with the Yuan | The Yuan Alliance
+3 Help neither side | Waiting on the Outcome
+* b6 Pang De
+" Pang De, styled Lingming, came from Huandao in Nan'an. He fought the rebel Qiang and Di under Ma Teng from the early 190s and won merit many times. He broke the enemy line in every battle and was the bravest man in Ma Teng's army.
++ First Through the Line
+* b7 The General of Divine Might
+" Ma Chao, styled Mengqi, “has the courage of Han Xin and Ying Bu, and has quite won the hearts of the Qiang and Hu.” The Qiang stood in awe of him, and the “Romance of the Three Kingdoms” says they called him the Heavenly General of Divine Might.
++ The Awe of the Qiang
+* b8 The Edict in the Girdle
+" The “Romance” tells that Emperor Xian gave Dong Cheng a secret edict to kill Cao Cao, and that Ma Teng signed the oath along with Wang Zifu and Zhong Ji. In the histories Ma Teng is not among the names.
++ A Name on the Oath
+* b9 The Generals Within the Passes
+" A dozen generals held parts of the land within the passes. Yang Qiu, Cheng Yi, Li Kan, Hou Xuan, Cheng Yin, Zhang Heng, Liang Xing and Ma Wan each had their own troops, and all looked to Han Sui and the Ma.
++ The Generals Within the Passes
+* b10 Zhang Ji's Persuasion
+" In 208, before marching on Jing, Cao Cao sent Zhang Ji to persuade Ma Teng to give up his troops and come to court. Ma Teng agreed and then wavered. Zhang Ji ordered the counties to lay in supplies and the governors to come out to meet him, so that he had to go.
++ Not Yet Decided
+== To Go or Stay | Three exclusive routes: the guard, the West, or the cause of Han
+* c1 Commandant of the Guards
+" Ma Teng saw that he was old and went to serve in the guard as Commandant. Ma Chao became lieutenant general and Marquis of a chief village with command of the troops. Ma Xiu was made commandant of equipage and Ma Tie commandant of cavalry, and the family moved to Ye.
++ In the Guard
+* c2 Followers Released
+" Most of the Ma followers were homeless Qiang and Han who had been with the army for over twenty years since Longyou. By edict the old and weak are given land in the three districts, and the strong become troops of the province.
++ Land for Soldiers
+* c3 The Government of Yong
+" In 194 the four commanderies west of the river were cut from Liang to make Yong Province, and in 213 the three districts were joined to it. The Ma now serve the court and are ordered to settle the land from the passes to Longyou, register its households and open its roads.
++ Settling Guan and Long
+* c4 The Family at Ye
+" In the fifth month of 212 Cao Cao had Ma Teng put to death for Ma Chao's revolt, with all his kin. More than two hundred of the family were at Ye, and their safety hung on what was done in the West.
++ The Family Preserved
+- The Family Killed
+* z1 Vassal Lord of the West
+" The Ma hold the West from father to son, send tribute in season, and take no part in the wars of the central plain. The court leaves western affairs to them, and the Qiang bring their suits to Huaili.
++ Vassal Lord of the West
+* d1 The League of the West
+" In 211 Cao Cao sent Zhong Yao against Zhang Lu, and the generals within the passes thought that he meant to strike at them. Ma Chao, Han Sui, Yang Qiu and others, ten divisions in all, rose with a hundred thousand men and held Tong Pass.
++ The Ten Divisions
+* d2 The Plan for the Wei
+" Ma Chao said to Han Sui: “We should hold them north of the Wei. In twenty days the grain of Hedong will be gone and they must leave.” Han Sui wanted to let them cross and crush them in the river. When Cao Cao heard of it he said, “If that Ma boy does not die, I shall have no place for my grave.”
+1 Hold them north of the Wei | North of the Wei
+2 Let them cross and strike in midstream | Struck in Midstream
+* d3 The Blotted Letter
+" Cao Cao rode out to talk with Han Sui between the lines and spoke only of old days in the capital. Later he sent him a letter full of blots and changes, as though Han Sui had altered it. Ma Chao and the rest grew suspicious, and the armies of the West were beaten.
++ Not Taken In
+- Armies in Doubt
+* d4 The Walls of Ji
+" Ma Chao led the tribes against the commanderies of Longshang, and all came over but Ji, which held out for eight months. Then Yang Fu, Jiang Xu and Zhao Qu, old officers of the province, rose and shut the gates on him, and he had nowhere to go.
++ The People of Ji Won Over
+* d5 The Western Headquarters
+" Ma Chao called himself General Who Conquers the West, Governor of Bing, and commander of the armies of Liang. A headquarters is now opened at Chang'an. The generals are made administrators, and the chiefs of the Qiang and Di commandants.
++ The Western Headquarters
+* z2 Lord of Yong and Liang
+" The Ma hold both Yong and Liang and found a state called Liang after the province, with Chang'an as capital. It uses the laws of Han and the customs of the Qiang together, and keeps the old army names of the West.
++ Lord of Yong and Liang
+* e1 Envoys to Liu Bei
+" In 214 Ma Chao, in Hanzhong, heard that Liu Bei was besieging Chengdu and wrote secretly to offer himself. Liu Bei sent Li Hui to bring him. When Ma Chao camped north of the walls the city was terrified, and Liu Zhang surrendered.
++ The Secret Letter
+* e2 The Yangping Road
+" The road from Longyou to Shu goes by San Pass and Yangping, and Zhang Lu holds the middle of it. Now allied with Liu Bei, the Ma send envoys to Zhang Lu to open the road to trade, grain for horses.
++ The Road from Long to Shu
+* e3 Good Faith in the North
+" In 221 Liu Bei made Ma Chao General of Agile Cavalry and Governor of Liang. The patent read: “Your good faith is known in the north, and your might is plain to all. Therefore We give you this charge, to raise your voice like a roaring tiger, to oversee ten thousand li, and to ask after the ills of the people.”
++ General of Agile Cavalry
+* e4 The Meeting Within the Passes
+" Liu Bei's army comes by the Xie valley and the Ma by the Long slopes, to meet at Chang'an. The proclamations speak of punishing Cao and restoring Han, and many of the old people of the three districts answer.
++ Armies Joined at Chang'an
+* z3 Liang Returns to Han
+" The Ma bring Liang back to Han and with Yi Province serve the house of Liu. The historians liken it to Ma Yuan, who helped Emperor Guangwu settle Longyou, and say that the house of Ma rose and fell with the West.
++ Liang Returns to Han
+== The Four Quarters | Hexi, the Western Regions and the empire
+* f1 The Four Commanderies of Hexi
+" Wuwei, Zhangye, Jiuquan and Dunhuang lie cut off west of the river. Zhang Meng killed Handan Shang, Inspector of Yong, and held Wuwei for himself. The great clans fight one another, and the roads have long been closed.
++ The Grain of Hexi
+* f2 The Bronze Horse of Fubo
+" Ma Yuan melted Luoyue bronze drums into a model horse three and a half feet high and set it below the Xuande Hall, for “the horse is the root of arms and of great use to the state.” The Ma family handed down his rules for judging horses.
++ The Bronze Horse of Fubo
+* f3 The Bends of the Yellow River
+" Dozens of Qiang tribes live on the bends of the upper Yellow River, west of Xiping and outside any commandery. The Ma are kin to them by marriage. Their chiefs send envoys to ask for protection and for trade.
+1 Open a market at Yunwu and leave them their own rule | The Market at Yunwu
+2 Set a commandant over them and enroll the men | Qiang on the Rolls
+* f4 Envoys Beyond the Jade Gate
+" Since Emperor An the Western Regions had been cut off and reached by turns, and the chief clerk at Liuzhong was long without relief. With Hexi settled, envoys go out by the Jade Gate and open relations again with Shanshan, Kucha and Khotan.
++ Envoys Beyond the Jade Gate
+* f5 The Zheng and Bai Canals
+" The canals of Zheng Guo and Lord Bai carried the waters of the Jing to the fields. In Han times the people sang, “They clothe and feed the capital, a hundred million mouths.” They silted up in the troubles, and soldiers and people are now set to clearing them.
++ The Zheng and Bai Canals
+* f6 The Di of Xingguo
+" Yang Qianwan, king of the Di at Xingguo, and the king at Baiqing each had more than ten thousand tribesmen between Wudu and Hanyang. When Ma Chao rebelled, Yang Qianwan came out for him.
++ The Di of Xingguo
+* f7 Out of Tong Pass
+" The troops of the West are strongest on horseback and do best in open country. With the land within the passes settled, they go out by Tong Pass and Hangu, take the three districts of the river for their battlefield, and rest men and horses in turns along the Wei.
++ The Iron Horse of the West
+* f8 The Families of the Three Districts
+" The Wei and Du of Jingzhao and the Fa and Meng of Fufeng were great names in the three districts and fled to Jing and Yi in the troubles. Letters are sent to call them back, and their fields and houses are restored.
++ Gowns of the Three Districts
+* f9 Qiang Against Han
+" As the land and the army grow, the Qiang presume on their service and take fields and cattle from registered households. The counties punish them, and the chiefs gather their men. The histories trace most of the troubles of Liang to this.
++ One Law for Qiang and Han
+- The Tribes Fall Away
+* z8 The Legacy of the Wave-Queller
+" The Ma settle the empire with the troops of the West. Ma Yuan once served Emperor Guangwu and piled up rice to show him the hills and valleys. Now his descendants have taken the provinces with the iron horse of Longyou.
+? Hold the number of commanderies required for unification
++ The Legacy of the Wave-Queller
+* z9 The Realm of He and Long
+" The Ma hold Guanlong and Hexi and guard a fixed border with the central plain. Caravans come in one after another from Dunhuang to Chang'an, and Qiang, Han and Hu live side by side and keep to their trades.
++ The Ma hold He and Long for good and look no more to the east
++ The Realm of He and Long
+V Ma Teng answered the summons, camped at Mei, and broke with Li Jue at Changping Lookout.
+V On the Wei the armies followed Ma Chao's plan.
+V The Ma founded a state called Liang, and the commanderies of Yong and Liang belonged to it.
+V Liang returned to Han, and the Ma and Yi Province stood by each other.

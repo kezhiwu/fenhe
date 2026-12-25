@@ -1,0 +1,121 @@
+# Ito holds the landings of Tsukushi. It has had kings for generations, and the envoys of the commandery always stay there. The third volume has two exclusive routes: the state of the ford, or king of Tsukushi. The fourth covers Guya, Toma, Kuna and Yamatai.
+M Hold on the Ford | How far the states and the envoys depend on the landings of Ito. Above 50, town income and diplomacy gain by it; below 50, both suffer.
+A Inspection at the Ford | When an envoy's ship comes in, its letters and gifts are opened and checked, and nothing may be wrong.
+A The Keeper of the Voyage | One man does not comb his hair, eat meat or go near women, so that the ship may cross safely.
+O Nishi | The chief officer of Ito, who runs the affairs of the state.
+O Semoko | The deputy officer of Ito, in charge of the landings and the ships.
+== Kings for Generations | The states of Tsukushi have dealt with Lelang since Former Han, and the kings of Ito are buried with mirrors and jade | before 184
+* a0 Coming to Ito
+" The “Records of the Three Kingdoms” says that from Matsura “one goes southeast by land five hundred li and comes to Ito. The officer is called Nishi, the deputies Semoko and Hekuko. There are over a thousand households. It has had kings for generations.” The “Weilüe” has over ten thousand. Envoys of the commandery always stay here.
+* a1 The Mirrors of Mikumo
+" At Mikumo one burial jar held more than thirty bronze mirrors of Former Han, with discs of glass and gilt bronze fittings. Only kings and lords were given such things, and they must have come by way of Lelang.
++ Mirrors of Former Han
+* a2 The Gold Seal
+" In 57 the state of Na in Wa brought tribute and Emperor Guangwu gave it a seal. The gold seal found on Shika island is an inch square and reads “King of Na of Wa, of Han.” The island lies north of Na, across the bay from Ito.
++ King of Na of Wa
+* a3 Workshops of Suku
+" Around Suku in Na there are workshops for bronze, iron and glass, with stone molds in heaps. Most of the bronze spears and dagger-axes of Tsukushi were made here and sent by sea to Shikoku and the land of the Han.
++ Molds of Suku
+* a4 The Great Mirror of Hirabaru
+" The tomb at Hirabaru seems to be a woman's. It held forty mirrors, the largest forty-six centimeters across, the greatest in Wa. They were broken before burial, and no one knows why.
++ Forty Mirrors
+* a5 Harunotsuji
+" The seat of Iki is at Harunotsuji, with several rings of ditch and a stone landing where boats come right up. Pottery of Lelang, iron of the Han and jade of Wa are found there, and all who trade north and south put in.
++ The Stone Landing
+== Where Envoys Stay | The Wa are at war with each other, a queen is about to be set up, and all want the state at the ford
+* b1 The Great Disorder of Wa
+" “The state of Wa was in disorder, and they attacked each other for years.” Na and Fumi depend on the ships of Ito for iron. Toma and Kuna both send envoys, each asking Ito to close the ford to its enemy.
+1 Keep the ford open to all | The Ford Open to All
+2 Close it for a year until they come to terms | The Ford Closed
+* b2 Envoys from Yamatai
+" The states talk of setting up a woman as king together. The envoy of Yamatai asks Ito to be the first to join and offers it the inspection of the states. The ministers of Ito think it a shame before their ancestors to serve another state's woman.
+1 Make a league with the queen | The Pact of the Chief Inspector
+2 Keep to ourselves and serve no queen | Kings for Generations
+* b3 The Fishers of Matsura
+" The state of Matsura lies between hills and sea, so overgrown that “one cannot see the person walking ahead. They like to catch fish and abalone, and dive for them in deep water and shallow alike.” People so used to the water make good crews.
++ Divers for Abalone
+* b4 Twenty Thousand Households of Na
+" In Na “the officer is called Shimako and the deputy Hinamori, and there are over twenty thousand households.” In Fumi “there are over a thousand.” Their fields are ten times those of Ito, but their ships and iron come from Ito.
++ Over Twenty Thousand Households
+* b5 Iron Shared Unfairly
+" The iron of Byeonjin comes in fixed amounts, and more ask for it every year. Na says that Ito takes too much and gathers men at Nanotsu. The people of Tsushima, who do the crossing and get the least, stop their boats too.
++ The Rule for Sharing Iron
+- Anger at Nanotsu
+* b6 The New Commandery at Daifang
+" Between 196 and 220 Gongsun Kang set up Daifang, and “after this the Wa and the Han were under Daifang.” Its envoys come over the sea with the mirrors and silk of the Gongsun and ask for slaves, pearls and green jade.
+1 Build a lodge by the ford for the envoys | Where Envoys Always Stay
+2 Send a minister of our own back with them | He Called Himself a Minister
+== The Place of Ito | Two exclusive routes: the state of the ford, or king of Tsukushi
+* c1 Like a Regional Inspector
+" “North of the queen's state a chief inspector was set up to watch over the states, who feared him. He always had his seat in Ito, and in the land was like a regional inspector.” So Ito counts in Wa for its office and not its numbers.
++ The Chief Inspector
+* c2 Every State Has a Market
+" “They collect taxes and have storehouses. Every state has a market where they trade what they have for what they lack, watched over by officers of Wa.” Ito now fixes the measures, and every market uses its bushel, its foot and its ingots.
++ Officers of the Market
+* c3 Letters Passed On
+" “When the queen sends to the capital, Daifang or the states of the Han, and when the commandery sends to Wa, all are inspected at the ford, and letters and gifts are passed on to the queen without error.” So there come to be clerks at the ford who can read.
++ Clerks at the Ford
+* c4 The Gifts Held Back
+" The states say that Ito opens the letters and keeps the mirrors for itself. Yamatai and Toma send ships to Fumi and ask that the envoys be received before all, so that the seals can be checked.
++ The Seals Checked
+- Envoys Go Another Way
+! A neighboring state sends ships
+* z1 The State of the Ford
+" Every letter and every mirror that passes between Wa, the Han and China goes by way of Ito. The states do not fight for its land but for its trust. As it favors no one, all oaths are sworn at its ford.
++ Oaths at the Ford
+* d1 Itote
+" The “Fudoki of Chikuzen” has Itote, forebear of the lords of Ito, call himself “a descendant of Hiboko, who came down from heaven on Mount Oro in the land of Goryeo.” He met the king at sea with a sacred tree at his prow hung with jade, mirror and sword.
++ Jade, Mirror, Sword
+* d2 The Bronze Spears
+" The Wa “fight with spears, shields and wooden bows, short below and long above, with bamboo arrows tipped with iron or bone.” The bronze spears of Tsukushi are long and without an edge, made for rites. Iron now takes their place in the front line.
++ Iron Spears
+* d3 Ships by Three Ways
+" From Tsukushi the sea leads east to the Inland Sea, south to Ariake and north to Tsushima. Matsura, Na and Fumi are each to build ships for one of the three ways and set out together when the south wind rises.
++ Ships by Three Ways
+* d4 Tsukushi Draws Apart
+" The king of Kuna has an understanding with the old families of Na, who say that Ito uses the men of Tsukushi for itself. The army marches south, the ships of Matsura go home first, and the rest wait to see who wins.
++ Men of Tsukushi
+- Matsura Goes Home First
+! A neighboring state sends an army
+* z2 King of Tsukushi
+" Every shore of Tsukushi serves the king of Ito. What had been dozens of kings since Former Han is now one. He styles himself King of Wa in letters to the commandery and no longer borrows the queen's name.
++ The Nine States of Tsukushi
+== Four Ways by Sea | Guya, Toma, Kuna, Yamatai and Izumo
+* f1 Guya of the Han
+" From Daifang one “goes by water along the coast past the states of the Han, now south, now east, to Guya on the north shore, over seven thousand li, and there first crosses the sea.” The iron of Byeonjin enters Wa here, in the ships of Ito.
+? Hold Guya, or exchange envoys with Garak
++ Over Seven Thousand Li
+* f2 Twenty Days by Water to Toma
+" “South to Toma is twenty days by water. The officer is called Mimi, the deputy Miminari, and there are about fifty thousand households.” The tides run fast in the Inland Sea, and without its people as pilots many boats are lost.
++ About Fifty Thousand Households
+* f3 The King of Kuna
+" “To the south is Kuna, where a man is king. Its officer is Kukochihiko, and it does not belong to the queen.” It has many iron arrowheads, and it fights Tsukushi over the hills every year.
++ Posts on the Southern Hills
+* f4 Markets of Byeonjin
+" Tsushima “has no good fields, lives on what the sea gives, and goes by ship north and south to buy grain.” Iki “farms, but not enough to eat.” With Ito trading in the markets of the Han, the people of the two islands eat all year.
+? Trade at 1 mart, or hold Anya
++ Grain from North and South
+* f5 Yamatai
+" Yamatai is “where the queen has her capital, ten days by water and a month by land. The officers are Ikima, Mimasho, Mimawaki and Nakate, and there are over seventy thousand households.”
+? Hold Yamatai, or bring relations with Wa to 40
++ Ten Days by Water
+* f6 The Landings of Izumo
+" East along the northern sea it is some days from Tsukushi to Izumo. Its people make curved jewels and bronze swords and have their own way over the sea to the Han. With it held, ships on both seas set out from Ito.
++ The Way of the Northern Sea
+* f7 War across the Sea
+" Saro has been raided by ships of the Wa too often. With the boats of the coastal states it comes east to burn the landings of Ito. The markets of Byeonjin are closed, the beacons are lit on Tsushima, and the people of Tsukushi go up to the hill forts.
++ Hill Forts of Tsukushi
+- The Landings Burned
+! A state of the Han comes over the sea
+* z8 King of Wa
+" All the states of Wa serve Ito. From Tsushima to Himuka and from Izumo to Yamatai they use its measures and its calendar. The commandery calls its king King of Wa and ranks him above the states of the Han.
++ King of Wa
+* z9 Two Shores of One Sea
+" Ito calls the envoys of the Han and the Wa to Tsushima. They agree that ships shall carry no arms, that markets shall not be closed, and that the drowning shall be saved. After this no one keeps the vow for a voyage, and the ships all come home.
++ The Han and the Wa share one sea and make no more war
++ The Ships All Come Home
+V Ito closed the ford for a year, and the states came to terms.
+V Ito made a league with the queen.
+V Ito kept to itself and served no queen.
+V The oaths of Wa were sworn at the ford of Ito.
+V The king of Ito held all Tsukushi.

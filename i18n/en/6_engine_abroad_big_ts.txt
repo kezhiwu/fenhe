@@ -1,0 +1,56 @@
+e76102b4	Gallic Empire
+67abc4e8	The New Year's Eve Plot
+9b8c6d1a	Commodus planned to enter his consulship on New Year's Day dressed as a gladiator. Angered when Marcia pleaded against it, he wrote her name and that of the prefect Laetus on a list of those to be put to death. According to Herodian, a small boy of the palace carried the tablet off, and it came into Marcia's hands.
+41c77102	Poison him, then have Narcissus strangle him
+9e90965e	Commodus dies; Pertinax takes the throne
+e61dd463	Legitimacy +6, Prestige −10
+cf5d7a25	The Praetorians receive no bounty and are resentful
+a355576d	Commodus recovers the list first
+7b1a2d18	Marcia and Laetus die
+0b1e052e	Commodus keeps the throne
+4f8b8a9b	Legitimacy −20, everyone's Loyalty −12, Support everywhere −6
+255fe10a	Marcia burns the list and says nothing
+5bb1de40	Legitimacy −10, everyone's Loyalty −4
+a780c18e	was strangled in his bath
+044f69fd	A New Emperor in Rome
+e8204ae6	The Roman emperor was killed by members of his own household on New Year's Eve. That same night the Senate declared him a public enemy and chose a general of sixty-six in his place.
+d9050843	died in the palace
+feb34d85	The Year of the Five Emperors
+4d03824e	On March 28 some three hundred Praetorians broke into the palace on the Palatine and killed Pertinax, then auctioned the throne in their camp. Julianus won it with an offer of twenty-five thousand sesterces a man and reigned for only sixty-six days.\nWhen the news reached the frontiers, the legions of three regions each proclaimed their own commander emperor. One of the three must be chosen.
+5130e9ad	Severus: the Danube legions, nearest to Rome
+cdbf5ee4	Holds Italy, the Danube, Greece and Africa
+403f0671	War with Niger; Albinus stays quiet for now
+28891c6f	Niger: the Syrian legions, holding the rich East
+598fe1fd	Holds Asia Minor, Syria and Egypt; the capital moves to Antioch
+44b7e8d2	War with Severus; Albinus stays quiet for now
+4d5ff3d1	Albinus: the British legions, favored by the Senate
+7a2f192e	Holds Gaul, Spain and Britain; the capital moves to Lugdunum
+6c3370e3	War with Niger; Severus stays quiet for now
+4627def6	Pay the bounty in time, and the guards disperse
+ddda5dcb	Coin −500
+3ab9a995	Pertinax survives, and the empire is not divided
+c771d13f	Legitimacy −5, everyone's Loyalty −6
+35eb3f2d	was killed by the Praetorians
+cd4fb86f	reigned sixty-six days and died in the palace
+e67d073e	The generals of {0} fight for the throne; {1} each hold a corner
+f5478aba	Rome in Three
+2dde6802	The Praetorians of Rome killed the emperor and sold the throne to the highest bidder. Three frontier armies have each proclaimed their own commander, and civil war has broken out.
+55b74333	The Empire in Three Pieces
+05cdeef5	The Rhine legions recovered a haul of plunder, and Postumus shared it out among the soldiers. When the court ordered it to be handed over, they proclaimed Postumus emperor, and Gaul, Spain and Britain followed. Meanwhile the lord of Palmyra has pursued the Persians across the Euphrates, and one eastern city after another has gone over to him.\nThe empire is still one in name, but in fact it is divided among three powers.
+2a9c60ae	Let them govern themselves and hold Italy
+e2ad193d	Gaul, Spain and Britain break away as the Gallic Empire and are at war with us
+288326b3	Syria goes to Palmyra, at peace for now
+be7749da	Everyone's Loyalty +4
+959e81c8	Name the lord of Palmyra Restorer of the Whole East
+724b9cd0	The East remains under our rule; gain an army of armored cavalry
+7c44eba4	The Gallic Empire breaks away and is at war with us
+f0eb2252	Coin −300
+83bc869a	Let the soldiers keep the plunder and withdraw the order
+f58519cd	Gaul does not rebel; legitimacy −8
+d7c66e39	Give both sides rich gifts and titles
+c7cd51a7	Coin −900, Legitimacy −5
+8cb950de	The empire is not divided
+14f2a90e	{0} falls to pieces: {1} set up on their own
+3f8a5d90	restless provinces
+7bed4f91	Rome Divided Again
+143a5a23	After the Roman emperor was taken by the Persian king, a general in Gaul founded an empire of his own, and Palmyra in the east guards the frontier with its own army. Rome is still one in name but in fact divided among three powers.
