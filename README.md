@@ -5,7 +5,7 @@
 > *The empire, long divided, must unite; long united, must divide.*
 > The opening line of *Romance of the Three Kingdoms*, from which the game takes its name.
 
-**[▶ Play in your browser](https://kezhiwu.github.io/fenhe/)** · [Download](../../releases/latest) · [Design log: how it was made](docs/PROCESS.md) · [中文说明](README.zh-CN.md)
+**[▶ Play in your browser](https://kezhiwu.github.io/fenhe/)** · [Download](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip) · [Design log: how it was made](docs/PROCESS.md) · [中文说明](README.zh-CN.md)
 
 ![The main map in Chinese and in English](docs/img/hero.webp)
 
@@ -45,14 +45,14 @@
 ![The title screen in Chinese and in English](docs/img/title.webp)
 
 - **In the browser, nothing to install:** <https://kezhiwu.github.io/fenhe/>
-- **Download:** the latest [Release](../../releases/latest) has a zip named `fenhe-play-….zip`. Unzip it and double-click `index.html`. If portraits or fonts do not appear, `HOW-TO-PLAY.txt` inside explains how to start it from a local web server instead.
+- **Download:** [the current build as a zip](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip) (about 135 MB). Unzip it and double-click `index.html`. If portraits or fonts do not appear, `HOW-TO-PLAY.txt` inside explains how to start it from a local web server instead.
 - **Language:** the game opens in Chinese if the browser is set to Chinese and in English otherwise. It can be switched at any time under *Settings* (设置) → **中文 / English**, and the choice is remembered.
 - **Screen:** a phone in landscape, or any desktop browser window; the stage is 844 × 390 and scales to fit. Mouse hover and touch long-press both open the tooltips.
 
 **A first campaign in five steps**
 
 1. *New Campaign* → *The Battle of Guandu* (year 200) → *Cao Cao* → difficulty *At Ease* → *Begin*.
-2. Press **Advance** or the space bar to let the days run. Keys `1`–`4` set the speed, and `N` runs to the next event. Orders can also be given while the calendar is paused.
+2. Press **Advance** or the space bar to let the days run. Keys `1`–`4` run the calendar at one of four speeds, and `N` runs to the next event. Orders can also be given while the calendar is paused.
 3. The calendar stops when there is a decision to make: an event, a council before a battle, the result of a battle.
 4. Open **Aims** at the left edge to see the mission tree. A mission with a green frame is ready.
 5. Hover over (or hold a finger on) any number, name or button for an explanation. Underlined words inside it open the next one.
@@ -250,7 +250,7 @@ Requirements: **Node.js 22** or newer.
 npm ci
 npm run dev                  # development server, open the printed URL
 npm run build                # type-check and build to dist/
-VITE_LANG=auto npm run build # follow the browser's language (used for the Release and the web version)
+VITE_LANG=auto npm run build # follow the browser's language (used for the web version and the download)
 VITE_LANG=en npm run build   # always open in English the first time
 npm test                     # 805 tests, about five minutes
 S=200 N=20 npm run sim       # the computer plays every realm: 20 games from 200 CE

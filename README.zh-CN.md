@@ -5,7 +5,7 @@
 > 话说天下大势，分久必合，合久必分。
 > 《三国演义》开篇，游戏名即取于此。
 
-**[▶ 在浏览器里直接玩](https://kezhiwu.github.io/fenhe/)** · [下载](../../releases/latest) · [设计日志（怎么做出来的）](docs/PROCESS.zh-CN.md) · [English](README.md)
+**[▶ 在浏览器里直接玩](https://kezhiwu.github.io/fenhe/)** · [下载](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip) · [设计日志（怎么做出来的）](docs/PROCESS.zh-CN.md) · [English](README.md)
 
 ![《分合》主地图，中文与英文界面](docs/img/hero.webp)
 
@@ -45,14 +45,14 @@
 ![中文与英文开始界面](docs/img/title.webp)
 
 - **浏览器直接玩，不用安装：** <https://kezhiwu.github.io/fenhe/>
-- **下载：** 最新 [Release](../../releases/latest) 里名为 `fenhe-play-….zip` 的压缩包，解压后双击 `index.html`。如果立绘或字体没显示，按压缩包里 `HOW-TO-PLAY.txt` 的说明用本地网页服务打开。
+- **下载：** [当前版本的压缩包](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip)（约 135 MB），解压后双击 `index.html`。如果立绘或字体没显示，按压缩包里 `HOW-TO-PLAY.txt` 的说明用本地网页服务打开。
 - **语言：** 浏览器是中文就打开中文，否则打开英文。随时可在“设置”里切换 **中文 / English**，会记住选择。
 - **屏幕：** 手机横屏，或任意大小的电脑浏览器窗口；画面按 844 × 390 排版，自动缩放。电脑上鼠标悬停、手机上长按，都会打开提示。
 
 **第一次玩，五步**
 
 1. “新开一局” → 200 年“官渡之战” → 曹操 → 难度“从容” → “开局”。
-2. 点右下角的**推进**或按空格键，日子一天天往前走。数字键 `1`–`4` 调速，`N` 直接推进到下一件事。暂停时也可以下令。
+2. 点右下角的**推进**或按空格键，日子一天天往前走。数字键 `1`–`4` 按四档速度推进，`N` 直接推进到下一件事。暂停时也可以下令。
 3. 有事需要决定时，日期自己停下：事件、战前军议、战报。
 4. 点左侧的**志**，打开任务树。绿框的任务可以推行。
 5. 对任何数字、名字、按钮悬停或长按，都有说明；说明里带下划线的词可以再点开一层。
@@ -219,7 +219,7 @@
 npm ci
 npm run dev                  # 开发服务器，打开终端里显示的网址
 npm run build                # 类型检查并构建到 dist/
-VITE_LANG=auto npm run build # 跟随浏览器语言（Release 和网页版用这个）
+VITE_LANG=auto npm run build # 跟随浏览器语言（网页版和下载包用这个）
 npm test                     # 805 项测试，约五分钟
 S=200 N=20 npm run sim       # 电脑接管所有势力，从 200 年开局跑 20 局
 ```
