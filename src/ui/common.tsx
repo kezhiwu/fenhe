@@ -64,7 +64,7 @@ export function Pips({ n, max }: { n: number; max: number }) {
 export function Act(p: { icon?: string; label: string; cost?: ComponentChildren; why?: string | null; onClick: () => void; on?: boolean; cls?: string; tip?: TipData | string; sfx?: string; brush?: boolean }) {
   const t: TipData | undefined = p.tip || p.why ? { ...(typeof p.tip === 'string' ? { g: p.tip } : p.tip ?? {}), h: (typeof p.tip === 'object' && p.tip.h) || p.label, why: p.why ? [p.why] : undefined } : undefined;
   return (
-    <button class={'act ' + (p.cls ?? '') + (p.on ? ' on' : '') + (p.brush ? ' brush' : '')} data-sfx={p.sfx} disabled={!!p.why} onClick={p.onClick} {...tip(t)}>
+    <button class={'act ' + (p.cls ?? '') + (p.on ? ' on' : '') + (p.brush ? ' brush' : '')} data-act={p.icon} data-sfx={p.sfx} disabled={!!p.why} onClick={p.onClick} {...tip(t)}>
       <span class="act-l">{p.icon && <I n={p.icon} s={14} />}<span class="act-n">{p.label}</span></span>
       {p.cost && <span class="act-c">{p.cost}</span>}
     </button>

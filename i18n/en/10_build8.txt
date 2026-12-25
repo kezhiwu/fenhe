@@ -9,7 +9,6 @@ a3c0639a	More
 a3c9e078	Difficulty: {0}
 e7b9b607	{0} · {1} · {2} seasons · {3} of {4} commanderies
 205aff99	Difficulty
-bfbe0607	{0} Cities {1}  Troops {2}  Grain {3}  Coin {4}  Opening {5}
 a3e9c38a	The realm is united when one side and its vassals hold 85% of the commanderies, not counting lands beyond the Wall (70% on At Ease, 90% on Uphill). The game is lost if another side does so first or if our realm is destroyed. In the winter of 280 the realms are ranked by commanderies. The game can also be [[closing|ended early]].
 a9412e15	Our Grain, Coin and Manpower +20%, stronger city defense, fewer attacks by others; 70% of the realm wins
 ab5a29a5	Equal conditions for every realm; 85% of the realm wins

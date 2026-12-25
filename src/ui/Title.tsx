@@ -124,14 +124,16 @@ export function TitleMark() {
   );
 }
 
-export function TitleScreen(p: { saved: GameState | null; onContinue: () => void; onLoad?: () => void; onNew: () => void; onTutorial?: () => void; onBook: () => void; onSettings: () => void }) {
+export function TitleScreen(p: { saved: GameState | null; novice: boolean; onContinue: () => void; onLoad?: () => void; onNew: () => void; onTutorial: () => void; onBook: () => void; onSettings: () => void }) {
   const can = !!p.saved && !p.saved.over;
   const sv = p.saved;
+  const tut = { k: 'tutorial', label: '新手教程', sub: p.novice ? '初次游玩，宜由此开始' : undefined, on: p.onTutorial };
   const items: { k: string; label: string; sub?: string; on: () => void }[] = [
+    ...(p.novice ? [tut] : []),
     ...(can ? [{ k: 'continue', label: '继续棋局', sub: `${scenarioById(sv!.scenario).title.replace(/（.*）/, '')} · ${sv!.facs[sv!.player]?.name ?? ''} · 第 ${sv!.turn - sv!.t0 + 1} 季`, on: p.onContinue }] : []),
     { k: 'new', label: '新开一局', on: p.onNew },
     ...(p.onLoad ? [{ k: 'load', label: '读取存档', on: p.onLoad }] : []),
-    ...(p.onTutorial ? [{ k: 'tutorial', label: '新手教程', sub: can ? undefined : '中平元年 · 扮演刘备', on: p.onTutorial }] : []),
+    ...(p.novice ? [] : [tut]),
     { k: 'book', label: '典籍', on: p.onBook },
     { k: 'settings', label: '设置', on: p.onSettings },
   ];

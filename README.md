@@ -15,9 +15,9 @@
 |---|---|
 | **What** | Single-player grand strategy; a historical fantasy played against the computer, not a history simulator |
 | **Platform** | Web build laid out for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
-| **Status** | Playable prototype v3.0.1: three scenarios, start to finish, in Chinese and English |
-| **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,055 interface and content strings |
-| **Timeline** | Concept from 20 November 2026; built 14–16 and 21–24 December 2026, in fifteen phases and more than 40 playable builds |
+| **Status** | Playable prototype v3.1: three scenarios, start to finish, and a tutorial of thirteen lessons, in Chinese and English |
+| **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,646 interface and content strings |
+| **Timeline** | Concept from 20 November 2026; built 14–16 and 21–25 December 2026, in sixteen phases and more than 40 playable builds |
 | **My role** | Designer of the game, its systems and its interface, and lead on the writing; I wrote the requirements and accepted every build |
 | **Code** | TypeScript, Preact, SVG and Canvas, written with an AI coding assistant from my specifications |
 
@@ -48,6 +48,8 @@
 - **Download:** [the current build as a zip](https://github.com/kezhiwu/fenhe/archive/refs/heads/gh-pages.zip) (about 135 MB). Unzip it and double-click `index.html`. If portraits or fonts do not appear, `HOW-TO-PLAY.txt` inside explains how to start it from a local web server instead.
 - **Language:** the game opens in English. The first line of *Settings* switches the whole interface between **中文 and English**, and so does the menu inside a campaign, which then returns to the same day. The choice is remembered. [This link](https://kezhiwu.github.io/fenhe/?lang=zh) opens it in Chinese.
 - **Screen:** a phone in landscape, or any desktop browser window; the stage is 844 × 390 and scales to fit. Mouse hover and touch long-press both open the tooltips.
+
+**New to the game?** Choose *Tutorial* on the title screen. Thirteen short lessons go through every page, hands-on: a red frame marks the place to click, and the lesson moves on once the action is done. The first six, about half an hour in all, are enough for a first campaign.
 
 **A first campaign in five steps**
 
@@ -135,9 +137,19 @@ The central problem: a strategy game of this size has hundreds of people, 525 pl
 
 ![Choosing a realm on the shores of the Western Sea](docs/img/realms-en.webp)
 
+### Learning the game
+
+**17. The tutorial is the game itself.** A new player opens a map with five doors, eight resources and several hundred names. A note on the first visit to each page was not enough, so the tutorial has the player do everything once: thirteen lessons and 215 steps, 153 of them carried out by hand, on the pages of the game itself. A red frame marks the place; a small card gives the purpose in two or three sentences and the action in one line. A step ends when the action is done, not when a button on the card is pressed. A player who opens the wrong page is led back, and any step can be repeated, skipped or demonstrated.
+
+**18. Every term is met once.** One lesson is about tooltips alone: opening one, pinning it to the screen, and following the underlined words down to the third level. From then on every underlined word in a lesson can be opened. All 138 terms of the glossary come up in the lessons, and a test fails when a term is added that no lesson mentions.
+
+| | |
+|---|---|
+| ![The thirteen lessons](docs/img/lessons-en.webp) | ![A lesson on terms and pinned tooltips](docs/img/tutorial-en.webp) |
+
 ### Two languages
 
-**17. English is a layer over the same game.** The engine keeps its records in Chinese and English is applied at display time, so both languages always show the same rules and numbers. Names follow Hanyu Pinyin with conventional exceptions (Lü Bu, Goguryeo); offices use the standard scholarly renderings (Administrator, Inspector, Governor). Layouts were measured in both languages, because an English label often takes two to three times the width of the Chinese one. The English interface contains no Chinese and the Chinese interface no English.
+**19. English is a layer over the same game.** The engine keeps its records in Chinese and English is applied at display time, so both languages always show the same rules and numbers. Names follow Hanyu Pinyin with conventional exceptions (Lü Bu, Goguryeo); offices use the standard scholarly renderings (Administrator, Inspector, Governor). Layouts were measured in both languages, because an English label often takes two to three times the width of the Chinese one. The English interface contains no Chinese and the Chinese interface no English.
 
 ### More screens
 
@@ -175,12 +187,12 @@ This is a prototype with known limits:
 
 - Balance is tuned for an enjoyable single-player game, not for historical accuracy.
 - It has been tested by playing, by simulation and by automated interface runs, but not yet in structured play-tests with new players.
-- There is no guided tutorial at present. The earlier one was written for the turn-based version and was removed; a new one comes last, once the content is settled. Until then, tooltips and a short note on the first visit to each page explain the systems.
+- The tutorial teaches what each page does, not how to win. Its positions are prepared for each lesson, and checks in them always succeed.
 - Two of the 201 event paintings are not true to the period (the distant ships at the Red Cliffs, the chair and hats at the Bronze Bird Terrace), and two portraits are waiting to be redrawn.
 - Saves live in the browser (IndexedDB): the running game, five automatic seasonal saves and three manual slots.
 - It runs in a browser. An iPhone project (Capacitor) exists but has not yet been confirmed on a device, so it is not in this repository.
 
-Next: the new tutorial and the iPhone build. Under consideration: play-tests with people who have never seen the game.
+Next: the iPhone build. Under consideration: play-tests with people who have never seen the game.
 
 ## Tech stack
 
@@ -193,7 +205,7 @@ Next: the new tutorial and the iPhone build. Under consideration: play-tests wit
 | Map | **Natural Earth** coastlines and rivers (public domain), **d3-delaunay** Voronoi cells for 525 places | Real geography at one scale, with generated territory shapes |
 | Saves | **IndexedDB** in the browser, files on iPhone | Large saves without freezing the screen; a new file is written before the old one is replaced |
 | Sound | **Web Audio API**, everything synthesized live (Karplus–Strong plucked strings, flute, bells, gongs, drums), pentatonic generative music | No audio files to license or download |
-| Tests | **Vitest** (807 tests), batch simulations of whole games | Rules and balance checked automatically |
+| Tests | **Vitest** (829 tests), batch simulations of whole games | Rules and balance checked automatically |
 | Interface checks | **Playwright** with headless Chromium | Plays through the interface, takes screenshots, clicks at random, finds untranslated text |
 | Languages | Extraction with the TypeScript compiler API, translation by the assistant under my rules for terms, a template matcher at run time | 14,055 strings; English needs no change to the engine |
 | Pictures | Python, **OpenCV** (face-centered portrait crops), Pillow (sprite sheets, trimming, color keying), fontTools (font subsetting) | A repeatable pipeline |
@@ -252,7 +264,7 @@ npm run dev                  # development server, open the printed URL
 npm run build                # type-check and build to dist/
 VITE_LANG=en npm run build   # open in English the first time (used for the web version and the download)
 VITE_LANG=auto npm run build # follow the browser's language the first time
-npm test                     # 807 tests, about five minutes
+npm test                     # 829 tests, about five minutes
 S=200 N=20 npm run sim       # the computer plays every realm: 20 games from 200 CE
 ```
 
@@ -267,9 +279,9 @@ Translation workflow: `node scripts/i18n-extract.cjs` extracts the strings again
 
 ## Quality checks
 
-- **Rule tests** (807 in 35 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
+- **Rule tests** (829 in 36 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
 - **Balance by simulation.** After changes to a system, the computer plays every realm for whole games. Latest check: 21 computer-only games from 200 CE, each run for up to 36 years. Cao Cao’s side ended as the largest power in China in 15 of them, Yuan Shao’s in 5 and Liu Zhang’s in 1; Xu You defected to Cao Cao in 17, and the stores at Wuchao burned in 10. The historical outcome is the most frequent one, but not the only one.
-- **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string.
+- **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string. For v3.1 it carried out all 215 steps of the tutorial by following the red frame, with a mouse and by touch, in both languages.
 - **Speed.** Measured on a processor slowed to a quarter of its speed: dragging the map rose from 25 to 49 frames per second, zooming from 6 to 42, and the running calendar from 20 to 40.
 - **Repository hygiene.** Before each publication the files are scanned for keys, tokens, account details and private files. The public history was started fresh.
 

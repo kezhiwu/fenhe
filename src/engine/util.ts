@@ -12,6 +12,8 @@ export function rand(st: GameState): number {
   st.rngState = s;
   return r;
 }
+/** 成不成。教学局里一律办成，不让人卡在运气上 */
+export const lucky = (st: GameState, p: number): boolean => !!st.tutorial || rand(st) < p;
 export const pick = <T>(st: GameState, xs: T[]): T => xs[Math.floor(rand(st) * xs.length)];
 
 /** 两家关系的键。查得极勤，拼过一次就记下来 */

@@ -82,5 +82,5 @@ ff7fceae	Fight on
 6402eb0d	Wuchao Burned
 6f55438b	Cao Cao raids Wuchao by night and burns the Yuan army's grain
 abee9ada	Cao Cao's night raid on Wuchao fails
-c20d543a	{0} (CMD {1} VAL {2} WIT {3} POL {4}), {5}, has asked for an audience and is willing to serve.
+c20d543a	{0} (CMD {1} VAL {2} WIT {3} POL {4}) has asked for an audience and is willing to serve. {5}.
 6f35c3a0	{0} (CMD {1} VAL {2} WIT {3} POL {4}) has asked for an audience and is willing to serve.

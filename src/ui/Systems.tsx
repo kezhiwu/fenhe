@@ -41,7 +41,7 @@ export function TechSheet({ st, act }: { st: GameState; act: ActFn }) {
     <div>
       <div class="cur">
         <I n="sci" s={16} c={RES_COLOR.sci} />
-        {cur ? <>研究「<b class="brush">{cur.name}</b>」 <Bar v={F.sci} max={techCost(st, F, cur.id)} tone="#3E5F7A" w={110} /> {q('sci', F.sci)}/{q('sci', techCost(st, F, cur.id))} · 每季 {dq('sci', sIn)} · 约{hz(Math.max(1, Math.ceil((techCost(st, F, cur.id) - F.sci) / Math.max(0.1, sIn) * 3)))}个月</> : <span class="bad" {...tip('tech')}>方略未定，学正在积累</span>}
+        {cur ? <><span>研究「<b class="brush">{cur.name}</b>」</span> <Bar v={F.sci} max={techCost(st, F, cur.id)} tone="#3E5F7A" w={110} /> {q('sci', F.sci)}/{q('sci', techCost(st, F, cur.id))} · 每季 {dq('sci', sIn)} · 约{hz(Math.max(1, Math.ceil((techCost(st, F, cur.id) - F.sci) / Math.max(0.1, sIn) * 3)))}个月</> : <span class="bad" {...tip('tech')}>方略未定，学正在积累</span>}
       </div>
       <div class="tech-wrap" ref={box}>
         <div class="tgrid">
@@ -68,7 +68,7 @@ export function TechSheet({ st, act }: { st: GameState; act: ActFn }) {
       </div>
       {pk && (
         <div class="tpeek">
-          <div><b class="brush">{pk.name}</b> · {BRANCH_NAME[pk.branch]}第{hz(pk.tier)}级 · {pk.year} 年 {F.techs.includes(pk.id) ? <span class="good">已得</span> : techGap(st, pk.id) > 0 ? <span class="bad">超前{hz(techGap(st, pk.id))}年</span> : null}</div>
+          <div><b class="brush">{pk.name}</b>{` · ${BRANCH_NAME[pk.branch]}第${hz(pk.tier)}级 · ${pk.year} 年 `}{F.techs.includes(pk.id) ? <span class="good">已得</span> : techGap(st, pk.id) > 0 ? <span class="bad">超前{hz(techGap(st, pk.id))}年</span> : null}</div>
           <div>{tx(techEffect(pk))}</div>
           {pk.boost && <div class={F.boosts.includes(pk.id) ? 'good' : 'muted'} {...tip('boost')}><I n="boost" s={10} />鼓舞：{tx(pk.boost)}{F.boosts.includes(pk.id) ? ' ✓' : ''}</div>}
           {!F.techs.includes(pk.id) && <Ledger rows={techCostParts(st, F, pk.id).parts} total={techCost(st, F, pk.id)} f={(v) => (v === techCost(st, F, pk.id) ? q('sci', v) : dq('sci', v))} />}
@@ -130,7 +130,7 @@ export function IdeaSheet({ st, act }: { st: GameState; act: ActFn }) {
         {COMBOS.map((c) => {
           const on = groupDone(F, c.a) && groupDone(F, c.b);
           const half = F.groups.includes(c.a) || F.groups.includes(c.b);
-          return <span key={c.name} class={'combo' + (on ? ' on' : half ? ' half' : '')}><b>{c.name}</b>{IDEA_GROUP[c.a].name}+{IDEA_GROUP[c.b].name}：{modsText(c.mods)}</span>;
+          return <span key={c.name} class={'combo' + (on ? ' on' : half ? ' half' : '')}><b>{c.name}</b>{IDEA_GROUP[c.a].name}{EN ? ' + ' : '+'}{IDEA_GROUP[c.b].name}{EN ? ': ' : '：'}{modsText(c.mods)}</span>;
         })}
       </div>
     </div>
@@ -158,7 +158,7 @@ export function MusterSheet({ st, act, onArmy }: { st: GameState; act: ActFn; on
       <div class="mu-l">
         <div class="sub-h" {...tip('template')}>编制</div>
         {F.templates.map((x) => (
-          <div key={x.id} class={'tpl' + (x.id === t?.id ? ' on' : '')} onClick={() => setTid(x.id)}>
+          <div key={x.id} data-tpl={x.id} class={'tpl' + (x.id === t?.id ? ' on' : '')} onClick={() => setTid(x.id)}>
             <b>{x.name}</b>
             <span class="tpl-u">{UNIT_ORDER.map((u) => <span key={u}><I n={u} s={12} />{men(x[u])}</span>)}</span>
             <span class="muted">{men(tplSize(x))}人</span>

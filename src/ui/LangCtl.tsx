@@ -1,6 +1,6 @@
 import { LANG, setLang, type Lang } from '../i18n/lang';
 import { LIVE } from './clock';
-import { flush, saveCurrent } from './saves';
+import { flush, saveCurrent, saveTeach } from './saves';
 
 const BACK = 'fenhe-back';
 
@@ -11,8 +11,8 @@ export function LangCtl() {
   const pick = async (k: Lang) => {
     if (LANG === k) return;
     if (LIVE.st) {
-      saveCurrent(() => LIVE.st);
-      try { sessionStorage.setItem(BACK, '1'); } catch { /* 从“继续棋局”回去 */ }
+      if (LIVE.st.tutorial) void saveTeach(LIVE.st); else saveCurrent(() => LIVE.st);
+      try { sessionStorage.setItem(BACK, LIVE.st.tutorial ? 'teach' : '1'); } catch { /* 从“继续棋局”回去 */ }
     }
     await flush();
     setLang(k);
@@ -26,7 +26,7 @@ export function LangCtl() {
   );
 }
 
-/** 刚在棋局里换过语言：是就回到局中（只问一次） */
-export function backFromLang(): boolean {
-  try { const on = sessionStorage.getItem(BACK) === '1'; sessionStorage.removeItem(BACK); return on; } catch { return false; }
+/** 刚在棋局里（或教学局里）换过语言：是就回到局中（只问一次） */
+export function backFromLang(): 'game' | 'teach' | null {
+  try { const v = sessionStorage.getItem(BACK); sessionStorage.removeItem(BACK); return v === '1' ? 'game' : v === 'teach' ? 'teach' : null; } catch { return null; }
 }

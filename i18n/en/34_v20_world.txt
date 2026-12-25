@@ -737,9 +737,6 @@ a53d75c7	 and others ({0} in all)
 007c430e	Host's trust {0}. Tap to see whether taking leave, independence or supplanting the host is possible.
 5f5a61e5	{0} to {1}
 8e5ad83f	This army
-26c6411d	, by way of {0}{1}, which must fall
-e47ea57d	 and more ({0} in all)
-1537c922	, through our own or allied land all the way
 986b2ca2	March
 a8fe4172	All armies here
 9f3ec467	Sets out together with the {0} other armies stationed here.
@@ -764,10 +761,6 @@ ef33a12f	Guest of
 82b42346	· host's trust
 45fa91c0	A template raises a whole army at once. With an army selected, tap a distant city on the map and it marches there stage by stage.
 eef5d050	Unclaimed Cities
-f4527f81	Some cities have no master, and independent tribes live beyond the frontier. Those that border our land can be sent overtures, which cost Prestige and Coin and are decided at season's end, or be taken by force. Higher Prestige and support in the province improve the odds.
-8ca3f033	Events now follow history: Zhang Jue dies in the autumn of 184, Liang Province revolts in the winter, and the next spring the court rewards service with one to four territories of the player's choice. No later event grants cities outright; events only provide opportunities such as supporters inside a city, a cause for war, reinforcements or new officers.
-0e765b61	Without a City
-7054120f	The game continues without a city. “Seek Shelter” in another realm's panel provides a border town for the army in return for service; with enough Prestige and troops, one can take leave, declare independence or supplant the host. In the spring of 190, as Dong Zhuo controls the court and the east rises against him, Liu Bei becomes an independent power.
 67c7b0e6	Long March
 1c1f76b8	Select an army and tap a distant city; the army advances one stage each season until it arrives. It passes freely through our own and allied land. Enemy and empty cities on the way must be taken first, and the army halts outside them if it is too weak, its morale too low or its supplies cut. It can be ordered to hold at any time.
 40c00a6f	Overtures

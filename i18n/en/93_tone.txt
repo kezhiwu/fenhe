@@ -25,11 +25,8 @@ a32d257e	Embassies Abroad
 293bfe44	Written institutions give officials a consistent basis for government.
 54a893a3	A Higher Title
 5efdd4d2	With its power established, the realm takes a higher title to mark its rank among its neighbors.
-ecd16e3d	Supplied by the Court
-85d22b70	The army makes one assault every ten days. Siege progress grows while the attacker has the advantage, and the city falls at 100%. Reports list the numbers, strength and losses of both sides. Walls protect the defenders, so a siege may last more than one season.
 70f36307	Temperament {0}: {1}
 1813aa78	View {0}
-96381ddc	Tutorial {0}/{1}: {2} (tap to open)
 99cb15bd	The Isle Beyond the Sea
 f86d95b1	A native of Leptis Magna, proclaimed emperor by the legions of Pannonia in 193. He defeated Niger and then Albinus, and on his deathbed told his sons to enrich the soldiers
 f19763de	King of Parthia, on the throne since 147. He reigned forty-four years, and in his last years a rival also claimed the title
@@ -66,4 +63,3 @@ e06f5660	was sent into exile
 10545f99	 sites · ours
 2278dc41	Rewards on success
 293751ac	If it fails
-dcee0940	Calendar build · No. 13

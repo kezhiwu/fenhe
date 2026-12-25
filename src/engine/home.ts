@@ -7,7 +7,7 @@ import { hash, neighbors } from './map';
 import { addBuff, modsText, type Mods } from './mods';
 import { bothFeel, feel, liking, temperOf, TEMPER } from './ties';
 import type { Character, FacId, Faction, GameState, Suit, TemperId } from './types';
-import { ageOf, atWar, char, countiesOf, county, facName, hasTrait, log, rand, rel, surnameOf, tale, yearOf } from './util';
+import { ageOf, atWar, char, countiesOf, county, facName, hasTrait, log, lucky, rand, rel, surnameOf, tale, yearOf } from './util';
 import { apart, power } from './facts';
 import { isF, living, wivesOf, mainWife, mateOf } from './family';
 
@@ -301,7 +301,7 @@ export function suitTick(st: GameState, f: FacId, now: number): SuitEnd[] {
     const who = char(st, s.who), on = char(st, s.key), c = on ? { ...s.c, ch: on } : s.c;
     if (!living(who)) return [];
     if ((on && (!living(on) || !(single(st, on) || (isF(who) && s.rank === 'con')))) || (s.rank === 'wife' && mainWife(st, (isF(who) ? c.ch : who).id))) { F.coin += Math.round(suitCost(c, s.gift) / 2); return [{ ok: false, s, who, c, text: '人事有变，婚事取消，聘礼退还一半' }]; }
-    if (rand(st) < s.p) { wed(st, f, who, c, s.rank); return [{ ok: true, s, who, c, text: `${who.name}与${c.ch.name}成婚` }]; }
+    if (lucky(st, s.p)) { wed(st, f, who, c, s.rank); return [{ ok: true, s, who, c, text: `${who.name}与${c.ch.name}成婚` }]; }
     (F.spurn ??= {})[s.key] = st.turn + 4;
     const kin = char(st, c.ch.kinOf);
     if (s.rank === 'con' && kin) feel(st, kin, F.ruler, -10, '仅应允为侧室');

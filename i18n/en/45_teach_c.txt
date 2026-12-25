@@ -1,0 +1,208 @@
+# Lesson 8: diplomacy
+f20fe6c6	Opening Gongsun Zan's Host
+3ce6733c	Click “Gongsun Zan's Host” in the table.
+893d566b	Gongsun Zan holds Yijing and Youbeiping, which border the player's realm. [[opinion|Favor]] runs from −100 to 100. Gifts, marriages, trade and common enemies raise it. War and broken alliances lower it.
+5b818f46	Click “Send gifts.”
+114adc77	Click “Ally.”
+bda90929	[[ally|Allies]] can be asked to march, and each side draws supply on the other's land. Breaking an alliance costs Prestige and Favor.
+bd91dfb9	Beyond the Alliance
+e75f34c0	Allies can be [[calltoarms|asked to march]] against an enemy. “Marriage alliance” joins two families as [[kin|in-laws]]. “Urge them to submit” can make a weak realm a [[vassal|vassal]], which pays tribute each season and can be [[annex|annexed]] when Favor is high enough.
+591b9d9d	Click Dai on the map.
+2ae1b314	Dai has no owner, and its garrison keeps the gates shut. Such a city can be attacked, or won over by [[woo|overtures]].
+996abaa8	Click “Send Overtures.”
+ec7c5a3f	Overtures cost Prestige and Coin and are resolved at the end of the season. Prestige, Legitimacy and troops on the border raise the odds, and the city's garrison lowers them. One envoy can be sent each season.
+0c979395	Click “Wuhuan” under “Tribes.”
+9d2c82bc	The peoples of the steppe and the hills are [[tribe|tribes]]. Each has its own chief, and none sets out to seize commanderies. Friendly tribes trade and lend troops. Resentful ones raid the border in autumn and winter.
+fa17f698	Click “Open a Market.”
+998ce2ac	[[mart|Border trade]] benefits both sides each season. The Hu and the Qiang bring Horses, the Shanyue Iron, and the Western Regions Coin. While it lasts, Favor rises and the tribe does not raid.
+af752954	Click “Borrow Troops.”
+f5ecebd1	[[borrow|Borrowed troops]] serve for two years in a battalion of their own and do not merge with other armies. At the end of the term they can be sent home with rewards or kept on at higher pay.
+0d942d95	To [[incite|incite]] a tribe is to set it on a neighbor at war with the player's realm. Success depends on the tribe's Favor toward both sides and on the Strategist's Wit. Enemies can do the same.
+df106dbe	Click “Wa” under “Foreign realms.”
+5c8ecab4	Wa, Linyi, Kushan, Parthia and Rome are among the [[foreign|foreign realms]]. Without a common border or a past exchange of envoys, no dealings are possible.
+6becabfb	Click “Send an Envoy.”
+ea2c6363	An [[envoy|embassy]] travels stage by stage and takes several seasons there and back. Distance, sea crossings and enemy territory all add to the risk. [[mart|Trade]] and the [[fief|granting of titles]] become possible only after envoys have been exchanged.
+2fe2203e	Choosing the Envoy
+b5c30177	Click the first person listed.
+dc741ca8	Only people without a post can be sent, and greater Wit and Politics give better odds. When no one is available, the interpreter goes. An envoy cannot command troops or hold office during the journey.
+31ffa15f	To the End of the Season
+12df9676	Click “Advance” and wait for the end of the season.
+445bf1c4	Overtures are resolved at the end of the season. The embassy and the borrowed troops are both shown on the map.
+b897e99a	Dai Comes Over
+21821e01	Dai has come over. [[order|Support]] is low in a city won by overtures, so [[relief|relief]] and an Administrator are advisable. Overtures do not add to [[threat|Threat]].
+1239c67f	Click “{0}.”
+4eabc692	Diplomacy and Neighbors
+d41f339c	Favor, gifts and alliances
+8b863188	Winning over cities without an owner
+eb599896	Tribes: border trade, borrowed troops, incitement
+e5993263	Foreign realms: sending envoys
+# Lesson 9: missions, statecraft, ideals
+a39931cd	The Mission Tree
+fa461076	Click “Aims” at the lower left.
+3998d020	Each realm has its own tree of [[mission|missions]], built on recorded history, which gives direction to a campaign. Rewards are mainly permanent claims and permanent modifiers.
+2e4a433e	Missions are arranged in volumes. Clicking the name of a volume jumps to it. Dragging moves the view, and the wheel or two fingers zoom it. “Whole volume” at the lower left fits the volume to the screen.
+ec20beb2	Reading a Mission
+71521dd9	Click “The Peach Garden Oath.”
+79977415	The kind of mission is at the upper left of the card, and small seals show the kinds of reward. The state is at the bottom: ready to begin, conditions unmet, or waiting for an earlier mission.
+b19fb2fe	Mission Details
+4c99e48c	The historical basis, time, cost, prerequisites, conditions and rewards are listed on the right. A permanent modifier lasts to the end of the game. A permanent claim gives just cause to take the land.
+2b502c72	Click “Begin mission.”
+4bca1a66	Only one mission can be in progress at a time. If its conditions lapse, progress stops. If it is abandoned, half the cost is refunded.
+b1b12923	A Locked Mission
+aa037296	Click “Against the Yellow Turbans.”
+04f7c151	A mission with a lock is not open yet. Every prerequisite must be completed first.
+03193eb4	Items in Red
+9722d372	Against the Yellow Turbans
+5c90cec6	Requirements that are not met are in red. A goal completes itself once its conditions are met. A crisis must be resolved within a time limit. Missions joined by “or” are [[excl|mutually exclusive]], and only one of them can be completed.
+3881407a	Click the arrow above the details to go back to the overview.
+f9c84269	The overview has three pages, “Now,” “Summary” and “Gains,” which list the mission in progress, the endings, and the claims and modifiers gained.
+ad0e1fe8	Two Kinds of Ending
+af2e8e8a	Click “Summary.”
+1a0a8fc3	A [[ending|route ending]] grants a permanent modifier, and the game goes on. A final ending, once completed, ends the game in victory.
+46f9f854	Closing the Mission Tree
+6d525baa	The mission in progress moves on with the date. There is no need to stay on this page.
+d98098b1	Waiting for Completion
+fffc5c62	Click “Advance” and wait until the mission is completed.
+2f036203	“The Peach Garden Oath” takes one month.
+09eda5ad	Click “Noted.”
+69ed093b	This window appears when a mission is completed and lists what has been gained. Rewards take effect at once. Permanent modifiers can be found on the “Gains” page.
+670d6e5c	The Statecraft Page
+98c57352	Click “Plans” at the lower left.
+57a1f123	[[tech|Statecraft]] has three branches, Agriculture, Warcraft and Governance, with twelve levels each. Every level corresponds to a year.
+003e2cfa	Choosing a Reform
+8bdd2f48	Click the marked item.
+d050b9b1	Research uses [[sci|Learning]], which comes from academies and from cities entrusted with “Learning.” Studying ahead of the year costs more, and behind it less.
+74518336	The effect, the makeup of the cost and the condition for [[boost|inspiration]] are listed below. Meeting the condition cuts the cost by 30%.
+411bf604	The Ideals Page
+6e84012f	Switch to “Ideals.”
+4bdcd8fc	A slot for an [[idea|ideal]] opens each time enough reforms have been completed. A game has eight slots in all.
+65d5432f	Filling a Slot
+b8ae363a	Click the marked “Slot it.”
+df2d8239	Each slot holds one set of ideals, for the economy, the military or governance. Mastering certain pairs of sets brings a [[combo|pairing bonus]].
+79d1c58c	Studying an Ideal
+5eb12117	Click the button that begins with “Study.”
+45213d39	Each set has five ideals, studied one by one with Learning. Completing all five brings the bonus of the set. When a set is removed, everything learned in it is lost.
+5a82842c	Missions, Statecraft and Ideals
+0683e01e	The mission tree and the two kinds of ending
+c2e4344e	Carrying out missions and their rewards
+fa4bfaa8	Research and inspiration
+70b9f839	Ideal slots and sets
+# Lesson 10: commerce and court
+59e8c446	The Commerce Page
+38bbbbce	Open “Commerce” in the “Realm” group.
+59eb6f16	The page lists the prices of goods, trade routes and wonders. The line at the top breaks down trade revenue.
+b113f083	Salt, iron, horses, silk and copper are the five [[goods|goods]]. Holding one source brings a bonus, each source yields income every season, and prices move with supply and demand. Goods already held are shown darker.
+8ab4ea03	Opening a Trade Route
+199fa2e5	Click the marked “Open.”
+3819a606	Places with a market can open a [[route|trade route]] to other places of the realm or to realms that are not at war with it. The income depends on the distance and on the markets and Population at both ends. War breaks a route off, and enemy troops at the border halt it for the season.
+90052300	[[wonder|Wonders]] are of two kinds. Relics exist from the start and can be restored once. Works require the right year and possession of the city. Only one of each can exist, and it passes to whoever takes the city.
+72ad7cf5	The Court Page
+dbe52b8b	Switch to “Court.”
+79ed77b8	The page lists the five groups of the [[estates|great clans]] and the five kinds of edict.
+9865e3dc	Influence and Favor
+36f3df3c	[[clout|Influence]] is a group's weight at court. At [[estate_app|Favor]] 30 or more a group is devoted and brings bonuses. At −30 or below it is discontented and brings penalties. At −60 or below it is resentful and causes trouble.
+9acde40a	Rewarding a Group
+2ac45e9c	The Kin and Consorts have negative Favor, so a reward is advisable. Each group can be rewarded once in four seasons.
+d9cf638e	Leaning On and Restraining
+ba8003b0	Leaning on a group brings an immediate gain and lowers its Favor. Restraining it costs Legitimacy and lowers its Influence.
+70f81ab4	[[policy|Edicts]] are of five kinds, Land, Appointments, Revenue, Military and Moral Instruction, with one of each in force. The likes and dislikes of the groups are listed below.
+a16bd093	Enacting an Edict
+7c622869	Click “Enact” below “Light Taxes, Light Labor.”
+12fae2b6	An edict costs Coin and takes full effect after four seasons. The same kind cannot be changed again for twelve seasons.
+d6d6c5c3	Commerce and Court
+c0341f74	Goods, trade routes and wonders
+0b8571b0	Influence and Favor of the five groups
+4d16f1c9	Rewarding, leaning on and restraining groups
+fada4514	Five kinds of edict
+# Lesson 11: household
+67e0e130	The Household Page
+4d726477	Open “Household” in the “People” group.
+3a73eebb	The [[home|Household]] page lists the ruler's spouses, children, brothers and sisters, and any marriages and dealings in progress.
+a3a60167	The Ruler and the Principal Wife
+fd8097fa	The principal wife runs the household. Skill in finance adds Coin and Grain, Wit helps schemes, and a martial spirit steadies the troops. The bonus is noted below the name.
+2e316b1a	Children inherit abilities and [[temper|temper]] from their parents. From the age of six a tutor can be chosen here, whose strength shapes the child's growth. At sixteen or seventeen they enter service and can be named [[heir|heir]].
+84edac67	Finding a Match for an Officer
+dbaa4404	Click “Find a match” beside Guan Yu.
+06aca145	For the ruler's own marriage, “Marriage talks” or “A New Wife” is below the ruler's name. For unmarried officers, the ruler acts as matchmaker. Marriage strengthens their [[tie|ties]] to the ruler.
+13368efb	Choosing a Candidate
+56d0e045	Click the marked candidate.
+32edd533	The origin, temper, abilities and chances of each candidate are listed on the left. Candidates come from great families, officers' families, lords' families, foreign peoples or the ruler's own family, each with advantages and costs.
+3b67cc20	Standing and Betrothal Gifts
+aee26380	Click the last of the betrothal gifts.
+eddf8d9b	A bride becomes principal wife or second wife, and there is only one principal wife. The richer the gifts, the better the chances.
+b07095d2	Gains and Costs
+6c09fc20	The gains and costs of the [[match|match]] are listed here. Below are the chances and each reason that raises or lowers them.
+3955abfc	Click “Send the go-between.”
+bedcd7d6	The gifts are paid in advance. The ruler's own family answers in six days, a foreign people in fifty. After a refusal, a year must pass before the next proposal.
+f005b606	Waiting for an Answer
+f20a4812	Click “Advance” and wait for the go-between to report.
+e3d6c7e0	Marriages being arranged are listed on the Household page and in “Overview,” with the days remaining.
+f8b59915	The Marriage Is Made
+de7402f1	The result comes as a notice and is added to the recent events. Spouses and kin are listed on the “Person” page of the full card, and [[tie|ties]] with both families on the “Ties” page.
+7f61285f	Household and Marriage
+72d5bb16	Principal wife, children and heir
+1836d044	Marriage talks: candidates, standing and gifts
+# Lesson 12: events
+21f5b91f	Waiting for an Event
+d2151612	Click “Advance” and wait for an event.
+fd72b3a0	[[events|Events]] depend on where people are, whether they are alive, and who is at war. Those with a known date in history come on time, and the rest are spread evenly over the game.
+d4bae209	The Event Window
+cab3f9e8	When an event occurs, time stops and a window opens in the middle of the map. It can be dragged aside by its heading.
+f7f9e3b7	The Consequences
+6af25737	The consequences are listed below each option. Options that cannot be chosen are gray, with the reason given.
+207061d6	Click the “—” at the upper right of the window.
+f3407720	The window can be folded away before a decision, so that the map and the pages can be consulted.
+c753c38b	Opening It Again
+5fcbaa47	Click “Pending events.”
+58be336b	Time cannot advance until the event is decided. The alert at the upper left also reopens it.
+ce7196c5	Click the first option.
+5a9d07a6	The consequences take effect at once. Some events have a sequel, months or years later.
+9ca1b54e	Click the marked icon at the upper left.
+5c8b5155	The [[advisor|Strategist]] advises on war and the [[steward|Chief Clerk]] on civil affairs, with one piece of [[counsel|counsel]] each a season at most. This icon appears when counsel awaits a decision.
+eec2eef5	Adopting or Rejecting
+c8ac1975	Click “Adopt.”
+56a8f2af	Events and Counsel
+4f5bc20b	The event window and its consequences
+2ee2f2fd	Folding away, reopening and deciding
+23e02cb3	Adopting or rejecting counsel
+# Lesson 13: the late game
+12531335	The Position in This Lesson
+f6861abb	In this lesson the realm already holds You, Ji and Bing Provinces, more than twenty commanderies, to show what the later game offers.
+4cc97c66	The Works Page
+db060cc1	Open “Works” in the “Realm” group.
+8065f359	A realm of fifteen commanderies can undertake [[works|Great Works]], such as digging the grain canals, casting wuzhu coins, mending the Long Wall or compiling the state history.
+f5341f6d	Beginning a Great Work
+8ddaf4dc	Click the marked button.
+274d96c2	Only one can be under way at a time. Coin and Grain are paid season by season, and work stops when they run out. Support falls everywhere during construction. The effect is permanent once finished, and further stages can follow.
+6569607f	Rushing and Abandoning
+c937a2a7	“Rush it” halves the time and doubles the cost each season. “Abandon it” gives no refund of what has been paid.
+cbedd87a	The Decisions Page
+600f79a3	Switch to “Decisions.”
+e0f28756	The page brings together the closing of the book, rank, the heir, the Son of Heaven, vassals and moving the capital.
+77373cfc	Click “Rise in rank.”
+e64a3d29	Whoever holds the commandery where the Han emperor resides holds the [[emperor|Son of Heaven]]. Legitimacy and Prestige grow a little each season, and wars may be declared to uphold the Son of Heaven against the disloyal.
+89f116db	Victory and Closing the Book
+0a384805	Holding most of the commanderies [[unify|unifies the realm]]; the share required depends on the difficulty. Once the outcome is settled, the game can be [[closing|closed]] early, and the historians write a verdict.
+4ee506ba	Every function can be looked up in the [[season|Annals]] at any time.
+065c3afe	Opening the Menu
+9167fdf9	Click the menu at the upper right.
+28a6947a	The menu holds saved games, the Annals, and settings for language, difficulty and sound.
+e000e672	A campaign is saved automatically every season, and the last five seasons are kept. There are also three slots for saving by hand, which can be loaded from the menu or the title screen. “Back one season” undoes a season.
+d4f60cf7	Language, difficulty, volume and the conditions that stop time can be changed at any moment. The three difficulties are At Ease, Even Odds and Uphill. At Ease suits a first game.
+ce654a53	Closing the Menu
+98a73e59	The Late Game and Saving
+d02edfc5	Saved games and settings
+b9508625	Each season, Favor moves toward a target value. Hovering over the “Favor” line, or holding it, shows everything that makes up the target.
+9c3685ec	“Ally” is not available yet, and its tooltip shows how much Favor is missing. One [[gift|gift]] costs 600,000 cash and gives Favor +15.
+e8e91696	Opening the Wuhuan
+038b2bd6	Opening Wa
+27b3ace1	Adopting it gives the adviser Loyalty +4, and rejecting it Loyalty −4. Counsel left unanswered at the end of the season lapses without penalty. Adopting a plan of attack issues a [[decree|standing order]] to take the target within six seasons.
+770844fb	With 18, 26 and 32 commanderies and enough Prestige and Legitimacy, the ruler can become [[rank|Duke, King and Emperor]] in turn. Each step raises Coin, Manpower and Support, and the realm takes a [[names|dynastic name]].
+56d34677	When the ruler dies, the [[heir|heir]] succeeds. A child, brother or adopted son can be named, and otherwise the eldest follows. When there is no one, the officers choose a successor, and Legitimacy falls by 250. An aging ruler can name a senior minister as [[regent|regent]] to support a young heir.
+63d1814a	A weak neighboring realm marked “Willing” can be urged to submit as a [[vassal|vassal]]. Vassals pay tribute each season and join their overlord's wars, and can be [[annex|annexed]] once Favor is high enough.
+2c5e49c3	[[move_capital|Moving the capital]] costs 200 Prestige and gives the new [[capital|capital]] Walls +1. A capital is best kept in the interior, away from the front.
+e17f5574	A campaign does not end when every city is lost but troops remain. The realm can take shelter with another as a [[guest|guest army]] and carry out its tasks, or seize a city of its own. After a long stay it can also [[usurp|supplant the host]].
+5dafcfb6	A new game begins with the choice of scenario, realm and difficulty. The scenarios open in [[start184|184]], [[start190|190]] and [[start200|200]]. Every realm has a mission tree of its own.
+29d66cf9	Rank, heir, the Son of Heaven, vassals and moving the capital
+b2873836	Victory, closing the book and losing every city
+7acaec2f	Click “Overview.”

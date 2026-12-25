@@ -331,7 +331,7 @@ export function treeTick(st: GameState, day: number, aiAll = false): TreeBeat {
   for (const F of Object.values(st.facs)) {
     if (!F.alive) continue;
     if (F.id === HAND.f || (F.id === st.player && !aiAll)) mine = treeDay(st, F.id);
-    else if (F.tree && (F.tree.run || F.tree.later.length) && day % 10 === Math.floor(hash(F.id) * 10)) treeDay(st, F.id, 10, true);
+    else if (!st.tutorial && F.tree && (F.tree.run || F.tree.later.length) && day % 10 === Math.floor(hash(F.id) * 10)) treeDay(st, F.id, 10, true);
   }
   return mine;
 }

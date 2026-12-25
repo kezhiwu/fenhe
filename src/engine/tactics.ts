@@ -254,7 +254,7 @@ function clashes(st: GameState): Ctx[] {
 export interface Council { county: string; role: Role }
 /** 玩家要亲自定打法的仗：最大的几场，同一处隔两季再问 */
 export function councils(st: GameState): Council[] {
-  if (st.tutorial) return [];
+  if (st.tutorial && !st.tutorial.open?.includes('council')) return [];
   const me = st.player;
   // 守城只剩坚守一途的，不必惊动主公
   return clashes(st).filter((x) => (x.A.fac === me || (x.owner === me && tacsOf(x, 'def').some((t) => !t.sure))) && isBig(st, x) && st.turn - Number(st.flags[`jy_${x.c.id}`] ?? -9) >= BIG.gap)

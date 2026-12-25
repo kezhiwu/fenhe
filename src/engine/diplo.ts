@@ -7,7 +7,7 @@ import { neighbors } from './map';
 import { PEACE as P, RULES as R } from './rules';
 import type { County, FacId, GameState, SchemeId } from './types';
 import { deedsSum, feel } from './ties';
-import { allied, alliesOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, rand, rel, scoreOf, size, turnOf } from './util';
+import { allied, alliesOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, lucky, rand, rel, scoreOf, size, turnOf } from './util';
 import { estateOf, rivalPenalty, defect, isKin } from './posts';
 import { hegemon, isTribe, raidedLately, restingOpinion, borders, power } from './facts';
 
@@ -306,7 +306,7 @@ export function runScheme(st: GameState, f: FacId): string | null {
   if (!s || schemeValid(st, f, s.id, s.target)) return null;
   const d = SCHEMES[s.id];
   F.coin -= d.cost.coin ?? 0; F.prestige -= d.cost.prestige ?? 0;
-  const ok = rand(st) < schemeChance(st, f, s.id, s.target);
+  const ok = lucky(st, schemeChance(st, f, s.id, s.target));
   let msg = '';
   if (s.id === 'jieliang') {
     const T = st.facs[s.target];

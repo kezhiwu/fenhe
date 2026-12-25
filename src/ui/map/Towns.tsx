@@ -34,7 +34,7 @@ function TownStrip({ st, sg }: { st: GameState; sg: Chunk<County> }) {
         const [x, y] = P(c.lon, c.lat), cap = isCap(c), sg = c.siege && c.siege.p > 0 ? c.siege.p : 0;
         const cls = c.kind === 'tribe' ? 'm-tribe m-lod-mid' : c.kind === 'seat' || cap ? 'm-county m-lod-mid' : 'm-county m-xian m-lod-near';
         return (
-          <g key={c.id} style={lbl(x, y, FAR_SITE.has(c.id) ? 1.6 : 1)}>
+          <g key={c.id} data-town={c.id} style={lbl(x, y, FAR_SITE.has(c.id) ? 1.6 : 1)}>
             <Badge c={c} cap={cap} />
             {sg > 0 && <circle r="4.6" fill="none" stroke="#A8322A" stroke-width="1.4" stroke-dasharray={`${(sg * 28.9).toFixed(1)} 30`} transform="rotate(-90)" />}
             <text class={cls + (c.owner === me ? ' mine' : '')} y={c.kind === 'seat' ? 8.5 : 7.2} text-anchor="middle">{shortName(c.name)}</text>

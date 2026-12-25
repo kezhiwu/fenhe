@@ -5,7 +5,7 @@ import { anfuOn } from './evkit';
 import { neighbors } from './map';
 import { mod } from './mods';
 import type { County, FacId, GameState } from './types';
-import { armiesOf, char, countiesOf, county, log, rand, size } from './util';
+import { armiesOf, char, countiesOf, county, log, lucky, rand, size } from './util';
 import { garrison } from './field';
 
 export const WOO = { prestige: 8, coin: 40, coinPerPop: 15, cooldown: 4, order: 45, more: 3 };
@@ -59,7 +59,7 @@ export function wooTick(st: GameState, f: FacId) {
   if (!id || !F.alive || whyWoo(st, f, id)) return;
   const c = county(st, id), k = wooCost(st, f, c);
   F.prestige -= k.prestige; F.coin -= k.coin;
-  if (rand(st) < wooOdds(st, f, id).p) {
+  if (lucky(st, wooOdds(st, f, id).p)) {
     transfer(st, id, f);
     c.order = WOO.order;
     if (c.kind === 'tribe') st.flags[`az_${id}`] = st.turn; // 自愿来附的，不必再议安置

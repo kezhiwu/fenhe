@@ -1,4 +1,4 @@
-// 存档：当前棋局（继续）、每季自动存档（最近 5 季，循环覆盖）、3 个手动档。
+// 存档：当前棋局（继续）、每季自动存档（最近 5 季，循环覆盖）、3 个手动档；教学局另放一处，和正式的存档互不相干。
 // 开机时把当前棋局和目录读进内存，之后界面随取随有；写盘一律在后台：压缩、排队，不卡画面。
 // 写不进去会告诉玩家（onTrouble）；当前棋局坏了就退回最近的自动存档。
 import { ensureEstates } from '../engine/estates';
@@ -8,7 +8,7 @@ import { ensureTrade } from '../engine/trade';
 import type { Counsel, GameState } from '../engine/types';
 import { type Data, openLocal, openStore, type Store } from './store';
 
-const CUR = 'fenhe-rt-cur', META = 'fenhe-rt-saves';
+const CUR = 'fenhe-rt-cur', META = 'fenhe-rt-saves', TEACH = 'fenhe-teach';
 export const AUTO_N = 5;
 export const SLOT_N = 3;
 const LAZY = 700; // 接连下令时攒一攒再写（毫秒）
@@ -25,6 +25,7 @@ export function revive(st: GameState | null): GameState | null {
   const old = st as GameState & { counsel?: Counsel }; // v1.8 以前一季只有一策
   if (old.counsel) { st.counsels = [old.counsel]; delete old.counsel; }
   for (const F of Object.values(st.facs)) delete (F as { fronts?: unknown }).fronts; // v2.0 起没有方面军
+  if (typeof st.tutorial === 'number') delete st.tutorial; // v3.1 以前的教程只记一个步数，那是一局正式的棋
   tidy(st); // 旧档里对不上号的主将、太守、官职接好
   return st;
 }
@@ -70,6 +71,7 @@ export async function openSaves(s?: Store) {
   const raw = await store.get(CUR).catch(() => null);
   cur = await unpack(raw);
   if (raw && !cur) for (const a of listSaves().auto) if ((cur = await loadSave(a))) break; // 当前棋局坏了，退回最近一季
+  taught = await unpack(await store.get(TEACH).catch(() => null));
   if (typeof document !== 'undefined') {
     document.addEventListener('visibilitychange', () => { if (document.hidden) void flush(true); });
     window.addEventListener('pagehide', () => void flush(true));
@@ -104,6 +106,16 @@ export async function flush(hurry = false): Promise<boolean> {
   if (!st) return write(() => store.del(CUR));
   const data = hurry === true ? JSON.stringify(st) : pack(st);
   return write(async () => store.set(CUR, await data));
+}
+
+// —— 教学局 ——
+let taught: GameState | null = null;
+export const loadTeach = () => taught;
+/** 记下教学局。只在翻到下一步、停表的时候叫，不必攒着；null 是学完了、不要了 */
+export function saveTeach(st: GameState | null): Promise<boolean> {
+  taught = st;
+  const data = st && (typeof document !== 'undefined' && document.hidden ? JSON.stringify(st) : pack(st));
+  return write(async () => (data ? store.set(TEACH, await data) : store.del(TEACH)));
 }
 
 // —— 存档簿 ——

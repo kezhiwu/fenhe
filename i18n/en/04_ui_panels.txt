@@ -1,6 +1,6 @@
 f466e376	Commandery seat
 67fa410e	County town
-20abb695	Tribe
+20abb695	Tribes
 8642a689	{0}. {1}: {2}. Work begins on payment of {3}, and laborers from every commandery assist ({4}% of their Works). See [[wonder|Wonders]].
 5c8b7250	Once restored
 5fdb922f	Once complete
@@ -27,7 +27,7 @@ aa48e42b	{0} stages
 980bf200	Can feed
 27ffb75a	The whole commandery is ours
 ebe66cba	Commandery town
-72807650	Tribe
+72807650	Tribal camp
 f666866f	, Coin {0}
 bb827b37	Three projects already queued
 ec345d1e	Time
@@ -98,8 +98,6 @@ fa52589d	Refill to “{0}”
 a7c16b67	{0} {1} men
 f3a265de	{0}Defensive strength here about {1}
 43147e94	Enemy · 
-ef20a953	 · capital
-32a6a101	)
 84f33a16	 · minor house
 c7a431e6	This house has fallen
 37e311f7	Scouts estimate {0}
@@ -116,7 +114,6 @@ ed680f15	Sworn to avenge blood: {0}
 f2bdc852	 seasons
 0c4c3b0e	Peace
 c69119b7	War score {0}
-1cbd1eb5	Strength ours/theirs {0}%
 15043d66	Balance of strength
 d48318d3	Our military strength relative to theirs, weighing battalions, morale and commanderies.
 686b703f	at
@@ -150,3 +147,5 @@ dd40f638	White peace: each keeps what it holds
 afb80736	Propose white peace
 601950a7	+400 Manpower each season per level; this commandery can raise 1 more battalion a season; new recruits' morale +10
 21897591	 · drawn from the {0} nearest places, mustering at {1}
+55638b04	 ({0}) · capital 
+7b9948ac	capital 

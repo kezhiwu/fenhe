@@ -41,7 +41,7 @@ export function Rich({ text: raw, onGo }: { text: string; onGo?: (id: string) =>
     if (m.index > last) out.push(text.slice(last, m.index));
     const id = m[1], e = CODEX[id];
     const label = m[2] ?? e?.t ?? id;
-    out.push(e ? <u key={i++} class="kw" data-tip={'g:' + id} data-go={id} onClick={onGo ? (ev) => { ev.stopPropagation(); onGo(id); } : undefined}>{label}</u> : label);
+    out.push(e ? <u key={i++} class="kw" data-tip={'g:' + id} data-go={id} data-jump={onGo ? '1' : undefined} onClick={onGo ? (ev) => { ev.stopPropagation(); onGo(id); } : undefined}>{label}</u> : label);
     last = re.lastIndex;
   }
   if (last < text.length) out.push(text.slice(last));
@@ -67,6 +67,11 @@ export function TipBody({ d }: { d: TipData }) {
   );
 }
 
+/** 把没钉住的提示框都收起来（教程里提示框挡住了要点的地方时用）；tapped：只收点出来的，指着看的不动 */
+export const dropTips = (tapped = false) => document.dispatchEvent(new CustomEvent('fenhe-tips-off', { detail: tapped }));
+/** 点一下就开释义的词：带虚线的词条；写在按钮里的、典籍里点了要跳转的不算 */
+const isTerm = (a: Element | null) => !!a && a.classList.contains('kw') && !a.hasAttribute('data-jump') && !a.closest('button, a, [role="button"]');
+
 interface Layer { el: Element; d: TipData; x: number; y: number; up: boolean; pin: boolean; sticky: boolean }
 const W = 844, H = 390, TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
 const MAX = 3;
@@ -75,7 +80,7 @@ const MAX = 3;
 export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
   const [stack, setStack] = useState<Layer[]>([]);
   const ref = useRef<HTMLDivElement>(null);
-  const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, pending: null as Element | null, quiet: null as Element | null });
+  const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, quiet: null as Element | null, tapAt: [-99, -99], wait: null as Element | null, finger: false });
   S.current.stack = stack;
 
   useEffect(() => {
@@ -110,8 +115,9 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     const anchorOf = (t: EventTarget | null) => (t instanceof Element ? t.closest('[data-tip]') : null);
 
     // —— 鼠标：悬停 ——
+    const still = (e: PointerEvent) => Math.hypot(e.clientX - s.tapAt[0], e.clientY - s.tapAt[1]) < 4;
     const over = (e: PointerEvent) => {
-      if (e.pointerType !== 'mouse') return;
+      if (e.pointerType !== 'mouse' || (s.finger && e.isTrusted)) return; // 用手指时浏览器补发的鼠标事件不算
       const t = e.target as Element;
       const a = anchorOf(t);
       const d = depthOf(t);
@@ -122,10 +128,14 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       if (hot < s.stack.length - 1) s.closeT = window.setTimeout(() => closeFrom(hot + 1), 220);
       clearTimeout(s.openT);
       if (a !== s.quiet) s.quiet = null;
+      // 鼠标没动、底下的东西换了（关掉一页、翻到下一步）：先不弹，等它真动了再说
+      s.wait = a && d === 0 && still(e) ? a : null;
+      if (s.wait) return;
       if (a && a !== s.quiet && s.stack[Math.min(MAX - 1, depthOf(a))]?.el !== a) s.openT = window.setTimeout(() => open(a), d > 0 ? 180 : 320);
     };
     // —— 触屏：长按 ——
     const down = (e: PointerEvent) => {
+      if (e.isTrusted) s.finger = e.pointerType !== 'mouse';
       if (e.pointerType === 'mouse') return;
       s.swallow = false; // 上一次长按后手指滑开、没触发 click，别把这一次点击吞掉
       const a = anchorOf(e.target);
@@ -135,13 +145,22 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       s.pressT = window.setTimeout(() => { s.swallow = true; open(a, true); }, 430);
     };
     const move = (e: PointerEvent) => {
-      if (e.pointerType === 'mouse' || !s.pressT) return;
+      if (e.pointerType === 'mouse') {
+        if (e.isTrusted) s.finger = false;
+        const a = s.wait;
+        if (!a || still(e)) return;
+        s.wait = null; s.tapAt = [-99, -99];
+        if (a.isConnected && a.contains(e.target as Element) && a !== s.quiet) { clearTimeout(s.openT); s.openT = window.setTimeout(() => open(a), 320); }
+        return;
+      }
+      if (!s.pressT) return;
       if (Math.hypot(e.clientX - s.pressAt[0], e.clientY - s.pressAt[1]) > 10) { clearTimeout(s.pressT); s.pressT = 0; }
     };
     const up = () => { clearTimeout(s.pressT); s.pressT = 0; };
     const click = (e: MouseEvent) => {
       if (s.swallow) { s.swallow = false; e.stopPropagation(); e.preventDefault(); return; }
       const t = e.target as Element;
+      if (e.detail) s.tapAt = [e.clientX, e.clientY]; // 键盘触发的点击没有位置
       if (t.closest('.tip-pin, .tip-x')) return;
       const d = depthOf(t);
       const a = anchorOf(t);
@@ -150,10 +169,22 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
         else closeFrom(d, true);
         return;
       }
+      if (a && isTerm(a)) { // 点词条：开；再点一下：收
+        e.stopPropagation(); clearTimeout(s.openT);
+        const again = s.stack.some((L) => L.el === a && L.sticky && !L.pin);
+        closeFrom(0, true); s.stack = s.stack.filter((L) => L.pin);
+        if (again) s.quiet = a; else open(a, true);
+        return;
+      }
       if (a?.hasAttribute('data-tip-tap')) { closeFrom(0, true); open(a, true); return; }
+      if (t.closest('.coach')) return; // 教程的说明卡：翻页不收提示框
       // 点了按钮：悬停提示收起，指针离开前不再弹
       clearTimeout(s.openT); s.quiet = a;
       if (s.stack.length) closeFrom(0, true);
+    };
+    const off = (e: Event) => {
+      if ((e as CustomEvent<boolean>).detail) { const gone = s.stack.filter((L) => L.sticky && !L.pin); for (const x of gone) onClose?.(x.el); if (gone.length) setStack(s.stack.filter((L) => !gone.includes(L))); return; }
+      clearTimeout(s.openT); closeFrom(0, true);
     };
     const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { for (const x of s.stack) onClose?.(x.el); setStack([]); } };
     document.addEventListener('pointerover', over, true);
@@ -163,6 +194,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     document.addEventListener('pointercancel', up, true);
     document.addEventListener('click', click, true);
     document.addEventListener('keydown', key);
+    document.addEventListener('fenhe-tips-off', off);
     const noMenu = (e: Event) => { if (anchorOf(e.target)) e.preventDefault(); };
     document.addEventListener('contextmenu', noMenu);
     return () => {
@@ -173,6 +205,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       document.removeEventListener('pointercancel', up, true);
       document.removeEventListener('click', click, true);
       document.removeEventListener('keydown', key);
+      document.removeEventListener('fenhe-tips-off', off);
       document.removeEventListener('contextmenu', noMenu);
       clearTimeout(S.current.openT); clearTimeout(S.current.closeT); clearTimeout(S.current.pressT);
     };

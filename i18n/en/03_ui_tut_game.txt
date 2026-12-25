@@ -1,28 +1,6 @@
 # Tutorial
-67332383	Liu Bei of Zhuo claims descent from Prince Jing of Zhongshan. When the Yellow Turbans rise, he swears brotherhood with Guan Yu and Zhang Fei and leads a few hundred volunteers to join Colonel Zou Jing. The tutorial introduces resources, people, war and construction in seventeen steps and can be skipped at any time.
-19cf6b17	The top bar lists Grain, Coin, Manpower, Prestige and other resources, with the change per season in small type. Tap Grain to see the ledger. Long-press (or hover on a computer) any word, number or icon for an explanation.
-1cd17b1a	At the start there is no land, and grain and pay come from the court. Once a county is held, taxes can be raised there. Tap an empty spot to close the ledger.
-62700c74	Tap “People” at the lower left to see the officers in service.
-84ed265e	Tap Guan Yu to open his card.
-76300ac2	Basis of Abilities
-a80e54cc	Command, Valor, Wit and Politics are each rated out of 20. The limit is 20 for those with a biography in the Records of the Three Kingdoms, 18 for those only mentioned in the histories and 17 for characters invented in the Romance; 19 and above requires both a biography and prominence in the Romance. Close the card and the roster to continue.
 104fda22	Selecting an Army
-0d5be2b0	The banner in Zhuo marks our own army, led by Guan Yu. Tap it to select it.
-5d74d88d	Attack Guangyang
-aee619e2	Guangyang to the east is held by the Yellow Turban Cheng Yuanzhi. With an army selected, places it can move to are marked green and places it can attack are marked red. The panel compares strengths; attack when it reads “Advantage ours.” Tap Guangyang to give the order.
-4b0294ac	Tap “Advance” at the lower right. Time passes day by day and can be paused at any moment. The siege begins once the army arrives.
-9680fe5a	Sieges and Battle Reports
-540332e0	The First Territory
-a88dc766	Continue the attack until the first territory is taken, resting when Morale is low. The court's Zou Jing is also in Zhuo and will march as well. This step can be skipped if the siege drags on.
-aa6a118e	Territory
-69151edd	Tap the captured territory to open its panel.
-ea4bb69c	Each territory has one city and six plots of land. The lower part of the panel offers farmland, pastures, walls and barracks. Projects are completed over time by local Works, or finished at once for Coin.
 f74a45e4	The state of the realm
-f77d0876	Tutorial Complete
-b88f755b	The four groups at the lower left, Realm, War, People and Plans, hold every page, and the icons at the upper left mark matters that need attention. Long-press any text for an explanation; the codex lists every entry.
-2857a370	Begin
-836ed863	Tutorial: resolve the current event first
-3eb4f886	Skip tutorial
 5d581564	Fold
 40e9fe56	Skip this step
 # Game: map modes, alerts, top bar
@@ -59,7 +37,6 @@ f0931ada	Overview
 b4283309	No general
 497ea005	Battles
 3047182d	Recent
-053483de	Advancing Time
 20391328	Over
 d90dc0cd	ABCDE
 b214f928	Back to the main menu
@@ -85,7 +62,7 @@ c4fb03ce	Well supplied (sustains many battalions)
 48c0c555	Garrison short of grain
 3d7fb988	Supply line raided
 c02eca8a	Our trade routes
-067c5ac2	Wonder
+067c5ac2	Wonders
 # Season report
 de3ef967	This season {0}
 d10e24ca	Taken
@@ -95,6 +72,6 @@ ae9a7fc4	Troops
 63a0e9b5	Strength
 269f8d74	Flanking
 02b83ec7	vs
-37c18413	Defender
+37c18413	Garrison
 74a726d2	Fighting broke out in {0} other places.
 59a684ee	Fold

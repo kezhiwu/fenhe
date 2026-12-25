@@ -2,7 +2,7 @@
  {
   "id": "90dafc8d",
   "zh": "分合",
-  "at": "src/boot.tsx:17 src/ui/Title.tsx:17"
+  "at": "src/boot.tsx:18 src/ui/Title.tsx:17"
  },
  {
   "id": "93f9ad98",
@@ -402,7 +402,7 @@
  {
   "id": "6f3b9b95",
   "zh": "南海",
-  "at": "src/data/abroad/east.ts:24 src/data/lands.ts:6 src/data/world.ts:113 src/ui/Title.tsx:161 src/ui/map/scenery.tsx:10 src/ui/scene/layout.ts:60 src/ui/scene/life.ts:120"
+  "at": "src/data/abroad/east.ts:24 src/data/lands.ts:6 src/data/world.ts:113 src/ui/Title.tsx:163 src/ui/map/scenery.tsx:10 src/ui/scene/layout.ts:60 src/ui/scene/life.ts:120"
  },
  {
   "id": "abc0c559",
@@ -1237,7 +1237,7 @@
  {
   "id": "c49ff858",
   "zh": "天竺",
-  "at": "src/data/abroad/india.ts:17 src/data/abroad/nations.ts:144 src/ui/Title.tsx:162"
+  "at": "src/data/abroad/india.ts:17 src/data/abroad/nations.ts:144 src/ui/Title.tsx:164"
  },
  {
   "id": "be9b68a8",
@@ -5982,7 +5982,7 @@
  {
   "id": "308a3030",
   "zh": "西域",
-  "at": "src/data/abroad/steppe.ts:16 src/data/sites.ts:48 src/data/world.ts:380 src/data/xian.ts:159 src/ui/Title.tsx:160"
+  "at": "src/data/abroad/steppe.ts:16 src/data/sites.ts:48 src/data/world.ts:380 src/data/xian.ts:159 src/ui/Title.tsx:162"
  },
  {
   "id": "46fdd12b",
@@ -15972,7 +15972,7 @@
  {
   "id": "12dfeac4",
   "zh": "曹操",
-  "at": "src/data/bonds.ts:5 src/data/scenarios.ts:58 src/data/world.ts:136 src/engine/events.ts:265 src/engine/foreign_tales.ts:442 src/engine/history190.ts:109 src/engine/history191.ts:319 src/engine/history194.ts:116"
+  "at": "src/data/bonds.ts:5 src/data/scenarios.ts:57 src/data/world.ts:136 src/engine/events.ts:265 src/engine/foreign_tales.ts:442 src/engine/history190.ts:109 src/engine/history191.ts:319 src/engine/history194.ts:116"
  },
  {
   "id": "ed1ab8b4",
@@ -16122,7 +16122,7 @@
  {
   "id": "b0c0b4da",
   "zh": "关羽",
-  "at": "src/data/bonds.ts:8 src/data/world.ts:174 src/engine/events.ts:181 src/engine/goals.ts:98 src/engine/history.ts:420 src/engine/history191.ts:30 src/engine/tree/verbs.ts:104 src/ui/Tutorial.tsx:25"
+  "at": "src/data/bonds.ts:8 src/data/world.ts:174 src/engine/events.ts:181 src/engine/goals.ts:98 src/engine/history.ts:420 src/engine/history191.ts:30 src/engine/tree/verbs.ts:104"
  },
  {
   "id": "6574b038",
@@ -16222,7 +16222,7 @@
  {
   "id": "f6466c6c",
   "zh": "刘备",
-  "at": "src/data/bonds.ts:10 src/data/people.ts:55 src/data/scenarios.ts:57 src/data/world.ts:149 src/engine/events.ts:126 src/engine/history.ts:105 src/engine/history194.ts:203"
+  "at": "src/data/bonds.ts:10 src/data/people.ts:55 src/data/scenarios.ts:56 src/data/world.ts:149 src/engine/events.ts:126 src/engine/history.ts:105 src/engine/history194.ts:203"
  },
  {
   "id": "7c9fa141",
@@ -16542,7 +16542,7 @@
  {
   "id": "e34df910",
   "zh": "孙坚",
-  "at": "src/data/bonds.ts:13 src/data/people_early.ts:134 src/data/scenarios.ts:59 src/engine/history191.ts:38"
+  "at": "src/data/bonds.ts:13 src/data/people_early.ts:134 src/data/scenarios.ts:58 src/engine/history191.ts:38"
  },
  {
   "id": "86004437",
@@ -16612,7 +16612,7 @@
  {
   "id": "2b271a6d",
   "zh": "袁绍",
-  "at": "src/data/bonds.ts:15 src/data/scenarios.ts:117 src/data/world.ts:137 src/engine/events.ts:300 src/engine/history184.ts:813 src/engine/history190.ts:48 src/engine/history194.ts:388"
+  "at": "src/data/bonds.ts:15 src/data/scenarios.ts:115 src/data/world.ts:137 src/engine/events.ts:300 src/engine/history184.ts:813 src/engine/history190.ts:48 src/engine/history194.ts:388"
  },
  {
   "id": "9d934d3f",
@@ -16712,7 +16712,7 @@
  {
   "id": "7031f15d",
   "zh": "张邈",
-  "at": "src/data/bonds.ts:15 src/data/people_early.ts:49 src/data/scenarios.ts:133"
+  "at": "src/data/bonds.ts:15 src/data/people_early.ts:49 src/data/scenarios.ts:131"
  },
  {
   "id": "72d1301e",
@@ -16747,7 +16747,7 @@
  {
   "id": "4c5f71e6",
   "zh": "董卓",
-  "at": "src/data/bonds.ts:17 src/data/people_early.ts:82 src/data/scenarios.ts:60 src/engine/history184.ts:767 src/engine/history191.ts:102"
+  "at": "src/data/bonds.ts:17 src/data/people_early.ts:82 src/data/scenarios.ts:59 src/engine/history184.ts:767 src/engine/history191.ts:102"
  },
  {
   "id": "1a53a3ad",
@@ -16787,12 +16787,12 @@
  {
   "id": "5e512bc6",
   "zh": "马腾",
-  "at": "src/data/bonds.ts:17 src/data/scenarios.ts:128 src/data/world.ts:142 src/engine/history184.ts:475"
+  "at": "src/data/bonds.ts:17 src/data/scenarios.ts:126 src/data/world.ts:142 src/engine/history184.ts:475"
  },
  {
   "id": "1ad0428c",
   "zh": "韩遂",
-  "at": "src/data/bonds.ts:17 src/data/scenarios.ts:129 src/data/world.ts:143 src/engine/history184.ts:345"
+  "at": "src/data/bonds.ts:17 src/data/scenarios.ts:127 src/data/world.ts:143 src/engine/history184.ts:345"
  },
  {
   "id": "0b4b1bed",
@@ -16872,7 +16872,7 @@
  {
   "id": "20426502",
   "zh": "刘表",
-  "at": "src/data/bonds.ts:19 src/data/scenarios.ts:123 src/data/world.ts:138 src/engine/history.ts:113"
+  "at": "src/data/bonds.ts:19 src/data/scenarios.ts:121 src/data/world.ts:138 src/engine/history.ts:113"
  },
  {
   "id": "cfa1d173",
@@ -23942,7 +23942,7 @@
  {
   "id": "cfaeb612",
   "zh": "司马",
-  "at": "src/data/ladies.ts:78 src/engine/estdata.ts:118 src/engine/life.ts:285 src/engine/util.ts:89"
+  "at": "src/data/ladies.ts:78 src/engine/estdata.ts:118 src/engine/life.ts:285 src/engine/util.ts:91"
  },
  {
   "id": "d821d125",
@@ -24067,7 +24067,7 @@
  {
   "id": "77e69982",
   "zh": "公孙",
-  "at": "src/data/ladies.ts:80 src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/data/ladies.ts:80 src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "bbf846ef",
@@ -24092,7 +24092,7 @@
  {
   "id": "ff08bf72",
   "zh": "诸葛",
-  "at": "src/data/ladies.ts:81 src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/data/ladies.ts:81 src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "7342da4c",
@@ -24517,7 +24517,7 @@
  {
   "id": "c8d730fb",
   "zh": "皇甫",
-  "at": "src/data/ladies.ts:86 src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/data/ladies.ts:86 src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "a5c2a649",
@@ -26317,7 +26317,7 @@
  {
   "id": "34ea1c56",
   "zh": "刘焉",
-  "at": "src/data/people_early.ts:41 src/data/scenarios.ts:124 src/engine/history184.ts:585"
+  "at": "src/data/people_early.ts:41 src/data/scenarios.ts:122 src/engine/history184.ts:585"
  },
  {
   "id": "8ee18cdc",
@@ -26327,7 +26327,7 @@
  {
   "id": "5c2d97dc",
   "zh": "刘虞",
-  "at": "src/data/people_early.ts:42 src/data/scenarios.ts:127 src/engine/history191.ts:278"
+  "at": "src/data/people_early.ts:42 src/data/scenarios.ts:125 src/engine/history191.ts:278"
  },
  {
   "id": "de2e460d",
@@ -26337,7 +26337,7 @@
  {
   "id": "95cebce4",
   "zh": "陶谦",
-  "at": "src/data/people_early.ts:43 src/data/scenarios.ts:125 src/engine/history184.ts:561 src/engine/history194.ts:174"
+  "at": "src/data/people_early.ts:43 src/data/scenarios.ts:123 src/engine/history184.ts:561 src/engine/history194.ts:174"
  },
  {
   "id": "1c78ee13",
@@ -26347,7 +26347,7 @@
  {
   "id": "6145dd9e",
   "zh": "袁术",
-  "at": "src/data/people_early.ts:44 src/data/scenarios.ts:121 src/engine/history191.ts:350 src/engine/history194.ts:540"
+  "at": "src/data/people_early.ts:44 src/data/scenarios.ts:119 src/engine/history191.ts:350 src/engine/history194.ts:540"
  },
  {
   "id": "0b5acdaf",
@@ -26357,7 +26357,7 @@
  {
   "id": "c4568ce4",
   "zh": "孔融",
-  "at": "src/data/people_early.ts:45 src/data/scenarios.ts:139"
+  "at": "src/data/people_early.ts:45 src/data/scenarios.ts:137"
  },
  {
   "id": "b373d7df",
@@ -26367,7 +26367,7 @@
  {
   "id": "6e135e96",
   "zh": "刘岱",
-  "at": "src/data/people_early.ts:46 src/data/scenarios.ts:132"
+  "at": "src/data/people_early.ts:46 src/data/scenarios.ts:130"
  },
  {
   "id": "a3eae152",
@@ -26387,7 +26387,7 @@
  {
   "id": "4fff3e44",
   "zh": "韩馥",
-  "at": "src/data/people_early.ts:48 src/data/scenarios.ts:126"
+  "at": "src/data/people_early.ts:48 src/data/scenarios.ts:124"
  },
  {
   "id": "597da4a6",
@@ -26412,7 +26412,7 @@
  {
   "id": "6c09e987",
   "zh": "桥瑁",
-  "at": "src/data/people_early.ts:51 src/data/scenarios.ts:135"
+  "at": "src/data/people_early.ts:51 src/data/scenarios.ts:133"
  },
  {
   "id": "0e1cb25e",
@@ -26422,7 +26422,7 @@
  {
   "id": "b3c61144",
   "zh": "袁遗",
-  "at": "src/data/people_early.ts:52 src/data/scenarios.ts:136"
+  "at": "src/data/people_early.ts:52 src/data/scenarios.ts:134"
  },
  {
   "id": "c2fe542d",
@@ -26432,7 +26432,7 @@
  {
   "id": "5baf36bb",
   "zh": "鲍信",
-  "at": "src/data/people_early.ts:53 src/data/scenarios.ts:137"
+  "at": "src/data/people_early.ts:53 src/data/scenarios.ts:135"
  },
  {
   "id": "aacee387",
@@ -26442,7 +26442,7 @@
  {
   "id": "5485a954",
   "zh": "王匡",
-  "at": "src/data/people_early.ts:54 src/data/scenarios.ts:134"
+  "at": "src/data/people_early.ts:54 src/data/scenarios.ts:132"
  },
  {
   "id": "4184f62f",
@@ -26452,7 +26452,7 @@
  {
   "id": "a8187b70",
   "zh": "孔伷",
-  "at": "src/data/people_early.ts:55 src/data/scenarios.ts:131"
+  "at": "src/data/people_early.ts:55 src/data/scenarios.ts:129"
  },
  {
   "id": "5f455ebb",
@@ -26827,7 +26827,7 @@
  {
   "id": "6cf4582f",
   "zh": "宋建",
-  "at": "src/data/people_early.ts:101 src/data/scenarios.ts:143"
+  "at": "src/data/people_early.ts:101 src/data/scenarios.ts:141"
  },
  {
   "id": "4768c8cd",
@@ -26862,7 +26862,7 @@
  {
   "id": "964fb105",
   "zh": "公孙瓒",
-  "at": "src/data/people_early.ts:106 src/data/scenarios.ts:61 src/engine/history184.ts:499 src/engine/history194.ts:667"
+  "at": "src/data/people_early.ts:106 src/data/scenarios.ts:60 src/engine/history184.ts:499 src/engine/history194.ts:667"
  },
  {
   "id": "fe6b2e1b",
@@ -28341,337 +28341,337 @@
  {
   "id": "0a566f2f",
   "zh": "黄巾之乱",
-  "at": "src/data/scenarios.ts:52"
+  "at": "src/data/scenarios.ts:51"
  },
  {
   "id": "71fea439",
   "zh": "中平元年（184）",
-  "at": "src/data/scenarios.ts:52"
+  "at": "src/data/scenarios.ts:51"
  },
  {
   "id": "1062fd6f",
   "zh": "张角以太平道聚众数十万，三十六方同日而起，八州皆应。朝廷以何进为大将军，皇甫嵩、朱儁、卢植分兵征讨。涿郡刘备、骑都尉曹操、下邳丞孙坚各引兵从征。",
-  "at": "src/data/scenarios.ts:53"
+  "at": "src/data/scenarios.ts:52"
  },
  {
   "id": "da137be8",
   "zh": "汉室",
-  "at": "src/data/scenarios.ts:55"
+  "at": "src/data/scenarios.ts:54"
  },
  {
   "id": "6c1b749e",
   "zh": "天下名义之所归，然宦官专权、卖官鬻爵",
-  "at": "src/data/scenarios.ts:55"
+  "at": "src/data/scenarios.ts:54"
  },
  {
   "id": "bf41e96c",
   "zh": "黄巾",
-  "at": "src/data/scenarios.ts:56 src/ui/portrait.ts:793"
+  "at": "src/data/scenarios.ts:55 src/ui/portrait.ts:793"
  },
  {
   "id": "5c74af4b",
   "zh": "苍天已死，黄天当立",
-  "at": "src/data/scenarios.ts:56"
+  "at": "src/data/scenarios.ts:55"
  },
  {
   "id": "f4659990",
   "zh": "涿郡义勇，与关张结义从征",
-  "at": "src/data/scenarios.ts:57"
+  "at": "src/data/scenarios.ts:56"
  },
  {
   "id": "e3982bc5",
   "zh": "骑都尉，奉诏讨颍川黄巾",
-  "at": "src/data/scenarios.ts:58"
+  "at": "src/data/scenarios.ts:57"
  },
  {
   "id": "a89cc93a",
   "zh": "佐军司马，率淮泗精兵从朱儁",
-  "at": "src/data/scenarios.ts:59"
+  "at": "src/data/scenarios.ts:58"
  },
  {
   "id": "f55c2013",
   "zh": "河东太守，凉州宿将，拥西凉兵",
-  "at": "src/data/scenarios.ts:60"
+  "at": "src/data/scenarios.ts:59"
  },
  {
   "id": "c1cc7ed7",
   "zh": "辽东属国长史，善骑射",
-  "at": "src/data/scenarios.ts:61"
+  "at": "src/data/scenarios.ts:60"
  },
  {
   "id": "c57d25da",
   "zh": "张燕",
-  "at": "src/data/scenarios.ts:62 src/data/world.ts:145 src/engine/history184.ts:426"
+  "at": "src/data/scenarios.ts:61 src/data/world.ts:145 src/engine/history184.ts:426"
  },
  {
   "id": "4fa44066",
   "zh": "博陵、常山之众应黄巾，聚于黑山",
-  "at": "src/data/scenarios.ts:62"
+  "at": "src/data/scenarios.ts:61"
  },
  {
   "id": "82c798bc",
   "zh": "南匈奴",
-  "at": "src/data/scenarios.ts:63 src/data/tribes.ts:41 src/data/world.ts:150"
+  "at": "src/data/scenarios.ts:62 src/data/tribes.ts:41 src/data/world.ts:150"
  },
  {
   "id": "8e7c9e6d",
   "zh": "羌渠单于，称臣于汉",
-  "at": "src/data/scenarios.ts:63"
+  "at": "src/data/scenarios.ts:62"
  },
  {
   "id": "e3a077c7",
   "zh": "乌桓",
-  "at": "src/data/scenarios.ts:64 src/data/tribes.ts:42 src/data/world.ts:148"
+  "at": "src/data/scenarios.ts:63 src/data/tribes.ts:42 src/data/world.ts:148"
  },
  {
   "id": "79e2a097",
   "zh": "丘力居等四部大人",
-  "at": "src/data/scenarios.ts:64"
+  "at": "src/data/scenarios.ts:63"
  },
  {
   "id": "2439f92f",
   "zh": "鲜卑",
-  "at": "src/data/scenarios.ts:65 src/data/tribes.ts:43 src/data/world.ts:123"
+  "at": "src/data/scenarios.ts:64 src/data/tribes.ts:43 src/data/world.ts:123"
  },
  {
   "id": "fa170c61",
   "zh": "檀石槐死后诸部渐散",
-  "at": "src/data/scenarios.ts:65"
+  "at": "src/data/scenarios.ts:64"
  },
  {
   "id": "274e138d",
   "zh": "群雄讨董",
-  "at": "src/data/scenarios.ts:113"
+  "at": "src/data/scenarios.ts:111"
  },
  {
   "id": "00e13496",
   "zh": "初平元年（190）",
-  "at": "src/data/scenarios.ts:113"
+  "at": "src/data/scenarios.ts:111"
  },
  {
   "id": "4297b396",
   "zh": "董卓入洛阳，废少帝、立献帝，专擅朝政。关东州郡同时起兵，推袁绍为盟主，屯于酸枣、河内、鲁阳。董卓挟天子西迁长安，焚毁洛阳宫室。",
-  "at": "src/data/scenarios.ts:114"
+  "at": "src/data/scenarios.ts:112"
  },
  {
   "id": "6369614e",
   "zh": "挟天子，据司隶，拥西凉精骑",
-  "at": "src/data/scenarios.ts:116"
+  "at": "src/data/scenarios.ts:114"
  },
  {
   "id": "2370d7f1",
   "zh": "关东盟主，渤海太守",
-  "at": "src/data/scenarios.ts:117"
+  "at": "src/data/scenarios.ts:115"
  },
  {
   "id": "264ac874",
   "zh": "行奋武将军，散家财于陈留起兵",
-  "at": "src/data/scenarios.ts:118"
+  "at": "src/data/scenarios.ts:116"
  },
  {
   "id": "82cd47fc",
   "zh": "长沙太守，北上讨董",
-  "at": "src/data/scenarios.ts:119"
+  "at": "src/data/scenarios.ts:117"
  },
  {
   "id": "5660a915",
   "zh": "高唐令，与关张恩若兄弟",
-  "at": "src/data/scenarios.ts:120"
+  "at": "src/data/scenarios.ts:118"
  },
  {
   "id": "401d4292",
   "zh": "后将军，据南阳户口百万",
-  "at": "src/data/scenarios.ts:121"
+  "at": "src/data/scenarios.ts:119"
  },
  {
   "id": "9763e449",
   "zh": "白马义从，威震塞外",
-  "at": "src/data/scenarios.ts:122"
+  "at": "src/data/scenarios.ts:120"
  },
  {
   "id": "811d7a37",
   "zh": "单骑入荆州，诛宗贼五十五人",
-  "at": "src/data/scenarios.ts:123"
+  "at": "src/data/scenarios.ts:121"
  },
  {
   "id": "402b8615",
   "zh": "益州牧，阴图异计",
-  "at": "src/data/scenarios.ts:124"
+  "at": "src/data/scenarios.ts:122"
  },
  {
   "id": "9eb25070",
   "zh": "徐州刺史，百姓殷盛",
-  "at": "src/data/scenarios.ts:125"
+  "at": "src/data/scenarios.ts:123"
  },
  {
   "id": "9af537ee",
   "zh": "冀州牧，带甲百万，谷支十年",
-  "at": "src/data/scenarios.ts:126"
+  "at": "src/data/scenarios.ts:124"
  },
  {
   "id": "50897b85",
   "zh": "幽州牧，宽政爱民，胡汉归心",
-  "at": "src/data/scenarios.ts:127"
+  "at": "src/data/scenarios.ts:125"
  },
  {
   "id": "508043ef",
   "zh": "凉州军阀，羌胡畏服",
-  "at": "src/data/scenarios.ts:128"
+  "at": "src/data/scenarios.ts:126"
  },
  {
   "id": "6a3edf1a",
   "zh": "凉州叛帅，据金城",
-  "at": "src/data/scenarios.ts:129"
+  "at": "src/data/scenarios.ts:127"
  },
  {
   "id": "4f6419cc",
   "zh": "公孙度",
-  "at": "src/data/scenarios.ts:130 src/data/world.ts:144"
+  "at": "src/data/scenarios.ts:128 src/data/world.ts:144"
  },
  {
   "id": "f3d4cdeb",
   "zh": "辽东太守，自立为辽东侯",
-  "at": "src/data/scenarios.ts:130"
+  "at": "src/data/scenarios.ts:128"
  },
  {
   "id": "7000cc7f",
   "zh": "豫州刺史",
-  "at": "src/data/scenarios.ts:131"
+  "at": "src/data/scenarios.ts:129"
  },
  {
   "id": "5f0f6e12",
   "zh": "兖州刺史",
-  "at": "src/data/scenarios.ts:132"
+  "at": "src/data/scenarios.ts:130"
  },
  {
   "id": "97a85b2f",
   "zh": "陈留太守，其弟张超守广陵",
-  "at": "src/data/scenarios.ts:133"
+  "at": "src/data/scenarios.ts:131"
  },
  {
   "id": "77135e1d",
   "zh": "河内太守，屯河阳津",
-  "at": "src/data/scenarios.ts:134"
+  "at": "src/data/scenarios.ts:132"
  },
  {
   "id": "76a90016",
   "zh": "东郡太守，矫三公书传檄州郡",
-  "at": "src/data/scenarios.ts:135"
+  "at": "src/data/scenarios.ts:133"
  },
  {
   "id": "2b36e2dc",
   "zh": "山阳太守",
-  "at": "src/data/scenarios.ts:136"
+  "at": "src/data/scenarios.ts:134"
  },
  {
   "id": "e03501ef",
   "zh": "济北相",
-  "at": "src/data/scenarios.ts:137"
+  "at": "src/data/scenarios.ts:135"
  },
  {
   "id": "87a50aa6",
   "zh": "陈王",
-  "at": "src/data/scenarios.ts:138"
+  "at": "src/data/scenarios.ts:136"
  },
  {
   "id": "425b1f49",
   "zh": "陈王刘宠，强弩数千",
-  "at": "src/data/scenarios.ts:138"
+  "at": "src/data/scenarios.ts:136"
  },
  {
   "id": "0112baa7",
   "zh": "北海相，立学校、表儒术",
-  "at": "src/data/scenarios.ts:139"
+  "at": "src/data/scenarios.ts:137"
  },
  {
   "id": "3b9defaa",
   "zh": "青州黄巾",
-  "at": "src/data/scenarios.ts:140 src/engine/history184.ts:654"
+  "at": "src/data/scenarios.ts:138 src/engine/history184.ts:654"
  },
  {
   "id": "ebdfb421",
   "zh": "青、徐黄巾余众复起",
-  "at": "src/data/scenarios.ts:140"
+  "at": "src/data/scenarios.ts:138"
  },
  {
   "id": "8d825495",
   "zh": "黑山贼帅，众号百万",
-  "at": "src/data/scenarios.ts:141"
+  "at": "src/data/scenarios.ts:139"
  },
  {
   "id": "446ec1c4",
   "zh": "白波",
-  "at": "src/data/scenarios.ts:142"
+  "at": "src/data/scenarios.ts:140"
  },
  {
   "id": "0cbfa6a5",
   "zh": "黄巾余党起于西河白波谷",
-  "at": "src/data/scenarios.ts:142"
+  "at": "src/data/scenarios.ts:140"
  },
  {
   "id": "420dc8e7",
   "zh": "河首平汉王，割据枹罕",
-  "at": "src/data/scenarios.ts:143"
+  "at": "src/data/scenarios.ts:141"
  },
  {
   "id": "bb4c20df",
   "zh": "士燮",
-  "at": "src/data/scenarios.ts:144 src/data/world.ts:147"
+  "at": "src/data/scenarios.ts:142 src/data/world.ts:147"
  },
  {
   "id": "5ca42c6a",
   "zh": "交趾太守，士氏世居交州",
-  "at": "src/data/scenarios.ts:144"
+  "at": "src/data/scenarios.ts:142"
  },
  {
   "id": "2e65b759",
   "zh": "於夫罗单于，国人不纳，留居汉地",
-  "at": "src/data/scenarios.ts:145"
+  "at": "src/data/scenarios.ts:143"
  },
  {
   "id": "1392815c",
   "zh": "丘力居诸部",
-  "at": "src/data/scenarios.ts:146"
+  "at": "src/data/scenarios.ts:144"
  },
  {
   "id": "84b0768e",
   "zh": "魁头、步度根诸部",
-  "at": "src/data/scenarios.ts:147"
+  "at": "src/data/scenarios.ts:145"
  },
  {
   "id": "62a99b4f",
   "zh": "官渡之战",
-  "at": "src/data/scenarios.ts:269"
+  "at": "src/data/scenarios.ts:267"
  },
  {
   "id": "4b1f44e4",
   "zh": "建安五年（200）",
-  "at": "src/data/scenarios.ts:269"
+  "at": "src/data/scenarios.ts:267"
  },
  {
   "id": "d50cd19b",
   "zh": "袁绍据四州之地，带甲十万南下；曹操挟天子以令诸侯，兵少粮缺，屯官渡相持。孙策新定江东，刘表坐保荆州，刘备寄身汝南。",
-  "at": "src/data/scenarios.ts:270"
+  "at": "src/data/scenarios.ts:268"
  },
  {
   "id": "62fda41e",
   "zh": "步度根、轲比能诸部",
-  "at": "src/data/scenarios.ts:273"
+  "at": "src/data/scenarios.ts:271"
  },
  {
   "id": "74684b19",
   "zh": "南蛮",
-  "at": "src/data/scenarios.ts:274 src/data/tribes.ts:45"
+  "at": "src/data/scenarios.ts:272 src/data/tribes.ts:45"
  },
  {
   "id": "ad9dd396",
   "zh": "南中豪帅孟获，夷汉并服",
-  "at": "src/data/scenarios.ts:274"
+  "at": "src/data/scenarios.ts:272"
  },
  {
   "id": "fba6b02f",
   "zh": "河首平汉王，割据枹罕三十余年",
-  "at": "src/data/scenarios.ts:275"
+  "at": "src/data/scenarios.ts:273"
  },
  {
   "id": "2d6dade6",
@@ -31341,7 +31341,7 @@
  {
   "id": "beed979d",
   "zh": "冀州",
-  "at": "src/data/world.ts:43 src/engine/history.ts:172 src/engine/history190.ts:95"
+  "at": "src/data/world.ts:43 src/engine/history.ts:172 src/engine/history190.ts:95 src/engine/teach.ts:219"
  },
  {
   "id": "883f9489",
@@ -31426,7 +31426,7 @@
  {
   "id": "30f9de12",
   "zh": "幽州",
-  "at": "src/data/world.ts:54 src/data/xian.ts:119 src/engine/events.ts:523 src/engine/history.ts:160 src/engine/history191.ts:306 src/engine/history194.ts:683 src/engine/late_tales.ts:684 src/engine/works.ts:31"
+  "at": "src/data/world.ts:54 src/data/xian.ts:119 src/engine/events.ts:523 src/engine/history.ts:160 src/engine/history191.ts:306 src/engine/history194.ts:683 src/engine/late_tales.ts:684 src/engine/teach.ts:219 src/engine/works.ts:31"
  },
  {
   "id": "56d9adb5",
@@ -31521,7 +31521,7 @@
  {
   "id": "d4e1c8c2",
   "zh": "并州",
-  "at": "src/data/world.ts:64 src/engine/late_tales.ts:684 src/engine/works.ts:31"
+  "at": "src/data/world.ts:64 src/engine/late_tales.ts:684 src/engine/teach.ts:219 src/engine/works.ts:31"
  },
  {
   "id": "e075f9c5",
@@ -34650,7 +34650,7 @@
  {
   "id": "f1924f45",
   "zh": "{0}兵临{1}城下",
-  "at": "src/engine/clock.ts:150",
+  "at": "src/engine/clock.ts:151",
   "args": [
    "facName(st, a.fac)",
    "c.name"
@@ -34659,7 +34659,7 @@
  {
   "id": "dd1af89e",
   "zh": "{0}兵抵{1}城下，{2}日后攻城",
-  "at": "src/engine/clock.ts:151",
+  "at": "src/engine/clock.ts:152",
   "args": [
    "nameOf(st, a)",
    "c.name",
@@ -34669,7 +34669,7 @@
  {
   "id": "2acf3893",
   "zh": "{0}向{1}进兵，约{2}日可至",
-  "at": "src/engine/clock.ts:156",
+  "at": "src/engine/clock.ts:157",
   "args": [
    "host(st, L[0])",
    "county(st, at[0]).name",
@@ -34679,7 +34679,7 @@
  {
   "id": "90a4a9fa",
   "zh": "{0}分{1}路来犯：{2}{3}，最快{4}日可至",
-  "at": "src/engine/clock.ts:156",
+  "at": "src/engine/clock.ts:157",
   "args": [
    "facName(st, f)",
    "hz(L.length)",
@@ -34691,12 +34691,12 @@
  {
   "id": "8e17b375",
   "zh": "等地",
-  "at": "src/engine/clock.ts:156"
+  "at": "src/engine/clock.ts:157"
  },
  {
   "id": "3fd8146e",
   "zh": "{0}与{1}相遇于{2}、{3}之间，{4}败退",
-  "at": "src/engine/clock.ts:182",
+  "at": "src/engine/clock.ts:183",
   "args": [
    "facName(st, w.fac)",
    "facName(st, l.fac)",
@@ -34708,7 +34708,7 @@
  {
   "id": "cf112d60",
   "zh": "{0}士气已尽，撤围而还",
-  "at": "src/engine/clock.ts:201",
+  "at": "src/engine/clock.ts:202",
   "args": [
    "nameOf(st, a)"
   ]
@@ -34716,7 +34716,7 @@
  {
   "id": "627610ba",
   "zh": "{0}失守，{1}入城",
-  "at": "src/engine/clock.ts:217",
+  "at": "src/engine/clock.ts:218",
   "args": [
    "c.name",
    "facName(st, b.att.fac)"
@@ -34725,7 +34725,7 @@
  {
   "id": "fb33b90b",
   "zh": "攻克{0}",
-  "at": "src/engine/clock.ts:218",
+  "at": "src/engine/clock.ts:219",
   "args": [
    "c.name"
   ]
@@ -34733,12 +34733,12 @@
  {
   "id": "27e4026a",
   "zh": "级",
-  "at": "src/engine/clock.ts:274"
+  "at": "src/engine/clock.ts:275"
  },
  {
   "id": "7619e37b",
   "zh": "本月{0}落成",
-  "at": "src/engine/clock.ts:278",
+  "at": "src/engine/clock.ts:279",
   "args": [
    "workName(st, L[0])"
   ]
@@ -34746,7 +34746,7 @@
  {
   "id": "0393f674",
   "zh": "本月落成{0}处：{1}{2}",
-  "at": "src/engine/clock.ts:278",
+  "at": "src/engine/clock.ts:279",
   "args": [
    "hz(L.length)",
    "L.slice(0, 2).map((x) => workName(st, x)).join('、')",
@@ -34756,12 +34756,12 @@
  {
   "id": "3d3e17a1",
   "zh": "等",
-  "at": "src/engine/clock.ts:278 src/engine/missions.ts:94 src/ui/Court.tsx:45 src/ui/Game.tsx:211 src/ui/Trade.tsx:44"
+  "at": "src/engine/clock.ts:279 src/engine/missions.ts:94 src/ui/Court.tsx:45 src/ui/Game.tsx:216 src/ui/Trade.tsx:44"
  },
  {
   "id": "7e421895",
   "zh": "{0}落成{1}",
-  "at": "src/engine/clock.ts:286",
+  "at": "src/engine/clock.ts:287",
   "args": [
    "workName(st, b[0])",
    "g ? '，' + g : ''"
@@ -34770,7 +34770,7 @@
  {
   "id": "78f2a391",
   "zh": "{0}等{1}处落成",
-  "at": "src/engine/clock.ts:286",
+  "at": "src/engine/clock.ts:287",
   "args": [
    "workName(st, b[0])",
    "hz(b.length)"
@@ -34779,7 +34779,7 @@
  {
   "id": "0c777e3c",
   "zh": "{0}升为{1}，产出 +{2}%，民心 +{3}",
-  "at": "src/engine/clock.ts:287",
+  "at": "src/engine/clock.ts:288",
   "args": [
    "county(st, x.county).name",
    "TIERS[x.tier].name",
@@ -34790,7 +34790,7 @@
  {
   "id": "823a0767",
   "zh": "方略「{0}」研究完成，可选择下一项",
-  "at": "src/engine/clock.ts:291",
+  "at": "src/engine/clock.ts:292",
   "args": [
    "TECH[was].name"
   ]
@@ -34798,7 +34798,7 @@
  {
   "id": "af4f016e",
   "zh": "{0}抵达{1}",
-  "at": "src/engine/clock.ts:312 src/engine/march.ts:114",
+  "at": "src/engine/clock.ts:313 src/engine/march.ts:114",
   "args": [
    "nameOf(st, a)",
    "county(st, a.loc).name"
@@ -34807,7 +34807,7 @@
  {
   "id": "181c2fa2",
   "zh": "{0}停在{1}：{2}",
-  "at": "src/engine/clock.ts:317",
+  "at": "src/engine/clock.ts:318",
   "args": [
    "nameOf(st, a)",
    "county(st, a.loc).name",
@@ -34817,7 +34817,7 @@
  {
   "id": "54f14376",
   "zh": "任务「{0}」的前置已满足，可以推行",
-  "at": "src/engine/clock.ts:365",
+  "at": "src/engine/clock.ts:367",
   "args": [
    "name"
   ]
@@ -34901,7 +34901,7 @@
  {
   "id": "f74a45e4",
   "zh": "天下形势",
-  "at": "src/engine/closing.ts:59 src/ui/Late.tsx:67 src/ui/Tutorial.tsx:35"
+  "at": "src/engine/closing.ts:59 src/ui/Late.tsx:67"
  },
  {
   "id": "3d87ed00",
@@ -35187,7 +35187,7 @@
  {
   "id": "a4a2609a",
   "zh": "大业告成",
-  "at": "src/engine/closing.ts:185 src/engine/game.ts:357"
+  "at": "src/engine/closing.ts:185 src/engine/game.ts:356"
  },
  {
   "id": "4399b005",
@@ -35205,7 +35205,7 @@
  {
   "id": "57ee8726",
   "zh": "一统天下",
-  "at": "src/engine/closing.ts:186 src/engine/game.ts:357"
+  "at": "src/engine/closing.ts:186 src/engine/game.ts:356"
  },
  {
   "id": "21a6eab9",
@@ -35457,7 +35457,7 @@
  {
   "id": "4166d87d",
   "zh": "官署",
-  "at": "src/engine/content.ts:36 src/engine/econ.ts:61 src/ui/Offices.tsx:21 src/ui/codex.ts:122"
+  "at": "src/engine/content.ts:36 src/engine/econ.ts:61"
  },
  {
   "id": "50ec344d",
@@ -38889,7 +38889,7 @@
  {
   "id": "1a95bc6b",
   "zh": "招降",
-  "at": "src/engine/diplo.ts:266 src/ui/Late.tsx:97 src/ui/codex.ts:107"
+  "at": "src/engine/diplo.ts:266"
  },
  {
   "id": "b4ce1d0c",
@@ -39151,7 +39151,7 @@
  {
   "id": "5f7858f6",
   "zh": "鼓舞",
-  "at": "src/engine/econ.ts:240 src/ui/codex.ts:52"
+  "at": "src/engine/econ.ts:240 src/ui/codex.ts:52 src/ui/teach/l_state.ts:53"
  },
  {
   "id": "4f370623",
@@ -39179,22 +39179,22 @@
  {
   "id": "3e450648",
   "zh": "春",
-  "at": "src/engine/econ.ts:332 src/engine/util.ts:139"
+  "at": "src/engine/econ.ts:332 src/engine/util.ts:141"
  },
  {
   "id": "ce0a21de",
   "zh": "夏",
-  "at": "src/engine/econ.ts:332 src/engine/util.ts:139"
+  "at": "src/engine/econ.ts:332 src/engine/util.ts:141"
  },
  {
   "id": "8d8f4aec",
   "zh": "秋",
-  "at": "src/engine/econ.ts:332 src/engine/util.ts:139"
+  "at": "src/engine/econ.ts:332 src/engine/util.ts:141"
  },
  {
   "id": "d5ca75a9",
   "zh": "冬",
-  "at": "src/engine/econ.ts:332 src/engine/util.ts:139"
+  "at": "src/engine/econ.ts:332 src/engine/util.ts:141"
  },
  {
   "id": "a7b84be1",
@@ -39383,7 +39383,7 @@
  {
   "id": "318c64a6",
   "zh": "无主",
-  "at": "src/engine/econ.ts:521 src/engine/trade.ts:245 src/engine/tree/words.ts:135 src/engine/util.ts:92"
+  "at": "src/engine/econ.ts:521 src/engine/trade.ts:245 src/engine/tree/words.ts:135 src/engine/util.ts:94"
  },
  {
   "id": "6fa117ab",
@@ -40252,7 +40252,7 @@
  {
   "id": "d044abec",
   "zh": "夏侯",
-  "at": "src/engine/estdata.ts:116 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:116 src/engine/util.ts:91"
  },
  {
   "id": "4ca0f4af",
@@ -40262,17 +40262,17 @@
  {
   "id": "39a8c5bc",
   "zh": "太史",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "079722dd",
   "zh": "淳于",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "7487d281",
   "zh": "毌丘",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "a325ce44",
@@ -40292,27 +40292,27 @@
  {
   "id": "5efd206a",
   "zh": "东方",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "4b21d6d1",
   "zh": "欧阳",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "5736ec5d",
   "zh": "上官",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "f0c2c9bf",
   "zh": "令狐",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "09e1c75c",
   "zh": "尉迟",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "a3650bcd",
@@ -40322,7 +40322,7 @@
  {
   "id": "f1766276",
   "zh": "轲比",
-  "at": "src/engine/estdata.ts:118 src/engine/util.ts:89"
+  "at": "src/engine/estdata.ts:118 src/engine/util.ts:91"
  },
  {
   "id": "30d2cc3b",
@@ -40437,7 +40437,7 @@
  {
   "id": "79cc871c",
   "zh": "开始",
-  "at": "src/engine/events.ts:83 src/ui/Tutorial.tsx:21"
+  "at": "src/engine/events.ts:83 src/ui/teach/Coach.tsx:177"
  },
  {
   "id": "bdf54382",
@@ -40447,7 +40447,7 @@
  {
   "id": "b56d9ac6",
   "zh": "确认",
-  "at": "src/engine/events.ts:92 src/engine/evkit.ts:53 src/engine/grand_tales.ts:25 src/engine/history184.ts:278 src/engine/history194.ts:466 src/engine/late_tales.ts:834 src/ui/EventCard.tsx:65 src/ui/Game.tsx:451 src/ui/Sheets.tsx:83"
+  "at": "src/engine/events.ts:92 src/engine/evkit.ts:53 src/engine/grand_tales.ts:25 src/engine/history184.ts:278 src/engine/history194.ts:466 src/engine/late_tales.ts:834 src/ui/EventCard.tsx:65 src/ui/Game.tsx:467 src/ui/Sheets.tsx:83"
  },
  {
   "id": "fdf5392a",
@@ -41344,7 +41344,7 @@
  {
   "id": "6df00559",
   "zh": "结盟",
-  "at": "src/engine/events.ts:493 src/ui/Panels.tsx:603"
+  "at": "src/engine/events.ts:493 src/ui/Panels.tsx:603 src/ui/teach/l_state.ts:18"
  },
  {
   "id": "2da7c015",
@@ -43144,17 +43144,17 @@
  {
   "id": "deefe486",
   "zh": "大业将成",
-  "at": "src/engine/game.ts:354"
+  "at": "src/engine/game.ts:353"
  },
  {
   "id": "877f035c",
   "zh": "天下将定",
-  "at": "src/engine/game.ts:354"
+  "at": "src/engine/game.ts:353"
  },
  {
   "id": "ce015179",
   "zh": "{0}据有 {1} {2}，已可收官。任务书的最终结局尚未完成。",
-  "at": "src/engine/game.ts:355",
+  "at": "src/engine/game.ts:354",
   "args": [
    "st.facs[st.player].name",
    "blocSeats(st, st.player)",
@@ -43164,22 +43164,22 @@
  {
   "id": "59e25af6",
   "zh": "处",
-  "at": "src/engine/game.ts:355"
+  "at": "src/engine/game.ts:354"
  },
  {
   "id": "e7e16c0c",
   "zh": "郡",
-  "at": "src/engine/game.ts:355 src/ui/Panels.tsx:485 src/ui/dress.ts:95 src/ui/map/Towns.tsx:13"
+  "at": "src/engine/game.ts:354 src/ui/Panels.tsx:485 src/ui/dress.ts:95 src/ui/map/Towns.tsx:13"
  },
  {
   "id": "7308a503",
   "zh": "就此收局",
-  "at": "src/engine/game.ts:357"
+  "at": "src/engine/game.ts:356"
  },
  {
   "id": "8e818602",
   "zh": "游戏以「{0}」告终",
-  "at": "src/engine/game.ts:357",
+  "at": "src/engine/game.ts:356",
   "args": [
    "far ? '大业告成' : '一统天下'"
   ]
@@ -43187,32 +43187,32 @@
  {
   "id": "ded5b40a",
   "zh": "继续经营",
-  "at": "src/engine/game.ts:358 src/ui/Ending.tsx:65 src/ui/tree/Card.tsx:58"
+  "at": "src/engine/game.ts:357 src/ui/Ending.tsx:65 src/ui/tree/Card.tsx:58"
  },
  {
   "id": "361de30d",
   "zh": "游戏继续，至任务书的最终结局完成，或至公元 280 年",
-  "at": "src/engine/game.ts:358"
+  "at": "src/engine/game.ts:357"
  },
  {
   "id": "d6a2ac78",
   "zh": "一方雄主",
-  "at": "src/engine/game.ts:371"
+  "at": "src/engine/game.ts:370"
  },
  {
   "id": "29682d62",
   "zh": "守成之君",
-  "at": "src/engine/game.ts:371"
+  "at": "src/engine/game.ts:370"
  },
  {
   "id": "376f9a56",
   "zh": "偏安一隅",
-  "at": "src/engine/game.ts:371"
+  "at": "src/engine/game.ts:370"
  },
  {
   "id": "ad741905",
   "zh": "公元 280 年冬，{0}的大业之地共 {1} 处，据有 {2} 处。",
-  "at": "src/engine/game.ts:371",
+  "at": "src/engine/game.ts:370",
   "args": [
    "F.name",
    "all",
@@ -43222,12 +43222,12 @@
  {
   "id": "3f9cb575",
   "zh": "势力覆灭",
-  "at": "src/engine/game.ts:379"
+  "at": "src/engine/game.ts:378"
  },
  {
   "id": "c4f36bd3",
   "zh": "{0}的最后一座城池失守。",
-  "at": "src/engine/game.ts:379",
+  "at": "src/engine/game.ts:378",
   "args": [
    "F.name"
   ]
@@ -43235,7 +43235,7 @@
  {
   "id": "aa699080",
   "zh": "{0}兵马散尽，无处容身。",
-  "at": "src/engine/game.ts:379",
+  "at": "src/engine/game.ts:378",
   "args": [
    "F.name"
   ]
@@ -43243,12 +43243,12 @@
  {
   "id": "7bd8e952",
   "zh": "天下归于他人",
-  "at": "src/engine/game.ts:393"
+  "at": "src/engine/game.ts:392"
  },
  {
   "id": "f15d92e6",
   "zh": "公元 {0} 年，{1}据有天下 {2} 郡，大局已定。{3}据有 {4} 郡。",
-  "at": "src/engine/game.ts:393",
+  "at": "src/engine/game.ts:392",
   "args": [
    "year",
    "facName(st, o)",
@@ -43260,7 +43260,7 @@
  {
   "id": "853252d3",
   "zh": "{0} {1} 郡",
-  "at": "src/engine/game.ts:400 src/ui/Ending.tsx:120",
+  "at": "src/engine/game.ts:399 src/ui/Ending.tsx:120",
   "args": [
    "facName(st, x.o)",
    "x.n"
@@ -43269,17 +43269,17 @@
  {
   "id": "b275e9bb",
   "zh": "天下第一",
-  "at": "src/engine/game.ts:403"
+  "at": "src/engine/game.ts:402"
  },
  {
   "id": "3220d8ba",
   "zh": "鼎足一方",
-  "at": "src/engine/game.ts:403"
+  "at": "src/engine/game.ts:402"
  },
  {
   "id": "e4ba3cc2",
   "zh": "公元 280 年冬，天下仍未一统。{0}据有 {1} 郡，列第 {2}。前三：{3}。",
-  "at": "src/engine/game.ts:404",
+  "at": "src/engine/game.ts:403",
   "args": [
    "F.name",
    "blocSeats(st, me)",
@@ -45332,7 +45332,7 @@
  {
   "id": "aa49113b",
   "zh": "失去据点",
-  "at": "src/engine/guest_events.ts:43 src/ui/scenes.ts:52"
+  "at": "src/engine/guest_events.ts:43 src/ui/scenes.ts:52 src/ui/teach/l_end.ts:42"
  },
  {
   "id": "1fb97ea8",
@@ -46575,12 +46575,12 @@
  {
   "id": "27a2b9f1",
   "zh": "九",
-  "at": "src/engine/history.ts:333 src/engine/util.ts:140"
+  "at": "src/engine/history.ts:333 src/engine/util.ts:142"
  },
  {
   "id": "7db1eeb5",
   "zh": "七",
-  "at": "src/engine/history.ts:333 src/engine/util.ts:140"
+  "at": "src/engine/history.ts:333 src/engine/util.ts:142"
  },
  {
   "id": "6035b462",
@@ -46642,12 +46642,12 @@
  {
   "id": "2142fb62",
   "zh": "八",
-  "at": "src/engine/history.ts:369 src/engine/util.ts:140"
+  "at": "src/engine/history.ts:369 src/engine/util.ts:142"
  },
  {
   "id": "3d72c724",
   "zh": "六",
-  "at": "src/engine/history.ts:369 src/engine/util.ts:140"
+  "at": "src/engine/history.ts:369 src/engine/util.ts:142"
  },
  {
   "id": "55b5369e",
@@ -49261,7 +49261,7 @@
  {
   "id": "7c805a89",
   "zh": "归附",
-  "at": "src/engine/history184.ts:418 src/ui/Sheets.tsx:392"
+  "at": "src/engine/history184.ts:418"
  },
  {
   "id": "a7326ab3",
@@ -53617,7 +53617,7 @@
  {
   "id": "d80a384f",
   "zh": "交情",
-  "at": "src/engine/home.ts:245 src/ui/CharCard.tsx:74 src/ui/codex.ts:131"
+  "at": "src/engine/home.ts:245 src/ui/CharCard.tsx:74 src/ui/codex.ts:131 src/ui/teach/l_home.ts:53"
  },
  {
   "id": "a083a499",
@@ -53627,7 +53627,7 @@
  {
   "id": "e099cf3a",
   "zh": "同盟",
-  "at": "src/engine/home.ts:246 src/ui/Game.tsx:386 src/ui/Panels.tsx:376 src/ui/Sheets.tsx:286 src/ui/codex.ts:91"
+  "at": "src/engine/home.ts:246 src/ui/Game.tsx:402 src/ui/Panels.tsx:376 src/ui/Sheets.tsx:286 src/ui/codex.ts:91"
  },
  {
   "id": "5a0bdccd",
@@ -55084,7 +55084,7 @@
  {
   "id": "15917f3b",
   "zh": "日",
-  "at": "src/engine/late_tales.ts:359 src/ui/Game.tsx:321"
+  "at": "src/engine/late_tales.ts:359"
  },
  {
   "id": "0330b249",
@@ -57022,7 +57022,7 @@
  {
   "id": "4912771a",
   "zh": "人",
-  "at": "src/engine/life.ts:330 src/engine/units.ts:14 src/ui/Game.tsx:209 src/ui/Panels.tsx:244 src/ui/Sheets.tsx:95 src/ui/Systems.tsx:210 src/ui/tree/bits.tsx:25"
+  "at": "src/engine/life.ts:330 src/engine/units.ts:14 src/ui/Game.tsx:214 src/ui/Panels.tsx:244 src/ui/Sheets.tsx:95 src/ui/Systems.tsx:210 src/ui/tree/bits.tsx:25"
  },
  {
   "id": "68a3e282",
@@ -57601,7 +57601,7 @@
  {
   "id": "6763b86e",
   "zh": "粮",
-  "at": "src/engine/missions.ts:86 src/engine/mods.ts:18 src/engine/tend.ts:118 src/engine/tree/run.ts:155 src/engine/units.ts:12 src/ui/codex.ts:13 src/ui/icons.tsx:94"
+  "at": "src/engine/missions.ts:86 src/engine/mods.ts:18 src/engine/tend.ts:118 src/engine/tree/run.ts:155 src/engine/units.ts:12 src/ui/codex.ts:13 src/ui/icons.tsx:94 src/ui/teach/l_basic.ts:77"
  },
  {
   "id": "db4be618",
@@ -57744,7 +57744,7 @@
  {
   "id": "c87eaac8",
   "zh": "民心",
-  "at": "src/engine/mods.ts:25 src/ui/Game.tsx:59 src/ui/Panels.tsx:208 src/ui/Sheets.tsx:157 src/ui/codex.ts:23"
+  "at": "src/engine/mods.ts:25 src/ui/Game.tsx:62 src/ui/Panels.tsx:208 src/ui/Sheets.tsx:157 src/ui/codex.ts:23 src/ui/teach/l_home.ts:17"
  },
  {
   "id": "4d0055b1",
@@ -58176,7 +58176,7 @@
  {
   "id": "6241b954",
   "zh": "军",
-  "at": "src/engine/names.ts:8 src/ui/Sheets.tsx:94 src/ui/Title.tsx:174"
+  "at": "src/engine/names.ts:8 src/ui/Sheets.tsx:94 src/ui/Title.tsx:176"
  },
  {
   "id": "c1048e5f",
@@ -59398,7 +59398,7 @@
  {
   "id": "eebf82f9",
   "zh": "储君",
-  "at": "src/engine/people_events.ts:107 src/ui/Sheets.tsx:370 src/ui/codex.ts:146"
+  "at": "src/engine/people_events.ts:107 src/ui/Sheets.tsx:370 src/ui/codex.ts:146 src/ui/teach/l_end.ts:37"
  },
  {
   "id": "14daa31d",
@@ -63573,12 +63573,12 @@
  {
   "id": "d10e24ca",
   "zh": "攻克",
-  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:429"
+  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:445"
  },
  {
   "id": "b01c5188",
   "zh": "失守",
-  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:429"
+  "at": "src/engine/tale.ts:98 src/ui/Game.tsx:445"
  },
  {
   "id": "73acdb7c",
@@ -63603,12 +63603,12 @@
  {
   "id": "c1c01b10",
   "zh": "小胜",
-  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:429"
+  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:445"
  },
  {
   "id": "8e7343e2",
   "zh": "失利",
-  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:429"
+  "at": "src/engine/tale.ts:101 src/ui/Game.tsx:445"
  },
  {
   "id": "d306bedb",
@@ -64111,12 +64111,12 @@
  {
   "id": "8262e59d",
   "zh": "物产",
-  "at": "src/engine/trade.ts:200 src/ui/codex.ts:43"
+  "at": "src/engine/trade.ts:200 src/ui/codex.ts:43 src/ui/teach/l_state.ts:61"
  },
  {
   "id": "7bdbbe59",
   "zh": "商路",
-  "at": "src/engine/trade.ts:211 src/ui/Game.tsx:62 src/ui/Trade.tsx:50 src/ui/codex.ts:44"
+  "at": "src/engine/trade.ts:211 src/ui/Game.tsx:65 src/ui/Trade.tsx:50 src/ui/codex.ts:44"
  },
  {
   "id": "bd7b8bbd",
@@ -64497,7 +64497,7 @@
  {
   "id": "471d1e0b",
   "zh": "志",
-  "at": "src/engine/tree/legacy.ts:29 src/engine/tree/model.ts:8 src/engine/tree/run.ts:28 src/ui/Sheets.tsx:92 src/ui/tree/Page.tsx:292"
+  "at": "src/engine/tree/legacy.ts:29 src/engine/tree/model.ts:8 src/engine/tree/run.ts:28 src/ui/Sheets.tsx:92 src/ui/tree/Page.tsx:295"
  },
  {
   "id": "1bae85f8",
@@ -64542,7 +64542,7 @@
  {
   "id": "ad08bb69",
   "zh": "岔",
-  "at": "src/engine/tree/legacy.ts:39 src/engine/tree/model.ts:8 src/engine/tree/run.ts:154 src/ui/tree/Card.tsx:66 src/ui/tree/Page.tsx:254"
+  "at": "src/engine/tree/legacy.ts:39 src/engine/tree/model.ts:8 src/engine/tree/run.ts:154 src/ui/tree/Card.tsx:66 src/ui/tree/Page.tsx:257"
  },
  {
   "id": "a48f3ad0",
@@ -64577,7 +64577,7 @@
  {
   "id": "79b63993",
   "zh": "终",
-  "at": "src/engine/tree/model.ts:8 src/engine/tree/parse.ts:123 src/engine/tree/run.ts:154 src/ui/tree/Card.tsx:65 src/ui/tree/Page.tsx:187"
+  "at": "src/engine/tree/model.ts:8 src/engine/tree/parse.ts:123 src/engine/tree/run.ts:154 src/ui/tree/Card.tsx:65 src/ui/tree/Page.tsx:190"
  },
  {
   "id": "eb7cf7b7",
@@ -64587,17 +64587,17 @@
  {
   "id": "b755b683",
   "zh": "人物",
-  "at": "src/engine/tree/model.ts:9 src/engine/tree/words.ts:260 src/ui/Sheets.tsx:43 src/ui/Tutorial.tsx:24 src/ui/codex.ts:6 src/ui/tree/bits.tsx:25"
+  "at": "src/engine/tree/model.ts:9 src/engine/tree/words.ts:260 src/ui/Sheets.tsx:43 src/ui/codex.ts:6 src/ui/tree/bits.tsx:25"
  },
  {
   "id": "35235ea1",
   "zh": "史",
-  "at": "src/engine/tree/model.ts:35 src/engine/tree/parse.ts:99 src/ui/tree/Page.tsx:228"
+  "at": "src/engine/tree/model.ts:35 src/engine/tree/parse.ts:99 src/ui/tree/Page.tsx:231"
  },
  {
   "id": "778de908",
   "zh": "演",
-  "at": "src/engine/tree/model.ts:35 src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:227"
+  "at": "src/engine/tree/model.ts:35 src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:230"
  },
  {
   "id": "60a0c760",
@@ -64798,7 +64798,7 @@
  {
   "id": "1fc1afc5",
   "zh": "继续",
-  "at": "src/engine/tree/run.ts:251 src/ui/Tutorial.tsx:34"
+  "at": "src/engine/tree/run.ts:251"
  },
  {
   "id": "ba5ec839",
@@ -64868,7 +64868,7 @@
  {
   "id": "1cbfb005",
   "zh": "尚未由任务解锁",
-  "at": "src/engine/tree/run.ts:381 src/ui/tree/Page.tsx:282"
+  "at": "src/engine/tree/run.ts:381 src/ui/tree/Page.tsx:285"
  },
  {
   "id": "18e1e43b",
@@ -65013,7 +65013,7 @@
  {
   "id": "1d5639f7",
   "zh": "二",
-  "at": "src/engine/tree/words.ts:27 src/engine/util.ts:140"
+  "at": "src/engine/tree/words.ts:27 src/engine/util.ts:142"
  },
  {
   "id": "501367f9",
@@ -65028,7 +65028,7 @@
  {
   "id": "aa107f05",
   "zh": "十",
-  "at": "src/engine/tree/words.ts:29 src/engine/units.ts:146 src/engine/util.ts:144"
+  "at": "src/engine/tree/words.ts:29 src/engine/units.ts:146 src/engine/util.ts:146"
  },
  {
   "id": "0d3bc6b0",
@@ -65051,7 +65051,7 @@
  {
   "id": "c1c51a97",
   "zh": "本方",
-  "at": "src/engine/tree/words.ts:135 src/ui/Game.tsx:421 src/ui/Panels.tsx:374 src/ui/Sheets.tsx:385"
+  "at": "src/engine/tree/words.ts:135 src/ui/Game.tsx:437 src/ui/Panels.tsx:374"
  },
  {
   "id": "a38b54e9",
@@ -65101,7 +65101,7 @@
  {
   "id": "6f14c264",
   "zh": "年",
-  "at": "src/engine/tree/words.ts:237 src/ui/Systems.tsx:71"
+  "at": "src/engine/tree/words.ts:237"
  },
  {
   "id": "87c84f46",
@@ -65135,7 +65135,7 @@
  {
   "id": "8af638ba",
   "zh": "行动",
-  "at": "src/engine/tree/words.ts:267 src/ui/tree/Page.tsx:276"
+  "at": "src/engine/tree/words.ts:267 src/ui/tree/Page.tsx:279"
  },
  {
   "id": "9e96dd08",
@@ -67184,7 +67184,7 @@
  {
   "id": "258f526b",
   "zh": "人口",
-  "at": "src/engine/units.ts:22 src/ui/Game.tsx:58 src/ui/Panels.tsx:207 src/ui/Sheets.tsx:157 src/ui/codex.ts:21"
+  "at": "src/engine/units.ts:22 src/ui/Game.tsx:61 src/ui/Panels.tsx:207 src/ui/Sheets.tsx:157 src/ui/codex.ts:21 src/ui/teach/l_home.ts:16"
  },
  {
   "id": "09cfc22e",
@@ -67273,62 +67273,62 @@
  {
   "id": "ed8429d9",
   "zh": "长孙",
-  "at": "src/engine/util.ts:89"
+  "at": "src/engine/util.ts:91"
  },
  {
   "id": "34330e4a",
   "zh": "钟离",
-  "at": "src/engine/util.ts:89"
+  "at": "src/engine/util.ts:91"
  },
  {
   "id": "6f920a22",
   "zh": "步度",
-  "at": "src/engine/util.ts:89"
+  "at": "src/engine/util.ts:91"
  },
  {
   "id": "d274eee8",
   "zh": "一",
-  "at": "src/engine/util.ts:140"
+  "at": "src/engine/util.ts:142"
  },
  {
   "id": "49ddb069",
   "zh": "三",
-  "at": "src/engine/util.ts:140"
+  "at": "src/engine/util.ts:142"
  },
  {
   "id": "4f88740b",
   "zh": "四",
-  "at": "src/engine/util.ts:140"
+  "at": "src/engine/util.ts:142"
  },
  {
   "id": "8f07f53d",
   "zh": "五",
-  "at": "src/engine/util.ts:140"
+  "at": "src/engine/util.ts:142"
  },
  {
   "id": "431e5b51",
   "zh": "建安",
-  "at": "src/engine/util.ts:159"
+  "at": "src/engine/util.ts:161"
  },
  {
   "id": "e5331c84",
   "zh": "兴平",
-  "at": "src/engine/util.ts:159"
+  "at": "src/engine/util.ts:161"
  },
  {
   "id": "05a36089",
   "zh": "初平",
-  "at": "src/engine/util.ts:159"
+  "at": "src/engine/util.ts:161"
  },
  {
   "id": "23c29ad1",
   "zh": "中平",
-  "at": "src/engine/util.ts:159"
+  "at": "src/engine/util.ts:161"
  },
  {
   "id": "407d07ee",
   "zh": "公元 {0} 年",
-  "at": "src/engine/util.ts:169 src/ui/Ending.tsx:120 src/ui/Game.tsx:258 src/ui/tree/Page.tsx:227",
+  "at": "src/engine/util.ts:171 src/ui/Ending.tsx:120 src/ui/Game.tsx:266 src/ui/tree/Page.tsx:230",
   "args": [
    "year"
   ]
@@ -67336,7 +67336,7 @@
  {
   "id": "dbe930d6",
   "zh": "{0}{1}年",
-  "at": "src/engine/util.ts:169",
+  "at": "src/engine/util.ts:171",
   "args": [
    "name",
    "n === 1 ? '元' : cnNum(n)"
@@ -67345,7 +67345,7 @@
  {
   "id": "622f3c5a",
   "zh": "元",
-  "at": "src/engine/util.ts:169"
+  "at": "src/engine/util.ts:171"
  },
  {
   "id": "ba49c6d8",
@@ -67380,7 +67380,7 @@
  {
   "id": "bb357862",
   "zh": "成",
-  "at": "src/engine/verdict.ts:20 src/ui/tree/Page.tsx:190"
+  "at": "src/engine/verdict.ts:20 src/ui/tree/Page.tsx:193"
  },
  {
   "id": "117ae4a8",
@@ -67897,7 +67897,7 @@
  {
   "id": "5934d192",
   "zh": "守方",
-  "at": "src/engine/war.ts:81 src/ui/Game.tsx:427"
+  "at": "src/engine/war.ts:81 src/ui/Game.tsx:443"
  },
  {
   "id": "3013ef24",
@@ -68438,42 +68438,62 @@
  {
   "id": "a688168f",
   "zh": "请将设备横置",
-  "at": "src/ui/App.tsx:74"
+  "at": "src/ui/App.tsx:81"
  },
  {
   "id": "830f3fc0",
   "zh": "仍然继续",
-  "at": "src/ui/App.tsx:75"
+  "at": "src/ui/App.tsx:82"
+ },
+ {
+  "id": "0de9c550",
+  "zh": "新手教程",
+  "at": "src/ui/App.tsx:113 src/ui/Game.tsx:368 src/ui/Title.tsx:130 src/ui/teach/List.tsx:26"
+ },
+ {
+  "id": "09706593",
+  "zh": "尚未进行过新手教程。教程共十三课，逐项讲解界面、营建、人物、作战与外交，前六课约半小时，可随时退出，进度保留。",
+  "at": "src/ui/App.tsx:114"
+ },
+ {
+  "id": "662b8baf",
+  "zh": "进入教程",
+  "at": "src/ui/App.tsx:116"
+ },
+ {
+  "id": "019d5663",
+  "zh": "直接开局",
+  "at": "src/ui/App.tsx:117"
  },
  {
   "id": "7debf9cb",
   "zh": "设置",
-  "at": "src/ui/App.tsx:100 src/ui/Title.tsx:136"
+  "at": "src/ui/App.tsx:124 src/ui/Title.tsx:138 src/ui/teach/l_end.ts:46"
  },
  {
   "id": "6e33bfad",
   "zh": "战斗结算",
-  "at": "src/ui/App.tsx:102"
+  "at": "src/ui/App.tsx:126"
  },
  {
   "id": "834fd63c",
   "zh": "随机",
-  "at": "src/ui/App.tsx:104"
+  "at": "src/ui/App.tsx:128"
  },
  {
   "id": "6de9c830",
   "zh": "期望值",
-  "at": "src/ui/App.tsx:105"
+  "at": "src/ui/App.tsx:129"
  },
  {
   "id": "f48be528",
   "zh": "随机：战斗结果带有随机波动。期望值：按平均结果结算。新开一局后生效。",
-  "at": "src/ui/App.tsx:108"
+  "at": "src/ui/App.tsx:132"
  },
  {
   "id": "5a3ba9eb",
   "zh": "海岸线与大河取自 Natural Earth 公开数据；正文字体为文鼎 PL 中楷（Arphic Public License）；英文字体 EB Garamond、Cormorant Garamond（SIL Open Font License）。",
-  "at": "src/ui/App.tsx:112"
+  "at": "src/ui/App.tsx:136"
  },
  {
   "id": "fd6c156a",
@@ -68557,7 +68577,7 @@
  {
   "id": "13bc78a9",
   "zh": "子女",
-  "at": "src/ui/CharCard.tsx:56"
+  "at": "src/ui/CharCard.tsx:56 src/ui/Home.tsx:80 src/ui/teach/l_end.ts:8"
  },
  {
   "id": "9ef31224",
@@ -68592,7 +68612,7 @@
  {
   "id": "a830a3d1",
   "zh": "其人",
-  "at": "src/ui/CharCard.tsx:74"
+  "at": "src/ui/CharCard.tsx:74 src/ui/teach/l_home.ts:52"
  },
  {
   "id": "9752aad2",
@@ -68602,7 +68622,7 @@
  {
   "id": "6e980e8a",
   "zh": "来往",
-  "at": "src/ui/CharCard.tsx:74 src/ui/codex.ts:133"
+  "at": "src/ui/CharCard.tsx:74 src/ui/codex.ts:133 src/ui/teach/l_home.ts:54"
  },
  {
   "id": "17b13bfe",
@@ -68649,7 +68669,7 @@
  {
   "id": "4bcc52c1",
   "zh": "封",
-  "at": "src/ui/CharCard.tsx:86 src/ui/Sheets.tsx:236 src/ui/codex.ts:125"
+  "at": "src/ui/CharCard.tsx:86 src/ui/Sheets.tsx:236 src/ui/codex.ts:125 src/ui/teach/l_home.ts:60"
  },
  {
   "id": "c531c5d2",
@@ -68679,7 +68699,7 @@
  {
   "id": "6c14bd7f",
   "zh": "关闭",
-  "at": "src/ui/CharCard.tsx:89 src/ui/City.tsx:40 src/ui/Council.tsx:112 src/ui/EventCard.tsx:58 src/ui/Home.tsx:121 src/ui/Panels.tsx:203 src/ui/Sheets.tsx:110 src/ui/Win.tsx:91 src/ui/common.tsx:12 src/ui/tip.tsx:190 src/ui/tree/Page.tsx:145"
+  "at": "src/ui/CharCard.tsx:89 src/ui/City.tsx:40 src/ui/Council.tsx:112 src/ui/EventCard.tsx:58 src/ui/Home.tsx:121 src/ui/Panels.tsx:203 src/ui/Sheets.tsx:110 src/ui/Win.tsx:91 src/ui/common.tsx:12 src/ui/teach/List.tsx:29 src/ui/tip.tsx:221 src/ui/tree/Page.tsx:148"
  },
  {
   "id": "1dccf37b",
@@ -68836,12 +68856,12 @@
  {
   "id": "f29039f8",
   "zh": "恩威",
-  "at": "src/ui/CharCard.tsx:131"
+  "at": "src/ui/CharCard.tsx:131 src/ui/teach/l_home.ts:57"
  },
  {
   "id": "e6c2c313",
   "zh": "赏",
-  "at": "src/ui/CharCard.tsx:133 src/ui/Sheets.tsx:235 src/ui/codex.ts:124"
+  "at": "src/ui/CharCard.tsx:133 src/ui/Sheets.tsx:235 src/ui/codex.ts:124 src/ui/teach/l_home.ts:59"
  },
  {
   "id": "9eac2fce",
@@ -68927,7 +68947,7 @@
  {
   "id": "1d9ed8c4",
   "zh": "劝降",
-  "at": "src/ui/CharCard.tsx:153 src/ui/Sheets.tsx:251 src/ui/codex.ts:143"
+  "at": "src/ui/CharCard.tsx:153 src/ui/Sheets.tsx:251 src/ui/codex.ts:143 src/ui/teach/l_home.ts:62"
  },
  {
   "id": "06317836",
@@ -68951,7 +68971,7 @@
  {
   "id": "79b36c11",
   "zh": "征辟",
-  "at": "src/ui/CharCard.tsx:160 src/ui/Sheets.tsx:245 src/ui/codex.ts:141"
+  "at": "src/ui/CharCard.tsx:160 src/ui/Sheets.tsx:245 src/ui/codex.ts:141 src/ui/teach/l_home.ts:61"
  },
  {
   "id": "18d42580",
@@ -68981,7 +69001,7 @@
  {
   "id": "540fa4b0",
   "zh": "精兵",
-  "at": "src/ui/Corps.tsx:19 src/ui/codex.ts:65"
+  "at": "src/ui/Corps.tsx:19 src/ui/codex.ts:65 src/ui/teach/l_war.ts:23"
  },
  {
   "id": "50dad7e3",
@@ -69003,7 +69023,7 @@
  {
   "id": "b4283309",
   "zh": "无主将",
-  "at": "src/ui/Corps.tsx:29 src/ui/Game.tsx:291 src/ui/Panels.tsx:281 src/ui/Systems.tsx:218"
+  "at": "src/ui/Corps.tsx:29 src/ui/Game.tsx:299 src/ui/Panels.tsx:281 src/ui/Systems.tsx:218"
  },
  {
   "id": "adc052d3",
@@ -69029,7 +69049,7 @@
  {
   "id": "37c18413",
   "zh": "守备",
-  "at": "src/ui/Council.tsx:25 src/ui/Game.tsx:427 src/ui/Panels.tsx:209 src/ui/codex.ts:75"
+  "at": "src/ui/Council.tsx:25 src/ui/Game.tsx:443 src/ui/Panels.tsx:209 src/ui/codex.ts:75 src/ui/teach/l_home.ts:18"
  },
  {
   "id": "87be3f5a",
@@ -69076,7 +69096,7 @@
  {
   "id": "75727f81",
   "zh": "围城 {0}%",
-  "at": "src/ui/Council.tsx:61 src/ui/Game.tsx:213",
+  "at": "src/ui/Council.tsx:61 src/ui/Game.tsx:218",
   "args": [
    "Math.round(x.siege * 100)"
   ]
@@ -69206,7 +69226,7 @@
  {
   "id": "18305f4d",
   "zh": "{0}之战",
-  "at": "src/ui/Council.tsx:104 src/ui/Game.tsx:427",
+  "at": "src/ui/Council.tsx:104 src/ui/Game.tsx:443",
   "args": [
    "c.name"
   ]
@@ -69227,7 +69247,7 @@
  {
   "id": "ed2a458a",
   "zh": "{0}献策",
-  "at": "src/ui/Counsel.tsx:22 src/ui/Game.tsx:195",
+  "at": "src/ui/Counsel.tsx:22 src/ui/Game.tsx:200",
   "args": [
    "t.role"
   ]
@@ -69339,7 +69359,7 @@
  {
   "id": "0ca89541",
   "zh": "政令",
-  "at": "src/ui/Court.tsx:59 src/ui/codex.ts:42"
+  "at": "src/ui/Court.tsx:59 src/ui/codex.ts:42 src/ui/teach/l_state.ts:68"
  },
  {
   "id": "00c0835d",
@@ -69397,7 +69417,7 @@
  {
   "id": "20b9aa3a",
   "zh": "钱 {0}",
-  "at": "src/ui/Court.tsx:77 src/ui/Panels.tsx:96 src/ui/Title.tsx:236 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
+  "at": "src/ui/Court.tsx:77 src/ui/Panels.tsx:96 src/ui/Title.tsx:238 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
   "args": [
    "q('coin', pc, true)"
   ]
@@ -69430,12 +69450,12 @@
  {
   "id": "3172b317",
   "zh": "任务",
-  "at": "src/ui/Ending.tsx:51 src/ui/Sheets.tsx:48 src/ui/codex.ts:55 src/ui/tree/Page.tsx:137"
+  "at": "src/ui/Ending.tsx:51 src/ui/Sheets.tsx:48 src/ui/codex.ts:55 src/ui/tree/Page.tsx:140"
  },
  {
   "id": "fc13c46f",
   "zh": "史评",
-  "at": "src/ui/Ending.tsx:51 src/ui/Game.tsx:346"
+  "at": "src/ui/Ending.tsx:51 src/ui/Game.tsx:354"
  },
  {
   "id": "ea7751ac",
@@ -69480,7 +69500,7 @@
  {
   "id": "75d615db",
   "zh": "先看地图",
-  "at": "src/ui/EventCard.tsx:58 src/ui/tree/Card.tsx:38"
+  "at": "src/ui/EventCard.tsx:58 src/ui/teach/l_end.ts:22 src/ui/tree/Card.tsx:38"
  },
  {
   "id": "ded3dd6e",
@@ -69501,27 +69521,27 @@
  {
   "id": "f3447891",
   "zh": "势力",
-  "at": "src/ui/Game.tsx:56 src/ui/Sheets.tsx:264"
+  "at": "src/ui/Game.tsx:59 src/ui/Sheets.tsx:264"
  },
  {
   "id": "eb3774e3",
   "zh": "开发",
-  "at": "src/ui/Game.tsx:57"
+  "at": "src/ui/Game.tsx:60"
  },
  {
   "id": "0294cd89",
   "zh": "外交",
-  "at": "src/ui/Game.tsx:60 src/ui/Sheets.tsx:49 src/ui/codex.ts:6"
+  "at": "src/ui/Game.tsx:63 src/ui/Sheets.tsx:49 src/ui/codex.ts:6"
  },
  {
   "id": "79a28d68",
   "zh": "补给",
-  "at": "src/ui/Game.tsx:61 src/ui/Panels.tsx:421"
+  "at": "src/ui/Game.tsx:64 src/ui/Panels.tsx:421"
  },
  {
   "id": "54bf9a69",
   "zh": "{0} · 每月 {1}",
-  "at": "src/ui/Game.tsx:93",
+  "at": "src/ui/Game.tsx:96",
   "args": [
    "q(k, F[k], true)",
    "dq(k, total(rep[k]) / 3, true)"
@@ -69530,7 +69550,7 @@
  {
   "id": "7258cbce",
   "zh": "入{0}。{1}看季报",
-  "at": "src/ui/Game.tsx:144",
+  "at": "src/ui/Game.tsx:148",
   "args": [
    "nd.season",
    "built ? `营建落成${hz(built)}处。` : ''"
@@ -69539,7 +69559,7 @@
  {
   "id": "52368da4",
   "zh": "营建落成{0}处。",
-  "at": "src/ui/Game.tsx:144",
+  "at": "src/ui/Game.tsx:148",
   "args": [
    "hz(built)"
   ]
@@ -69547,22 +69567,22 @@
  {
   "id": "ec56ec03",
   "zh": "存档写入失败，可能因存储空间不足。清理空间之前请保持游戏开启。",
-  "at": "src/ui/Game.tsx:151"
+  "at": "src/ui/Game.tsx:155"
  },
  {
   "id": "ac012799",
   "zh": "存档已恢复正常。",
-  "at": "src/ui/Game.tsx:151"
+  "at": "src/ui/Game.tsx:155"
  },
  {
   "id": "deae46d3",
   "zh": "待决事件",
-  "at": "src/ui/Game.tsx:192 src/ui/clock.tsx:190"
+  "at": "src/ui/Game.tsx:197 src/ui/clock.tsx:190"
  },
  {
   "id": "cc863f91",
   "zh": "{0}提出一项建议，待裁定。",
-  "at": "src/ui/Game.tsx:195",
+  "at": "src/ui/Game.tsx:200",
   "args": [
    "cs.by.name"
   ]
@@ -69570,7 +69590,7 @@
  {
   "id": "7783a070",
   "zh": "军令：攻取{0}",
-  "at": "src/ui/Game.tsx:197",
+  "at": "src/ui/Game.tsx:202",
   "args": [
    "county(st, t).name"
   ]
@@ -69578,7 +69598,7 @@
  {
   "id": "da5545a8",
   "zh": "{0}季之内攻下，名望 +100；逾期名望 −50。",
-  "at": "src/ui/Game.tsx:197",
+  "at": "src/ui/Game.tsx:202",
   "args": [
    "hz(Math.max(0, st.decree.until - st.turn + 1))"
   ]
@@ -69586,7 +69606,7 @@
  {
   "id": "8ae21394",
   "zh": "存粮仅支{0}个月",
-  "at": "src/ui/Game.tsx:199",
+  "at": "src/ui/Game.tsx:204",
   "args": [
    "hz(Math.max(0, Math.floor(F.grain / -gNet * 3)))"
   ]
@@ -69594,7 +69614,7 @@
  {
   "id": "e1f2c876",
   "zh": "存粮 {0}，每月 {1}。宜减少[[relief|赈济]]、裁减驻军或[[trade_grain|籴]]粮。",
-  "at": "src/ui/Game.tsx:199",
+  "at": "src/ui/Game.tsx:204",
   "args": [
    "q('grain', F.grain, true)",
    "dq('grain', gNet / 3, true)"
@@ -69603,17 +69623,17 @@
  {
   "id": "c8d2f5f5",
   "zh": "方略未定",
-  "at": "src/ui/Game.tsx:200"
+  "at": "src/ui/Game.tsx:205"
  },
  {
   "id": "bc2afdb0",
   "zh": "学正在积累，可选择一项[[tech|方略]]研究。",
-  "at": "src/ui/Game.tsx:200"
+  "at": "src/ui/Game.tsx:205"
  },
  {
   "id": "c13e550f",
   "zh": "{0}城闲置，无营建",
-  "at": "src/ui/Game.tsx:202",
+  "at": "src/ui/Game.tsx:207",
   "args": [
    "hz(idle.length)"
   ]
@@ -69621,12 +69641,12 @@
  {
   "id": "44e7d0b5",
   "zh": "点击安排营建，亦可在城中托付太守办理。",
-  "at": "src/ui/Game.tsx:202"
+  "at": "src/ui/Game.tsx:207"
  },
  {
   "id": "12d1ad8c",
   "zh": "理念空缺{0}席",
-  "at": "src/ui/Game.tsx:204",
+  "at": "src/ui/Game.tsx:209",
   "args": [
    "hz(emptySlots)"
   ]
@@ -69634,12 +69654,12 @@
  {
   "id": "b58c91af",
   "zh": "可选择一组[[idea|理念]]放入空槽。",
-  "at": "src/ui/Game.tsx:204"
+  "at": "src/ui/Game.tsx:209"
  },
  {
   "id": "05a6fe96",
   "zh": "危机：{0}",
-  "at": "src/ui/Game.tsx:206",
+  "at": "src/ui/Game.tsx:211",
   "args": [
    "risks[0].name"
   ]
@@ -69647,12 +69667,12 @@
  {
   "id": "43656f03",
   "zh": "期限之内须达成所列条件，否则承受代价。点开[[mission|任务]]查看。",
-  "at": "src/ui/Game.tsx:206"
+  "at": "src/ui/Game.tsx:211"
  },
  {
   "id": "3d1ccaa8",
   "zh": "余 {0} 个月",
-  "at": "src/ui/Game.tsx:206",
+  "at": "src/ui/Game.tsx:211",
   "args": [
    "monthsLeft(st, tv.S.risk[n.id].till)"
   ]
@@ -69660,17 +69680,17 @@
  {
   "id": "f44ed769",
   "zh": "有任务可以推行",
-  "at": "src/ui/Game.tsx:207"
+  "at": "src/ui/Game.tsx:212"
  },
  {
   "id": "cd4ae839",
   "zh": "前置与条件均已满足，可在[[mission|任务]]中选择一项推行。",
-  "at": "src/ui/Game.tsx:207"
+  "at": "src/ui/Game.tsx:212"
  },
  {
   "id": "a9ca61f9",
   "zh": "{0}军无主将",
-  "at": "src/ui/Game.tsx:209",
+  "at": "src/ui/Game.tsx:214",
   "args": [
    "hz(noGen.length)"
   ]
@@ -69678,7 +69698,7 @@
  {
   "id": "201a77a6",
   "zh": "{0}有离去之意",
-  "at": "src/ui/Game.tsx:211",
+  "at": "src/ui/Game.tsx:216",
   "args": [
    "shaky.length > 1 ? shaky[0].name + '等' + hz(shaky.length) + "
   ]
@@ -69686,17 +69706,17 @@
  {
   "id": "f3450115",
   "zh": "[[loyalty|忠诚]]低于 20 时可能出走或投敌。可赏赐、加官或宴饮群臣。",
-  "at": "src/ui/Game.tsx:211"
+  "at": "src/ui/Game.tsx:216"
  },
  {
   "id": "06b66744",
   "zh": "忠诚 ",
-  "at": "src/ui/Game.tsx:211"
+  "at": "src/ui/Game.tsx:216"
  },
  {
   "id": "4088e576",
   "zh": "{0}被围",
-  "at": "src/ui/Game.tsx:213",
+  "at": "src/ui/Game.tsx:218",
   "args": [
    "sieges.map((c) => c.name).slice(0, 3).join('、')"
   ]
@@ -69704,7 +69724,7 @@
  {
   "id": "3a986755",
   "zh": "可招抚{0}{1}",
-  "at": "src/ui/Game.tsx:215",
+  "at": "src/ui/Game.tsx:220",
   "args": [
    "county(st, wooable[0].id).name",
    "wooable.length > 1 ? `等${hz(wooable.length)}处` : ''"
@@ -69713,7 +69733,7 @@
  {
   "id": "a53d75c7",
   "zh": "等{0}处",
-  "at": "src/ui/Game.tsx:215",
+  "at": "src/ui/Game.tsx:220",
   "args": [
    "hz(wooable.length)"
   ]
@@ -69721,7 +69741,7 @@
  {
   "id": "6e312f72",
   "zh": "客居{0}",
-  "at": "src/ui/Game.tsx:216",
+  "at": "src/ui/Game.tsx:221",
   "args": [
    "facName(st, F.guest.host)"
   ]
@@ -69729,7 +69749,7 @@
  {
   "id": "007c430e",
   "zh": "宾主之谊 {0}。点击查看可否辞行、自立或反客为主。",
-  "at": "src/ui/Game.tsx:216",
+  "at": "src/ui/Game.tsx:221",
   "args": [
    "Math.round(F.guest.trust)"
   ]
@@ -69737,7 +69757,7 @@
  {
   "id": "93a8c2de",
   "zh": "可进位为{0}",
-  "at": "src/ui/Game.tsx:217",
+  "at": "src/ui/Game.tsx:222",
   "args": [
    "rankTitle(me, F.rank + 1)"
   ]
@@ -69745,22 +69765,22 @@
  {
   "id": "3ef71be7",
   "zh": "见[[rank|爵位]]。",
-  "at": "src/ui/Game.tsx:217"
+  "at": "src/ui/Game.tsx:222"
  },
  {
   "id": "980f35a1",
   "zh": "府库充盈，可兴大役",
-  "at": "src/ui/Game.tsx:219"
+  "at": "src/ui/Game.tsx:224"
  },
  {
   "id": "8dae4b19",
   "zh": "见[[works|国之大役]]。",
-  "at": "src/ui/Game.tsx:219"
+  "at": "src/ui/Game.tsx:224"
  },
  {
   "id": "2b31afe2",
   "zh": "可以收官：{0}",
-  "at": "src/ui/Game.tsx:221",
+  "at": "src/ui/Game.tsx:226",
   "args": [
    "ends[0].name"
   ]
@@ -69768,12 +69788,12 @@
  {
   "id": "4fe9e34f",
   "zh": "见[[closing|收官]]。亦可继续游戏。",
-  "at": "src/ui/Game.tsx:221"
+  "at": "src/ui/Game.tsx:226"
  },
  {
   "id": "5f0c1468",
   "zh": "主公年{0}，尚未立嗣",
-  "at": "src/ui/Game.tsx:223",
+  "at": "src/ui/Game.tsx:228",
   "args": [
    "hz(ageOf(st, ruler))"
   ]
@@ -69781,22 +69801,22 @@
  {
   "id": "b896ff85",
   "zh": "主公去世后若无人可继，由众将推举，大义大幅下降。见[[heir|储君]]。",
-  "at": "src/ui/Game.tsx:223"
+  "at": "src/ui/Game.tsx:228"
  },
  {
   "id": "20e0d234",
   "zh": "好感 ",
-  "at": "src/ui/Game.tsx:225"
+  "at": "src/ui/Game.tsx:230"
  },
  {
   "id": "ca01643d",
   "zh": "见[[estates|世家豪族]]。",
-  "at": "src/ui/Game.tsx:225"
+  "at": "src/ui/Game.tsx:230"
  },
  {
   "id": "a31a428d",
   "zh": "{0}郡民心不稳",
-  "at": "src/ui/Game.tsx:227",
+  "at": "src/ui/Game.tsx:232",
   "args": [
    "hz(lowOrder.length)"
   ]
@@ -69804,85 +69824,80 @@
  {
   "id": "c9dd3733",
   "zh": "民心 ",
-  "at": "src/ui/Game.tsx:227"
+  "at": "src/ui/Game.tsx:232"
  },
  {
   "id": "47bfdef3",
   "zh": "[[order|民心]]低于 30 时产出大减，敌国可施招降。",
-  "at": "src/ui/Game.tsx:227"
+  "at": "src/ui/Game.tsx:232"
  },
  {
   "id": "467d185e",
   "zh": "本方势力。点击查看概况；名称由来见[[names|势力名]]。",
-  "at": "src/ui/Game.tsx:240"
+  "at": "src/ui/Game.tsx:248"
  },
  {
   "id": "1f3629c9",
   "zh": "公元",
-  "at": "src/ui/Game.tsx:258"
+  "at": "src/ui/Game.tsx:266"
  },
  {
   "id": "d35a7e21",
   "zh": "时间逐日推进，可随时暂停。攻城每十天一次，钱粮于月底结算，人事于[[season|季]]末判定。点击典籍可查阅全部词条。",
-  "at": "src/ui/Game.tsx:258"
+  "at": "src/ui/Game.tsx:266"
  },
  {
   "id": "2d2208e3",
   "zh": "终局",
-  "at": "src/ui/Game.tsx:260"
+  "at": "src/ui/Game.tsx:268"
  },
  {
   "id": "70824562",
   "zh": "菜单",
-  "at": "src/ui/Game.tsx:263"
+  "at": "src/ui/Game.tsx:271"
  },
  {
   "id": "59a684ee",
   "zh": "收",
-  "at": "src/ui/Game.tsx:285"
+  "at": "src/ui/Game.tsx:293"
  },
  {
   "id": "f0931ada",
   "zh": "大纲",
-  "at": "src/ui/Game.tsx:285"
+  "at": "src/ui/Game.tsx:293 src/ui/teach/l_basic.ts:40"
  },
  {
   "id": "403a2a9c",
   "zh": "军团",
-  "at": "src/ui/Game.tsx:287 src/ui/codex.ts:60"
+  "at": "src/ui/Game.tsx:295 src/ui/codex.ts:60"
  },
  {
   "id": "efb7ea69",
   "zh": "往来",
-  "at": "src/ui/Game.tsx:296"
+  "at": "src/ui/Game.tsx:304"
  },
  {
   "id": "497ea005",
   "zh": "战事",
-  "at": "src/ui/Game.tsx:298"
+  "at": "src/ui/Game.tsx:306"
  },
  {
   "id": "3047182d",
   "zh": "近事",
-  "at": "src/ui/Game.tsx:299"
+  "at": "src/ui/Game.tsx:307"
  },
  {
   "id": "aa0fb722",
   "zh": "{0} 件待决",
-  "at": "src/ui/Game.tsx:314",
+  "at": "src/ui/Game.tsx:322",
   "args": [
    "dueEvents(st).length"
   ]
  },
  {
-  "id": "911fc049",
-  "zh": "，约",
-  "at": "src/ui/Game.tsx:321"
- },
- {
   "id": "5f5a61e5",
   "zh": "{0}往{1}",
-  "at": "src/ui/Game.tsx:321",
+  "at": "src/ui/Game.tsx:329",
   "args": [
    "char(st, selArmy.gen)?.name ?? '此军'",
    "county(st, farTo).name"
@@ -69891,44 +69906,49 @@
  {
   "id": "8e5ad83f",
   "zh": "此军",
-  "at": "src/ui/Game.tsx:321"
+  "at": "src/ui/Game.tsx:329"
  },
  {
-  "id": "26c6411d",
-  "zh": "，须破{0}{1}",
-  "at": "src/ui/Game.tsx:321",
+  "id": "15a9ebcc",
+  "zh": "，约{0}日，须破{1}等{2}城",
+  "at": "src/ui/Game.tsx:329",
   "args": [
+   "far",
    "storm.slice(0, 3).map((id) => county(st, id).name).join('、')",
-   "storm.length > 3 ? `等${hz(storm.length)}城` : ''"
-  ]
- },
- {
-  "id": "e47ea57d",
-  "zh": "等{0}城",
-  "at": "src/ui/Game.tsx:321",
-  "args": [
    "hz(storm.length)"
   ]
  },
  {
-  "id": "1537c922",
-  "zh": "，沿途均为本方或盟友地界",
-  "at": "src/ui/Game.tsx:321"
+  "id": "8696c721",
+  "zh": "，约{0}日，须破{1}",
+  "at": "src/ui/Game.tsx:329",
+  "args": [
+   "far",
+   "storm.map((id) => county(st, id).name).join('、')"
+  ]
+ },
+ {
+  "id": "ce1d2bd8",
+  "zh": "，约{0}日，沿途均为本方或盟友地界",
+  "at": "src/ui/Game.tsx:329",
+  "args": [
+   "far"
+  ]
  },
  {
   "id": "986b2ca2",
   "zh": "出发",
-  "at": "src/ui/Game.tsx:322"
+  "at": "src/ui/Game.tsx:330 src/ui/teach/l_war.ts:38"
  },
  {
   "id": "a8fe4172",
   "zh": "同城各军同往",
-  "at": "src/ui/Game.tsx:323"
+  "at": "src/ui/Game.tsx:331"
  },
  {
   "id": "9f3ec467",
   "zh": "与同驻的{0}军一并出发。",
-  "at": "src/ui/Game.tsx:323",
+  "at": "src/ui/Game.tsx:331",
   "args": [
    "hz(mates.length)"
   ]
@@ -69936,17 +69956,17 @@
  {
   "id": "e4e4f516",
   "zh": "看此地",
-  "at": "src/ui/Game.tsx:324"
+  "at": "src/ui/Game.tsx:332"
  },
  {
   "id": "1e25ed1f",
   "zh": "作罢",
-  "at": "src/ui/Game.tsx:325 src/ui/Sheets.tsx:312"
+  "at": "src/ui/Game.tsx:333 src/ui/Sheets.tsx:312"
  },
  {
   "id": "b19e30fa",
   "zh": "{0} · {1} · {2}{3} · 第 {4} 季",
-  "at": "src/ui/Game.tsx:352",
+  "at": "src/ui/Game.tsx:360",
   "args": [
    "scenarioById(st.scenario).name",
    "facName(st, st.player)",
@@ -69958,27 +69978,47 @@
  {
   "id": "23aa7134",
   "zh": "返回游戏",
-  "at": "src/ui/Game.tsx:354"
+  "at": "src/ui/Game.tsx:362"
+ },
+ {
+  "id": "7cde9c20",
+  "zh": "课目表",
+  "at": "src/ui/Game.tsx:364 src/ui/teach/Coach.tsx:172"
+ },
+ {
+  "id": "121dedea",
+  "zh": "选择其他课目",
+  "at": "src/ui/Game.tsx:364"
+ },
+ {
+  "id": "fa504dc4",
+  "zh": "重做本课",
+  "at": "src/ui/Game.tsx:365 src/ui/teach/Coach.tsx:175"
  },
  {
   "id": "40e191bd",
   "zh": "存档",
-  "at": "src/ui/Game.tsx:355 src/ui/SaveBook.tsx:48"
+  "at": "src/ui/Game.tsx:367 src/ui/SaveBook.tsx:48 src/ui/teach/l_end.ts:45"
  },
  {
   "id": "8c3d249a",
   "zh": "手动存档与读档",
-  "at": "src/ui/Game.tsx:355"
+  "at": "src/ui/Game.tsx:367"
+ },
+ {
+  "id": "cf7c501a",
+  "zh": "当前战役已存档",
+  "at": "src/ui/Game.tsx:368"
  },
  {
   "id": "e014b084",
   "zh": "回到上季",
-  "at": "src/ui/Game.tsx:356"
+  "at": "src/ui/Game.tsx:370"
  },
  {
   "id": "b2e083d0",
   "zh": "{0}初",
-  "at": "src/ui/Game.tsx:356",
+  "at": "src/ui/Game.tsx:370",
   "args": [
    "saveLabel(prev).h"
   ]
@@ -69986,117 +70026,127 @@
  {
   "id": "265d72a5",
   "zh": "典籍",
-  "at": "src/ui/Game.tsx:357 src/ui/Sheets.tsx:84 src/ui/Title.tsx:135"
+  "at": "src/ui/Game.tsx:371 src/ui/Sheets.tsx:84 src/ui/Title.tsx:137 src/ui/teach/l_basic.ts:76"
+ },
+ {
+  "id": "a9fdf8f7",
+  "zh": "退出教程",
+  "at": "src/ui/Game.tsx:372 src/ui/teach/List.tsx:28"
  },
  {
   "id": "db1cbbe5",
   "zh": "回主菜单",
-  "at": "src/ui/Game.tsx:358 src/ui/Guard.tsx:31"
+  "at": "src/ui/Game.tsx:372 src/ui/Guard.tsx:31"
+ },
+ {
+  "id": "8b468701",
+  "zh": "进度已保留",
+  "at": "src/ui/Game.tsx:372"
  },
  {
   "id": "cad5bc09",
   "zh": "已自动存档",
-  "at": "src/ui/Game.tsx:358"
+  "at": "src/ui/Game.tsx:372"
  },
  {
   "id": "96d8338a",
   "zh": "确定放弃？",
-  "at": "src/ui/Game.tsx:359"
+  "at": "src/ui/Game.tsx:373"
  },
  {
   "id": "8d0a0591",
   "zh": "结束当前战役，存档簿中的存档保留",
-  "at": "src/ui/Game.tsx:359"
+  "at": "src/ui/Game.tsx:373"
  },
  {
   "id": "f9e1958b",
   "zh": "放弃本局",
-  "at": "src/ui/Game.tsx:360"
+  "at": "src/ui/Game.tsx:374"
  },
  {
   "id": "f8a11bbb",
   "zh": "交战边界",
-  "at": "src/ui/Game.tsx:382"
+  "at": "src/ui/Game.tsx:398"
  },
  {
   "id": "caba373c",
   "zh": "势力边界",
-  "at": "src/ui/Game.tsx:382"
+  "at": "src/ui/Game.tsx:398"
  },
  {
   "id": "f465a8be",
   "zh": "未开发",
-  "at": "src/ui/Game.tsx:383"
+  "at": "src/ui/Game.tsx:399"
  },
  {
   "id": "2b0a95b9",
   "zh": "改良和建筑多",
-  "at": "src/ui/Game.tsx:383"
+  "at": "src/ui/Game.tsx:399"
  },
  {
   "id": "01d3d694",
   "zh": "人少",
-  "at": "src/ui/Game.tsx:384"
+  "at": "src/ui/Game.tsx:400"
  },
  {
   "id": "19a0064e",
   "zh": "人多",
-  "at": "src/ui/Game.tsx:384"
+  "at": "src/ui/Game.tsx:400"
  },
  {
   "id": "3947ffbb",
   "zh": "民心低",
-  "at": "src/ui/Game.tsx:385"
+  "at": "src/ui/Game.tsx:401"
  },
  {
   "id": "0f7bad0a",
   "zh": "民心高",
-  "at": "src/ui/Game.tsx:385"
+  "at": "src/ui/Game.tsx:401"
  },
  {
   "id": "c9d4f939",
   "zh": "交战",
-  "at": "src/ui/Game.tsx:386 src/ui/Panels.tsx:375 src/ui/Sheets.tsx:286"
+  "at": "src/ui/Game.tsx:402 src/ui/Panels.tsx:375 src/ui/Sheets.tsx:286"
  },
  {
   "id": "165a8bb4",
   "zh": "停战",
-  "at": "src/ui/Game.tsx:386 src/ui/Panels.tsx:585 src/ui/Sheets.tsx:286 src/ui/codex.ts:92"
+  "at": "src/ui/Game.tsx:402 src/ui/Panels.tsx:585 src/ui/Sheets.tsx:286 src/ui/codex.ts:92"
  },
  {
   "id": "c4fb03ce",
   "zh": "粮足（可养营数多）",
-  "at": "src/ui/Game.tsx:387"
+  "at": "src/ui/Game.tsx:403"
  },
  {
   "id": "48c0c555",
   "zh": "驻军缺粮",
-  "at": "src/ui/Game.tsx:387 src/ui/Panels.tsx:421"
+  "at": "src/ui/Game.tsx:403 src/ui/Panels.tsx:421"
  },
  {
   "id": "3d7fb988",
   "zh": "粮道被劫",
-  "at": "src/ui/Game.tsx:387"
+  "at": "src/ui/Game.tsx:403"
  },
  {
   "id": "c02eca8a",
   "zh": "本方商路",
-  "at": "src/ui/Game.tsx:388"
+  "at": "src/ui/Game.tsx:404"
  },
  {
   "id": "067c5ac2",
   "zh": "奇观",
-  "at": "src/ui/Game.tsx:388 src/ui/codex.ts:45"
+  "at": "src/ui/Game.tsx:404 src/ui/codex.ts:45"
  },
  {
   "id": "5fb61d5a",
   "zh": "攻下",
-  "at": "src/ui/Game.tsx:407"
+  "at": "src/ui/Game.tsx:423"
  },
  {
   "id": "5e8b931e",
   "zh": "{0}{1} · 季报",
-  "at": "src/ui/Game.tsx:412",
+  "at": "src/ui/Game.tsx:428",
   "args": [
    "d.era",
    "d.season"
@@ -70105,7 +70155,7 @@
  {
   "id": "de3ef967",
   "zh": "本季 {0}",
-  "at": "src/ui/Game.tsx:415",
+  "at": "src/ui/Game.tsx:431",
   "args": [
    "dq(k, total(fr[k]), true)"
   ]
@@ -70113,12 +70163,12 @@
  {
   "id": "36b31c71",
   "zh": "攻方",
-  "at": "src/ui/Game.tsx:427"
+  "at": "src/ui/Game.tsx:443"
  },
  {
   "id": "a7c16b67",
   "zh": "{0} {1}人",
-  "at": "src/ui/Game.tsx:427 src/ui/Panels.tsx:476",
+  "at": "src/ui/Game.tsx:443 src/ui/Panels.tsx:476",
   "args": [
    "char(st, b.att.general)?.name ?? '无主将'",
    "men(b.att.n)"
@@ -70127,12 +70177,12 @@
  {
   "id": "63a0e9b5",
   "zh": "战力",
-  "at": "src/ui/Game.tsx:427 src/ui/codex.ts:70"
+  "at": "src/ui/Game.tsx:443 src/ui/codex.ts:70"
  },
  {
   "id": "625d3cd0",
   "zh": "{0} 对 {1}",
-  "at": "src/ui/Game.tsx:427",
+  "at": "src/ui/Game.tsx:443",
   "args": [
    "Math.round(b.att.E * 10)",
    "Math.round(b.def.E * 10)"
@@ -70141,22 +70191,22 @@
  {
   "id": "5d7fd32e",
   "zh": "折损",
-  "at": "src/ui/Game.tsx:427"
+  "at": "src/ui/Game.tsx:443"
  },
  {
   "id": "02b83ec7",
   "zh": "对",
-  "at": "src/ui/Game.tsx:430"
+  "at": "src/ui/Game.tsx:446"
  },
  {
   "id": "f2c142f1",
   "zh": "查看经过",
-  "at": "src/ui/Game.tsx:431"
+  "at": "src/ui/Game.tsx:447"
  },
  {
   "id": "d9effcb9",
   "zh": "落成：{0}",
-  "at": "src/ui/Game.tsx:436",
+  "at": "src/ui/Game.tsx:452",
   "args": [
    "built.map((x, i) => <span key={i}>{i > 0 ? '、' : ''}<a class"
   ]
@@ -70164,17 +70214,17 @@
  {
   "id": "82943d87",
   "zh": "本季无事。",
-  "at": "src/ui/Game.tsx:439"
+  "at": "src/ui/Game.tsx:455"
  },
  {
   "id": "86a53247",
   "zh": "天下",
-  "at": "src/ui/Game.tsx:442 src/ui/codex.ts:6"
+  "at": "src/ui/Game.tsx:458 src/ui/codex.ts:6"
  },
  {
   "id": "74a726d2",
   "zh": "天下另有{0}处交兵。",
-  "at": "src/ui/Game.tsx:445",
+  "at": "src/ui/Game.tsx:461",
   "args": [
    "hz(others)"
   ]
@@ -70182,12 +70232,12 @@
  {
   "id": "e7ffa77b",
   "zh": "天下无事。",
-  "at": "src/ui/Game.tsx:446"
+  "at": "src/ui/Game.tsx:462"
  },
  {
   "id": "d492ed25",
   "zh": "读入上一季首日的自动存档。",
-  "at": "src/ui/Game.tsx:450"
+  "at": "src/ui/Game.tsx:466"
  },
  {
   "id": "1ae3b388",
@@ -70495,7 +70545,7 @@
  {
   "id": "cb368d14",
   "zh": "代价",
-  "at": "src/ui/Home.tsx:120 src/ui/tree/Page.tsx:247"
+  "at": "src/ui/Home.tsx:120 src/ui/tree/Page.tsx:250"
  },
  {
   "id": "4a4a8152",
@@ -70534,7 +70584,7 @@
  {
   "id": "9117609f",
   "zh": "遣媒",
-  "at": "src/ui/Home.tsx:160"
+  "at": "src/ui/Home.tsx:160 src/ui/teach/l_end.ts:13"
  },
  {
   "id": "fcafac31",
@@ -70734,6 +70784,11 @@
   "at": "src/ui/Late.tsx:97"
  },
  {
+  "id": "17ff416e",
+  "zh": "遣使招降",
+  "at": "src/ui/Late.tsx:97 src/ui/codex.ts:107"
+ },
+ {
   "id": "764f18bd",
   "zh": "{0}，季末判定",
   "at": "src/ui/Late.tsx:99",
@@ -70752,17 +70807,22 @@
  {
   "id": "d7f48a05",
   "zh": "放大",
-  "at": "src/ui/MapView.tsx:75 src/ui/tree/Page.tsx:168"
+  "at": "src/ui/MapView.tsx:75 src/ui/tree/Page.tsx:171"
  },
  {
   "id": "11f8516f",
   "zh": "缩小",
-  "at": "src/ui/MapView.tsx:76 src/ui/tree/Page.tsx:167"
+  "at": "src/ui/MapView.tsx:76 src/ui/tree/Page.tsx:170"
  },
  {
   "id": "3dc57282",
   "zh": "回到治所",
   "at": "src/ui/MapView.tsx:77"
+ },
+ {
+  "id": "407b75f1",
+  "zh": "官职",
+  "at": "src/ui/Offices.tsx:21 src/ui/codex.ts:122 src/ui/teach/l_home.ts:64"
  },
  {
   "id": "25147350",
@@ -70837,9 +70897,9 @@
   "at": "src/ui/Panels.tsx:30"
  },
  {
-  "id": "20abb695",
-  "zh": "部族",
-  "at": "src/ui/Panels.tsx:30 src/ui/Sheets.tsx:266 src/ui/codex.ts:98"
+  "id": "72807650",
+  "zh": "部落",
+  "at": "src/ui/Panels.tsx:30"
  },
  {
   "id": "8642a689",
@@ -70881,7 +70941,7 @@
  {
   "id": "57092306",
   "zh": "遣使招抚",
-  "at": "src/ui/Panels.tsx:84"
+  "at": "src/ui/Panels.tsx:84 src/ui/teach/l_state.ts:21"
  },
  {
   "id": "3929b6d2",
@@ -70907,7 +70967,7 @@
  {
   "id": "8ac29e99",
   "zh": "开关互市",
-  "at": "src/ui/Panels.tsx:102"
+  "at": "src/ui/Panels.tsx:102 src/ui/teach/l_state.ts:23"
  },
  {
   "id": "c055239d",
@@ -70933,7 +70993,7 @@
  {
   "id": "b4109e83",
   "zh": "借兵",
-  "at": "src/ui/Panels.tsx:104 src/ui/codex.ts:103"
+  "at": "src/ui/Panels.tsx:104 src/ui/codex.ts:103 src/ui/teach/l_state.ts:24"
  },
  {
   "id": "8f4184c0",
@@ -71032,7 +71092,7 @@
  {
   "id": "708e29d1",
   "zh": "遣使通好",
-  "at": "src/ui/Panels.tsx:139"
+  "at": "src/ui/Panels.tsx:139 src/ui/teach/l_state.ts:27"
  },
  {
   "id": "a851f78a",
@@ -71230,7 +71290,7 @@
  {
   "id": "52944236",
   "zh": "入城",
-  "at": "src/ui/Panels.tsx:215"
+  "at": "src/ui/Panels.tsx:215 src/ui/teach/l_home.ts:27"
  },
  {
   "id": "fc200f70",
@@ -71255,7 +71315,7 @@
  {
   "id": "666e3f7b",
   "zh": "赈济",
-  "at": "src/ui/Panels.tsx:230 src/ui/codex.ts:36"
+  "at": "src/ui/Panels.tsx:230 src/ui/codex.ts:36 src/ui/teach/l_home.ts:32"
  },
  {
   "id": "5455aadd",
@@ -71265,7 +71325,7 @@
  {
   "id": "810768df",
   "zh": "募民",
-  "at": "src/ui/Panels.tsx:231 src/ui/codex.ts:37"
+  "at": "src/ui/Panels.tsx:231 src/ui/codex.ts:37 src/ui/teach/l_home.ts:33"
  },
  {
   "id": "a91763cb",
@@ -71543,11 +71603,6 @@
   "at": "src/ui/Panels.tsx:308"
  },
  {
-  "id": "72807650",
-  "zh": "部落",
-  "at": "src/ui/Panels.tsx:308"
- },
- {
   "id": "7f7e7458",
   "zh": " · {0}{1}级",
   "at": "src/ui/Panels.tsx:308",
@@ -71641,15 +71696,6 @@
   ]
  },
  {
-  "id": "b79443f1",
-  "zh": "{0}{1}后成",
-  "at": "src/ui/Panels.tsx:350",
-  "args": [
-   "i ? '排队，' : ''",
-   "span(days[i])"
-  ]
- },
- {
   "id": "ec345d1e",
   "zh": "工期",
   "at": "src/ui/Panels.tsx:350"
@@ -71660,9 +71706,20 @@
   "at": "src/ui/Panels.tsx:350"
  },
  {
-  "id": "3c3b9f32",
-  "zh": "排队，",
-  "at": "src/ui/Panels.tsx:350"
+  "id": "f4a585b7",
+  "zh": "排队，{0}后成",
+  "at": "src/ui/Panels.tsx:350",
+  "args": [
+   "span(days[i])"
+  ]
+ },
+ {
+  "id": "d2c8d198",
+  "zh": "{0}后成",
+  "at": "src/ui/Panels.tsx:350",
+  "args": [
+   "span(days[i])"
+  ]
  },
  {
   "id": "9e6769e5",
@@ -71675,7 +71732,7 @@
  {
   "id": "4f857498",
   "zh": "赶工",
-  "at": "src/ui/Panels.tsx:351"
+  "at": "src/ui/Panels.tsx:351 src/ui/teach/l_home.ts:26"
  },
  {
   "id": "49533a3a",
@@ -71708,7 +71765,7 @@
  {
   "id": "74d14e78",
   "zh": "托付营建",
-  "at": "src/ui/Panels.tsx:365 src/ui/codex.ts:47"
+  "at": "src/ui/Panels.tsx:365 src/ui/codex.ts:47 src/ui/teach/l_home.ts:30"
  },
  {
   "id": "442a1071",
@@ -71788,7 +71845,7 @@
  {
   "id": "7a56c6a9",
   "zh": "进攻",
-  "at": "src/ui/Panels.tsx:398"
+  "at": "src/ui/Panels.tsx:398 src/ui/teach/l_war.ts:27"
  },
  {
   "id": "59446786",
@@ -71844,7 +71901,7 @@
  {
   "id": "ef6c8da9",
   "zh": "改为固守",
-  "at": "src/ui/Panels.tsx:424"
+  "at": "src/ui/Panels.tsx:424 src/ui/teach/l_war.ts:39"
  },
  {
   "id": "aee14bcb",
@@ -71964,7 +72021,7 @@
  {
   "id": "ba8f4f68",
   "zh": "合兵",
-  "at": "src/ui/Panels.tsx:458"
+  "at": "src/ui/Panels.tsx:458 src/ui/teach/l_war.ts:25"
  },
  {
   "id": "c467bcb0",
@@ -72025,7 +72082,7 @@
  {
   "id": "7a3bf42a",
   "zh": "补满",
-  "at": "src/ui/Panels.tsx:466 src/ui/Systems.tsx:219"
+  "at": "src/ui/Panels.tsx:466 src/ui/Systems.tsx:219 src/ui/teach/l_war.ts:26"
  },
  {
   "id": "fa52589d",
@@ -72112,7 +72169,7 @@
  {
   "id": "8b8e7aba",
   "zh": "合郡动工",
-  "at": "src/ui/Panels.tsx:524"
+  "at": "src/ui/Panels.tsx:524 src/ui/teach/l_home.ts:35"
  },
  {
   "id": "9cf19b35",
@@ -72163,13 +72220,16 @@
   "at": "src/ui/Panels.tsx:531"
  },
  {
-  "id": "ef20a953",
-  "zh": "· 治所",
-  "at": "src/ui/Panels.tsx:565"
+  "id": "55638b04",
+  "zh": "（{0} 岁） · 治所 ",
+  "at": "src/ui/Panels.tsx:565",
+  "args": [
+   "ageOf(st, ruler)"
+  ]
  },
  {
-  "id": "32a6a101",
-  "zh": "岁）",
+  "id": "7b9948ac",
+  "zh": "治所 ",
   "at": "src/ui/Panels.tsx:565"
  },
  {
@@ -72360,7 +72420,7 @@
  {
   "id": "11eb52e3",
   "zh": "宣战",
-  "at": "src/ui/Panels.tsx:599 src/ui/codex.ts:85"
+  "at": "src/ui/Panels.tsx:599 src/ui/codex.ts:85 src/ui/teach/l_war.ts:57"
  },
  {
   "id": "ec0ba449",
@@ -72409,7 +72469,7 @@
  {
   "id": "4d195159",
   "zh": "议和",
-  "at": "src/ui/Panels.tsx:602 src/ui/codex.ts:87"
+  "at": "src/ui/Panels.tsx:602 src/ui/codex.ts:87 src/ui/teach/l_war.ts:68"
  },
  {
   "id": "c9b567e1",
@@ -72419,7 +72479,7 @@
  {
   "id": "9ca0e7da",
   "zh": "赠礼",
-  "at": "src/ui/Panels.tsx:605 src/ui/codex.ts:94"
+  "at": "src/ui/Panels.tsx:605 src/ui/codex.ts:94 src/ui/teach/l_state.ts:17"
  },
  {
   "id": "eb61872d",
@@ -72543,7 +72603,7 @@
  {
   "id": "5574864d",
   "zh": "提出和约",
-  "at": "src/ui/Panels.tsx:667"
+  "at": "src/ui/Panels.tsx:667 src/ui/teach/l_war.ts:70"
  },
  {
   "id": "afb80736",
@@ -72563,7 +72623,7 @@
  {
   "id": "130448bc",
   "zh": "暂停",
-  "at": "src/ui/Prefs.tsx:65 src/ui/clock.tsx:190"
+  "at": "src/ui/Prefs.tsx:65 src/ui/clock.tsx:190 src/ui/teach/l_basic.ts:52"
  },
  {
   "id": "75e42871",
@@ -72583,7 +72643,7 @@
  {
   "id": "e30bed4e",
   "zh": "战前军议",
-  "at": "src/ui/Prefs.tsx:70 src/ui/codex.ts:155"
+  "at": "src/ui/Prefs.tsx:70 src/ui/codex.ts:155 src/ui/teach/l_war.ts:30"
  },
  {
   "id": "42289d95",
@@ -72852,7 +72912,7 @@
  {
   "id": "829ce207",
   "zh": "营建",
-  "at": "src/ui/Sheets.tsx:157 src/ui/Tutorial.tsx:33 src/ui/codex.ts:35"
+  "at": "src/ui/Sheets.tsx:157 src/ui/codex.ts:35"
  },
  {
   "id": "8de6a65f",
@@ -72908,7 +72968,7 @@
  {
   "id": "77f80312",
   "zh": "宴饮群臣",
-  "at": "src/ui/Sheets.tsx:208 src/ui/codex.ts:123"
+  "at": "src/ui/Sheets.tsx:208 src/ui/codex.ts:123 src/ui/teach/l_home.ts:65"
  },
  {
   "id": "b36cd9ec",
@@ -73067,6 +73127,11 @@
   "at": "src/ui/Sheets.tsx:266 src/ui/codex.ts:99"
  },
  {
+  "id": "20abb695",
+  "zh": "部族",
+  "at": "src/ui/Sheets.tsx:266 src/ui/codex.ts:98"
+ },
+ {
   "id": "50288c57",
   "zh": "使者在途，{0} 季后归",
   "at": "src/ui/Sheets.tsx:276",
@@ -73202,7 +73267,7 @@
  {
   "id": "4eba8384",
   "zh": "进位",
-  "at": "src/ui/Sheets.tsx:366"
+  "at": "src/ui/Sheets.tsx:366 src/ui/teach/l_end.ts:36"
  },
  {
   "id": "ff5c4bea",
@@ -73298,7 +73363,7 @@
   "zh": "膝下：{0}",
   "at": "src/ui/Sheets.tsx:375",
   "args": [
-   "kids.map((c) => <a key={c.id} onClick={() => onChar(c.id)}>{"
+   "kids.map((c, i) => <Fragment key={c.id}>{i ? '、' : ''}<a onC"
   ]
  },
  {
@@ -73314,7 +73379,7 @@
  {
   "id": "22e69989",
   "zh": "天子",
-  "at": "src/ui/Sheets.tsx:384 src/ui/codex.ts:151"
+  "at": "src/ui/Sheets.tsx:384 src/ui/codex.ts:151 src/ui/teach/l_end.ts:38"
  },
  {
   "id": "c9226a88",
@@ -73322,11 +73387,19 @@
   "at": "src/ui/Sheets.tsx:385"
  },
  {
+  "id": "b6228d7e",
+  "zh": "汉帝在本方控制下（{0}）。",
+  "at": "src/ui/Sheets.tsx:385",
+  "args": [
+   "county(st, String(st.flags.emperorAt ?? 'yingchuan')).name"
+  ]
+ },
+ {
   "id": "d08649e7",
   "zh": "汉帝在{0}控制下（{1}）。",
   "at": "src/ui/Sheets.tsx:385",
   "args": [
-   "emp === me ? '本方' : facName(st, emp)",
+   "facName(st, emp)",
    "county(st, String(st.flags.emperorAt ?? 'yingchuan')).name"
   ]
  },
@@ -73346,7 +73419,7 @@
  {
   "id": "4899b8d6",
   "zh": "附庸",
-  "at": "src/ui/Sheets.tsx:389 src/ui/codex.ts:108"
+  "at": "src/ui/Sheets.tsx:389 src/ui/codex.ts:108 src/ui/teach/l_end.ts:39"
  },
  {
   "id": "72b2f32b",
@@ -73360,11 +73433,6 @@
   "id": "20f3792a",
   "zh": "郡）",
   "at": "src/ui/Sheets.tsx:391"
- },
- {
-  "id": "62ac8b21",
-  "zh": "劝",
-  "at": "src/ui/Sheets.tsx:392"
  },
  {
   "id": "d8062881",
@@ -73387,7 +73455,7 @@
  {
   "id": "b44a85fa",
   "zh": "迁都",
-  "at": "src/ui/Sheets.tsx:396 src/ui/codex.ts:33"
+  "at": "src/ui/Sheets.tsx:396 src/ui/codex.ts:33 src/ui/teach/l_end.ts:40"
  },
  {
   "id": "80b79fce",
@@ -73449,11 +73517,6 @@
   "at": "src/ui/Sound.tsx:33"
  },
  {
-  "id": "dcf3d0d5",
-  "zh": "研究「",
-  "at": "src/ui/Systems.tsx:44"
- },
- {
   "id": "72168b66",
   "zh": "· 每季",
   "at": "src/ui/Systems.tsx:44"
@@ -73466,6 +73529,11 @@
  {
   "id": "0bdef6ee",
   "zh": "个月",
+  "at": "src/ui/Systems.tsx:44"
+ },
+ {
+  "id": "dcf3d0d5",
+  "zh": "研究「",
   "at": "src/ui/Systems.tsx:44"
  },
  {
@@ -73491,14 +73559,14 @@
   ]
  },
  {
-  "id": "dae828fe",
-  "zh": "第",
-  "at": "src/ui/Systems.tsx:71"
- },
- {
-  "id": "c861037f",
-  "zh": "级 ·",
-  "at": "src/ui/Systems.tsx:71"
+  "id": "fc053930",
+  "zh": " · {0}第{1}级 · {2} 年 ",
+  "at": "src/ui/Systems.tsx:71",
+  "args": [
+   "BRANCH_NAME[pk.branch]",
+   "hz(pk.tier)",
+   "pk.year"
+  ]
  },
  {
   "id": "1c7c7992",
@@ -73605,7 +73673,7 @@
  {
   "id": "f9e75df1",
   "zh": "编制",
-  "at": "src/ui/Systems.tsx:159 src/ui/codex.ts:66"
+  "at": "src/ui/Systems.tsx:159 src/ui/codex.ts:66 src/ui/teach/l_war.ts:20"
  },
  {
   "id": "fd60f7ba",
@@ -73653,7 +73721,7 @@
  {
   "id": "37afbfb8",
   "zh": "花费",
-  "at": "src/ui/Systems.tsx:203 src/ui/tree/Page.tsx:226"
+  "at": "src/ui/Systems.tsx:203 src/ui/tree/Page.tsx:229"
  },
  {
   "id": "c84a9d44",
@@ -73711,14 +73779,19 @@
   "at": "src/ui/Title.tsx:120"
  },
  {
+  "id": "1bcd4c43",
+  "zh": "初次游玩，宜由此开始",
+  "at": "src/ui/Title.tsx:130"
+ },
+ {
   "id": "a2cb785e",
   "zh": "继续棋局",
-  "at": "src/ui/Title.tsx:131"
+  "at": "src/ui/Title.tsx:133"
  },
  {
   "id": "d159a330",
   "zh": "{0} · {1} · 第 {2} 季",
-  "at": "src/ui/Title.tsx:131",
+  "at": "src/ui/Title.tsx:133",
   "args": [
    "scenarioById(sv!.scenario).title.replace(/（.*）/, '')",
    "sv!.facs[sv!.player]?.name ?? ''",
@@ -73728,27 +73801,17 @@
  {
   "id": "c29fa927",
   "zh": "新开一局",
-  "at": "src/ui/Title.tsx:132"
+  "at": "src/ui/Title.tsx:134"
  },
  {
   "id": "c05c55b8",
   "zh": "读取存档",
-  "at": "src/ui/Title.tsx:133"
- },
- {
-  "id": "0de9c550",
-  "zh": "新手教程",
-  "at": "src/ui/Title.tsx:134"
- },
- {
-  "id": "4380f0d4",
-  "zh": "中平元年 · 扮演刘备",
-  "at": "src/ui/Title.tsx:134"
+  "at": "src/ui/Title.tsx:135"
  },
  {
   "id": "b0a089e6",
   "zh": "公元一八四 — 二八〇 · {0}",
-  "at": "src/ui/Title.tsx:148",
+  "at": "src/ui/Title.tsx:150",
   "args": [
    "VERSION"
   ]
@@ -73756,87 +73819,87 @@
  {
   "id": "abded80c",
   "zh": "易",
-  "at": "src/ui/Title.tsx:155"
+  "at": "src/ui/Title.tsx:157"
  },
  {
   "id": "0869071c",
   "zh": "中",
-  "at": "src/ui/Title.tsx:155"
+  "at": "src/ui/Title.tsx:157"
  },
  {
   "id": "ed2da649",
   "zh": "难",
-  "at": "src/ui/Title.tsx:155"
+  "at": "src/ui/Title.tsx:157"
  },
  {
   "id": "b50036c0",
   "zh": "汉地",
-  "at": "src/ui/Title.tsx:158"
+  "at": "src/ui/Title.tsx:160"
  },
  {
   "id": "88e5649d",
   "zh": "海东",
-  "at": "src/ui/Title.tsx:159"
+  "at": "src/ui/Title.tsx:161"
  },
  {
   "id": "e2ca054c",
   "zh": "倭地诸国共立女王，狗奴国不服；三韩诸国相互兼并；高句丽与夫余据守北方山林。",
-  "at": "src/ui/Title.tsx:159"
+  "at": "src/ui/Title.tsx:161"
  },
  {
   "id": "d74d407d",
   "zh": "乌孙、康居逐水草而居，西域三十六国各据绿洲，东西商队往来其间。",
-  "at": "src/ui/Title.tsx:160"
+  "at": "src/ui/Title.tsx:162"
  },
  {
   "id": "88fa49f3",
   "zh": "扶南造船长八九丈，林邑新近自象林县自立，顿逊市集每日聚集万余人。",
-  "at": "src/ui/Title.tsx:161"
+  "at": "src/ui/Title.tsx:163"
  },
  {
   "id": "de285d8c",
   "zh": "贵霜国势渐衰，塞种与百乘争夺德干，泰米尔三王交战不断。",
-  "at": "src/ui/Title.tsx:162"
+  "at": "src/ui/Title.tsx:164"
  },
  {
   "id": "510024e3",
   "zh": "西海",
-  "at": "src/ui/Title.tsx:163 src/ui/map/scenery.tsx:10"
+  "at": "src/ui/Title.tsx:165 src/ui/map/scenery.tsx:10"
  },
  {
   "id": "962c49b4",
   "zh": "日耳曼诸部威胁罗马边境，法尔斯的祭司家族渐成安息之患，红海两岸诸王争雄。",
-  "at": "src/ui/Title.tsx:163"
+  "at": "src/ui/Title.tsx:165"
  },
  {
   "id": "9057b8e1",
   "zh": "康茂德在位，亲自入竞技场斗兽，元老院与皇帝不和。",
-  "at": "src/ui/Title.tsx:165"
+  "at": "src/ui/Title.tsx:167"
  },
  {
   "id": "35bb71b6",
   "zh": "康茂德施政日益失常，诸行省统帅各拥重兵。",
-  "at": "src/ui/Title.tsx:165"
+  "at": "src/ui/Title.tsx:167"
  },
  {
   "id": "c1532955",
   "zh": "塞维鲁攻陷泰西封，设美索不达米亚行省。",
-  "at": "src/ui/Title.tsx:165"
+  "at": "src/ui/Title.tsx:167"
  },
  {
   "id": "11d02415",
   "zh": "返回",
-  "at": "src/ui/Title.tsx:203"
+  "at": "src/ui/Title.tsx:205"
  },
  {
   "id": "3cb9e23a",
   "zh": "择主",
-  "at": "src/ui/Title.tsx:204"
+  "at": "src/ui/Title.tsx:206"
  },
  {
   "id": "3774cdda",
   "zh": "{0} 郡",
-  "at": "src/ui/Title.tsx:221",
+  "at": "src/ui/Title.tsx:223",
   "args": [
    "f.n"
   ]
@@ -73844,7 +73907,7 @@
  {
   "id": "182ac8b4",
   "zh": "{0} 城",
-  "at": "src/ui/Title.tsx:221",
+  "at": "src/ui/Title.tsx:223",
   "args": [
    "f.sites"
   ]
@@ -73852,27 +73915,27 @@
  {
   "id": "471c7b46",
   "zh": "选",
-  "at": "src/ui/Title.tsx:223"
+  "at": "src/ui/Title.tsx:225"
  },
  {
   "id": "e5e7684f",
   "zh": "。朝廷将领，以讨贼立功受封",
-  "at": "src/ui/Title.tsx:232"
+  "at": "src/ui/Title.tsx:234"
  },
  {
   "id": "c4821fd4",
   "zh": "。依附他人，暂无城池",
-  "at": "src/ui/Title.tsx:232"
+  "at": "src/ui/Title.tsx:234"
  },
  {
   "id": "1778e05a",
   "zh": "。志在",
-  "at": "src/ui/Title.tsx:232"
+  "at": "src/ui/Title.tsx:234"
  },
  {
   "id": "c7e57ca3",
   "zh": "郡 {0}",
-  "at": "src/ui/Title.tsx:234",
+  "at": "src/ui/Title.tsx:236",
   "args": [
    "cur.n"
   ]
@@ -73880,7 +73943,7 @@
  {
   "id": "97ff85f4",
   "zh": "城 {0}",
-  "at": "src/ui/Title.tsx:234",
+  "at": "src/ui/Title.tsx:236",
   "args": [
    "cur.sites"
   ]
@@ -73888,7 +73951,7 @@
  {
   "id": "dad8081a",
   "zh": "兵 {0}",
-  "at": "src/ui/Title.tsx:235",
+  "at": "src/ui/Title.tsx:237",
   "args": [
    "men(st.armies.filter((x) => x.fac === cur.id).reduce((t, x) "
   ]
@@ -73896,7 +73959,7 @@
  {
   "id": "1c0d5148",
   "zh": "粮 {0}",
-  "at": "src/ui/Title.tsx:236 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
+  "at": "src/ui/Title.tsx:238 src/ui/clock.tsx:53 src/ui/tree/Page.tsx:30",
   "args": [
    "q('grain', cur.grain)"
   ]
@@ -73904,7 +73967,7 @@
  {
   "id": "1f406620",
   "zh": "起步 {0}",
-  "at": "src/ui/Title.tsx:236",
+  "at": "src/ui/Title.tsx:238",
   "args": [
    "DIFF_NAME[cur.diff]"
   ]
@@ -73912,7 +73975,7 @@
  {
   "id": "2e0376fa",
   "zh": "开局 ›",
-  "at": "src/ui/Title.tsx:238"
+  "at": "src/ui/Title.tsx:240"
  },
  {
   "id": "6431bc8c",
@@ -74046,7 +74109,7 @@
  {
   "id": "3f507d5a",
   "zh": "奇观与古迹",
-  "at": "src/ui/Trade.tsx:82"
+  "at": "src/ui/Trade.tsx:82 src/ui/teach/l_state.ts:63"
  },
  {
   "id": "b756c2c9",
@@ -74112,191 +74175,6 @@
   "id": "f221cbdf",
   "zh": "此城营建已排满",
   "at": "src/ui/Trade.tsx:110"
- },
- {
-  "id": "89f1b25f",
-  "zh": "桃园结义",
-  "at": "src/ui/Tutorial.tsx:21"
- },
- {
-  "id": "67332383",
-  "zh": "刘备，涿郡人，自称中山靖王之后。黄巾起事，刘备与关羽、张飞结为兄弟，率乡勇数百投校尉邹靖。教程共十七步，依次介绍资源、人物、出兵与营建，可随时跳过。",
-  "at": "src/ui/Tutorial.tsx:21"
- },
- {
-  "id": "c5ca3950",
-  "zh": "资源",
-  "at": "src/ui/Tutorial.tsx:22 src/ui/codex.ts:6"
- },
- {
-  "id": "19cf6b17",
-  "zh": "顶栏列出粮、钱、兵源、名望等资源，小字为每季增减。点击粮可查看收支明细。长按（电脑上为悬停）任何文字、数字或图标均可显示说明。",
-  "at": "src/ui/Tutorial.tsx:22"
- },
- {
-  "id": "ecd16e3d",
-  "zh": "朝廷供给",
-  "at": "src/ui/Tutorial.tsx:23"
- },
- {
-  "id": "1cd17b1a",
-  "zh": "开局时没有领地，粮草与军饷由朝廷供给。取得郡县后可自行征收赋税。点击空白处关闭明细。",
-  "at": "src/ui/Tutorial.tsx:23"
- },
- {
-  "id": "62700c74",
-  "zh": "点击左下角的「人」，查看麾下人物。",
-  "at": "src/ui/Tutorial.tsx:24"
- },
- {
-  "id": "84ed265e",
-  "zh": "点击关羽，打开人物卡。",
-  "at": "src/ui/Tutorial.tsx:25"
- },
- {
-  "id": "76300ac2",
-  "zh": "能力依据",
-  "at": "src/ui/Tutorial.tsx:26"
- },
- {
-  "id": "a80e54cc",
-  "zh": "统、武、谋、政四项满分 20。《三国志》有传者上限为 20，仅散见于史籍者为 18，《三国演义》虚构者为 17；19 以上须正史有传且在《演义》中地位突出。关闭人物卡与名册后继续。",
-  "at": "src/ui/Tutorial.tsx:26"
- },
- {
-  "id": "104fda22",
-  "zh": "选中军团",
-  "at": "src/ui/Tutorial.tsx:27"
- },
- {
-  "id": "0d5be2b0",
-  "zh": "涿郡的军旗为本方军团，由关羽统领。点击军旗将其选中。",
-  "at": "src/ui/Tutorial.tsx:27"
- },
- {
-  "id": "5d74d88d",
-  "zh": "进攻广阳",
-  "at": "src/ui/Tutorial.tsx:28"
- },
- {
-  "id": "aee619e2",
-  "zh": "东面的广阳由黄巾将领程远志占据。选中军团后，可移往之处标绿，可进攻之处标红，右侧显示双方战力，宜在“本军占优”时出兵。点击广阳下令进攻。",
-  "at": "src/ui/Tutorial.tsx:28"
- },
- {
-  "id": "053483de",
-  "zh": "推进时间",
-  "at": "src/ui/Tutorial.tsx:29"
- },
- {
-  "id": "4b0294ac",
-  "zh": "点击右下角的“推进”，时间逐日流逝，可随时暂停。军团行军抵达后开始攻城。",
-  "at": "src/ui/Tutorial.tsx:29"
- },
- {
-  "id": "9680fe5a",
-  "zh": "攻城与战报",
-  "at": "src/ui/Tutorial.tsx:30"
- },
- {
-  "id": "85d22b70",
-  "zh": "每十天攻城一次，攻方占优时累积围城进度，满 100% 即告攻克。战报列出双方兵力、战力与折损。城墙可减少守军损失，一季之内未必能够攻克。",
-  "at": "src/ui/Tutorial.tsx:30"
- },
- {
-  "id": "540332e0",
-  "zh": "取得首处领地",
-  "at": "src/ui/Tutorial.tsx:31"
- },
- {
-  "id": "a88dc766",
-  "zh": "继续进攻，直至取得首处领地；士气过低时应休整。朝廷的邹靖部亦在涿郡，将一同进兵。久攻不下时可跳过此步。",
-  "at": "src/ui/Tutorial.tsx:31"
- },
- {
-  "id": "aa6a118e",
-  "zh": "领地",
-  "at": "src/ui/Tutorial.tsx:32"
- },
- {
-  "id": "69151edd",
-  "zh": "点击已取得的领地，打开郡县面板。",
-  "at": "src/ui/Tutorial.tsx:32"
- },
- {
-  "id": "ea4bb69c",
-  "zh": "每处领地有一座城与六块土地。面板下方可开垦农田、牧场，或修建城墙、军营。所选项目由本地之工逐步完成，亦可花钱赶工。",
-  "at": "src/ui/Tutorial.tsx:33"
- },
- {
-  "id": "eef5d050",
-  "zh": "无主之城",
-  "at": "src/ui/Tutorial.tsx:34"
- },
- {
-  "id": "f4527f81",
-  "zh": "部分城池无主，塞外亦有自立的部族。与本方接壤者可“遣使招抚”，花费名望与钱，季末判定；亦可直接出兵。名望与州中民望越高，胜算越大。",
-  "at": "src/ui/Tutorial.tsx:34"
- },
- {
-  "id": "8ca3f033",
-  "zh": "此后事件按史实展开：184 年秋张角病死，冬有凉州之乱，次年春朝廷论功行赏，按战功授予一至四处领地，地点可自行选择。此后不再有直接授予城池的事件，事件只提供内应、出兵名义、援兵与人物等机会。",
-  "at": "src/ui/Tutorial.tsx:35"
- },
- {
-  "id": "0e765b61",
-  "zh": "失去城池之后",
-  "at": "src/ui/Tutorial.tsx:36"
- },
- {
-  "id": "7054120f",
-  "zh": "没有城池时仍可继续游戏。在其他势力的面板中选择“投奔”，可借边城屯兵并承担差事；名望与兵马充足后，可辞行、自立或反客为主。190 年春董卓专权、关东起兵，天下分裂，届时刘备自立一方。",
-  "at": "src/ui/Tutorial.tsx:36"
- },
- {
-  "id": "f77d0876",
-  "zh": "教程结束",
-  "at": "src/ui/Tutorial.tsx:37"
- },
- {
-  "id": "b88f755b",
-  "zh": "左下角「政」「军」「人」「略」四组收录各页面，左上角的提醒图标标示待处理事项；长按文字可查看说明，典籍收录全部词条。",
-  "at": "src/ui/Tutorial.tsx:37"
- },
- {
-  "id": "2857a370",
-  "zh": "开始游戏",
-  "at": "src/ui/Tutorial.tsx:37"
- },
- {
-  "id": "836ed863",
-  "zh": "教程：请先处理当前事件",
-  "at": "src/ui/Tutorial.tsx:70"
- },
- {
-  "id": "96381ddc",
-  "zh": "教程 {0}/{1}：{2}（点击展开）",
-  "at": "src/ui/Tutorial.tsx:72",
-  "args": [
-   "i + 1",
-   "STEPS.length",
-   "step.t"
-  ]
- },
- {
-  "id": "3eb4f886",
-  "zh": "跳过教程",
-  "at": "src/ui/Tutorial.tsx:80"
- },
- {
-  "id": "5d581564",
-  "zh": "收起",
-  "at": "src/ui/Tutorial.tsx:81 src/ui/tree/Page.tsx:263"
- },
- {
-  "id": "40e9fe56",
-  "zh": "跳过此步",
-  "at": "src/ui/Tutorial.tsx:82"
  },
  {
   "id": "6920d9f8",
@@ -74464,7 +74342,7 @@
  {
   "id": "acc3a4f5",
   "zh": "推进至下一事件",
-  "at": "src/ui/clock.tsx:188"
+  "at": "src/ui/clock.tsx:188 src/ui/teach/l_basic.ts:54"
  },
  {
   "id": "5c3fdb85",
@@ -74494,12 +74372,17 @@
  {
   "id": "d681c6b0",
   "zh": "推进",
-  "at": "src/ui/clock.tsx:192"
+  "at": "src/ui/clock.tsx:192 src/ui/teach/l_basic.ts:51"
  },
  {
   "id": "f1af4b37",
   "zh": "已暂停，可下令",
   "at": "src/ui/clock.tsx:192"
+ },
+ {
+  "id": "c5ca3950",
+  "zh": "资源",
+  "at": "src/ui/codex.ts:6"
  },
  {
   "id": "2fae07e2",
@@ -74644,7 +74527,7 @@
  {
   "id": "4bbd9438",
   "zh": "粜籴",
-  "at": "src/ui/codex.ts:38"
+  "at": "src/ui/codex.ts:38 src/ui/teach/l_home.ts:39"
  },
  {
   "id": "edce1d79",
@@ -74704,7 +74587,7 @@
  {
   "id": "20cb2816",
   "zh": "自动营建",
-  "at": "src/ui/codex.ts:46"
+  "at": "src/ui/codex.ts:46 src/ui/teach/l_home.ts:40"
  },
  {
   "id": "d4ed9c6f",
@@ -74754,7 +74637,7 @@
  {
   "id": "c5df8a63",
   "zh": "互斥任务",
-  "at": "src/ui/codex.ts:56 src/ui/tree/Page.tsx:249 src/ui/tree/bits.tsx:14"
+  "at": "src/ui/codex.ts:56 src/ui/tree/Page.tsx:252 src/ui/tree/bits.tsx:14"
  },
  {
   "id": "94f4cedd",
@@ -74904,7 +74787,7 @@
  {
   "id": "67c7b0e6",
   "zh": "远行",
-  "at": "src/ui/codex.ts:80"
+  "at": "src/ui/codex.ts:80 src/ui/teach/l_war.ts:37"
  },
  {
   "id": "1c1f76b8",
@@ -74934,7 +74817,7 @@
  {
   "id": "0b6ebc8f",
   "zh": "出师之名",
-  "at": "src/ui/codex.ts:86"
+  "at": "src/ui/codex.ts:86 src/ui/teach/l_war.ts:56"
  },
  {
   "id": "8970b6e2",
@@ -75034,7 +74917,7 @@
  {
   "id": "c28c830a",
   "zh": "煽动",
-  "at": "src/ui/codex.ts:104"
+  "at": "src/ui/codex.ts:104 src/ui/teach/l_state.ts:25"
  },
  {
   "id": "7b83726c",
@@ -75122,13 +75005,13 @@
   "at": "src/ui/codex.ts:118"
  },
  {
-  "id": "d9d95f40",
-  "zh": "主公、主将、太守、军师、长史，以及[[office2|官署]]所设各职。无职务者标为“[[idle|赋闲]]”。",
+  "id": "9ca458e6",
+  "zh": "主公、主将、太守、军师、长史，以及[[office2|官职]]所设各职。无职务者标为“[[idle|赋闲]]”。",
   "at": "src/ui/codex.ts:118"
  },
  {
-  "id": "86c67f0b",
-  "zh": "在本方而无职务，可任主将、太守、军师、长史或[[office2|官署]]之职。",
+  "id": "4eba7639",
+  "zh": "在本方而无职务，可任主将、太守、军师、长史或[[office2|官职]]之职。",
   "at": "src/ui/codex.ts:119"
  },
  {
@@ -75169,7 +75052,7 @@
  {
   "id": "c1a14f1c",
   "zh": "献策",
-  "at": "src/ui/codex.ts:127"
+  "at": "src/ui/codex.ts:127 src/ui/teach/l_end.ts:25"
  },
  {
   "id": "238d9ab5",
@@ -75329,7 +75212,7 @@
  {
   "id": "c3158a9f",
   "zh": "国之大役",
-  "at": "src/ui/codex.ts:156"
+  "at": "src/ui/codex.ts:156 src/ui/teach/l_end.ts:53"
  },
  {
   "id": "af3dffd0",
@@ -75389,7 +75272,7 @@
  {
   "id": "ed258be2",
   "zh": "地图模式",
-  "at": "src/ui/codex.ts:162"
+  "at": "src/ui/codex.ts:162 src/ui/teach/l_basic.ts:37"
  },
  {
   "id": "ecfd8637",
@@ -75894,22 +75777,3159 @@
  {
   "id": "faf6925d",
   "zh": "出城",
-  "at": "src/ui/scene/CityScene.tsx:192"
+  "at": "src/ui/scene/CityScene.tsx:192 src/ui/teach/l_home.ts:28"
+ },
+ {
+  "id": "7d2dca83",
+  "zh": "点击",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "580912fd",
+  "zh": "点按",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "f4121511",
+  "zh": "双击",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "d8b1e3aa",
+  "zh": "悬停",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "f7a4172c",
+  "zh": "长按",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "70b20820",
+  "zh": "选择",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "4f738f87",
+  "zh": "拖动",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "06de746a",
+  "zh": "滚轮",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "21f772c4",
+  "zh": "双指",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "e8850440",
+  "zh": "输入",
+  "at": "src/ui/teach/Coach.tsx:24"
+ },
+ {
+  "id": "db1bcb22",
+  "zh": "第{0}课",
+  "at": "src/ui/teach/Coach.tsx:166",
+  "args": [
+   "hz(no)"
+  ]
+ },
+ {
+  "id": "33246f6a",
+  "zh": "完成",
+  "at": "src/ui/teach/Coach.tsx:166"
+ },
+ {
+  "id": "abd9a901",
+  "zh": "约{0}分钟",
+  "at": "src/ui/teach/Coach.tsx:166 src/ui/teach/List.tsx:17",
+  "args": [
+   "hz(L.min)"
+  ]
+ },
+ {
+  "id": "2084016d",
+  "zh": "教学局据中平元年（184 年）春的幽州布置，城池归属与四邻关系另有安排，与史实不同，亦不影响正式存档。",
+  "at": "src/ui/teach/Coach.tsx:169"
+ },
+ {
+  "id": "46456ef4",
+  "zh": "返回标题",
+  "at": "src/ui/teach/Coach.tsx:171"
+ },
+ {
+  "id": "cb8b39aa",
+  "zh": "下一课：{0}",
+  "at": "src/ui/teach/Coach.tsx:176",
+  "args": [
+   "next.name"
+  ]
+ },
+ {
+  "id": "3137bc89",
+  "zh": "时间推进中，办妥后自动暂停。",
+  "at": "src/ui/teach/Coach.tsx:184"
+ },
+ {
+  "id": "5d581564",
+  "zh": "收起",
+  "at": "src/ui/teach/Coach.tsx:191 src/ui/tree/Page.tsx:266"
+ },
+ {
+  "id": "e99b48a2",
+  "zh": "已完成",
+  "at": "src/ui/teach/Coach.tsx:193 src/ui/teach/List.tsx:17 src/ui/tree/Page.tsx:27"
+ },
+ {
+  "id": "042b61b6",
+  "zh": "标示的位置暂时不可用，可跳过此步或重做本课。",
+  "at": "src/ui/teach/Coach.tsx:193"
+ },
+ {
+  "id": "75ef1241",
+  "zh": "上一步",
+  "at": "src/ui/teach/Coach.tsx:195"
+ },
+ {
+  "id": "a3f7210a",
+  "zh": "正在操作",
+  "at": "src/ui/teach/Coach.tsx:196"
+ },
+ {
+  "id": "9436d823",
+  "zh": "代为操作",
+  "at": "src/ui/teach/Coach.tsx:196"
+ },
+ {
+  "id": "40e9fe56",
+  "zh": "跳过此步",
+  "at": "src/ui/teach/Coach.tsx:198"
+ },
+ {
+  "id": "5d83cfa9",
+  "zh": "完成本课",
+  "at": "src/ui/teach/Coach.tsx:198"
+ },
+ {
+  "id": "ea0ef2ae",
+  "zh": "下一步",
+  "at": "src/ui/teach/Coach.tsx:198"
+ },
+ {
+  "id": "17d27a20",
+  "zh": "进行中，第 {0} 步",
+  "at": "src/ui/teach/List.tsx:17",
+  "args": [
+   "Math.max(1, (at ?? 0) + 1)"
+  ]
+ },
+ {
+  "id": "e3fda2cc",
+  "zh": "共{0}课，可依次学习，亦可单独选择。各课均从预设局面开始，不影响正式存档。",
+  "at": "src/ui/teach/List.tsx:26",
+  "args": [
+   "hz(LESSONS.length)"
+  ]
+ },
+ {
+  "id": "10b83831",
+  "zh": "已完成 {0}/{1}",
+  "at": "src/ui/teach/List.tsx:27",
+  "args": [
+   "LESSONS.filter((x) => done.has(x.id)).length",
+   "LESSONS.length"
+  ]
+ },
+ {
+  "id": "6b9cb7cc",
+  "zh": "基础课目",
+  "at": "src/ui/teach/List.tsx:32"
+ },
+ {
+  "id": "10772775",
+  "zh": "进阶课目",
+  "at": "src/ui/teach/List.tsx:33"
+ },
+ {
+  "id": "10663fca",
+  "zh": "点击「×」关闭当前页面，返回教程所在位置。",
+  "at": "src/ui/teach/kit.ts:81"
+ },
+ {
+  "id": "20f24999",
+  "zh": "点击「返回游戏」。",
+  "at": "src/ui/teach/kit.ts:85 src/ui/teach/l_end.ts:47"
+ },
+ {
+  "id": "d341ddd7",
+  "zh": "合上战况，继续教程。",
+  "at": "src/ui/teach/kit.ts:87"
+ },
+ {
+  "id": "c41b3249",
+  "zh": "先裁定战前军议。",
+  "at": "src/ui/teach/kit.ts:88"
+ },
+ {
+  "id": "c21512b1",
+  "zh": "有一件待决之事，选择其中一项。",
+  "at": "src/ui/teach/kit.ts:92"
+ },
+ {
+  "id": "fb659623",
+  "zh": "合上这条消息。",
+  "at": "src/ui/teach/kit.ts:94"
+ },
+ {
+  "id": "fa461076",
+  "zh": "点击左下角的「志」。",
+  "at": "src/ui/teach/kit.ts:98 src/ui/teach/l_state.ts:39"
+ },
+ {
+  "id": "df6dec57",
+  "zh": "点击左下角的「政」。",
+  "at": "src/ui/teach/kit.ts:98 src/ui/teach/l_basic.ts:44 src/ui/teach/l_home.ts:37"
+ },
+ {
+  "id": "4e98d50d",
+  "zh": "点击左下角的「军」。",
+  "at": "src/ui/teach/kit.ts:98 src/ui/teach/l_war.ts:19"
+ },
+ {
+  "id": "c9a84338",
+  "zh": "点击左下角的「人」。",
+  "at": "src/ui/teach/kit.ts:98 src/ui/teach/l_home.ts:49"
+ },
+ {
+  "id": "98c57352",
+  "zh": "点击左下角的「略」。",
+  "at": "src/ui/teach/kit.ts:98 src/ui/teach/l_state.ts:51"
+ },
+ {
+  "id": "3c5f84af",
+  "zh": "点击右下角的「待决事件」，重新打开。",
+  "at": "src/ui/teach/kit.ts:104"
+ },
+ {
+  "id": "111c4f8e",
+  "zh": "切换到标出的页签。",
+  "at": "src/ui/teach/kit.ts:110"
+ },
+ {
+  "id": "368617d3",
+  "zh": "在表中点击标出的势力。",
+  "at": "src/ui/teach/kit.ts:114"
+ },
+ {
+  "id": "1bd2d9ff",
+  "zh": "取消当前的远行路线。",
+  "at": "src/ui/teach/kit.ts:116"
+ },
+ {
+  "id": "f89ec54a",
+  "zh": "收起地图模式列表。",
+  "at": "src/ui/teach/kit.ts:117"
+ },
+ {
+  "id": "4b5288ac",
+  "zh": "在地图上点击标出的城池。",
+  "at": "src/ui/teach/kit.ts:120"
+ },
+ {
+  "id": "634d45fa",
+  "zh": "双击地图上标出的城池。",
+  "at": "src/ui/teach/kit.ts:121"
+ },
+ {
+  "id": "1a86592a",
+  "zh": "同城另有军团，点击标出的一支。",
+  "at": "src/ui/teach/kit.ts:125"
+ },
+ {
+  "id": "7c6fff61",
+  "zh": "在地图上点击标出的军旗。",
+  "at": "src/ui/teach/kit.ts:126"
+ },
+ {
+  "id": "bf7e6f08",
+  "zh": "说明卡",
+  "at": "src/ui/teach/l_basic.ts:25"
+ },
+ {
+  "id": "36df62bc",
+  "zh": "每一步的内容写在此卡上。红框标示操作的位置，办成后自动进入下一步。「代为操作」演示此步，「上一步」返回重看。按住此卡可将其移开，右上角的两个按钮为课目表与收起。",
+  "at": "src/ui/teach/l_basic.ts:25"
+ },
+ {
+  "id": "941f0831",
+  "zh": "目标",
+  "at": "src/ui/teach/l_basic.ts:26"
+ },
+ {
+  "id": "aa2fe639",
+  "zh": "每局统治一方势力：经营郡县，任用人物，或战或和。据有天下多数郡县，或完成[[mission|任务书]]中的最终结局，即为获胜。以下以中平元年的刘备军为例。",
+  "at": "src/ui/teach/l_basic.ts:26"
+ },
+ {
+  "id": "c1a4c093",
+  "zh": "界面布局",
+  "at": "src/ui/teach/l_basic.ts:27"
+ },
+ {
+  "id": "140ea150",
+  "zh": "上方为资源栏与日期，中央为天下大图。左上为提醒，左下为五组功能页，右下为时间控制。本课依次介绍各处的用途。",
+  "at": "src/ui/teach/l_basic.ts:27"
+ },
+ {
+  "id": "db7ce6fe",
+  "zh": "资源栏",
+  "at": "src/ui/teach/l_basic.ts:28"
+ },
+ {
+  "id": "63effe28",
+  "zh": "左起为[[grain|粮]]、[[coin|钱]]、[[manpower|兵源]]、[[prestige|名望]]。大字为现有数量，小字为每月增减，绿色为增，红色为减。",
+  "at": "src/ui/teach/l_basic.ts:28"
+ },
+ {
+  "id": "dc57b55c",
+  "zh": "收支明细",
+  "at": "src/ui/teach/l_basic.ts:29"
+ },
+ {
+  "id": "9e3fd167",
+  "zh": "点击资源栏中的「粮」。",
+  "at": "src/ui/teach/l_basic.ts:29"
+ },
+ {
+  "id": "f7de678b",
+  "zh": "每一项资源均可点开，逐条列出收入与支出，即[[ledger|账簿]]。粮产自各郡余粮，用于供养军队；超出[[storage|仓储]]上限的部分逐月腐坏。",
+  "at": "src/ui/teach/l_basic.ts:29"
+ },
+ {
+  "id": "c6e6f675",
+  "zh": "其余资源",
+  "at": "src/ui/teach/l_basic.ts:30"
+ },
+ {
+  "id": "d8e81caa",
+  "zh": "其后为[[iron|铁]]、[[horse|马]]、[[sci|学]]、[[legit|大义]]。铁用于征募弓弩手，马用于征募骑兵，学用于研究方略与学习理念，大义影响民心、忠诚与爵位。",
+  "at": "src/ui/teach/l_basic.ts:30"
+ },
+ {
+  "id": "f34d7e7b",
+  "zh": "移动地图",
+  "at": "src/ui/teach/l_basic.ts:31"
+ },
+ {
+  "id": "10ef53f6",
+  "zh": "按住地图任意处并拖动。",
+  "at": "src/ui/teach/l_basic.ts:31"
+ },
+ {
+  "id": "5092e49e",
+  "zh": "单指按住地图并滑动。",
+  "at": "src/ui/teach/l_basic.ts:31"
+ },
+ {
+  "id": "f1ae1bb6",
+  "zh": "地图东西相连，可一直向一个方向移动。东起倭地，西至罗马，均在同一幅图上。",
+  "at": "src/ui/teach/l_basic.ts:31"
+ },
+ {
+  "id": "bcc5b27d",
+  "zh": "缩放地图",
+  "at": "src/ui/teach/l_basic.ts:32"
+ },
+ {
+  "id": "013f8928",
+  "zh": "在地图上滚动鼠标滚轮，或在触控板上双指上下滑动。",
+  "at": "src/ui/teach/l_basic.ts:32"
+ },
+ {
+  "id": "cea430a0",
+  "zh": "双指在地图上张开或合拢。",
+  "at": "src/ui/teach/l_basic.ts:32"
+ },
+ {
+  "id": "fad9374d",
+  "zh": "缩小后只显示各势力的名号与疆域，放大后显示县城、关隘与军旗。",
+  "at": "src/ui/teach/l_basic.ts:32"
+ },
+ {
+  "id": "44e0332c",
+  "zh": "返回治所",
+  "at": "src/ui/teach/l_basic.ts:33"
+ },
+ {
+  "id": "26d64a9b",
+  "zh": "点击右侧的圆形准星按钮。",
+  "at": "src/ui/teach/l_basic.ts:33"
+ },
+ {
+  "id": "348416e3",
+  "zh": "无论地图移到何处，此按钮均将画面移回本方[[capital|治所]]。",
+  "at": "src/ui/teach/l_basic.ts:33"
+ },
+ {
+  "id": "173a30ac",
+  "zh": "城池",
+  "at": "src/ui/teach/l_basic.ts:34"
+ },
+ {
+  "id": "f12568a6",
+  "zh": "点击地图上的涿郡。",
+  "at": "src/ui/teach/l_basic.ts:34 src/ui/teach/l_home.ts:15"
+ },
+ {
+  "id": "7e6c62f0",
+  "zh": "红色城徽为势力治所，城楼图形为[[county|郡治]]，圆点为县城，关隘、营垒与部落各有图形。深色城徽表示该城筑有城墙。",
+  "at": "src/ui/teach/l_basic.ts:34"
+ },
+ {
+  "id": "e29ed7b0",
+  "zh": "城池面板",
+  "at": "src/ui/teach/l_basic.ts:35"
+ },
+ {
+  "id": "2d8e9e43",
+  "zh": "点击「×」关闭面板。点击已选中的城池以外的空白处亦可。",
+  "at": "src/ui/teach/l_basic.ts:35"
+ },
+ {
+  "id": "97c252a8",
+  "zh": "点按「×」关闭面板。",
+  "at": "src/ui/teach/l_basic.ts:35"
+ },
+ {
+  "id": "18bb36cc",
+  "zh": "右侧面板列出该城的人口、民心、守备、产出与营建，第四课详述。",
+  "at": "src/ui/teach/l_basic.ts:35"
+ },
+ {
+  "id": "2a49ad06",
+  "zh": "军旗",
+  "at": "src/ui/teach/l_basic.ts:36"
+ },
+ {
+  "id": "f50364e7",
+  "zh": "旗帜表示一支[[army|军团]]，旗上为主将之姓，旗下为兵数。其他势力的军队仅在本方[[fog|视野]]之内显示。",
+  "at": "src/ui/teach/l_basic.ts:36"
+ },
+ {
+  "id": "b748f6fd",
+  "zh": "点击右上角的「势力」。",
+  "at": "src/ui/teach/l_basic.ts:37"
+ },
+ {
+  "id": "9e5320cf",
+  "zh": "地图共有七种[[modes|显示模式]]：势力、开发、人口、民心、外交、补给、商路。",
+  "at": "src/ui/teach/l_basic.ts:37"
+ },
+ {
+  "id": "f0aef2fe",
+  "zh": "外交图",
+  "at": "src/ui/teach/l_basic.ts:38"
+ },
+ {
+  "id": "cde7a68b",
+  "zh": "点击右上角，展开地图模式。",
+  "at": "src/ui/teach/l_basic.ts:38 src/ui/teach/l_war.ts:40"
+ },
+ {
+  "id": "56b0ae42",
+  "zh": "选择「外交」。",
+  "at": "src/ui/teach/l_basic.ts:38"
+ },
+ {
+  "id": "bbc34283",
+  "zh": "外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。各模式的图例显示在按钮下方。",
+  "at": "src/ui/teach/l_basic.ts:38"
+ },
+ {
+  "id": "c20ae780",
+  "zh": "恢复势力图",
+  "at": "src/ui/teach/l_basic.ts:39"
+ },
+ {
+  "id": "0b868699",
+  "zh": "再次展开，选择「势力」。",
+  "at": "src/ui/teach/l_basic.ts:39"
+ },
+ {
+  "id": "f3c3f19d",
+  "zh": "势力图为默认模式，各色代表各势力的疆域。",
+  "at": "src/ui/teach/l_basic.ts:39"
+ },
+ {
+  "id": "43283775",
+  "zh": "点击屏幕左缘的「大纲」。",
+  "at": "src/ui/teach/l_basic.ts:40"
+ },
+ {
+  "id": "a0db52a9",
+  "zh": "大纲列出本方各军团、进行中的往来与婚约、战事及近事记录。",
+  "at": "src/ui/teach/l_basic.ts:40"
+ },
+ {
+  "id": "e9bcfd36",
+  "zh": "由大纲前往",
+  "at": "src/ui/teach/l_basic.ts:41"
+ },
+ {
+  "id": "b4c85778",
+  "zh": "点击大纲中的任一军团。",
+  "at": "src/ui/teach/l_basic.ts:41"
+ },
+ {
+  "id": "907f0060",
+  "zh": "点击其中一行，地图即移至该处并打开对应面板。",
+  "at": "src/ui/teach/l_basic.ts:41"
+ },
+ {
+  "id": "57ce78c3",
+  "zh": "收起大纲",
+  "at": "src/ui/teach/l_basic.ts:42"
+ },
+ {
+  "id": "be276053",
+  "zh": "点击「收」，收起大纲。",
+  "at": "src/ui/teach/l_basic.ts:42"
+ },
+ {
+  "id": "7dfdf1e0",
+  "zh": "收起后地图恢复原有宽度。",
+  "at": "src/ui/teach/l_basic.ts:42"
+ },
+ {
+  "id": "f96d077c",
+  "zh": "五组功能页",
+  "at": "src/ui/teach/l_basic.ts:43"
+ },
+ {
+  "id": "8fff53f1",
+  "zh": "「志」为任务；「政」为郡县、工商、朝堂、大役与决议；「军」为军务与计策；「人」为人物、家室与外交；「略」为方略与理念。",
+  "at": "src/ui/teach/l_basic.ts:43"
+ },
+ {
+  "id": "3f7d739c",
+  "zh": "打开功能页",
+  "at": "src/ui/teach/l_basic.ts:44"
+ },
+ {
+  "id": "68ba76f2",
+  "zh": "点击其中一字，打开该组的首页。再次点击同一字即可关闭。",
+  "at": "src/ui/teach/l_basic.ts:44"
+ },
+ {
+  "id": "e2192588",
+  "zh": "切换页签",
+  "at": "src/ui/teach/l_basic.ts:45"
+ },
+ {
+  "id": "bf4342b0",
+  "zh": "点击上方的「工商」页签。",
+  "at": "src/ui/teach/l_basic.ts:45"
+ },
+ {
+  "id": "08d17228",
+  "zh": "同组各页以页签排列于上方。页面打开期间时间暂停。",
+  "at": "src/ui/teach/l_basic.ts:45"
+ },
+ {
+  "id": "c611f0a3",
+  "zh": "返回地图",
+  "at": "src/ui/teach/l_basic.ts:46 src/ui/teach/l_end.ts:43 src/ui/teach/l_home.ts:41 src/ui/teach/l_state.ts:70 src/ui/teach/l_war.ts:24"
+ },
+ {
+  "id": "16f98252",
+  "zh": "点击右上角的「×」。",
+  "at": "src/ui/teach/l_basic.ts:46 src/ui/teach/l_home.ts:28"
+ },
+ {
+  "id": "e9dacb57",
+  "zh": "关闭页面后回到地图，时间仍处于暂停状态。",
+  "at": "src/ui/teach/l_basic.ts:46"
+ },
+ {
+  "id": "2ecbc116",
+  "zh": "日历",
+  "at": "src/ui/teach/l_basic.ts:50"
+ },
+ {
+  "id": "4375ad92",
+  "zh": "时间逐日推进，每月三十日，三月为一[[season|季]]。钱粮于每月月底入账，计策、招抚与人事于季末判定。",
+  "at": "src/ui/teach/l_basic.ts:50"
+ },
+ {
+  "id": "890b40e2",
+  "zh": "点击右下角的「推进」，或按空格键。",
+  "at": "src/ui/teach/l_basic.ts:51"
+ },
+ {
+  "id": "75071db8",
+  "zh": "点按右下角的「推进」。",
+  "at": "src/ui/teach/l_basic.ts:51"
+ },
+ {
+  "id": "4d5c7a6c",
+  "zh": "本局开始时时间处于暂停状态。推进后日期逐日变化，军队行军，工程施工。",
+  "at": "src/ui/teach/l_basic.ts:51"
+ },
+ {
+  "id": "450c6204",
+  "zh": "再次点击该按钮，或按空格键。",
+  "at": "src/ui/teach/l_basic.ts:52"
+ },
+ {
+  "id": "720d1f8b",
+  "zh": "再次点按该按钮。",
+  "at": "src/ui/teach/l_basic.ts:52"
+ },
+ {
+  "id": "8d7a921d",
+  "zh": "时间可随时暂停，次数不限。暂停期间可查看任何页面并下达任何命令。",
+  "at": "src/ui/teach/l_basic.ts:52"
+ },
+ {
+  "id": "f2fdffbb",
+  "zh": "速度",
+  "at": "src/ui/teach/l_basic.ts:53"
+ },
+ {
+  "id": "8af597ad",
+  "zh": "点击「疾」，或按数字键 3。",
+  "at": "src/ui/teach/l_basic.ts:53"
+ },
+ {
+  "id": "5a66cd28",
+  "zh": "点按「疾」。",
+  "at": "src/ui/teach/l_basic.ts:53"
+ },
+ {
+  "id": "617de7dd",
+  "zh": "速度分缓、常、疾、飞四档，每秒分别推进约一日、三日、十日、三十日。选定速度后时间即开始推进。",
+  "at": "src/ui/teach/l_basic.ts:53"
+ },
+ {
+  "id": "c72c55ae",
+  "zh": "点击「推进至下一事件」，或按 N 键。",
+  "at": "src/ui/teach/l_basic.ts:54"
+ },
+ {
+  "id": "7d2db52d",
+  "zh": "点按「推进至下一事件」。",
+  "at": "src/ui/teach/l_basic.ts:54"
+ },
+ {
+  "id": "3c187c8b",
+  "zh": "快速推进，遇军队抵达、城池易主、敌军来犯或换季时自动停止。无事可办时宜用此键。",
+  "at": "src/ui/teach/l_basic.ts:54"
+ },
+ {
+  "id": "7a66c0d0",
+  "zh": "通知",
+  "at": "src/ui/teach/l_basic.ts:55"
+ },
+ {
+  "id": "4b8925bd",
+  "zh": "点击屏幕下方的「入夏」通知。",
+  "at": "src/ui/teach/l_basic.ts:55"
+ },
+ {
+  "id": "12597da4",
+  "zh": "通知已消失。可跳过此步。",
+  "at": "src/ui/teach/l_basic.ts:55"
+ },
+ {
+  "id": "cb3a0a79",
+  "zh": "营建落成、军队抵达、战事与换季均以通知形式显示于屏幕下方。点击通知可查看详情，不点击则数秒后消失。",
+  "at": "src/ui/teach/l_basic.ts:55"
+ },
+ {
+  "id": "1a993f31",
+  "zh": "季报",
+  "at": "src/ui/teach/l_basic.ts:56"
+ },
+ {
+  "id": "e7b05e39",
+  "zh": "每季之初可查阅上一季的季报，内有收支、营建、战事与人事变动。",
+  "at": "src/ui/teach/l_basic.ts:56"
+ },
+ {
+  "id": "a6a08754",
+  "zh": "关闭季报",
+  "at": "src/ui/teach/l_basic.ts:57"
+ },
+ {
+  "id": "4e3d315c",
+  "zh": "点击「×」关闭季报。",
+  "at": "src/ui/teach/l_basic.ts:57"
+ },
+ {
+  "id": "bb85c344",
+  "zh": "季报不会自动弹出，仅以通知提示。",
+  "at": "src/ui/teach/l_basic.ts:57"
+ },
+ {
+  "id": "81944e48",
+  "zh": "提醒",
+  "at": "src/ui/teach/l_basic.ts:58"
+ },
+ {
+  "id": "2644f24c",
+  "zh": "左上角的图标为待办提醒：红色为紧急，黄色为应尽快处理，其余为可选事项。图标右下的数字为同类事项的数量。",
+  "at": "src/ui/teach/l_basic.ts:58"
+ },
+ {
+  "id": "d84fe81f",
+  "zh": "处理提醒",
+  "at": "src/ui/teach/l_basic.ts:59"
+ },
+ {
+  "id": "b3d1fd82",
+  "zh": "点击「方略未定」提醒。",
+  "at": "src/ui/teach/l_basic.ts:59"
+ },
+ {
+  "id": "12d8ada5",
+  "zh": "点击图标可直接前往处理。事项办妥后，提醒自行消失。",
+  "at": "src/ui/teach/l_basic.ts:59"
+ },
+ {
+  "id": "c883e486",
+  "zh": "点击「×」返回地图。",
+  "at": "src/ui/teach/l_basic.ts:60 src/ui/teach/l_end.ts:43 src/ui/teach/l_home.ts:41 src/ui/teach/l_state.ts:48 src/ui/teach/l_war.ts:24"
+ },
+ {
+  "id": "f2a51e4b",
+  "zh": "方略的研究见第九课。推进时间之前先查看提醒，可避免遗漏。",
+  "at": "src/ui/teach/l_basic.ts:60"
+ },
+ {
+  "id": "f59786bd",
+  "zh": "将指针停在「钱」上片刻，重新显示提示框。",
+  "at": "src/ui/teach/l_basic.ts:67"
+ },
+ {
+  "id": "0e311caa",
+  "zh": "长按「钱」约半秒，重新显示提示框。",
+  "at": "src/ui/teach/l_basic.ts:67"
+ },
+ {
+  "id": "7f746233",
+  "zh": "显示说明",
+  "at": "src/ui/teach/l_basic.ts:70"
+ },
+ {
+  "id": "b1781dbb",
+  "zh": "将指针停在「钱」上片刻，不必点击。",
+  "at": "src/ui/teach/l_basic.ts:70"
+ },
+ {
+  "id": "60e8af60",
+  "zh": "长按「钱」约半秒，然后松开。",
+  "at": "src/ui/teach/l_basic.ts:70"
+ },
+ {
+  "id": "ec9029d5",
+  "zh": "界面中的数字、图标与按钮大多附有说明。提示框列出数值的来源，以及相关规则。",
+  "at": "src/ui/teach/l_basic.ts:70"
+ },
+ {
+  "id": "4621026c",
+  "zh": "钉住提示框",
+  "at": "src/ui/teach/l_basic.ts:71"
+ },
+ {
+  "id": "57d200cb",
+  "zh": "将指针移入提示框，点击右上角的「钉」。",
+  "at": "src/ui/teach/l_basic.ts:71"
+ },
+ {
+  "id": "962edc65",
+  "zh": "点按提示框右上角的「钉」。",
+  "at": "src/ui/teach/l_basic.ts:71"
+ },
+ {
+  "id": "634e1fa4",
+  "zh": "移开指针或点击别处，提示框即自动收起。点击「钉」可将其固定在屏幕上，操作其他页面时仍可对照查看。",
+  "at": "src/ui/teach/l_basic.ts:71"
+ },
+ {
+  "id": "2357050e",
+  "zh": "词条",
+  "at": "src/ui/teach/l_basic.ts:72"
+ },
+ {
+  "id": "597ba784",
+  "zh": "点击提示框中的「军饷」。",
+  "at": "src/ui/teach/l_basic.ts:72"
+ },
+ {
+  "id": "953b0bf7",
+  "zh": "带虚线的词为词条。点击后在旁展开该词条的释义，原提示框保持不变。",
+  "at": "src/ui/teach/l_basic.ts:72"
+ },
+ {
+  "id": "beb54dee",
+  "zh": "逐层展开",
+  "at": "src/ui/teach/l_basic.ts:73"
+ },
+ {
+  "id": "2f877a2c",
+  "zh": "在新展开的提示框内，再点击一个带虚线的词。",
+  "at": "src/ui/teach/l_basic.ts:73"
+ },
+ {
+  "id": "3ae3b66e",
+  "zh": "此词条没有下一级词条，可跳过此步。",
+  "at": "src/ui/teach/l_basic.ts:73"
+ },
+ {
+  "id": "13fe7eae",
+  "zh": "释义中的词条可继续展开，最多同时显示三层，每一层均可单独钉住。",
+  "at": "src/ui/teach/l_basic.ts:73"
+ },
+ {
+  "id": "bfab55e2",
+  "zh": "关闭提示框",
+  "at": "src/ui/teach/l_basic.ts:74"
+ },
+ {
+  "id": "ae807b48",
+  "zh": "点击各提示框的「×」，或按 Esc 键全部关闭。",
+  "at": "src/ui/teach/l_basic.ts:74"
+ },
+ {
+  "id": "b6cf0c67",
+  "zh": "点按各提示框的「×」，直至全部关闭。",
+  "at": "src/ui/teach/l_basic.ts:74"
+ },
+ {
+  "id": "f17a3aec",
+  "zh": "未钉住的提示框在点击别处时自动收起；已钉住的须点击「×」关闭。",
+  "at": "src/ui/teach/l_basic.ts:74"
+ },
+ {
+  "id": "21263e02",
+  "zh": "面板中的说明",
+  "at": "src/ui/teach/l_basic.ts:75"
+ },
+ {
+  "id": "b5fc708c",
+  "zh": "将指针停在「民心」一项上。",
+  "at": "src/ui/teach/l_basic.ts:75"
+ },
+ {
+  "id": "fbe4aa75",
+  "zh": "长按「民心」一项。",
+  "at": "src/ui/teach/l_basic.ts:75"
+ },
+ {
+  "id": "1efaa518",
+  "zh": "各面板中的数值均可如此查看。民心的说明列出当前值、趋向值，以及每一项影响因素。",
+  "at": "src/ui/teach/l_basic.ts:75"
+ },
+ {
+  "id": "6d116d38",
+  "zh": "点击上方的日期，打开典籍。",
+  "at": "src/ui/teach/l_basic.ts:76"
+ },
+ {
+  "id": "cff4e3ef",
+  "zh": "典籍收录全部词条，按类编排。菜单与标题画面亦设有入口。",
+  "at": "src/ui/teach/l_basic.ts:76"
+ },
+ {
+  "id": "1c037676",
+  "zh": "检索",
+  "at": "src/ui/teach/l_basic.ts:77"
+ },
+ {
+  "id": "43a2f938",
+  "zh": "在左上角输入「粮」。",
+  "at": "src/ui/teach/l_basic.ts:77"
+ },
+ {
+  "id": "a57a38c8",
+  "zh": "输入任意字词，左侧即只列出名称或释义中含有该字词的词条。",
+  "at": "src/ui/teach/l_basic.ts:77"
+ },
+ {
+  "id": "a05c80d3",
+  "zh": "查阅词条",
+  "at": "src/ui/teach/l_basic.ts:78"
+ },
+ {
+  "id": "6d7c1809",
+  "zh": "点击左侧任一词条。",
+  "at": "src/ui/teach/l_basic.ts:78"
+ },
+ {
+  "id": "c22aabb4",
+  "zh": "右侧显示该词条的释义，下方「相关」列出引用该词条的其他词条。",
+  "at": "src/ui/teach/l_basic.ts:78"
+ },
+ {
+  "id": "f082c3e2",
+  "zh": "词条互见",
+  "at": "src/ui/teach/l_basic.ts:79"
+ },
+ {
+  "id": "0ef9b486",
+  "zh": "点击释义中的词条，或「相关」中的词条。",
+  "at": "src/ui/teach/l_basic.ts:79"
+ },
+ {
+  "id": "ce492cf6",
+  "zh": "词条之间可直接跳转，便于循序了解一项制度的全貌。",
+  "at": "src/ui/teach/l_basic.ts:79"
+ },
+ {
+  "id": "f15b4ca3",
+  "zh": "合上典籍",
+  "at": "src/ui/teach/l_basic.ts:80"
+ },
+ {
+  "id": "36d59cf3",
+  "zh": "点击「×」合上典籍。",
+  "at": "src/ui/teach/l_basic.ts:80"
+ },
+ {
+  "id": "ec508832",
+  "zh": "此后各课的说明文字中，凡带虚线的词均可点击查阅。",
+  "at": "src/ui/teach/l_basic.ts:80"
+ },
+ {
+  "id": "a53a08c5",
+  "zh": "界面与地图",
+  "at": "src/ui/teach/l_basic.ts:84"
+ },
+ {
+  "id": "f9c4e8bc",
+  "zh": "资源栏与收支明细",
+  "at": "src/ui/teach/l_basic.ts:84"
+ },
+ {
+  "id": "643719e8",
+  "zh": "移动、缩放地图，选取城池与军团",
+  "at": "src/ui/teach/l_basic.ts:84"
+ },
+ {
+  "id": "8a47394e",
+  "zh": "地图模式、大纲与五组功能页",
+  "at": "src/ui/teach/l_basic.ts:84"
+ },
+ {
+  "id": "4b9301d2",
+  "zh": "时间与提醒",
+  "at": "src/ui/teach/l_basic.ts:85"
+ },
+ {
+  "id": "1e85bd2e",
+  "zh": "推进、暂停与四档速度",
+  "at": "src/ui/teach/l_basic.ts:85"
+ },
+ {
+  "id": "1f77a80c",
+  "zh": "通知与季报",
+  "at": "src/ui/teach/l_basic.ts:85"
+ },
+ {
+  "id": "41530f8c",
+  "zh": "左上角的待办提醒",
+  "at": "src/ui/teach/l_basic.ts:85"
+ },
+ {
+  "id": "76cca9c0",
+  "zh": "词条与典籍",
+  "at": "src/ui/teach/l_basic.ts:86"
+ },
+ {
+  "id": "faf6f7c9",
+  "zh": "以悬停或长按查看说明",
+  "at": "src/ui/teach/l_basic.ts:86"
+ },
+ {
+  "id": "a6a9b59e",
+  "zh": "点开词条，逐层展开，钉住提示框",
+  "at": "src/ui/teach/l_basic.ts:86"
+ },
+ {
+  "id": "c350915a",
+  "zh": "在典籍中检索词条",
+  "at": "src/ui/teach/l_basic.ts:86"
+ },
+ {
+  "id": "67e0e130",
+  "zh": "家室页",
+  "at": "src/ui/teach/l_end.ts:6"
+ },
+ {
+  "id": "4d726477",
+  "zh": "打开「人」一组中的「家室」。",
+  "at": "src/ui/teach/l_end.ts:6"
+ },
+ {
+  "id": "3a73eebb",
+  "zh": "[[home|家室]]页列出主公的配偶、子女与兄弟姊妹，以及正在办理的婚事与往来。",
+  "at": "src/ui/teach/l_end.ts:6"
+ },
+ {
+  "id": "a3a60167",
+  "zh": "主公与正室",
+  "at": "src/ui/teach/l_end.ts:7"
+ },
+ {
+  "id": "fd8097fa",
+  "zh": "正室主持家务：长于理财者增加钱粮，有谋略者有助计策，尚武者稳定军心。所带来的加成注明于其名下。",
+  "at": "src/ui/teach/l_end.ts:7"
+ },
+ {
+  "id": "2e316b1a",
+  "zh": "子女的能力与[[temper|性情]]承自父母。满六岁可在此择师，师傅的专长决定其成长；十六七岁出仕，可立为[[heir|储君]]。",
+  "at": "src/ui/teach/l_end.ts:8"
+ },
+ {
+  "id": "84edac67",
+  "zh": "为部下做媒",
+  "at": "src/ui/teach/l_end.ts:9"
+ },
+ {
+  "id": "dbaa4404",
+  "zh": "点击「关羽」之后的「做媒」。",
+  "at": "src/ui/teach/l_end.ts:9"
+ },
+ {
+  "id": "06aca145",
+  "zh": "主公自己的婚事点击其名下的「议婚」或「纳室」，未婚部下则由主公做媒。成婚后其[[tie|交情]]上升。",
+  "at": "src/ui/teach/l_end.ts:9"
+ },
+ {
+  "id": "13368efb",
+  "zh": "选择人选",
+  "at": "src/ui/teach/l_end.ts:10"
+ },
+ {
+  "id": "56d0e045",
+  "zh": "点击标出的人选。",
+  "at": "src/ui/teach/l_end.ts:10"
+ },
+ {
+  "id": "32edd533",
+  "zh": "左侧列出人选的出身、性情、能力与把握。出身分名门、部将之家、诸侯之家、外族与本家，各有得失。",
+  "at": "src/ui/teach/l_end.ts:10"
+ },
+ {
+  "id": "3b67cc20",
+  "zh": "名分与聘礼",
+  "at": "src/ui/teach/l_end.ts:11"
+ },
+ {
+  "id": "aee26380",
+  "zh": "点击最后一项聘礼。",
+  "at": "src/ui/teach/l_end.ts:11"
+ },
+ {
+  "id": "eddf8d9b",
+  "zh": "名分分正室与侧室，正室只有一位。聘礼越厚，把握越大。",
+  "at": "src/ui/teach/l_end.ts:11"
+ },
+ {
+  "id": "b07095d2",
+  "zh": "收益与代价",
+  "at": "src/ui/teach/l_end.ts:12"
+ },
+ {
+  "id": "6c09fc20",
+  "zh": "此处列出这桩[[match|婚事]]的收益与代价。其下为把握，以及提高或降低把握的各项缘由。",
+  "at": "src/ui/teach/l_end.ts:12"
+ },
+ {
+  "id": "3955abfc",
+  "zh": "点击「遣媒」。",
+  "at": "src/ui/teach/l_end.ts:13"
+ },
+ {
+  "id": "bedcd7d6",
+  "zh": "聘礼预付。本家六日即有回音，外族则需五十日。未成，则一年后方可再议。",
+  "at": "src/ui/teach/l_end.ts:13"
+ },
+ {
+  "id": "f005b606",
+  "zh": "等候回音",
+  "at": "src/ui/teach/l_end.ts:14"
+ },
+ {
+  "id": "f20a4812",
+  "zh": "点击「推进」，直至媒人回报。",
+  "at": "src/ui/teach/l_end.ts:14"
+ },
+ {
+  "id": "e3d6c7e0",
+  "zh": "办理中的婚事列于家室页与「大纲」，注明剩余日数。",
+  "at": "src/ui/teach/l_end.ts:14"
+ },
+ {
+  "id": "f8b59915",
+  "zh": "婚事已成",
+  "at": "src/ui/teach/l_end.ts:15"
+ },
+ {
+  "id": "de7402f1",
+  "zh": "结果以通知示出，并载入近事。配偶与亲族列于人物名帖的「其人」一页，与双方家族的[[tie|交情]]列于「交情」一页。",
+  "at": "src/ui/teach/l_end.ts:15"
+ },
+ {
+  "id": "21f5b91f",
+  "zh": "等待事件",
+  "at": "src/ui/teach/l_end.ts:19"
+ },
+ {
+  "id": "d2151612",
+  "zh": "点击「推进」，直至事件发生。",
+  "at": "src/ui/teach/l_end.ts:19"
+ },
+ {
+  "id": "fd72b3a0",
+  "zh": "[[events|事件]]依人物所在、存亡与各方交战情况触发。有明确年月的史事按期发生，其余均匀分布于整局。",
+  "at": "src/ui/teach/l_end.ts:19"
+ },
+ {
+  "id": "d4bae209",
+  "zh": "事件窗",
+  "at": "src/ui/teach/l_end.ts:20"
+ },
+ {
+  "id": "cab3f9e8",
+  "zh": "事件发生时，时间停止，窗口于地图中央弹出。按住窗口题头可将其拖开。",
+  "at": "src/ui/teach/l_end.ts:20"
+ },
+ {
+  "id": "f7f9e3b7",
+  "zh": "各项后果",
+  "at": "src/ui/teach/l_end.ts:21"
+ },
+ {
+  "id": "6af25737",
+  "zh": "各选项下方列出其后果。不可选者为灰色，并注明原因。",
+  "at": "src/ui/teach/l_end.ts:21"
+ },
+ {
+  "id": "207061d6",
+  "zh": "点击窗口右上角的「—」。",
+  "at": "src/ui/teach/l_end.ts:22"
+ },
+ {
+  "id": "f3407720",
+  "zh": "裁定之前可收起窗口，查看地图与各页。",
+  "at": "src/ui/teach/l_end.ts:22"
+ },
+ {
+  "id": "c753c38b",
+  "zh": "重新打开",
+  "at": "src/ui/teach/l_end.ts:23"
+ },
+ {
+  "id": "5fcbaa47",
+  "zh": "点击「待决事件」。",
+  "at": "src/ui/teach/l_end.ts:23"
+ },
+ {
+  "id": "58be336b",
+  "zh": "事件裁定之前，时间不能推进。点击左上角的提醒，亦可重新打开。",
+  "at": "src/ui/teach/l_end.ts:23"
+ },
+ {
+  "id": "412a8937",
+  "zh": "裁定",
+  "at": "src/ui/teach/l_end.ts:24 src/ui/tree/Page.tsx:258"
+ },
+ {
+  "id": "ce7196c5",
+  "zh": "点击第一项。",
+  "at": "src/ui/teach/l_end.ts:24"
+ },
+ {
+  "id": "5a9d07a6",
+  "zh": "选项的后果即时生效。部分事件引出后续，数月或数年后再至。",
+  "at": "src/ui/teach/l_end.ts:24"
+ },
+ {
+  "id": "9ca1b54e",
+  "zh": "点击左上角标出的图标。",
+  "at": "src/ui/teach/l_end.ts:25"
+ },
+ {
+  "id": "5c8b5155",
+  "zh": "[[advisor|军师]]议军事，[[steward|长史]]议民政，每季各至多[[counsel|献策]]一项。有策待裁定时，左上角出现此图标。",
+  "at": "src/ui/teach/l_end.ts:25"
+ },
+ {
+  "id": "eec2eef5",
+  "zh": "采纳或驳回",
+  "at": "src/ui/teach/l_end.ts:26"
+ },
+ {
+  "id": "c8ac1975",
+  "zh": "点击「采纳」。",
+  "at": "src/ui/teach/l_end.ts:26"
+ },
+ {
+  "id": "27b3ace1",
+  "zh": "采纳，则献策者忠诚 +4；驳回，则忠诚 −4。季末仍未答复者作废，并无惩罚。采纳攻取之策，即立下[[decree|军令]]，六季内须攻下目标。",
+  "at": "src/ui/teach/l_end.ts:26"
+ },
+ {
+  "id": "12531335",
+  "zh": "本课局面",
+  "at": "src/ui/teach/l_end.ts:31"
+ },
+ {
+  "id": "f6861abb",
+  "zh": "本课假定本方已据有幽、冀、并三州，共二十余郡，用以说明后期的各项功能。",
+  "at": "src/ui/teach/l_end.ts:31"
+ },
+ {
+  "id": "4cc97c66",
+  "zh": "大役页",
+  "at": "src/ui/teach/l_end.ts:32"
+ },
+ {
+  "id": "db060cc1",
+  "zh": "打开「政」一组中的「大役」。",
+  "at": "src/ui/teach/l_end.ts:32"
+ },
+ {
+  "id": "8065f359",
+  "zh": "据有十五郡后可兴办[[works|国之大役]]，如凿漕渠、铸五铢、缮塞垣、修国史。",
+  "at": "src/ui/teach/l_end.ts:32"
+ },
+ {
+  "id": "f5341f6d",
+  "zh": "兴办大役",
+  "at": "src/ui/teach/l_end.ts:33"
+ },
+ {
+  "id": "8ddaf4dc",
+  "zh": "点击标出的按钮。",
+  "at": "src/ui/teach/l_end.ts:33 src/ui/teach/l_state.ts:66"
+ },
+ {
+  "id": "274d96c2",
+  "zh": "同时限办一项。钱粮分季支付，不足则停工。施工期间各郡民心下降，建成后效果永久，并可逐期续修。",
+  "at": "src/ui/teach/l_end.ts:33"
+ },
+ {
+  "id": "6569607f",
+  "zh": "缓办与急办",
+  "at": "src/ui/teach/l_end.ts:34"
+ },
+ {
+  "id": "c937a2a7",
+  "zh": "「急办」使工期减半，每季花费加倍。「罢役」则已付钱粮不予退还。",
+  "at": "src/ui/teach/l_end.ts:34"
+ },
+ {
+  "id": "cbedd87a",
+  "zh": "决议页",
+  "at": "src/ui/teach/l_end.ts:35"
+ },
+ {
+  "id": "600f79a3",
+  "zh": "切换到「决议」。",
+  "at": "src/ui/teach/l_end.ts:35"
+ },
+ {
+  "id": "e0f28756",
+  "zh": "决议页汇集收官、爵位、储君、天子、附庸与迁都诸事。",
+  "at": "src/ui/teach/l_end.ts:35"
+ },
+ {
+  "id": "77373cfc",
+  "zh": "点击「进位」。",
+  "at": "src/ui/teach/l_end.ts:36"
+ },
+ {
+  "id": "770844fb",
+  "zh": "据有 18、26、32 郡，且名望与大义足够，可依次进位为[[rank|公、王、帝]]。每进一级，钱、兵源与民心皆有提高，势力亦改用[[names|国号]]。",
+  "at": "src/ui/teach/l_end.ts:36"
+ },
+ {
+  "id": "56d34677",
+  "zh": "主公去世，由[[heir|储君]]继位。可册立子弟或义子，未立则按长幼。无人可继，则由众将推举，大义 −250。主公年高时可[[regent|托孤]]于重臣，使其辅佐幼主。",
+  "at": "src/ui/teach/l_end.ts:37"
+ },
+ {
+  "id": "e64a3d29",
+  "zh": "据有汉帝所在之郡，即挟[[emperor|天子]]：大义与名望每季略增，宣战可用「奉天子讨不臣」之名。",
+  "at": "src/ui/teach/l_end.ts:38"
+ },
+ {
+  "id": "63d1814a",
+  "zh": "相邻的弱小势力标有「愿意」者，可劝其归附，成为[[vassal|附庸]]。附庸每季纳贡，随同参战，好感足够时可[[annex|吞并]]。",
+  "at": "src/ui/teach/l_end.ts:39"
+ },
+ {
+  "id": "2c5e49c3",
+  "zh": "[[move_capital|迁都]]花费名望 200，新[[capital|治所]]城墙 +1。治所宜设于腹地，以远离前线。",
+  "at": "src/ui/teach/l_end.ts:40"
+ },
+ {
+  "id": "89f116db",
+  "zh": "胜负与收官",
+  "at": "src/ui/teach/l_end.ts:41"
+ },
+ {
+  "id": "0a384805",
+  "zh": "据有天下多数郡县即[[unify|一统天下]]，所需比例依难度而定。形势已定时亦可提前[[closing|收官]]，由史官撰写评语。",
+  "at": "src/ui/teach/l_end.ts:41"
+ },
+ {
+  "id": "e17f5574",
+  "zh": "城池尽失而兵马尚存时，战役并未结束：可投奔他方，充任[[guest|客军]]，承担差事；亦可自行夺取城邑。寄居日久，还可[[usurp|反客为主]]。",
+  "at": "src/ui/teach/l_end.ts:42"
+ },
+ {
+  "id": "4ee506ba",
+  "zh": "各项功能均可随时在[[season|典籍]]中查阅。",
+  "at": "src/ui/teach/l_end.ts:43"
+ },
+ {
+  "id": "065c3afe",
+  "zh": "打开菜单",
+  "at": "src/ui/teach/l_end.ts:44"
+ },
+ {
+  "id": "9167fdf9",
+  "zh": "点击右上角的菜单。",
+  "at": "src/ui/teach/l_end.ts:44"
+ },
+ {
+  "id": "28a6947a",
+  "zh": "菜单中有存档、典籍、语言、难度与声音等设置。",
+  "at": "src/ui/teach/l_end.ts:44"
+ },
+ {
+  "id": "e000e672",
+  "zh": "正式战役每季自动存档，保留最近五季；另有三个手动存档位，可在菜单或开始界面读取。「回到上季」可撤回一季。",
+  "at": "src/ui/teach/l_end.ts:45"
+ },
+ {
+  "id": "d4f60cf7",
+  "zh": "语言、难度、音量与停表条件均可随时更改。难度分从容、寻常、艰难三档，初次游玩宜选从容。",
+  "at": "src/ui/teach/l_end.ts:46"
+ },
+ {
+  "id": "ce654a53",
+  "zh": "合上菜单",
+  "at": "src/ui/teach/l_end.ts:47"
+ },
+ {
+  "id": "5dafcfb6",
+  "zh": "开始新局时，依次选定剧本、势力与难度。剧本有[[start184|中平元年]]、[[start190|初平元年]]、[[start200|建安五年]]三种，各势力均有各自的任务书。",
+  "at": "src/ui/teach/l_end.ts:47"
+ },
+ {
+  "id": "7f61285f",
+  "zh": "家室与婚姻",
+  "at": "src/ui/teach/l_end.ts:51"
+ },
+ {
+  "id": "72d5bb16",
+  "zh": "正室、子女与储君",
+  "at": "src/ui/teach/l_end.ts:51"
+ },
+ {
+  "id": "1836d044",
+  "zh": "议婚：人选、名分与聘礼",
+  "at": "src/ui/teach/l_end.ts:51"
+ },
+ {
+  "id": "56a8f2af",
+  "zh": "事件与献策",
+  "at": "src/ui/teach/l_end.ts:52"
+ },
+ {
+  "id": "4f5bc20b",
+  "zh": "事件窗与各项后果",
+  "at": "src/ui/teach/l_end.ts:52"
+ },
+ {
+  "id": "2ee2f2fd",
+  "zh": "收起、重新打开与裁定",
+  "at": "src/ui/teach/l_end.ts:52"
+ },
+ {
+  "id": "23e02cb3",
+  "zh": "采纳或驳回献策",
+  "at": "src/ui/teach/l_end.ts:52"
+ },
+ {
+  "id": "98a73e59",
+  "zh": "后期与存档",
+  "at": "src/ui/teach/l_end.ts:53"
+ },
+ {
+  "id": "29d66cf9",
+  "zh": "爵位、储君、天子、附庸与迁都",
+  "at": "src/ui/teach/l_end.ts:53"
+ },
+ {
+  "id": "b2873836",
+  "zh": "胜负、收官与失去据点",
+  "at": "src/ui/teach/l_end.ts:53"
+ },
+ {
+  "id": "d02edfc5",
+  "zh": "存档与设置",
+  "at": "src/ui/teach/l_end.ts:53"
+ },
+ {
+  "id": "6186c74e",
+  "zh": "打开城池",
+  "at": "src/ui/teach/l_home.ts:15"
+ },
+ {
+  "id": "fc37e398",
+  "zh": "粮、钱、兵源与学均出自城池。本课讲解城池面板的内容、营建的方法，以及太守的任用。",
+  "at": "src/ui/teach/l_home.ts:15"
+ },
+ {
+  "id": "c4df8fcc",
+  "zh": "前为现有[[pop|人口]]，后为上限。人口越多，可耕之地、赋税与兵源越多。余粮充足时人口逐月增长，修建粮仓可提高上限。",
+  "at": "src/ui/teach/l_home.ts:16"
+ },
+ {
+  "id": "32fa944e",
+  "zh": "[[order|民心]]取值 0 至 100，取决于大义、太守与政令等。低于 30 时产出大减，敌国可施计策反。",
+  "at": "src/ui/teach/l_home.ts:17"
+ },
+ {
+  "id": "927a1495",
+  "zh": "[[garrison|守备]]为常驻城中的兵力，随人口与城墙增加。军团不在城中时，由守备守城。",
+  "at": "src/ui/teach/l_home.ts:18"
+ },
+ {
+  "id": "c842981a",
+  "zh": "城郊地块",
+  "at": "src/ui/teach/l_home.ts:19"
+ },
+ {
+  "id": "56ff66b9",
+  "zh": "中央为城内，四周六块为城外的[[tiles|地块]]，地形各异。带「＋」的圆标为可以营建之处，较大的圆标为当前最宜营建之处。",
+  "at": "src/ui/teach/l_home.ts:19"
+ },
+ {
+  "id": "c268def0",
+  "zh": "选取地块",
+  "at": "src/ui/teach/l_home.ts:20"
+ },
+ {
+  "id": "d8532697",
+  "zh": "点击图中标出的林地。",
+  "at": "src/ui/teach/l_home.ts:20"
+ },
+ {
+  "id": "5af81683",
+  "zh": "选中地块后，下方列出该地的地形、每月所产，以及可以开垦的种类。",
+  "at": "src/ui/teach/l_home.ts:20"
+ },
+ {
+  "id": "5e437be1",
+  "zh": "营建项目",
+  "at": "src/ui/teach/l_home.ts:21"
+ },
+ {
+  "id": "14dd882f",
+  "zh": "每张卡片为一个[[build|营建]]项目，列有建成后每月所增、预计工期与现有等级。在卡片上停留或长按，可查看用途与所需之工。",
+  "at": "src/ui/teach/l_home.ts:21"
+ },
+ {
+  "id": "82c6745f",
+  "zh": "安排动工",
+  "at": "src/ui/teach/l_home.ts:22"
+ },
+ {
+  "id": "ac25d28a",
+  "zh": "点击图中标出的平原。",
+  "at": "src/ui/teach/l_home.ts:22"
+ },
+ {
+  "id": "944f2334",
+  "zh": "点击标有「最宜」的项目。",
+  "at": "src/ui/teach/l_home.ts:22"
+ },
+ {
+  "id": "c054496d",
+  "zh": "「最宜」依地形、人口与现有产出评定。点击卡片即行动工。开垦与城建只用本城之[[prod|工]]，不另花钱。",
+  "at": "src/ui/teach/l_home.ts:22"
+ },
+ {
+  "id": "6153474b",
+  "zh": "营建队列",
+  "at": "src/ui/teach/l_home.ts:23"
+ },
+ {
+  "id": "8e48f715",
+  "zh": "动工的项目列于此处，注明尚需多久。一城同时施工一项，其余依次排队，最多三项。",
+  "at": "src/ui/teach/l_home.ts:23"
+ },
+ {
+  "id": "2cd82e20",
+  "zh": "城内建筑",
+  "at": "src/ui/teach/l_home.ts:24"
+ },
+ {
+  "id": "b3c0c82c",
+  "zh": "点击图中央的城池。",
+  "at": "src/ui/teach/l_home.ts:24"
+ },
+ {
+  "id": "3b968c7e",
+  "zh": "点击「粮仓」，排入队列。",
+  "at": "src/ui/teach/l_home.ts:24"
+ },
+ {
+  "id": "1ae427a3",
+  "zh": "城内可建城墙、军营、市坊、粮仓、学宫与官署，分别增加守备、兵源、钱、人口上限、学与民心。",
+  "at": "src/ui/teach/l_home.ts:24"
+ },
+ {
+  "id": "ca7f654c",
+  "zh": "撤下项目",
+  "at": "src/ui/teach/l_home.ts:25"
+ },
+ {
+  "id": "d3447587",
+  "zh": "点击第二项右端的「×」。",
+  "at": "src/ui/teach/l_home.ts:25"
+ },
+ {
+  "id": "48d7837c",
+  "zh": "队列中的项目可随时撤下，后面的项目依次补上。",
+  "at": "src/ui/teach/l_home.ts:25"
+ },
+ {
+  "id": "afd36637",
+  "zh": "点击「赶工」。",
+  "at": "src/ui/teach/l_home.ts:26"
+ },
+ {
+  "id": "c6101dd5",
+  "zh": "花钱可使当前项目即刻完工，费用取决于剩余之工。",
+  "at": "src/ui/teach/l_home.ts:26"
+ },
+ {
+  "id": "4d631928",
+  "zh": "点击「入城」。",
+  "at": "src/ui/teach/l_home.ts:27"
+ },
+ {
+  "id": "10614537",
+  "zh": "全屏查看此城。画面中的田地与建筑，均与实际开垦和营建一致。",
+  "at": "src/ui/teach/l_home.ts:27"
+ },
+ {
+  "id": "8e0b6f28",
+  "zh": "在此处点选地块，同样可以安排营建。开垦与营建达到一定级数后，城池的[[tier|等第]]随之提升。",
+  "at": "src/ui/teach/l_home.ts:28"
+ },
+ {
+  "id": "f45ae940",
+  "zh": "任命太守",
+  "at": "src/ui/teach/l_home.ts:29"
+ },
+ {
+  "id": "e023b752",
+  "zh": "在「太守」一栏中选择简雍。",
+  "at": "src/ui/teach/l_home.ts:29"
+ },
+ {
+  "id": "0987ef9c",
+  "zh": "[[governor|太守]]于郡治任命，以「政」为准：高于 10 则全郡产出与民心上升，低于 10 则下降。建有官署时，加成再增五成。",
+  "at": "src/ui/teach/l_home.ts:29"
+ },
+ {
+  "id": "e3bccf61",
+  "zh": "在「托付」一栏中点击「重农」。",
+  "at": "src/ui/teach/l_home.ts:30"
+ },
+ {
+  "id": "a35f5b95",
+  "zh": "[[tend|托付]]之后，城中无工程时由太守依所选方针自行动工。再次点击即可收回。",
+  "at": "src/ui/teach/l_home.ts:30"
+ },
+ {
+  "id": "df0d1722",
+  "zh": "前往闲置之城",
+  "at": "src/ui/teach/l_home.ts:31"
+ },
+ {
+  "id": "4e2a0893",
+  "zh": "点击「去上谷」。",
+  "at": "src/ui/teach/l_home.ts:31"
+ },
+ {
+  "id": "cf875994",
+  "zh": "尚有城池无工程时，此处显示前往该城的按钮，便于逐城安排。",
+  "at": "src/ui/teach/l_home.ts:31"
+ },
+ {
+  "id": "12374223",
+  "zh": "点击「赈济」。",
+  "at": "src/ui/teach/l_home.ts:32"
+ },
+ {
+  "id": "d5259e48",
+  "zh": "上谷民心仅 40。[[relief|赈济]]费粮 40 万斛，民心立即 +15，每城每季一次。",
+  "at": "src/ui/teach/l_home.ts:32"
+ },
+ {
+  "id": "315a2b4b",
+  "zh": "点击「募民」。",
+  "at": "src/ui/teach/l_home.ts:33"
+ },
+ {
+  "id": "511191e8",
+  "zh": "[[settle|募民]]费粮 80 万斛、钱 20 万，人口 +10 万。同一城每四季一次，人口已达上限时不可用。",
+  "at": "src/ui/teach/l_home.ts:33"
+ },
+ {
+  "id": "592b0781",
+  "zh": "选中全郡",
+  "at": "src/ui/teach/l_home.ts:34"
+ },
+ {
+  "id": "6c1ac053",
+  "zh": "再次点击地图上的上谷。",
+  "at": "src/ui/teach/l_home.ts:34 src/ui/teach/l_war.ts:45"
+ },
+ {
+  "id": "b1a5b684",
+  "zh": "一郡可辖数城。城池已选中时再次点击，即选中其所在之郡；双击任一城池，效果相同。",
+  "at": "src/ui/teach/l_home.ts:34"
+ },
+ {
+  "id": "9042d604",
+  "zh": "点击「合郡动工」。",
+  "at": "src/ui/teach/l_home.ts:35"
+ },
+ {
+  "id": "1e4fa33f",
+  "zh": "面板列出郡内各城的归属、人口、民心与工程。一郡各城均归本方时，[[whole_jun|全郡]]产出与民心另有加成。",
+  "at": "src/ui/teach/l_home.ts:35"
+ },
+ {
+  "id": "eee4d4b9",
+  "zh": "等待落成",
+  "at": "src/ui/teach/l_home.ts:36"
+ },
+ {
+  "id": "f3e3728d",
+  "zh": "点击「推进」，等待居庸关的市坊落成。",
+  "at": "src/ui/teach/l_home.ts:36"
+ },
+ {
+  "id": "b5d0ce8d",
+  "zh": "工程随时间推进，落成时地图与通知均有提示。月底各城的粮与钱入账，所得数目显示于城池上方。",
+  "at": "src/ui/teach/l_home.ts:36"
+ },
+ {
+  "id": "f127be8b",
+  "zh": "郡县总表",
+  "at": "src/ui/teach/l_home.ts:37"
+ },
+ {
+  "id": "d9142b21",
+  "zh": "城池增多后，可在总表中一并查看。",
+  "at": "src/ui/teach/l_home.ts:37"
+ },
+ {
+  "id": "931f2dac",
+  "zh": "总表",
+  "at": "src/ui/teach/l_home.ts:38"
+ },
+ {
+  "id": "06024f60",
+  "zh": "每行一城，列有人口、民心、余粮、工、钱、学、太守与营建。标为「闲置」者尚无工程，点击该行即可前往。上方为全境收支。",
+  "at": "src/ui/teach/l_home.ts:38"
+ },
+ {
+  "id": "92e532b7",
+  "zh": "点击「粜」。",
+  "at": "src/ui/teach/l_home.ts:39"
+ },
+ {
+  "id": "d598df1a",
+  "zh": "[[trade_grain|粜籴]]为粮钱互换：粜为售粮，籴为购粮。存粮接近[[storage|仓储]]上限时宜粜，军粮不足时宜籴。",
+  "at": "src/ui/teach/l_home.ts:39"
+ },
+ {
+  "id": "22602446",
+  "zh": "点击「自动营建」。",
+  "at": "src/ui/teach/l_home.ts:40"
+ },
+ {
+  "id": "1a44a991",
+  "zh": "[[auto|自动营建]]开启后，各城无工程时自行安排，季末以余钱赶工。再次点击即可关闭。",
+  "at": "src/ui/teach/l_home.ts:40"
+ },
+ {
+  "id": "ca9c4c7a",
+  "zh": "城池闲置或民心不稳时，左上角均有提醒。",
+  "at": "src/ui/teach/l_home.ts:41"
+ },
+ {
+  "id": "38f31f4b",
+  "zh": "点击「来往」页签。",
+  "at": "src/ui/teach/l_home.ts:46"
+ },
+ {
+  "id": "ebe95cd2",
+  "zh": "人物页",
+  "at": "src/ui/teach/l_home.ts:49"
+ },
+ {
+  "id": "ea31c5b9",
+  "zh": "主将、太守与各项职务均由[[char|人物]]担任。麾下文武、[[office2|官职]]、在野名士与俘虏均列于此页。",
+  "at": "src/ui/teach/l_home.ts:49"
+ },
+ {
+  "id": "c2daf946",
+  "zh": "人物卡",
+  "at": "src/ui/teach/l_home.ts:50"
+ },
+ {
+  "id": "c6bedd82",
+  "zh": "姓名之旁为年岁，其下为[[post|职务]]。「统、武、谋、政」为四项[[stats|能力]]，依[[rating|统一规则]]评定，满分 20。长条为[[loyalty|忠诚]]，条上刻度为其趋向值。",
+  "at": "src/ui/teach/l_home.ts:50"
+ },
+ {
+  "id": "eb5c7bb4",
+  "zh": "打开名帖",
+  "at": "src/ui/teach/l_home.ts:51"
+ },
+ {
+  "id": "8a30c050",
+  "zh": "点击关羽的人物卡。",
+  "at": "src/ui/teach/l_home.ts:51"
+ },
+ {
+  "id": "07552ce4",
+  "zh": "名帖分三页：其人、交情、来往。界面各处的人名，点击后亦可打开名帖。",
+  "at": "src/ui/teach/l_home.ts:51"
+ },
+ {
+  "id": "cccf91ec",
+  "zh": "列出能力、性情、特质、出身与亲族。[[temper|性情]]决定其好恶，未详者可经往来得知；[[traits|特质]]影响作战、产出与忠诚。",
+  "at": "src/ui/teach/l_home.ts:52"
+ },
+ {
+  "id": "df83678c",
+  "zh": "点击「交情」。",
+  "at": "src/ui/teach/l_home.ts:53"
+ },
+ {
+  "id": "90d66fa7",
+  "zh": "[[tie|交情]]列出其人对主公的看法，每一条均注明缘由；其下为与其亲厚者、有嫌隙者。有嫌隙的两人不宜同任一处。",
+  "at": "src/ui/teach/l_home.ts:53"
+ },
+ {
+  "id": "d3f809b7",
+  "zh": "点击「来往」。",
+  "at": "src/ui/teach/l_home.ts:54"
+ },
+ {
+  "id": "0f101424",
+  "zh": "[[deed|来往]]为主公亲自与其人交往，分公开与暗中两类，每类同时限办一件。暗中打探，可得知其[[grip|把柄]]。",
+  "at": "src/ui/teach/l_home.ts:54"
+ },
+ {
+  "id": "71d89c31",
+  "zh": "选择对酌",
+  "at": "src/ui/teach/l_home.ts:55"
+ },
+ {
+  "id": "0a52bb0b",
+  "zh": "点击「对酌」。",
+  "at": "src/ui/teach/l_home.ts:55"
+ },
+ {
+  "id": "db54a65e",
+  "zh": "名称之下为胜算：八成表示十次之中约有八次成功。",
+  "at": "src/ui/teach/l_home.ts:55"
+ },
+ {
+  "id": "0d24aa0e",
+  "zh": "开始办理",
+  "at": "src/ui/teach/l_home.ts:56"
+ },
+ {
+  "id": "06107b6d",
+  "zh": "点击右下方的「对酌」按钮。",
+  "at": "src/ui/teach/l_home.ts:56"
+ },
+ {
+  "id": "e9dce19d",
+  "zh": "左侧为成功与失败的后果，右侧为影响胜算的因素、花费与所需日数。",
+  "at": "src/ui/teach/l_home.ts:56"
+ },
+ {
+  "id": "25d8c482",
+  "zh": "「恩威」为主公之权柄。[[sworn|结义]]、[[marry|许婚]]与收为[[adopt|义子]]使其长期亲附，[[study|劝学]]可增长能力，[[exile|放逐]]与[[execute|赐死]]则折损大义。",
+  "at": "src/ui/teach/l_home.ts:57"
+ },
+ {
+  "id": "ad9368b7",
+  "zh": "合上名帖",
+  "at": "src/ui/teach/l_home.ts:58"
+ },
+ {
+  "id": "2b9ddf95",
+  "zh": "点击「×」。",
+  "at": "src/ui/teach/l_home.ts:58"
+ },
+ {
+  "id": "018789e2",
+  "zh": "对酌需二日，时间推进后方见结果。",
+  "at": "src/ui/teach/l_home.ts:58"
+ },
+ {
+  "id": "726f739a",
+  "zh": "点击关羽卡片上的「赏」。",
+  "at": "src/ui/teach/l_home.ts:59"
+ },
+ {
+  "id": "6bc3a0a1",
+  "zh": "[[reward|赏]]费钱 50 万，忠诚立即 +15，此后逐渐回落。宜用于忠诚偏低而急需挽留之人。",
+  "at": "src/ui/teach/l_home.ts:59"
+ },
+ {
+  "id": "c7108454",
+  "zh": "点击关羽卡片上的「封」。",
+  "at": "src/ui/teach/l_home.ts:60"
+ },
+ {
+  "id": "16dbe44a",
+  "zh": "[[title|封]]费名望 120，忠诚立即 +25，此后长期 +15，每人限一次。",
+  "at": "src/ui/teach/l_home.ts:60"
+ },
+ {
+  "id": "87e0940c",
+  "zh": "点击程昱右侧的「征辟」。",
+  "at": "src/ui/teach/l_home.ts:61"
+ },
+ {
+  "id": "dccbe59c",
+  "zh": "在野名士尚未出仕，花费名望与钱即可[[recruit|征辟]]。名士依史实年份陆续出现，亦可能先为他方所用。",
+  "at": "src/ui/teach/l_home.ts:61"
+ },
+ {
+  "id": "71a91fa6",
+  "zh": "点击邓茂右侧的「劝降」。",
+  "at": "src/ui/teach/l_home.ts:62"
+ },
+ {
+  "id": "5b1e6817",
+  "zh": "交战中擒获的敌将为[[captive|俘虏]]，可[[persuade|劝降]]、[[release|释放]]或[[behead|斩首]]。劝降的胜算取决于其忠诚与本方大义。",
+  "at": "src/ui/teach/l_home.ts:62"
+ },
+ {
+  "id": "9882a51e",
+  "zh": "任命军师",
+  "at": "src/ui/teach/l_home.ts:63"
+ },
+ {
+  "id": "334efa75",
+  "zh": "在「军师」一栏中选择程昱。",
+  "at": "src/ui/teach/l_home.ts:63"
+ },
+ {
+  "id": "e7f1775d",
+  "zh": "[[advisor|军师]]以「谋」为准，提高进攻战力与计策胜算。其旁的[[steward|长史]]以「政」为准，增加钱的收入。",
+  "at": "src/ui/teach/l_home.ts:63"
+ },
+ {
+  "id": "fe21c8ad",
+  "zh": "点击「择才补缺」。",
+  "at": "src/ui/teach/l_home.ts:64"
+ },
+ {
+  "id": "20d25538",
+  "zh": "各国官职不同，每职对应一项能力。「择才补缺」自[[idle|赋闲]]人物中选择合适者就任，亦可在各职之下逐一指定。",
+  "at": "src/ui/teach/l_home.ts:64"
+ },
+ {
+  "id": "00d832c3",
+  "zh": "点击「宴饮群臣」。",
+  "at": "src/ui/teach/l_home.ts:65"
+ },
+ {
+  "id": "a0b727c8",
+  "zh": "[[feast|宴饮群臣]]使麾下众人忠诚 +8，每八季一次。多人忠诚偏低时，较逐一赏赐更为节省。",
+  "at": "src/ui/teach/l_home.ts:65"
+ },
+ {
+  "id": "f106bc58",
+  "zh": "同组的「家室」与「外交」分别见第十一课与第八课。",
+  "at": "src/ui/teach/l_home.ts:66"
+ },
+ {
+  "id": "e528ba2c",
+  "zh": "等待结果",
+  "at": "src/ui/teach/l_home.ts:67"
+ },
+ {
+  "id": "d5adc366",
+  "zh": "点击「推进」，等待对酌的结果。",
+  "at": "src/ui/teach/l_home.ts:67"
+ },
+ {
+  "id": "9e439d4e",
+  "zh": "进行中的往来列于「大纲」。结果以通知显示，并记入双方的交情。",
+  "at": "src/ui/teach/l_home.ts:67"
+ },
+ {
+  "id": "9b3e4f0c",
+  "zh": "城池与营建",
+  "at": "src/ui/teach/l_home.ts:71"
+ },
+ {
+  "id": "56e59b32",
+  "zh": "人口、民心、守备与城郊地块",
+  "at": "src/ui/teach/l_home.ts:71"
+ },
+ {
+  "id": "89332727",
+  "zh": "动工、排队、撤下、赶工与入城",
+  "at": "src/ui/teach/l_home.ts:71"
+ },
+ {
+  "id": "50957a5d",
+  "zh": "任命太守、托付营建、赈济与募民",
+  "at": "src/ui/teach/l_home.ts:71"
+ },
+ {
+  "id": "bd130b4d",
+  "zh": "郡县总表、粜籴与自动营建",
+  "at": "src/ui/teach/l_home.ts:71"
+ },
+ {
+  "id": "e65f190a",
+  "zh": "人物与任用",
+  "at": "src/ui/teach/l_home.ts:72"
+ },
+ {
+  "id": "1bdfdf96",
+  "zh": "人物卡、忠诚与名帖",
+  "at": "src/ui/teach/l_home.ts:72"
+ },
+ {
+  "id": "53198bbb",
+  "zh": "来往、赏、封与宴饮群臣",
+  "at": "src/ui/teach/l_home.ts:72"
+ },
+ {
+  "id": "f9e0dcd4",
+  "zh": "征辟名士、劝降俘虏",
+  "at": "src/ui/teach/l_home.ts:72"
+ },
+ {
+  "id": "3825f872",
+  "zh": "军师、长史与官职",
+  "at": "src/ui/teach/l_home.ts:72"
+ },
+ {
+  "id": "f20fe6c6",
+  "zh": "打开公孙瓒军",
+  "at": "src/ui/teach/l_state.ts:16"
+ },
+ {
+  "id": "3ce6733c",
+  "zh": "在表中点击「公孙瓒军」。",
+  "at": "src/ui/teach/l_state.ts:16"
+ },
+ {
+  "id": "893d566b",
+  "zh": "公孙瓒据易京、右北平，与本方接壤。[[opinion|好感]]自 −100 至 100：赠礼、联姻、通商与共同之敌使其上升，交战与背盟使其下降。",
+  "at": "src/ui/teach/l_state.ts:16"
+ },
+ {
+  "id": "5b818f46",
+  "zh": "点击「赠礼」。",
+  "at": "src/ui/teach/l_state.ts:17"
+ },
+ {
+  "id": "9c3685ec",
+  "zh": "「结盟」暂不可用，其提示框注明尚缺的好感。[[gift|赠礼]]一次用钱 60 万，好感 +15。",
+  "at": "src/ui/teach/l_state.ts:17"
+ },
+ {
+  "id": "114adc77",
+  "zh": "点击「结盟」。",
+  "at": "src/ui/teach/l_state.ts:18"
+ },
+ {
+  "id": "bda90929",
+  "zh": "[[ally|盟友]]可应请出兵，彼此可于对方地界取得补给。断盟则损失名望与好感。",
+  "at": "src/ui/teach/l_state.ts:18"
+ },
+ {
+  "id": "bd91dfb9",
+  "zh": "盟约之外",
+  "at": "src/ui/teach/l_state.ts:19"
+ },
+ {
+  "id": "e75f34c0",
+  "zh": "盟友可应请对本方之敌[[calltoarms|出兵]]。「联姻」使两家结为[[kin|姻亲]]。「劝其归附」可使弱小势力成为[[vassal|附庸]]，每季纳贡，好感足够时可[[annex|吞并]]。",
+  "at": "src/ui/teach/l_state.ts:19"
+ },
+ {
+  "id": "eef5d050",
+  "zh": "无主之城",
+  "at": "src/ui/teach/l_state.ts:20"
+ },
+ {
+  "id": "591b9d9d",
+  "zh": "点击地图上的代郡。",
+  "at": "src/ui/teach/l_state.ts:20"
+ },
+ {
+  "id": "2ae1b314",
+  "zh": "代郡无主，守卒闭门自保。此类城池可出兵攻取，亦可遣使[[woo|招抚]]。",
+  "at": "src/ui/teach/l_state.ts:20"
+ },
+ {
+  "id": "996abaa8",
+  "zh": "点击「遣使招抚」。",
+  "at": "src/ui/teach/l_state.ts:21"
+ },
+ {
+  "id": "ec7c5a3f",
+  "zh": "花费名望与钱，季末判定。名望、大义与边境驻军提高胜算，城中守备降低胜算。每季限派一位使者。",
+  "at": "src/ui/teach/l_state.ts:21"
+ },
+ {
+  "id": "e8e91696",
+  "zh": "打开乌桓",
+  "at": "src/ui/teach/l_state.ts:22"
+ },
+ {
+  "id": "0c979395",
+  "zh": "在「部族」一栏点击「乌桓」。",
+  "at": "src/ui/teach/l_state.ts:22"
+ },
+ {
+  "id": "9d2c82bc",
+  "zh": "塞外与山地诸族为[[tribe|部族]]，各有首领，不主动争夺郡县。亲附者可互市、借兵，怨望者于秋冬犯边。",
+  "at": "src/ui/teach/l_state.ts:22"
+ },
+ {
+  "id": "fa17f698",
+  "zh": "点击「开关互市」。",
+  "at": "src/ui/teach/l_state.ts:23"
+ },
+ {
+  "id": "998ce2ac",
+  "zh": "[[mart|互市]]使双方每季获益：胡羌出马，山越出铁，西域多财货。互市期间好感上升，对方不犯边。",
+  "at": "src/ui/teach/l_state.ts:23"
+ },
+ {
+  "id": "af752954",
+  "zh": "点击「借兵」。",
+  "at": "src/ui/teach/l_state.ts:24"
+ },
+ {
+  "id": "f5ecebd1",
+  "zh": "[[borrow|借兵]]为期两年，番兵自成一营，不与本部合并。期满可厚赏遣归，或加饷续留。",
+  "at": "src/ui/teach/l_state.ts:24"
+ },
+ {
+  "id": "0d942d95",
+  "zh": "[[incite|煽动]]使部族进攻与本方交战的邻国。成败取决于部族对双方的好感与军师之谋。敌方亦可施行。",
+  "at": "src/ui/teach/l_state.ts:25"
+ },
+ {
+  "id": "038b2bd6",
+  "zh": "打开倭国",
+  "at": "src/ui/teach/l_state.ts:26"
+ },
+ {
+  "id": "df106dbe",
+  "zh": "在「外国」一栏点击「倭国」。",
+  "at": "src/ui/teach/l_state.ts:26"
+ },
+ {
+  "id": "5c8ecab4",
+  "zh": "倭国、林邑、贵霜、安息、大秦等为[[foreign|外国]]。疆界不相接且未曾通使者，无法往来。",
+  "at": "src/ui/teach/l_state.ts:26"
+ },
+ {
+  "id": "6becabfb",
+  "zh": "点击「遣使通好」。",
+  "at": "src/ui/teach/l_state.ts:27"
+ },
+ {
+  "id": "ea2c6363",
+  "zh": "[[envoy|使团]]逐站行进，往返需时数季。路程越远，渡海与途经敌境越多，归途风险越高。通使之后方可[[mart|通商]]与[[fief|册封]]。",
+  "at": "src/ui/teach/l_state.ts:27"
+ },
+ {
+  "id": "2fe2203e",
+  "zh": "选定使者",
+  "at": "src/ui/teach/l_state.ts:28"
+ },
+ {
+  "id": "b5c30177",
+  "zh": "点击列出的第一人。",
+  "at": "src/ui/teach/l_state.ts:28"
+ },
+ {
+  "id": "dc741ca8",
+  "zh": "无职务的人物方可出使，谋略与政事较高者胜算较高；无人可派时，由译长前往。出使期间不得领兵或任官。",
+  "at": "src/ui/teach/l_state.ts:28"
+ },
+ {
+  "id": "31ffa15f",
+  "zh": "推进至季末",
+  "at": "src/ui/teach/l_state.ts:29"
+ },
+ {
+  "id": "12df9676",
+  "zh": "点击「推进」，直至季末。",
+  "at": "src/ui/teach/l_state.ts:29 src/ui/teach/l_war.ts:64"
+ },
+ {
+  "id": "445bf1c4",
+  "zh": "招抚于季末判定。使团与借来之兵均显示于地图。",
+  "at": "src/ui/teach/l_state.ts:29"
+ },
+ {
+  "id": "b897e99a",
+  "zh": "代郡归附",
+  "at": "src/ui/teach/l_state.ts:30"
+ },
+ {
+  "id": "21821e01",
+  "zh": "代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不累积[[threat|威胁]]。",
+  "at": "src/ui/teach/l_state.ts:30"
+ },
+ {
+  "id": "1239c67f",
+  "zh": "点击「{0}」。",
+  "at": "src/ui/teach/l_state.ts:34",
+  "args": [
+   "name"
+  ]
+ },
+ {
+  "id": "3881407a",
+  "zh": "点击详情上方的箭头，返回总览。",
+  "at": "src/ui/teach/l_state.ts:37"
+ },
+ {
+  "id": "7acaec2f",
+  "zh": "点击「总览」。",
+  "at": "src/ui/teach/l_state.ts:37"
+ },
+ {
+  "id": "a39931cd",
+  "zh": "任务书",
+  "at": "src/ui/teach/l_state.ts:39"
+ },
+ {
+  "id": "3998d020",
+  "zh": "每个势力各有一套[[mission|任务]]，以史事为骨架，为经营提供方向。奖励以永久宣称与永久修正为主。",
+  "at": "src/ui/teach/l_state.ts:39"
+ },
+ {
+  "id": "1391db8a",
+  "zh": "分卷",
+  "at": "src/ui/teach/l_state.ts:40 src/ui/tree/Page.tsx:303"
+ },
+ {
+  "id": "2e4a433e",
+  "zh": "任务分卷排列，点击卷名即跳至该卷。拖动可移动画面，滚轮或双指可缩放；左下角的「全卷」将本卷收入画面。",
+  "at": "src/ui/teach/l_state.ts:40"
+ },
+ {
+  "id": "ec20beb2",
+  "zh": "查看任务",
+  "at": "src/ui/teach/l_state.ts:41"
+ },
+ {
+  "id": "71521dd9",
+  "zh": "点击「桃园结义」。",
+  "at": "src/ui/teach/l_state.ts:41"
+ },
+ {
+  "id": "79977415",
+  "zh": "卡片左上角为任务类型，小印为奖励类别，底部为状态：可推行、条件未达成、未解锁。",
+  "at": "src/ui/teach/l_state.ts:41"
+ },
+ {
+  "id": "b19fb2fe",
+  "zh": "任务详情",
+  "at": "src/ui/teach/l_state.ts:42"
+ },
+ {
+  "id": "89f1b25f",
+  "zh": "桃园结义",
+  "at": "src/ui/teach/l_state.ts:42"
+ },
+ {
+  "id": "4c99e48c",
+  "zh": "右侧列出史实依据、所需时间、花费、前置任务、完成条件与奖励。永久修正终局有效；永久宣称使该地可名正言顺地攻取。",
+  "at": "src/ui/teach/l_state.ts:42"
+ },
+ {
+  "id": "4ed4801b",
+  "zh": "推行任务",
+  "at": "src/ui/teach/l_state.ts:43 src/ui/tree/Page.tsx:257"
+ },
+ {
+  "id": "2b502c72",
+  "zh": "点击「推行任务」。",
+  "at": "src/ui/teach/l_state.ts:43"
+ },
+ {
+  "id": "4bca1a66",
+  "zh": "同一时间只能推行一项。推行期间条件不足，则进度停止；中止推行，则退还半数花费。",
+  "at": "src/ui/teach/l_state.ts:43"
+ },
+ {
+  "id": "b1b12923",
+  "zh": "未解锁的任务",
+  "at": "src/ui/teach/l_state.ts:44"
+ },
+ {
+  "id": "aa037296",
+  "zh": "点击「讨伐黄巾」。",
+  "at": "src/ui/teach/l_state.ts:44"
+ },
+ {
+  "id": "04f7c151",
+  "zh": "带锁的任务尚未解锁。前置任务全部完成之后，方可着手。",
+  "at": "src/ui/teach/l_state.ts:44"
+ },
+ {
+  "id": "03193eb4",
+  "zh": "红字条目",
+  "at": "src/ui/teach/l_state.ts:45"
+ },
+ {
+  "id": "9722d372",
+  "zh": "讨伐黄巾",
+  "at": "src/ui/teach/l_state.ts:45"
+ },
+ {
+  "id": "5c90cec6",
+  "zh": "未满足的各条以红字标明。目标任务在条件达成后自动完成；危机任务须于限期内达成；以「或」相连者为[[excl|互斥任务]]，只能完成一项。",
+  "at": "src/ui/teach/l_state.ts:45"
+ },
+ {
+  "id": "c122e175",
+  "zh": "总览",
+  "at": "src/ui/teach/l_state.ts:46 src/ui/tree/Page.tsx:174"
+ },
+ {
+  "id": "f9c84269",
+  "zh": "总览分为「进行」「概要」「所得」三页，列出推行中的任务、结局，以及已得的宣称与修正。",
+  "at": "src/ui/teach/l_state.ts:46"
+ },
+ {
+  "id": "ad0e1fe8",
+  "zh": "两种结局",
+  "at": "src/ui/teach/l_state.ts:47"
+ },
+ {
+  "id": "af2e8e8a",
+  "zh": "点击「概要」。",
+  "at": "src/ui/teach/l_state.ts:47"
+ },
+ {
+  "id": "1a0a8fc3",
+  "zh": "[[ending|路线结局]]给予一项永久修正，游戏继续进行；最终结局完成后，游戏以胜利告终。",
+  "at": "src/ui/teach/l_state.ts:47"
+ },
+ {
+  "id": "46f9f854",
+  "zh": "关闭任务书",
+  "at": "src/ui/teach/l_state.ts:48"
+ },
+ {
+  "id": "6d525baa",
+  "zh": "推行中的任务随日期推进，无须停留在此页。",
+  "at": "src/ui/teach/l_state.ts:48"
+ },
+ {
+  "id": "d98098b1",
+  "zh": "等待完成",
+  "at": "src/ui/teach/l_state.ts:49"
+ },
+ {
+  "id": "fffc5c62",
+  "zh": "点击「推进」，直至任务完成。",
+  "at": "src/ui/teach/l_state.ts:49"
+ },
+ {
+  "id": "2f036203",
+  "zh": "「桃园结义」所需时间为一个月。",
+  "at": "src/ui/teach/l_state.ts:49"
+ },
+ {
+  "id": "765b7fbf",
+  "zh": "任务完成",
+  "at": "src/ui/teach/l_state.ts:50 src/ui/tree/Card.tsx:31"
+ },
+ {
+  "id": "09eda5ad",
+  "zh": "点击「知悉」。",
+  "at": "src/ui/teach/l_state.ts:50"
+ },
+ {
+  "id": "69ed093b",
+  "zh": "任务完成后弹出此窗，列明所得。奖励即时生效，永久修正可在「所得」页中查看。",
+  "at": "src/ui/teach/l_state.ts:50"
+ },
+ {
+  "id": "670d6e5c",
+  "zh": "方略页",
+  "at": "src/ui/teach/l_state.ts:51"
+ },
+ {
+  "id": "57a1f123",
+  "zh": "[[tech|方略]]分农政、军略、治术三支，各十二级，每级对应一个年份。",
+  "at": "src/ui/teach/l_state.ts:51"
+ },
+ {
+  "id": "003e2cfa",
+  "zh": "选定方略",
+  "at": "src/ui/teach/l_state.ts:52"
+ },
+ {
+  "id": "8bdd2f48",
+  "zh": "点击标出的一项。",
+  "at": "src/ui/teach/l_state.ts:52"
+ },
+ {
+  "id": "d050b9b1",
+  "zh": "研究消耗[[sci|学]]。各城学宫与「兴学」之策增加学的产出。提前于年份研究，费用上升；落后于年份，费用下降。",
+  "at": "src/ui/teach/l_state.ts:52"
+ },
+ {
+  "id": "74518336",
+  "zh": "下方列出该项效果、费用构成与[[boost|鼓舞]]条件。达成鼓舞条件，费用 −30%。",
+  "at": "src/ui/teach/l_state.ts:53"
+ },
+ {
+  "id": "411bf604",
+  "zh": "理念页",
+  "at": "src/ui/teach/l_state.ts:54"
+ },
+ {
+  "id": "6e84012f",
+  "zh": "切换到「理念」。",
+  "at": "src/ui/teach/l_state.ts:54"
+ },
+ {
+  "id": "4bdcd8fc",
+  "zh": "方略达到一定项数，开放一个[[idea|理念]]槽，全局共八槽。",
+  "at": "src/ui/teach/l_state.ts:54"
+ },
+ {
+  "id": "65d5432f",
+  "zh": "理念入槽",
+  "at": "src/ui/teach/l_state.ts:55"
+ },
+ {
+  "id": "b8ae363a",
+  "zh": "点击标出的「入槽」。",
+  "at": "src/ui/teach/l_state.ts:55"
+ },
+ {
+  "id": "df2d8239",
+  "zh": "每槽放置一组理念，分经济、军事、治术三类。特定两组均学成后，另有[[combo|组合奖励]]。",
+  "at": "src/ui/teach/l_state.ts:55"
+ },
+ {
+  "id": "79d1c58c",
+  "zh": "学习理念",
+  "at": "src/ui/teach/l_state.ts:56"
+ },
+ {
+  "id": "5eb12117",
+  "zh": "点击「学」字开头的按钮。",
+  "at": "src/ui/teach/l_state.ts:56"
+ },
+ {
+  "id": "45213d39",
+  "zh": "每组五条，以学逐条学习，全部学成后获得组奖励。撤下一组时，已学内容作废。",
+  "at": "src/ui/teach/l_state.ts:56"
+ },
+ {
+  "id": "59e8c446",
+  "zh": "工商页",
+  "at": "src/ui/teach/l_state.ts:60"
+ },
+ {
+  "id": "38bbbbce",
+  "zh": "打开「政」一组中的「工商」。",
+  "at": "src/ui/teach/l_state.ts:60"
+ },
+ {
+  "id": "59eb6f16",
+  "zh": "工商页列出物产行情、商路与奇观。最上方一行为工商岁入的构成。",
+  "at": "src/ui/teach/l_state.ts:60"
+ },
+ {
+  "id": "b113f083",
+  "zh": "盐、铁、马、丝、铜为五种[[goods|物产]]。据有一处产地即获加成，产地每季另有收入，价格随供需浮动。加深的一格为本方已有产地者。",
+  "at": "src/ui/teach/l_state.ts:61"
+ },
+ {
+  "id": "8ab4ea03",
+  "zh": "开设商路",
+  "at": "src/ui/teach/l_state.ts:62"
+ },
+ {
+  "id": "199fa2e5",
+  "zh": "点击标出的「开通」。",
+  "at": "src/ui/teach/l_state.ts:62"
+ },
+ {
+  "id": "3819a606",
+  "zh": "有市坊的郡县可开设[[route|商路]]，通往本方或未交战的他方。收益取决于路程、两端市坊与人口。开战即中断，敌军压境的季度停运。",
+  "at": "src/ui/teach/l_state.ts:62"
+ },
+ {
+  "id": "90052300",
+  "zh": "[[wonder|奇观]]分为两类：古迹开局即存在，可修缮一次；营造须达到年份并据有该城，天下仅有一座，城破则归新主。",
+  "at": "src/ui/teach/l_state.ts:63"
+ },
+ {
+  "id": "72ad7cf5",
+  "zh": "朝堂页",
+  "at": "src/ui/teach/l_state.ts:64"
+ },
+ {
+  "id": "dbe52b8b",
+  "zh": "切换到「朝堂」。",
+  "at": "src/ui/teach/l_state.ts:64"
+ },
+ {
+  "id": "79ed77b8",
+  "zh": "朝堂页列出[[estates|世家豪族]]五个集团与五类政令。",
+  "at": "src/ui/teach/l_state.ts:64"
+ },
+ {
+  "id": "9865e3dc",
+  "zh": "影响与好感",
+  "at": "src/ui/teach/l_state.ts:65"
+ },
+ {
+  "id": "36f3df3c",
+  "zh": "[[clout|影响]]为该集团在朝中的分量。[[estate_app|好感]] 30 以上为拥戴，提供加成；−30 以下为不满，带来减益；−60 以下为怨望，将引发事端。",
+  "at": "src/ui/teach/l_state.ts:65"
+ },
+ {
+  "id": "9acde40a",
+  "zh": "赏赐",
+  "at": "src/ui/teach/l_state.ts:66"
+ },
+ {
+  "id": "2ac45e9c",
+  "zh": "宗亲外戚好感为负，宜加恩赏。每个集团四季可受赏一次。",
+  "at": "src/ui/teach/l_state.ts:66"
+ },
+ {
+  "id": "d9cf638e",
+  "zh": "借重与抑制",
+  "at": "src/ui/teach/l_state.ts:67"
+ },
+ {
+  "id": "ba8003b0",
+  "zh": "借重某一集团，可即时获得收益，其好感下降；抑制则损失大义，使其影响力降低。",
+  "at": "src/ui/teach/l_state.ts:67"
+ },
+ {
+  "id": "70f81ab4",
+  "zh": "[[policy|政令]]分田制、选官、财赋、兵制、教化五类，每类施行一项。各集团对政令的好恶列于其下。",
+  "at": "src/ui/teach/l_state.ts:68"
+ },
+ {
+  "id": "a16bd093",
+  "zh": "推行政令",
+  "at": "src/ui/teach/l_state.ts:69"
+ },
+ {
+  "id": "7c622869",
+  "zh": "点击「轻徭薄赋」之下的「推行」。",
+  "at": "src/ui/teach/l_state.ts:69"
+ },
+ {
+  "id": "12fae2b6",
+  "zh": "推行须花钱，四季后完全生效，同类政令十二季内不得再改。",
+  "at": "src/ui/teach/l_state.ts:69"
+ },
+ {
+  "id": "b9508625",
+  "zh": "集团好感每季向目标值变动。在「好感」一行停留或长按，可查看构成目标值的各项原因。",
+  "at": "src/ui/teach/l_state.ts:70"
+ },
+ {
+  "id": "4eabc692",
+  "zh": "外交与邻邦",
+  "at": "src/ui/teach/l_state.ts:74"
+ },
+ {
+  "id": "d41f339c",
+  "zh": "好感、赠礼与结盟",
+  "at": "src/ui/teach/l_state.ts:74"
+ },
+ {
+  "id": "8b863188",
+  "zh": "招抚无主之城",
+  "at": "src/ui/teach/l_state.ts:74"
+ },
+ {
+  "id": "eb599896",
+  "zh": "部族：互市、借兵、煽动",
+  "at": "src/ui/teach/l_state.ts:74"
+ },
+ {
+  "id": "e5993263",
+  "zh": "外国：遣使通好",
+  "at": "src/ui/teach/l_state.ts:74"
+ },
+ {
+  "id": "5a82842c",
+  "zh": "任务、方略与理念",
+  "at": "src/ui/teach/l_state.ts:75"
+ },
+ {
+  "id": "0683e01e",
+  "zh": "任务书与两种结局",
+  "at": "src/ui/teach/l_state.ts:75"
+ },
+ {
+  "id": "c2e4344e",
+  "zh": "推行任务与领受奖励",
+  "at": "src/ui/teach/l_state.ts:75"
+ },
+ {
+  "id": "fa4bfaa8",
+  "zh": "研究方略与鼓舞",
+  "at": "src/ui/teach/l_state.ts:75"
+ },
+ {
+  "id": "70b9f839",
+  "zh": "理念槽与理念组",
+  "at": "src/ui/teach/l_state.ts:75"
+ },
+ {
+  "id": "d6d6c5c3",
+  "zh": "工商与朝堂",
+  "at": "src/ui/teach/l_state.ts:76"
+ },
+ {
+  "id": "c0341f74",
+  "zh": "物产、商路与奇观",
+  "at": "src/ui/teach/l_state.ts:76"
+ },
+ {
+  "id": "0b8571b0",
+  "zh": "五个集团的影响与好感",
+  "at": "src/ui/teach/l_state.ts:76"
+ },
+ {
+  "id": "4d16f1c9",
+  "zh": "赏赐、借重与抑制",
+  "at": "src/ui/teach/l_state.ts:76"
+ },
+ {
+  "id": "fada4514",
+  "zh": "五类政令",
+  "at": "src/ui/teach/l_state.ts:76"
+ },
+ {
+  "id": "104fda22",
+  "zh": "选中军团",
+  "at": "src/ui/teach/l_war.ts:16"
+ },
+ {
+  "id": "6917d621",
+  "zh": "点击涿郡的军旗。",
+  "at": "src/ui/teach/l_war.ts:16"
+ },
+ {
+  "id": "2a181824",
+  "zh": "本课以攻取广阳为例，讲解征兵、行军、攻城与补给。广阳为黄巾军所据，与本方交战。",
+  "at": "src/ui/teach/l_war.ts:16"
+ },
+ {
+  "id": "3fd13891",
+  "zh": "兵种",
+  "at": "src/ui/teach/l_war.ts:17"
+ },
+ {
+  "id": "4e1b4c29",
+  "zh": "[[army|军团]]由[[inf|步卒]]、[[arc|弓弩手]]与[[cav|骑兵]]组成。步卒费用最低；弓弩手长于守城；骑兵长于平原与草原，于山林泽地减弱。",
+  "at": "src/ui/teach/l_war.ts:17"
+ },
+ {
+  "id": "098632b0",
+  "zh": "士气与主将",
+  "at": "src/ui/teach/l_war.ts:18"
+ },
+ {
+  "id": "07684496",
+  "zh": "[[morale|士气]]随作战与缺粮下降，驻守时回升，过低则接战即溃。[[general|主将]]统率每高一点，[[power|战力]]约 +3%，可在下方更换。",
+  "at": "src/ui/teach/l_war.ts:18"
+ },
+ {
+  "id": "ae5882eb",
+  "zh": "军务页",
+  "at": "src/ui/teach/l_war.ts:19"
+ },
+ {
+  "id": "64ac649f",
+  "zh": "征募新军与设定编制，均在「军务」页办理。",
+  "at": "src/ui/teach/l_war.ts:19"
+ },
+ {
+  "id": "41bc4fee",
+  "zh": "在「编制」一栏中点击「守军」。",
+  "at": "src/ui/teach/l_war.ts:20"
+ },
+ {
+  "id": "32e2aa24",
+  "zh": "[[template|编制]]为预设的兵种配比，已有中军、先锋、守军三种。选中之后，右侧可逐[[ying|营]]增减人数，亦可另立新编制。",
+  "at": "src/ui/teach/l_war.ts:20"
+ },
+ {
+  "id": "27c68bcb",
+  "zh": "集结地与主将",
+  "at": "src/ui/teach/l_war.ts:21"
+ },
+ {
+  "id": "b3b5754e",
+  "zh": "新军于集结地成军，须为本方未被围困的城池。主将可在征召时一并指派，亦可暂缺。",
+  "at": "src/ui/teach/l_war.ts:21"
+ },
+ {
+  "id": "4db95bb1",
+  "zh": "征召新军",
+  "at": "src/ui/teach/l_war.ts:22"
+ },
+ {
+  "id": "d78e075c",
+  "zh": "点击「征召『守军』」。",
+  "at": "src/ui/teach/l_war.ts:22"
+ },
+ {
+  "id": "cae76257",
+  "zh": "[[muster|征兵]]费钱与[[manpower|兵源]]，弓弩手另耗铁，骑兵另耗马。每城每季可征一千人，军营每级再加一千。",
+  "at": "src/ui/teach/l_war.ts:22"
+ },
+ {
+  "id": "d3aba197",
+  "zh": "[[corps|精兵]]为史书有载的精锐部队，须具备相应的人物、地点与钱粮方可练成。作战时位于前列，伤亡后在本方地界逐渐补足。",
+  "at": "src/ui/teach/l_war.ts:23"
+ },
+ {
+  "id": "78a40eb9",
+  "zh": "新军已在涿郡成军，尚无主将。",
+  "at": "src/ui/teach/l_war.ts:24"
+ },
+ {
+  "id": "fe1d0705",
+  "zh": "点击「合兵」。",
+  "at": "src/ui/teach/l_war.ts:25"
+ },
+ {
+  "id": "1e4360a6",
+  "zh": "同城的军团可并为一支，由当前主将统领。其旁「分兵」分出一半另成一军，「遣散」退回一半兵源。",
+  "at": "src/ui/teach/l_war.ts:25"
+ },
+ {
+  "id": "e4888954",
+  "zh": "在「补满」一栏中点击「先锋」。",
+  "at": "src/ui/teach/l_war.ts:26"
+ },
+ {
+  "id": "babfb482",
+  "zh": "驻于本方城池的军团，可按所选编制补足缺额，兵员由全境就近征集。",
+  "at": "src/ui/teach/l_war.ts:26"
+ },
+ {
+  "id": "611282ca",
+  "zh": "点击地图上的广阳。",
+  "at": "src/ui/teach/l_war.ts:27"
+ },
+ {
+  "id": "b61a44ad",
+  "zh": "选中军团后，相邻各城以颜色标示：绿色为可以前往，红色为可以进攻。点击即下达军令。",
+  "at": "src/ui/teach/l_war.ts:27"
+ },
+ {
+  "id": "6c67f7ab",
+  "zh": "两路并进",
+  "at": "src/ui/teach/l_war.ts:28"
+ },
+ {
+  "id": "00c27d5b",
+  "zh": "数支军团可同攻一城。兵力多于战场所能容纳时，多出之兵自侧翼[[flank|包抄]]。",
+  "at": "src/ui/teach/l_war.ts:28"
+ },
+ {
+  "id": "634b9405",
+  "zh": "行军",
+  "at": "src/ui/teach/l_war.ts:29"
+ },
+ {
+  "id": "896f55db",
+  "zh": "点击「推进」，等待两军抵达广阳。",
+  "at": "src/ui/teach/l_war.ts:29"
+ },
+ {
+  "id": "26bef84e",
+  "zh": "军旗逐日前移，军令一栏注明尚余几日。兵临城下后即行[[siege|围城]]，每十日进攻一次。",
+  "at": "src/ui/teach/l_war.ts:29"
+ },
+ {
+  "id": "2e8cc05f",
+  "zh": "大战开始之前召开[[council|军议]]。上方为双方主将、兵力与士气，中间为地形、[[walls|城防]]与时节，其下「探报」推测敌方的打法。[[pass|关隘]]利于守方，[[river|渡河]]不利于攻方。",
+  "at": "src/ui/teach/l_war.ts:30"
+ },
+ {
+  "id": "16187043",
+  "zh": "打法",
+  "at": "src/ui/teach/l_war.ts:31"
+ },
+ {
+  "id": "07d53806",
+  "zh": "每种打法旁为[[odds|胜算]]，以「成」计；标有「荐」者为谋士所荐。点选任一打法，下方列出成败的后果与影响胜算的因素。",
+  "at": "src/ui/teach/l_war.ts:31"
+ },
+ {
+  "id": "f645f11e",
+  "zh": "定计",
+  "at": "src/ui/teach/l_war.ts:32"
+ },
+ {
+  "id": "10ce0619",
+  "zh": "点击右下角的「采用」。",
+  "at": "src/ui/teach/l_war.ts:32"
+ },
+ {
+  "id": "cbe62ca2",
+  "zh": "军议已结束，可跳过此步。",
+  "at": "src/ui/teach/l_war.ts:32"
+ },
+ {
+  "id": "cd6a3545",
+  "zh": "「主将自决」为交由主将选择，「暂且收兵」为解围而去。",
+  "at": "src/ui/teach/l_war.ts:32"
+ },
+ {
+  "id": "66bd4cb2",
+  "zh": "战况",
+  "at": "src/ui/teach/l_war.ts:33"
+ },
+ {
+  "id": "51a7e45d",
+  "zh": "战后列出双方打法、成败、经过与折损。此后可在季报中再次查阅。",
+  "at": "src/ui/teach/l_war.ts:33"
+ },
+ {
+  "id": "22a2e1f1",
+  "zh": "合上战况",
+  "at": "src/ui/teach/l_war.ts:34"
+ },
+ {
+  "id": "3a952cfb",
+  "zh": "点击「关闭」。",
+  "at": "src/ui/teach/l_war.ts:34"
+ },
+ {
+  "id": "d704e765",
+  "zh": "一次进攻未必攻克。围城进度随历次进攻累积，满值即告城破。",
+  "at": "src/ui/teach/l_war.ts:34"
+ },
+ {
+  "id": "cb31a057",
+  "zh": "攻克广阳",
+  "at": "src/ui/teach/l_war.ts:35"
+ },
+ {
+  "id": "fcfad763",
+  "zh": "等待广阳攻克。时间暂停时，点击「推进」。",
+  "at": "src/ui/teach/l_war.ts:35"
+ },
+ {
+  "id": "fe3e5bb4",
+  "zh": "点击「疾」或「飞」可加快时间。围城期间，城中粮道断绝，守军士气渐低。",
+  "at": "src/ui/teach/l_war.ts:35"
+ },
+ {
+  "id": "5061390f",
+  "zh": "新得之城",
+  "at": "src/ui/teach/l_war.ts:36"
+ },
+ {
+  "id": "df679a26",
+  "zh": "新近易手之城民心偏低，两年之内逐渐恢复。宜留兵驻守，并施赈济，以防策反。",
+  "at": "src/ui/teach/l_war.ts:36"
+ },
+ {
+  "id": "0a6dd4e0",
+  "zh": "点击地图上的上谷。",
+  "at": "src/ui/teach/l_war.ts:37"
+ },
+ {
+  "id": "2889ea4f",
+  "zh": "目的地不相邻时，亦可直接点选，称为[[march|远行]]。军团沿途逐城前行，直至抵达。",
+  "at": "src/ui/teach/l_war.ts:37"
+ },
+ {
+  "id": "9b408275",
+  "zh": "点击「出发」。",
+  "at": "src/ui/teach/l_war.ts:38"
+ },
+ {
+  "id": "38d199de",
+  "zh": "下方注明全程日数，以及途中须攻破的城池。确认之后，军团方始动身。",
+  "at": "src/ui/teach/l_war.ts:38"
+ },
+ {
+  "id": "7618b9b8",
+  "zh": "点击「改为固守」。",
+  "at": "src/ui/teach/l_war.ts:39"
+ },
+ {
+  "id": "8753443f",
+  "zh": "军令可随时更改。改为固守后，军团就地驻扎，不再前行。",
+  "at": "src/ui/teach/l_war.ts:39"
+ },
+ {
+  "id": "1abab8b2",
+  "zh": "补给图",
+  "at": "src/ui/teach/l_war.ts:40"
+ },
+ {
+  "id": "07e4b407",
+  "zh": "选择「补给」。",
+  "at": "src/ui/teach/l_war.ts:40"
+ },
+ {
+  "id": "f3a4c458",
+  "zh": "每处可供养的兵力有限，由就地之粮与[[supply|粮道]]转运之粮合计。驻军超过此数即为[[starve|缺粮]]，士卒逃散，战力下降。",
+  "at": "src/ui/teach/l_war.ts:40"
+ },
+ {
+  "id": "40ce7cbf",
+  "zh": "补给不足时",
+  "at": "src/ui/teach/l_war.ts:41"
+ },
+ {
+  "id": "d6226fc5",
+  "zh": "军团面板亦注明当地的补给比例，低于 100% 即须分兵就食，或在前线郡治修建粮仓。出境作战时，军粮消耗加半。",
+  "at": "src/ui/teach/l_war.ts:41"
+ },
+ {
+  "id": "13561c27",
+  "zh": "开局次序",
+  "at": "src/ui/teach/l_war.ts:42"
+ },
+ {
+  "id": "e8cc384c",
+  "zh": "正式开局之初，宜依左上角的提醒逐项办理：各城安排[[build|营建]]，任命[[governor|太守]]与[[advisor|军师]]，选定[[tech|方略]]，推行一项[[mission|任务]]，然后推进日期。此后每季重复一次。",
+  "at": "src/ui/teach/l_war.ts:42"
+ },
+ {
+  "id": "62531af9",
+  "zh": "选中关羽所部。",
+  "at": "src/ui/teach/l_war.ts:45"
+ },
+ {
+  "id": "cd7e6f5e",
+  "zh": "点击「议和」。",
+  "at": "src/ui/teach/l_war.ts:50"
+ },
+ {
+  "id": "9e323e9b",
+  "zh": "外交页",
+  "at": "src/ui/teach/l_war.ts:53"
+ },
+ {
+  "id": "91bf0c04",
+  "zh": "打开「人」一组中的「外交」。",
+  "at": "src/ui/teach/l_war.ts:53"
+ },
+ {
+  "id": "cfebcd1e",
+  "zh": "外交页列出已知的各方势力，注明其郡县、兵力，以及与本方的关系与好感。他方兵力为[[fog|斥候]]估计之数。",
+  "at": "src/ui/teach/l_war.ts:53"
+ },
+ {
+  "id": "bbba99b7",
+  "zh": "打开黑山军",
+  "at": "src/ui/teach/l_war.ts:54"
+ },
+ {
+  "id": "b2c3b3b6",
+  "zh": "在表中点击「黑山军」。",
+  "at": "src/ui/teach/l_war.ts:54"
+ },
+ {
+  "id": "598a4f8d",
+  "zh": "点击势力名称，即打开其面板，地图同时移至其治所。点击城池面板左上角的印章，效果相同。",
+  "at": "src/ui/teach/l_war.ts:54"
+ },
+ {
+  "id": "8559c54a",
+  "zh": "双方强弱",
+  "at": "src/ui/teach/l_war.ts:55"
+ },
+ {
+  "id": "2a4b20e3",
+  "zh": "「军力对比」为本方军力与对方之比，高于 100% 即本方占优。面板上方另列其城池、兵力、府库与[[exhaustion|厌战]]。",
+  "at": "src/ui/teach/l_war.ts:55"
+ },
+ {
+  "id": "4eda021f",
+  "zh": "宣战宜有[[cb|出师之名]]，如宣称其地、收复故地、援助盟友、报[[revenge|血仇]]、奉天子讨不臣。无名而战，大义 −120。本方对中山郡已有宣称。",
+  "at": "src/ui/teach/l_war.ts:56"
+ },
+ {
+  "id": "cf43318b",
+  "zh": "点击「宣战」。",
+  "at": "src/ui/teach/l_war.ts:57"
+ },
+ {
+  "id": "e952d4da",
+  "zh": "[[war|宣战]]后，对方的盟友、宗主与附庸可能一同参战。攻取无主之城则无须宣战。",
+  "at": "src/ui/teach/l_war.ts:57"
+ },
+ {
+  "id": "3d56895a",
+  "zh": "计策页",
+  "at": "src/ui/teach/l_war.ts:58"
+ },
+ {
+  "id": "c6939481",
+  "zh": "打开「军」一组中的「计策」。",
+  "at": "src/ui/teach/l_war.ts:58"
+ },
+ {
+  "id": "d3b8b6c4",
+  "zh": "[[scheme|计策]]每季可施行一项，季末判定成败。主谋为[[advisor|军师]]，其「谋」越高，[[odds|胜算]]越大。",
+  "at": "src/ui/teach/l_war.ts:58"
+ },
+ {
+  "id": "ef694a6a",
+  "zh": "四种计策",
+  "at": "src/ui/teach/l_war.ts:59"
+ },
+ {
+  "id": "3da6a59c",
+  "zh": "劫粮焚毁敌方存粮，并断其粮道；流言降低敌郡民心；离间降低敌将忠诚；招降使民心低于 30 的邻近敌郡改旗归附。",
+  "at": "src/ui/teach/l_war.ts:59"
+ },
+ {
+  "id": "b8794e28",
+  "zh": "施行流言",
+  "at": "src/ui/teach/l_war.ts:60"
+ },
+ {
+  "id": "d3e642a8",
+  "zh": "在「流言」一栏中点击中山。",
+  "at": "src/ui/teach/l_war.ts:60"
+ },
+ {
+  "id": "ae15ce83",
+  "zh": "各目标之后注明现状与胜算。选定之后，季末之前仍可更换或作罢，费用于季末支付。",
+  "at": "src/ui/teach/l_war.ts:60"
+ },
+ {
+  "id": "cc834fc2",
+  "zh": "计策于季末见效，出兵不必等候。",
+  "at": "src/ui/teach/l_war.ts:61"
+ },
+ {
+  "id": "5d581b30",
+  "zh": "进攻中山",
+  "at": "src/ui/teach/l_war.ts:62"
+ },
+ {
+  "id": "d066406f",
+  "zh": "点击地图上的中山。",
+  "at": "src/ui/teach/l_war.ts:62"
+ },
+ {
+  "id": "48ea12fd",
+  "zh": "攻取城池与获胜均累积[[warscore|战争分]]，议和时以此折算条款。",
+  "at": "src/ui/teach/l_war.ts:62"
+ },
+ {
+  "id": "19d852db",
+  "zh": "攻克中山",
+  "at": "src/ui/teach/l_war.ts:63"
+ },
+ {
+  "id": "17da1ce5",
+  "zh": "点击「推进」，直至中山攻克。",
+  "at": "src/ui/teach/l_war.ts:63"
+ },
+ {
+  "id": "912d737b",
+  "zh": "小规模的战斗不召开军议，由主将自行决断。此役约需六十日，点击「疾」或「飞」可加快。",
+  "at": "src/ui/teach/l_war.ts:63"
+ },
+ {
+  "id": "6fb7a38f",
+  "zh": "季末判定",
+  "at": "src/ui/teach/l_war.ts:64"
+ },
+ {
+  "id": "32d82964",
+  "zh": "计策、[[woo|招抚]]与人事均于季末判定，结果载于季报与「大纲」的近事之中。",
+  "at": "src/ui/teach/l_war.ts:64"
+ },
+ {
+  "id": "d01c262e",
+  "zh": "再议黑山军",
+  "at": "src/ui/teach/l_war.ts:65"
+ },
+ {
+  "id": "636e73fb",
+  "zh": "表中「战争分」一栏为正，表示本方占优。",
+  "at": "src/ui/teach/l_war.ts:65"
+ },
+ {
+  "id": "ecf478f8",
+  "zh": "战争分与厌战",
+  "at": "src/ui/teach/l_war.ts:66"
+ },
+ {
+  "id": "057690bb",
+  "zh": "战争越久，双方[[exhaustion|厌战]]越高，民心与产出随之下降。目的已达时，宜及早议和。",
+  "at": "src/ui/teach/l_war.ts:66"
+ },
+ {
+  "id": "fda0ecaf",
+  "zh": "其余举措",
+  "at": "src/ui/teach/l_war.ts:67"
+ },
+ {
+  "id": "1f87518c",
+  "zh": "「大举出征」动用储备征募新军，两年内战力提高，到期依战果论功过。疆域达到对方四倍且兵力占优时，可[[summon|遣使招降]]，使其举国归附；重赂其近臣，胜算更高。",
+  "at": "src/ui/teach/l_war.ts:67"
+ },
+ {
+  "id": "99282647",
+  "zh": "[[peace|和约]]条款有割地、赔款、称臣、[[hostage|质子]]与断盟，双方均可让出。",
+  "at": "src/ui/teach/l_war.ts:68"
+ },
+ {
+  "id": "7e4c5b48",
+  "zh": "拟定条款",
+  "at": "src/ui/teach/l_war.ts:69"
+ },
+ {
+  "id": "2a906024",
+  "zh": "点击「按对方底线拟定」。",
+  "at": "src/ui/teach/l_war.ts:69"
+ },
+ {
+  "id": "3f4f49b6",
+  "zh": "各条款旁为折算的战争分。所要之数不得超过战果；「罢兵之意」为正，表示对方尚可让步。亦可逐条点选。",
+  "at": "src/ui/teach/l_war.ts:69"
+ },
+ {
+  "id": "8a04d8a8",
+  "zh": "点击「提出和约」。",
+  "at": "src/ui/teach/l_war.ts:70"
+ },
+ {
+  "id": "33d1abee",
+  "zh": "条款之下注明对方是否应允。不附条款者为白和，双方各守现有之地。",
+  "at": "src/ui/teach/l_war.ts:70"
+ },
+ {
+  "id": "93a7cdcd",
+  "zh": "停战与威胁",
+  "at": "src/ui/teach/l_war.ts:71"
+ },
+ {
+  "id": "fba379d8",
+  "zh": "议和后[[truce|停战]]八季。攻取土地与迫人称臣均累积[[threat|威胁]]：达到 40，邻国结盟相抗；达到 60，邻国可能趁隙来攻。",
+  "at": "src/ui/teach/l_war.ts:71"
+ },
+ {
+  "id": "907df998",
+  "zh": "军队与作战",
+  "at": "src/ui/teach/l_war.ts:75"
+ },
+ {
+  "id": "88f65543",
+  "zh": "兵种、士气与主将",
+  "at": "src/ui/teach/l_war.ts:75"
+ },
+ {
+  "id": "776fd756",
+  "zh": "编制、征召、精兵、合兵与补满",
+  "at": "src/ui/teach/l_war.ts:75"
+ },
+ {
+  "id": "e1e0b210",
+  "zh": "两路攻城、战前军议与战况",
+  "at": "src/ui/teach/l_war.ts:75"
+ },
+ {
+  "id": "3ff3c461",
+  "zh": "远行、固守、补给与开局次序",
+  "at": "src/ui/teach/l_war.ts:75"
+ },
+ {
+  "id": "e9b71ae0",
+  "zh": "计策、宣战与议和",
+  "at": "src/ui/teach/l_war.ts:76"
+ },
+ {
+  "id": "66dea9f4",
+  "zh": "出师之名、宣战与招降",
+  "at": "src/ui/teach/l_war.ts:76"
+ },
+ {
+  "id": "279af49c",
+  "zh": "四种计策与季末判定",
+  "at": "src/ui/teach/l_war.ts:76"
+ },
+ {
+  "id": "5550beb9",
+  "zh": "战争分、厌战与和约条款",
+  "at": "src/ui/teach/l_war.ts:76"
  },
  {
   "id": "b7aa393d",
   "zh": "钉住",
-  "at": "src/ui/tip.tsx:189"
+  "at": "src/ui/tip.tsx:220"
  },
  {
   "id": "64fe2737",
   "zh": "钉",
-  "at": "src/ui/tip.tsx:189"
+  "at": "src/ui/tip.tsx:220"
  },
  {
   "id": "09910b1b",
   "zh": "路线结局",
-  "at": "src/ui/tree/Card.tsx:22 src/ui/tree/Page.tsx:297"
+  "at": "src/ui/tree/Card.tsx:22 src/ui/tree/Page.tsx:300"
  },
  {
   "id": "f0b7f02e",
@@ -75933,7 +78953,7 @@
  {
   "id": "2b3881a5",
   "zh": "危机",
-  "at": "src/ui/tree/Card.tsx:31 src/ui/tree/Page.tsx:272"
+  "at": "src/ui/tree/Card.tsx:31 src/ui/tree/Page.tsx:275"
  },
  {
   "id": "068c6957",
@@ -75943,11 +78963,6 @@
  {
   "id": "178ef2ac",
   "zh": "未能达成",
-  "at": "src/ui/tree/Card.tsx:31"
- },
- {
-  "id": "765b7fbf",
-  "zh": "任务完成",
   "at": "src/ui/tree/Card.tsx:31"
  },
  {
@@ -75962,12 +78977,12 @@
  {
   "id": "7a90adf0",
   "zh": "演义",
-  "at": "src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:227"
+  "at": "src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:230"
  },
  {
   "id": "e13990ae",
   "zh": "史实",
-  "at": "src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:227"
+  "at": "src/ui/tree/Card.tsx:37 src/ui/tree/Page.tsx:230"
  },
  {
   "id": "5a7a8820",
@@ -75977,7 +78992,7 @@
  {
   "id": "66a23de0",
   "zh": "最终结局",
-  "at": "src/ui/tree/Card.tsx:56 src/ui/tree/Page.tsx:297"
+  "at": "src/ui/tree/Card.tsx:56 src/ui/tree/Page.tsx:300"
  },
  {
   "id": "6ad857eb",
@@ -75997,17 +79012,12 @@
  {
   "id": "0af527cc",
   "zh": "永久宣称",
-  "at": "src/ui/tree/Card.tsx:69 src/ui/tree/Page.tsx:310 src/ui/tree/bits.tsx:21"
+  "at": "src/ui/tree/Card.tsx:69 src/ui/tree/Page.tsx:313 src/ui/tree/bits.tsx:21"
  },
  {
   "id": "15f307b7",
   "zh": "永久修正",
   "at": "src/ui/tree/Card.tsx:69 src/ui/tree/bits.tsx:22"
- },
- {
-  "id": "e99b48a2",
-  "zh": "已完成",
-  "at": "src/ui/tree/Page.tsx:27"
  },
  {
   "id": "0e5415f9",
@@ -76110,7 +79120,7 @@
  {
   "id": "e86a2c33",
   "zh": "第{0}卷 {1}",
-  "at": "src/ui/tree/Page.tsx:140",
+  "at": "src/ui/tree/Page.tsx:143",
   "args": [
    "x.no",
    "x.name"
@@ -76119,12 +79129,12 @@
  {
   "id": "adf03240",
   "zh": "尚未启用",
-  "at": "src/ui/tree/Page.tsx:142"
+  "at": "src/ui/tree/Page.tsx:145"
  },
  {
   "id": "bf885591",
   "zh": "余 {0}",
-  "at": "src/ui/tree/Page.tsx:163",
+  "at": "src/ui/tree/Page.tsx:166",
   "args": [
    "months(leftOf(v, T.by[S.run.id]))"
   ]
@@ -76132,65 +79142,60 @@
  {
   "id": "c317ad1f",
   "zh": "全卷",
-  "at": "src/ui/tree/Page.tsx:169"
+  "at": "src/ui/tree/Page.tsx:172"
  },
  {
   "id": "c2fd4177",
   "zh": "可推行 {0}",
-  "at": "src/ui/tree/Page.tsx:170",
+  "at": "src/ui/tree/Page.tsx:173",
   "args": [
    "go.length"
   ]
  },
  {
-  "id": "c122e175",
-  "zh": "总览",
-  "at": "src/ui/tree/Page.tsx:171"
- },
- {
   "id": "4fb53363",
   "zh": "败",
-  "at": "src/ui/tree/Page.tsx:190"
+  "at": "src/ui/tree/Page.tsx:193"
  },
  {
   "id": "2172d350",
   "zh": "返回总览",
-  "at": "src/ui/tree/Page.tsx:219"
+  "at": "src/ui/tree/Page.tsx:222"
  },
  {
   "id": "e4e46c72",
   "zh": "类型",
-  "at": "src/ui/tree/Page.tsx:222"
+  "at": "src/ui/tree/Page.tsx:225"
  },
  {
   "id": "62e951a6",
   "zh": "状态",
-  "at": "src/ui/tree/Page.tsx:223"
+  "at": "src/ui/tree/Page.tsx:226"
  },
  {
   "id": "279b2368",
   "zh": "所需时间",
-  "at": "src/ui/tree/Page.tsx:224"
+  "at": "src/ui/tree/Page.tsx:227"
  },
  {
   "id": "a1b22e16",
   "zh": "余下时间",
-  "at": "src/ui/tree/Page.tsx:225"
+  "at": "src/ui/tree/Page.tsx:228"
  },
  {
   "id": "d984d98f",
   "zh": "依据",
-  "at": "src/ui/tree/Page.tsx:228"
+  "at": "src/ui/tree/Page.tsx:231"
  },
  {
   "id": "df61da00",
   "zh": "架空",
-  "at": "src/ui/tree/Page.tsx:228"
+  "at": "src/ui/tree/Page.tsx:231"
  },
  {
   "id": "c5b0a285",
   "zh": "已完成互斥任务「{0}」，此任务及其后续关闭。",
-  "at": "src/ui/tree/Page.tsx:232",
+  "at": "src/ui/tree/Page.tsx:235",
   "args": [
    "T.by[n.excl.find((e) => e in S.done)!].name"
   ]
@@ -76198,12 +79203,12 @@
  {
   "id": "619c2eb6",
   "zh": "前置任务已关闭，或条件已无法达成，此任务关闭。",
-  "at": "src/ui/tree/Page.tsx:232"
+  "at": "src/ui/tree/Page.tsx:235"
  },
  {
   "id": "04cb98f5",
   "zh": "略过原因：{0}",
-  "at": "src/ui/tree/Page.tsx:233",
+  "at": "src/ui/tree/Page.tsx:236",
   "args": [
    "n.skip?.text ?? ''"
   ]
@@ -76211,22 +79216,22 @@
  {
   "id": "531e7967",
   "zh": "最终结局 · 游戏胜利",
-  "at": "src/ui/tree/Page.tsx:234"
+  "at": "src/ui/tree/Page.tsx:237"
  },
  {
   "id": "e5813bac",
   "zh": "路线结局 · 游戏继续",
-  "at": "src/ui/tree/Page.tsx:234"
+  "at": "src/ui/tree/Page.tsx:237"
  },
  {
   "id": "10b840fe",
   "zh": "完成后游戏以胜利告终，显示全屏结局画面与史录，并进入结算。结算后可继续经营。",
-  "at": "src/ui/tree/Page.tsx:234"
+  "at": "src/ui/tree/Page.tsx:237"
  },
  {
   "id": "084c93ce",
   "zh": "完成后显示该路线的结局画面，并获得一项永久修正。游戏继续进行，第{0}卷「{1}」随即开放。",
-  "at": "src/ui/tree/Page.tsx:234",
+  "at": "src/ui/tree/Page.tsx:237",
   "args": [
    "T.vols[T.vols.length - 1].no",
    "T.vols[T.vols.length - 1].name"
@@ -76235,12 +79240,12 @@
  {
   "id": "875ab9c6",
   "zh": "前置任务",
-  "at": "src/ui/tree/Page.tsx:235"
+  "at": "src/ui/tree/Page.tsx:238"
  },
  {
   "id": "30f36501",
   "zh": "须坚持 {0} 个月",
-  "at": "src/ui/tree/Page.tsx:236",
+  "at": "src/ui/tree/Page.tsx:239",
   "args": [
    "n.term.months"
   ]
@@ -76248,7 +79253,7 @@
  {
   "id": "f82e6e7b",
   "zh": "须于 {0} 个月内达成",
-  "at": "src/ui/tree/Page.tsx:236",
+  "at": "src/ui/tree/Page.tsx:239",
   "args": [
    "n.term?.months"
   ]
@@ -76256,32 +79261,32 @@
  {
   "id": "04d7bd91",
   "zh": "完成条件",
-  "at": "src/ui/tree/Page.tsx:236"
+  "at": "src/ui/tree/Page.tsx:239"
  },
  {
   "id": "221ee0cc",
   "zh": "选项",
-  "at": "src/ui/tree/Page.tsx:238"
+  "at": "src/ui/tree/Page.tsx:241"
  },
  {
   "id": "2278dc41",
   "zh": "成功奖励",
-  "at": "src/ui/tree/Page.tsx:246"
+  "at": "src/ui/tree/Page.tsx:249"
  },
  {
   "id": "1154399e",
   "zh": "完成奖励",
-  "at": "src/ui/tree/Page.tsx:246"
+  "at": "src/ui/tree/Page.tsx:249"
  },
  {
   "id": "293751ac",
   "zh": "失败后果",
-  "at": "src/ui/tree/Page.tsx:247"
+  "at": "src/ui/tree/Page.tsx:250"
  },
  {
   "id": "56473dba",
   "zh": "完成后另有 {0} 项后续任务关闭",
-  "at": "src/ui/tree/Page.tsx:250",
+  "at": "src/ui/tree/Page.tsx:253",
   "args": [
    "gone.length"
   ]
@@ -76289,147 +79294,132 @@
  {
   "id": "d7bf0f67",
   "zh": "后续任务",
-  "at": "src/ui/tree/Page.tsx:251"
+  "at": "src/ui/tree/Page.tsx:254"
  },
  {
   "id": "25aa161a",
   "zh": "确认中止，退还半数花费",
-  "at": "src/ui/tree/Page.tsx:253"
+  "at": "src/ui/tree/Page.tsx:256"
  },
  {
   "id": "b4abf19b",
   "zh": "中止推行",
-  "at": "src/ui/tree/Page.tsx:253"
+  "at": "src/ui/tree/Page.tsx:256"
  },
  {
   "id": "6caa46e0",
   "zh": "请先选定一项",
-  "at": "src/ui/tree/Page.tsx:254"
+  "at": "src/ui/tree/Page.tsx:257"
  },
  {
   "id": "a7dd4706",
   "zh": "达成结局",
-  "at": "src/ui/tree/Page.tsx:254"
- },
- {
-  "id": "4ed4801b",
-  "zh": "推行任务",
-  "at": "src/ui/tree/Page.tsx:254"
- },
- {
-  "id": "412a8937",
-  "zh": "裁定",
-  "at": "src/ui/tree/Page.tsx:255"
+  "at": "src/ui/tree/Page.tsx:257"
  },
  {
   "id": "fa1dfd2a",
   "zh": "进行",
-  "at": "src/ui/tree/Page.tsx:263"
+  "at": "src/ui/tree/Page.tsx:266"
  },
  {
   "id": "7a52d716",
   "zh": "概要",
-  "at": "src/ui/tree/Page.tsx:263"
+  "at": "src/ui/tree/Page.tsx:266"
  },
  {
   "id": "a9882048",
   "zh": "所得",
-  "at": "src/ui/tree/Page.tsx:263"
+  "at": "src/ui/tree/Page.tsx:266"
  },
  {
   "id": "5bb5b483",
   "zh": "正在推行",
-  "at": "src/ui/tree/Page.tsx:273"
+  "at": "src/ui/tree/Page.tsx:276"
  },
  {
   "id": "73f5ec1d",
   "zh": "尚未推行任何任务。同一时间可推行一项。",
-  "at": "src/ui/tree/Page.tsx:273"
+  "at": "src/ui/tree/Page.tsx:276"
  },
  {
   "id": "c0a784e0",
   "zh": "目前没有可推行的任务。",
-  "at": "src/ui/tree/Page.tsx:273"
+  "at": "src/ui/tree/Page.tsx:276"
  },
  {
   "id": "0ba1ab74",
   "zh": "可推行与待抉择",
-  "at": "src/ui/tree/Page.tsx:274"
+  "at": "src/ui/tree/Page.tsx:277"
  },
  {
   "id": "d6157b24",
   "zh": "待达成的目标",
-  "at": "src/ui/tree/Page.tsx:275"
+  "at": "src/ui/tree/Page.tsx:278"
  },
  {
   "id": "7d3c35c2",
   "zh": "属性",
-  "at": "src/ui/tree/Page.tsx:277"
+  "at": "src/ui/tree/Page.tsx:280"
  },
  {
   "id": "8bb38ef0",
   "zh": "未启用",
-  "at": "src/ui/tree/Page.tsx:277"
+  "at": "src/ui/tree/Page.tsx:280"
  },
  {
   "id": "f6986925",
   "zh": "高于 50 时每 10 点：",
-  "at": "src/ui/tree/Page.tsx:277"
+  "at": "src/ui/tree/Page.tsx:280"
  },
  {
   "id": "c22b98a3",
   "zh": "施行",
-  "at": "src/ui/tree/Page.tsx:286"
+  "at": "src/ui/tree/Page.tsx:289"
  },
  {
   "id": "18ef40fc",
   "zh": "任务总数",
-  "at": "src/ui/tree/Page.tsx:297"
+  "at": "src/ui/tree/Page.tsx:300"
  },
  {
   "id": "8ca0fad0",
   "zh": "完成后弹出该路线的结局画面，并获得一项永久修正；游戏继续进行，最后一卷随即开放。各路线互斥。",
-  "at": "src/ui/tree/Page.tsx:298"
+  "at": "src/ui/tree/Page.tsx:301"
  },
  {
   "id": "15dea59d",
   "zh": "完成后游戏以胜利告终，显示全屏结局画面与史录。结算后可继续经营。",
-  "at": "src/ui/tree/Page.tsx:299"
- },
- {
-  "id": "1391db8a",
-  "zh": "分卷",
-  "at": "src/ui/tree/Page.tsx:300"
+  "at": "src/ui/tree/Page.tsx:302"
  },
  {
   "id": "4a6f4156",
   "zh": "任务类型",
-  "at": "src/ui/tree/Page.tsx:301"
+  "at": "src/ui/tree/Page.tsx:304"
  },
  {
   "id": "d7c9bb13",
   "zh": "奖励类型",
-  "at": "src/ui/tree/Page.tsx:302"
+  "at": "src/ui/tree/Page.tsx:305"
  },
  {
   "id": "fb94cbe2",
   "zh": "尚未获得。完成带有“宣”字标记的任务后列于此处。",
-  "at": "src/ui/tree/Page.tsx:310"
+  "at": "src/ui/tree/Page.tsx:313"
  },
  {
   "id": "30b9068e",
   "zh": "永久修正合计",
-  "at": "src/ui/tree/Page.tsx:311"
+  "at": "src/ui/tree/Page.tsx:314"
  },
  {
   "id": "eaa86bfc",
   "zh": "尚未获得。完成带有“永”字标记的任务后列于此处。",
-  "at": "src/ui/tree/Page.tsx:311"
+  "at": "src/ui/tree/Page.tsx:314"
  },
  {
   "id": "c430a5b3",
   "zh": "各项来历",
-  "at": "src/ui/tree/Page.tsx:312"
+  "at": "src/ui/tree/Page.tsx:315"
  },
  {
   "id": "82b1ee54",
@@ -76580,8 +79570,8 @@
   "at": "src/ui/tree/bits.tsx:83"
  },
  {
-  "id": "dcee0940",
-  "zh": "日历制小样 · 第十三版",
+  "id": "ef882698",
+  "zh": "日历制小样 · 第十四版",
   "at": "src/version.ts:2"
  }
 ]

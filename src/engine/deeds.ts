@@ -3,7 +3,7 @@
 import { isFar } from '../data/tribes';
 import { debtTo, feel, liking, owe, repay, SECRETS, secretOf, TEMPER, temperOf, bothFeel, tieName } from './ties';
 import type { Character, Deed, FacId, GameState } from './types';
-import { atWar, char, facName, hasTrait, log, rand, rel, tale } from './util';
+import { atWar, char, facName, hasTrait, log, lucky, rand, rel, tale } from './util';
 import { apart } from './facts';
 import { defect, rivalsOf } from './posts';
 import { isF, mateOf } from './family';
@@ -175,7 +175,7 @@ const loy = (c: Character, v: number) => { c.loyalty = Math.max(0, Math.min(100,
 function resolve(st: GameState, f: FacId, d: Deed): DeedEnd | null {
   const to = char(st, d.to), F = st.facs[f], R0 = rulerOf(st, f);
   if (!to || !R0 || to.status === 'dead') return null;
-  const id = d.k as DeedId, ok = rand(st) < d.p, n = to.name, me = f === st.player, t = temperOf(to), mine = to.fac === f && to.status !== 'captive';
+  const id = d.k as DeedId, ok = lucky(st, d.p), n = to.name, me = f === st.player, t = temperOf(to), mine = to.fac === f && to.status !== 'captive';
   const other = to.fac !== f && to.fac !== 'none' ? to.fac : undefined;
   const end = (text: string, note?: string, big = false): DeedEnd => { if (me) log(st, text); return { d, to, ok, text, note, big }; };
   const warm = (v: number, why: string) => { feel(st, to, R0, v, why); feel(st, R0, to, v * 0.6, why); if (mine && to.status === 'active') loy(to, Math.round(v * 0.5)); };
@@ -196,7 +196,7 @@ function resolve(st: GameState, f: FacId, d: Deed): DeedEnd | null {
       return end(`${R0.name}与${n}对饮至夜，交谈融洽`, '交情加深');
     }
     case 'hunt': {
-      if (!ok || rand(st) < 0.06) {
+      if (!ok || (!st.tutorial && rand(st) < 0.06)) {
         const hurt = rand(st) < 0.5 ? to : R0;
         if (hurt === to) { feel(st, to, R0, -6, '射猎时受伤'); to.dies = Math.max(to.born + 20, to.dies - 1); return end(`${n}射猎时坠马受伤`, '交情略减，寿命可能缩短'); }
         feel(st, to, R0, 18, '射猎时相救', true); owe(st, R0, to, '射猎时的救命之恩'); tale(st, to, `射猎时救护坠马的${R0.name}`);

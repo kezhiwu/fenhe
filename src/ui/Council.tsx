@@ -83,7 +83,7 @@ export function CouncilModal({ st, k, n, of, l, r, onDone }: { st: GameState; l:
         {rec.by && <p class="jy-say">{rec.id === id ? `${rec.by.name}亦主张${T.name}。` : `${rec.by.name}主张${TAC[rec.id].name}。`}</p>}
       </div>
       <div class="jw-foot">
-        <button class="mini ghost" data-sfx="none" onClick={() => { setCouncil(false); decide(st, k, 'auto'); sfx('charge'); onDone(true); }}>以后都由主将自决</button>
+        {!st.tutorial && <button class="mini ghost" data-sfx="none" onClick={() => { setCouncil(false); decide(st, k, 'auto'); sfx('charge'); onDone(true); }}>以后都由主将自决</button>}
         <span class="sp" />
         {att && <button class="mini" data-sfx="none" onClick={() => go('off')}>暂且收兵</button>}
         <button class="mini" data-sfx="none" onClick={() => go('auto')}>主将自决</button>

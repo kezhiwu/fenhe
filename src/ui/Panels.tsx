@@ -27,7 +27,7 @@ import { applyTerms, demandTerms, hasTerm, TERM_NAME, termCost, termsAcceptance,
 import { HALT, route, setDest, toStorm } from '../engine/march';
 import { daysLeft, legDays, pathDays, turning } from '../engine/clock';
 
-export const KIND_NAME: Record<County['kind'], string> = { seat: '郡治', xian: '县城', pass: '关隘', fort: '营垒', tribe: '部族' };
+export const KIND_NAME: Record<County['kind'], string> = { seat: '郡治', xian: '县城', pass: '关隘', fort: '营垒', tribe: '部落' };
 /** 外国的城邑不叫部族 */
 export const kindName = (c: County) => (FAR_SITE.has(c.id) ? '国邑' : KIND_NAME[c.kind]);
 import { hostWill, joinHost, leaveHost, lendable, standUp, usurp, usurpOdds } from '../engine/guest';
@@ -93,7 +93,7 @@ function TribeBox({ st, f, act }: { st: GameState; f: string; act: ActFn }) {
   const me = st.player, d = TRIBE[f], r = rel(st, me, f), m = MART[d.kind];
   if (isTribe(me)) return null;
   const e = inciteTarget(st, me, f), n = lendableTribe(st, f);
-  const gain = [m.coin ? `钱 ${dq('coin', m.coin)}` : '', m.horse ? `马 ${dq('horse', m.horse)}` : '', m.iron ? `铁 ${dq('iron', m.iron)}` : ''].filter(Boolean).join(' ');
+  const gain = [m.coin ? `钱 ${dq('coin', m.coin)}` : '', m.horse ? `马 ${dq('horse', m.horse)}` : '', m.iron ? `铁 ${dq('iron', m.iron)}` : ''].filter(Boolean).join(' · ');
   return (
     <div class="tribe">
       <div class="tribe-h" {...tip('tribe')}><b class={r.opinion >= 20 ? 'good' : r.opinion <= -10 ? 'bad' : ''}>{moodOf(r.opinion)}</b><span class="info">{d.note}</span></div>
@@ -118,7 +118,7 @@ function ForeignBox({ st, f, act, onLook }: { st: GameState; f: string; act: Act
   const via = road ? road.path.slice(1, -1).map((id) => county(st, id)).filter((c) => c.kind !== 'xian') : [];
   const show = via.length > 3 ? [via[Math.floor(via.length * 0.35)], via[Math.floor(via.length * 0.65)], via[via.length - 1]] : via;
   const fief = fiefOf(st, f), m = martOf(f);
-  const gain = [m.coin ? `钱 ${dq('coin', m.coin)}` : '', m.horse ? `马 ${dq('horse', m.horse)}` : ''].filter(Boolean).join(' ');
+  const gain = [m.coin ? `钱 ${dq('coin', m.coin)}` : '', m.horse ? `马 ${dq('horse', m.horse)}` : ''].filter(Boolean).join(' · ');
   const boon = strange(me, f) ? [`${R.boon.label}：${modsText(R.boon.mods)}`] : [];
   const send = (id?: string) => { setChoose(false); act((s) => { sendTrip(s, me, f, id); }); };
   return (
@@ -317,7 +317,7 @@ function TileCard({ st, c, tile, mine, worked, best, act }: { st: GameState; c: 
     const max = op.target.kind === 'bld' ? BLDS[op.target.b].max : op.target.kind === 'imp' ? impMax(c, tile, op.target.imp) : 0;
     const W = op.target.kind === 'wonder' ? WONDER[op.target.w] : null;
     return (
-      <button key={op.name} class={'bd' + (isBest ? ' best' : '') + (done ? ' done' : '') + (W ? ' won' : '')} data-sfx="build" disabled={!op.ok || full} onClick={() => act((s) => { enqueue(s, county(s, c.id), op.target); })}
+      <button key={op.name} class={'bd' + (isBest ? ' best' : '') + (done ? ' done' : '') + (W ? ' won' : '')} data-b={op.target.kind === 'bld' ? op.target.b : op.target.kind === 'imp' ? op.target.imp : op.target.w} data-sfx="build" disabled={!op.ok || full} onClick={() => act((s) => { enqueue(s, county(s, c.id), op.target); })}
         {...tip({ h: op.name, s: op.ok ? `用工 ${q('prod', op.cost)}${op.coin ? `，钱 ${q('coin', op.coin, true)}` : ''}` : '', b: tx(optNote(op.target, op.lvl)), rows: g?.idle ? [['暂无人口耕作', '人口增加后方有产出', 'bad']] : undefined, why })}>
         <span class="bd-i"><I n={icon(op.target)} s={18} /></span>
         <span class="bd-n"><b>{op.name}</b>{isBest && <i class="yi">最宜</i>}</span>
@@ -347,7 +347,7 @@ function BuildQueue({ st, c, act }: { st: GameState; c: County; act: ActFn }) {
         <div key={i} class={'bq-i' + (i ? '' : ' on')}>
           <I n={icon(x.target)} s={15} />
           <span class="bq-n"><b>{qName(x.target, c)}</b>{x.target.kind === 'imp' && <small>{TERRAIN[c.tiles[x.target.tile].t].name}</small>}</span>
-          <span class="bq-b"><i style={{ width: `${Math.round((i ? 0 : headway(st, c)) * 100)}%` }} /><em {...tip({ h: '工期', b: '每日投入本城之工，月底结算进度。', g: 'build' })}>{i ? '排队，' : ''}{span(days[i])}后成</em></span>
+          <span class="bq-b"><i style={{ width: `${Math.round((i ? 0 : headway(st, c)) * 100)}%` }} /><em {...tip({ h: '工期', b: '每日投入本城之工，月底结算进度。', g: 'build' })}>{i ? `排队，${span(days[i])}后成` : `${span(days[i])}后成`}</em></span>
           {i === 0 && <button class="mini" data-sfx="coin" disabled={F.coin < rc} onClick={() => act((s) => { rush(s, county(s, c.id)); })} {...tip({ h: '赶工', s: `花钱 ${q('coin', rc, true)}，即刻完工`, why: F.coin < rc ? ['钱不足'] : undefined })}>赶工 {q('coin', rc)}</button>}
           <button class="bq-x" onClick={() => act((s) => { dequeue(s, county(s, c.id), i); })} aria-label="撤下" {...tip(x.target.kind === 'wonder' ? { h: '撤下营造', b: '退还开工费用，已投入的工不退还。' } : { h: '撤下' })}><I n="close" s={10} /></button>
         </div>
@@ -467,13 +467,13 @@ export function ArmyPanel({ st, id, act, onCounty, onArmy, onClose }: { st: Game
             {st.facs[me].templates.map((t) => {
               const p = planFill(st, a, t);
               const add = joinSp(UNIT_ORDER.filter((u) => p.need[u] > 0).map((u) => troop(UNITS[u].name, p.need[u])));
-              return <button key={t.id} class="mini rec" disabled={!!p.why} onClick={() => act((s) => { const x = s.armies.find((y) => y.id === id); if (x) fill(s, x, t); })} {...tip({ h: `按「${t.name}」补满`, s: p.n ? `自全境征${men(p.n)}人补入` : '已满编', why: p.why ? [p.why] : undefined })}>
+              return <button key={t.id} data-tpl={t.id} class="mini rec" disabled={!!p.why} onClick={() => act((s) => { const x = s.armies.find((y) => y.id === id); if (x) fill(s, x, t); })} {...tip({ h: `按「${t.name}」补满`, s: p.n ? `自全境征${men(p.n)}人补入` : '已满编', why: p.why ? [p.why] : undefined })}>
                 <b>{t.name}</b><small>{add ? `+${add}` : '已满编'}{p.cost.coin ? <> <I n="coin" s={9} />{q('coin', p.cost.coin)}</> : null}</small>
               </button>;
             })}
           </div>
         )}
-        {others.length > 0 && <div class="herearmies">{others.map((o) => <button key={o.id} class="mini" onClick={() => onArmy(o.id)}>{char(st, o.gen)?.name ?? '无主将'} {men(size(o))}人</button>)}</div>}
+        {others.length > 0 && <div class="herearmies">{others.map((o) => <button key={o.id} data-lead={o.gen} class="mini" onClick={() => onArmy(o.id)}>{char(st, o.gen)?.name ?? '无主将'} {men(size(o))}人</button>)}</div>}
         {!mine && <div class="info" {...tip('power')}>{atWar(st, me, a.fac) ? '敌军 · ' : ''}守此地战力约 {Math.round(defenseEstimate(st, loc, me) * 10)}</div>}
       </div>
     </div>
@@ -562,7 +562,7 @@ export function FacPanel({ st, f, act, onCounty, onLook, onChar, onClose }: { st
     <div class="side">
       <CityHead key={f} st={st} c={capitalOf(st, f)}>
         <Seal st={st} f={f} s={24} />{ruler && <Face st={st} ch={ruler} s={32} onClick={() => onChar(ruler.id)} />}
-        <div class="side-t"><b>{F.name}{F.rank ? <small class="rank">{rankTitle(f, F.rank)}</small> : null}</b><span>{ruler ? <>{isTribe(f) && !realmy(f) ? '首领' : isTribe(f) && f !== me ? '国主' : '主公'} <a onClick={() => onChar(ruler.id)}>{ruler.name}</a>（{ageOf(st, ruler)} 岁）</> : ''} · 治所 <a onClick={() => onCounty(F.capital)}>{county(st, F.capital).name}</a>{strange(me, f) ? ' · 外国' : isTribe(f) && !realmy(f) ? ' · 部族' : F.minor ? ' · 小势力' : ''}</span></div>
+        <div class="side-t"><b>{F.name}{F.rank ? <small class="rank">{rankTitle(f, F.rank)}</small> : null}</b><span>{ruler ? <>{isTribe(f) && !realmy(f) ? '首领' : isTribe(f) && f !== me ? '国主' : '主公'} <a onClick={() => onChar(ruler.id)}>{ruler.name}</a>{`（${ageOf(st, ruler)} 岁） · 治所 `}</> : '治所 '}<a onClick={() => onCounty(F.capital)}>{county(st, F.capital).name}</a>{strange(me, f) ? ' · 外国' : isTribe(f) && !realmy(f) ? ' · 部族' : F.minor ? ' · 小势力' : ''}</span></div>
         <button class="x" onClick={onClose} aria-label="关闭"><I n="close" /></button>
       </CityHead>
       <div class="side-b">
@@ -654,11 +654,11 @@ function PeaceDeal({ st, f, deal, setDeal, onDone }: { st: GameState; f: string;
     else setDeal([]);
   };
   return (
-    <div class="deal">
+    <div class="pact">
       <div class="sub-h" {...tip({ h: '和约', b: '各条款旁的数字为折算的[[warscore|战争分]]。“罢兵之意”为正时，表示对方仍可让步的数额。', g: 'peace' })}><I n="peace" s={12} />和约 <small class="muted">罢兵之意 {sgn(will)}</small></div>
-      <div class="deal-col"><span class="lbl">要{facName(st, f)}让出</span>{take.length ? take.map((t) => chip(t, me)) : <span class="muted">无</span>}</div>
-      <div class="deal-col"><span class="lbl">本方让出</span>{give.length ? give.map((t) => chip(t, f)) : <span class="muted">无</span>}</div>
-      <div class="deal-sum">
+      <div class="pact-col"><span class="lbl">要{facName(st, f)}让出</span>{take.length ? take.map((t) => chip(t, me)) : <span class="muted">无</span>}</div>
+      <div class="pact-col"><span class="lbl">本方让出</span>{give.length ? give.map((t) => chip(t, f)) : <span class="muted">无</span>}</div>
+      <div class="pact-sum">
         {deal.length ? deal.map((t) => tx(termText(st, t, t.by === me ? f : me))).join(SEMI) : '白和：各守现有地盘'}
         <b class={acc.ok ? 'good' : 'bad'}>{acc.why}</b>
       </div>

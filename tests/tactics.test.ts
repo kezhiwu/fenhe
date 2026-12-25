@@ -68,7 +68,7 @@ describe('打法本身', () => {
 });
 
 describe('战前军议', () => {
-  it('只问玩家自己的大仗；教程里不问；同一处隔几季再问', () => {
+  it('只问玩家自己的大仗；教学局讲到军议才问；同一处隔几季再问', () => {
     const st = fresh(), { id } = clash(st);
     const L = councils(st);
     expect(L.some((k) => k.county === id && k.role === 'att')).toBe(true);
@@ -79,8 +79,10 @@ describe('战前军议', () => {
     expect(councils(st).some((k) => k.county === id)).toBe(false);
     st.turn += 3;
     expect(councils(st).some((k) => k.county === id)).toBe(true);
-    st.tutorial = 1 as never;
+    st.tutorial = { id: 'x', i: 0, top: 0 };
     expect(councils(st)).toEqual([]);
+    st.tutorial.open = ['council'];
+    expect(councils(st).length).toBeGreaterThan(0);
   });
   it('几千人的小仗不惊动主公', () => {
     const st = fresh(), { a, id } = clash(st, 'cao', 'yuan', 2, 1);

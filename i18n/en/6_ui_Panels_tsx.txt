@@ -38,12 +38,10 @@ e7388ac7	Best
 db009629	Support +{0}
 7a6a71ce	Garrison +{0}
 499c7baf	Too few people; it will lie unfarmed for now
-b79443f1	Done in {0}{1}
 576d030e	The city's Works are applied daily, and progress is settled at month's end.
-3c3b9f32	Queued,
 9e6769e5	Hurry it: {0}
 345ca0b0	Entrust
-74d14e78	Entrust the building
+74d14e78	Entrusted Building
 442a1071	Once a policy is chosen, work begins by itself whenever nothing is under way. It uses only the city's own Works and never the treasury.
 d032e27d	. Tap again to take it back.
 74377fab	To {0} ›
@@ -75,3 +73,6 @@ f66f838c	{0} battalions are on campaign; the outcome is decided in {1} seasons.
 c3e1f445	War is declared at the same stroke
 c1ee09c1	National Bent · {0}
 35081dca	Its dream: {0}.
+f4a585b7	Queued, done in {0}
+d2c8d198	Done in {0}
+407b75f1	Offices

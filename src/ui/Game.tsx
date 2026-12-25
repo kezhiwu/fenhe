@@ -26,7 +26,10 @@ import { ArmyPanel, armyTargets, CountyPanel, FacPanel, JunPanel } from './Panel
 import { GROUPS, groupOf, Sheet, SHEET_NAME, type SheetId } from './Sheets';
 import { CharCard } from './CharCard';
 import { Doings, MatchWin } from './Home';
-import { Coach } from './Tutorial';
+import { Coach } from './teach/Coach';
+import { LessonList } from './teach/List';
+import type { TeachUI } from './teach/kit';
+import type { LessonId } from '../engine/teach';
 import { setMusic, sfx, type Sfx } from './audio';
 import { MuteBtn, SoundCtl } from './Sound';
 import { LangCtl } from './LangCtl';
@@ -39,7 +42,7 @@ import { InkScene, TitleMark } from './Title';
 import { scenarioById } from '../data/scenarios';
 import { GOOD_IDS, GOODS } from '../engine/tradedata';
 import { aboutMe, Linked, useLinker, type Go } from './Linked';
-import { autosave, loadSave, onTrouble, prevSeason } from './saves';
+import { autosave, loadSave, loadTeach, onTrouble, prevSeason } from './saves';
 import { SaveBook, saveLabel } from './SaveBook';
 import { dropMods, stale } from '../engine/memo';
 import { councilOn, LevelCtl, PlayCtl } from './Prefs';
@@ -65,7 +68,7 @@ const TOP_RES: ResId[] = ['grain', 'coin', 'manpower', 'prestige'];
 const MORE_RES: ResId[] = ['iron', 'horse', 'sci', 'legit'];
 
 
-export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameState; onChange: (s: GameState, quiet?: boolean) => void; onQuit: () => void; onRestart: () => void; onLoad: (s: GameState) => void }) {
+export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: { st: GameState; onChange: (s: GameState, quiet?: boolean) => void; onQuit: () => void; onRestart: () => void; onLoad: (s: GameState) => void; onLesson: (id?: LessonId) => void }) {
   const me = st.player;
   const F = st.facs[me];
   const [mode, setMode] = useState<MapMode>('owner');
@@ -131,7 +134,8 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
   const [war, setWar] = useState<{ q: Council[]; i: number } | null>(null);
   const [scroll, setScroll] = useState<{ list: BattleReport[]; i: number } | null>(null); // 正在看哪几场战况
   const [paper, setPaper] = useState<News | null>(null); // 点开看的一条天下大事
-  const held = !!(sheet || menu || paper || who || wed || help || book || report || counsel !== null || war || scroll || st.over);
+  const [lessons, setLessons] = useState(false); // 教学局：课目表
+  const held = !!(sheet || menu || paper || who || wed || help || book || report || counsel !== null || war || scroll || lessons || st.over);
   const clock = useClock({
     st, held,
     publish: (s, save) => onChange(s, !save),
@@ -144,7 +148,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
       clock.say({ k: 'season', stop: 1, text: `入${nd.season}。${built ? `营建落成${hz(built)}处。` : ''}看季报` });
       if (s.over && r) sfx(s.over.win ? 'triumph' : 'lament');
       void me2;
-      setTimeout(() => void autosave(LIVE.st ?? s).then(() => setSaveTick((n) => n + 1)), 60); // 换季这一刻最忙，存档错开一点
+      if (!s.tutorial) setTimeout(() => void autosave(LIVE.st ?? s).then(() => setSaveTick((n) => n + 1)), 60); // 换季这一刻最忙，存档错开一点
     },
   });
   useEffect(() => {
@@ -156,7 +160,8 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
     const s = LIVE.st!;
     // 前一仗收了兵，后一仗可能也打不成了：跳过；说了以后不问的，余下的由主将自己定
     let i = war.i + 1;
-    while (i < war.q.length && (!councilCtx(s, war.q[i]) || !councilOn())) { if (!councilOn()) decide(s, war.q[i], 'auto'); i++; }
+    const ask = councilOn() || !!s.tutorial;
+    while (i < war.q.length && (!councilCtx(s, war.q[i]) || !ask)) { if (!ask) decide(s, war.q[i], 'auto'); i++; }
     if (i < war.q.length) setWar({ ...war, i }); else setWar(null);
     const ns = { ...s }; LIVE.st = ns; onChange(ns);
   };
@@ -217,7 +222,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
   if (canRankUp(st, me)) alerts.push({ icon: 'prestige', tone: 'info', h: `可进位为${rankTitle(me, F.rank + 1)}`, b: '见[[rank|爵位]]。', go: () => setSheet('decide') });
   const works = F.work ? [] : WORKS.filter((W) => !whyWork(st, me, W) && F.coin > workCost(st, me, W).coin * 0.7);
   if (works.length) alerts.push({ icon: 'wonder', tone: 'info', h: '府库充盈，可兴大役', rows: works.slice(0, 6).map((W) => [W.name, q('coin', workCost(st, me, W).coin)]), b: '见[[works|国之大役]]。', go: () => setSheet('works') });
-  const ends = closings(st).filter((c) => c.ok);
+  const ends = closings(st).filter((c) => c.ok && c.id !== 'submit'); // 归降不作提醒，要归降自去决议页
   if (ends.length && !st.over) alerts.push({ icon: 'flag', tone: 'info', h: `可以收官：${ends[0].name}`, b: '见[[closing|收官]]。亦可继续游戏。', go: () => setSheet('decide') });
   const ruler = char(st, F.ruler);
   if (ruler && ageOf(st, ruler) >= 50 && !heirCandidates(st, me, ruler.id).length) alerts.push({ icon: 'person', tone: 'warn', h: `主公年${hz(ageOf(st, ruler))}，尚未立嗣`, b: '主公去世后若无人可继，由众将推举，大义大幅下降。见[[heir|储君]]。', go: () => setSheet('decide') });
@@ -226,11 +231,14 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
   const lowOrder = countiesOf(st, me).filter((c) => c.order < 30);
   if (lowOrder.length) alerts.push({ icon: 'relief', tone: 'warn', h: `${hz(lowOrder.length)}郡民心不稳`, rows: lowOrder.slice(0, 8).map((c) => [c.name, '民心 ' + Math.round(c.order)]), b: '[[order|民心]]低于 30 时产出大减，敌国可施招降。', n: lowOrder.length, go: () => goCounty(lowOrder[0].id, true) });
 
+  const teach: TeachUI = { sel, sheet, res, who, wed, menu, help: !!help, book, report, counsel: counsel !== null, paper: !!paper, war: !!war, scroll: !!scroll, ev: ev?.id ?? null, fold: !!ev && fold === ev.id, mode, modeOpen, outline, far: farTo, run: clock.run, v: clock.v, skip: clock.skip };
+
   const lk = useLinker(st);
   const go: Go = { county: (id) => goCounty(id, true), char: (id) => setWho(id), fac: (f) => onFac(f) };
 
   const panelOpen = !!sel;
   const inL = outline ? 190 : 56, inR = panelOpen ? 300 : 0; // 小窗居中时让开左右两边的栏
+  const tutoring = !!st.tutorial && st.tutorial.i >= 0, evL = tutoring ? 0 : inL, evR = tutoring ? 348 : inR; // 教程里小窗靠左，右边留给步骤卡
   const myArmies = armiesOf(st, me).sort((a, b) => size(b) - size(a));
   const wars = Object.keys(st.facs).filter((f) => st.facs[f].alive && f !== me && st.rels[rk(me, f)]?.war);
 
@@ -265,11 +273,11 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
 
       <MapView st={st} mode={mode} sel={sel} targets={targets} path={selArmy && farPath ? [selArmy.loc, ...farPath] : null} focus={focus} inset={{ l: outline ? 190 : 0, r: panelOpen ? 300 : 0 }}
         onCounty={onCounty} onArmy={onArmy} onBlank={() => setSel(null)} pops={clock.pops} live={clock.run && !held && !ev} />
-      {!farTo && <Toasts c={clock} hide={!!(ev && fold !== ev.id) || !!war || !!scroll || counsel !== null} onGo={(t) => { if (t.k === 'season') setReport(true); else if (t.k === 'tech') setSheet('tech'); else if (t.k === 'mission') setSheet('mission'); else if (t.rep) setScroll({ list: [t.rep], i: 0 }); else if (t.k === 'news') setPaper([...(st.news ?? [])].reverse().find((n) => n.h === t.text) ?? null); else if (t.at) goCounty(t.at, true); }} />}
+      {!farTo && <Toasts c={clock} hide={!!(ev && fold !== ev.id) || !!war || !!scroll || counsel !== null} stay={/^(time|home)$/.test(st.tutorial?.id ?? '')} up={panelOpen} onGo={(t) => { if (t.k === 'season') setReport(true); else if (t.k === 'tech') setSheet('tech'); else if (t.k === 'mission') setSheet('mission'); else if (t.rep) setScroll({ list: [t.rep], i: 0 }); else if (t.k === 'news') setPaper([...(st.news ?? [])].reverse().find((n) => n.h === t.text) ?? null); else if (t.at) goCounty(t.at, true); }} />}
 
       <div class="alerts" style={{ left: `${(outline ? 190 : 0) + 8}px` }}>
         {alerts.map((a, i) => (
-          <button key={i} class={'alert ' + a.tone} onClick={a.go} {...tip({ h: a.h, b: a.b, rows: a.rows?.map(([x, y]) => [x, y, '']) })}>
+          <button key={i} class={'alert ' + a.tone} data-alert={a.icon} onClick={a.go} {...tip({ h: a.h, b: a.b, rows: a.rows?.map(([x, y]) => [x, y, '']) })}>
             <span class="alert-i"><I n={a.icon} s={16} /></span>
             {a.n && a.n > 1 ? <span class="alert-c">{a.n}</span> : null}
           </button>
@@ -278,7 +286,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
 
       <div class={'modes2' + (modeOpen ? ' open' : '')} style={{ right: `${(panelOpen ? 300 : 0) + 8}px` }}>
         <button class="mode-cur" onClick={() => setModeOpen(!modeOpen)} {...tip('modes')}><I n={MODES.find((m) => m.id === mode)!.icon} s={14} /><span>{MODES.find((m) => m.id === mode)!.name}</span><i class="caret" /></button>
-        {modeOpen && MODES.filter((m) => m.id !== mode).map((m) => <button key={m.id} onClick={() => { setMode(m.id); setModeOpen(false); }}><I n={m.icon} s={14} /><span>{m.name}</span></button>)}
+        {modeOpen && MODES.filter((m) => m.id !== mode).map((m) => <button key={m.id} data-mode={m.id} onClick={() => { setMode(m.id); setModeOpen(false); }}><I n={m.icon} s={14} /><span>{m.name}</span></button>)}
       </div>
       {mode !== 'owner' && <Legend mode={mode} />}
 
@@ -314,11 +322,11 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
       {!sheet && <ClockBar c={clock} wait={ev ? `${dueEvents(st).length} 件待决` : null} onWait={fold === ev?.id ? () => setFold('') : undefined} right={(panelOpen ? 300 : 0) + 10} over={!!st.over} />}
 
       {farTo && farPath && selArmy && !sheet && !ev && (() => {
-        const storm = toStorm(st, me, farPath);
+        const storm = toStorm(st, me, farPath), far = hz(pathDays(st, selArmy, farPath));
         return (
           <div class="farbar" style={{ left: `${(outline ? 190 : 0) + 8}px`, right: `${(panelOpen ? 300 : 0) + 8}px` }}>
             <div class="farbar-in">
-              <I n="flag" s={13} /><span><b>{char(st, selArmy.gen)?.name ?? '此军'}往{county(st, farTo).name}</b>，约{hz(pathDays(st, selArmy, farPath))}日{storm.length ? `，须破${storm.slice(0, 3).map((id) => county(st, id).name).join('、')}${storm.length > 3 ? `等${hz(storm.length)}城` : ''}` : '，沿途均为本方或盟友地界'}</span>
+              <I n="flag" s={13} /><span><b>{char(st, selArmy.gen)?.name ?? '此军'}往{county(st, farTo).name}</b>{storm.length > 3 ? `，约${far}日，须破${storm.slice(0, 3).map((id) => county(st, id).name).join('、')}等${hz(storm.length)}城` : storm.length ? `，约${far}日，须破${storm.map((id) => county(st, id).name).join('、')}` : `，约${far}日，沿途均为本方或盟友地界`}</span>
               <button class="mini on" data-sfx="none" onClick={() => setOut(false)}>出发</button>
               {mates.length > 0 && <button class="mini" data-sfx="none" onClick={() => setOut(true)} {...tip({ h: '同城各军同往', b: `与同驻的${hz(mates.length)}军一并出发。` })}>同城各军同往</button>}
               <button class="mini ghost" onClick={() => goCounty(farTo)}>看此地</button>
@@ -333,14 +341,14 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
       {wed && <MatchWin key={wed} st={st} id={wed} act={act} onClose={() => setWed(null)} onChar={(id) => { setWed(null); setWho(id); }} />}
 
 
-      {ev && !report && fold !== ev.id && (!sheet || (sheet === 'mission' && ev.def === 'tree')) && <PendingCard st={st} l={sheet ? 0 : inL} r={sheet ? 0 : inR} high={!!sheet} onPick={(id, opt) => act((x) => chooseEvent(x, id, opt))} onFold={sheet ? undefined : () => setFold(ev.id)} />}
+      {ev && !report && fold !== ev.id && (!sheet || (sheet === 'mission' && ev.def === 'tree')) && <PendingCard st={st} l={sheet ? 0 : evL} r={sheet ? 0 : evR} high={!!sheet} onPick={(id, opt) => act((x) => chooseEvent(x, id, opt))} onFold={sheet ? undefined : () => setFold(ev.id)} />}
 
       {paper && !ev && <NewsCard st={st} n={paper} onClose={() => setPaper(null)} />}
 
       {war && councilCtx(st, war.q[war.i]) && <CouncilModal key={war.i} st={st} k={war.q[war.i]} n={war.i + 1} of={war.q.length} l={inL} r={inR} onDone={nextCouncil} />}
       {scroll && scroll.list[scroll.i]?.tac && <BattleScroll key={scroll.i} st={st} b={scroll.list[scroll.i]} n={scroll.i + 1} of={scroll.list.length} l={report ? 0 : inL} r={report ? 0 : inR} top={report} onClose={() => setScroll(scroll.i + 1 < scroll.list.length ? { ...scroll, i: scroll.i + 1 } : null)} />}
       {report && !scroll && st.report && <Report st={st} onBattle={(i) => setScroll({ list: [st.report!.battles[i]], i: 0 })} onClose={() => setReport(false)} go={{ county: (id) => { setReport(false); goCounty(id, true); }, char: (id) => setWho(id), fac: (f) => { setReport(false); onFac(f); } }} onBack={prev ? goBack : undefined} onCounsel={(i) => { setReport(false); setCounsel(i); }} />}
-      {counsel !== null && !report && !ev && <CounselModal key={counsel} st={st} i={counsel} l={inL} r={inR} act={act} onClose={() => setCounsel(null)} onNext={(i) => setCounsel(i)} />}
+      {counsel !== null && !report && !ev && <CounselModal key={counsel} st={st} i={counsel} l={evL} r={evR} act={act} onClose={() => setCounsel(null)} onNext={(i) => setCounsel(i)} />}
 
       {st.over && !report && !ev && !gaze && <Ending st={st} onMenu={onRestart} onLook={() => setGaze(true)} onGo={st.over.kind === 'tree' ? () => { setGaze(false); act(goOn); } : undefined} />}
       {st.over && gaze && <button class="gaze-back brush" onClick={() => setGaze(false)}>史评</button>}
@@ -350,13 +358,19 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
           <InkScene dim />
           <TitleMark />
           <div class="pause-info">{scenarioById(st.scenario).name} · {facName(st, st.player)} · {d.era}{d.season} · 第 {st.turn - st.t0 + 1} 季</div>
-          <nav class="ts-menu pause-menu">
+          <nav class={'ts-menu pause-menu' + (st.tutorial ? '' : ' tight')}>
             <button class="ts-mi on" data-sfx="choose" onClick={() => setMenu(false)}><span>返回游戏</span></button>
-            <button class="ts-mi" onClick={() => setBook(true)}><span>存档</span><em>手动存档与读档</em></button>
+            {st.tutorial ? <>
+              <button class="ts-mi" onClick={() => { setMenu(false); setLessons(true); }}><span>课目表</span><em>选择其他课目</em></button>
+              <button class="ts-mi" onClick={() => onLesson(st.tutorial!.id as LessonId)}><span>重做本课</span></button>
+            </> : <>
+              <button class="ts-mi" onClick={() => setBook(true)}><span>存档</span><em>手动存档与读档</em></button>
+              <button class="ts-mi" data-menu="lessons" onClick={() => { setMenu(false); setLessons(true); }}><span>新手教程</span><em>当前战役已存档</em></button>
+            </>}
             {prev && <button class="ts-mi" onClick={goBack}><span>回到上季</span><em>{saveLabel(prev).h}初</em></button>}
             <button class="ts-mi" onClick={() => { setMenu(false); setHelp('season'); }}><span>典籍</span></button>
-            <button class="ts-mi" onClick={onQuit}><span>回主菜单</span><em>已自动存档</em></button>
-            {quit ? <button class="ts-mi sure" onClick={onRestart}><span>确定放弃？</span><em>结束当前战役，存档簿中的存档保留</em></button>
+            <button class="ts-mi" onClick={onQuit}><span>{st.tutorial ? '退出教程' : '回主菜单'}</span><em>{st.tutorial ? '进度已保留' : '已自动存档'}</em></button>
+            {st.tutorial ? null : quit ? <button class="ts-mi sure" onClick={onRestart}><span>确定放弃？</span><em>结束当前战役，存档簿中的存档保留</em></button>
               : <button class="ts-mi" onClick={() => setQuit(true)}><span>放弃本局</span></button>}
           </nav>
           <div class="pause-snd"><LangCtl /><LevelCtl cls="cfg-row lv-row" level={st.level ?? 'mid'} onPick={(v) => act((s) => { s.level = v === 'mid' ? undefined : v; for (const F of Object.values(s.facs)) dropMods(F); stale(s); })} /><SoundCtl /><PlayCtl /></div>
@@ -365,7 +379,9 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad }: { st: GameStat
       {help && <Help start={help} onClose={() => setHelp(false)} />}
       {book && <SaveBook st={st} onLoad={(s) => { setMenu(false); setSel(null); onLoad(s); }} onClose={() => setBook(false)} />}
       <TipLayer onClose={(el) => { if (el.hasAttribute('data-tut') && el.getAttribute('data-tut')!.startsWith('res-')) setRes(null); }} />
-      {st.tutorial && !st.over && <Coach st={st} act={act} ui={{ sel, sheet, who, res, report, ev: !!ev }} />}
+      {st.tutorial && <Coach st={st} act={act} ui={teach} go={{ look: (id) => setFocus({ id, n: Date.now() }), halt: () => clock.setRun(false) }} hide={lessons} onList={() => setLessons(true)} onLesson={onLesson} onQuit={onQuit} />}
+      {st.tutorial && lessons && <LessonList cur={st.tutorial.id} at={st.tutorial.i} onPick={onLesson} onResume={() => setLessons(false)} onClose={() => setLessons(false)} onQuit={onQuit} />}
+      {!st.tutorial && lessons && <LessonList cur={loadTeach()?.tutorial?.id} at={loadTeach()?.tutorial?.i} onPick={onLesson} onResume={() => onLesson()} onClose={() => setLessons(false)} />}
     </div>
   );
 }

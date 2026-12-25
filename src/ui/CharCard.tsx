@@ -68,7 +68,7 @@ export function CharCard({ st, id, act, onClose, onChar, onMatch }: { st: GameSt
 
   const Tile = ({ d }: { d: DeedId }) => {
     const x = DEEDS[d], o = deedOdds(st, me, d, ch, d === 'gift' ? present : undefined);
-    return <button class={'deed' + (x.dark ? ' dark' : '') + (pick === d ? ' on' : '') + (o.block ? ' no' : '')} onClick={() => setPick(pick === d ? null : d)}><I n={x.icon} s={15} /><b>{x.name}</b><small>{o.block ? '暂不可行' : x.days <= 1 ? '即时' : cheng(o.p)}</small></button>;
+    return <button data-deed={d} class={'deed' + (x.dark ? ' dark' : '') + (pick === d ? ' on' : '') + (o.block ? ' no' : '')} onClick={() => setPick(pick === d ? null : d)}><I n={x.icon} s={15} /><b>{x.name}</b><small>{o.block ? '暂不可行' : x.days <= 1 ? '即时' : cheng(o.p)}</small></button>;
   };
   const P = pick ? DEEDS[pick] : null, PO = pick ? deedOdds(st, me, pick, ch, pick === 'gift' ? present : undefined) : null, PC = pick ? deedCost(pick, pick === 'gift' ? present : undefined) : null;
   const tabs: [Tab, string][] = [['who', '其人'], ...(!dead && !kid ? [['ties', '交情']] as [Tab, string][] : []), ...(list.length || mine || myCaptive || ch.status === 'free' || ch.id === F.ruler ? [['deal', ch.id === F.ruler ? '修身' : '来往']] as [Tab, string][] : [])];
@@ -128,7 +128,7 @@ export function CharCard({ st, id, act, onClose, onChar, onMatch }: { st: GameSt
                 </div>
               )}
               {mine && (
-                <Group name="恩威">
+                <Group name="恩威" k="power">
                   <div class="acts2 wrap">
                     <Act brush icon="gift" label="赏" cost={<><I n="coin" s={10} />{q('coin', RULES.rewardCoin)}</>} why={F.coin < RULES.rewardCoin ? '钱不足' : null} tip={{ g: 'reward', s: `忠诚 +${RULES.rewardLoyalty}` }} onClick={() => act((s) => { reward(s, id); })} />
                     <Act brush icon="prestige" label="封" cost={<><I n="prestige" s={10} />{q('prestige', RULES.titlePrestige)}</>} why={ch.titled ? '已封过' : F.prestige < RULES.titlePrestige ? '名望不足' : null} tip={{ g: 'title', s: `忠诚 +${RULES.titleLoyalty}，长期 +15` }} onClick={() => act((s) => { title(s, id); })} />
@@ -168,7 +168,7 @@ export function CharCard({ st, id, act, onClose, onChar, onMatch }: { st: GameSt
   );
 }
 
-const Group = ({ name, children }: { name: string; children: ComponentChildren }) => <div class="dgrp"><span class="dgrp-n">{name}</span><div class="dgrp-b">{children}</div></div>;
+const Group = ({ name, k, children }: { name: string; k?: string; children: ComponentChildren }) => <div class="dgrp" data-dg={k}><span class="dgrp-n">{name}</span><div class="dgrp-b">{children}</div></div>;
 /** 交情页里的一位：是谁、什么交情、最要紧的一条缘由 */
 function Mate({ st, a, c, v, onChar }: { st: GameState; a: Character; c: Character; v: number; onChar: (id: string) => void }) {
   const ps = view(st, a, c).parts, top = ps.filter((p) => Math.sign(p.v) === Math.sign(v)).sort((x, y) => Math.abs(y.v) - Math.abs(x.v)).slice(0, 2), back = liking(st, c, a);

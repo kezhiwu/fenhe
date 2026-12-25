@@ -46,7 +46,6 @@ aee0a051	Goods and Prices
 8e4b902c	Price
 acbe9c2b	Now {0}, usually {1}
 5ab64f75	Sources
-ee9ca2fd	 sites · ours
 f51a5649	Markets total level {0}; reach up to {1} stages
 df639f47	{0} stages{1}
 c7927287	 · within our borders
@@ -78,8 +77,6 @@ dbefd040	 · about
 68ac0fc5	No statecraft chosen; Learning is accumulating
 2e4ab846	Tier {0} · {1}
 9cd082b0	Tier {0}
-dae828fe	Tier
-c861037f	 ·
 6f14c264	@skip
 1c7c7992	Acquired
 621da42f	{0} years ahead of its time
@@ -117,3 +114,4 @@ af07de73	Raise “{0}”
 5bd57562	Refill to this formation
 04862de6	Refill{0}
 5dd10a8e	Must be in our territory
+fc053930	 · {0} Tier {1} · {2} 

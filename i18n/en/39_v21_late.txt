@@ -15,7 +15,7 @@ f4a079da	The capital falls; the seat moves to {0}
 39bf78b0	Issues a proclamation to all under Heaven, calling on every side to submit
 d105738b	{0}, {1}
 136089a2	Tribes are won over by other means
-843f0517	The court does not take calls to surrender
+843f0517	The court does not consider calls to surrender
 4a331d33	We are ourselves a vassal
 8339500b	Already our vassal
 a9aca282	Their overlord is {0}
@@ -655,7 +655,7 @@ a5278ddd	Proclaim to the Realm
 51704524	Confirm: end the campaign
 01edc290	Close the book here
 212a4b5e	Envoy on the road
-eeb34035	Bribe and call
+eeb34035	Bribe and Demand
 764f18bd	{0}; decided at season's end
 be1dd6b7	On success, {0} surrenders outright: its land, troops and officers all pass to our side.
 8cde7c68	Great Works become available at fifteen commanderies. One can be undertaken when the treasury allows, and its effect is permanent.
@@ -674,3 +674,4 @@ f4f980e1	@skip
 =涿	Zhuo
 =沛	Pei
 692f3608	@skip
+17ff416e	Demand Surrender

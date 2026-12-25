@@ -107,7 +107,7 @@ export function useClock(o: Opts) {
     /** 走一天；返回 false 表示停下来了 */
     const day = (st: GameState): boolean => {
       const r = R.current;
-      const ask = councilOn();
+      const ask = councilOn() || !!st.tutorial;
       let b = tickDay(st);
       if (b.councils) {
         if (ask) { r.dirty = true; publish(); r.o.onCouncil(b.councils); return false; }
@@ -196,15 +196,15 @@ export function ClockBar({ c, wait, onWait, right, over }: { c: Clock; wait: str
 }
 
 const ICON: Record<Note['k'], string> = { home: 'person', siege: 'swords', lost: 'flag', won: 'flag', arrive: 'arrow', halt: 'hold', foe: 'war', meet: 'swords', season: 'report', fight: 'swords', built: 'prod', tier: 'star', tech: 'sci', news: 'report', mission: 'mission' };
-/** 上方的一条条消息：点了去看那地方；要紧的一直留着，寻常的几秒就收 */
-export function Toasts({ c, hide, onGo }: { c: Clock; hide: boolean; onGo: (t: Toast) => void }) {
+/** 上方的一条条消息：点了去看那地方；要紧的一直留着，寻常的几秒就收（stay：教程里讲到通知的两课留久些；up：右侧面板开着，时间控制左移，消息改排在它上方） */
+export function Toasts({ c, hide, stay, up, onGo }: { c: Clock; hide: boolean; stay?: boolean; up?: boolean; onGo: (t: Toast) => void }) {
   const [, tick] = useState(0);
   // 小窗开着时先不露面，合上以后从头计时
   useEffect(() => { if (!hide) for (const x of c.toasts) x.at0 = Date.now(); }, [hide]);
-  useEffect(() => { if (!c.toasts.length || hide) return; const t = setInterval(() => { tick((n) => n + 1); for (const x of c.toasts) if (Date.now() - x.at0 > (x.stop === 2 ? 60000 : c.run ? 5000 : 9000)) c.drop(x.id); }, 500); return () => clearInterval(t); }, [c.toasts, c.run]);
+  useEffect(() => { if (!c.toasts.length || hide) return; const t = setInterval(() => { tick((n) => n + 1); for (const x of c.toasts) if (Date.now() - x.at0 > (x.stop === 2 || stay ? 60000 : c.run ? 5000 : 9000)) c.drop(x.id); }, 500); return () => clearInterval(t); }, [c.toasts, c.run, stay]);
   if (!c.toasts.length || hide) return null;
   return (
-    <div class="toasts">
+    <div class={'toasts' + (up ? ' up' : '')}>
       {c.toasts.map((t) => (
         <button key={t.id} class={'toast s' + t.stop + (t.k === 'won' ? ' good' : '')} onClick={() => { c.drop(t.id); onGo(t); }}>
           <I n={ICON[t.k]} s={12} /><span>{t.text}</span>

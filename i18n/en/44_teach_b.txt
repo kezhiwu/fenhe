@@ -1,0 +1,228 @@
+# Lesson 4: cities
+6186c74e	Opening a City
+fc37e398	Grain, Coin, Manpower and Learning all come from cities. This lesson explains the city panel, how to build, and the appointment of Administrators.
+c4df8fcc	The first figure is the present [[pop|Population]], the second the limit. More people work more land and bring in more tax and Manpower. Population grows each month while Grain is in surplus, and granaries raise the limit.
+32fa944e	[[order|Support]] runs from 0 to 100 and depends on Legitimacy, the Administrator, edicts and other factors. Below 30, output falls sharply and enemies can scheme to turn the city.
+927a1495	The [[garrison|garrison]] is stationed in the city for good. It grows with Population and walls, and holds the city when no army is present.
+56ff66b9	The city itself is in the center, with six [[tiles|plots]] of different terrain around it. A round “+” mark shows where something can be built, and the larger mark shows the best place at present.
+c268def0	Selecting a Plot
+d8532697	Click the marked forest in the picture.
+5af81683	When a plot is selected, its terrain, its monthly yield and the ways it can be developed are listed below.
+5e437be1	Building Projects
+ac25d28a	Click the marked plain in the picture.
+944f2334	Click the project marked “Best.”
+c054496d	“Best” is judged by terrain, Population and present output. Clicking the card starts the work. Farmland and city buildings use only the city's own [[prod|Works]] and cost no Coin.
+6153474b	The Building Queue
+8e48f715	Projects are listed here with the time remaining. A city works on one project at a time while the others wait their turn, up to three in all.
+2cd82e20	Buildings inside the City
+b3c0c82c	Click the city in the center of the picture.
+3b968c7e	Click “Granary” to add it to the queue.
+1ae427a3	Walls, barracks, markets, granaries, academies and offices can be built inside the city. They raise the garrison, Manpower, Coin, the Population limit, Learning and Support respectively.
+d3447587	Click the “×” at the right end of the second project.
+48d7837c	A project can be withdrawn from the queue at any time, and those behind it move up.
+afd36637	Click “Hurry it.”
+c6101dd5	Coin can finish the current project at once. The cost depends on the Works remaining.
+4d631928	Click “Enter the city.”
+10614537	This is a full-screen view of the city. The fields and buildings shown are those actually developed and built.
+8e0b6f28	Building can also be ordered by selecting plots here. The [[tier|rank]] of the city rises as development and building reach certain levels.
+f45ae940	Appointing an Administrator
+e023b752	Choose Jian Yong in the “Administrator” row.
+0987ef9c	An [[governor|Administrator]] is appointed at the seat of the commandery and judged by Politics. Above 10, output and Support rise throughout the commandery, and below 10 they fall. An office building makes the effect half as large again.
+e3bccf61	Click “Farming” in the “Entrust” row.
+a35f5b95	Once a city is [[tend|entrusted]], the Administrator starts work along the chosen line whenever nothing is being built. Clicking again takes it back.
+df0d1722	Going to an Idle City
+4e2a0893	Click “To Shanggu.”
+cf875994	While another city has nothing under construction, a button leading there appears here, so that cities can be dealt with one after another.
+12374223	Click “Relief.”
+d5259e48	Support in Shanggu is only 40. [[relief|Relief]] costs 400,000 bushels of Grain and raises Support by 15 at once, once a season in each city.
+315a2b4b	Click “Settle people.”
+511191e8	[[settle|Settling people]] costs 800,000 bushels of Grain and 200,000 cash, for Population +100,000. It can be done once every four seasons in the same city, and not when Population is at its limit.
+592b0781	Selecting a Whole Commandery
+6c1ac053	Click Shanggu on the map again.
+b1a5b684	A commandery may hold several cities. Clicking a city that is already selected selects its commandery. Double-clicking any city has the same effect.
+9042d604	Click “Build everywhere at once.”
+1e4fa33f	The panel lists the owner, Population, Support and work of every city in the commandery. When all of them belong to one realm, the [[whole_jun|whole commandery]] gains in output and Support.
+eee4d4b9	Waiting for Completion
+f3e3728d	Click “Advance” and wait for the market at Juyong Pass to be finished.
+b5d0ce8d	Work goes on as time advances. The map and a notice both show when it is finished. At the end of the month the Grain and Coin of each city come in, and the amounts appear above the city.
+f127be8b	The List of Cities
+d9142b21	When there are many cities, they can be viewed together in one list.
+931f2dac	The List
+06024f60	Each line is a city, with its Population, Support, surplus Grain, Works, Coin, Learning, Administrator and building. “Idle” means that nothing is under construction, and clicking the line leads there. The income and expenses of the whole realm are above.
+92e532b7	Click “Sell grain.”
+d598df1a	[[trade_grain|Selling and buying]] exchange Grain and Coin. Selling is advisable when stocks near the [[storage|Storage]] limit, and buying when the armies run short.
+22602446	Click “Auto-build.”
+1a44a991	With [[auto|Auto-build]] on, cities with nothing under construction choose their own work, and surplus Coin hurries it at the end of the season. Clicking again turns it off.
+ca9c4c7a	Idle cities and low Support both raise alerts at the upper left.
+# Lesson 5: people
+38f31f4b	Click the “Dealings” tab.
+ebe95cd2	The People Page
+c9a84338	Click “People” at the lower left.
+c2daf946	The Character Card
+eb5c7bb4	Opening the Full Card
+8a30c050	Click Guan Yu's card.
+07552ce4	The full card has three pages: Person, Ties and Dealings. Clicking a name anywhere in the interface also opens it.
+cccf91ec	This page lists abilities, temper, traits, origin and kin. [[temper|Temper]] decides likes and dislikes, and can be learned through dealings when unknown. [[traits|Traits]] affect battle, output and Loyalty.
+df83678c	Click “Ties.”
+90d66fa7	[[tie|Ties]] show how the person regards the ruler, with the reason for every item. Friends and rivals are listed below. Two people at odds are best kept out of the same place.
+d3f809b7	Click “Dealings.”
+71d89c31	Choosing to Drink Together
+0a52bb0b	Click “Drink Together.”
+db54a65e	The odds are beside the name. A figure of 8/10 means success about eight times in ten.
+0d24aa0e	Setting It in Motion
+06107b6d	Click the “Drink Together” button at the lower right.
+e9dce19d	The results of success and failure are on the left. The factors behind the odds, the cost and the days needed are on the right.
+ad9368b7	Closing the Card
+2b9ddf95	Click the “×” to close it.
+018789e2	Drinking together takes two days. The result comes once time advances.
+726f739a	Click “Reward” on Guan Yu's card.
+6bc3a0a1	A [[reward|reward]] costs 500,000 cash and gives Loyalty +15 at once, which then fades. It suits people of low Loyalty who must be kept.
+c7108454	Click “Ennoble” on Guan Yu's card.
+16dbe44a	To [[title|ennoble]] costs 120 Prestige and gives Loyalty +25 at once and +15 for good, once for each person.
+87e0940c	Click “Summon to office” to the right of Cheng Yu.
+dccbe59c	Notables out of office can be [[recruit|summoned]] for Prestige and Coin. They appear in the years given by history, and another realm may engage them first.
+71a91fa6	Click “Urge to submit” to the right of Deng Mao.
+5b1e6817	Enemy officers taken in battle are [[captive|captives]]. They can be [[persuade|urged to submit]], [[release|released]] or [[behead|beheaded]]. The odds of submission depend on their Loyalty and the realm's Legitimacy.
+9882a51e	Appointing a Strategist
+334efa75	Choose Cheng Yu in the “Strategist” row.
+e7f1775d	A [[advisor|Strategist]] is judged by Wit, and raises attacking Strength and the odds of schemes. The [[steward|Chief Clerk]] in the next row is judged by Politics, and raises Coin income.
+fe21c8ad	Click “Fill by merit.”
+00d832c3	Click “Feast the Court.”
+a0b727c8	A [[feast|feast]] gives Loyalty +8 to everyone in service, once every eight seasons. When many are low, it costs less than rewarding them one by one.
+f106bc58	“Household” and “Diplomacy” in the same group are covered in Lessons 11 and 8.
+e528ba2c	Waiting for the Result
+d5adc366	Click “Advance” and wait for the result of drinking together.
+9e439d4e	Dealings in progress are listed in “Overview.” The result comes as a notice and is recorded among the ties between the two.
+9b3e4f0c	Cities and Building
+56e59b32	Population, Support, garrison and plots
+89332727	Starting, queuing, withdrawing and hurrying work; entering the city
+50957a5d	Administrators, entrusted building, relief and settlers
+bd130b4d	The list of cities, trade in grain, Auto-build
+e65f190a	People and Posts
+1bdfdf96	Character cards, Loyalty and the full card
+53198bbb	Dealings, rewards, titles and feasts
+f9e0dcd4	Summoning notables, winning over captives
+# Lesson 6: armies
+6917d621	Click the banner at Zhuo.
+2a181824	This lesson covers raising troops, marching, sieges and supply, with the capture of Guangyang as the example. Guangyang is held by the Yellow Turbans, who are at war with the player's realm.
+3fd13891	Troop Types
+098632b0	Morale and the General
+ae5882eb	The Military Page
+4e98d50d	Click “War” at the lower left.
+64ac649f	New armies are raised and formations are set on the “Military” page.
+41bc4fee	Click “Garrison” in the “Formations” row.
+27c68bcb	Muster Point and General
+b3b5754e	The new army forms at the muster point, which must be a city of the realm that is not under siege. A general can be assigned at the same time or left for later.
+d78e075c	Click the “Raise” button.
+cae76257	[[muster|Raising troops]] costs Coin and [[manpower|Manpower]], plus Iron for archers and Horses for cavalry. Each city can raise 1,000 men a season, and 1,000 more for every level of its barracks.
+78a40eb9	The new army has formed at Zhuo and has no general yet.
+fe1d0705	Click “Merge.”
+1e4360a6	Armies in the same city can be merged into one under the present general. “Split” beside it turns half into a new army, and “Dismiss” returns half of the Manpower.
+e4888954	Click “Vanguard” in the “Refill” row.
+babfb482	An army in one of the realm's own cities can be brought up to the chosen formation. The men are drawn from the nearest places.
+611282ca	Click Guangyang on the map.
+b61a44ad	When an army is selected, neighboring cities are colored: green can be entered and red can be attacked. Clicking one gives the order.
+6c67f7ab	A Two-Pronged Advance
+00c27d5b	Several armies can attack the same city. When there are more men than the field can hold, the surplus moves [[flank|around the flanks]].
+634b9405	Marching
+896f55db	Click “Advance” and wait for both armies to reach Guangyang.
+26bef84e	The banners move forward day by day, and the order line shows the days remaining. On arrival the army begins a [[siege|siege]] and attacks once every ten days.
+16187043	Battle Plans
+f645f11e	Settling the Plan
+10ce0619	Click the button at the lower right to adopt the plan.
+cbe62ca2	The council is over. This step can be skipped.
+cd6a3545	“Leave it to the general” lets the general choose. “Call off the attack” lifts the siege.
+66bd4cb2	The Battle Report
+51a7e45d	After the battle, both plans, their outcome, the course of the fighting and the losses are shown. They can be read again in the season report.
+22a2e1f1	Closing the Battle Report
+3a952cfb	Click “Close.”
+d704e765	One attack may not take the city. Siege progress builds up with each attack, and the city falls when it is full.
+cb31a057	The Fall of Guangyang
+fcfad763	Wait for Guangyang to fall. If time is paused, click “Advance.”
+fe3e5bb4	“Swift” and “Flying” speed up time. During a siege the city is cut off from supply, and the defenders' Morale declines.
+5061390f	A Newly Taken City
+df679a26	Support is low in a city that has just changed hands and recovers over two years. Troops and relief help to keep it from being turned.
+0a6dd4e0	Click Shanggu on the map.
+9b408275	Click “March.”
+38d199de	The days needed and any cities that must be taken on the way are shown below. The army sets out only after confirmation.
+7618b9b8	Click “Hold fast instead.”
+8753443f	Orders can be changed at any time. An army told to hold fast stays where it is.
+1abab8b2	The Supply Map
+07e4b407	Choose “Supply.”
+f3a4c458	Each place can feed a limited number of troops, from local Grain and from what arrives along the [[supply|supply line]]. An army above that number is [[starve|short of grain]]: men desert and Strength falls.
+40ce7cbf	When Supply Falls Short
+d6226fc5	The army panel also shows the local supply ratio. Below 100%, the army should be divided, or granaries built in commandery seats near the front. Beyond the realm's borders, armies eat half as much again.
+907df998	Armies and Battle
+88f65543	Troop types, Morale and generals
+e1e0b210	A siege by two armies, the war council and the battle report
+# Lesson 7: schemes, war and peace
+62531af9	Select Guan Yu's army.
+cd7e6f5e	Click “Sue for peace.”
+9e323e9b	The Diplomacy Page
+91bf0c04	Open “Diplomacy” in the “People” group.
+cfebcd1e	The page lists every known realm with its commanderies, troops, relations and Favor. The strength of other realms is an estimate by [[fog|scouts]].
+bbba99b7	Opening the Black Mountain Army
+b2c3b3b6	Click “Black Mountain Army” in the table.
+598a4f8d	Clicking the name of a realm opens its panel and moves the map to its capital. Clicking the seal at the upper left of a city panel has the same effect.
+2a4b20e3	“Balance of strength” compares the two sides. Above 100%, the player's realm has the advantage. The top of the panel lists the other side's cities, troops, treasury and [[exhaustion|war weariness]].
+cf43318b	Click “Declare war.”
+3d56895a	The Schemes Page
+c6939481	Open “Schemes” in the “War” group.
+ef694a6a	Four Schemes
+3da6a59c	Raid the Granaries burns enemy Grain and cuts supply. Rumors lower Support in an enemy commandery. Sow Discord lowers an enemy officer's Loyalty. Incite Defection brings over a neighboring enemy commandery whose Support is below 30.
+b8794e28	Spreading Rumors
+d3e642a8	Click Zhongshan in the “Rumors” row.
+ae15ce83	The present state and the odds follow each target. The choice can be changed or dropped until the end of the season, when the cost is paid.
+cc834fc2	The scheme takes effect at the end of the season. The army need not wait.
+5d581b30	Attacking Zhongshan
+d066406f	Click Zhongshan on the map.
+48ea12fd	Taking cities and winning battles both build up [[warscore|war score]], which pays for the terms of peace.
+19d852db	The Fall of Zhongshan
+17da1ce5	Click “Advance” and wait until Zhongshan falls.
+912d737b	Small actions are left to the general, without a war council. This one takes about sixty days. “Swift” or “Flying” speeds it up.
+6fb7a38f	Results at the End of the Season
+32d82964	Schemes, [[woo|overtures]] and personnel matters are resolved at the end of the season. The results are in the season report and among the recent events in “Overview.”
+d01c262e	Back to the Black Mountain Army
+636e73fb	A positive figure in the “War score” column means that the player's realm has the advantage.
+ecf478f8	War Score and War Weariness
+057690bb	The longer a war lasts, the higher the [[exhaustion|war weariness]] of both sides, and the lower their Support and output. Once the aim is achieved, an early peace is advisable.
+99282647	The terms of [[peace|peace]] include ceded land, indemnity, vassalage, a [[hostage|hostage]] and a broken alliance. Either side can offer them.
+7e4c5b48	Drafting the Terms
+2a906024	Click “Draft at their limit.”
+3f4f49b6	The figure beside each term is its cost in war score. Demands cannot exceed what has been won. A positive “Will to make peace” means that the other side can still concede. Terms can also be selected one by one.
+8a04d8a8	Click “Propose treaty.”
+33d1abee	The line below the terms says whether the other side will agree. A treaty without terms is a white peace, and each side keeps what it holds.
+93a7cdcd	Truce and Threat
+fba379d8	Peace brings a [[truce|truce]] of eight seasons. Taking land and forcing vassalage both add to [[threat|Threat]]. At 40, neighbors ally against the realm. At 60, they may attack while it is occupied elsewhere.
+e9b71ae0	Schemes, War and Peace
+279af49c	Four schemes and their results
+5550beb9	War score, war weariness and peace terms
+c842981a	Plots around the City
+82c6745f	Starting Work
+ca7f654c	Withdrawing a Project
+20d25538	Offices differ from realm to realm, and each calls for one ability. “Fill by merit” places suitable people who are [[idle|unemployed]]. Each post can also be filled by hand.
+3825f872	Strategist, Chief Clerk and offices
+4db95bb1	Raising New Troops
+8559c54a	The Balance of Strength
+14dd882f	Each card is a [[build|project]]. It shows the monthly gain when finished, the time needed and the present level. Hovering over a card, or holding it, shows its purpose and the Works required.
+ea31c5b9	Generals, Administrators and officials of every kind are drawn from [[char|named people]]. This page lists those in service, the [[office2|offices]] of the realm, notables out of office and captives.
+c6bedd82	Age is beside the name, with the [[post|post]] below it. CMD, VAL, WIT and POL are the four [[stats|abilities]], Command, Valor, Wit and Politics, [[rating|rated]] out of 20 by one rule. The bar is [[loyalty|Loyalty]], and the mark on it is the value it is moving toward.
+0f101424	[[deed|Dealings]] are personal approaches made by the ruler. They are either open or secret, and only one of each kind can be under way at a time. A secret investigation may uncover a [[grip|hold]] over the officer.
+25d8c482	“Authority” covers the powers of a ruler over an officer. [[sworn|Sworn brotherhood]], a [[marry|marriage]] into the ruling clan and [[adopt|adoption]] secure lasting attachment, and [[study|study]] raises abilities. [[exile|Banishment]] and a [[execute|death sentence]] cost Legitimacy.
+4e1b4c29	An [[army|army]] is made up of [[inf|foot]], [[arc|archers]] and [[cav|cavalry]]. Foot are the cheapest. Archers excel at holding cities. Cavalry are strongest on plains and steppe, and weaker in mountains, forest and marsh.
+07684496	[[morale|Morale]] falls in battle and when Grain runs short, and recovers in garrison. An army whose Morale is too low breaks at first contact. Each point of the [[general|general]]'s Command adds about 3% to [[power|Strength]]. The general can be changed below.
+32e2aa24	A [[template|formation]] is a preset mix of troops. Main Body, Vanguard and Garrison are ready-made. The selected formation can be changed on the right, one [[ying|battalion]] at a time, and new formations can be added.
+d3aba197	[[corps|Famous corps]] are elite units named in the histories. Each requires certain people and places as well as Coin and Grain. They fight in the front rank, and their losses are made good over time in the realm's own lands.
+2e8cc05f	A [[council|war council]] is held before a major battle. The generals, numbers and Morale of both sides are at the top, with terrain, [[walls|defenses]] and season in the middle. “Scouts” below estimates the enemy's plan. A [[pass|pass]] favors the defender, and a [[river|river crossing]] hinders the attacker.
+07d53806	The [[odds|odds]] are shown beside each plan, out of ten. “Advised” marks the plan the advisers favor. Selecting a plan lists the results of success and failure and the factors behind the odds.
+2889ea4f	A destination that is not adjacent can also be selected directly. This is a [[march|long march]], and the army goes from city to city until it arrives.
+4eda021f	A war should have a [[cb|just cause]], such as a claim on the land, the recovery of lost territory, aid to an ally, a [[revenge|blood feud]], or the defense of the Son of Heaven. War without one costs 120 Legitimacy. The player's realm already has a claim on Zhongshan.
+e952d4da	After a [[war|declaration]], the other side's allies, overlord and vassals may join the war. Cities without an owner can be attacked without a declaration.
+d3b8b6c4	One [[scheme|scheme]] can be carried out each season and is resolved at the end of it. The [[advisor|Strategist]] directs it, and greater Wit gives better [[odds|odds]].
+fda0ecaf	Other Measures
+1f87518c	“A Great Campaign” spends reserves to raise new troops and improves Strength for two years, after which its results are judged. A realm with four times the land of another and the stronger army can [[summon|demand its surrender]]. Bribing the ruler's attendants improves the odds.
+776fd756	Formations, raising, famous corps, merging and refilling
+66dea9f4	Just cause, war and demands for surrender
+13561c27	Opening Moves
+e8cc384c	At the start of a campaign, the alerts at the upper left are best cleared in turn: [[build|works]] in every city, an [[governor|Administrator]] for each and a [[advisor|Strategist]] for the realm, a subject in [[tech|Statecraft]], and one [[mission|mission]] under way. Time can then advance. The same round is repeated each season.
+3ff3c461	Long marches, holding, supply and opening moves

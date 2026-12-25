@@ -7,7 +7,7 @@ import { kill } from './life';
 import { addBuff } from './mods';
 import { roadTo, roadOpen } from './roads';
 import type { Character, FacId, GameState, Trip } from './types';
-import { allied, atWar, char, facName, isFree, log, rand, rel, tale } from './util';
+import { allied, atWar, char, facName, isFree, log, lucky, rand, rel, tale } from './util';
 import { borders, isTribe, martsOf, FAR_IDS, metList, fiefOf } from './facts';
 
 export const FX = { coin: 40, perSeason: 15, prestige: 4, trips: 2, again: 6, fief: { coin: 80, prestige: 8, need: 30 } };
@@ -147,7 +147,7 @@ export function foreignTick(st: GameState, aiAll = false) {
       }
       if (st.turn < x.until) continue;
       const p = Math.max(0.05, Math.min(0.97, tripOdds(st, f, x.to, ch).p + (x.b ?? 0)));
-      if (rand(st) < p) {
+      if (lucky(st, p)) {
         const first = rel(st, f, x.to).envoy === undefined;
         drop();
         contact(st, f, x.to, x.ch);

@@ -60,6 +60,7 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 23–24 Dec | build 12 | "The focus now is the mission trees of each country and region"; sample first; "each country can have only one tree" | 82 mission trees, one for each realm, with 3,769 missions |
 | 24 Dec | build 13 | "All of the copy is very colloquial … it should be neutral and objective"; then the rest of the game in the same voice | About 14,000 strings rewritten in Chinese and English; this repository updated |
 | 24 Dec | v3.0.1 | "It may open in English, but Settings must be able to switch directly to Chinese, and then every page has to change" | The language switch is back in Settings and in the menu of a campaign |
+| 25 Dec | v3.1 | "Give the player a complete, detailed walk through every feature, step by step … and teach them to click the terms and use the pin" | A tutorial of thirteen lessons and 215 steps on the real pages |
 
 ---
 
@@ -221,6 +222,16 @@ The second sample followed written rules: third-person statements, the historica
 - **Build 12.** 82 trees, one for each playable realm: 131 missions for Cao Cao and for Liu Bei, 114 for the Sun family, 96 for Yuan Shao, 71 for Rome, 67 for Goguryeo, and at least 31 for the smallest. Altogether 3,769 missions, 405 endings, 3,213 permanent modifiers and 632 claims. The targets were set by measurement: the computer played all realms for decades, and missions that would have been completed within a year or two were raised.
 - **Build 13.** I asked for the rest of the game's text to be rewritten in the same voice, and for this repository to be updated afterwards. About 14,000 strings changed in both languages: events, battle accounts, tooltips, biographies, openings. The English pages were laid out again, and random clicking (more than 10,000 clicks) confirmed that no page breaks and nothing is left untranslated.
 
+## Phase 16 — The tutorial (v3.1, 25 Dec)
+
+I had held the tutorial back until everything it teaches was in place. On 25 December, after releasing v3.0.1, I asked for it: *"Take the player through every feature, step by step and in full detail, so that nobody is left wondering how to play or how to get started … The terms can be clicked, and there is the pin; teach them to use that too. Make the tutorial as detailed as possible."*
+
+- **Inventory first.** Every page, button and panel was listed, then divided into thirteen lessons: six basic ones (the map, time, terms, cities, people, armies) and seven advanced ones (war and peace, diplomacy, missions and statecraft, commerce and court, household, events, the late game).
+- **Real pages, prepared positions.** Each lesson opens its own small campaign in You Province in 184. The neighbors stand still, checks succeed, and the saved campaign is left alone.
+- **A step is finished by doing it.** A red frame shows where; the card says why. If the wrong page is open, the frame first points the way back.
+- **Terms and pins.** The third lesson teaches the tooltips: open, pin, follow a term to the next level, close. All 138 terms come up somewhere in the lessons.
+- **Checked by walking it.** A script followed the red frame through all 215 steps with a mouse and by touch, in both languages. It found a frame hidden behind tooltips, a card covering its own target, a button under a toolbar, and several English sentences assembled in the wrong order; all were corrected.
+
 ---
 
 ## Decisions that shaped the game
@@ -248,6 +259,7 @@ The second sample followed written rules: third-person statements, the historica
 | Missions reward mainly permanent claims and modifiers | Me | The reward lasts for the rest of the campaign |
 | Neutral, objective text throughout | Me | Colloquial text read oddly in a game of this kind |
 | The tutorial comes last | Me | Everything it teaches should be in place first |
+| The tutorial covers every feature by doing, not by reading | Me | A new player should never be unsure what to do next |
 | Fantasy over simulation | Me | It is a PvE game; enjoyment comes before strict historical accuracy |
 
 ## Problems we found and how they were solved
@@ -285,10 +297,10 @@ The second sample followed written rules: third-person statements, the historica
 - 595 scripted events, 261 of them overseas
 - 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
 - 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
-- 14,055 interface and content strings, all available in English
+- 14,646 interface and content strings, all available in English
 - About 65,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
-- 807 automated tests in 35 files; batch simulation of whole games; headless-browser checks in both languages
+- 829 automated tests in 36 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 
-A new guided start, now that the content is settled, and then the iPhone build. Under consideration: play-tests with people who have never seen the game.
+The iPhone build. Under consideration: play-tests with people who have never seen the game.

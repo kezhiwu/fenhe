@@ -166,7 +166,7 @@ import { fadeTies, seedBonds } from './ties';
 import { setAdvisor, setGovernor } from './posts';
 import { rankTitle } from './facts';
 
-export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random' | 'expected'; seed?: number; aiAll?: boolean; tutorial?: boolean; level?: Level }): GameState {
+export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random' | 'expected'; seed?: number; aiAll?: boolean; level?: Level }): GameState {
   const sc = scenarioById(opts.scenario ?? '200');
   const seed = opts.seed ?? Math.floor(Math.random() * 1e9);
   const capitals = new Set(sc.facs.map((f) => f.capital));
@@ -190,7 +190,7 @@ export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random
     })),
     chars,
     rels: {}, flags: { emperor: sc.emperor, emperorAt: sc.emperorAt ?? 'yingchuan' }, fired: [], pending: [], log: [], nextId: armyRows.length + 1,
-    tutorial: opts.tutorial ? 1 : undefined, level: opts.level === 'mid' ? undefined : opts.level,
+    level: opts.level === 'mid' ? undefined : opts.level,
   };
   for (const [sub, over] of sc.subjects) if (facs[sub] && facs[over]) { facs[sub].overlord = over; facs[sub].vassalSince = t0; }
   for (const [a, b] of sc.wars) if (facs[a] && facs[b]) { const r = rel(st, a, b); r.war = true; r.opinion = -60; r.since = t0; }
@@ -309,27 +309,26 @@ export function settle(st: GameState, battles: BattleReport[], opts: { aiAll?: b
   const facs: NonNullable<GameState['report']>['facs'] = {};
   for (const f of Object.keys(st.facs)) if (st.facs[f].alive) facs[f] = opts.monthly ? joinReports(st.books?.[f], applyEconomy(st, f, 1 / 3, true, false)) : applyEconomy(st, f);
   stale(st);
+  const live = !st.tutorial; // 教学局只算账，不生事：没有合纵、越狱、龃龉、犯边、添丁
   diploTick(st);
   tradeTick(st);
-  threatTick(st);
+  if (live) threatTick(st);
   estateTick(st);
   charsTick(st);
-  courtTick(st);
+  if (live) courtTick(st);
   if (st.day === undefined && !opts.aiAll) households(st, st.turn * 90); // 没有日历的老办法：一季一看
-  campLife(st, battles);
+  if (live) campLife(st, battles);
   if (st.turn % 4 === 0) fadeTies(st);
-  vassalTick(st);
-  guestTick(st, opts.aiAll);
-  tribeTick(st, opts.aiAll);
+  if (live) { vassalTick(st); guestTick(st, opts.aiAll); tribeTick(st, opts.aiAll); }
   foreignTick(st, opts.aiAll);
-  emperorTick(st);
+  if (live) emperorTick(st);
   const turn = st.turn;
   st.turn += 1;
   stale(st);
   if (!opts.monthly) { lifeTick(st); grandTick(st); }
   officeTick(st);
   corpsTick(st);
-  homeTick(st, opts.aiAll);
+  if (live) homeTick(st, opts.aiAll);
   if (!opts.monthly) { for (const F of Object.values(st.facs)) if (F.alive) treeDay(st, F.id, DAYS, F.id !== st.player || !!opts.aiAll); stale(st); checkEvents(st, opts.aiAll); }
   tidy(st);
   stale(st);

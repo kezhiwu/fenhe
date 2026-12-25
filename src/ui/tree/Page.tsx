@@ -98,6 +98,9 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
     if (n.y - Math.min(...T.nodes.filter((x) => x.vol === n.vol).map((x) => x.y)) < 2) { goVol(n.vol, false); if (!inSight(to)) goNode(to, false); } else goNode(to, false);
   };
   useLayoutEffect(begin, []);
+  // 教程要圈的那张卡没露全：移到画面中间
+  const see = useRef(goNode); see.current = goNode;
+  useEffect(() => { const on = (e: Event) => { const id = (e as CustomEvent<string>).detail; if (box.at[id]) see.current(id); }; document.addEventListener('fenhe-see', on); return () => document.removeEventListener('fenhe-see', on); }, []);
 
   // —— 拖、捏、滚轮 ——
   const hand = useRef({ at: new Map<number, [number, number]>(), moved: false, gap: 0 });

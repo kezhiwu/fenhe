@@ -3,7 +3,6 @@ e58970ee	Her marriage is arranged under Marriage
 c1e96bda	Already has three wives
 389a1770	Given a daughter of the clan in marriage
 26ceed4f	Exile {0}
-e3b13c45	sent me into exile
 a6eab61e	Grant {0} death
 80b6ede0	spared my life
 456640a9	{1} of {0} has married {2}, and the two houses are now allied by marriage

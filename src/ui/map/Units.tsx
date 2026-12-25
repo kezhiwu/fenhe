@@ -112,7 +112,7 @@ export function Units({ st, sel, pops, svg }: { st: GameState; sel: Sel; pops: P
     {stacks.map((s) => {
       const on = sel?.kind === 'army' && s.armies.some((a) => a.id === sel.id), mine = s.fac === me;
       return (
-        <Seg key={s.key} x0={s.x0} x1={s.x1}><g data-aid={s.key} data-i={s.idx} data-tut={mine ? 'my-army' : undefined} class={'m-unit' + (mine ? ' mine' : '') + (on ? ' sel' : '') + (!mine && atWar(st, me, s.fac) ? ' foe' : '')}>
+        <Seg key={s.key} x0={s.x0} x1={s.x1}><g data-aid={s.key} data-i={s.idx} data-gen={s.armies.map((a) => a.gen).join(' ')} class={'m-unit' + (mine ? ' mine' : '') + (on ? ' sel' : '') + (!mine && atWar(st, me, s.fac) ? ' foe' : '')}>
           <ellipse cx="-4.6" cy="6.4" rx="4.2" ry="1.1" fill="#1E1A16" opacity=".18" />
           <path d="M-4.6,6.4V-9.6" stroke="#1E1A16" stroke-width=".85" stroke-linecap="round" />
           <circle cx="-4.6" cy="-10.2" r=".75" fill="#1E1A16" />

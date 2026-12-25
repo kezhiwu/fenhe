@@ -343,6 +343,9 @@ export interface Flags {
 export type CounselKind = 'take' | 'strike' | 'guard' | 'lijian' | 'ally' | 'kin' | 'peace' | 'drill' | 'calm' | 'farm' | 'build' | 'recruit' | 'appoint' | 'reward' | 'rest' | 'feast' | 'works' | 'thrift';
 export interface Counsel { by: string; k: CounselKind; t: string; x?: string; cost?: number; turn: number }
 
+/** 教学局：哪一课、走到第几步（−1 是还没开讲）、最远到过第几步。open 是这一课放开的几样，平时军议不问、任务不走 */
+export interface Teach { id: string; i: number; top: number; open?: ('council' | 'tree')[] }
+
 /** 难度：从容、寻常、艰难（见 level.ts） */
 export type Level = 'easy' | 'mid' | 'hard';
 export interface GameState {
@@ -351,7 +354,7 @@ export interface GameState {
   t0: number; // 开局回合（184 年春为 1）
   tactics?: Record<string, TacId>; // 本季各处大仗玩家定下的打法，打完清空
   tacLog?: [number, FacId, FacId, TacId][]; // 哪一季、谁、对谁、用了什么打法
-  tutorial?: number; // 新手教程进行到第几步，未开或已完为 undefined
+  tutorial?: Teach; // 教学局才有，见 teach.ts
   level?: Level; // 难度；不写就是寻常
   seed: number;
   rngState: number;

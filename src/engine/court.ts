@@ -3,7 +3,7 @@
 import { tally } from './annals';
 import { bloodFeud, kill, succession, vacate } from './life';
 import type { Character, FacId, GameState } from './types';
-import { ageOf, atWar, char, facName, hasTrait, log, rand, rel, tale } from './util';
+import { ageOf, atWar, char, facName, hasTrait, log, lucky, rand, rel, tale } from './util';
 import { giveKin, matchHouses } from './home';
 import { bothFeel, feel, liking, mourn } from './ties';
 import { APART, apart, destined } from './facts';
@@ -207,7 +207,7 @@ export function persuade(st: GameState, f: FacId, id: string): boolean {
   const F = st.facs[f];
   if (!ch || ch.status !== 'captive' || ch.captor !== f || F.prestige < COURT.persuade.prestige) return false;
   F.prestige -= COURT.persuade.prestige;
-  if (rand(st) < persuadeChance(st, f, id)) {
+  if (lucky(st, persuadeChance(st, f, id))) {
     defect(st, ch, f);
     return true;
   }

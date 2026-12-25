@@ -18,7 +18,7 @@ export function Offices({ st, act, onChar }: { st: GameState; act: ActFn; onChar
   const gaps = all.filter((d) => officeSet(st, F, d) && !holderOf(st, F, d.id)).length;
   return (
     <div class="offices">
-      <div class="sub-h" {...tip('office2')}>官署<small class="muted">{open < base ? `现可设${hz(open)}职，位号提高后增加` : ''}</small>
+      <div class="sub-h" {...tip('office2')}>官职<small class="muted">{open < base ? `现可设${hz(open)}职，位号提高后增加` : ''}</small>
         <button class="mini" disabled={!gaps || !free.length} onClick={() => act((s) => { fillOffices(s, me, 1); })} {...tip({ h: '择才补缺', b: '自赋闲人物中选择最合适者填补空缺。', why: !gaps ? ['没有空缺'] : !free.length ? ['无赋闲人物'] : undefined })}>择才补缺</button>
       </div>
       <div class="of-row">

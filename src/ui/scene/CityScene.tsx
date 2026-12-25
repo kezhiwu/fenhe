@@ -161,7 +161,7 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
         {[3, 2, 4, 1, 5, 6, 0].map((i) => {
           const t = c.tiles[i], [x, y] = POS[i], mk = marks[i], max = t.imp ? impMax(c, i, t.imp) : 0, ty = i > 4 ? 0.145 : 0.19;
           return (
-            <g key={i} class={'fm-t' + (sel === i ? ' sel' : '') + (i && !worked.includes(i) ? ' off' : '')} transform={`translate(${x} ${y})`} onClick={() => tap(i)}>
+            <g key={i} data-tile={i} class={'fm-t' + (sel === i ? ' sel' : '') + (i && !worked.includes(i) ? ' off' : '')} transform={`translate(${x} ${y})`} onClick={() => tap(i)}>
               <polygon class="fm-hit" points={i ? DIAMOND : WALL} />
               {big && i > 0 && <text class="fm-nm" transform={`translate(0 ${ty}) scale(${u})`} text-anchor="middle">{t.imp && t.lvl > 0 ? IMPS[t.imp].name : TERRAIN[t.t].name}</text>}
               {i > 0 && t.imp && t.lvl > 0 && <g transform={`translate(0 ${big ? ty + 0.033 : 0.21}) scale(${u})`}>{Array.from({ length: max }, (_, k) => <rect key={k} x={(k - (max - 1) / 2) * 8 - 2.4} y="-2.4" width="4.8" height="4.8" transform={`rotate(45 ${(k - (max - 1) / 2) * 8} 0)`} fill={k < t.lvl ? '#A8322A' : '#F4ECDA'} stroke="#2A231B" stroke-width=".8" />)}</g>}

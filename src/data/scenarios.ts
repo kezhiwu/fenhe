@@ -35,7 +35,6 @@ export interface Scenario {
   /** 选将界面的顺序（推荐在前） */
   playable: string[];
   /** 新手教程扮演的势力 */
-  tutorial?: string;
   tech?: Record<string, string[]>;
   /** 开局时已完成的任务（只生效永久增益） */
   done?: Record<string, string[]>;
@@ -104,7 +103,6 @@ const S184: Scenario = {
   },
   emperor: 'han', emperorAt: 'henan',
   playable: ['liubei', 'cao', 'sunce', 'dong', 'gongsunzan', 'huangjin'],
-  tutorial: 'liubei',
   tech: { han: ['chaju'], dong: ['lianbing'], huangjin: [], cao: [], liubei: [], sunce: ['lianbing'] },
 };
 

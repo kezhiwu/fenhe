@@ -98,7 +98,7 @@ export function startDomTranslate() {
   if (started || typeof document === 'undefined') return;
   started = true;
   // 调试用：无头检查脚本靠它找漏译
-  (globalThis as unknown as { __fenhe?: unknown }).__fenhe = { tr: trForce, missing };
+  (globalThis as unknown as { __fenhe?: unknown }).__fenhe = { tr: trForce, missing, zh: (t: Text) => orig.get(t) };
   sweep(document.body);
   const mo = new MutationObserver((recs) => {
     const roots = new Set<Node>();

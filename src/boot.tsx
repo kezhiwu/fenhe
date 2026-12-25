@@ -2,6 +2,7 @@ import { render } from 'preact';
 import { App } from './ui/App';
 import './ui/style.css';
 import './ui/tree.css';
+import './ui/teach.css';
 import './ui/fonts';
 import { watchErrors } from './ui/crash';
 import { openSaves } from './ui/saves';

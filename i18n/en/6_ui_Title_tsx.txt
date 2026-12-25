@@ -11,4 +11,3 @@ c1532955	Severus has taken Ctesiphon and established the province of Mesopotamia
 3774cdda	{0} commanderies
 182ac8b4	{0} cities
 1778e05a	. The dream: 
-66b963e0	Commanderies {0}

@@ -6,6 +6,8 @@ c13e550f	{0} cities idle, nothing building
 44e7d0b5	Tap to assign work, or entrust it to the Administrator in the city view.
 efb7ea69	Dealings
 aa0fb722	{0} matters waiting
-911fc049	, about
 b2e083d0	Early {0}
 d492ed25	Loads the autosave from the first day of last season.
+15a9ebcc	, about {0} days; {1} and others must be taken, {2} cities in all
+8696c721	, about {0} days; {1} must be taken on the way
+ce1d2bd8	, about {0} days, through friendly land all the way

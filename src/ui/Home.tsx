@@ -77,7 +77,7 @@ export function HomeSheet({ st, act, onChar, onMatch }: { st: GameState; act: Ac
           {isF(w) && w.status === 'active' && <button class="mini ghost" onClick={() => act((s) => goHome(s, w.id))}>归家</button>}
         </Kin>) : <div class="hm-none"><b class="brush">{isF(R0) ? '尚无夫婿' : '尚无正室'}</b><span>{isF(R0) ? '尚未成婚。夫婿主持家务，可增益府库、民心与军心。' : '尚未娶妻。正室主持家务，可增益府库、民心与军心。'}</span><button class="btn" onClick={() => onMatch(R0.id)}>议婚</button></div>}
       </div>
-      <div class="sub-h">子女 {hz(kids.filter((k) => k.status !== 'dead').length)} 人</div>
+      <div class="sub-h">{kids.some((k) => k.status !== 'dead') ? `子女 ${hz(kids.filter((k) => k.status !== 'dead').length)} 人` : '子女'}</div>
       <div class="hm-row">
         {kids.map((c) => {
           const kid = isKid(st, c), age = ageOf(st, c), m = char(st, c.mother), t = char(st, c.tutor), son = !isF(c);
@@ -97,7 +97,7 @@ export function HomeSheet({ st, act, onChar, onMatch }: { st: GameState; act: Ac
       {sibs.length > 0 && <><div class="sub-h">手足</div><div class="hm-row">{sibs.map((c) => <Kin key={c.id} st={st} c={c} tag={kinWord(st, me, c)} onChar={onChar}><Match c={c} /></Kin>)}</div></>}
       {alone.length > 0 && <>
         <div class="sub-h" {...tip({ h: '为部下议婚', b: '为未婚部下议婚，成婚后交情上升；许以本家宗女则上升更多。' })}>未婚部下</div>
-        <div class="chips">{alone.slice(0, 18).map((c) => <span key={c.id} class="chip"><a onClick={() => onChar(c.id)}><Face st={st} ch={c} s={18} />{c.name}</a><small>{ageOf(st, c)}岁</small>{F.suits?.some((s) => s.who === c.id) ? <small>媒人在途</small> : <button class="mini" onClick={() => onMatch(c.id)}>做媒</button>}</span>)}</div>
+        <div class="chips">{alone.slice(0, 18).map((c) => <span key={c.id} class="chip"><a onClick={() => onChar(c.id)}><Face st={st} ch={c} s={18} />{c.name}</a><small>{ageOf(st, c)}岁</small>{F.suits?.some((s) => s.who === c.id) ? <small>媒人在途</small> : <button class="mini" data-wed={c.id} onClick={() => onMatch(c.id)}>做媒</button>}</span>)}</div>
       </>}
     </div>
   );

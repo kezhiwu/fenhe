@@ -1,0 +1,200 @@
+# Tutorial: card, lesson list
+10663fca	Click the “×” to close this page and return to the lesson.
+20f24999	Click “Back to the campaign.”
+d341ddd7	Close the battle report to continue the lesson.
+c41b3249	Decide the war council first.
+c21512b1	An event awaits a decision. Choose one of the options.
+fb659623	Close this message.
+3c5f84af	Click “Pending events” at the lower right to reopen it.
+111c4f8e	Switch to the marked tab.
+368617d3	Click the marked realm in the table.
+1bd2d9ff	Cancel the current march route.
+f89ec54a	Fold the list of map modes.
+4b5288ac	Click the marked city on the map.
+634d45fa	Double-click the marked city on the map.
+1a86592a	Another army is in the same city. Click the marked one.
+7c6fff61	Click the marked banner on the map.
+7d2dca83	Click
+580912fd	Tap
+f4121511	Double-click
+d8b1e3aa	Hover
+f7a4172c	Hold
+70b20820	Choose
+4f738f87	Drag
+06de746a	Scroll
+21f772c4	Pinch
+e8850440	Type
+db1bcb22	Lesson {0}
+33246f6a	Complete
+abd9a901	About {0} min
+2084016d	The lesson is set in You Province in the spring of 184, the first year of Zhongping. The ownership of cities and relations between neighbors have been arranged for teaching and differ from history. Saved campaigns are not affected.
+46456ef4	Back to title
+cb8b39aa	Next: {0}
+3137bc89	Time is advancing and will pause when this is done.
+042b61b6	The marked place is not available at the moment. Skip this step or restart the lesson.
+75ef1241	Back
+a3f7210a	Working
+9436d823	Demonstrate
+5d83cfa9	Finish lesson
+ea0ef2ae	Next
+17d27a20	In progress, step {0}
+e3fda2cc	{0} lessons, to be taken in order or one at a time. Each starts from a prepared position and does not affect saved campaigns.
+10b83831	Completed {0}/{1}
+7cde9c20	Lessons
+121dedea	Choose another lesson
+fa504dc4	Restart lesson
+a9fdf8f7	Leave the tutorial
+8b468701	Progress is kept
+662b8baf	Open the tutorial
+019d5663	Start a campaign
+1bcd4c43	Recommended for a first game
+# Lesson 1
+c1a4c093	Layout of the Screen
+140ea150	The resource bar and the date are at the top, and the map of the world fills the center. Alerts are at the upper left, five groups of pages at the lower left, and the time controls at the lower right. This lesson introduces each in turn.
+db7ce6fe	The Resource Bar
+63effe28	From the left: [[grain|Grain]], [[coin|Coin]], [[manpower|Manpower]] and [[prestige|Prestige]]. Large figures show the amount in hand and small figures the change each month, green for a gain and red for a loss.
+dc57b55c	Income and Expenses
+9e3fd167	Click Grain in the resource bar.
+c6e6f675	Other Resources
+d8e81caa	Next come [[iron|Iron]], [[horse|Horses]], [[sci|Learning]] and [[legit|Legitimacy]]. Iron is needed to raise archers and Horses to raise cavalry. Learning pays for Statecraft and Ideals. Legitimacy affects Support, Loyalty and rank.
+f34d7e7b	Moving the Map
+10ef53f6	Hold the mouse button anywhere on the map and drag.
+5092e49e	Drag the map with one finger.
+f1ae1bb6	East and west are joined, so the map can be moved in one direction without end. Everything from Wa in the east to Rome in the west lies on the same map.
+bcc5b27d	Zooming the Map
+013f8928	Scroll the mouse wheel over the map, or slide two fingers up or down on a trackpad.
+cea430a0	Spread or pinch two fingers on the map.
+fad9374d	Zoomed out, the map shows only the names and borders of the realms. Zoomed in, it shows county towns, passes and banners.
+44e0332c	Back to the Capital
+26d64a9b	Click the round crosshair button on the right.
+173a30ac	Cities
+f12568a6	Click Zhuo on the map.
+e29ed7b0	The City Panel
+2d8e9e43	Click the “×” to close the panel. Clicking an empty part of the map also works.
+97c252a8	Tap the “×” to close the panel.
+18bb36cc	The panel on the right lists the city's Population, Support, garrison, output and building work. Lesson 4 covers it in detail.
+2a49ad06	Banners
+b748f6fd	Click “Realms” at the upper right.
+f0aef2fe	The Diplomacy Map
+cde7a68b	Click the upper right to open the map modes.
+56b0ae42	Choose “Diplomacy.”
+bbc34283	The diplomacy map colors each realm by its relation to the player's realm: red for war, green for alliance. The legend of each mode is shown below the button.
+c20ae780	Back to the Realm Map
+0b868699	Open the list again and choose “Realms.”
+f3c3f19d	The realm map is the default mode. Each color marks the lands of one realm.
+43283775	Click “Overview” at the left edge of the screen.
+a0db52a9	The overview lists the realm's armies, dealings and marriages in progress, wars, and recent events.
+e9bcfd36	Going There from the Overview
+b4c85778	Click any army in the overview.
+907f0060	Clicking a line moves the map to that place and opens the matching panel.
+57ce78c3	Folding the Overview
+be276053	Click “Fold” to fold the overview.
+7dfdf1e0	The map then returns to its full width.
+f96d077c	Five Groups of Pages
+8fff53f1	“Aims” holds the missions. “Realm” holds commanderies, commerce, court, works and decisions. “War” holds military affairs and schemes. “People” holds people, household and diplomacy. “Plans” holds Statecraft and Ideals.
+3f7d739c	Opening a Page
+df6dec57	Click “Realm” at the lower left.
+68ba76f2	Clicking a group opens its first page. Clicking the same group again closes it.
+e2192588	Switching Tabs
+bf4342b0	Click the “Commerce” tab at the top.
+08d17228	The pages of a group are arranged as tabs along the top. Time is paused while a page is open.
+c611f0a3	Back to the Map
+16f98252	Click the “×” at the upper right.
+e9dacb57	Closing the page returns to the map. Time remains paused.
+# Lesson 2
+2ecbc116	The Calendar
+4375ad92	Time advances day by day. A month has thirty days, and three months make a [[season|season]]. Grain and Coin come in at the end of each month. Schemes, overtures and personnel matters are resolved at the end of the season.
+890b40e2	Click “Advance” at the lower right, or press the space bar.
+75071db8	Tap “Advance” at the lower right.
+4d5c7a6c	Time is paused when a game begins. Once it advances, the date changes day by day, armies march and building work goes on.
+450c6204	Click the same button again, or press the space bar.
+720d1f8b	Tap the same button again.
+8d7a921d	Time can be paused at any moment, as often as needed. While it is paused, every page can be read and every order can be given.
+f2fdffbb	Speed
+8af597ad	Click “Swift,” or press 3.
+5a66cd28	Tap “Swift.”
+617de7dd	There are four speeds: Slow, Steady, Swift and Flying, at about one, three, ten and thirty days a second. Time starts to advance as soon as a speed is chosen.
+c72c55ae	Click “Advance to the next event,” or press N.
+7d2db52d	Tap “Advance to the next event.”
+3c187c8b	Time runs quickly and stops by itself when an army arrives, a city changes hands, an enemy attacks or the season changes. It is useful when nothing needs attention.
+7a66c0d0	Notices
+4b8925bd	Click the “Summer begins” notice at the bottom of the screen.
+12597da4	The notice has gone. This step can be skipped.
+cb3a0a79	Finished buildings, arriving armies, battles and changes of season are announced by notices at the bottom of the screen. Clicking a notice shows the details. Otherwise it disappears after a few seconds.
+1a993f31	The Season Report
+e7b05e39	At the start of each season the report on the last season can be read. It covers income and expenses, building, battles and changes of personnel.
+a6a08754	Closing the Report
+4e3d315c	Click the “×” to close the report.
+bb85c344	The report never opens by itself. Only a notice is shown.
+81944e48	Alerts
+2644f24c	The icons at the upper left are alerts. Red is urgent, yellow should be dealt with soon, and the rest are optional. The number at the lower right of an icon counts matters of the same kind.
+d84fe81f	Acting on an Alert
+b3d1fd82	Click the marked “No statecraft chosen” alert.
+12d8ada5	Clicking an icon leads straight to the matter. The alert disappears once the matter is settled.
+c883e486	Click the “×” to return to the map.
+f2a51e4b	Lesson 9 covers research into Statecraft. Checking the alerts before time advances helps to avoid omissions.
+# Lesson 3
+f59786bd	Rest the pointer on Coin for a moment to show the tooltip again.
+0e311caa	Press and hold Coin for about half a second to show the tooltip again.
+7f746233	Showing an Explanation
+b1781dbb	Rest the pointer on Coin for a moment. No click is needed.
+60e8af60	Press and hold Coin for about half a second, then let go.
+ec9029d5	Most figures, icons and buttons come with an explanation. The tooltip lists where a figure comes from and the rules that apply.
+4621026c	Pinning a Tooltip
+57d200cb	Move the pointer into the tooltip and click “Pin” at its upper right.
+962edc65	Tap “Pin” at the upper right of the tooltip.
+2357050e	Terms
+597ba784	Click “army pay” in the tooltip.
+953b0bf7	Words with a dashed underline are terms. Clicking one opens its explanation alongside, and the first tooltip stays as it is.
+beb54dee	Opening Further Layers
+2f877a2c	Click another word with a dashed underline inside the new tooltip.
+3ae3b66e	This term contains no further terms. The step can be skipped.
+13fe7eae	Terms inside an explanation can be opened in turn. Up to three layers are shown at once, and each can be pinned on its own.
+bfab55e2	Closing Tooltips
+ae807b48	Click the “×” of each tooltip, or press Esc to close them all.
+b6cf0c67	Tap the “×” of each tooltip until all are closed.
+f17a3aec	Tooltips that are not pinned close when anything else is clicked. Pinned ones stay until the “×” is clicked.
+21263e02	Explanations in Panels
+b5fc708c	Rest the pointer on Support.
+fbe4aa75	Press and hold Support.
+1efaa518	Every figure in a panel can be read in this way. The explanation of Support lists the current value, the value it is moving toward, and each factor behind it.
+6d116d38	Click the date at the top to open the Annals.
+cff4e3ef	The Annals hold every term, arranged by subject. They can also be opened from the menu and the title screen.
+1c037676	Searching
+43a2f938	Type “grain” at the upper left.
+a57a38c8	When anything is typed, the list on the left shows only the terms whose name or explanation contains it.
+a05c80d3	Reading a Term
+6d7c1809	Click any term on the left.
+c22aabb4	The explanation appears on the right. “See also” below it lists other terms that refer to this one.
+f082c3e2	Cross-References
+0ef9b486	Click a term in the explanation, or one under “See also.”
+ce492cf6	Terms lead directly to one another, so that a whole system can be followed step by step.
+f15b4ca3	Closing the Annals
+36d59cf3	Click the “×” to close the Annals.
+ec508832	In all later lessons, any word with a dashed underline can be clicked for its explanation.
+a53a08c5	Interface and Map
+f9c4e8bc	The resource bar, income and expenses
+643719e8	Moving and zooming the map; selecting cities and armies
+8a47394e	Map modes, the overview and the five groups of pages
+4b9301d2	Time and Alerts
+1e85bd2e	Advancing, pausing and the four speeds
+1f77a80c	Notices and the season report
+41530f8c	The alerts at the upper left
+76cca9c0	Terms and the Annals
+faf6f7c9	Explanations shown by hovering or holding
+a6a9b59e	Opening terms layer by layer and pinning tooltips
+c350915a	Searching the Annals
+f7de678b	Every resource opens into a [[ledger|ledger]] that itemizes income and expenses. Grain comes from the surplus of the commanderies and feeds the armies. Anything above the [[storage|storage]] limit spoils month by month.
+348416e3	Wherever the map has been moved, this button returns the view to the [[capital|capital]].
+7e6c62f0	A red emblem marks the capital of a realm, a gate tower the seat of a [[county|commandery]], and a dot a county town. Passes, camps and tribal settlements have symbols of their own. A dark emblem means that the city has walls.
+f50364e7	A banner stands for an [[army|army]]. The general's initial is on it, with the number of troops below. The armies of other realms are shown only within [[fog|sight]] of the player's own lands.
+9e5320cf	The map has seven [[modes|modes]]: Realms, Development, Population, Support, Diplomacy, Supply and Trade routes.
+634e1fa4	A tooltip closes when the pointer moves away or something else is clicked. “Pin” fixes it on the screen, so that it can be consulted while other pages are in use.
+cf7c501a	The present campaign is saved
+6b9cb7cc	Basic Lessons
+10772775	Advanced Lessons
+09706593	The tutorial has not been played yet. Its thirteen lessons explain the interface, building, people, battle and diplomacy one by one. The first six take about half an hour. The tutorial can be left at any time, and progress is kept.
+bf7e6f08	The Lesson Card
+36df62bc	Each step is written on this card. A red frame marks the place to act, and the next step follows once the action is done. “Demonstrate” carries out the step, and “Back” returns to an earlier one. Hold and drag the card to move it aside. The two buttons at its upper right open the lesson list and fold the card.
+941f0831	The Objective
+aa2fe639	A campaign is the rule of a single realm, with commanderies to govern, people to employ, and war and peace to weigh. Victory comes with most of the commanderies under Heaven, or with a final ending in the [[mission|mission tree]]. The lessons follow Liu Bei’s Host in 184, the first year of Zhongping.

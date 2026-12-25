@@ -21,6 +21,11 @@ export function knowNames(who: string[], realms: string[], places: string[] = []
   for (const n of places) PLACE.add(n);
 }
 const known = (zh: string) => (people().has(zh) ? cat.e[zh] : undefined) ?? foreignEn(zh);
+/** 开头是不是人名、地名、国名：接在“且、或”和标点后面时，译文不改小写 */
+function proper(zh: string): boolean {
+  for (let k = Math.min(12, zh.length); k > 1; k--) { const s = zh.slice(0, k); if (known(s) || PLACE.has(s) || REALM.has(s)) return true; }
+  return false;
+}
 let PATS: Pat[] | null = null;
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function pats(): Pat[] {
@@ -240,10 +245,10 @@ function trRaw(s: string): string | null {
   if (m) return `${STEM['甲乙丙丁戊己庚辛壬癸'.indexOf(m[1]) >> 1]} ${BRANCH['子丑寅卯辰巳午未申酉戌亥'.indexOf(m[2])]}`;
   // 精兵的长处：攻 +55%，守 +25%，平野再 +15%
   m = t.match(/^攻 \+(\d+%)，守 \+(\d+%)(?:，(.+))?$/);
-  if (m) { const r = (m[3] ?? '').split('，').filter(Boolean).map((x) => trCore(x, false)).join(', '); if (!CJK.test(r)) return `Attack +${m[1]}, Defence +${m[2]}${r ? ', ' + r : ''}`; }
+  if (m) { const r = (m[3] ?? '').split('，').filter(Boolean).map((x) => trCore(x, false)).join(', '); if (!CJK.test(r)) return `Attack +${m[1]}, Defense +${m[2]}${r ? ', ' + r : ''}`; }
   // 逗号起头的半句：“，正中下怀” → , exactly the right thing
   m = t.match(/^([，；：、])([\s\S]+)$/);
-  if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return `${PUNCT_EN[m[1]]} ${/^[A-Z][a-z]+(,| [a-z])/.test(r) ? r.charAt(0).toLowerCase() + r.slice(1) : r}`; }
+  if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return `${PUNCT_EN[m[1]]} ${/^[A-Z][a-z]+(,| [a-z])/.test(r) && !proper(m[2]) ? r.charAt(0).toLowerCase() + r.slice(1) : r}`; }
   // 某国人 → of Rome
   if (t.length > 1 && t.endsWith('人') && REALM.has(t.slice(0, -1))) { const r = trCore(t.slice(0, -1), false); if (!CJK.test(r)) return `Of ${r.replace(/^The /, 'the ')}`; }
   // 月日：七月二十四 → 7th month, day 24
@@ -276,7 +281,7 @@ function trRaw(s: string): string | null {
   if (/^[东西南北]/.test(t) && REALM.has(t.slice(1))) return `${SIDE[t[0]]} ${(cat.e[t.slice(1)] ?? t).replace(/^The /, '')}`;
   // 并列的条件：“甲，且乙”“甲，或乙”
   m = t.match(/^([\s\S]+?)，([且或])([\s\S]+)$/);
-  if (m) { const a = trCore(m[1], false), b = trCore(m[3], false); if (!CJK.test(a + b)) return `${a}, ${m[2] === '且' ? 'and' : 'or'} ${b.charAt(0).toLowerCase()}${b.slice(1)}`; }
+  if (m) { const a = trCore(m[1], false), b = trCore(m[3], false); if (!CJK.test(a + b)) return `${a}, ${m[2] === '且' ? 'and' : 'or'} ${proper(m[3]) ? b : b.charAt(0).toLowerCase() + b.slice(1)}`; }
   // “某人，何许人也”：康茂德，马可·奥勒留之子……
   const cm = t.indexOf('，');
   if (cm > 1 && cm < 14) { const who = known(t.slice(0, cm)); if (who) { const b = trCore(t.slice(cm + 1), false); if (!CJK.test(b)) return `${who}, ${WHO_IS.test(b) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; } }
@@ -316,11 +321,12 @@ function trRaw(s: string): string | null {
   if (m) { const a = trCore(m[1], false), b = trCore(m[2], false); if (!CJK.test(a + b)) return `${a}: ${b}`; }
   // 拆句：先按句号分号，再按逗号顿号
   // 先按“ · ”分段（界面上常把几样东西用间隔号串起来）
-  for (const [re, j] of [[/\s*·\s*/, ' · '], [/\s*→\s*/, ' → ']] as const) {
+  for (const [re, j] of [[/\s+·\s*|\s*·\s+/, ' · '], [/\s*·\s*/, ' · '], [/\s*→\s*/, ' → ']] as const) {
     const segs = t.split(re);
     if (segs.length < 2) continue;
     const out = segs.map((x) => (x ? trCore(x, false) : ''));
-    if (!out.some((x) => CJK.test(x))) return out.join(j).trim();
+    // 间隔号前后没有空格、各段又都是一个词的，是译名（昆图斯·埃米利），英文里用空格
+    if (!out.some((x) => CJK.test(x))) return out.join(!/\s·|·\s/.test(t) && j === ' · ' && out.every((x) => /^[A-Z][a-zà-ÿ’'-]+$/.test(x)) ? ' ' : j).trim();
   }
   // 多句：按句末切分点做动态规划，尽量用表里的整句（几句连成一条的原文也认得出）
   const sents = sentDP(t);
@@ -369,7 +375,7 @@ export const punctOnly = (s: string) => (EN && FWP.test(s) ? tidy(s) : s);
 
 /** 1 matters waiting → 1 matter waiting */
 const NOT_PLURAL = /^(is|was|has|as|its|this|us|his|across|less|always|perhaps)$|(ss|us)$/;
-const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: string, w: string) => (!w.endsWith('s') || NOT_PLURAL.test(w) ? m : `${a}1 ${w === 'horses' ? 'horse' : w.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')}`));
+const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: string, w: string) => (!w.endsWith('s') || NOT_PLURAL.test(w) ? m : `${a}1 ${w === 'horses' ? 'horse' : w.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')}`)).replace(/\bthe 1 nearest places\b/g, 'the nearest place');
 
 /** 英文排印：直的引号、撇号换成弯的 */
 const curl = (s: string) => s.replace(/(^|[\s(“‘/])"/g, '$1“').replace(/"/g, '”').replace(/([\p{L}\p{N}.)%])'/gu, '$1’');

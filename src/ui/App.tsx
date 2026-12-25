@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { newGame } from '../engine/game';
+import { teachGame, type LessonId } from '../engine/teach';
 import type { GameState, Level } from '../engine/types';
 import { Game } from './Game';
 import { Help } from './Help';
@@ -11,7 +12,9 @@ import { installAudio, setMusic } from './audio';
 import { Modal } from './common';
 import { SoundCtl } from './Sound';
 import { PickScreen, TitleScreen } from './Title';
-import { listSaves, loadCurrent, saveCurrent } from './saves';
+import { listSaves, loadCurrent, loadTeach, saveCurrent, saveTeach } from './saves';
+import { LessonList } from './teach/List';
+import { lessonsDone } from './teach/progress';
 import { SaveBook } from './SaveBook';
 import { PlayCtl, safeInsets } from './Prefs';
 import { dress } from './dress';
@@ -37,7 +40,8 @@ function useStageScale() {
 }
 
 export function App() {
-  const [st, setSt] = useState<GameState | null>(() => (backFromLang() ? loadCurrent() : null));
+  const [st, setSt] = useState<GameState | null>(() => { const b = backFromLang(); return b === 'game' ? loadCurrent() : b === 'teach' ? loadTeach() : null; });
+  const [round, setRound] = useState(0); // 第几次开课：每开一课，界面从头来过
   const [saved, setSaved] = useState<GameState | null>(loadCurrent);
   const [mode, setMode] = useState<'random' | 'expected'>('random');
   const [dismissRotate, setDismissRotate] = useState(false);
@@ -49,12 +53,15 @@ export function App() {
   const update = (s: GameState, quiet = false) => {
     setSt(s);
     if (quiet) return;
+    if (s.tutorial) { void saveTeach(s); return; } // 教学局不碰正式的存档
     saveCurrent(() => (LIVE.st?.seed === s.seed && LIVE.st.t0 === s.t0 ? LIVE.st : s));
     setSaved(s);
   };
   const drop = () => { saveCurrent(null); setSaved(null); setSt(null); };
   const start = (player: string, scenario: string, level: Level) => update(newGame({ player, scenario, mode, level }));
   const quit = () => setSt(null);
+  const teach = (id: LessonId) => { setRound(round + 1); update(teachGame(id)); };
+  const resume = () => { setRound(round + 1); setSt(loadTeach()); };
   nowPlaying(st);
   dress(st?.player, st?.t0); // 玩海外之国，界面上的名目换成当地的
 
@@ -62,9 +69,9 @@ export function App() {
     <div class="viewport">
       <div class="stage" style={{ width: `${W}px`, height: `${H}px`, left: `${x}px`, top: `${y}px`, transform: `translate(-50%, -50%) scale(${scale})` }}>
         <Guard onLoad={(s) => update(s)} onHome={() => { setSaved(loadCurrent()); setSt(null); }}>{st ? (
-          <Game key={st.seed + ':' + st.t0} st={st} onChange={update} onLoad={(s) => update(s)} onQuit={quit} onRestart={drop} />
+          <Game key={st.tutorial ? 'teach' + round : st.seed + ':' + st.t0} st={st} onChange={update} onLoad={(s) => update(s)} onQuit={quit} onRestart={drop} onLesson={(id) => (id ? teach(id) : resume())} />
         ) : (
-          <Menu saved={saved} mode={mode} setMode={setMode} onStart={start} onContinue={() => saved && setSt(saved)} onLoad={(s) => update(s)} />
+          <Menu saved={saved} mode={mode} setMode={setMode} onStart={start} onContinue={() => saved && setSt(saved)} onLoad={(s) => update(s)} onLesson={teach} onResume={resume} />
         )}</Guard>
       </div>
       {portrait && !dismissRotate && (
@@ -80,19 +87,36 @@ export function App() {
   );
 }
 
-function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode: (m: 'random' | 'expected') => void; onStart: (f: string, sc: string, lv: Level) => void; onContinue: () => void; onLoad: (s: GameState) => void }) {
+/** 头一回开新局时问一声要不要先学教程，只问一次 */
+const OFFER = 'fenhe-offered';
+const offered = () => { try { const on = localStorage.getItem(OFFER) === '1'; localStorage.setItem(OFFER, '1'); return on; } catch { return true; } };
+
+function Menu(p: { saved: GameState | null; mode: 'random' | 'expected'; setMode: (m: 'random' | 'expected') => void; onStart: (f: string, sc: string, lv: Level) => void; onContinue: () => void; onLoad: (s: GameState) => void; onLesson: (id: LessonId) => void; onResume: () => void }) {
   const [help, setHelp] = useState(false);
   const [book, setBook] = useState(false);
   const sv = listSaves();
   const hasSaves = sv.auto.length > 0 || sv.slots.some(Boolean);
   const [cfg, setCfg] = useState(false);
-  const [screen, setScreen] = useState<'title' | 'pick'>('title');
+  const [screen, setScreen] = useState<'title' | 'pick' | 'teach'>('title');
+  const [offer, setOffer] = useState(false);
+  const novice = !p.saved && !hasSaves && !lessonsDone().size, T = loadTeach()?.tutorial;
   return (
     <div class="menu">
       {screen === 'title' ? (
-        <TitleScreen saved={p.saved} onContinue={p.onContinue} onLoad={hasSaves ? () => setBook(true) : undefined} onNew={() => setScreen('pick')} onBook={() => setHelp(true)} onSettings={() => setCfg(true)} />
+        <TitleScreen saved={p.saved} novice={novice} onContinue={p.onContinue} onLoad={hasSaves ? () => setBook(true) : undefined} onNew={() => (novice && !offered() ? setOffer(true) : setScreen('pick'))} onTutorial={() => setScreen('teach')} onBook={() => setHelp(true)} onSettings={() => setCfg(true)} />
+      ) : screen === 'teach' ? (
+        <LessonList cur={T?.id} at={T?.i} onPick={p.onLesson} onResume={p.onResume} onClose={() => setScreen('title')} />
       ) : (
         <PickScreen onBack={() => setScreen('title')} onStart={(f, sc, lv) => p.onStart(f, sc, lv)} />
+      )}
+      {offer && (
+        <Modal title="新手教程" icon="mission" onClose={() => setOffer(false)} cls="small">
+          <p class="info">尚未进行过新手教程。教程共十三课，逐项讲解界面、营建、人物、作战与外交，前六课约半小时，可随时退出，进度保留。</p>
+          <div class="acts2" style={{ marginTop: '10px' }}>
+            <button class="btn" data-offer="teach" onClick={() => { setOffer(false); setScreen('teach'); }}>进入教程</button>
+            <button class="btn ghost" data-offer="new" onClick={() => { setOffer(false); setScreen('pick'); }}>直接开局</button>
+          </div>
+        </Modal>
       )}
       {help && <Help onClose={() => setHelp(false)} />}
       {book && <SaveBook onLoad={p.onLoad} onClose={() => setBook(false)} />}

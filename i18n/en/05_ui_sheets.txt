@@ -87,7 +87,6 @@ d08649e7	The Han emperor is under the control of {0} ({1}).
 4899b8d6	Vassals
 72b2f32b	A vassal of {0}.
 20f3792a	 commanderies)
-62ac8b21	Urge
 d8062881	Urge {0} to submit
 5c366af8	Willing
 5f3cea40	There are no independent minor realms nearby.
@@ -121,3 +120,4 @@ acd11bc6	Southwest
 e6ac67fb	South
 62307403	Opens at {0} Statecraft
 f8fd8f4a	Name
+b6228d7e	The Han emperor is under our control ({0}).

@@ -90,6 +90,7 @@ const might = (st: GameState, as: Army[]) => as.reduce((s, a) => s + (size(a) + 
 
 /** 这一天轮到谁拿主意：每家每季有自己的日子（九十天里都有人在动），用兵则每月想一次 */
 function think(st: GameState, day: number, aiAll: boolean) {
+  if (st.tutorial) return; // 教学局里别家按兵不动
   for (const f of Object.keys(st.facs)) {
     if (!st.facs[f].alive || (f === st.player && !aiAll)) continue;
     const d = (day - Math.floor(hash(f + 'cal') * DAYS) + DAYS) % DAYS;
@@ -355,12 +356,13 @@ const GRAND_DAY = 47;
 function world(st: GameState, day: number, beat: Beat, aiAll: boolean) {
   const news = st.news?.at(-1);
   monthly(st, day, beat, !aiAll);
-  lifeDay(st);
-  if (day === GRAND_DAY) { stale(st); grandTick(st); stale(st); }
+  if (st.tutorial && !st.tutorial.open?.includes('tree')) return; // 教学局：没有生老病死、天下大势，任务只在讲任务的那一课走
+  if (!st.tutorial) lifeDay(st);
+  if (day === GRAND_DAY && !st.tutorial) { stale(st); grandTick(st); stale(st); }
   const T = treeTick(st, day, aiAll);
   if (T.moved) { beat.changed = true; stale(st); }
   if (!aiAll) sortOut(st, 3);
-  if (st.facs[st.player].alive || aiAll) eventDay(st, aiAll);
+  if (!st.tutorial && (st.facs[st.player].alive || aiAll)) eventDay(st, aiAll);
   if (aiAll) return;
   for (const name of T.ready) beat.notes.push({ k: 'mission', stop: 1, text: `任务「${name}」的前置已满足，可以推行` });
   const last = st.news?.at(-1);
