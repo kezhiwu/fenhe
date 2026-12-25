@@ -1,5 +1,5 @@
-FENHE 《分合》 v3.0.1 — HOW TO PLAY
-=================================
+FENHE 《分合》 v3.1 — HOW TO PLAY
+===============================
 
 A grand strategy game of the late Han and Three Kingdoms (184–280 CE), played on a
 day-by-day calendar that can be paused. Portfolio project by Kezhi Wu.
@@ -33,6 +33,10 @@ disk from reading neighboring folders), start a small local web server instead:
 
 2. A FIRST CAMPAIGN
 -------------------
+New to the game? Choose Tutorial on the title screen. Thirteen short lessons go through
+every page, hands-on; the first six take about half an hour in all. The tutorial can also
+be opened from the menu inside a campaign.
+
 1. New Campaign > The Battle of Guandu (year 200) > Cao Cao > difficulty At Ease > Begin.
 2. Press Advance (lower right) or the space bar to let the days run. Keys 1 to 4 run the
    calendar at one of four speeds; N runs to the next event. Orders can also be given
@@ -59,7 +63,7 @@ to copy, modify or redistribute. Third-party fonts keep their own licenses
 
 
 =================================
-《分合》v3.0.1 运行说明
+《分合》v3.1 运行说明
 =================================
 
 1. 开始：解压后打开文件夹，双击 index.html，用较新的 Chrome、Edge、Safari 或 Firefox 均可。
@@ -67,6 +71,9 @@ to copy, modify or redistribute. Third-party fonts keep their own licenses
    http://localhost:8000 。也可以直接在线玩：https://kezhiwu.github.io/fenhe/
 
 2. 第一局：
+   没玩过：在开始界面点“新手教程”。十三课把每个页面都亲手走一遍，前六课约半小时；
+   局内菜单里也能打开。
+
    (1) 新开一局 → 官渡之战（200 年）→ 曹操 → 难度“从容” → 开局。
    (2) 按右下“推进”或空格键，日期开始往前走。数字键 1 到 4 按四档速度推进，N 键推进到下一件事。
        暂停时也能下令。
