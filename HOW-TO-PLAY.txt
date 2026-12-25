@@ -1,0 +1,83 @@
+FENHE 《分合》 v3.0 — HOW TO PLAY
+=================================
+
+A grand strategy game of the late Han and Three Kingdoms (184–280 CE), played on a
+day-by-day calendar that can be paused. Portfolio project by Kezhi Wu.
+Source and design notes: https://github.com/kezhiwu/fenhe
+Play online without downloading: https://kezhiwu.github.io/fenhe/
+
+
+1. START
+--------
+Unzip this folder, open it, and double-click  index.html .
+It runs in any recent Chrome, Edge, Safari or Firefox. No installation, no account.
+
+If the portraits or the fonts do not appear (some browsers block pages opened from
+disk from reading neighboring folders), start a small local web server instead:
+
+  macOS
+    1. Open Terminal (Applications > Utilities > Terminal).
+    2. Type  cd  and a space, drag this folder into the Terminal window, press Return.
+    3. Run:   python3 -m http.server 8000
+    4. Open   http://localhost:8000   in the browser.
+    (If macOS asks to install developer tools for python3, allow it, or use the online version.)
+
+  Windows
+    1. Install Python from https://www.python.org/downloads/ (tick "Add python.exe to PATH").
+    2. Open this folder in File Explorer, type  cmd  in the address bar, press Enter.
+    3. Run:   python -m http.server 8000
+    4. Open   http://localhost:8000   in the browser.
+
+  Any system with Node.js:   npx serve .
+
+
+2. A FIRST CAMPAIGN
+-------------------
+1. New Campaign > The Battle of Guandu (year 200) > Cao Cao > difficulty At Ease > Begin.
+2. Press Advance (lower right) or the space bar to let the days run. Keys 1 to 4 run the
+   calendar at one of four speeds; N runs to the next event. Orders can also be given
+   while the calendar is paused.
+3. The calendar stops when there is a decision to make: an event, a council before a
+   battle, the result of a battle.
+4. Five buttons at the left edge open the pages: Aims, Realm, War, People, Plans.
+   Aims holds the mission tree. A mission with a green frame is ready.
+5. Hover over any number, name or button (hold a finger on it on a touch screen) for an
+   explanation. Underlined words inside it open the next one.
+
+- Language: Chinese if the browser is set to Chinese, English otherwise.
+  Settings > 中文 / English switches it at any time.
+- Screen: laid out for a phone held sideways (844 x 390); it scales to a computer window.
+- Saves are kept in the browser. Resume Campaign on the title screen continues the last
+  game. There is an autosave every season and there are three manual slots (Menu > Saves).
+
+
+3. COPYRIGHT
+------------
+© 2026 Kezhi Wu. All rights reserved. Provided for evaluation only; no license is granted
+to copy, modify or redistribute. Third-party fonts keep their own licenses
+(fonts/LICENSES.txt).
+
+
+=================================
+《分合》v3.0 运行说明
+=================================
+
+1. 开始：解压后打开文件夹，双击 index.html，用较新的 Chrome、Edge、Safari 或 Firefox 均可。
+   若人物立绘或字体没有显示，按上面英文第 1 节的步骤开一个本地网页服务，再打开
+   http://localhost:8000 。也可以直接在线玩：https://kezhiwu.github.io/fenhe/
+
+2. 第一局：
+   (1) 新开一局 → 官渡之战（200 年）→ 曹操 → 难度“从容” → 开局。
+   (2) 按右下“推进”或空格键，日期开始往前走。数字键 1 到 4 按四档速度推进，N 键推进到下一件事。
+       暂停时也能下令。
+   (3) 有事要决定时日期自动停下：事件、战前军议、战果。
+   (4) 左侧五个字是五组页面：志、政、军、人、略。“志”里是任务树，绿框的任务可以推行。
+   (5) 鼠标悬停（手机长按）任何数字、名字、按钮都有说明；其中带下划线的词还能再展开。
+
+   - 语言：浏览器是中文就打开中文，否则打开英文；“设置”里可随时切换 中文 / English。
+   - 画面：按手机横屏（844 × 390）设计，电脑上按窗口缩放。
+   - 存档保存在浏览器里，开始界面“继续棋局”接着玩；每季自动存档，另有三个手动存档
+     （右上菜单 → 存档）。
+
+3. 版权：© 2026 Kezhi Wu，保留所有权利。仅供评估，不授予复制、修改、再分发的许可。
+   第三方字体按各自许可证（fonts/LICENSES.txt）。
