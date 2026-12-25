@@ -1,4 +1,4 @@
-FENHE 《分合》 v3.0 — HOW TO PLAY
+FENHE 《分合》 v3.0.1 — HOW TO PLAY
 =================================
 
 A grand strategy game of the late Han and Three Kingdoms (184–280 CE), played on a
@@ -44,8 +44,8 @@ disk from reading neighboring folders), start a small local web server instead:
 5. Hover over any number, name or button (hold a finger on it on a touch screen) for an
    explanation. Underlined words inside it open the next one.
 
-- Language: Chinese if the browser is set to Chinese, English otherwise.
-  Settings > 中文 / English switches it at any time.
+- Language: the game opens in English. The first line of Settings switches the whole
+  interface between 中文 and English; so does the menu inside a campaign.
 - Screen: laid out for a phone held sideways (844 x 390); it scales to a computer window.
 - Saves are kept in the browser. Resume Campaign on the title screen continues the last
   game. There is an autosave every season and there are three manual slots (Menu > Saves).
@@ -59,7 +59,7 @@ to copy, modify or redistribute. Third-party fonts keep their own licenses
 
 
 =================================
-《分合》v3.0 运行说明
+《分合》v3.0.1 运行说明
 =================================
 
 1. 开始：解压后打开文件夹，双击 index.html，用较新的 Chrome、Edge、Safari 或 Firefox 均可。
@@ -74,7 +74,7 @@ to copy, modify or redistribute. Third-party fonts keep their own licenses
    (4) 左侧五个字是五组页面：志、政、军、人、略。“志”里是任务树，绿框的任务可以推行。
    (5) 鼠标悬停（手机长按）任何数字、名字、按钮都有说明；其中带下划线的词还能再展开。
 
-   - 语言：浏览器是中文就打开中文，否则打开英文；“设置”里可随时切换 中文 / English。
+   - 语言：默认打开英文。点 Settings，最上面一行选“中文”，整个界面就换成中文；局内菜单里也能切换。
    - 画面：按手机横屏（844 × 390）设计，电脑上按窗口缩放。
    - 存档保存在浏览器里，开始界面“继续棋局”接着玩；每季自动存档，另有三个手动存档
      （右上菜单 → 存档）。
