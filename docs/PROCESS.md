@@ -1,6 +1,6 @@
 # How *Fenhe* was made — a design log
 
-I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–24 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–25 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
 
 Quotes are my own messages, translated from Chinese and shortened; many were voice messages, so slips of the transcription have been corrected. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
@@ -203,7 +203,7 @@ While I prepared pictures, I asked for a full review: *"Test it again and again,
 
 Two things bothered me while playing. *"Events pop up in a heap right after the start of each month. Spread them out evenly … Don't throw a pile of events at the player early on and have none left later. Only specific ones, such as the Three Visits, belong to a fixed time."* And: *"Some missions could be pursued although their prerequisites were not met. That can't be. The mission has to be locked, and unlock only when the prerequisites are met."*
 
-- The assistant counted first: more than sixty events in the first five years, and barely a dozen later on. Events now pass through a pacing layer: at least eight days apart, urgent ones two, about seven a year through 280, with those that depend on history or on earlier choices keeping their place. 68 new everyday events fill the quiet decades.
+- The assistant looked first at where the heaps came from: events were created when a season was settled, so nearly all of them appeared on the 1st, 3rd or 17th of a month. In test games played by the computer as three realms (measured again on 25 December), those three days held between 85% and 98% of all events, and five years could bring as few as 6 or as many as 64. Events now pass through a pacing layer: at least eight days apart, urgent ones two, about seven a year through 280, with those that depend on history or on earlier choices keeping their place. 68 new everyday events fill the quiet decades. In the same tests, no day of the month now has more than a tenth of the events, and every five years bring between 35 and 40.
 - Every mission lists its prerequisites, and what is missing is written in red. A mission under way pauses when a prerequisite is lost, and is canceled only when it has become impossible.
 
 ## Phase 15 — Mission trees and one voice (v3.0, builds 12–13, 23–24 Dec)
@@ -276,7 +276,7 @@ I had held the tutorial back until everything it teaches was in place. On 25 Dec
 - **A long game with nothing at the end of it** → state works, late events, early endings and a verdict (v2.1).
 - **Distant lands squashed on the map** → one scale for the whole world (v2.0.1).
 - **Round portraits out of line for 52 people**, among them Zhao Yun and Zhuge Liang, in the public v1.5.1 → the last sprite sheet was shorter than the others and was being stretched; every sheet now has the same size.
-- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet, later nine; the game now has more than a thousand pictures in 504 files.
+- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet, later nine; the game now has more than a thousand pictures in 506 files.
 - **Everything happened on the first day of a season** → a calendar, with its own day for each siege, each decision of the computer players and each event (v3.0).
 - **Events in heaps early on and none later** → a pacing layer and everyday events (build 11).
 - **Missions that could be started too early** → prerequisites, years and conditions are all checked in one place, and the reason is shown (build 11).
