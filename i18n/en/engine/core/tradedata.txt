@@ -1,0 +1,35 @@
+1629217f	Salt	盐
+14caa107	Sea salt, lake salt, well salt: the people's lives depend on it	海盐、池盐、井盐，民生所系
+69e7baef	Iron	铁
+0192c5fc	Smelted at the iron offices; source of arms, armor and plows	铁官冶铸，兵甲农具所出
+7d39044e	Horses	马
+32fb2303	Horses bred in Xiliang, You and Bing, and beyond the Wall	西凉、幽并与塞外的牧马
+a088a59e	Silk	丝
+6b442969	Shu brocade, Qi taffeta, Lu gauze, Xiangyi brocade	蜀锦、齐纨、鲁缟、襄邑锦
+56ae29a6	Copper	铜
+7d6bad67	Copper of Danyang, Yuzhang and Nanzhong, fit for minting coin	丹阳、豫章、南中的铜，可铸钱
+22eb0b3f	Dujiangyan	都江堰
+9aa559b6	Built by Li Bing, it divides the Min River to water the Chengdu plain	李冰所筑，分岷江之水灌溉成都平原
+f5ab4ee6	Zheng-Bai Canals	郑白渠
+b4cba540	The Zhengguo and Bai canals draw the Jing River to water the land within the passes	郑国渠与白渠，引泾水溉关中
+c34f3cb9	Lingqu Canal	灵渠
+0039a36b	Cut under Qin, it joins the Xiang and Li rivers and opens the way south to Jiao and Guang	秦凿，沟通湘水漓水，南通交广
+f979a24b	Quebei Reservoir	芍陂
+d371281e	Built by Sunshu Ao, restored by Liu Fu to water the rice fields	孙叔敖所造，刘馥修治以溉稻田
+d3caa107	White Horse Temple	白马寺
+12071a60	Under Emperor Ming of Han, a white horse carried the sutras here	汉明帝时以白马驮经而来
+38d1b632	The Xiping Stone Classics stood outside its gate; abandoned after Dong Zhuo's chaos	熹平石经立于门外，董卓之乱后荒废
+7b3ae0ad	The Bronze Sparrow Terrace	铜雀台
+3ce1ee6f	Raised above the Zhang River, ten zhang high; poets climb it to compose rhapsodies	临漳水而建，高十丈，文士登台作赋
+f300e59b	Jing Province Academy	荆州学宫
+313f715b	Teaching posts established, Confucian scholars sought far and wide, the Five Classics annotated anew	立学官，博求儒士，撰定五经章句
+98b3a61f	Brocade City	锦官城
+e9468383	A Brocade Office oversees the looms; Shu brocade sells across the realm	置锦官督织，蜀锦行销天下
+9e237a6e	Stone City	石头城
+d4627add	The mountain its wall, the river its moat; it guards the western gate of Jianye	因山为城，因江为池，扼建业西门
+ae4baa7b	New City of Hefei	合肥新城
+7e235151	The city moved onto high ground, luring the enemy away from the water	移城据险，引敌离水
+9e1a0fbe	Grand Transport Canal	广漕渠
+43b59a38	Three hundred li of canal watering twenty thousand qing, linking the Huai and Ying for grain barges	穿渠三百余里，溉田二万顷，淮颍漕运相通
+04365671	Lingyun Terrace	陵云台
+7467b405	Twenty-three zhang high, with elaborate towers; built at very great expense	台高二十三丈，楼观精巧，工程耗费甚巨

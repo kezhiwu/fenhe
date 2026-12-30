@@ -1,0 +1,208 @@
+93f9ad98	Wa	倭
+143ad8ab	Tsushima and Iki	对马一支
+5a531b59	Tsushima	对马国
+ff079833	Steep hills and deep forest, and paths like the tracks of deer. They sail north and south to buy grain	山险多深林，道路如禽鹿径，乘船南北市籴
+b1818d07	Iki	一支国
+7a85bab9	Some three thousand houses, with a few fields; and still, for all their farming, not enough to eat	有三千许家，差有田地，耕田犹不足食
+c1f7ed7f	Ito	伊都
+d03bc344	Ito	伊都国
+1f303fe3	Where envoys from the commandery always lodge; a great inspector watches the other states	郡使往来常所驻，一大率检察诸国
+0125c690	Na	奴国
+0b3b53cf	More than twenty thousand households; Emperor Guangwu once gave it a gold seal	二万余户；光武帝曾赐以金印
+fb206ff6	Fumi	不弥国
+2c467185	A thousand houses. One takes ship here for the south	千余家，由此登舟往南
+ca3af9ac	Toma	投马
+5f756970	Toma	投马国
+3357222c	More than fifty thousand households, with an officer called mimi; placed here in Kibi, following one theory	五万余户，官曰弥弥；此处从吉备之说
+1bc0e865	Iya	伊邪国
+c2f01b52	Named in the account of the Wa; placed here in Iyo, following one theory	名见倭人传；此处从伊予之说
+cb8470d7	Izumo	出云
+dfe40159	More than three hundred bronze swords were buried here, and there are great mounds with projecting corners	曾出土铜剑三百余把，有四隅突出的大型坟丘
+55c0269e	Inaba	因幡
+c58b2a37	On the Sea of Japan coast; it produces jade and iron	日本海沿岸，产玉与铁
+5ca54f42	Yamatai	邪马台
+c109ebe9	The Queen's own capital, of seventy thousand households	女王之所都，七万余户
+3f94cecc	Hari	巴利国
+e4b38482	Named in the account of the Wa; placed here in Harima, following one theory	名见倭人传；此处从播磨之说
+ae2d8cac	Ki	鬼国
+ee5b4b93	Named in the account of the Wa; placed here in Kii, following one theory	名见倭人传；此处从纪伊之说
+9fd55f7f	Shima	斯马国
+55263ded	Named in the account of the Wa; placed here in Shima, following one theory	名见倭人传；此处从志摩之说
+7e05b458	Mino	弥奴
+08561a28	Mina	弥奴国
+ad4d325d	Named in the account of the Wa; placed here in Mino, following one theory	名见倭人传；此处从美浓之说
+837b3b20	Owari	尾张
+38993108	Its burial mounds are square at both ends, and its customs differ from those of Yamato	坟丘为前方后方之形，葬俗与大和不同
+568e3090	Kuna	狗奴
+0d97be26	Kuna	狗奴国
+5b2dc4d6	South of the Queen's bounds, under a king who does not bow to her	在女王境界之南，有男王，不属女王
+05a6cf6d	Kumaso	熊袭
+4ea1eb63	The people fight with long shields, and later kings of Wa often campaigned against them	其人善用长盾，后世倭王屡次来征
+ac7de16f	Himuka	日向
+f6ecfbc5	Mountains meet the sea, and the people claim descent from the sun goddess	山海相接，自称日神后裔
+7ecf710f	Keno	毛野
+c018aa9a	The great plain of the east, the fifty-five lands of the hairy people named by King Bu of Wa	东部大平原，即倭王武所称毛人五十五国之地
+0f203e0a	Shinano	科野
+a69fc330	A basin among the mountains that produces obsidian	山间盆地，产黑曜石
+0cbbb612	Samhan	三韩
+481dd197	Mahan	马韩
+e60b8b8a	Mokji	目支国
+fb4c362c	Fifty-odd states; the King of Chen holds court at Yuezhi	五十余国，辰王治月支国
+f8104ac6	Geonma	乾马国
+0439209d	Listed among the lands of Mahan; placed here at Iksan, following one theory	名列马韩诸国；此处从益山之说
+da9610b4	Sinmi	新弥国
+010cc768	The southern lands of Mahan, farthest from Daifang, where the dead are buried in jars	马韩南部诸国，距带方最远，行瓮棺葬
+dc631449	Baekje	伯济
+d82f0b90	Baekje	伯济国
+232cfd34	Wirye	慰礼城
+fdc5f468	Its people claim descent from Buyeo and have built an earthen fort beside the Han River	自称出于夫余，于汉水之滨筑土城
+f2c07273	Sinbunhwal	臣濆沽国
+02cf682d	Near Daifang. Once rose and attacked the Giri camp	近带方郡，曾起兵攻崎离营
+489c40bc	Saro	斯卢
+7c2d4067	Jinhan	辰韩
+c3745016	Wolseong	月城
+9867b6a7	That is, Silla. The houses of Pak, Seok and Kim hand the kingship round	即斯卢国，朴、昔、金三姓相传为王
+8c389a1b	Sabeol	沙伐国
+0dff4820	An old land on the upper Nakdong	洛东江上游的旧国
+9f1db83c	Somun	召文
+adf51dc4	Somun	召文国
+64dab4f1	An old land of Jinhan. Swallowed by Silla in the second year of King Beolhyu	辰韩旧国，伐休王二年为斯卢所并
+01deeee9	Guya	狗邪
+714857aa	Byeonhan	弁韩
+95a300ed	Guya	狗邪国
+5368ec7b	The country has iron. The Han, the Ye and the Wa all come here for it	国出铁，韩、濊、倭皆从取之
+174e13b9	Anya	安邪国
+a039e43b	A large country in the west of Byeonhan	弁韩西部大国
+3e206c40	Banno	半路国
+06d8eaf5	A country in the mountains that later became Greater Gaya	山中之国，后发展为大伽耶
+7e9704fc	Juho	州胡
+8058c572	On a large island in the sea west of Mahan. They raise cattle and pigs, and come and go by boat to trade	在马韩之西海中大岛上，好养牛及猪，乘船往来市买韩中
+abc0c559	Linyi	林邑
+d70f02df	Once Xianglin county of Rinan	本日南象林县
+470e2f8f	Dianchong	典冲
+3a64562b	The southern march of Linyi, on the open sea	林邑南境，临大海
+4743a789	Kauthara	古笪
+96f5ca88	The people build towers of brick and worship the goddess Thien Y	以砖筑塔，供奉天依女神
+bcc908ec	Funan	扶南
+da3cc88e	Dejamu	特牧城
+ca38595d	In the great bay of the sea; its tall ships trade with every state	在海大湾中，乘大舶往来诸国
+33a74ea6	Oc Eo	俄厄
+7ec4ec6a	A port among the waterways, where Roman gold medallions and Han mirrors have been found	河网中的港市，曾出土罗马金牌与汉镜
+cf615783	Zhenla	真腊
+cf037f62	A vassal in the north of Funan that later replaced it	扶南北部属国，后取代扶南
+8916e85b	Dunxun	顿逊
+e72c6051	The fair where east meets west; ten thousand come each day	东西交会之市，日有万余人
+bcdf60ec	Gold's Edge	金邻
+1300bf22	Two thousand li from Funan. There is silver in the ground, and the people love hunting elephants	去扶南可二千余里，地出银，人民多好猎大象
+84555713	Jiuzhi	九稚
+733aad3c	West across the Zhanghai; Funan's great ships once raided it	在涨海之西，扶南大舶尝攻之
+58173267	Qudukun	屈都昆
+7624c603	A small land on the east coast of the peninsula. Aloeswood comes from here	半岛东岸的小国，出沉香
+d7147d89	Tangming	堂明
+2b7298a0	North of Funan, named beside Funan and Linyi among the kings beyond the frontier	在扶南之北，与扶南、林邑并称徼外诸王
+acd11bc6	Southwest	西南
+887e1a30	Shan Kingdom	掸国
+b898f556	In 120 it sent conjurors who changed shape and breathed fire, and said they came from west of the sea	永宁元年献幻人，能变化吐火，自言海西人
+7a8b9cb8	Dunrenyi	敦忍乙
+f60e0e19	In 94 its king Moyan, drawn by Han virtue, sent interpreters with rhinoceros and elephant	永元六年，其王莫延慕义，译献犀牛、大象
+553e1860	Pyu	僄越
+f2da784f	Sri Ksetra	室利差呾罗
+d690aeea	Beyond the Yongchang frontier; yields cowries and cotton cloth	永昌徼外，出珂贝、帛叠
+e8b59fed	Beikthano	毗湿奴城
+aa51ee1b	There are stupas inside the walls but no images of the Buddha	城内有佛塔而无佛像
+b6907c91	Halin	罕林
+4b03a608	A salt-making city with twelve gates	以煮盐为业的城市，有城门十二座
+14f784dc	Thaton	直通
+8697c049	A seaport of the Land of Gold, home of the Mon	金地的海港，孟人所居
+15c45504	Himiko	卑弥呼
+69b0898e	Good Governance	治世
+22960e58	Queen of Wa, who practices sorcery and holds the people in awe; no longer young and unmarried, she has a brother who helps her to rule	倭女王，事鬼道，能惑众，年长不嫁，有男弟佐治国
+2aa124d1	The Queen's Brother	男弟
+84b8084f	Himiko's younger brother, who helps her to rule and goes in and out with her words. The histories do not give his name	卑弥呼之弟，佐治国，出入传辞；名字史书不载
+2a66b817	Nashime	难升米
+e1858e47	Grandee of Wa, who crossed the sea to Daifang and was named General of the Household Who Leads to Virtue	倭大夫，景初中渡海诣带方，拜率善中郎将
+cb66653b	Tsushi Gori	都市牛利
+d6049b36	Nashime's second on the embassy to Wei. Given the rank of Commandant of Good Will	难升米的次使，拜率善校尉
+ccda0586	Iseki	伊声耆
+e8a120ce	The envoy who went to Wei again in 243	正始四年再使魏的大夫
+a005a99d	Saishi Uetsu	载斯乌越
+a209fab6	He went to Daifang to report the fighting with Kuna	曾赴带方郡，陈述与狗奴国相攻的情状
+bd5625d5	Iyo	壹与
+a17331f7	Kinswoman of Himiko, made queen at thirteen, and the land was at peace	卑弥呼宗女，年十三为王，国中遂定
+0eee3b5d	The Great Inspector	一大率
+0e4e403f	Strict and clear-eyed	严明
+bb8f68f4	Lives in Ito and inspects the many lands, which are all afraid of him. The histories do not give his name	常治伊都国，检察诸国，诸国畏惮之；名字史书不载
+ea37b7d7	Mimi	弥弥
+82ccae5c	The title of the chief of Toma. The histories do not give his name	投马国官名；名字史书不载
+5d31a4ae	Himikuko	卑弥弓呼
+4f81005f	Valiant	勇猛
+87ea2f96	The king of Kuna, long at odds with Himiko	狗奴国男王，与卑弥呼素不和
+4b7f438a	Kukochihiko	狗古智卑狗
+9cdeecf8	An officer of Kuna, at war with the queen's country	狗奴国官，与女王国相攻击
+a65a5914	The Lord of Izumo	出云国主
+4246eaf9	The great lord of the land in the myths of Izumo, who gave up his country; his name is not recorded	出云神话中让国的大国主；名字史书不载
+ce2dd407	King of Chen	辰王
+890bab79	Holds court at Yuezhi, with twelve Jinhan states beneath him; his name is not recorded in the histories	治月支国，辰韩十二国属之；名字史书不载
+797a405f	Gudae	仇台
+57585251	According to the Book of Sui he founded the country on the old land of Daifang, and the people of Baekje sacrifice to him in every season	据《隋书》记载，始立国于带方故地，百济人四时祭祀
+76d84424	Chogo	肖古
+c607e600	Ambitious	野心
+37ac96c1	King of Baekje, who often fought Silla for the hill forts	百济王，屡与新罗争夺山城
+d571c623	Gusu	仇首
+62df0004	Seven feet tall, with a remarkable bearing. Chogo's son	身长七尺，威仪秀异，肖古之子
+e7c9ed56	Goi	古尔
+c9079739	First set up the Six Jwapyeong and the sixteen ranks, and forbade officials to take bribes	始置六佐平十六品官，禁官吏受财
+7b78021d	Jingwa	真果
+a3e49d97	A man of the northern district, who led troops against the Malgal at Seongmun	北部人，领兵袭靺鞨石门城
+b64319ea	Beolhyu	伐休
+b58a9119	Grandson of Seok Talhae, who read wind and cloud and foretold flood and drought; the people called him a sage and made him king	昔脱解之孙，占风云，知水旱，国人谓之圣，推以为王
+3d25acfc	Naehae	奈解
+4189c69d	Grandson of Beolhyu; he reigned for thirty-four years, drove back the Malgal in the north and held off Baekje in the west	伐休之孙；在位三十四年，北却靺鞨，西拒百济
+d5b67796	Gudo	仇道
+c901a9ae	Stalwart	善守
+082bce7f	Of the Kim. Chief general against Somun, and threw back Baekje again and again	波珍餐，金氏，伐召文国为主将，又屡却百济
+1de60b1d	Gusuhye	仇须兮
+a364f049	General of the left and right with Gudo. The title of army commander begins with them	一吉餐，与仇道分左右军主，军主之名自此始
+5da2fbf7	Ieum	利音
+0e14ebf6	Prince, son of Naehae. Had charge of all the troops. Saved Gaya, and broke Sahyeon	奈解王子，掌内外兵马，救伽耶、破沙岘
+68149e6c	Uro	于老
+f3681dcf	Crown prince of Naehae, who defeated the eight lands of the coast and burned the Wa fleet at Sado; the Wa later burned him to death for an insulting remark	奈解太子，击破浦上八国，焚倭船于沙道；后因言辞冒犯倭人而被烧死
+539f684c	Mulgyeja	勿稽子
+0f3757e8	Loyal and Righteous	忠义
+ff3ebec0	Did great things in two battles, and was not rewarded. Let down his hair, took his zither into the hills, and never came back	两战有大功而不见赏，披发携琴入山不返
+ee5446c9	Suro	首露
+ac773790	King of Garak, said to have been born from an egg in a golden box; he married a princess of Ayuta	驾洛国王，相传自金盒中的卵化生，娶阿踰陀国公主
+a8e7dfd0	Geodeung	居登
+ee539976	Suro's son, second king of Garak	首露之子，驾洛第二王
+3989b458	Sincheongan	神天干
+9e9c762e	One of the nine chiefs, descended from the early chieftains of Gaya; named in the Record of the Garak Kingdom	九干之一，伽耶早期酋长后裔；名见《驾洛国记》
+5f2b71e7	Myeongnim Dapbu	明临答夫
+0544aa3d	Chief minister of Goguryeo. Cleared the fields, held the walls, and broke the troops of Xuantu at Jwawon	高句丽国相，坚壁清野破玄菟兵于坐原
+d9a3a428	Gyesu	罽须
+75c4f642	Brother of King Gogukcheon; sent in pursuit of his elder brother Balgi, he heard his plea and let him go	故国川王之弟；奉命追击兄长发歧，听其陈情后予以放行
+74d73c82	Lady U	于氏
+314c76a0	Queen of King Gogukcheon; when the king died she kept it secret and went by night to his brother to settle the succession	故国川王后；王薨，秘不发丧，连夜往见王弟议立嗣君
+107a9244	Qu Lian	区连
+74b3470f	Son of Xianglin's clerk of merit, who killed the magistrate and made himself King of Linyi	象林功曹之子，杀县令，自立为林邑王
+06217ffb	Pham Hung	范熊
+25e278dd	Khu Lien's daughter's son, who became king of Linyi and allied himself with Funan	区连外孙，代立为林邑王，与扶南相结
+6a24ac26	Pan Kuang	盘况
+801e32c0	King of Funan, descended from Huntian, who took the small towns by craft and force; he died at more than ninety	扶南王混填之后，诈力并诸小邑；年九十余乃死
+f9846609	Pan Pan	盘盘
+2dd8241e	Second son of Pan Kuang, who left the affairs of state to his great general Fan Man	盘况中子，以国事委其大将范蔓
+f0a75ee2	Fan Man	范蔓
+9e13c64a	Great general of Funan, raised to king by the people; he built great ships, sailed the length of the Zhang Sea and struck a dozen states	扶南大将，国人共举为王，治作大船，穷涨海，攻十余国
+29e1b2c1	Fan Zhan	范旃
+0b0a20a1	Nephew of Fan Man, who seized the throne, sent envoys to India, and offered musicians and local goods to Wu	范蔓姊子，篡立，遣使诣天竺，又献乐人方物于吴
+93995cb5	Fan Chang	范长
+269888bb	Youngest son of Fan Man; hidden among the people, he later gathered followers and avenged his father	范蔓少子；匿居民间，后聚集壮士为父报仇
+6a2b2640	Fan Xun	范寻
+a27732f7	Great general of Funan who became its king; Kang Tai and Zhu Ying of Wu met him	扶南大将，代立为王，康泰、朱应尝见之
+46789c0c	Suwu	苏物
+273aaf99	Fan Zhan's envoy. Sailed from Takkola round the great bay, and was back after four years	范旃的使者，投拘利口循海大湾，积四年乃还
+07d65e8d	The Five Kings of Dunxun	顿逊五王
+7090be29	The country has five kings, all of them subject to Funan; their names are not recorded	国有五王，并羁属扶南；名字史书不载
+a06849e2	King of the Shan	掸国王
+2e33349b	Heir of Yongyoudiao. The histories do not give his name	雍由调之后；名字史书不载
+f9b38501	King of the Pyu	骠王
+c8074e3a	They love the Buddha and do not kill. The histories do not give his name	其俗好佛，不杀生；名字史书不载

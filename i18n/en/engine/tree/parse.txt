@@ -1,0 +1,15 @@
+60a0c760	@skip	志政功事岔劫暗诗终
+0c05efd6	@skip	亿
+957a8678	@skip	任务树 {0}{1}：{2}
+72f3ec4c	@skip	没有这种修正：{0}
+bcbdcb5f	@skip	走法
+3a4b8613	@skip	收场
+110b5068	@skip	开局
+4502adc8	@skip	旧事
+020e0d0f	@skip	旧档
+a9e2a286	@skip	锁
+2752db00	@skip	危
+016c3798	@skip	看不懂「{0}」
+28c2922e	@skip	编号重复
+97af3113	@skip	「{0}」不在任何一项里
+154083ba	DEF	守

@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { SCENARIOS, ownerIn } from '../src/data/scenarios';
-import { SITES } from '../src/data/sites';
+import { season } from './help';
 import { rubricCheck } from '../src/data/people_early';
-import { char, countiesOf, turnOf } from '../src/engine/util';
+import { ownerIn, SCENARIOS } from '../src/data/scenarios';
+import { SITES } from '../src/data/sites';
+import { char, countiesOf, turnOf } from '../src/engine/core/util';
+import { newGame } from '../src/engine/game/start';
 
 describe('人物评定规则', () => {
   it('全体人物的能力都符合出处与知名度的上限', () => {
@@ -36,7 +37,7 @@ describe('剧本', () => {
   }
   it('184 年开局打到 190 年春，天下按初平元年格局分裂', () => {
     let st = newGame({ player: 'liubei', scenario: '184', seed: 7, aiAll: true });
-    while (st.turn <= turnOf(190, 0) && !st.over) st = endTurn(st, { aiAll: true });
+    while (st.turn <= turnOf(190, 0) && !st.over) st = season(st, { aiAll: true });
     expect(st.fired).toContain('hj_liebu');
     expect(st.facs.han?.alive).toBeFalsy();
     expect(st.flags.emperor).toBe(st.flags.dongStay ? 'liubei' : 'dong'); // 刘备选了勤王，天子就在刘备手里

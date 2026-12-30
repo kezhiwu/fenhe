@@ -1,0 +1,356 @@
+e783d8c0	Capital of Daqin	大秦王城
+1a4257b3	The city of seven hills, with about a million people, fed by grain from Egypt and Africa	七丘之城，人口约百万，粮食依赖埃及与阿非利加输入
+a0fe7bcf	Puteoli	普泰奥利
+bdd15319	The great port of Campania, where the grain ships from Alexandria unload	坎帕尼亚的大港，亚历山大粮船在此卸货
+dae67395	Brundisium	布林迪西
+fb0f5bdc	The end of the Via Appia and the crossing point for Greece	阿皮亚大道的终点，通往希腊的渡口
+76c3dbb9	Cisalpine Gaul	山南高卢
+16184200	Mediolanum	麦迪奥拉努姆
+efdd8b5f	The chief city of the Po plain, commanding the passes of the Alps	波河平原的首府，控制阿尔卑斯诸山口
+d6cb8678	Aquileia	阿奎莱亚
+e2ef4bcc	The southern end of the Amber Road, once besieged by the Marcomanni	琥珀之路的南端，马科曼尼人曾围攻此城
+b874c662	Ravenna	拉文纳
+515a61a8	Home port of the Adriatic fleet	亚得里亚海舰队的母港
+b5d51e00	Sicily	西西里
+9d76aa66	Syracuse	叙拉古
+fc3c2722	The first Roman province and once its granary	罗马的第一个行省，昔日的粮仓
+bd61a805	Sardinia and Corsica	撒丁与科西嘉
+cc4217a9	Carales	卡拉利斯
+8d4da493	A place of mines and exile	矿山和流放之地
+9d57bcac	Gallia Lugdunensis	卢格杜努姆高卢
+a733f39f	Northern Daqin	大秦北境
+6e107281	Lugdunum	卢格杜努姆
+2fbd54d8	The council of the Three Gauls meets here, and there is a mint	三高卢的会议在此召开，设有铸币所
+5d7940b2	Lutetia	卢泰提亚
+3c6048dd	A city on an island in the Seine, the old capital of the Parisii	塞纳河中的岛城，巴黎西人的故都
+80dd43f6	Gallia Narbonensis	纳尔波高卢
+5df9b67b	Narbo	纳尔波
+02c98295	The oldest colony in Gaul	高卢最早的殖民城
+e31420f8	Massilia	马西利亚
+3de2d0cc	The old harbor the Greeks built	希腊人建的老港
+c8fe92d1	Aquitania	阿奎塔尼亚
+e06e4f49	Burdigala	布尔迪加拉
+f8ec8cff	The wine port at the mouth of the Garonne	加龙河口的酒港
+5bb17a61	Gallia Belgica	比利时高卢
+0e9944bb	Treveri	特雷维里
+698658e9	A large city on the Moselle that supplies the armies of the Rhine	摩泽尔河上的大城，供应莱茵诸军
+ae127ccd	Durocortorum	杜罗科托鲁姆
+206cf967	The capital of the Remi, where eight roads meet	雷米人的都会，八条大道在此交会
+f7e06a08	Germania Inferior	下日耳曼
+0791e6da	Colonia	科洛尼亚
+5570d999	Agrippina's colony, and base of the Rhine fleet	阿格里皮娜的殖民城，莱茵舰队驻此
+deaa0d01	Germania Superior	上日耳曼
+dfe56077	Mogontiacum	摩贡提亚库姆
+6b6c4544	Base of the Twenty-second Legion; the limes lies east of the river	第二十二军团驻地，河东即为界墙
+f5e78588	Argentorate	阿尔根托拉特
+e80bb156	Camp of the Eighth Legion	第八军团驻地
+480b45d6	Northwestern Daqin	大秦西北境
+1693c580	Londinium	伦迪尼乌姆
+d4dab9c6	A trading port on the Thames, on an island with a foggy climate	泰晤士河上的商港，位于海岛，气候多雾
+6ed9094b	Isca	伊斯卡
+d54b8f37	Base of the Second Legion, watching over the hills of the Silures	第二军团驻地，监视志留人的山地
+80ef5efd	Eboracum	埃博拉库姆
+f1565db1	Base of the Sixth Legion, with the Wall to its north	第六军团驻地，其北即为长城
+ce80a3e5	Hispania Tarraconensis	近西班牙
+5d250695	Western Daqin	大秦西境
+93ac85f1	Tarraco	塔拉科
+e3b7af11	The largest province, where the sun goes down	最大的行省，日所入处
+85164d0f	Legio	莱吉奥
+32b86df0	Base of the Seventh Legion Gemina, with gold mines in the nearby mountains	第七双子军团驻地，附近山中产金
+79177a29	Toletum	托莱图姆
+1f32d19f	A hill town in a bend of the Tagus	塔霍河曲的山城
+7a6af202	Carthago Nova	新迦太基
+f00e7ce6	It produces silver and fish sauce	产银与鱼酱
+b936810e	Baetica	贝提卡
+ca1d4319	Corduba	科尔杜巴
+5a151ec1	Olive oil is shipped from here to Rome; the birthplace of Trajan is nearby	橄榄油由此运往罗马，图拉真的故乡在其附近
+277d729b	Gades	加的斯
+b7c29c2a	The great harbor beyond the Pillars of Hercules	赫拉克勒斯之柱外的大港
+ef5af25a	Lusitania	卢西塔尼亚
+f2cf9a0d	Emerita	埃梅里塔
+efb7f8ea	The city of the veterans	老兵之城
+72ed7cc4	Olisipo	奥利西波
+da6a95a6	A harbor on the Atlantic	大西洋岸的港口
+55441371	Mauretania	毛里塔尼亚
+b7a35ba1	Southwestern Daqin	大秦西南境
+16f49b66	Volubilis	沃吕比利斯
+9c41110e	Mountains rise above the sea, and the wastes of the Moors lie to the south	山高临海，其南为摩尔人的荒原
+4aa03d8f	Caesarea in Mauretania	恺撒利亚·毛里塔尼亚
+a37008b9	King Juba's old capital, and a naval station	朱巴王旧都，舰队驻此
+c84938f5	Numidia	努米底亚
+63c1cb21	Lambaesis	兰拜西斯
+a0155595	Base of the Third Legion Augusta, which defends the whole of Africa	第三奥古斯塔军团驻地，负责整个阿非利加的防务
+17e042aa	Cirta	基尔塔
+f64d1bc0	The old capital of the Numidian kings	努米底亚王的旧都
+f3a25372	Southern Daqin	大秦南境
+552c04ea	Carthage	迦太基
+ca3f1b9a	The second city of the West, which supplies two thirds of Rome's grain	西方第二大城，罗马粮食三分之二出自此地
+c8625151	Thysdrus	提斯德鲁斯
+02c76616	A city grown rich on olive oil	以橄榄油致富的城市
+38f93657	Lepcis Magna	大莱普提斯
+3ebeae0e	Severus's home town	塞维鲁的故乡
+8e4822c3	Cyrenaica	昔兰尼加
+652a675a	Southwest Shore	海西南道
+1b3db9da	Cyrene	昔兰尼
+97bff76c	Follow the shore: a pavilion every ten li, a post-house every thirty	沿海而行，十里一亭，三十里一置
+25744b57	Raetia	雷蒂亚
+a7dbc6f3	Augusta Vindelicum	奥古斯塔·文德利库姆
+60620557	The road over the mountains from Italy reaches the Danube here	自意大利翻越山岭的大道在此通达多瑙河
+996a2f7e	Noricum	诺里库姆
+59dfaa7a	Virunum	维鲁努姆
+ce0d0c3a	Noricum produces iron and is famous for its swords	诺里库姆产铁，以铸剑著称
+f4f4a90f	Pannonia Superior	上潘诺尼亚
+243d67fb	Carnuntum	卡农图姆
+1cd9c6c1	Base of the Fourteenth Legion Gemina; Marcus Aurelius wrote part of his book here	第十四双子军团驻地，马可·奥勒留曾在此著书
+71fa5705	Savaria	萨瓦里亚
+6e347528	The center of the provincial cult, on the Amber Road	琥珀之路上的行省祭祀中心
+b207a242	Pannonia Inferior	下潘诺尼亚
+f72dcbcc	Aquincum	阿昆库姆
+75cb402d	Base of the Second Legion Adiutrix, with the Iazyges on the far bank	第二辅助军团驻地，对岸为雅济吉斯人
+6da76c04	Sirmium	西尔米乌姆
+1bb92227	A key town on the Sava where emperors stay on campaign	萨瓦河上的要地，皇帝亲征时驻跸于此
+b2d0bf6d	Dalmatia	达尔马提亚
+83e1952c	Salona	萨洛纳
+03bfca53	The chief city of the eastern Adriatic, with gold mines in the mountains	亚得里亚海东岸的首府，山中有金矿
+a62b1440	Moesia Superior	上默西亚
+68f78545	Viminacium	维米纳基乌姆
+cf7e80b1	Camp of the Seventh Claudia	第七克劳狄军团驻地
+41cf6db4	Naissus	纳伊苏斯
+570c6460	Five roads meet here	五条大道在此交会
+7ed058dc	Moesia Inferior	下默西亚
+95439685	Novae	诺维
+94abc087	Camp of the First Italica	第一意大利军团驻地
+f150be11	Tomis	托米斯
+25d6db8c	Ovid's place of exile and the first of the cities on the west coast of the Black Sea	奥维德的流放之地，黑海西岸诸城之首
+40282cb5	Dacia	达契亚
+2489207b	Northeastern Daqin	大秦东北境
+fbf7241d	Sarmizegetusa	萨米泽盖图萨
+9a87fc0d	A province conquered by Trajan and known for its gold mines	图拉真征服的行省，以金矿著称
+b0e113d8	Apulum	阿普卢姆
+7fd8339e	Camp of the Thirteenth Gemina	第十三双子军团驻地
+c05cc114	Porolissum	波罗利苏姆
+2821fd43	The northern door of Dacia	达契亚北缘的门户
+927ebb9b	Macedonia	马其顿
+c528b1bb	Lüfen	驴分
+a6f68c88	Thessalonica	帖撒罗尼迦
+e9fce908	The Egnatian Way goes straight through the city	埃格那提亚大道穿城而过
+1b58a23f	Achaia	亚该亚
+48d97e5a	Athens	雅典
+728f5c85	The chairs of the philosophical schools are paid for by the emperor	各派哲学的讲席由皇帝出资供养
+97200946	Corinth	科林斯
+e5eeadd7	The governor's seat, between two seas	两海之间的总督驻地
+b002712d	Thrace	色雷斯
+5809ea75	Byzantium	拜占庭
+d356431e	A strong city commanding the strait; besieged from 193, it fell only after nearly three years	扼守海峡的坚城；一九三年起被围近三年方才陷落
+01b4cebc	Philippopolis	菲利普波利斯
+ff49d5f0	Where the Thracians meet	色雷斯的会城
+f5d2ecc8	Crete	克里特
+83c69421	Gortyn	戈提那
+8056c43e	The governor's seat in Crete	克里特的总督驻地
+ba847c9f	Asia	亚细亚
+c450909b	Ephesus	以弗所
+832173fe	The chief city of Asia and the seat of the temple of Artemis	亚细亚首府，阿尔忒弥斯神庙所在地
+fc35fa8d	Pergamum	帕加马
+03eb4bee	The seat of a sanctuary of the god of healing, and the birthplace of Galen	医神圣所所在地，盖伦的故乡
+689608e3	Bithynia and Pontus	比提尼亚与本都
+bd8626d5	Nicomedia	尼科米底亚
+a35d4b86	Chief city of Bithynia	比提尼亚的首府
+4d333783	Sinope	锡诺普
+a0d8a021	The old harbor on the south of the Black Sea	黑海南岸的老港
+57eaf461	Galatia	加拉太
+cda7bf6c	Zesan	泽散
+d1e35ff9	Ancyra	安卡拉
+e59f2b68	The Deeds of Augustus are carved on the walls of a temple here	奥古斯都的功业录刻于此地神庙墙上
+136791e5	Cappadocia	卡帕多西亚
+70dda402	Caesarea in Cappadocia	恺撒利亚·卡帕多西亚
+10d07e0e	Known for its horses	出名马
+29fd0797	Satala	萨塔拉
+5a45480a	Base of the Fifteenth Legion, facing Armenia	第十五军团驻地，面向亚美尼亚
+05b5bcac	Melitene	梅利泰内
+04af2213	Camp of the Twelfth Fulminata, at the crossing of the upper Euphrates	第十二闪电军团驻地，幼发拉底河上游的渡口
+2d920188	Cilicia	奇里乞亚
+8d061da3	Tarsus	塔尔苏斯
+0f76e980	The Cilician Gates lead to Syria; Issus lies to the east	经奇里乞亚关隘可通叙利亚，伊苏斯在其东
+c77ffdf5	Lycia and Pamphylia	吕基亚与潘菲利亚
+eaf49a69	Perge	佩尔格
+d14fe675	The great city of Pamphylia	潘菲利亚的大城
+d45a0ffe	Cyprus	塞浦路斯
+d6229150	Paphos	帕福斯
+8c7dbaed	The sacred island of Aphrodite, which produces copper	阿佛洛狄忒的圣岛，产铜
+9cdb6771	Antioch	安谷城
+48d6075e	Antioch	安条克
+a5b82ce0	The greatest city of the east, on the Orontes	东方第一大城，奥龙特斯河上
+10309bed	Zeugma	泽乌格马
+96c9cdd8	The bridge of boats on the Euphrates. Camp of the Fourth Scythica	幼发拉底河的浮桥，第四斯基泰军团驻此
+ad3dfdea	Emesa	埃梅萨
+26701d7a	The black stone of the Sun god is worshipped here; the birthplace of Julia Domna	供奉太阳神黑石，为尤利娅·多姆娜的故乡
+611e1010	Phoenicia	腓尼基
+532e4fdd	Tyre	推罗
+bf8866b1	The city of purple dye	紫色染料之都
+e68b5e3b	Damascus	大马士革
+89187fe2	An old oasis city on the edge of the desert	沙漠边缘的绿洲古城
+c6e47ff8	Qielan	且兰
+493e9cc5	Palmyra	帕尔米拉
+3541f6a1	A caravan city that carries on the trade between two empires	商队之城，经营两大帝国之间的贸易
+643d25b3	Syria Palaestina	叙利亚·巴勒斯坦
+793798a2	Xiandu	贤督
+83e8ef99	Aelia	埃利亚
+609455cc	The city Hadrian built where Jerusalem had been	哈德良在耶路撒冷旧址上另建的城
+48b3ef10	Caesarea Maritima	恺撒利亚·海滨
+6d1bdc2f	The seat of the governor, on the coast	总督驻地，位于海滨
+b1ae2a08	Bostra	波斯特拉
+eb3c1989	Camp of the Third Cyrenaica	第三昔兰尼加军团驻地
+970620a0	Petra	佩特拉
+314845a3	A trading city cut into the rock, from which incense is carried north	于岩石中开凿而成的商城，香料由此北运
+dd14d4f0	Nisibis	尼西比斯
+02d4dc8f	A city long disputed between Rome and Parthia	罗马与安息长期争夺之城
+6aa970ff	Yuluo	于罗
+79da74e5	Dura-Europos	杜拉·欧罗普斯
+5b65b285	A frontier city on the Euphrates, with Parthia on the far bank	幼发拉底河上的边城，对岸即为安息
+9a3751c3	Edessa	埃德萨
+e8a6d736	The house of Abgar has long been its kings, and Syriac is spoken	阿布加尔家族世代为王，通行叙利亚语
+556099fd	Alexandria	乌迟散
+d17f5231	Alexandria	亚历山大
+c11391b6	It has the lighthouse and the library, and the grain ships sail from here; the country is the emperor's own property	有灯塔与图书馆，为粮船出发之地，属皇帝私产
+2a48640a	Memphis	孟菲斯
+7c657e7f	It stands at the head of the Delta, with the pyramids to the west	位于三角洲顶端，金字塔在其西
+528b2d00	Wudan	乌丹
+5146e023	Coptos	科普托斯
+551eb100	Goods from the Nile boats go on from here by camel to the Red Sea	尼罗河船货在此改由骆驼运往红海
+b7932398	Berenice	贝雷尼凯
+edf39fbb	A Red Sea port from which ships leave for India every July	红海港口，通往印度的船只每年七月出发
+912617f8	Germania	日耳曼
+a786711a	Marobodunum	马罗博杜姆
+e825c100	A royal seat ringed by the mountains of Bohemia	波希米亚群山环绕的王庭
+83b3fe28	Quadi	夸迪
+6e49f7b5	It lies on both banks of the Morava, and its kings need the approval of Rome	位于摩拉瓦河两岸，国王即位须经罗马认可
+12154ff6	Hermunduri	赫蒙杜里
+c2eb7e4f	The first of the Germans to be allowed to trade inside Roman cities	日耳曼诸部中最早获准入罗马城贸易者
+3ba9f58a	Chatti	卡蒂
+f42bbf28	Known for their infantry; warriors may cut their hair only after killing an enemy	以步战著称，战士须杀敌之后方可剪发
+6c2f1664	Frisii	弗里西
+7dbf52be	They live on mounds along the North Sea coast	居于北海沿岸的土丘之上
+528a5c91	Saxones	萨克森
+70e6766c	Boat people of the Elbe mouth	易北河口的船民
+a5772763	Semnones	塞姆诺内斯
+414323af	They claim to be the oldest branch of the Suebi and worship in a sacred grove	自称苏维汇人中最古老的一支，于林中祭神
+3c3190ff	Vandali	汪达尔
+1302c5d9	The Lugian tribes on the Oder	奥得河上的卢基诸部
+ceef1a10	Burgundiones	勃艮第
+7a7c6b5d	Between the Vistula and the Oder	维斯瓦与奥得之间
+1ad47348	Gothiscandza	哥特斯坎扎
+36c63b2f	The place where the Goths landed, rich in amber	哥特人渡海登岸之地，盛产琥珀
+eca3c8bc	Gepidae	格皮德
+7f30eeb3	Close kin of the Goths, named for arriving late when they crossed the sea	哥特人的近亲，因渡海迟到而得名
+e811c35d	A people of horsemen on the great plain who wear scale armor of horn	大平原上的骑兵部族，披角质鳞甲
+ca47b469	Carpi	卡尔皮
+06128dbb	The free Dacians of the east	东部的自由达契亚人
+550e007f	Roxolani	罗克索兰尼
+36718b30	Iron riders north of the Danube mouth	多瑙河口以北的铁骑
+91102d63	Panticapaeum	潘提卡佩翁
+6e17b863	A kingdom on both sides of the strait where Greeks and steppe peoples live together and sell grain	海峡两岸的王国，希腊人与草原部族共居，以售粮为业
+4d0d503c	Chersonesus	克森尼索
+004c7c87	An old Dorian city, now garrisoned by Roman troops	多利安人所建的古城，由罗马军队驻守
+98c8c855	Olbia	奥尔比亚
+a21cc76d	A Greek city at the mouth of the Bug	布格河口的希腊城
+30495436	Tanais	塔奈斯
+237e44a1	It stands at the mouth of the Don, where goods from the steppe are loaded onto ships	位于顿河河口，草原货物在此装船
+e10483eb	Commodus	康茂德
+f3eb1d37	Son of Marcus Aurelius; he claimed to be Hercules, fought beasts in the arena and was killed by his household on the last night of 192	马可·奥勒留之子；自比赫丘利，亲自入场斗兽，一九二年除夕为近臣所杀
+9eac313a	Marcia	玛尔基娅
+facf6af6	The favorite of Commodus; she pleaded with him in vain and later joined the plot to poison him	康茂德的宠姬；曾劝阻康茂德，后参与毒杀之谋
+7a4fe9d8	Perennis	佩伦尼斯
+c79525f9	Praetorian prefect who governed the empire for Commodus; accused of treason by the legions of Britain in 185 and killed with all his family	近卫长官，代康茂德主持国政；一八五年遭不列颠军团控告谋反，全家被杀
+973de1b9	Cleander	克里安德
+c6d5ec4c	Loves money	贪财
+302a14bd	A chamberlain born a slave who sold offices openly and made twenty-five consuls in one year; put to death after the grain riot of 190	奴隶出身的内侍，公开出售官职，曾于一年内任命二十五名执政官；一九〇年因粮荒引发民变而被处死
+7a60bb61	Pertinax	佩蒂纳克斯
+901edac3	A freedman's son and former schoolteacher who rose from centurion to consul; he reigned for eighty-seven days in 193	释奴之子，早年任教师，由百夫长累迁至执政官；一九三年在位八十七天
+a66773c0	Severus	塞维鲁
+f86d95b1	A native of Leptis Magna, proclaimed emperor by the legions of Pannonia in 193. He defeated Niger and then Albinus, and on his deathbed told his sons to enrich the soldiers	大莱普提斯人，一九三年受潘诺尼亚军团拥立为帝；先后击败尼格尔与阿尔比努斯，临终告诫其子厚待士兵
+a8b509cf	Niger	尼格尔
+929cc043	Governor of Syria; proclaimed emperor by the eastern provinces and defeated at Issus	叙利亚总督；受东方诸省拥立为帝，败于伊苏斯
+0e5e8cc7	Albinus	阿尔比努斯
+93d16ef1	Governor of Britain, favored by the Senate for his birth; defeated and killed at Lugdunum	不列颠总督，以门第受元老院拥护；败死于卢格杜努姆
+b151a668	Julianus	尤利安努斯
+e4abb766	A senator; in 193 he bought the throne at the Praetorian camp and reigned for sixty-six days	元老；一九三年在近卫军营外出价购得帝位，在位六十六天
+f9aa4512	Laetus	拉埃图斯
+c8b85fdf	Praetorian prefect; he helped to remove Commodus and raise Pertinax, and later did nothing to save him	近卫长官；参与除去康茂德，拥立佩蒂纳克斯，其后未加救援
+c39cf88d	Pompeianus	庞培阿努斯
+53cc6fbe	A native of Antioch, son-in-law and general of Marcus Aurelius, who refused the throne three times	安条克人，马可·奥勒留的女婿与将领，三次辞让帝位
+ba3e0eee	Marcellus	马尔切鲁斯
+b82fc7f3	Governor of Britain, a severe commander who kept his officers at their posts through the night; he dealt the northern tribes heavy defeats	不列颠总督，治军极严，夜间亦督促军官值守，重创北方诸部
+2d641393	Candidus	坎迪杜斯
+05762dd4	Severus's leading general, who fought at Cyzicus and Nicaea	塞维鲁的前锋将领，参与库济库斯与尼西亚之战
+ff75c975	Anullinus	阿努利努斯
+81f1ad45	An old friend of Severus who broke the enemy in a thunderstorm at Issus	塞维鲁的故交，于伊苏斯之战中借雷雨破敌
+7818c48b	Plautianus	普劳蒂安
+27f90e0f	A fellow townsman of Severus and praetorian prefect, so powerful that he had more statues than the emperor	塞维鲁的同乡，任近卫长官，权势极盛，所立雕像多于皇帝
+7b0a32c5	Domna	多姆娜
+50a3b051	Daughter of a priest of Emesa, whose horoscope is said to have promised her a king; she gathered scholars at court and is known as the philosopher empress	埃梅萨祭司之女，相传命格当为王后；在宫中聚集学者，有“哲学皇后”之称
+6df471de	Caracalla	卡拉卡拉
+fa82f564	Elder son of Severus; he killed his brother to rule alone and later granted citizenship to all free people of the empire	塞维鲁长子；杀弟专权，后授予帝国全体自由民公民权
+88ca0e5a	Geta	盖塔
+baef0bb2	Younger son of Severus; killed by his brother's order, he died in his mother's arms	塞维鲁次子；为其兄所杀，死于母亲怀中
+478419e0	Dio	狄奥
+c32cf51a	A native of Bithynia, twice consul, and author of a Roman History in eighty books	比提尼亚人，两任执政官，著《罗马史》八十卷
+36f44e7d	Galen	盖伦
+adc5711d	A native of Pergamum, physician to the emperors and author of a great many books	帕加马人，皇帝的医生，著述极丰
+979ad247	Papinian	帕比尼安
+9a621c07	The foremost of the jurists; put to death for refusing to justify Caracalla's murder of his brother	法学家之首；因拒绝为卡拉卡拉杀弟一事辩护而被处死
+851f8332	Ulpian	乌尔比安
+ad290635	A native of Tyre; about a third of the Digest is taken from his works	推罗人，《学说汇纂》约三分之一出自其著作
+45677d8a	Maesa	玛伊莎
+02de2222	Sister of Domna; she restored the Severan dynasty by placing her grandsons on the throne	多姆娜之妹；扶立外孙为帝，恢复塞维鲁王朝
+0c5b8d60	Macrinus	马克里努斯
+a0db6606	A Moor and praetorian prefect; the first emperor who had not been a senator	毛里塔尼亚人，近卫长官；首位未曾任元老的皇帝
+8b15355e	Maximinus	马克西米努斯
+e23ff6ab	A Thracian herdsman by birth, said to have stood over eight feet tall and to have been a prodigious drinker	色雷斯牧人出身，相传身高八尺，酒量过人
+0d016259	Gordian	戈尔迪安
+1b923679	Governor of Africa; he was proclaimed emperor at the age of eighty	阿非利加总督；年届八十时被拥立为帝
+6be6db38	Severus Alexander	亚历山大·塞维鲁
+dedf4edd	He came to the throne at thirteen, and his mother decided most affairs of state	十三岁即位，国事多由其母决定
+c711f697	Decius	德西乌斯
+acb16c4d	Proclaimed by the Danube legions; he died in a marsh fighting the Goths	受多瑙军团拥立；与哥特人交战，死于沼泽
+4340988d	Philip	菲利普
+ac495cdc	A native of the province of Arabia; the thousandth year of Rome fell in his reign	阿拉伯行省人；在位期间适逢罗马建城一千年
+2cf037e5	Valerian	瓦勒良
+3c0371ed	A Roman emperor; taken prisoner by the Persian king in 260	罗马皇帝；二六〇年为波斯王所俘
+8bedef75	Gallienus	加里恩努斯
+ce5db862	He created a mobile cavalry force and reigned for fifteen years while the empire was divided	创建机动骑兵；在帝国分裂之际在位十五年
+1baa4082	Aurelian	奥勒良
+57582266	Nicknamed “Hand on Hilt”; he reunited the divided empire in five years	有“手按剑柄”之称；以五年时间重新统一分裂的帝国
+ac472f1a	Odaenathus	奥登纳图斯
+1f7c2a83	Lord of Palmyra; he drove the Persians back across the Euphrates	帕尔米拉之主；率军将波斯人逐过幼发拉底河
+94ca1848	Postumus	波斯图穆斯
+a85a0e86	A Rhine general of humble birth; he founded an empire in Gaul with its own senate and consuls and never marched on Rome	出身低微的莱茵将领；于高卢另立帝国，自设元老院与执政官，未曾进军罗马
+587fa2a6	Zenobia	芝诺比娅
+158e69e9	Queen of Palmyra, who claimed descent from Cleopatra	帕尔米拉女王，自称克娄巴特拉的后裔
+2f24dd31	Tertullian	德尔图良
+9a608a63	A lawyer and Christian apologist of Carthage with a sharp pen	迦太基的律师与护教士，文辞犀利
+d59b036b	Abgar	阿布加尔
+d5eac41d	King of Osrhoene, called the Great, who dealt with both empires	奥斯若恩王，号称“大王”，周旋于两大帝国之间
+ff2326c1	Bardaisan	巴尔代桑
+b3bc4f61	A philosopher of Edessa, poet and archer, and author of the Book of the Laws of the Countries	埃德萨的哲学家，能诗善射，著《列国律法之书》
+447145fe	Ariogaesus	阿里奥盖苏斯
+83e48f63	A king chosen by the Quadi themselves; Marcus Aurelius offered a thousand pieces of gold for his capture	夸迪人自行拥立之王；马可·奥勒留曾悬赏千金缉拿
+c8c1d5b7	Ballomar	巴洛马尔
+ccf31a56	King of the Marcomanni, who once led eleven tribes across the Danube and besieged Aquileia	马科曼尼王，曾率十一部渡过多瑙河，围攻阿奎莱亚
+e94bd93c	Gaiobomarus	盖奥博马鲁斯
+e900e346	King of the Quadi. Killed by Caracalla	夸迪王，为卡拉卡拉所杀
+6aba1736	Chrocus	克罗库斯
+89e14808	King of the Alemanni; he led an invasion of Gaul	阿勒曼尼王；率军侵入高卢
+067442b4	Berig	贝里格
+1ce05a03	The king who, according to Jordanes, led the Goths across the sea in three ships	据约达尼斯记载，曾率哥特人乘三船渡海登岸
+96f11d41	Filimer	菲利梅尔
+15482ff8	The fifth king of the Goths, who led his people south into Scythia; a bridge broke on the way and the people were divided	哥特第五代国王，率族人南下斯基泰；途中桥梁断裂，部众离散
+b01a52f1	Ostrogotha	奥斯特罗戈塔
+873988a9	A king of the Goths known for his kindness	哥特王，以仁厚著称
+e5df37de	Cniva	克尼瓦
+e9ad5d8a	A king of the Goths; at Abritus he defeated and killed the Roman emperor Decius	哥特王；于阿布里图斯击败并杀死罗马皇帝德西乌斯
+1ad1ea0f	Zanticus	赞提库斯
+32ce0304	King of the Iazyges, who made peace with Rome and gave eight thousand horsemen	雅济吉斯王，以骑兵八千与罗马议和
+49638691	Sauromates	索罗马特斯
+c3437353	King of the Bosporus, styled “friend of Rome,” who drove back the Siraces and the Scythians	博斯普鲁斯王，自称“爱罗马者”，击退西拉基人与斯基泰人
+d72fa246	Rhescuporis	雷斯库波里斯
+c433c7d0	Son of Sauromates, also styled king of the Tauri	索罗马特斯之子，兼称陶里斯人之王

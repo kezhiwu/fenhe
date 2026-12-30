@@ -1,6 +1,6 @@
 // 开一局要半秒多：同样的开局只算一次，之后给副本
-import { newGame } from '../src/engine/game';
-import type { GameState } from '../src/engine/types';
+import type { GameState } from '../src/engine/core/types';
+import { newGame } from '../src/engine/game/start';
 
 const kept = new Map<string, GameState>();
 export function fresh(opts: Parameters<typeof newGame>[0]): GameState {

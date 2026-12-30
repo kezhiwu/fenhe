@@ -1,8 +1,8 @@
 // 任务树长什么样。文字写在 data/trees/，由 parse.ts 读成这里的结构；规则（run.ts）和界面都只认这一份。
 import type { OfficeDef } from '../../data/offices';
-import type { Goal } from '../goals';
-import type { Mods } from '../mods';
-import type { FacId, GameState, ResId } from '../types';
+import type { FacId, GameState, ResId } from '../core/types';
+import type { Goal } from '../world/goals';
+import type { Mods } from '../world/mods';
 
 /** 志：开局即有；政：推行若干月；功：条件达成即完成；事：到时候送到案前，择一而行；岔：几样里只能走一样；劫：到期看守没守住；暗：条件到了才露面；诗：得一首诗作；终：结局 */
 export type Kind = '志' | '政' | '功' | '事' | '岔' | '劫' | '暗' | '诗' | '终';
@@ -29,7 +29,7 @@ export interface Item {
 }
 /** 一条完成条件：expr 是树里头的（属性、别的任务、做过的选择），goal 是天下的；两样都写的，有一样满足就算 */
 export interface Need { text: string; expr?: string; goal?: Goal; bad?: string; own?: boolean }
-export interface Opt { text: string; items: Item[]; flags: string[]; need?: Need }
+interface Opt { text: string; items: Item[]; flags: string[]; need?: Need }
 export interface Node {
   id: string; name: string; kind: Kind; x: number; y: number; vol: number; desc: string;
   src?: '史' | '演' | '想'; year?: string; img?: string;
@@ -49,8 +49,8 @@ export interface Node {
 export interface Meter { id: string; name: string; start: number; text: string; mods: Mods; modText: string; /** 做成这一项以后才有 */ at?: string }
 /** 任务树之外、隔几年可以做一次的事。opens 空着的一开始就能做，其余要由任务解锁 */
 export interface Deed { id: string; name: string; text: string; costs: Item[]; gains: Item[]; years: number; locked: boolean }
-export interface Vol { no: string; name: string; years: string; line: string }
-export interface Route { name: string; end: string; picks: Record<string, number> }
+interface Vol { no: string; name: string; years: string; line: string }
+interface Route { name: string; end: string; picks: Record<string, number> }
 export interface Tree {
   id: string; name: string; seal: string; title: string; about: string; color: string; cols: number;
   vols: Vol[]; nodes: Node[]; by: Record<string, Node>;

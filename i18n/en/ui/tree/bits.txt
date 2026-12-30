@@ -1,0 +1,29 @@
+82b1ee54	Opening mission	起始任务
+13fd44dc	Completed when the game begins.	开局时自动完成。
+3c35c3f2	Policy	政策任务
+5da02f63	Completed once its cost is paid and its time has passed. Only one may be pursued at a time.	支付花费并经过所需时间后完成，同一时间只能推行一项。
+97448705	Goal	目标任务
+aee0d502	Completed as soon as its conditions are met; it takes up no time.	达成条件后自动完成，不占用推行时间。
+615d4821	Event	事件任务
+3e0079e3	One of several options is chosen; each has its own rewards and consequences.	在数个选项中选择其一，不同选项的奖励与后续各异。
+7c828d75	Only one mission of the group can be completed; the others, and all that follow from them, close at once.	同组任务只能完成一项，其余任务及其后续随即关闭。
+c2860aff	Crisis	危机任务
+f6798d4c	Meeting the conditions in time brings a reward; failing to do so brings a penalty.	限期内达成条件则获得奖励，未能达成则承受代价。
+93a2879e	Hidden mission	隐藏任务
+66737d72	Unlocked by earlier choices and not shown until then.	由先前的选择解锁，解锁前不显示。
+89e9da6b	Verse	诗作任务
+ac22e6c0	A poem is collected on completion.	完成后收录诗作一首。
+9d77e7ce	Ending	结局任务
+cf55e6fa	Either a route ending or the final ending.	分为路线结局与最终结局两类。
+8f778a00	A claim to the named commanderies. War may be declared on this ground without loss of Legitimacy, and the claim never lapses.	获得指定郡国的宣称，据此宣战不损大义，且不会过期。
+0b179f18	Perm.	永
+95df0449	A modifier of the realm that lasts forever.	永久生效的国家修正。
+21bbde31	Timed modifier	限时修正
+6f001cf2	Timed	限
+c22615a8	A modifier of the realm that lasts for a set number of years.	在限定年数内生效的国家修正。
+3de50296	Opens a kind of troops, an office, an action, a piece of statecraft, or later missions.	开放兵种、官职、行动、方略或后续任务。
+2beff2bc	The named person comes to serve.	指定人物前来任职。
+a4636197	For {0} years	修正 {0} 年
+151ddd4f	Effect	效果
+d29c993e	Stele	碑
+e6459cd0	Coin	币

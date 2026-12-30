@@ -1,16 +1,18 @@
 // 二二〇年以后的海外：每件大事每个选项都走得通；二六〇年罗马一分为三
 import { describe, expect, it } from 'vitest';
+import { fresh } from './fresh';
+import { season } from './help';
 import { LATE_TALES_ABROAD } from '../src/data/abroad/tales/late';
 import { SCENARIOS } from '../src/data/scenarios';
 import { SITE_BY_ID } from '../src/data/sites';
 import { TRIBE, TRIBE_CHARS, TRIBE_DEFS } from '../src/data/tribes';
-import { ABROAD_TALES } from '../src/engine/abroad/tales';
-import { chooseEvent } from '../src/engine/events';
-import { endTurn, widenWorld } from '../src/engine/game';
-import type { GameState } from '../src/engine/types';
-import { armiesOf, atWar, char, countiesOf, county, rel, yearOf } from '../src/engine/util';
-import { fresh } from './fresh';
-import { setOwner } from '../src/engine/land';
+import { armiesOf } from '../src/engine/core/armies';
+import type { GameState } from '../src/engine/core/types';
+import { atWar, char, countiesOf, county, rel, yearOf } from '../src/engine/core/util';
+import { setOwner } from '../src/engine/world/land';
+import { ABROAD_TALES } from '../src/engine/tales/abroad';
+import { chooseEvent } from '../src/engine/tales/events';
+import { widenWorld } from '../src/engine/game/upgrade';
 
 const sane = (st: GameState, at = '') => {
   for (const F of Object.values(st.facs)) {
@@ -61,6 +63,6 @@ describe('二六〇年，罗马三分', () => {
     if (west) { expect(st.facs.h_gallia.ruler).toBe('postumus'); expect(county(st, st.facs.h_gallia.capital).zhou).toBe('高卢'); expect(atWar(st, 'daqin', 'h_gallia')).toBe(true); expect(armiesOf(st, 'h_gallia').length).toBeGreaterThan(0); }
     if (east) { expect(st.facs.h_palmyra.ruler).toBe('odaenathus'); expect(char(st, 'zenobia')!.fac).toBe('h_palmyra'); expect(rel(st, 'daqin', 'h_palmyra').war).toBeFalsy(); expect(st.facs.h_palmyra.capital).toBe('qielan'); }
     expect(['daqin', 'h_gallia', 'h_palmyra'].reduce((n, f) => n + (st.facs[f] ? countiesOf(st, f).length : 0), 0)).toBe(n0);
-    if (o === 'a') { let s = JSON.parse(JSON.stringify(st)) as GameState; widenWorld(s); expect(TRIBE.h_gallia.name).toBe('高卢帝国'); for (let i = 0; i < 3; i++) { s.pending = []; s = endTurn(s); } sane(s); }
+    if (o === 'a') { let s = JSON.parse(JSON.stringify(st)) as GameState; widenWorld(s); expect(TRIBE.h_gallia.name).toBe('高卢帝国'); for (let i = 0; i < 3; i++) { s.pending = []; s = season(s); } sane(s); }
   });
 });

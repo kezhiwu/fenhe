@@ -1,0 +1,24 @@
+deefe486	The Great Work Is Near Its End	大业将成
+877f035c	The Realm Is Nearly at Peace	天下将定
+ce015179	{0} holds {1} {2}, enough to close the book. The final ending of the mission tree has not yet been completed.	{0}据有 {1} {2}，已可收官。任务书的最终结局尚未完成。
+59e25af6	places	处
+e7e16c0c	Commandery	郡
+7308a503	End the game here	就此收局
+8e818602	The game ends as “{0}”	游戏以「{0}」告终
+a4a2609a	The Great Undertaking Complete	大业告成
+57ee8726	All Under Heaven United	一统天下
+ded5b40a	Rule on	继续经营
+361de30d	The game goes on until the final ending of the mission tree is completed, or until 280 CE	游戏继续，至任务书的最终结局完成，或至公元 280 年
+d6a2ac78	A Power in Its Corner	一方雄主
+29682d62	A Keeper of the House	守成之君
+376f9a56	A Corner of the Realm	偏安一隅
+ad741905	Winter of 280 CE. Of the {1} places in the Great Design of {0}, {2} are held.	公元 280 年冬，{0}的大业之地共 {1} 处，据有 {2} 处。
+3f9cb575	The House Has Fallen	势力覆灭
+c4f36bd3	The last city of {0} has fallen.	{0}的最后一座城池失守。
+aa699080	The armies of {0} have dispersed, and no refuge remains.	{0}兵马散尽，无处容身。
+7bd8e952	The Realm Falls to Another	天下归于他人
+f15d92e6	In {0} CE, {1} holds {2} commanderies, and the outcome is settled. {3} holds {4}.	公元 {0} 年，{1}据有天下 {2} 郡，大局已定。{3}据有 {4} 郡。
+853252d3	{0}: {1} commanderies	{0} {1} 郡
+b275e9bb	First Under Heaven	天下第一
+3220d8ba	One Leg of the Tripod	鼎足一方
+e4ba3cc2	Winter of 280 CE. The realm remains divided. {0} holds {1} commanderies, ranked {2}. The top three: {3}.	公元 280 年冬，天下仍未一统。{0}据有 {1} 郡，列第 {2}。前三：{3}。

@@ -1,0 +1,189 @@
+c2b236d9	Pearls, green jade, white silk	真珠、青玉、白绢
+4d259087	The harbor at Ito	伊都津口
+9e9d309b	King of Ito	伊都王
+9804a270	Ask for sailors and guides	求其水手向导
+f8de7a35	Envoys of the Han commandery stay here on their journeys. An officer at the harbor opens and checks every document and gift that crosses the sea, and no error is allowed.	汉郡使者往来常驻于此。津口设官，凡渡海而来的文书与赐物，均须当面点验，不得差错。
+aa95df6e	Sea salt and pearls	海盐、真珠
+1a3ea9cf	Boats of the Inland Sea	内海舟楫
+a0e21fe9	King of Toma	投马王
+8d943dfd	Ask for sea salt	求其海盐
+09c394a2	It is reached after twenty days by water. With more than fifty thousand households it is one of the great lands of Wa. Hills line both sides of the inland sea, and boats pass constantly.	水行二十日可至。户数五万余，为倭地大国。两岸山岭夹海，舟船往来频繁。
+4f4f3271	Iron arrowheads and hides	铁镞、兽皮
+51d6de09	Strong bows of the Kumaso	熊袭劲弓
+42df44e7	King of Kuna	狗奴王
+58b762ba	Ask for archers	求其善射之人
+8cccba5e	Its king is a man and does not acknowledge the queen. The furnaces stand at the foot of a volcano, and ash often falls.	其王为男子，不承认女王。冶炉设于火山脚下，常有火山灰飘落。
+95afe2f4	Green jasper and curved jewels	碧玉、勾玉
+4776f32d	The jewels of Izumo	出云之玉
+304f46a1	King of Izumo	出云王
+78df61a6	Ask for green jasper	求其碧玉
+40d8c40b	From the sea one can see a mountain, said to be the post to which the gods tied the land. In the tenth month of every year the gods of all the lands gather here.	海上可望见一山，相传为神灵系住国土的木桩。每年十月，诸国之神聚于此地。
+4fed3b8f	Large chestnuts, and long-tailed fowl	大栗、细尾鸡
+0e463c2a	The rule of the sodo	苏涂之约
+2c7b7ea3	Ask for rice farmers	求其种稻之人
+17c9dc63	They have few rules. They live in houses of grass and earth shaped like mounds, with the door on top. After the sowing in the fifth month, dozens of people follow one another stamping the ground, and sing and dance day and night.	其俗少纲纪，居处作草屋土室，形如冢，门在上。五月下种毕，数十人相随踏地，歌舞昼夜不休。
+231488d9	Rice, and horses that go under fruit trees	稻米、果下马
+357a8901	Rice of the Han River	汉水之米
+45f6dbc3	Ask for small horses	求其果下马
+064f99a1	The capital stands beside the Han River. The king claims descent from Buyeo and has many dealings with the countries of the north.	都城位于汉水之滨。国王自称先世出于夫余，与北方诸国多有往来。
+a8c8c673	Silk cloth and iron ingots	缣布、铁铤
+ecf8cc1d	The iron of Jinhan	辰韩之铁
+e8aeb2fe	King of Silla	新罗王
+9ebd63c6	Ask for iron ingots	求其铁铤
+456f80f7	The country has six districts, each with its own chief. According to tradition, kings were once chosen by counting teeth to find the elder, who then took the throne.	国中分六部，各有首领。相传立王之时，以齿数多少定长幼，年长者即位。
+169d9475	Iron Ingots	铁铤
+39dd7f2b	Iron from Byeonjin	弁辰之铁
+bd18e8d8	King of Garak	加罗王
+ad41bfe1	Ask for ironworkers	求其冶铁之人
+010710e3	The country produces iron, and the Han, the Ye and the Wa all come for it. In the markets everything is priced in iron ingots, tied in bundles of ten.	国出铁，韩、濊、倭皆来取之。市中买卖均以铁铤计价，十枚为一束。
+0a2a6316	Maek bows and ginseng	貊弓、人参
+fdbd1385	The Maek bow	貊弓
+fc49e179	King of Goguryeo	高句丽王
+01e04580	Ask for Maek bows	求其貊弓
+82a14318	It is a land of great mountains and deep valleys, without plains or marshes. The people go everywhere at a run. In the tenth month they sacrifice to Heaven at a national assembly called Dongmaeng.	多大山深谷，无原泽。其人行步皆走。十月祭天，国中大会，名曰东盟。
+8e36981b	Famous horses, red jade, and sable	名马、赤玉、貂狖
+150205a4	The horses of Buyeo	夫余名马
+8d84ec59	King of Buyeo	夫余王
+0ac89a0d	Ask for famous horses	求其名马
+071015b8	It is the flattest and most open of the eastern countries. It has a king, and its offices are named after the six domestic animals. The people are large, strong and brave, careful and honest, and do not raid.	于东夷之域最平敞。国有君王，以六畜名官。其人粗大，性强勇谨厚，不寇钞。
+6bfac633	Sable, and the famous rat skins	貂皮、名鼠皮
+27c9c441	The lances of the Alans	阿兰长矛
+dff92a0b	King of Yancai	奄蔡王
+3b5fad91	Ask for furs	求其鼠皮貂皮
+b145bd41	It lies on a great water without shores, which some say is the Northern Sea. Customs and dress are the same as in Kangju, and all the men wear long swords.	临大泽，无涯，或称即北海。民俗衣服与康居同，男子皆佩长剑。
+767711a2	Sable and iron swords	貂皮、铁刀
+b3e2bf23	Sharp blades of the Jiankun	坚昆利刀
+b214e53c	King of the Jiankun	坚昆王
+984fee67	Ask for sharp swords	求其利刀
+991af2cd	The people are tall, with red hair, white faces and green eyes. Some have black hair and black eyes and say that they are descended from the Han commandant Li Ling.	其人长大，赤发、皙面、绿瞳。亦有黑发黑瞳者，自称汉都尉李陵的后裔。
+5996603c	Jade, reeds, donkeys and horses	玉、葭苇、驴马
+5682826a	Guides over the White Dragon Dunes	白龙堆向导
+5776deb7	King of Shanshan	鄯善王
+97d646ab	Hire camel guides	雇其驼队向导
+5beff22d	The soil is sandy and salt, with few fields, and the people farm in neighboring countries and depend on them for grain. Two li from the city there is no more water.	地沙卤，少田，寄田仰谷旁国。出城二里即无水源。
+8013b5d4	Horses and white cotton	马、白叠布
+7fe4fcbe	The grain colony at Jiaohe	交河屯粮
+a451b5f3	King of Jushi	车师王
+8b1d4e3b	Borrow grain from the colony	借其屯田之粮
+4e31ca75	The river divides and flows around the city, which is therefore called Jiaohe, the meeting of rivers. Its streets were dug down into the earthen cliff.	河水分流绕城下，故号交河。城中街道自土崖向下开凿而成。
+03f09852	Fish, salt and good horses	鱼、盐、良马
+b702b977	Fish and salt of Yanqi	焉耆鱼盐
+5a96b17f	King of Yanqi	焉耆王
+dfd4596b	Ask for fish and salt	求其鱼盐
+dfa6711b	It has high mountains on every side, and its steep roads are easily held. Among the mountains lies a great lake, more than four hundred li around, which yields fish and salt.	四面有大山，道险易守。山中有大湖，周四百余里，产鱼盐。
+ab35e06d	Iron, gold and good horses	铁、黄金、良马
+f9ac6615	The music of Kucha	龟兹之乐
+e8b97ee4	King of Kucha	龟兹王
+8ed55c21	Ask musicians to come back with the envoys	请其乐工同来
+ddc785e6	The city has three walls and a thousand Buddhist stupas and temples. Many of the people work iron, and music is heard by day and night.	城三重，中有佛塔庙千所。居民多以冶铁为业，城中昼夜有乐声。
+6296acd6	Fine jade and woollen rugs	美玉、氍毹
+063020fb	The jade of Khotan	于阗美玉
+dc76a166	King of Khotan	于阗王
+b378a1a8	Ask for a jade disc	求美玉为璧
+8d8bfc0b	Jade is found in the river. The people look by night for the place where the moonlight is brightest and always find fine jade there. They believe in shamans, and the king often consults them before deciding.	有水出玉，国人夜视月光盛处，入水必得美玉。其俗信巫，国王决事常先问巫者。
+39683e87	Face powder, good horses, and rock sugar	胡粉、良马、石蜜
+2156da9c	The market of the Pamirs	葱岭互市
+266ee914	King of Kashgar	疏勒王
+83150249	Bring their merchants to market	引其商贾入市
+fa41cff9	It has a regular market, and caravans from east and west change their animals here. Outside the city is an old fort where Ban Chao was stationed as Protector-General.	有市列，东西商旅均在此更换驼马。城外有旧垒，为班超任都护时驻所。
+fd30be92	Incense, pearls and tin	香、珠、锡
+c8a6b691	The Market of the Swelling Sea	涨海之市
+fcc662de	Bring their traders to market	引其贾人入市
+c2aec314	It lies on a cape with sea to the east and west. More than ten thousand people come to the market every day, and every kind of rare goods is found there. There is a wine tree: the juice of its flowers is kept in jars and becomes wine in a few days.	在海崎上，东西皆接海。日有万余人入市，珍物宝货无所不有。有酒树，取其花汁停瓮中，数日成酒。
+c98a01d5	Amber and white cotton	琥珀、白叠
+985cc79d	The music of Pyu	骠国之乐
+ce50e82c	King of the Pyu	骠国王
+707faa2a	Ask for good seed rice	求其水稻良种
+af75f9b8	The city is built of brick and is round like a ring. The people do not kill living things, and they wear no silk, because taking the cocoon costs the worm its life.	其城以砖筑成，周匝如环。国人不杀生，不服丝绢，因取茧须伤虫命。
+41eeb480	Good bows and cotton cloth	良弓、棉布
+b7bec27e	The warriors' pact	武人之约
+56f1694e	Recruit warriors	募其武人
+184d93b7	The country has no king. The envoy was received by an assembly of warriors wearing swords, any of whom could speak.	国中无王。使者由佩剑武士组成的大会接见，与会者均可发言。
+c8cb4f3a	Cotton cloth and sandalwood	棉布、檀香
+435cce80	King Udayana's Image	优填王像
+4957db5e	Ask for their medical books	求其医方
+4cb3e724	It stands where two rivers meet and has a very deep moat. In a temple is a sandalwood image of the Buddha, said to have been made for King Udayana.	临两河之会，城壕甚深。寺中有檀木佛像，相传为优填王所造。
+b0869a67	Silver coin, agate and cotton cloth	银钱、玛瑙、棉布
+62a266ad	The ships of Barygaza	婆卢羯车之舶
+c47a0164	Ask for their calendar	求其历书
+05fc014d	The king is a Shaka by descent and composes verse in Sanskrit. The coins bear dates. There are many sandbanks at the port, and ships must be guided in by official boats.	其王本为塞人，能作天竺雅语诗文。钱币铸有年号，港口沙洲众多，须由官船引航。
+76d6925d	Fine cloth and agate	细布、玛瑙
+92ed7e50	Fine cloth of the southern road	南路细布
+37520d55	Ask for fine cloth	求其细布
+3e774c21	The king's name is preceded by his mother's family name. Many chambers have been cut in the cliffs, with the donors' names over the doors, from queens to perfume merchants.	国王名前冠以母姓。山崖开凿石室甚多，门楣刻有施主姓名，上至王后，下至香商。
+4617672a	Fine cloth and coral	细布、珊瑚
+19c75ed4	Ships for the Land of Gold	金地之舶
+fcdea170	Ask how they build dams	求其筑堰之法
+1e5cda19	A great stone dam lies across the river. No mortar was used, and it has settled more firmly with every flood.	有大石堰横于河中，不用灰泥，历经水涨水落而更为稳固。
+dfa6dc4f	Pearls	真珠
+2c24afe2	The Pearls of Korkai	科尔凯珍珠
+3983dd15	Ask for large pearls	求其大珠
+15ea48b2	There is a bay where pearls are found, and convicts are made to dive for them. The capital supports many poets, who have the seats of honor when the king entertains.	有海湾出真珠，令罪人入水采之。都城供养诗人众多，国王宴客时诗人列于上座。
+f7febc5e	Pepper	胡椒
+d9368b71	Ask for several hundred measures of pepper	求胡椒数百石
+2066ee89	Merchant ships from Daqin anchor at the river mouth, bringing gold and carrying away pepper. The merchants of Daqin have built a temple to their emperor on the shore.	江口有大秦商船停泊，运来黄金，载回胡椒。大秦商人在岸上建有皇帝神庙。
+5b3b43ad	Pearls, gems and elephants	真珠、宝石、象
+af0a5849	The gems of the Lion Country	师子国宝石
+def26f17	The country is an island with many linked reservoirs. It has a great stupa several hundred feet high, at which the king makes offerings daily. The monks keep a chronicle of the good works of every king.	国在海岛，陂池相连。有大塔高数十丈，国王每日供养。僧团编有史册，记载历代国王的善行。
+3309980d	Woollen rugs and good horses	氍毹、良马
+413e597f	The riders of Persis	法尔斯良骑
+1f1cab82	Ask how their armor is made	求其铁甲式样
+be47483e	The people worship fire. The sacred fire is never allowed to go out, and those who tend it cover their mouths with cloth. The king comes from a family of priests and is in name subject to Parthia.	其俗祀火，圣火长年不灭，守火者以布掩口。国王出自祭司家族，名义上臣属安息。
+598246de	Copper coin and rock oil	铜钱、石漆
+575737ff	Ask for rock oil	求其石漆
+967812c3	A black oil flows from cracks in the rocks of the mountains and burns when lit. The king strikes copper coins of his own, which bear an anchor, a device taken over from the Seleucids.	山中石隙有黑色油液流出，遇火即燃。国王自行铸造铜钱，钱面有船锚图案，沿自塞琉古王朝。
+7a582a59	Camels and horses	驼马
+ebeca03a	Hire camel riders to guard the trade	雇其驼骑护商
+7fc499a6	The city is round and has a double wall. There is no water or grass for tens of li outside it. An emperor of Daqin once attacked it with an army and failed.	城为圆形，有双重城墙。城外数十里无水草，大秦皇帝曾率军来攻，未能攻克。
+d3956318	Good horses and scarlet dye	良马、朱红染料
+ee62d770	Riders of the mountains	群山之骑
+05b20e91	Ask for good horses	求其良马
+f8cd8a1d	The mountains are high and the snow is deep. The people live in underground houses together with their animals. The king has two crowns, one given by Daqin and one by Parthia.	山高雪深，民穴地而居，与牲畜同处。国王有王冠两顶，分别为大秦与安息所赐。
+54e09e93	Gold and grape wine	金、葡萄酒
+e2a97114	Ask for gold dust	求其砂金
+11a3c2e7	The people lay sheepskins on the beds of streams to collect gold dust. An iron gate closes the pass against the tribes of the steppe.	居民以羊皮铺于溪底，收取金沙。山口设有铁门，以防草原诸部南下。
+0bb52333	Lions and rhinoceros	师子、犀牛
+aa4c5926	Riders of the Suren	苏伦之骑
+1f2cfe11	Ask for a lion for the people to see	求其师子一头，供民观览
+2c862da9	The land is several thousand li across and has lately been renamed Paite. It has lions and rhinoceroses, and peacocks and the beasts called taoba are kept in its gardens. Its lord belongs to the family with the hereditary right to crown the king of Parthia.	地方数千里，时改名排特。出师子、犀牛，园中养有孔雀与桃拔。其主所属家族世袭为安息王加冕之权。
+22e8affd	Syrian brocade and medicines	叙利亚织锦、药材
+ef66a61a	The book-copyists of Edessa	埃德萨书坊
+79396680	Copy their books	抄其书籍
+6c053644	There is a pond of sacred fish in the city, which may not be eaten. The king asked about the laws of the Han, and a scholar present took them as proof that the customs of each country are set by law and not by the stars.	城中有圣鱼池，禁止捕食。国王询问汉地律法，在座学者以此论证各国风俗由律法而非星辰决定。
+f20f59a6	Amber and ox-hides	琥珀、牛皮
+3cdf47a6	The Amber Road	琥珀之路
+b54e3390	Ask for amber	求琥珀
+c0220136	The forests are so deep that little daylight enters. The people are tall, with fair hair. They face the camps of Daqin across a great river, and the horns of each side can be heard by the other.	林木极深，日光难入。其人高大，发色浅黄。隔大河与大秦军营相望，号角之声相闻。
+04056811	Amber, furs and goose down	琥珀、毛皮、鹅绒
+6301ed08	German warriors	日耳曼之兵
+ed571ebe	Recruit strong men	募其壮士
+c0743ba3	They have no walled towns, and their houses stand apart. Great matters are decided at an assembly in the forest: those in favor beat their shields, and those against raise a clamor.	无城郭，屋舍散处。遇大事则聚会于林中，赞成者击盾，反对者出声喧哗。
+84c5d7ae	Amber	琥珀
+775daa19	Gothic warriors	哥特之兵
+61b638ff	They live on the shore of the northern sea, where winter days are very short. Their ancestors are said to have crossed the sea in three ships. One arrived late, and its people became a separate tribe.	居北海之滨，冬季白昼甚短。相传先祖乘三船渡海而来，其中一船迟到，其后裔另成一族。
+e7ebed19	Good horses and scale armor	良马、鳞甲
+2f5cf7e9	Scale-armored riders	鳞甲骑
+bf5a320d	Ask for armored horses	求其鳞甲马
+2ed64c25	Man and horse wear scale armor made from slices of horse hoof sewn together. In winter they live not in tents but in wagons.	人马皆披鳞甲，以马蹄切片缝缀而成。冬季不居帐篷，而居车中。
+14d44f52	Wheat and salt fish	麦、咸鱼
+44fa5c47	Black Sea wheat	黑海之麦
+614d04e2	Buy wheat	籴其麦
+be1ef872	It lies on a narrow strait between two seas. Greek is spoken in the city, but dress largely follows the fashion of the steppe. Grain ships sail south without a break.	位于两海之间的窄峡。城中通用希腊语，服饰多从草原之俗。运粮船只南下不绝。
+d0fcfeda	Frankincense and myrrh	乳香、没药
+cae417c7	Frankincense	乳香
+3ae7225a	Ask for frankincense for the altars	求乳香供祭
+2efe77ea	A great dam in the hills holds water for the gardens on both banks. Eight stone pillars stand before the temple, where many bronze votive figures are displayed.	山间筑有大堤蓄水，灌溉两岸田园。神庙前立石柱八根，陈列还愿铜像甚多。
+906acfe2	Myrrh and ambergris	没药、龙涎
+3688f182	The profits of the incense sea	香海之利
+d7d71edc	Bring their shipmasters to market	引其舶人入市
+a427b38e	The castle stands on a rocky hill, and its windows are thin sheets of stone that let in the light. The envoy reported having been three years on the road and was generously received by the king.	宫堡筑于石山之上，窗以薄石片制成，可以透光。使者自称途中历时三年，国王厚加款待。
+79348672	The incense coast	香岸
+ceb77aae	Ask for a hundred catties of frankincense	求乳香百斤
+dfe2fb6e	The incense tree is low and thorny, and a white resin flows when its bark is cut. Frankincense may enter the capital by a single gate only, on pain of death.	香树矮而多刺，割其树皮则流出白色树脂。乳香仅可由指定的一座城门运入都城，违者处死。
+c76cf412	Ivory, tortoiseshell and rhinoceros horn	象牙、玳瑁、犀角
+b5d4e6ae	Ivory	象牙
+094f7004	Ask for ivory and horn	求象牙犀角
+6103c83a	They raise stelae over a hundred feet high, carved in the form of storied houses with false doors and windows. The king received the envoy in a carriage drawn by four elephants.	立石碑高十余丈，雕作楼阁之形，饰有假门假窗。国王乘四象之车接见使者。
+09f88625	Iron, ivory and gold	铁、象牙、黄金
+f6a7bb4d	The iron of Meroe	麦罗埃之铁
+97353df9	More than a hundred narrow, pointed pyramids stand in the desert. Slag from ironworking lies in great heaps. The queen mother ranks highest in the country and is called the Kandake.	沙漠中有金字塔百余座，形制尖窄。冶铁废渣堆积如山。国中太后地位最尊，称坎达刻。

@@ -13,13 +13,16 @@ export function press(el: Element, g: Gesture = 'tap') {
   tap();
   if (g === 'dbl') setTimeout(tap, 160);
 }
-/** 下拉框里选一项：先挑指定的，没有就挑头一个有人的 */
+/** 下拉框里选一项：先挑指定的，没有就挑头一个有人的。名单要等手指碰到才写出来（kit/Choose），先碰一下，写好了再选 */
 export function choose(el: Element | null, want?: string) {
   if (!(el instanceof HTMLSelectElement)) return;
-  const v = [...el.options].map((o) => o.value), x = want && v.includes(want) ? want : v.find((y) => y && y !== el.value);
-  if (!x) return;
-  el.value = x;
-  el.dispatchEvent(new Event('change', { bubbles: true }));
+  el.dispatchEvent(new PointerEvent('pointerenter'));
+  setTimeout(() => {
+    const v = [...el.options].map((o) => o.value), x = want && v.includes(want) ? want : v.find((y) => y && y !== el.value);
+    if (!x) return;
+    el.value = x;
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  }, 30);
 }
 export function write(el: Element | null, text: string) {
   if (!(el instanceof HTMLInputElement)) return;

@@ -1,15 +1,17 @@
 // v2.0 第一步：不白送城、招抚、客军、失城出奔、天下大事
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { transfer } from '../src/engine/factions';
-import { hostWill, joinHost, leaveHost, standUp, usurpOdds, usurp } from '../src/engine/guest';
-import { HISTORY194 } from '../src/engine/history194';
-import { HISTORY } from '../src/engine/history';
-import { whyWoo, wooCost, wooOdds, wooTick } from '../src/engine/woo';
-import { neighbors } from '../src/engine/map';
-import { armiesOf, char, countiesOf, county, rel, size, turnOf } from '../src/engine/util';
-import type { GameEvent, GameState } from '../src/engine/types';
-import { setOwner } from '../src/engine/land';
+import { season } from './help';
+import { armiesOf, keepArmies } from '../src/engine/core/armies';
+import type { GameEvent, GameState } from '../src/engine/core/types';
+import { char, countiesOf, county, rel, size, turnOf } from '../src/engine/core/util';
+import { setOwner } from '../src/engine/world/land';
+import { neighbors } from '../src/engine/world/map';
+import { transfer } from '../src/engine/realm/factions';
+import { hostWill, joinHost, leaveHost, standUp, usurp, usurpOdds } from '../src/engine/realm/guest';
+import { whyWoo, wooCost, wooOdds, wooTick } from '../src/engine/realm/woo';
+import { HISTORY } from '../src/engine/tales/history';
+import { HISTORY194 } from '../src/engine/tales/history194';
+import { newGame } from '../src/engine/game/start';
 
 const owners = (st: GameState) => Object.fromEntries(st.counties.map((c) => [c.id, c.owner]));
 /** 跑到某季，记每家每季“不靠打也不靠招抚”新得的最多处数（附庸绝嗣、宗主接收的不算） */
@@ -18,7 +20,7 @@ function giftPeak(scenario: string, player: string, seed: number, turns: number)
   const peak: Record<string, number> = {};
   for (let i = 0; i < turns && !st.over; i++) {
     const was = owners(st), lord = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.overlord])), caps = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.caps])), alive = new Set(Object.values(st.facs).filter((f) => f.alive).map((f) => f.id));
-    st = endTurn(st, { aiAll: true });
+    st = season(st, { aiAll: true });
     for (const F of Object.values(st.facs)) {
       if (!F.alive || !alive.has(F.id) || F.court) continue;
       const got = st.counties.filter((c) => c.owner === F.id && was[c.id] !== F.id && lord[was[c.id]] !== F.id).length - (F.caps - (caps[F.id] ?? 0));
@@ -124,8 +126,8 @@ describe('客军', () => {
   });
   it('无城又打光了兵，还能收拢旧部，不立刻结束', () => {
     let st = lone();
-    st.armies = st.armies.filter((a) => a.fac !== 'liubei');
-    st = endTurn(st, {});
+    keepArmies(st, (a) => a.fac !== 'liubei');
+    st = season(st, {});
     expect(st.over).toBeUndefined();
     expect(armiesOf(st, 'liubei').reduce((s, a) => s + size(a), 0)).toBeGreaterThan(1);
   });
@@ -135,7 +137,7 @@ describe('天下大事', () => {
   it('与玩家无关的进季报，不弹窗', () => {
     let st = newGame({ player: 'shixie', scenario: '190', seed: 2 });
     let news = 0, pop = 0;
-    for (let i = 0; i < 16 && !st.over; i++) { st = endTurn(st, {}); news += (st.news ?? []).filter((n) => n.t === st.turn).length; pop += st.pending.filter((e) => e.def === 'notice').length; st.pending = []; }
+    for (let i = 0; i < 16 && !st.over; i++) { st = season(st, {}); news += (st.news ?? []).filter((n) => n.t === st.turn - 1).length; pop += st.pending.filter((e) => e.def === 'notice').length; st.pending = []; }
     expect(news).toBeGreaterThan(3);
     expect(pop).toBeLessThanOrEqual(3);
   });

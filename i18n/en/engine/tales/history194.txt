@@ -1,0 +1,319 @@
+a81bb148	The spear-king of Beidi, advised by Jia Xu	北地枪王，以贾诩为谋主
+c41e2e0e	The Mount Tai commanders, independent in Langya	泰山诸将，据琅邪自守
+d07b51d0	Dong Zhuo's old officer, fallen out with Li Jue	董卓旧部，与李傕反目
+a37cc459	Yuan Shu's old officer, Administrator of Lujiang	袁术旧部，庐江太守
+04720dce	Lü Bu Takes Yan Province	吕布袭兖州
+31916490	{0} has conspired with Zhang Miao, Administrator of Chenliu{1}, to welcome Lü Bu as Governor of Yan, and the lightly held cities have followed. Xun Yu and Cheng Yu hold Juancheng, which with Fan and Dong'e remains loyal, and they urge the main army to return.	{0}与陈留太守张邈{1}合谋，迎吕布为兖州牧，守备空虚的城池相继响应。荀彧、程昱据守鄄城，与范县、东阿共三城未失，遣使催促主力回师。
+55f17946	While the main army is away, Chen Gong, left in charge of Dong,	主力在外，东郡留守陈宫
+e75f2519	While the main army is away, an officer in the province	主力在外，州中守将
+5f6a6d00	 and Chen Gong	、陈宫
+6e133a16	March back to Yan Province	回师兖州
+64407a27	The ungarrisoned cities of Yan go over to Lü Bu, who declares war	无兵驻守的兖州城池归附吕布，吕布与本方开战
+5b98ef15	Peace with Tao Qian (truce for 8 seasons)	与陶谦罢兵（停战 8 季）
+23f1a279	Chen Gong leaves with Lü Bu	陈宫随吕布而去
+74ec6c3b	Set Yan aside and finish the war in Xu	暂置兖州，先取徐州
+802c0aff	The war of vengeance continues; morale +5 across the army	复仇之战继续，全军士气 +5
+9be09387	Write to Zhang Miao and appeal to old friendship	致书张邈，重申旧谊
+8a08bff7	Coin −80; Zhang Miao hesitates, and about half the cities stay loyal	钱 −80；张邈迟疑，约半数城池仍归本方
+3483f5d3	Lü Bu declares war; Zhang Miao stays neutral	吕布与本方开战，张邈中立
+e851b3c7	Zhang Miao and Chen Gong defect to Lü Bu, and the undefended cities of Yan follow	张邈、陈宫叛迎吕布，兖州无备之城皆应
+13cdde18	While Cao Cao was away with the army, Chen Gong and Zhang Miao defected and welcomed Lü Bu as Governor of Yan. Most cities without a garrison followed. Xun Yu and Cheng Yu have held Juancheng, Fan and Dong'e.	曹操领兵在外，陈宫、张邈叛迎吕布为兖州牧，郡县无守备者多响应。荀彧、程昱守住鄄城、范县、东阿三城。
+3d478e1b	The Battle of Dingtao	定陶之战
+a7523717	Locusts destroyed the crops, and Cao Cao and Lü Bu withdrew after facing each other for more than a hundred days. When the wheat ripened the next year, Cao Cao advanced to Dingtao and Juye, hid his best troops behind the dike and showed the enemy only weak ones. Lü Bu is advancing carelessly with more than ten thousand men.	蝗灾突起，粮食断绝，曹操与吕布相持百余日，各自退兵。次年麦熟，曹操再度进军，屯于定陶、巨野，伏精兵于堤内，以疲弱之兵示敌。吕布率万余人来战，轻率冒进。
+91fd8760	Set the ambush and fight it out	设伏决战
+8db422df	{0}: Lü Bu's army loses 40% and its morale collapses	{0}把握：吕布全军折损四成，士气大跌
+9a179c04	Siege +30% for a year; the cities must still be taken one by one	一年内围城 +30%，各城仍须逐一攻取
+4a7f11cf	On failure the main body loses 20%	失败则主力折损两成
+8a7a46e3	Harvest the wheat and cut off his supplies	收割麦田，断其粮草
+9e6c595d	Lü Bu's stored Grain halved, morale −20 across his army	吕布存粮减半，全军士气 −20
+0e02f5ad	Our Grain +60; Support −6 in the cities of Yan we hold	本方粮 +60；所据兖州诸城民心 −6
+be654877	Hold the walls and wait	坚守不出，以待其变
+5d9facc8	Morale +10 across the army	全军士气 +10
+1be1fe7f	Cao Cao fights Lü Bu at Dingtao and fares badly	曹操与吕布战于定陶，不利
+55dc2912	Victory at Dingtao	定陶乘胜
+dc52436a	Cao Cao routs Lü Bu at Dingtao and Juye	曹操大破吕布于定陶、巨野
+8c81902d	Cao Cao drew Lü Bu into an ambush behind the dike and defeated him at Dingtao and Juye. Lü Bu lost nearly half his army, and the situation in Yan has been reversed.	曹操于堤内设伏，诱吕布轻进，在定陶、巨野大破其军。吕布兵力折损近半，兖州形势逆转。
+c166034a	Li Against Guo	李郭交兵
+822b76eb	{0} and Guo Si rule Chang'an together in mutual suspicion. Fan Chou has been killed, and Zhang Ji is away with his army. Guo Si's wife, who suspected his visits, claimed that the food served to him was poisoned, and the two have broken with each other. Grain in the city costs five hundred thousand coins a measure, and famine is severe.	{0}与郭汜共掌长安，互相猜忌。樊稠已遭杀害，张济领兵在外。郭汜之妻疑其赴宴有私，称席上之食有毒，二人由此决裂。城中谷价每斛五十万钱，饥荒严重。
+28fbe584	Strike first and seize the emperor	先发制人，劫天子入营
+1fc723df	Guo Si holds Zuopingyi, Hongnong and other districts and declares war	郭汜据左冯翊、弘农等地自立，与本方开战
+cbcacb27	Zhang Ji leads his men east, and the cities he leaves are without a master	张济引兵东去，所弃诸城归于无主
+abf3c352	Exchange hostages and divide the territory	交换质子，划地议和
+717f702f	Guo Si holds Zuopingyi and other districts; truce for 8 seasons	郭汜据左冯翊等地自立，停战 8 季
+c64215a6	Coin −100, Legitimacy +2	钱 −100，大义 +2
+0d155750	Kill Guo Si at a banquet (alternate history)	设宴诱杀郭汜（架空）
+ff8db14b	50% chance: Guo Si dies and his troops are absorbed; officers are alienated (Loyalty −12)	五成把握：郭汜伏诛，部众归属本方，诸将离心（忠诚 −12）
+dac337dc	On failure: Guo Si takes half the cities and declares war	若失败：郭汜据半数城池自立，与本方开战
+f8d2cc6b	was killed at a banquet	赴宴被杀
+72a5a1cc	Li Jue and Guo Si fight each other, and Chang'an falls into disorder	李傕、郭汜相攻，长安大乱
+c5d204bd	Li Jue and Guo Si have fallen out. One has seized the emperor and the other holds the ministers hostage, and months of fighting in Chang'an have killed tens of thousands. Zhang Ji has led his men east, and the cities they held beyond the passes are undefended.	李傕与郭汜反目，一方劫天子，一方质公卿，在长安城中相攻数月，死者以万计。张济引兵东去，关东旧占诸城无人守备。
+46266632	Xu Province in Peril	徐州告急
+b1a90a96	To avenge his father, Cao Cao has taken more than ten cities in Xu Province, with massacres so great that the Si River was blocked. Tao Qian has withdrawn to Tan and is sending repeated appeals for help{0}. Relieving Xu Province means war with Cao Cao.	曹操为父复仇，连下徐州十余城，所过多所残戮，泗水为之不流。陶谦退守郯县，连续遣使求援{0}。救援徐州将与曹操为敌。
+82340104	, and Kong Rong has also written to urge intervention	，孔融亦来信敦请出兵
+3f0fb9d9	Lead the army to the rescue	领兵往救
+1ae018cb	War with Cao Cao	与曹操开战
+70f58cd8	The main body marches to Xu; Tao Qian provides 4 battalions of Danyang troops	主力开赴徐州，陶谦拨给丹阳兵 4 营
+781c91e5	A lord with few cities may be quartered at Xiaopei	城邑较少者可借驻小沛
+4e4edbef	Prestige +10, and the people of Xu are grateful	名望 +10，徐州士民感念恩义
+ad5e56f6	Write to Cao Cao and urge him to withdraw	致书曹操，劝其罢兵
+3b3a7a96	30–40% chance: both sides stop fighting, Prestige +10, and the people of Xu are grateful	三四成把握：两方罢兵，名望 +10，徐州士民感念恩义
+6180ef7e	If he refuses: Cao Cao Favor −10	若不从：曹操好感 −10
+99edfa4b	Decline: the distance is too great and the troops too few	路远兵少，不予出援
+8471310a	Grain +40	粮 +40
+d34d9759	{0} writes to Cao Cao, and he calls off the war on Xu	{0}致书曹操，曹操罢徐州之兵
+5ae8de23	{0} leads an army to save Xu{1}	{0}领兵救徐州{1}
+85428418	Liu Bei to the Rescue	刘备救徐州
+d6ea15c2	Attacked by Cao Cao, Tao Qian appealed for help on all sides. Liu Bei came with a thousand men and some tribal cavalry from You, and Tao Qian gave him four thousand Danyang troops and quartered him at Xiaopei.	陶谦为曹操所攻，四处求援。刘备率千余兵与幽州杂胡骑前往，陶谦增拨丹阳兵四千，使其屯驻小沛。
+d0b5ae95	Thrice Refusing Xu Province	三让徐州
+2e720a3e	Tao Qian has died, telling his aide Mi Zhu that no one but {0} could bring peace to Xu Province. Mi Zhu has led the officials and people out in welcome. The province was first to be offered to Yuan Shu at Shouchun, but Chen Deng objects that he is too arrogant to govern in a time of disorder. {1} Zang Ba holds Langya, and the attitude of the other commanderies is unclear.	陶谦病逝，临终嘱别驾糜竺：非{0}不能安定徐州。糜竺率州中官民来迎。初议以徐州让与寿春的袁术，陈登认为袁术骄豪，非治乱之主。{1}臧霸据守琅邪，各郡守将态度未明。
+e31b569a	this man	他
+12202849	Kong Rong adds: “Is Yuan Shu a man who would forget his family out of concern for the state? He is a dry bone in a tomb and not worth a thought.”	孔融亦称：“袁公路岂忧国忘家者邪？冢中枯骨，何足介意。”
+7861d4e8	Accept the governorship and enter Xiapi	受徐州牧，入主下邳
+9c10f9c7	Gain Xiapi and its country and move the seat there; Mi Zhu and Chen Deng enter our service	得下邳一带，治所移往；糜竺、陈登来归
+ba70ee7f	The other commanderies remain uncommitted: claim them; Overtures are more likely to succeed for three years	其余郡县观望未附：宣称其地，三年内招抚更易成
+7b9ec9c5	Zang Ba becomes independent in Langya	臧霸据琅邪自立
+0b1d9b16	Favor with Yuan Shu −30	袁术好感 −30
+c7381b9c	Install Tao Qian's son and serve as his adviser	立陶谦之子，从旁辅佐
+f5bd653c	Xu Province becomes a vassal with its territory intact	徐州成为本方附庸，疆土完整
+3de2c4ce	Prestige +10, Legitimacy +12	名望 +10，大义 +12
+3bf6525a	Mi Zhu enters our service	糜竺来投
+366c7038	Refuse three times and do not accept	三让不受
+8e9ddc8c	Prestige +15, Legitimacy +8	名望 +15，大义 +8
+7b6ebc26	Tao Qian's followers hold Xu Province	徐州由陶谦旧部自守
+9286b961	Tao	陶
+44d048e6	Tao Shang	陶商
+00829cf3	Tao Qian's eldest son	陶谦长子
+cbac82eb	Tao Qian is dead; {0} enters Xiapi as Governor of Xu	陶谦卒，{0}入主下邳，领徐州牧
+631a1337	Tao Qian has died, having declared: “No one but Liu Bei can bring peace to this province.” Mi Zhu and Chen Deng led the officials and people in welcoming Liu Bei to Xiapi. Zang Ba holds Langya, and the commanderies are waiting on events.	陶谦病逝，遗言“非刘备不能安此州也”。糜竺、陈登率州中官民迎刘备入下邳；臧霸据琅邪自守，各郡观望。
+025b2141	Sun Ce Borrows Troops	孙策借兵
+4b542fcd	After Sun Jian's death, Sun Ce stayed with his uncle Wu Jing in the region between the Yangtze and the Huai, then called on Yuan Shu at Shouchun to ask for his father's former troops. Yuan Shu thought highly of him but did not agree. Zhu Zhi advises him to return to Jiangdong and build a base of his own. {0}	孙坚死后，孙策依附其舅吴景，往来于江淮之间，后往寿春谒见袁术，请还其父旧部。袁术赏识孙策，但未允所请。朱治建议孙策返回江东，另立基业。{0}
+cd107439	Sun Ce holds the Imperial Seal that his father found.	孙坚所得的传国玉玺现由孙策保管。
+ce46b82e	Pledge the seal and borrow troops to cross the Yangtze	以玉玺为质，借兵渡江
+bb25c349	Yuan Shu gains the Imperial Seal (and may later claim the throne)	袁术得玉玺（日后可能称帝）
+3350e42e	Gain 4 foot and 1 horse; Zhou Yu comes with his troops	得兵 4 步 1 骑，周瑜引兵来会
+9a8c5331	Claim Danyang, Wu and Kuaiji	宣称丹阳、吴郡、会稽
+3505455c	Ask for his father's former troops	请还其父旧部
+b6a2e29c	Gain 2 foot and 1 horse; Zhou Yu joins the army	得兵 2 步 1 骑，周瑜来会
+bcfa671a	Sun Ce borrows troops from Yuan Shu and crosses the Yangtze to conquer the east	孙策借兵于袁术，渡江东略
+83603715	Sun Ce Crosses the Yangtze	孙策渡江
+32b7ebfb	{0}Sun Ce recovered a thousand of his father's former troops from Yuan Shu, crossed the Yangtze and advanced east, joined by Zhou Yu. He won every battle, and people came to call him “Young Master Sun.”	孙策{0}从袁术处领回其父旧部千余人，渡江东进，周瑜引兵来会。所向皆破，无人敢当其锋，时称“孙郎”。
+890de9a9	Pledging the Imperial Seal,	以传国玉玺为质，
+6560cace	The Strife of Li and Guo	李郭之乱
+4ec1584d	Li Jue and Guo Si are at war. Li Jue took the emperor into his camp and burned the palaces, and Guo Si holds the ministers hostage. Months of fighting have killed tens of thousands. Yang Feng, Dong Cheng and others ask to escort the emperor east by way of Anyi to Luoyang.	李傕、郭汜相攻，李傕劫天子入营，焚烧宫殿官府，郭汜扣押公卿为质，连战数月，死者以万计。杨奉、董承等请护送天子东归，经安邑返回洛阳。
+ee94a8e7	Allow the emperor to go east	准天子东归
+41471aaf	The emperor returns to Luoyang (whoever holds Luoyang holds the emperor)	天子东归洛阳（占有洛阳者即掌握天子）
+302a3888	Morale −10 in every army	各军士气 −10
+351954aa	Send troops to bring the emperor back (alternate history)	发兵追还天子（架空）
+d211cd9b	The emperor remains with us	天子仍在本方
+ba906f10	Legitimacy −15, every house's Favor −15	大义 −15，各家好感 −15
+45b8d040	Every army loses 15%, morale −15	各军折损一成半、士气 −15
+66cd3875	The Son of Heaven returns east to Luoyang	天子东归洛阳
+ecb14633	The Son of Heaven Returns East	天子东归
+ad87f7e8	Li Jue and Guo Si fought each other, and Chang'an fell into disorder. Yang Feng and Dong Cheng escorted the emperor east. Pursued along the way, many ministers died before the party reached Luoyang. The palaces there are in ruins, and the officials shelter among broken walls and thorns. {0}	李傕、郭汜相攻，长安大乱。杨奉、董承护送天子东归，途中屡遭追击，公卿多有死难，最终抵达洛阳。洛阳宫室焚毁殆尽，百官栖身于残垣荆棘之间。{0}
+6ce6860c	Luoyang is currently held by {0}.	洛阳现由{0}占据。
+3e0a53ef	Whoever holds Luoyang controls the emperor.	占有洛阳者即可掌握天子。
+2a982789	Pacifying Yu Province	略定豫州
+f9954b05	{0} The Yellow Turban leaders He Yi, Liu Pi, Huang Shao and He Man each command tens of thousands of followers in Runan and Yingchuan. They first supported Yuan Shu and later Sun Jian. Xu Chu of Qiao, who protects several thousand families in a walled settlement, offers to guide the army.	{0}汝南、颍川的黄巾何仪、刘辟、黄邵、何曼等部众各数万，先附袁术，后附孙坚。谯县许褚聚数千家筑坞自守，愿为大军引路。
+935fb87d	Kong Zhou, Inspector of Yu Province, is old and ill, and the orders of {0} are not obeyed.	豫州刺史孔伷老病，{0}政令不行。
+670280e6	Yu Province has long been without an inspector.	豫州久无刺史。
+c957ee28	March into Yingchuan and defeat the Yellow Turbans	进军颍川，先破黄巾
+0f23db82	Xu Chu joins with his clan	许褚率宗族来归
+8fcbd2c5	Claim Yingchuan and Runan; attack +10% and siege +25% for two years	宣称颍川、汝南，两年内进攻 +10%、围城 +25%
+04663c5c	Win over the great families first	安抚士族，徐图进取
+73af239d	Overtures in Yu Province are more likely to succeed for three years	三年内在豫州招抚更易成
+64096304	Legitimacy +4, Coin −50	大义 +4，钱 −50
+5f6d9fd5	Do not advance south; attend to the military farms	暂不南进，专务屯田
+b7dcfccc	Grain +120	粮 +120
+4ae77db7	Toward Yu Province	兵向豫州
+e754fb84	Cao Cao marches into Runan and Yingchuan against the last Yellow Turbans	曹操进军汝南、颍川，讨黄巾余部
+4916f7b7	Cao Cao Enters Yu Province	曹操进兵豫州
+ccdf772c	Cao Cao marched into Runan and Yingchuan and killed the Yellow Turban leader Huang Shao, and He Yi surrendered with his followers. Xu Chu of Qiao joined with his clan. The commanderies of Yu are not yet settled.	曹操进军汝南、颍川，斩黄巾首领黄邵等，何仪率众投降。谯县许褚率宗族来归。豫州郡县尚未安定。
+6855d3eb	Receiving the Son of Heaven	奉迎天子
+98b7a271	The emperor has returned to Luoyang, but the palaces are burned, officials shelter among broken walls, and those below the rank of secretarial gentleman gather wild plants for food. The provinces keep strong armies and send no tribute. Xun Yu advises: “To receive the sovereign in keeping with the hopes of the people is the greatest accord; to act with full impartiality and win over the powerful is the greatest strategy; to uphold what is right and attract men of talent is the greatest virtue.”	天子东归洛阳，宫室焚毁，百官栖身残垣之间，尚书郎以下须自出采野菜；州郡各拥强兵，贡输不至。荀彧进言：“奉主上以从民望，大顺也；秉至公以服雄杰，大略也；扶弘义以致英俊，大德也。”
+18e4af8e	Receive the emperor and move the court to Xu	奉迎天子，移驾许县
+e6e93dea	The emperor moves to Xu in Yingchuan (or to our capital if Yingchuan is not held)	天子迁至颍川许县（若未占颍川，则迁至本方治所）
+c26f58d9	Unlocks “Upholding the Son of Heaven against the disloyal”	可“奉天子以讨不臣”
+aa185c71	Do not receive the emperor	不迎天子，以免受制
+83867246	Cao Cao receives the Son of Heaven and makes Xu the capital	曹操迎天子都许
+51d35ade	Receive the Emperor; Capital at Xu	迎天子都许
+d18c25a2	On Xun Yu's advice, Cao Cao received the emperor, moved the capital to Xu, made himself General-in-Chief, and now campaigns against the disloyal in the emperor's name.	曹操从荀彧之议，奉迎天子，迁都于许，自任大将军，以天子之名讨伐不臣。
+2f6c4d4f	Ju Shou Urges Receiving the Emperor	沮授劝迎天子
+49eb9c61	Ju Shou advises: “Receive the emperor, install the court at Ye, command the lords in his name and raise troops against those who do not submit. Who could resist?” Guo Tu and Chunyu Qiong object: “With the emperor close at hand, every act must be reported to him. To obey is to lose authority and to disobey is to defy the throne. It is not a good plan.”	沮授进言：“宜迎大驾，安宫邺都，挟天子而令诸侯，畜士马以讨不庭，谁能御之！”郭图、淳于琼反对：“今迎天子以自近，动辄表闻，从之则权轻，违之则拒命，非计之善者也。”
+a8f4eafe	Follow Ju Shou and receive the emperor at Ye	从沮授之议，迎天子于邺
+b6373305	The emperor moves to our capital	天子迁至本方治所
+00c5a00f	Legitimacy +10, Prestige +5	大义 +10，名望 +5
+c9e5d247	Follow Guo Tu and do not receive him	从郭图之议，不迎
+b36ba24b	Ju Shou Loyalty −5	沮授忠诚 −5
+ffdc4de8	Yuan Shao receives the Son of Heaven at Ye	袁绍迎天子于邺
+57768d1e	Yuan Shao Receives the Emperor	袁绍迎天子
+5344f416	Following Ju Shou's counsel, Yuan Shao receives the Son of Heaven at Ye.	袁绍从沮授之议，迎天子于邺。
+a6c2a87d	Lü Bu Seeks Shelter	吕布来投
+d768fe21	Defeated by Cao Cao, Lü Bu has fled east to Liu Bei in Xu Province. He is very respectful, saying “You and I are both men of the frontier.” He invited Liu Bei into his tent, had his wife bow to him and called him younger brother. Zhang Fei considers Lü Bu treacherous and advises against taking him in.	吕布为曹操所败，东奔徐州投刘备。吕布对刘备甚为恭敬，称“我与卿同边地人也”，请入帐中，令其妻拜见，呼刘备为弟。张飞认为吕布反复无常，不可收留。
+9d7214c1	Take him in and station him at Xiaopei	收留吕布，使屯小沛
+ce990d03	Lü Bu gives up his remaining land in Yan (now without a master) and moves to Xiaopei	吕布放弃兖州余地（归于无主），移屯小沛
+a82e3e34	Lü Bu Favor +20	与吕布好感 +20
+a1b935ce	May lead to trouble later	日后可能生变
+cf0830b8	Provide money and grain and ask him to go elsewhere	赠以钱粮，请其另投他处
+67c1746c	Grain −50, Coin −50	粮 −50，钱 −50
+d085ad3c	Favor with Lü Bu +10; he stays in Yan	吕布好感 +10，仍在兖州
+ce8a741d	Turn him away	拒而不纳
+aa5c5d58	Lü Bu Favor −30	吕布好感 −30
+4f62df23	Zhang Fei's Loyalty +8	张飞忠诚 +8
+41518f1a	Lü Bu flees east; Liu Bei stations him at Xiaopei	吕布东奔，刘备使屯小沛
+ebcb6728	Lü Bu Joins Liu Bei	吕布投刘备
+c5f7a1ac	Defeated by Cao Cao, Lü Bu fled east to Xu Province. Liu Bei took him in and stationed him at Xiaopei.	吕布为曹操所败，东奔徐州。刘备收留吕布，使其屯驻小沛。
+fae4af3b	Trouble at Xiapi	下邳之变
+fc84a004	{0}{1} has been left to guard Xiapi. Cao Bao, Chancellor of Xiapi, quarreled with Zhang Fei and was killed, and the city is in turmoil. Yuan Shu has written to Lü Bu, urging him to seize Xiapi and promising him grain.	{0}{1}留守下邳。下邳相曹豹与张飞不和而被杀，城中大乱。袁术致书吕布，劝其袭取下邳，并许以军粮。
+97fa4962	Yuan Shu has attacked, and Liu Bei is facing him at Xuyi and Huaiyin.	袁术来攻，刘备领兵在盱眙、淮阴迎战，
+ad943671	Liu Bei is away on campaign.	刘备领兵出征，
+cf886631	Trust Zhang Fei and continue the campaign	信任张飞，不予回师
+da0fed46	{0}: Lü Bu seizes Xiapi (a larger garrison makes this less likely)	{0}可能：吕布袭取下邳一城（城中驻军越多越安稳）
+5789e581	If nothing happens, Zhang Fei Loyalty +10	若无事，张飞忠诚 +10
+c51773c6	Put Chen Deng in charge and recall Zhang Fei to the army	改由陈登守城，召张飞随军
+3393e541	Lü Bu still has a 20% chance of success	吕布仍有两成可能得手
+0516fa97	Zhang Fei's Loyalty −10, main body morale +5	张飞忠诚 −10，主力士气 +5
+79b2f2ae	Send troops back to Xiapi (alternate history)	分兵回守下邳（架空）
+49b41cd8	Lü Bu abandons the attempt	吕布放弃袭取
+6faca240	Morale −15 in the largest army at the front	前线最大一支军团士气 −15
+fcd27405	Lü Bu seizes Xiapi; Liu Bei falls back to Xiaopei	吕布袭取下邳，刘备还屯小沛
+2c1c9ec8	Lü Bu Takes Xiapi	吕布夺下邳
+e151dadb	While Liu Bei was holding off Yuan Shu along the Huai, Zhang Fei quarreled at Xiapi with its chancellor, Cao Bao. Lü Bu seized the city and captured Liu Bei's wife and children. Liu Bei withdrew to Xiaopei and made peace with Lü Bu.	刘备在淮河一带抵御袁术，张飞守下邳，与下邳相曹豹相争。吕布乘虚袭取下邳，俘获刘备妻子。刘备退守小沛，与吕布议和。
+69de1786	Shooting the Halberd at the Camp Gate	辕门射戟
+f9fc9d2d	Lü Bu shoots the halberd at the camp gate and lifts the siege of Liu Bei	吕布辕门射戟，解刘备之围
+a64bb6de	Yuan Shu sent Ji Ling and others with thirty thousand foot and horse against Liu Bei at Xiaopei. Lü Bu mediated. He planted a halberd at the camp gate and said: “Watch me shoot at the small blade of the halberd. If I hit it with one arrow, withdraw; if I miss, stay and fight.” He hit it, the generals declared “The general has the might of Heaven,” and both sides withdrew the next day.	袁术遣纪灵等率步骑三万攻刘备于小沛。吕布出面调停，于营门立戟，称：“诸君观布射戟小支，一发中者诸君当解去，不中可留决斗。”一箭中之，诸将皆称“将军天威也”，次日各自罢兵。
+a00de607	Yuan Shu and Liu Bei make peace (truce for 8 seasons)	袁术与刘备罢兵（停战 8 季）
+0528a2db	The Death of Zhang Ji	张济之死
+268d9df9	is struck by a stray arrow and dies	中流矢而死
+cc4555c6	Zhang Ji is killed by a stray arrow; his nephew Zhang Xiu takes over his men and holds Wancheng	张济中流矢死，从子张绣领其众，屯宛城
+1a589936	Zhang Xiu Holds Wan	张绣据宛
+0910ab6b	Zhang Ji led his troops from Guanzhong into Jing Province and was killed by a stray arrow while attacking Rang. His nephew Zhang Xiu took over his men, holds Wancheng in alliance with Liu Biao, and relies on Jia Xu for counsel.	张济自关中率军入荆州，攻穰城时中流矢而死。其侄张绣接管部众，屯驻宛城，与刘表联合，以贾诩为谋主。
+e8654890	Wancheng	宛城
+a2ef58e6	Cao Cao marched south against Zhang Xiu, who surrendered when the army reached the Yu River. Zhang Ji's widow, Lady Zou, is in the city. Cao Cao has also given gold to Zhang Xiu's trusted officer Hu Che'er, and Zhang Xiu, on hearing of it, has grown suspicious. {0}	曹操南征张绣，军至淯水，张绣率众投降。张济遗孀邹氏在城中；曹操又以金结交张绣亲将胡车儿，张绣闻讯，疑惧不安。{0}
+0694620c	Jia Xu is in Zhang Xiu's service.	贾诩在张绣幕下。
+f1fcd301	Take Zhang Ji's widow, Lady Zou	纳张济之妻邹氏
+3a7ea236	70% chance: Zhang Xiu attacks by night; Dian Wei dies at the camp gate, Cao Ang dies after giving his father his horse, the main body loses 30%, Prestige −10	七成可能：张绣夜袭，典韦战死于营门，曹昂让马救父而死，主力折损三成，名望 −10
+ca62bc0a	30% chance: Zhang Xiu submits and becomes a vassal	三成可能：张绣归附，成为附庸
+cf85f3c9	Enforce discipline and treat Zhang Xiu generously	严整军纪，厚待张绣
+6a5e8d82	60% chance: Zhang Xiu submits and becomes a vassal	胜算六成：张绣归附，成为附庸
+170af760	40% chance: Jia Xu persuades Zhang Xiu to rebel; the main body loses 20%	四成可能：贾诩劝张绣复叛，主力折损两成
+21c5dd32	Zhang Xiu surrenders to {0}	张绣降{0}
+0c4d3d0e	Zhang Xiu Surrenders	张绣归降
+969f6392	{0} marches south, and Zhang Xiu surrenders with all his men.	{0}南征，张绣举众归降。
+43b0067f	dies fighting at the camp gate	死战于营门
+13eb7490	gives his father his horse and dies at Wancheng	让马救父，战死于宛城
+a8f35ef8	Zhang Xiu rebels again and strikes Cao's camp at Wancheng by night	张绣复叛，夜袭曹营于宛城
+8b608132	Cao Cao marched south against Zhang Xiu, who surrendered, then rebelled and attacked the camp by night on Jia Xu's plan. Dian Wei died defending the camp gate, and Cao Cao's eldest son Cao Ang was killed after giving his father his horse. Cao Cao escaped.	曹操南征张绣，张绣降而复叛，用贾诩之计夜袭曹营。典韦死守营门；曹操长子曹昂以马让父，战死；曹操脱身。
+16bb8ccf	Proclaiming the Throne	称帝
+0374ba06	{0}Yuan Shu believes that the prophecy “He who replaces Han will be the high one by the road” refers to himself and intends to claim the throne. His registrar Yan Xiang objects: “From Hou Ji to King Wen, the Zhou accumulated virtue and merit until they held two-thirds of the realm, and still they served the Yin. Your family has been illustrious for generations but does not equal the Zhou, and the Han, though weak, is not as cruel as Zhou of Yin.”	{0}袁术认为谶语“代汉者，当涂高也”应于自身，有意称帝。主簿阎象进谏：“昔周自后稷至于文王，积德累功，三分天下有其二，犹服事殷。明公虽奕世克昌，未若有周之盛，汉室虽微，未若殷纣之暴也。”
+c6553770	Yuan Shu now holds the Imperial Seal.	传国玉玺现归袁术。
+950cddb8	Take the throne and name the dynasty Zhong	即皇帝位，国号仲
+f4dafef4	Claiming the throne: Legitimacy −30, Favor −30 with every house	称帝：大义 −30，各家好感 −30
+cbd82a96	Any house may declare war to “punish a usurper”	各家可以“讨伐僭逆”为由宣战
+5c863298	Allies may break off relations	盟友可能绝交
+5fde0ed4	Accept Yan Xiang's advice	从阎象之谏
+6b0a198b	{0} breaks with Yuan Shu	{0}与袁术绝交
+5d2d6e1c	Yuan Shu usurps the throne at Shouchun and names his dynasty Zhong	袁术僭号称帝于寿春，国号仲
+ce182335	Yuan Shu Proclaims Himself Emperor	袁术称帝
+09dbadf7	Taking the prophecy “He who replaces Han will be the high one by the road” as referring to himself, and holding the Imperial Seal, Yuan Shu has claimed the throne at Shouchun under the dynastic name Zhong, appointed a full court and sacrificed to Heaven and Earth. Hundreds of palace women wear fine silk while his soldiers go hungry and famine rages between the Yangtze and the Huai. Sun Ce has broken with him.	袁术以谶语“代汉者，当涂高也”应于自身，又得传国玉玺，遂于寿春称帝，国号仲，置百官，郊祀天地。后宫数百人皆服绮縠，士卒冻馁，江淮之间人民相食。孙策与之绝交。
+ba7d41ff	May declare war on Yuan Shu as “Punishing a usurper”	可以“讨伐僭逆”为由向袁术宣战
+5dfd523e	The Death of Yuan Shu	袁术之死
+9750c099	coughs blood and dies	呕血而死
+0bc38ea2	Deserted by his followers, Yuan Shu dies vomiting blood, and the cities south of the Huai are left to themselves	袁术众叛亲离，呕血而死，淮南诸城各自为守
+20a5de6f	After claiming the throne, Yuan Shu grew more extravagant and his followers deserted him. He tried to go north to Yuan Tan, found the road blocked and turned back toward Shouchun. At Jiangting he asked for honey water and there was none. “Has Yuan Shu come to this?” he exclaimed, and he died vomiting blood. {0} The cities south of the Huai are without a master.	袁术称帝后奢侈日甚，部众离散。袁术欲北上投奔袁谭，道路受阻，退还寿春，至江亭求蜜浆而不得，叹曰：“袁术至于此乎！”呕血斗余而死。{0}淮南诸城归于无主。
+a6e6fdfc	His followers took his wife and children to Liu Xun, Administrator of Lujiang.	部曲奉其妻子投奔庐江太守刘勋，
+42419803	The cities south of the Huai are without a master: the commanderies nearby are claimed	淮南诸城无主：已宣称邻近郡县
+6715f40f	The Drowned City	水淹孤城
+08a1268a	Lü Bu {0}is allied with Yuan Shu and a constant threat on the border. Cao Cao has led the army in person and besieged {1}, where Lü Bu has withdrawn after several defeats. The city is strong, the troops are exhausted, and Cao Cao considers returning. Xun You and Guo Jia point out that Lü Bu is brave but no strategist and has lost three battles, and propose diverting the river to flood the city.	吕布{0}与袁术联合，屡为边患。曹操亲征，围{1}，吕布屡败而退守。城坚难下，士卒疲敝，曹操有意还师。荀攸、郭嘉认为吕布勇而无谋，三战皆北，锐气已衰，建议引河水灌城。
+8826fe71	has attacked Liu Bei at Xiaopei again,	再攻刘备于小沛，
+543f3030	Flood the city	引水灌城
+c4c6090e	War with Lü Bu (if not already at war)	与吕布开战（若未开战）
+cd4789e0	80% chance: Hou Cheng, Song Xian and Wei Xu surrender the city and Lü Bu is captured; gain this city, while the others are left without a master	八成把握：侯成、宋宪、魏续开城投降，吕布被擒，得此一城；其余各城归于无主
+ca0a0a25	City population −2; on failure main body morale −20	城中人口 −2；若失败，主力士气 −20
+cea9053f	Shoot letters into the city offering rewards to his officers	射书入城，悬赏诱降其将
+e1676c07	Coin −100, war with Lü Bu	钱 −100，与吕布开战
+96579a3b	One or two officers such as Zhang Liao defect; morale of Lü Bu's garrison −25	张辽等一二将来归，吕布守军士气 −25
+45ea6053	Withdraw the exhausted army	士卒疲敝，还师
+573cb07e	Morale +10 across the army, Grain +40	全军士气 +10，粮 +40
+35e5262b	{0} comes out and surrenders	{0}出降
+09842cce	Cao Cao besieges Lü Bu without success	曹操围吕布不克
+4a858295	Cao Cao floods the city; Lü Bu's officers surrender and he is captured	曹操引水灌城，吕布部将开城出降，吕布被擒
+150094f3	The Flooding of Xiapi	水淹下邳
+b6d54ece	Cao Cao diverted the river to flood the city. After more than a month Lü Bu's officers Hou Cheng, Song Xian and Wei Xu bound Chen Gong and surrendered with their men. Lü Bu climbed the White Gate Tower, saw how closely he was surrounded, and gave himself up.	曹操引河水灌城。月余，吕布部将侯成、宋宪、魏续缚陈宫，率众出降。吕布登白门楼，见围急，遂降。
+a5830fd8	The White Gate Tower	白门楼
+2f42c38d	Lü Bu has been captured and brought in bonds to the White Gate Tower. He tells Cao Cao: “I was your only real concern, and now I have submitted. With you commanding the foot and me the horse, the realm can easily be pacified.” {0}	吕布兵败被擒，缚至白门楼下，对曹操称：“明公所患不过于布，今已服矣，天下不足忧。明公将步，令布将骑，则天下不足定也。”{0}
+9f65ad2b	Liu Bei remarks: “Have you not seen how he served Ding Yuan and Dong Zhuo?” Lü Bu points at him and says: “This one is the least to be trusted.”	刘备进言：“明公不见布之事丁建阳及董太师乎！”吕布指刘备称：“是儿最叵信者。”
+b5bb8bfa	Have Lü Bu strangled	缢杀吕布
+59fa9f75	Lü Bu dies	吕布身死
+1348abad	Chen Gong and Gao Shun refuse to surrender and are executed	陈宫、高顺不降，就刑
+d5533506	Zhang Liao can be recruited	张辽可招降
+119429f6	Release him and give him command of the cavalry	释其缚，令统骑兵
+40b1bd5c	Lü Bu submits: very low Loyalty and ambitious	吕布归降：忠诚极低，怀有野心
+2fc5cdcd	Prestige −5, Legitimacy −5	名望 −5，大义 −5
+3929f90f	Zhang Liao submits with him	张辽随之归降
+da659f57	{0} unties Lü Bu and makes him a cavalry general	{0}释吕布之缚，用为骑将
+6aba96ba	refuses to surrender and is executed	不降，就刑
+a66e0955	Strangled at the White Gate Tower	缢杀于白门楼
+f61d5e55	Lü Bu, Chen Gong and Gao Shun die at the White Gate Tower	吕布、陈宫、高顺死于白门楼
+54c5e335	Lü Bu was captured and brought in bonds to the White Gate Tower. He offered to surrender and command the cavalry for {0}, but was refused and strangled. Chen Gong and Gao Shun died without surrendering, and Zhang Liao submitted.	吕布兵败被擒，缚至白门楼下，请降并愿为{0}统领骑兵，未获允许，被缢杀。陈宫、高顺不降而死，张辽归降。
+cb5d32d1	Gongsun Zan has withdrawn to Yijing, where he has built a thousand towers and stored three million measures of grain. His son Gongsun Xu has asked Zhang Yan of the Black Mountains for help, but the messenger was intercepted by Yuan Shao. Yuan Shao has surrounded the fortress and is digging tunnels under the towers, propping them with timber and burning the props to bring them down.	公孙瓒退守易京，筑楼橹千计，积谷三百万斛。其子公孙续向黑山张燕求援，密使为袁绍军截获。袁绍四面合围，掘地道至楼下，以木柱支撑，再焚柱使楼倾倒，逐步进逼中京。
+782b4c3b	Continue the tunnels and storm Yijing	掘地道，攻易京
+ebcab4a3	Gongsun Zan burns himself to death; gain his seat and its country	公孙瓒自焚而死，得其治所一带
+747255b3	The main body loses 10%, Prestige +15	主力折损一成，名望 +15
+a65c521f	The other cities are left without a master: claim them; Overtures in You Province are more likely to succeed for three years	其余各城归于无主：宣称其地，三年内在幽州招抚更易成
+47b5368e	Offer to spare his life if he surrenders	遣使劝降，许以不死
+774084bd	30% chance: Gongsun Zan submits and becomes a vassal	三成可能：公孙瓒称臣，成为附庸
+1490ce89	If he refuses: his officers lose heart, Loyalty −15	若不从：其部将离心，忠诚 −15
+f2b915b0	Surround the fortress and starve it out	围而不攻，待其粮尽
+40610a3e	Gongsun Zan's stored Grain halved, morale −15 across his army	公孙瓒存粮减半，全军士气 −15
+364eba4f	sets himself alight at Yijing	于易京引火自焚
+feb79262	Yuan Shao breaks Yijing, and Gongsun Zan burns himself to death	袁绍破易京，公孙瓒自焚
+f58754c9	The Battle of Yijing	易京之战
+0906731a	Yuan Shao besieged Yijing and destroyed its towers by tunneling and fire. Certain of defeat, Gongsun Zan killed his sisters, wife and children and burned himself to death. The commanderies of You are without a master and waiting on events.	袁绍围攻易京，掘地道焚毁楼橹。公孙瓒自知必败，杀其姊妹妻子，引火自焚。幽州诸郡归于无主，各自观望。
+5a6fdd23	Courting Zhang Xiu	招揽张绣
+f98c7e8e	Yuan Shao and Cao Cao face each other, and both have sent envoys to win over Zhang Xiu at Wancheng. Jia Xu holds that the side with fewer men will value them more, and that a leader with ambitions for the realm can set aside a private grudge. {0}	袁绍与曹操相持，双方均遣使招揽宛城张绣。贾诩认为，兵少者更重来附之众，有志天下者能释私怨。{0}
+46b5481d	Cao Cao lost his son Cao Ang in the fighting at Wancheng, and his officers are waiting for his decision.	曹操之子曹昂死于宛城之役，部将均在等候曹操表态。
+9cc8d65a	Our envoy has also reached Wancheng and been received by Jia Xu.	本方使者亦已抵达宛城，由贾诩接待。
+3f61be19	Treat him with courtesy and arrange a marriage	以礼相待，约为姻亲
+cbc3e67b	70% chance: Zhang Xiu submits and becomes a vassal	七成把握：张绣归附，成为附庸
+0be25f1e	Promise him high office and rich pay	许以高官厚禄
+adda61a0	Coin −160, Prestige +3	钱 −160，名望 +3
+2d5bf9d8	50% chance: Zhang Xiu submits and becomes a vassal	五成把握：张绣归附，成为附庸
+3a2456e7	Make no offer to a man who changes sides	其人反复，不予招揽
+871ed0f0	Zhang Xiu will probably join another side	张绣很可能归附他方
+3c22d501	On Jia Xu's advice, Zhang Xiu submits to {0}	张绣用贾诩之计，归附{0}
+36e91e99	Yuan Shao sent an envoy to recruit Zhang Xiu, and Jia Xu answered in front of all: “Go back and give Yuan Shao our thanks. If he cannot make room for his own brother, can he make room for the leading men of the realm?” Zhang Xiu followed his advice and submitted to {0}.	袁绍遣使招揽张绣，贾诩当众答复使者：“归谢袁本初，兄弟不能相容，而能容天下国士乎？”张绣从其言，率众归附{0}。
+dbc0b40d	Marching South on Xu	南征许都
+b7aca421	{0}Yuan Shao holds the north and has selected one hundred thousand men and ten thousand horses for an attack on Xu. Ju Shou recommends reporting the victory to the throne, resting the people, advancing to Liyang and working gradually south of the river, which would decide matters within three years. Guo Tu and Shen Pei reply: “With your divine prowess and the strong forces of the north, defeating Cao Cao is as easy as turning over a hand.” Chen Lin has drafted the proclamation against Cao Cao.	{0}袁绍据有河北，选精兵十万、战马万匹，准备进攻许都。沮授主张先遣使报捷，务农逸民，进屯黎阳，“渐营河南”，三年可定。郭图、审配则认为：“今以明公之神武，连河朔之强众，以伐曹操，其势譬若覆手。”陈琳已写就讨曹檄文。
+76cc4cbb	With Gongsun Zan eliminated,	公孙瓒已灭，
+5bf1d42c	March south with the full army	尽起大军，南下决战
+eaa8c4ab	Cao Cao entrenches at Guandu: defense +15% (8 seasons)	曹操屯兵官渡：守方 +15%（8 季）
+77d80702	Adopt Ju Shou's gradual strategy (alternate history)	从沮授持久之策（架空）
+6a98c820	No war for now	暂不开战
+5f25081b	Rest for the people: Grain +15% (12 seasons)	休养民力：粮 +15%（12 季）
+a789796f	Ju Shou Loyalty +10	沮授忠诚 +10
+c0a28377	Farming and rest for the people	务农逸民
+93ec309a	Entrenched at Guandu	屯兵官渡
+8006ab6e	Yuan Shao issues his proclamation against Cao and marches south	袁绍发檄讨曹，大军南下
+a2fff6f4	Yuan Shao Marches South	袁绍南征
+6694cc67	Yuan Shao has selected one hundred thousand men and ten thousand horses to attack Xu, and Chen Lin has written a proclamation listing Cao Cao's offenses. Cao Cao has advanced to Liyang and sent troops to hold Guandu against him.	袁绍选精兵十万、战马万匹，准备进攻许都，陈琳作檄文历数曹操罪状。曹操进军黎阳，分兵守官渡，与袁绍相持。
+59a5b198	{0} entrenches at Guandu: defense +15% (8 seasons)	{0}屯兵官渡：守方 +15%（8 季）
+80397d26	Heroes Discussed Over Warm Wine	煮酒论英雄
+cc29bb14	{0}Cao Cao has invited Liu Bei to drink and discuss the leading men of the age. Liu Bei named Yuan Shu, Yuan Shao, Liu Biao and Sun Ce, and Cao Cao dismissed them all: “The only heroes in the realm today are you and I. Men like Yuan Shao do not count.” Liu Bei dropped his chopsticks just as thunder sounded.	{0}曹操邀刘备饮酒，论及当世人物，刘备举袁术、袁绍、刘表、孙策等，曹操均不以为然，称：“今天下英雄，唯使君与操耳。本初之徒，不足数也。”刘备闻言失箸，适逢雷声大作。
+22fc96f0	A dependent of Cao Cao, Liu Bei grows vegetables in his garden to avoid suspicion.	刘备依附曹操，在后园种菜，以避猜忌。
+6ea6a041	Liu Bei has come to Xu to attend the emperor, and Cao Cao receives him with great courtesy.	刘备入许都朝见天子，曹操以厚礼相待。
+59dd5ff3	Blame the thunder: “The sage said that one's countenance should change at sudden thunder, and with good reason”	以闻雷失惊掩饰：“圣人云‘迅雷风烈必变’，良有以也”
+aeef7a61	The excuse succeeds: Cao Cao is no longer suspicious	掩饰成功：曹操不再起疑
+6651a1fa	Accept the praise calmly	坦然受之
+18416368	Cao Cao becomes wary: Favor −20	曹操心生忌惮：好感 −20
+97a34d2f	Cao Cao and Liu Bei discuss heroes over plum wine	曹操与刘备青梅煮酒论英雄
+3ff0e3a0	Cao Cao invited Liu Bei to drink and discuss the leading men of the age, and said: “The only heroes in the realm today are you and I.” Liu Bei dropped his chopsticks just as thunder sounded. He calmly picked them up and remarked: “To think that a clap of thunder can have such force!”	曹操邀刘备饮酒，论及当世人物，称：“今天下英雄，唯使君与操耳。”刘备闻言失箸，适逢雷声大作，从容拾起，答称：“一震之威，乃可至于此也！”
+38edd9e9	The Edict in the Girdle	衣带诏
+75cde677	Dong Cheng, General of Chariots and Cavalry, claims to have received a secret edict in a girdle from the emperor, ordering the death of Cao Cao. He is plotting with Chong Ji, Colonel of the Changshui, the generals Wu Zilan and Wang Zifu, and others, and has invited us to take part.	车骑将军董承自称受天子衣带中密诏，令诛曹操，与长水校尉种辑、将军吴子兰、王子服等合谋，并邀请本方参与。
+a9ba9356	Accept the edict and move against the traitor	受诏讨贼
+fecb8604	War with Cao Cao: Legitimacy +10	与曹操开战：大义 +10
+77925181	If a vassal of Cao Cao, become independent	若为曹操附庸，则就此自立
+e8ea14d0	Dong Cheng and the others will probably be discovered and killed	董承等很可能事泄被杀
+06d7facb	is executed when the plot leaks, and three generations of kin with him	谋泄被诛，夷三族
+a1210b1e	Dong Cheng plots Cao Cao's death with the Edict in the Girdle, and Liu Bei rises to answer	董承受衣带诏谋诛曹操，刘备起兵响应
+b22303cd	Dong Cheng, General of Chariots and Cavalry, claimed to have received a secret edict in a girdle from the emperor and plotted Cao Cao's death with Chong Ji, Wu Zilan, Wang Zifu and {0}. {1}{2} has risen against Cao Cao.	车骑将军董承自称受天子衣带中密诏，与种辑、吴子兰、王子服及{0}合谋诛杀曹操。{1}{2}起兵反曹。
+c7c7a0f2	The plot was discovered, and Dong Cheng and the others were executed with their families.	事泄，董承等被夷三族。

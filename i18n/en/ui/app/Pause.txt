@@ -1,0 +1,17 @@
+b19e30fa	{0} · {1} · {2} {3} · Season {4}	{0} · {1} · {2}{3} · 第 {4} 季
+23aa7134	Back to the campaign	返回游戏
+7cde9c20	Lessons	课目表
+121dedea	Choose another lesson	选择其他课目
+fa504dc4	Restart lesson	重做本课
+40e191bd	Saves	存档
+8c3d249a	Save and load by hand	手动存档与读档
+cf7c501a	The present campaign is saved	当前战役已存档
+e014b084	Back one season	回到上季
+b2e083d0	Early {0}	{0}初
+265d72a5	Annals	典籍
+a9fdf8f7	Leave the tutorial	退出教程
+8b468701	Progress is kept	进度已保留
+cad5bc09	Saved automatically	已自动存档
+96d8338a	Abandon it for good?	确定放弃？
+8d0a0591	Ends this campaign. Saves in the book of saves are kept.	结束当前战役，存档簿中的存档保留
+f9e1958b	Abandon this campaign	放弃本局

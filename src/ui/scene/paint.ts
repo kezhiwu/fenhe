@@ -1,6 +1,6 @@
 // 城池画面里不动的那一层：铺地、修路、摆贴图、种树、按月份调色。月份、等级、工期有变才重画一次。
-import type { BldId, County } from '../../engine/types';
-import { BIG, CELL, CV, GROVES, POS, RATIO, ROADS, SLOTS, SLOT_W, WORLD, cityTile, groundOf, isSnow, landTile, seeded, sizeOf, smooth, type Style } from './layout';
+import type { BldId, County } from '../../engine/core/types';
+import { BIG, CELL, cityTile, CV, groundOf, GROVES, isSnow, landTile, POS, RATIO, ROADS, seeded, sizeOf, SLOT_W, SLOTS, smooth, type Style, WORLD } from './layout';
 import { AT, MASK, SPR, WATER } from './tiles.gen';
 
 // —— 载图 ——

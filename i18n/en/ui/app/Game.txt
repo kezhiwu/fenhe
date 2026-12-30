@@ -1,0 +1,5 @@
+7258cbce	{0} begins. {1}See the report	入{0}。{1}看季报
+52368da4	{0} works finished.	营建落成{0}处。
+ec56ec03	The save could not be written, possibly because storage is full. Keep the game open until space has been cleared.	存档写入失败，可能因存储空间不足。清理空间之前请保持游戏开启。
+ac012799	Saving works again.	存档已恢复正常。
+aa0fb722	{0} matters waiting	{0} 件待决

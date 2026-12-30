@@ -1,0 +1,111 @@
+6186c74e	Opening a City	打开城池
+fc37e398	Grain, Coin, Manpower and Learning all come from cities. This lesson explains the city panel, how to build, and the appointment of Administrators.	粮、钱、兵源与学均出自城池。本课讲解城池面板的内容、营建的方法，以及太守的任用。
+c4df8fcc	The first figure is the present [[pop|Population]], the second the limit. More people work more land and bring in more tax and Manpower. Population grows each month while Grain is in surplus, and granaries raise the limit.	前为现有[[pop|人口]]，后为上限。人口越多，可耕之地、赋税与兵源越多。余粮充足时人口逐月增长，修建粮仓可提高上限。
+32fa944e	[[order|Support]] runs from 0 to 100 and depends on Legitimacy, the Administrator, edicts and other factors. Below 30, output falls sharply and enemies can scheme to turn the city.	[[order|民心]]取值 0 至 100，取决于大义、太守与政令等。低于 30 时产出大减，敌国可施计策反。
+927a1495	The [[garrison|garrison]] is stationed in the city for good. It grows with Population and walls, and holds the city when no army is present.	[[garrison|守备]]为常驻城中的兵力，随人口与城墙增加。军团不在城中时，由守备守城。
+c842981a	Plots around the City	城郊地块
+56ff66b9	The city itself is in the center, with six [[tiles|plots]] of different terrain around it. A round “+” mark shows where something can be built, and the larger mark shows the best place at present.	中央为城内，四周六块为城外的[[tiles|地块]]，地形各异。带「＋」的圆标为可以营建之处，较大的圆标为当前最宜营建之处。
+c268def0	Selecting a Plot	选取地块
+d8532697	Click the marked forest in the picture.	点击图中标出的林地。
+5af81683	When a plot is selected, its terrain, its monthly yield and the ways it can be developed are listed below.	选中地块后，下方列出该地的地形、每月所产，以及可以开垦的种类。
+5e437be1	Building Projects	营建项目
+14dd882f	Each card is a [[build|project]]. It shows the monthly gain when finished, the time needed and the present level. Hovering over a card, or holding it, shows its purpose and the Works required.	每张卡片为一个[[build|营建]]项目，列有建成后每月所增、预计工期与现有等级。在卡片上停留或长按，可查看用途与所需之工。
+82c6745f	Starting Work	安排动工
+ac25d28a	Click the marked plain in the picture.	点击图中标出的平原。
+944f2334	Click the project marked “Best.”	点击标有「最宜」的项目。
+c054496d	“Best” is judged by terrain, Population and present output. Clicking the card starts the work. Farmland and city buildings use only the city's own [[prod|Works]] and cost no Coin.	「最宜」依地形、人口与现有产出评定。点击卡片即行动工。开垦与城建只用本城之[[prod|工]]，不另花钱。
+6153474b	The Building Queue	营建队列
+8e48f715	Projects are listed here with the time remaining. A city works on one project at a time while the others wait their turn, up to three in all.	动工的项目列于此处，注明尚需多久。一城同时施工一项，其余依次排队，最多三项。
+2cd82e20	Buildings inside the City	城内建筑
+b3c0c82c	Click the city in the center of the picture.	点击图中央的城池。
+3b968c7e	Click “Granary” to add it to the queue.	点击「粮仓」，排入队列。
+1ae427a3	Walls, barracks, markets, granaries, academies and offices can be built inside the city. They raise the garrison, Manpower, Coin, the Population limit, Learning and Support respectively.	城内可建城墙、军营、市坊、粮仓、学宫与官署，分别增加守备、兵源、钱、人口上限、学与民心。
+ca7f654c	Withdrawing a Project	撤下项目
+d3447587	Click the “×” at the right end of the second project.	点击第二项右端的「×」。
+48d7837c	A project can be withdrawn from the queue at any time, and those behind it move up.	队列中的项目可随时撤下，后面的项目依次补上。
+afd36637	Click “Hurry it.”	点击「赶工」。
+c6101dd5	Coin can finish the current project at once. The cost depends on the Works remaining.	花钱可使当前项目即刻完工，费用取决于剩余之工。
+4d631928	Click “Enter the city.”	点击「入城」。
+10614537	This is a full-screen view of the city. The fields and buildings shown are those actually developed and built.	全屏查看此城。画面中的田地与建筑，均与实际开垦和营建一致。
+8e0b6f28	Building can also be ordered by selecting plots here. The [[tier|rank]] of the city rises as development and building reach certain levels.	在此处点选地块，同样可以安排营建。开垦与营建达到一定级数后，城池的[[tier|等第]]随之提升。
+f45ae940	Appointing an Administrator	任命太守
+e023b752	Choose Jian Yong in the “Administrator” row.	在「太守」一栏中选择简雍。
+0987ef9c	An [[governor|Administrator]] is appointed at the seat of the commandery and judged by Politics. Above 10, output and Support rise throughout the commandery, and below 10 they fall. An office building makes the effect half as large again.	[[governor|太守]]于郡治任命，以「政」为准：高于 10 则全郡产出与民心上升，低于 10 则下降。建有官署时，加成再增五成。
+e3bccf61	Click “Farming” in the “Entrust” row.	在「托付」一栏中点击「重农」。
+a35f5b95	Once a city is [[tend|entrusted]], the Administrator starts work along the chosen line whenever nothing is being built. Clicking again takes it back.	[[tend|托付]]之后，城中无工程时由太守依所选方针自行动工。再次点击即可收回。
+df0d1722	Going to an Idle City	前往闲置之城
+4e2a0893	Click “To Shanggu.”	点击「去上谷」。
+cf875994	While another city has nothing under construction, a button leading there appears here, so that cities can be dealt with one after another.	尚有城池无工程时，此处显示前往该城的按钮，便于逐城安排。
+12374223	Click “Relief.”	点击「赈济」。
+d5259e48	Support in Shanggu is only 40. [[relief|Relief]] costs 400,000 bushels of Grain and raises Support by 15 at once, once a season in each city.	上谷民心仅 40。[[relief|赈济]]费粮 40 万斛，民心立即 +15，每城每季一次。
+315a2b4b	Click “Settle people.”	点击「募民」。
+511191e8	[[settle|Settling people]] costs 800,000 bushels of Grain and 200,000 cash, for Population +100,000. It can be done once every four seasons in the same city, and not when Population is at its limit.	[[settle|募民]]费粮 80 万斛、钱 20 万，人口 +10 万。同一城每四季一次，人口已达上限时不可用。
+592b0781	Selecting a Whole Commandery	选中全郡
+6c1ac053	Click Shanggu on the map again.	再次点击地图上的上谷。
+b1a5b684	A commandery may hold several cities. Clicking a city that is already selected selects its commandery. Double-clicking any city has the same effect.	一郡可辖数城。城池已选中时再次点击，即选中其所在之郡；双击任一城池，效果相同。
+9042d604	Click “Build everywhere at once.”	点击「合郡动工」。
+1e4fa33f	The panel lists the owner, Population, Support and work of every city in the commandery. When all of them belong to one realm, the [[whole_jun|whole commandery]] gains in output and Support.	面板列出郡内各城的归属、人口、民心与工程。一郡各城均归本方时，[[whole_jun|全郡]]产出与民心另有加成。
+eee4d4b9	Waiting for Completion	等待落成
+f3e3728d	Click “Advance” and wait for the market at Juyong Pass to be finished.	点击「推进」，等待居庸关的市坊落成。
+b5d0ce8d	Work goes on as time advances. The map and a notice both show when it is finished. At the end of the month the Grain and Coin of each city come in, and the amounts appear above the city.	工程随时间推进，落成时地图与通知均有提示。月底各城的粮与钱入账，所得数目显示于城池上方。
+f127be8b	The List of Cities	郡县总表
+d9142b21	When there are many cities, they can be viewed together in one list.	城池增多后，可在总表中一并查看。
+931f2dac	The List	总表
+06024f60	Each line is a city, with its Population, Support, surplus Grain, Works, Coin, Learning, Administrator and building. “Idle” means that nothing is under construction, and clicking the line leads there. The income and expenses of the whole realm are above.	每行一城，列有人口、民心、余粮、工、钱、学、太守与营建。标为「闲置」者尚无工程，点击该行即可前往。上方为全境收支。
+92e532b7	Click “Sell grain.”	点击「粜」。
+d598df1a	[[trade_grain|Selling and buying]] exchange Grain and Coin. Selling is advisable when stocks near the [[storage|Storage]] limit, and buying when the armies run short.	[[trade_grain|粜籴]]为粮钱互换：粜为售粮，籴为购粮。存粮接近[[storage|仓储]]上限时宜粜，军粮不足时宜籴。
+22602446	Click “Auto-build.”	点击「自动营建」。
+1a44a991	With [[auto|Auto-build]] on, cities with nothing under construction choose their own work, and surplus Coin hurries it at the end of the season. Clicking again turns it off.	[[auto|自动营建]]开启后，各城无工程时自行安排，季末以余钱赶工。再次点击即可关闭。
+ca9c4c7a	Idle cities and low Support both raise alerts at the upper left.	城池闲置或民心不稳时，左上角均有提醒。
+38f31f4b	Click the “Dealings” tab.	点击「来往」页签。
+ebe95cd2	The People Page	人物页
+ea31c5b9	Generals, Administrators and officials of every kind are drawn from [[char|named people]]. This page lists those in service, the [[office2|offices]] of the realm, notables out of office and captives.	主将、太守与各项职务均由[[char|人物]]担任。麾下文武、[[office2|官职]]、在野名士与俘虏均列于此页。
+c2daf946	The Character Card	人物卡
+c6bedd82	Age is beside the name, with the [[post|post]] below it. CMD, VAL, WIT and POL are the four [[stats|abilities]], Command, Valor, Wit and Politics, [[rating|rated]] out of 20 by one rule. The bar is [[loyalty|Loyalty]], and the mark on it is the value it is moving toward.	姓名之旁为年岁，其下为[[post|职务]]。「统、武、谋、政」为四项[[stats|能力]]，依[[rating|统一规则]]评定，满分 20。长条为[[loyalty|忠诚]]，条上刻度为其趋向值。
+eb5c7bb4	Opening the Full Card	打开名帖
+8a30c050	Click Guan Yu's card.	点击关羽的人物卡。
+07552ce4	The full card has three pages: Person, Ties and Dealings. Clicking a name anywhere in the interface also opens it.	名帖分三页：其人、交情、来往。界面各处的人名，点击后亦可打开名帖。
+cccf91ec	This page lists abilities, temper, traits, origin and kin. [[temper|Temper]] decides likes and dislikes, and can be learned through dealings when unknown. [[traits|Traits]] affect battle, output and Loyalty.	列出能力、性情、特质、出身与亲族。[[temper|性情]]决定其好恶，未详者可经往来得知；[[traits|特质]]影响作战、产出与忠诚。
+df83678c	Click “Ties.”	点击「交情」。
+90d66fa7	[[tie|Ties]] show how the person regards the ruler, with the reason for every item. Friends and rivals are listed below. Two people at odds are best kept out of the same place.	[[tie|交情]]列出其人对主公的看法，每一条均注明缘由；其下为与其亲厚者、有嫌隙者。有嫌隙的两人不宜同任一处。
+d3f809b7	Click “Dealings.”	点击「来往」。
+0f101424	[[deed|Dealings]] are personal approaches made by the ruler. They are either open or secret, and only one of each kind can be under way at a time. A secret investigation may uncover a [[grip|hold]] over the officer.	[[deed|来往]]为主公亲自与其人交往，分公开与暗中两类，每类同时限办一件。暗中打探，可得知其[[grip|把柄]]。
+71d89c31	Choosing to Drink Together	选择对酌
+0a52bb0b	Click “Drink Together.”	点击「对酌」。
+db54a65e	The odds are beside the name. A figure of 8/10 means success about eight times in ten.	名称之下为胜算：八成表示十次之中约有八次成功。
+0d24aa0e	Setting It in Motion	开始办理
+06107b6d	Click the “Drink Together” button at the lower right.	点击右下方的「对酌」按钮。
+e9dce19d	The results of success and failure are on the left. The factors behind the odds, the cost and the days needed are on the right.	左侧为成功与失败的后果，右侧为影响胜算的因素、花费与所需日数。
+25d8c482	“Authority” covers the powers of a ruler over an officer. [[sworn|Sworn brotherhood]], a [[marry|marriage]] into the ruling clan and [[adopt|adoption]] secure lasting attachment, and [[study|study]] raises abilities. [[exile|Banishment]] and a [[execute|death sentence]] cost Legitimacy.	「恩威」为主公之权柄。[[sworn|结义]]、[[marry|许婚]]与收为[[adopt|义子]]使其长期亲附，[[study|劝学]]可增长能力，[[exile|放逐]]与[[execute|赐死]]则折损大义。
+ad9368b7	Closing the Card	合上名帖
+2b9ddf95	Click the “×” to close it.	点击「×」。
+018789e2	Drinking together takes two days. The result comes once time advances.	对酌需二日，时间推进后方见结果。
+726f739a	Click “Reward” on Guan Yu's card.	点击关羽卡片上的「赏」。
+6bc3a0a1	A [[reward|reward]] costs 500,000 cash and gives Loyalty +15 at once, which then fades. It suits people of low Loyalty who must be kept.	[[reward|赏]]费钱 50 万，忠诚立即 +15，此后逐渐回落。宜用于忠诚偏低而急需挽留之人。
+c7108454	Click “Ennoble” on Guan Yu's card.	点击关羽卡片上的「封」。
+16dbe44a	To [[title|ennoble]] costs 120 Prestige and gives Loyalty +25 at once and +15 for good, once for each person.	[[title|封]]费名望 120，忠诚立即 +25，此后长期 +15，每人限一次。
+87e0940c	Click “Summon to office” to the right of Cheng Yu.	点击程昱右侧的「征辟」。
+dccbe59c	Notables out of office can be [[recruit|summoned]] for Prestige and Coin. They appear in the years given by history, and another realm may engage them first.	在野名士尚未出仕，花费名望与钱即可[[recruit|征辟]]。名士依史实年份陆续出现，亦可能先为他方所用。
+71a91fa6	Click “Urge to submit” to the right of Deng Mao.	点击邓茂右侧的「劝降」。
+5b1e6817	Enemy officers taken in battle are [[captive|captives]]. They can be [[persuade|urged to submit]], [[release|released]] or [[behead|beheaded]]. The odds of submission depend on their Loyalty and the realm's Legitimacy.	交战中擒获的敌将为[[captive|俘虏]]，可[[persuade|劝降]]、[[release|释放]]或[[behead|斩首]]。劝降的胜算取决于其忠诚与本方大义。
+9882a51e	Appointing a Strategist	任命军师
+334efa75	Choose Cheng Yu in the “Strategist” row.	在「军师」一栏中选择程昱。
+e7f1775d	A [[advisor|Strategist]] is judged by Wit, and raises attacking Strength and the odds of schemes. The [[steward|Chief Clerk]] in the next row is judged by Politics, and raises Coin income.	[[advisor|军师]]以「谋」为准，提高进攻战力与计策胜算。其旁的[[steward|长史]]以「政」为准，增加钱的收入。
+fe21c8ad	Click “Fill by merit.”	点击「择才补缺」。
+20d25538	Offices differ from realm to realm, and each calls for one ability. “Fill by merit” places suitable people who are [[idle|unemployed]]. Each post can also be filled by hand.	各国官职不同，每职对应一项能力。「择才补缺」自[[idle|赋闲]]人物中选择合适者就任，亦可在各职之下逐一指定。
+00d832c3	Click “Feast the Court.”	点击「宴饮群臣」。
+a0b727c8	A [[feast|feast]] gives Loyalty +8 to everyone in service, once every eight seasons. When many are low, it costs less than rewarding them one by one.	[[feast|宴饮群臣]]使麾下众人忠诚 +8，每八季一次。多人忠诚偏低时，较逐一赏赐更为节省。
+f106bc58	“Household” and “Diplomacy” in the same group are covered in Lessons 11 and 8.	同组的「家室」与「外交」分别见第十一课与第八课。
+e528ba2c	Waiting for the Result	等待结果
+d5adc366	Click “Advance” and wait for the result of drinking together.	点击「推进」，等待对酌的结果。
+9e439d4e	Dealings in progress are listed in “Overview.” The result comes as a notice and is recorded among the ties between the two.	进行中的往来列于「大纲」。结果以通知显示，并记入双方的交情。
+9b3e4f0c	Cities and Building	城池与营建
+56e59b32	Population, Support, garrison and plots	人口、民心、守备与城郊地块
+89332727	Starting, queuing, withdrawing and hurrying work; entering the city	动工、排队、撤下、赶工与入城
+50957a5d	Administrators, entrusted building, relief and settlers	任命太守、托付营建、赈济与募民
+bd130b4d	The list of cities, trade in grain, Auto-build	郡县总表、粜籴与自动营建
+e65f190a	People and Posts	人物与任用
+1bdfdf96	Character cards, Loyalty and the full card	人物卡、忠诚与名帖
+53198bbb	Dealings, rewards, titles and feasts	来往、赏、封与宴饮群臣
+f9e0dcd4	Summoning notables, winning over captives	征辟名士、劝降俘虏
+3825f872	Strategist, Chief Clerk and offices	军师、长史与官职

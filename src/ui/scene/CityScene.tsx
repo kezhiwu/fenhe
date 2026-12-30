@@ -2,20 +2,20 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useLayoutEffect, useMemo, useRef } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
-import { IMPS, TERRAIN } from '../../engine/content';
-import { impMax } from '../../engine/econ';
-import { headway } from '../../engine/tend';
-import { TIERS, tierOf } from '../../engine/tier';
-import type { County, GameState } from '../../engine/types';
-import { addStep, wake } from '../frame';
-import { I, IconPath } from '../icons';
-import { BIG, POS, WORLD, smooth, styleOf, type Pt } from './layout';
-import { centerOf, draw, forget, populate, type Cam, type Life } from './life';
-import { canvas, filesOf, load, lookOf, paint, type Look, type Plate } from './paint';
+import { IMPS, TERRAIN } from '../../engine/core/content';
+import type { County, GameState } from '../../engine/core/types';
+import { impMax } from '../../engine/econ/build';
+import { headway } from '../../engine/econ/tend';
+import { tierOf, TIERS } from '../../engine/econ/tier';
+import { addStep, wake } from '../kit/frame';
+import { I, IconPath } from '../kit/icons';
+import { BIG, POS, type Pt, smooth, styleOf, WORLD } from './layout';
+import { type Cam, centerOf, draw, forget, type Life, populate } from './life';
+import { canvas, filesOf, load, type Look, lookOf, paint, type Plate } from './paint';
 
 /** 角上的小圆：在修（转圈的进度）、能修（加号）、最值得修（金色“宜”） */
 export interface Mark { k: 'busy' | 'can' | 'best'; p?: number }
-export const monthOf = (st: GameState) => ((st.turn - 1) % 4) * 3 + Math.min(2, Math.floor((st.day ?? 45) / 30));
+const monthOf = (st: GameState) => ((st.turn - 1) % 4) * 3 + Math.min(2, Math.floor((st.day ?? 45) / 30));
 
 const still = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 /** 一块地的轮廓：圆角的菱形；城是歪一点的方块 */
@@ -102,7 +102,7 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
 
   useEffect(() => {
     let acc = 0;
-    const off = addStep((t, dt) => {
+    const off = addStep((_t, dt) => {
       if (S.pause) return true;
       // 机器吃力（平均不到二十帧）就把画布收小一档，宁可软一点也不卡
       if (big && !S.job && dt < 0.5) { S.lag += (dt - S.lag) * 0.05; if (++S.frames > 60 && S.lag > 0.05 && S.soft > 0.5) { S.soft *= 0.78; S.frames = 0; S.lag = 0.016; S.resize?.(); } }
@@ -196,5 +196,3 @@ export function CityStage({ children, head, onClose, ...p }: P & { head: Compone
   );
 }
 
-/** 地块里最显眼的名字 */
-export const landName = (c: County, i: number) => TERRAIN[c.tiles[i].t].name;

@@ -1,14 +1,14 @@
 // v0.7：190–200 年史实与演义事件
 import { describe, expect, it } from 'vitest';
-import { buildChars, endTurn, newGame } from '../src/engine/game';
-import { chooseEvent } from '../src/engine/events';
-import { HISTORY191 } from '../src/engine/history191';
-import { HISTORY194 } from '../src/engine/history194';
+import { season } from './help';
 import { scenarioById } from '../src/data/scenarios';
-import { char, countiesOf, turnOf } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
+import type { GameState } from '../src/engine/core/types';
+import { char, countiesOf, turnOf } from '../src/engine/core/util';
+import { HISTORY191 } from '../src/engine/tales/history191';
+import { HISTORY194 } from '../src/engine/tales/history194';
+import { buildChars, newGame } from '../src/engine/game/start';
 
-const run = (st: GameState, until: number) => { while (!st.over && st.turn < until) st = endTurn(st, { aiAll: true }); return st; };
+const run = (st: GameState, until: number) => { while (!st.over && st.turn < until) st = season(st, { aiAll: true }); return st; };
 
 describe('190–200 年事件', () => {
   it('事件 id 不重复，提到的人物都在名册里', () => {
@@ -40,7 +40,7 @@ describe('190–200 年事件', () => {
         const S = st.facs.dong.tree!;
         S.m.renxin = renxin;
         if (st.turn >= turnOf(191, 0) && !('b13' in S.done)) { S.done.b13 = 2; S.order.push('b13'); }
-        st = endTurn(st); st.pending = []; st.over = undefined;
+        st = season(st); st.pending = []; st.over = undefined;
       }
       return st;
     };

@@ -1,8 +1,8 @@
 // 郡下面的县城、关隘、营垒，以及边地部族。经纬度是大致位置，人口是游戏单位。
 // 县城、关隘和营垒属于所在的郡；owner 不填就跟郡治同属一家。
 
-export type XianKind = 'xian' | 'pass' | 'fort';
-export type XianRow = [id: string, name: string, jun: string, lon: number, lat: number, pop: number, kind: XianKind, owner?: string | null, note?: string];
+type XianKind = 'xian' | 'pass' | 'fort';
+type XianRow = [id: string, name: string, jun: string, lon: number, lat: number, pop: number, kind: XianKind, owner?: string | null, note?: string];
 
 export const XIAN: XianRow[] = [
   // 司隶

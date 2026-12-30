@@ -1,0 +1,17 @@
+212e32ab	The imperial court and rebel hosts have no great clans.	朝廷与义军不设世家豪族。
+4391737b	The great clans are settled from next season on.	世家豪族自下季开始结算。
+5be321f3	Influence	影响
+be1d50cc	No unrest	暂无动向
+23cd3076	{0} {1}	{0}人{1}
+e392eed6	No officer has this background	麾下无此出身的人物
+3ff95d00	Favor +{0}, once every four seasons	好感 +{0}，四季一次
+d1883b03	{0}. Favor −{1}; requires Favor of 0 or more.	{0}。好感 −{1}，须好感 0 以上。
+aa2e2b20	Restrain	抑制
+d146911f	Legitimacy −{0}, Influence −40% ({1} seasons), Favor −25.	大义 −{0}，影响 −40%（{1}季），好感 −25。
+00c0835d	Each edict costs {0}; edicts of the same kind cannot be changed again for {1} seasons	推行一项花钱 {0}，{1}季内同类不得再改
+b13a33cc	In force {0}%	推行 {0}%
+41fb42f8	years on	年后
+d818880c	{0}	{0} 年
+940e9cb2	{0} influence {1}{2}%	{0}影响{1}{2}%
+bda28808	Enact	推行
+6acc326f	Enact {0}	推行{0}

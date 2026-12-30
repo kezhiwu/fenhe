@@ -1,18 +1,17 @@
 // 花括号里的代号：固定写法说不清的那几样效果。能用固定写法说的，花括号里直接写另一句固定写法。
 import { SITE_BY_ID } from '../../data/sites';
-import { goalOf } from '../abroad/parse';
-import { makeWar } from '../evkit';
-import { makeAlliance } from '../diplo';
-import { breakUp, enlist, raise, spawnArmy, transfer } from '../factions';
-import { blocSeats, unifyNeed } from '../closing';
-import { borders, seats } from '../facts';
-import { isF, mainWife } from '../family';
-import { tie } from '../home';
-import { G, type Goal } from '../goals';
-import type { FacId, GameState } from '../types';
-import { kill } from '../life';
-import { moveChar } from '../evkit';
-import { allied, armiesOf, char, countiesOf, county, log, rel, size, yearOf } from '../util';
+import { armiesOf } from '../core/armies';
+import type { FacId, GameState } from '../core/types';
+import { allied, char, countiesOf, county, log, rel, size, yearOf } from '../core/util';
+import { makeWar, moveChar } from '../world/evkit';
+import { borders, seats } from '../world/facts';
+import { isF, mainWife } from '../world/family';
+import { G, type Goal, goalOf } from '../world/goals';
+import { tie } from '../people/home';
+import { kill } from '../people/life';
+import { blocSeats, unifyNeed } from '../realm/closing';
+import { makeAlliance } from '../realm/diplo';
+import { breakUp, enlist, raise, spawnArmy, transfer } from '../realm/factions';
 import { hitArmies, homeOf, seatEmperor, setState } from './acts';
 import type { Act } from './model';
 

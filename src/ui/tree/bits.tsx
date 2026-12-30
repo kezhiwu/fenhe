@@ -1,7 +1,7 @@
 // 任务树各处共用的零件：类型小印、奖励一行一行、大图、诗笺碑拓钱币。
 import type { ComponentChildren } from 'preact';
-import { hasCJK, tr } from '../../i18n/tr';
 import { EN } from '../../i18n/lang';
+import { hasCJK, tr } from '../../i18n/tr';
 import type { Gift, Item, Kind, Tree } from '../../engine/tree/model';
 import { hero } from './art';
 
@@ -47,7 +47,7 @@ export function Tint({ text }: { text: string }) {
   return <>{out}</>;
 }
 /** tag：不属于奖励的几行（危机的期限、条件）自己带着名目 */
-export interface Gain { type: Gift; text: string; name?: string; years?: number; tag?: string; own?: boolean }
+interface Gain { type: Gift; text: string; name?: string; years?: number; tag?: string; own?: boolean }
 export const gainOf = (it: Item): Gain => ({ type: it.type, text: it.text, name: it.name, years: it.turns ? it.turns / 4 : undefined, own: it.own });
 /** 写成一行字的奖励（弹窗里的）拆回来 */
 export function readGain(s: string): Gain {
@@ -78,9 +78,10 @@ export function Pic({ img, back = 'sili', cls = '' }: { img: string; back?: stri
 /** 诗写在八行笺上，碑文是拓片，钱币一枚一枚摆开 */
 export function Keeps({ T, list }: { T: Tree; list: string[] }) {
   if (!list.length) return T.keep ? <p class="t-empty">{T.keep.text}</p> : null;
-  if (T.keep?.seal === '诗') return <div class="t-poem">{list.map((k) => { const [t, ...l] = k.split(' '); return <p key={k}><b>{t}</b><span>{l.join(' ')}</span></p>; })}</div>;
+  // 整条译好再拆：诗题和诗句、币文和释义，拆开了就查不到译文
+  if (T.keep?.seal === '诗') return <div class="t-poem">{list.map((k) => { const s = say(k), gap = EN ? ': ' : ' ', i = s.indexOf(gap); return <p key={k}><b>{s.slice(0, i)}</b><span>{s.slice(i + gap.length)}</span></p>; })}</div>;
   if (T.keep?.seal === '碑') return <div class="t-stone">{list.map((k) => <p key={k}>{k}</p>)}</div>;
-  if (T.keep?.seal === '币') return <div class="t-coins">{list.map((k) => { const [la, ch, cn] = k.split('|').map((x) => x.trim()); return <Coin key={k} la={la} ch={ch} cn={cn ?? ''} />; })}</div>;
+  if (T.keep?.seal === '币') return <div class="t-coins">{list.map((k) => { const [la, ch, cn] = say(k).split('|').map((x) => x.trim()); return <Coin key={k} la={la} ch={ch} cn={cn ?? ''} />; })}</div>;
   return <ul class="t-list">{list.map((k) => <li key={k}>{k}</li>)}</ul>;
 }
 /** 一枚钱：币文沿边绕一圈，当中一个字 */

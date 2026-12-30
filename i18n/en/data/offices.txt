@@ -1,0 +1,134 @@
+8a12a2cf	Gate Commander	门下督
+48ebd067	Central Protector	中护军
+df4d3d02	Commandant of the Capital	中尉
+ae57e4fb	Minister of the Guards	卫尉
+8b96c1b8	Commands the bodyguard and selects military officers.	掌亲军宿卫与武官选任。
+cc90005f	Farm Clerk	劝农从事
+8f94fa0c	Agricultural Commandant	典农中郎将
+d9f590a6	Minister of Grain	司农
+ca71d1c5	Grand Minister of Agriculture	大司农
+70f6d9df	Has charge of the farming colonies, their crops and their settlers.	掌屯田，督察耕种与收成，管理屯田民户。
+010b8a0e	Local Inspector	督邮
+70b1cb63	The Watchers	校事
+48314f30	Imperial Censor	御史大夫
+bf654f94	Colonel-Director of the Retainers	司隶校尉
+f0e89e45	Tours the counties and inspects the officials.	巡行各县，纠察官吏。
+50784b46	Clerk of Letters	文学从事
+5c8f95af	Libationer of Letters	文学祭酒
+3768e3a4	Libationer of the Academy	博士祭酒
+35e9e656	Minister of Ceremonies	太常
+618b332d	Has charge of schools and rites and directs the teaching of the classics.	掌学校与礼仪，主持经学教育。
+5a8b4d79	Attendant Counselor	从事中郎
+535785bc	Master of Guests	主客
+a98bcd44	Grand Usher	大行
+5e944923	Grand Herald	大鸿胪
+5604980b	Receives envoys and takes part in negotiations.	掌接待各方使者，参与交涉。
+532b8bf7	Prefect of the Grain Supply	粮务长官
+4fd0369e	Has charge of the grain supply of Rome and of the ships from Egypt and Africa.	掌罗马城的粮食供应，督运埃及与阿非利加的粮船。
+32c0717a	Prefect of the City	城市长官
+177b256c	A post held by a senior senator, who commands three urban cohorts and keeps order in Rome.	由资深元老担任，统辖三个城防大队，维持罗马城治安。
+67556067	Prefect of the Fleet	舰队长官
+655ed99b	Stationed at Misenum in command of the fleet. Pliny the Elder held this post and died in the eruption of Vesuvius.	驻于米塞努姆，统领海军。老普林尼曾任此职，死于维苏威火山喷发。
+5a08e2c5	Master of Petitions	诉状官
+c4196169	Handles the petitions from the provinces and drafts the emperor's replies.	掌各省呈文，为皇帝起草批复。
+80e31ea5	Secretary for Greek Letters	希腊文书长
+e596f6e1	Writes the emperor's letters in Greek to the cities and kingdoms of the east. The post usually goes to a famous orator.	掌致东方诸城与诸国的希腊文书信，多由著名演说家担任。
+b2a5d6a5	The Chiliarch	千夫长
+d1d30e8e	Commands the guard of the palace gate. No one sees the king without his leave.	掌宫门守卫，觐见国王者均须经其准许。
+191c9fd1	Master of Horse	骑兵长
+5989bb38	A high Persian office, ranked in the inscriptions after the kings and before the great nobles.	波斯高级官职，铭文中位次在诸王之后、大贵族之前。
+afc1bfb4	Has charge of the treasury at Ctesiphon and the tribute of the provinces.	掌泰西封府库与各省贡赋。
+db56f5a8	Chief of the Magi	祭司长
+5d01e01e	Keeps the sacred fire, judges matters of marriage and burial, and crowns the king.	掌圣火祭祀与婚丧诉讼，主持国王加冕。
+f7bd2f59	Master of the Armory	军械长
+a22d63e7	Keeps the armory and the register of armor and weapons.	掌军械库，登记并保管铠甲兵器。
+ece1a9ba	The Kushans have one at Mathura and one at Varanasi to govern the Ganges valley. The Indian title is mahakshatrapa.	贵霜于秣菟罗与波罗奈斯各设一员，治理恒河流域，天竺语称“大刹帝利”。
+be1bd14d	The border captain	边将
+866b2f05	Guards the Khyber and the Iron Gate. The Bactrian title is karalrango.	镇守开伯尔与铁门两处山口，大夏语称“卡拉兰格”。
+3a4c2372	Lord of the Host	军帅
+7dfa7015	Called “staff-bearer” in the inscriptions; on campaign this officer marches ahead of the banners.	碑铭中称“执杖者”，出征时行于军旗之前。
+15c89003	Overseer of Temples	神庙总管
+7b4c0c6d	More than twenty gods are worshipped in the country, and this officer conducts the rites.	国中奉祀神祇二十余位，由其主持祭祀。
+5f438f74	Master of Caravans	商队长
+15bd6d41	Inspects and taxes the caravans that pass through the country.	掌过境商队的稽查与征税。
+b2e39cbc	A Brahmin learned in the Vedas who advises the king and has a voice in matters of peace and war.	由通晓吠陀的婆罗门担任，辅佐国王，参议和战。
+e6e531cb	Collector-General	税务总管
+8df2722e	According to the Arthashastra, this officer collects seven kinds of revenue: from towns, country, mines, fields, forests, herds and roads.	据《利论》，掌城、乡、矿、田、林、畜、路七项收入。
+e07a4260	Commands the four arms: foot, horse, chariots and elephants.	统领步、马、车、象四军。
+4feac882	Master of Elephants	象厩长
+55e089b1	Has charge of catching, feeding and training war elephants.	掌战象的捕捉、饲养与训练。
+558d016d	Warden of the Border	边防长
+0265cdcc	Guards the passes and fords and checks travelers.	掌关隘与渡口，查验往来行人。
+eff7e260	The Priest	祭司
+1c021171	One of the five groups said in Tamil poetry to attend the king; they conduct the rites.	泰米尔诗中所称国王左右五众之一，掌祭祀。
+e20cd021	A commander of the army who receives a gold ring engraved with his name from the king at a triumph.	统军将领，凯旋时由国王授予刻名金戒指。
+69a075d3	The envoy	使者
+4dceed6f	Goes on embassies and passes between the armies in time of war.	掌出使交涉，战时往来于两军之间。
+60b8b89b	The Spy	密探
+273ff224	Enters enemy cities in the guise of ascetics, flower sellers and fortune-tellers to gather information.	以苦行僧、花贩、卜者等身份潜入敌城刺探。
+392e9d97	Harbormaster	港监
+8b1c79a2	Collects port duties. Goods may leave only after being stamped with the tiger, the fish or the bow.	掌市舶税收，货物须加盖虎、鱼或弓形印记后方可起运。
+3ec1e928	Ikima	伊支马
+3714afde	The highest office of Yamatai; below it come Mimasho, Mimawakaki and others.	邪马台首席官职，其下有弥马升、弥马获支等。
+c815accf	Stationed at Ito to inspect the other lands, which hold him in awe; the post is like that of a Han regional inspector.	常治伊都国，检察诸国，诸国畏惮之，职如汉之刺史。
+2657a398	Great Wa	大倭
+ee672be6	Every land has a market where goods are exchanged, and this officer oversees them.	国国有市，交易有无，由其监督。
+4d654aef	On a crossing he does not comb his hair, wash, eat meat or go near women, so that the voyage may be safe. If all goes well he is richly rewarded; if not, he is punished.	渡海时不梳洗、不食肉、不近妇人，以求航行平安。平安则获厚赠，遇险则受责罚。
+9d62bb2d	Hinamori	卑奴母离
+d725f4c2	The deputy in each land, in charge of the beacons and palisades on the border.	各国副官，掌边境烽火与栅栏。
+1d55604f	Daero	对卢
+952f8634	Chosen by the great clans. When there is a daero, no paeja is appointed.	由诸大加推举。设对卢则不置沛者。
+c4aac855	Paeja	沛者
+d0a2f929	Leads the people of his clan in war and reports their numbers to the king afterward.	率本部作战，战后向国王呈报兵员。
+07aaeb8a	Utae	优台
+58418d69	Originally the chief of a clan, now an official in the royal city.	原为一部之长，入王城任官。
+38630962	Collects the taxes of Okjeo and Dongye in cloth, fish, salt and food from the sea.	掌沃沮、东濊的租税，征收貊布、鱼盐与海中食物。
+7f36c62f	The Black Robes	皂衣先人
+1fea676b	They wear black, do not shave their heads and lead the young men in military training.	着黑衣、不剃发，率领青年习武。
+199a794a	Senapati	西那婆帝
+3c723cf8	One of the two great officers of Linyi, in command of the army. The title comes from an Indian word for general.	林邑两大官之一，掌军事。其名源自天竺语，意为军帅。
+b6129573	Sarvadhikara	萨婆地歌
+87c16b61	One of the two great officers of Linyi, in charge of government.	林邑两大官之一，掌政务。
+5686a64d	Danapati	伦多姓
+3342b783	The first class of lesser officers, in charge of the land tax.	属官第一等，掌田租征收。
+6b4b4c8b	Kalapati	歌伦致帝
+15986261	The second class of lesser officers, in charge of shields and bows.	属官第二等，掌藤牌与弓箭。
+79c2ccf0	Adhikarin	乙他伽兰
+ef5ae606	The third class of lesser officers, stationed in the timber forts.	属官第三等，驻守各处木城。
+d5a5240e	Great Lu	大禄
+a530b751	The chief minister of Wusun, who helps the kunmo to govern.	乌孙之相，辅佐昆莫处理国事。
+a9435b06	Left Great General	左大将
+ab69e14f	Has charge of the pastures and troops of the left wing.	掌左部草场与军队。
+226ee1bc	Chief of a tribe of his own, who joins the campaign when summoned.	自领一部，听命随军出征。
+8db83015	Great Overseer	大监
+45c2461e	Keeps count of people and livestock.	掌人口与牲畜的统计。
+43388652	Captain of Horse	骑君
+d0af470a	Selects and raises the horses.	掌马匹的挑选与饲养。
+5cf40b68	War Leader	军头
+ceeee66c	The war leader of a Germanic tribe, chosen by the people for courage alongside a king of royal birth.	日耳曼诸部的军事首领，由部众依勇武推举，与国王并立。
+65e59d86	Priest of the White Horses	听马的祭司
+5fcd3126	Keeps white horses in a sacred grove and, before a war, reads the omens from their neighing.	于圣林中饲养白马，出兵前听其嘶鸣以占吉凶。
+d4c8803d	Chief of the Hundred	百户长
+89908a24	Every village sends a hundred men, whom this officer commands and judges.	每村出百人，由其统领并裁断争讼。
+cfa1fac7	Captain of the Companions	扈从首领
+ccf11bcd	The chief's sworn companions. One who survives a chief fallen in battle is disgraced for life.	首领的扈从，首领战死而独自生还者终身蒙羞。
+f30ed47d	The Singer	歌者
+6a5619fd	They keep the history of the tribe in song, as the people have no writing.	以歌谣传述部族历史，因其族尚无文字。
+cc2c7794	The Qayl	盖勒
+3116c088	The head of a tribe, who leads its people in war and controls its wells and pastures.	部族之长，率本部从军，并掌水井与牧地。
+a98d2653	Master of the Dam	修坝官
+eaddabf5	Has charge of irrigation and shares out water to the villages by the water clock.	掌水利，以水钟计时，分配各村用水。
+67d4676a	Leads great caravans across the desert. The city sets up a column in honor of those who succeed.	率大队骆驼往来沙漠，成功者由城中立柱记功。
+aa749c8b	Captain of the Camel Riders	驼骑长
+590bdeb4	Knows the wells and tracks of the desert and guides the army.	熟悉沙漠水井与路径，为大军引路。
+205c5d1d	Temple Treasurer	神庙司库
+a54ed362	Keeps the incense of the temple. Only after a tenth has been taken may the rest be weighed and sold.	掌神庙香料，征收十分之一后方许过秤出售。
+5d85b34f	Marquis Who Upholds the State	辅国侯
+09e7a0c6	Second only to the king, and usually an uncle of the king.	位次仅次于国王，多由国王的叔父担任。
+5dd6aff4	Marquis Who Repels the Hu	却胡侯
+a997ef6e	A title created by the Han, meaning “repeller of the Hu,” and held by natives of the Western Regions.	汉朝所置官号，意为抵御胡人，由西域本地人担任。
+c2636a44	Has charge of interpreters for all languages.	掌各方语言的翻译。
+f7207f8f	The Cozbo	州长
+189d8136	A title found on the Kharosthi tablets; this officer handles local lawsuits and pursuits.	见于佉卢文木牍的官号，掌地方诉讼与缉捕。
+7af037e4	The Tax Officer	税监
+c70e659b	Collects taxes in kind such as grain, wine and felt.	掌谷物、酒与毡毯等实物税的征收。

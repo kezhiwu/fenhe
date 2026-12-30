@@ -1,6 +1,6 @@
 // 大秦（罗马）与它四周：行省按二世纪末的建置，城按当时的省治、军团驻地和大港取。
 // 人物取自狄奥《罗马史》、赫罗狄安、《罗马君王传》；生卒年照今人考订，约数写约数。
-import { P, T, type Region } from './kit';
+import { P, type Region, T } from './kit';
 
 export const ROME: Region = {
   provs: [

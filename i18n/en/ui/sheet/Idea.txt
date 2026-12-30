@@ -1,0 +1,13 @@
+7cdb2cc5	 · Learning	· 学
+f6d84d71	 · Next	· 下一条
+003c5ac2	Ideal Slots	理念槽
+237ff527	{0} statecraft advances; slot {2} opens at {1}	方略 {0} 项；满 {1} 项开第{2}槽
+9c9aa927	{0} statecraft advances	方略 {0} 项
+46995214	Empty slot	空槽
+62307403	Opens at {0} Statecraft	方略满 {0} 项
+1c678cde	Mastered: {0}	学成：{0}
+69755150	Study “	学「
+60aa560b	The ideals learned in this school are lost.	该组已学理念作废。
+a6686466	Confirm removal	确认撤下
+d334cd43	Schools of thought available	可选的理念组
+0f03380b	Slot it	入槽

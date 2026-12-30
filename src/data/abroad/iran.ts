@@ -1,6 +1,6 @@
 // 安息、波斯、亚美尼亚与高加索；红海两岸的萨巴、希木叶尔、哈德拉毛、阿克苏姆、库施。
 // 安息属国与诸王的年代据今人依钱币、铭文所排（见 docs/海外史料.md）；南阿拉伯诸王据马里卜、扎法尔铭文，生卒年是约数。
-import { P, T, type Region } from './kit';
+import { P, type Region, T } from './kit';
 
 export const IRAN: Region = {
   provs: [

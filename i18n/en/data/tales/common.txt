@@ -1,0 +1,365 @@
+93dc5c8d	Two Villages, One Channel	两村争水
+d4f7297a	After two months of drought, the channel shared by two villages outside {0} no longer carries enough water. The upper village dams it by night and the lower village breaks the dam, and there has been fighting. The two have intermarried for generations, and local officials cannot settle the dispute.	天旱两月，{0}外两村共用的水渠水量不足。上游夜间筑坝，下游夜间掘坝，已数次械斗。两村世代通婚，地方官难以裁断。
+80e513f1	Survey the channel in person and divide the water by households	亲往勘定，按户口分水
+0b0ad763	The shares were fixed the same day	当日议定水则
+6a87045d	Award the channel to the village that dug it	判归开渠之村专用
+6caf6239	Order the villages to settle it between themselves	令两村自行议定
+6368fca0	No agreement was reached by nightfall	至日暮仍无定议
+4f67a7cc	The Water Agreement	渠畔水约
+39afea15	A stone now stands beside the channel outside {0}, listing the days on which each village may open its gate and signed “By order of {1}.” The villages have stopped fighting over the water and have jointly sent a basket of fish in thanks.	{0}外水渠旁立有石碑，刻明上下游开闸的日期，末署“{1}定”。此后两村不再争水，并合送鲜鱼一篮致谢。
+961ef4ca	Accept the fish and send a jar of wine in return	受鱼，回赠酒一坛
+af5bdb12	Extend the arrangement to other districts	推行其法于各地
+7f035237	The Water Dispute Continues	水争未息
+ac762854	The villages outside {0} failed to agree on how to share the water. Last night they clashed again and a man guarding the dam drowned. Both villages say it was too dark to see what happened.	{0}外两村未能议定分水之法。昨夜双方再起冲突，一名守坝者落水身亡，两村均称夜色昏暗，未能辨明经过。
+346b3b89	Station an official at the channel to divide the water daily	派吏驻渠，逐日分水
+ce5b110c	Give the ringleaders on each side twenty strokes	双方为首者各杖二十
+25fa87d6	Winter Clothing	冬衣
+36b1a6e2	Snow has fallen for five days, and people in {0} are freezing to death daily. The storehouse holds a stock of cloth set aside for new army uniforms in the spring.	大雪连降五日，{0}每日均有人冻死。府库存有布帛一批，原定来年春季供军队换装。
+2639e252	Release the cloth to the people for the winter	先发布帛，助民过冬
+d20238fe	Open soup kitchens and leave the army's cloth alone	开设粥棚，不动军布
+6453c105	Military supplies are not to be diverted	军需不可挪用
+8b15bf75	Fire at Midnight	夜半失火
+c3ef9896	Fire broke out in {0} at midnight. It began in a bakery and, driven by the wind, had destroyed two streets by daybreak. The homeless are sleeping in the open and have asked the government for relief.	{0}夜半失火，火起于一家饼铺，风势助燃，至天明已焚毁两条街巷。灾民露宿街头，请求官府赈济。
+e46618b0	Fund the rebuilding and widen the streets	拨款重建，拓宽街道
+3c5385df	Widened streets	街道拓宽
+53eb80d3	Open the granary to feed the homeless	开仓赈济灾民
+16a3404d	Exempt both streets from taxes for a year	免除两街一年赋税
+33dfca95	A Veteran's Petition	老兵请命
+689ff9cd	A veteran who lost a hand in the wars has walked eleven days to {0}. He asks for neither money nor land, only that the names of the fallen men of his company be put on record. There were thirty-one of them, and one name escapes him.	一名失去一手的老兵步行十一日抵达{0}，不求钱粮田宅，只请求将同队阵亡者的姓名记录在案。全队三十一人，尚有一人的姓名未能忆起。
+734741f1	Carve the names in stone and leave one space	刻名于石，留空一处
+e3ffb5ed	Keep him in camp to train recruits	留营教练新兵
+091fd916	Recruits trained by veterans	老兵练卒
+5f72ce62	Give him money and send him home	给资遣送还乡
+2ef48861	The Last Name	补刻姓名
+8447b494	The one-handed veteran has returned to {0} with the last name. The mason has filled the empty space, and all thirty-one names are now on the stone.	请求刻名的断手老兵再度来到{0}，已忆起最后一人的姓名。石工将空缺处补刻，三十一人之名至此齐全。
+99647062	Receive him with wine	设酒款待
+06168040	Order the whole army to visit the stone	令全军前来观碑
+9811657c	A Child at the Granary	仓吏荐童
+e3f187fd	The granary keeper of {0} has presented a seven-year-old child who, listening to the tally at the gate, pointed out that twelve sacks were missing. Three recounts proved the child right.	{0}仓吏带来一名七岁孩童。其在仓门旁听人报数，当场指出短少十二袋；复核三遍，所言属实。
+48c18ab8	Pay for the child's schooling	官府出资，送其入学
+b32b2d8c	Reward the child with sweets and trace the missing grain	赏饴糖一包，追查缺粮
+fe4fbceb	Keep the child at the granary to help with the count	留仓协助点数
+decdf5e3	The Young Reckoner Returns	算童学成
+ec768354	The child who once found twelve sacks missing at {0} is now grown, has finished school, and asks for an audience. After a look at the granary, the visitor estimates that it could hold forty more sacks.	早年在{0}查出缺粮十二袋的孩童已经成年，学业有成，前来求见。入仓察看后，估算仓房尚可增储四十袋。
+599e27ad	Retain for personal service	留用左右
+8690baba	As a child, found a granary twelve sacks short	幼年查出仓粮短少十二袋
+87dadd3b	Send back to {0} to teach arithmetic	遣回{0}，教授算学
+228e7fbe	A Tiger at the Hunt	猎场遇虎
+d3a7592d	Late in the day's hunt a tiger sprang from the trees at {0}'s horse. {1}, the nearest, met it at once with only a bow in hand. The tiger was killed and no one was hurt.	{0}出猎至傍晚，一头猛虎自林中扑向坐骑。{1}距离最近，仓促间持弓上前迎击，虎毙而众人无恙。
+2a0a92d7	Present the lord's own sword before the company	当众解佩刀相赠
+4929f8ca	Grant a reward and hunt less often	赏金，并减少出猎
+030e7a0f	Remark that the tiger was already old	称此虎本已衰老
+322b79b3	A Caravan Robbed	商队遇劫
+90efb8dc	A caravan was robbed outside {0}. Its goods are gone, only two men survived, and the wheel tracks lead into {1}. The garrison warns that pursuit across the border may cause an incident, while inaction will drive merchants from the road.	一支商队在{0}外遭劫，货物尽失，仅二人生还，车辙通向{1}境内。守军称越境追捕恐生事端，置之不理则商旅将不再经过此地。
+b0ce55ce	Pursue them across the border	越境追捕
+7b5b38b9	Write to our neighbors and ask that the robbers be handed over	致书邻国，请求交人
+2f29f676	Compensate the merchants and add patrols	赔偿商人，增派巡哨
+e4a48b08	Patrolled roads	道路巡警
+7a4d155d	Refugees from Across the Border	邻境流民
+9e6ec50d	Before dawn, more than three hundred people arrived outside {1} from {0}, bringing their elderly and their children, and asked to be taken in. Their leader says that taxes were collected there three times this year and that they left their homes for this reason.	黎明之前，三百余人扶老携幼自{0}境内来到{1}外，请求收留。据为首者称，当地本年已征税三次，众人因此弃家出走。
+2c5b029f	Admit them and grant land and seed	收容，授田给种
+cb3b1977	Let them rest three days, then send them on with food	许留三日，给粮遣行
+3a7117cf	Return them to their place of origin	遣返原籍
+e06540a5	A Claimant to Kinship	自称宗亲者
+d6ca780c	A man at the gate claims to be the long-lost younger brother of {0}'s father. He can state the number of steps at the old house and the name of the family dog. No one in the family remembers him, and no one can prove him false.	有人登门，自称{0}之父早年失散的弟弟，能说出旧宅的台阶级数与家犬之名。族中无人记得此人，亦无人能证其伪。
+13d108de	Acknowledge him as kin and grant him a house	认为宗亲，赐宅一所
+15e19375	Ask him the color of the dog	询问家犬毛色
+2683a964	He gave no answer for some time	其人久未作答
+24d4c171	Give him travel money and send him away	给资遣去
+2d0b89ce	The Kinsman Departs	宗亲出走
+4d3840b9	The acknowledged kinsman left last night, and half the household silver is gone. His rooms were left in order, with a note on the table: “The old house has six steps. I did count them.”	受认的宗亲昨夜离去，府中银器失去一半。屋内整理如常，案上留有字条：“旧宅台阶六级，确曾数过。”
+ab739299	Send men in pursuit	遣人追捕
+eedf685c	Only two silver spoons were recovered	仅追回银勺两把
+1375c8c3	Have the steps of the old house checked	查验旧宅台阶
+af608dbb	There are indeed six	确为六级
+c1be90da	A Gift Refused	拒收馈赠
+acdcbaf3	A cartload of valuables was sent to {0} by someone who hoped to obtain land outside the city. The gift was declined, and the cart was returned the next day with a pair of straw sandals added for the driver.	有人向{0}馈送财物一车，意在谋取城外田地。其礼未获接纳，次日原车退回，并附赠车夫草鞋一双。
+00158b3d	Publicly commend the conduct	通告各处，予以嘉奖
+7d014531	Identify the sender and impose a fine	查明馈赠者，处以罚金
+2a9e7edb	Send a larger gift of our own	另赐财物一车
+826f3f12	A Request to Travel	请求远游
+d6914e46	A young person from {0} asks permission to travel and study how other lands defend their cities and work their fields. No date of return is given, and the roads are unfamiliar.	{0}一名青年求见，请求出游四方，考察各地的城防与农耕。归期未定，道路亦不熟悉。
+c3638323	Provide a horse and a bag of provisions	给马一匹、干粮一袋
+6110ca0f	Enlist the petitioner in the city garrison	留充守城士卒
+0fd31314	Departed at dawn the next day	次日黎明启程
+ee6b3efc	The Traveler Returns	远游归来
+7413615f	The young traveler who left {0} years ago has returned with a scroll of drawings of foreign city walls and a bag of seeds unknown here. The horse died on the way, and four pairs of shoes were worn out.	早年自{0}出游的青年归来，带回各地城墙图一卷、本地未见的种子一袋。坐骑已在途中倒毙，鞋履更换四双。
+b0576ed6	Has traveled widely	曾游历四方
+ce101808	Have the drawings of the walls copied first	先抄录城墙图
+76817df9	Designs of foreign walls	参考他城
+69322230	A Guest Star in the South	客星见于南方
+a123c5e6	A new star has appeared in the southern sky, brighter than all others and strong enough to cast a shadow. The observers find no precedent in their records, and rumors of good and bad fortune are spreading in the city.	夜间南方出现新星一颗，亮度超过众星，可照见人影。观星者查遍旧册，未见记载，城中吉凶之说并起。
+a00e266e	Declare it a good omen	宣称为吉兆
+e9e016a7	Order a nightly record	命人逐夜记录
+a9ccd899	The Well Turns	井水变味
+06978800	The oldest well in {0} has begun to taste of rust. No one who drank from it has fallen ill, but the residents have abandoned it and walk to the river for water every day. Rumors are spreading.	{0}最老的水井忽有铁锈之味。饮者并未得病，但居民弃之不用，每日往返数里至河边汲水，流言渐起。
+f0dd2cfe	Dig a new well	另掘新井
+2f9a6287	Drink a bowl of it in public	当众饮水一碗
+2004ea92	The taste was indeed poor	水味确实不佳
+693b304b	Send someone down to inspect it	派人下井查看
+589c733d	An old suit of armor was recovered	捞出旧甲一副
+81319a33	A Children's Rhyme	街头童谣
+3bda2e34	The children of {0} have taken up a rhyme that mocks the official in charge of the city. Inquiries into its author have produced no name.	{0}儿童近日传唱歌谣一首，词意讥讽当地主官。官府查问歌谣来源，未得其人。
+e05b65b4	Replace the official	撤换主官
+feead7b3	Record the words and verify each charge	记录歌词，逐条查核
+0258ed78	Ban the rhyme	禁止传唱
+65f99362	A Predecessor's Debt	旧主之债
+c795134b	A merchant has presented a deed for a large debt. The borrower was a former ruler of this land, and his thumbprint is still legible. The treasurer holds that the debt died with the debtor. The merchant answers that the granary pledged as security is still in government hands.	一名商人持契索债，数额颇大。借款者为此地旧主，指印仍可辨认。司库主张人亡债消，商人则称抵押的仓房仍在官府手中。
+7c8c168f	Repay the principal and interest in full	本息全数偿还
+939145b3	Creditworthy	借贷守信
+5f691f7c	Repay the principal only	只还本金
+913d7cee	Refuse to recognize the debt	不予承认
+f58be90e	An Untamed Horse	烈马
+c1b35e77	A man has brought a fine horse of a single color that has already thrown and injured four riders. He asks no payment and will give it to whoever can ride it. After watching it for some time, {0} asks to try.	有人牵来骏马一匹，毛色纯一，已先后摔伤四人。马主不取分文，愿赠予能驾驭者。{0}观察良久，请求一试。
+e8b1c989	Allow {0} to ride it	准{0}试骑
+8f4bd376	Thrown twice, successful on the third attempt	两度坠马，第三次驯服
+fff79aec	Release it into the hills	放归山野
+2287d406	Keep it for breeding	留作种马
+489fde35	A Woman Physician	民间女医
+e45e9f1e	A woman in {0} is skilled in childbirth and bone-setting and has cured more patients than all the city's physicians combined. The physicians have jointly accused her of having no recognized master and of testing her remedies by examining the dead.	{0}有一名女医，擅长接生接骨，治愈者多于全城医者之和。众医联名控告其无师承，且借验尸以求证药方。
+65d74970	Permit her to take students	许其收徒
+48488af1	Order the physicians to study under her	令众医前往学习
+852dbc0c	Forbid practice without a recognized master	无师承者不得行医
+ad822f28	The Physician's Students	女医授徒
+926dd75c	The woman physician of {0} now has twelve students in various districts. Fever broke out in several places this year, but deaths were half those of earlier years. Residents propose a statue in her honor. She recommends repairing the well covers first.	{0}女医已有弟子十二人，分布各处。今年数地热病流行，死者较往年减少一半。居民请求为其立像，女医建议先修缮井盖。
+2439d382	Repair the well covers	修缮井盖
+629a4743	Covered wells	水井加盖
+4b79fc40	Erect the statue	立像表彰
+dfcddc59	A Misdirected Envoy	使者误投
+4a253429	An envoy has arrived in full dress with rich gifts and is reading a long address of congratulation. Partway through, the interpreter realizes that the country he was sent to lies another month's journey away.	一名使者盛装而来，携带厚礼，宣读长篇贺词。译者中途察觉，其原定出使的国家距此尚有一月路程。
+f2b12f70	Keep half the gifts and provide an escort	留礼一半，遣人护送
+2ee9d1a7	Accept the gifts and send rich ones in return	受礼，并回赠厚礼
+1175e764	Entertain him and send everything onward	款待后原礼送行
+53c066b8	A Divided Household	兄弟析产
+b8db19b8	Two brothers in {0} are dividing their household. Everything has been settled except one plow ox. The case has gone on for three years and has been appealed level by level to {1}.	{0}兄弟二人分家，余产已定，唯有耕牛一头争执不下。诉讼历时三年，逐级上诉至{1}案前。
+4b98c8d1	Award the ox to the brother who fed it	判归平日饲养者
+1580c2b5	Have the households keep it in alternate months	两家按月轮养
+114d0b49	Buy the ox and divide the money equally	官府买牛，钱款平分
+a5cb240b	The next day the brothers jointly bought another	次日兄弟合资另购一牛
+18b2f27f	Finds Beneath the Wall	修城得古物
+3825839f	Repairs to the walls of {0} have uncovered a mass of arrowheads rusted together. Beneath them lie many skeletons, all facing the same way. Neither the date nor the sides in the battle can be established.	{0}修筑城墙时掘出大量箭镞，已锈结成块。其下有遗骨多具，头向一致。年代与交战双方均已无从查考。
+2693b7a4	Bury the remains properly	妥善安葬
+761ab106	Melt down the arrowheads for reuse	箭镞熔铸再用
+5327da6d	Refill the ground and continue the work	原地回填，继续施工
+50690b2e	A Birthday Without Gifts	寿宴却礼
+1046cde6	{0} is holding a birthday banquet and has announced that no gifts will be accepted. Each guest is asked only for one story of the past, with no mention of war or office. Many have come.	{0}寿辰设宴，事先声明不收礼物，只请来客各讲旧事一件，且不涉征战与官职。赴宴者甚众。
+8837d149	Attend in person and tell a story from childhood	亲往赴宴，讲述幼年旧事
+c56bd70a	Send a jar of wine	遣人送酒一坛
+89b8657d	Fail to attend	因故未往
+f4cafa6f	Night Rounds	夜巡城墙
+07c41c4e	On a night inspection of the wall, {0} found a sentry asleep and {1} standing beside him, holding his spear. The man is said to have a newborn at home and not to have slept for three days.	{0}夜巡城墙，见一名哨兵倚墙熟睡，{1}在旁代为持矛，并禀告此人家中新近添丁，已三日未眠。
+f8ad1b1b	Let him sleep	不予惊动
+91b8ba6f	Wake him and apply military law	唤醒，依军法处置
+2c278944	Send a chicken to his home the next day	次日赐鸡一只
+9c153c5b	Undeliverable Letters	无人收取的家书
+2de78f80	More than a hundred letters have accumulated in camp, addressed to soldiers who have since been killed. The clerk asks whether they should be returned or burned, and notes that one mother still writes every month.	军营积存家书一百余封，收信者均已阵亡。管信的军吏请示应退还或焚毁，并称其中一位母亲每月寄来一封。
+2a3a251e	Send men to inform each family	派人逐户告知死讯
+0a22967d	Reply to the mother in her son's name	代其子回信一封
+95a2db5c	Completed after three drafts	三易其稿而成
+ede6acf6	Burn them all	全部焚毁
+b81257bb	New Wine	新酒
+9364aeef	{0} has sent this year's new wine, said to be the best in a decade. The jar arrived half empty, which the driver attributes to the state of the road.	{0}进献今年新酿，据称为十年来最佳。运抵时坛中仅余一半，押运者称系途中颠簸所致。
+143e5226	Share it among the court	分赐众人
+37505b00	Inquire into the shortfall	查问短少原因
+c071b7ca	Send a cartload of cloth in return	回赠布帛一车
+c0c58cee	The Plank Across the Ditch	界沟木板
+6040ce22	A ditch separates the villages of {0} from those of {1}, and someone has laid a plank across it. In three years twelve families have intermarried over it, and the tax officers of both sides have taken no notice.	{0}与{1}所属村落隔沟相望，沟上架有木板，不知何人所设。三年间两岸通婚十二家，双方税吏均未过问。
+25a24495	Replace it with a bridge	改建为桥
+ba674a85	Collect a toll	征收过路钱
+b562071a	Remove the plank	拆除木板
+c2ea365d	The Mapmaker	绘图者
+153050ff	A man caught drawing maps at {0} claims to be painting landscapes. His hills and rivers are accurate, and even a missing brick in the city wall is marked. His accent is that of {1}.	{0}捕获一名绘制地图者，其人自称描绘风景。图中山川准确，城墙缺砖之处亦有标示，口音近于{1}。
+5d736f12	Employ him as a mapmaker	留用，命其绘图
+dcda19bf	Repair the wall and release him	修补城墙，释放其人
+2429bd9b	Detain him and write to our neighbors	收押，致书邻国询问
+f067e864	A Shortfall in the Granary	仓粮短少
+4f3aad40	The granary of {0} is a tenth short, which the keeper attributes to rats. An inspection did find rats, all of them unusually thin.	{0}粮仓短少一成，仓吏称为鼠耗。经查，仓中确有老鼠，但均瘦弱异常。
+a90e3764	Dismiss the keeper and order repayment	撤换仓吏，责令赔偿
+940c7886	Rebuild the granary	重修仓房
+0eefdf42	Rebuilt granary	仓房新修
+a6082fa0	Keep cats to catch the rats	养猫捕鼠
+3abc7390	A season later the cats were thin as well	一季之后，猫亦消瘦
+a9ddfde3	A Collapsed Bridge	桥梁坍塌
+f058eba0	The bridge outside {0} has collapsed again. Three villages take turns repairing it, and each claims to have done so last time. People going to market walk five miles around and have worn a new path across the fields.	{0}外的桥梁再度坍塌。此桥由三村轮流修缮，各村均称上次由本村承担。赶集者绕行十五里，已在田间踏出新路。
+8918d93f	Fund a stone bridge	官府出资，改建石桥
+cdd0e839	Stone bridge	石桥
+02153a5a	Require ten men from each village	三村各出十人修复
+e34119a4	Adopt the new path	改用新路
+3cc9bc02	The Ferry Disaster	渡船倾覆
+ba09db05	The ferry at {0} capsized and twenty-seven people drowned. The boat was meant for fifteen, but it was nearly dark and passengers had crowded aboard. The ferryman survived and awaits judgment.	{0}渡船倾覆，溺亡二十七人。该船限载十五人，当日天色将晚，乘客争相登船。船夫生还，听候处置。
+2d305fda	Build more ferries and enforce the limit	增造渡船，严限人数
+2ccc1e3e	Take over the ferries and charge per passenger	渡船官营，按人收费
+89fed0b0	Compensate the victims' families	抚恤遇难者家属
+8fa58dd5	Debased Coinage	钱币减重
+59df6854	The coins circulating in {0} grow lighter by the day, and new ones float for a moment before they sink. Some traders now refuse them.	{0}市面流通的钱币日渐轻薄，新钱入水，片刻方沉。部分商贩已拒收新钱。
+9dbe6703	Recall and recast the coins	收回重铸
+65ec29fb	Full-weight coinage	钱币足重
+dd710d16	Hunt down the counterfeiters	追捕私铸者
+ffe99e77	Reduce the weight of official coins as well	官铸钱币一并减重
+c5bc2943	A Leaking School	学舍漏雨
+7174da9e	The school at {0} leaks, and the teacher has moved the lessons under a tree. Woodcutters and herders stop to listen and now outnumber the enrolled students.	{0}学舍漏雨，教师将课堂移至树下。樵夫与牧人多有驻足旁听者，人数已超过在册学生。
+78d5efad	Repair the school and continue the open-air lessons	修缮学舍，树下照常授课
+0457e34b	Build a larger school	另建宽大学舍
+16229ecf	Exclude those who are not enrolled	禁止旁听
+41222ae5	A Listener Under the Tree	树下旧生
+c6775f4c	A young visitor claims to have listened to the lessons under the tree at {0} while herding goats as a child, and can still recite the first three chapters. The rest was missed when the goats strayed.	一名青年求见，自称幼年牧羊时曾在{0}树下听讲，至今能背诵前三篇；其后因羊群走失，未能听完。
+507ebbd2	Retain, and provide for the rest of the schooling	留用，并令完成学业
+d01c24fc	Attended lessons under a tree as a child	幼年在树下听讲
+1e819ee7	Send back to {0} to teach	遣回{0}任教
+a550f8e5	The Masons Stop Work	石匠停工
+1f49d0c9	Work has stopped at the building site in {0}. The masons say that they have not been paid for three months, while the overseer says that the money was released long ago. It passed through the hands of four men.	{0}工地停工。石匠称已三月未领工钱，主管官员称款项早已拨付。款项经手者共四人。
+62e8e7b7	Pay the masons and investigate the four	补发工钱，追查经手者
+e65e664f	Promise payment at the end of the year	许诺年终结清
+6a4d0850	Halt the project and save the money	停止工程，节省开支
+2ce3706c	A Satirical Play	戏班讥讽
+3bd37917	A new troupe in {0} is performing a play about a foolish ruler whose walk and manner of speech resemble those of {1}, who is in the audience. The spectators are laughing.	{0}新到戏班一支，剧中昏庸君主的步态与言谈均与在座的{1}相似，观者大笑。
+49d20d5a	Ask for changes to the role	令其修改
+3917d105	Close the theater	查封戏台
+0e47de94	Abandoned Farmland	城外荒田
+62e2212c	A stretch of good farmland outside {0} has lain fallow since its owners fled four years ago. A wealthy neighbor asks to rent it, and discharged soldiers ask to be settled on it.	{0}外有良田一片，原主逃亡四年未归，田地荒芜。邻近大户请求租种，退役老兵亦请求授田。
+98a5d726	Grant it to the veterans	授予老兵
+7e50bc24	Rent it to the wealthy neighbor	租予大户
+bdeb86b2	Hold it another year for the owners	再候一年，待原主归来
+609d989b	Shifting Boundary Stones	界石外移
+5ca30342	The household that rents government land outside {0} holds more of it every year. Its boundary stones keep moving outward, which it blames on frost. The surveyor sent to measure the land was entertained there and came back drunk, without a register.	{0}外承租官田的大户田产日增，界石逐年外移，称系冻土所致。丈量的吏员受其宴请，醉归而未成册。
+aed7041f	Survey again under military escort	派兵随同丈量
+15493ca3	Order payment of the back rent	责令补缴历年田租
+9a187662	Set the matter aside	搁置此事
+30cecd93	Assault on a Tax Collector	税吏被殴
+aa0d6b54	A tax collector in {0} has been beaten and his grain measure smashed. It proved to have a false bottom that took a fifth too much each time. The eleven men involved have turned themselves in.	{0}税吏遭人殴打，量粮之斗亦被砸毁，其底竟为双层，每斗多收两成。参与者十一人，已自行投案。
+bc398935	Release the eleven and arrest the collector	释放众人，收押税吏
+c903f99e	Punish both sides	双方均予处罚
+6517b525	Apply the law on assaulting officials	依殴官之律论处
+9bff540c	The Forgotten Prisoner	狱中老囚
+6c0e9434	An old man has been held in the prison of {0} for so long that no one knows the charge. Insects have destroyed the case file, and he no longer remembers it himself.	{0}狱中有一名老囚，关押年久，罪由已无人知晓。案卷为虫所蛀，仅存残字，本人亦不能记忆。
+0ec9645e	Release	释放
+481a367b	Outside the gate he asked for directions	其人在门外询问归路
+4d11c196	Employ him as a prison keeper	留任狱中看守
+e9f501f7	Review every case on file	清查全部案卷
+83e0d122	Lights in an Empty House	空宅灯火
+6d2bc57e	Lights are often seen at night in an empty house in {0}, and the residents believe it haunted. A search found only a scholar who had been using the desk to copy books for three years.	{0}有空宅一所，夜间常见灯火，居民相传有鬼。派人入内查看，仅见一名书生借案抄书，已历三年。
+bbfdb518	Give him the house and the desk	以宅与案相赠
+000882ed	Ask what he is copying	询问所抄何书
+65d35224	He answered that he would know when it was done	答称抄毕方知
+3f810828	Evict him and seal the house	逐出，封闭宅门
+c6b9f549	Moving the Market	集市迁址
+2a6674d6	The market of {0} is too crowded for carts to pass. Residents of the east and west sides each want it moved to their quarter, and the fishmongers want it near the water. The dispute has gone on for a month.	{0}集市拥挤，车马难行。城东与城西居民各请迁往本处，鱼贩则请求靠近水边，争议一月未决。
+31ccd7b0	Establish two markets	分设两处集市
+4ab30a37	Two markets	两处集市
+0e4c0a98	Decide by lot	抽签决定
+69d8b94d	Move it to the waterside	迁往水边
+7e643ae0	A Leak in the Palace	宫室漏雨
+25dfcf25	The palace at {0} leaks. After three days of inspection, the master of works reports that the whole roof must be replaced and recommends repairing the front hall and the connecting gallery as well.	{0}宫室漏雨。主管营造者勘验三日，称须更换整个屋顶，并建议将前殿与相连的廊道一并修缮。
+6d9af2a0	Approve all of the repairs	全部修缮
+7718ee23	Repair the leak only	仅补漏处
+6634e56c	Move the bed	移床避雨
+daa31de3	Government offices elsewhere economized in turn	各地官署亦从俭省
+42107bc0	A Vigil for Rain	曝身求雨
+1c1b16c4	{0} has had no rain for more than forty days. Its magistrate has been sitting in the open sun, vowing not to rise until it rains. On the evening of the third day, clouds began to gather.	{0}四十余日无雨，主官坐于烈日之下求雨，声称雨至方起。第三日傍晚，云气渐聚。
+89af9c04	Have a parasol sent to him	遣人送伞
+ac8f4e14	Dig irrigation channels	开渠引水
+26622a0f	Remit one season's rent	免除一季田租
+c2c5c6a0	The Portrait	画师绘像
+f59153c2	A painter has completed a portrait of {0} so faithful that it includes the signs of fatigue. No one present ventures an opinion, and the painter asks whether it should be altered.	画师为{0}绘像，形貌逼真，面上倦纹亦未省略。左右不敢评论，画师请示是否修改。
+9f3bfab6	Hang it as it is	依原作悬挂
+ec138460	Commission a more majestic version	重绘，增其威仪
+cbde5b3c	Store it for posterity	收藏，留存后世
+ef17ad0a	The Gate Closed Early	城门早闭
+42f76602	The gate of {0} was closed earlier than usual, shutting out carters and firewood sellers, and a woman gave birth in the gateway. The gatekeeper cites the standing rule that the gate closes at sunset.	{0}城门较平日提前关闭，赶车者与卖柴者多被阻于门外，一名孕妇在城门洞中产子。守门者称日落闭门为旧例。
+6cd9f3be	Give the child a name	为婴儿赐名
+079ec5e3	Keep the rule and add a small side gate	旧例不改，另设小门
+0f455fa6	Punish the gatekeeper	处罚守门者
+7035a055	An Old Tree in the Road	古树当道
+3bc3e4b5	A highway is planned through {0}, and an old tree, said to predate the city, stands on its center line. The builders ask to fell it and the residents ask to keep it.	拟修大道穿过{0}，中线有古树一株，据传早于建城。工匠请求砍伐，居民请求保留。
+17a07b65	Route the road around it	道路绕行
+420e7500	Fell it and keep the road straight	伐树取直
+59ea81b8	Straightened road	道路取直
+f139e8ba	End the road at the tree	道路止于树前
+1c836124	The Village Sacrifice	社日分肉
+1492dbc5	After the sacrifice to the god of the soil at {0}, the meat is divided, which usually leads to quarrels. This year a young person did the cutting, so evenly that no household objected, and the elders consider the youth fit for greater duties.	{0}祭社分肉，往年常因多寡不均起争执。今年由一名青年主刀，分割均匀，各户均无异议，父老称其可任大事。
+a7c90e2d	Summon the youth	召见
+a356bc8f	Once divided the meat at the village sacrifice	曾主持里社分肉
+f3337912	Send wine and join the celebration	赐酒，与民同乐
+5513c1f3	Appoint the youth to manage the county granary	命其管理县仓
+b6262a28	Vengeance at the Post Station	都亭复仇
+6264d5be	A woman of {0} lost her father to a murderer and her three brothers to illness, and the killer held a feast to celebrate. She kept a blade in her cart for more than ten years, killed him in front of the post station, and surrendered at the county office. The magistrate offered to abandon his post and flee with her, but she refused.	{0}一名女子之父为人所杀，三兄弟相继病故，仇家设宴相庆。女子藏刀车中十余年，在都亭前手刃仇人，随即至县衙自首。县令愿弃官与其同逃，女子不从。
+13c3689a	Pardon her and honor her with a stone tablet	赦免，并立碑旌表
+63a4cc4d	Commute the death sentence according to law	依法减死一等
+daaa10de	Replace the magistrate	撤换县令
+e874e335	Anonymous Placards	匿名揭帖
+91a74f18	Overnight, placards appeared at the county office, the market and the gates of {0}, listing cases in which the registrar took bribes and altered judgments. The handwriting is excellent. The registrar read them and has reported sick.	一夜之间，{0}县衙、市口与城门均出现揭帖，列举主簿受贿改案诸事，书法工整。主簿见后称病不出。
+fdc7104f	Investigate each charge	逐条查核
+4e869221	Trace the writer	追查书写者
+7b52b3db	Remove and burn them all	全部揭去焚毁
+7325f0b3	Return to the Registers	流民归籍
+f93dce29	{0} reports that more than three hundred households have come down from the hills and asked to be registered again. They evaded levies for nine years, and their first question is whether nine years of rent will be collected.	{0}上报，三百余户自山中返乡，请求重新入籍。众人避役九年，首先询问九年欠租是否追缴。
+2ee6b7ce	Cancel the arrears and exempt them for two more years	免除欠租，再免两年
+a49b9793	Tax them as new households	按新户起征
+f4c28326	Collect half of the arrears first	先行补缴一半
+419c9948	An Elixir Presented	方士献丹
+b4037778	An alchemist who claims to be one hundred and sixty years old and to have met Emperor Guangwu presents a pill that he says prevents aging. {0} points out that most of the man's teeth are gone.	一名方士自称年一百六十岁，曾见光武皇帝，进献丹药一粒，称服之可以不老。{0}指出其牙齿已脱落大半。
+88c0d63c	Take the pill	服用
+afc4dfa8	Have the alchemist take it first	令方士先行服用
+060b00ef	The next day the alchemist was gone	次日，方士已不知所往
+dd558a83	Employ him to smelt iron	留用，命其炼铁
+e0ba15de	Elixir Poisoning	丹毒
+6bb6c02e	{0} has recently suffered from a dry mouth, trembling hands and sleeplessness. The physician examined the remaining powder, found mercury in it, and advises stopping at once.	{0}近来口干、手颤，夜不能寐。医官查验余药，称其中含有水银，并建议立即停服。
+d353236b	Stop the elixir and rest for a season	停药，静养一季
+7699c3a4	The ruler convalesces	主公静养
+95b2f4d2	Have the alchemist arrested	缉拿方士
+ba7cbe61	Another man was brought in, who also claimed to be one hundred and sixty	所获为另一人，亦自称一百六十岁
+ead68689	A Sword from the Well	井中古剑
+f84a308c	A sword without a trace of rust was found while digging a well in {0}. Seven characters are inscribed along the blade, and three are still legible. Experts judge the sword excellent and the inscription auspicious.	{0}居民掘井得剑一口，全无锈蚀，剑脊铭文七字，可辨者三。鉴剑者称为良器，识字者称为吉语。
+f3cf0705	Buy it and wear it	买下自佩
+f094ca8a	Buy it for {0}	买下，赠予{0}
+af2b409b	Decline to buy it	不予购买
+4592e94c	A Game Before Departure	临行对弈
+b51ad4f3	The army is about to depart when a guest calls on {0} for a game of go. The carriages are waiting, yet the host plays calmly and without a change of expression. The guest breaks off the game and declares that the campaign will succeed.	大军即将出发，有客访{0}对弈。车马已备，主人落子从容，神色不变。客人罢局而起，称此行必能成事。
+991d2f97	Let the story be told	传为佳话
+041bd2af	Forbid games before a campaign	禁止出征前对弈
+331df556	Ask the guest to finish the game	请客人终局
+7c95e46f	It ended in a draw	终为和局
+c20f463f	Recovering Lost Books	搜集残书
+4f27e176	During the wars, the city's bamboo books were burned as fuel and its silk scrolls cut up for tents. A collector has been buying surviving texts from the people, most of them incomplete.	战乱期间，城中简册多被充作柴薪，帛书多被裁为帐幕。有人自民间收购散佚书卷，所得大半残缺。
+7172a70f	Fund a wide search for books	出资广收图书
+4916f7bb	Have three copies made and kept in separate places	抄录三份，分处收藏
+d9e45028	Postpone it until the wars are over	战事未平，暂缓办理
+f0125f5c	A Magistrate Detained	卧辙留官
+1f1a06d1	The magistrate of {0} has completed his term, but the people have blocked his carriage and lain down in the road to keep him. The messenger with the transfer order awaits a decision.	{0}县令任满离去，百姓拦车卧辙，请求留任。传令的使者持调令在旁，等候定夺。
+f4807e27	Let him stay with a higher salary	准其留任，加俸
+d226e815	Bring him into the lord's own staff	召至幕下重用
+1d0eadb6	The people blocked the road to keep this magistrate	离任时百姓卧辙挽留
+26d52154	Order his successor to come and see	令继任者前往观看
+c6eae9df	The Fallen Return	阵亡者还乡
+881dc01b	Four carts have brought the dead back from the front. The roll shows seven who cannot be identified. The people of {0} came out to meet the carts and walked beside them.	前线运回灵车四辆，核对名册，有七人姓名无从查考。{0}居民出城相迎，随车缓行。
+7a34a7dd	Pay to have each man brought home	官府出资，逐户送还
+4b4e93f9	Bury the unidentified together with seasonal rites	合葬无名者，四时祭祀
+a7d73570	The war comes first; keep it simple	战事为先，一切从简
+aba007f6	Trampled Wheat	战马践麦
+3bf43383	As {0}'s troops passed {1}, the commander's own horse took fright and trampled a wide stretch of wheat. A standing order makes this a capital offense.	{0}率部经过{1}，坐骑受惊，践踏大片麦田。此前已颁军令，践麦者斩。
+add6e455	Accept a cut lock of hair in place of the head	准其割发代首
+d19a4963	Carry out a public punishment under the order	依军令当众责罚
+f02b8af0	Compensate the farmers threefold	按三倍赔偿农户
+29ef0b90	A Note in the Register	册中字条
+3d2201bb	The officials sent to survey land at {0} have reported back. Inside the neat register is a slip of paper: “Others may be questioned. These households may not.” It appears to have been meant for their colleagues.	赴{0}度田的官吏复命，田册整齐，其中夹有字条一张：“别处可问，这几家不可问。”似为内部传递之用。
+e338da7a	Investigate the households named	专查字条所指各家
+6d49c2cb	Keep the register and return the note	收下田册，退还字条
+a1c8900c	Send other officials to survey again	另派官吏重新丈量
+2b76435c	The River God's Bride	河伯娶妇
+3ae222e7	The shamans of {0} claim that the River God will take a bride this year. They have collected money from every household and chosen a young woman, who is being kept in a new house by the river. Most of the money goes to the shamans and the village elders.	{0}巫祝称河伯今年娶妇，向各户敛钱，并选定一名女子，安置于河边新屋。所敛钱财多由巫祝与乡老瓜分。
+82d16910	Order the shaman into the river to announce it	令巫祝入河通报
+634d90bd	None came back, and the elders were sent to hurry them	久候未归，又遣乡老往催
+af688607	Free the woman and make the usual offerings	释放女子，照常献祭
+aa9b7c6a	Let it proceed	听任其事
+9cc08b3f	The Monthly Appraisal	月旦评
+09e0261e	A noted scholar appraises men of the day on the first of each month, and his verdicts make or break reputations. This month he gave {0} only four words, and the literati are debating whether they were praise.	一位名士每月初一品评人物，评语足以左右声誉。本月论及{0}，仅有四字，士人争相揣测其褒贬。
+8ebdc038	Ask what the verdict was	询问评语
+d28b020c	“May yet improve, perhaps”	“犹可造就”
+b47e678e	Invite him to appraise the ruler as well	请其品评主公
+c206f4fe	Forbid such appraisals	禁止品评
+c9f47c64	A Diplomatic Translation	译者改词
+b9b2fff0	A neighboring envoy spoke insultingly, and the interpreter rendered his words as a greeting. Those present who knew both languages said nothing. After the envoy left, the interpreter disclosed the original and explained that a faithful translation might have led to war.	邻国使者出言不逊，译者改译为问候之语，在场通晓双语者均未作声。使者离去后，译者陈明原意，称直译恐致兵端。
+b14c8ed8	Reward the interpreter	赏赐译者
+2364ac15	Have the original words recorded	记录原话
+3f1357b8	Sealed and shown to no one	封存，不予示人
+69e2b8b4	Employ an interpreter who translates faithfully	改用直译之人

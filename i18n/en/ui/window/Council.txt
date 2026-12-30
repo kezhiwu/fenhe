@@ -1,0 +1,25 @@
+8d4f769e	ATT	攻
+3c44356b	Council at {0}	{0}军议
+7692fcfd	Morale {0}	士气 {0}
+d1a085bc	Walls {0}	城墙{0}级
+e591a92f	No walls	无城墙
+f9fab7ad	Battle {0} of {1}	第 {0} 仗，共 {1} 仗
+0a9c8467	Scouts	探报
+9392cd36	{0} will probably choose {1}, or otherwise {2}.	{0}可能选择{1}，其次为{2}。
+eeeb0544	{0} will probably choose {1}.	{0}可能选择{1}。
+520fbf64	The enemy commander has high Wit; the chance that a ruse is detected is about {0}.	对方谋略较高，计策被识破的可能约为{0}。
+4408c881	Sure	稳
+364bd549	Advised	荐
+bd15b2e1	Not available now	当前不可用
+9c89fd4f	Certain	必定生效
+23579efd	On success:	成功：
+8703d7ba	On failure:	失败：
+7c9b9bda	{0} also favors {1}.	{0}亦主张{1}。
+893d01ae	{0} favors {1} instead.	{0}主张{1}。
+79082955	Always leave it to the general	以后都由主将自决
+955c9ea4	Call off the attack	暂且收兵
+53b51df7	{0}	采用{0}
+51991a5d	Success	成功
+18305f4d	Battle of {0}	{0}之战
+7f1a850c	lost {0}	折 {0}
+70885560	Next battle	下一场

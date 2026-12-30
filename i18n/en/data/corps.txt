@@ -1,0 +1,95 @@
+ab4323cf	Tiger and Leopard Cavalry	虎豹骑
+29603446	The finest cavalry of the Cao army. Vacancies are filled from among the captains of a hundred. At Changban they pursued the enemy more than three hundred li in a day and a night.	曹军最精锐的骑兵，缺员由百人将中选补。曾于长坂一日一夜追击三百余里。
+37d1d657	The White-Plumed Guard	白毦兵
+b3e56163	Picked troops of Liu Bei who wear plumes of white yak tail. Zhuge Liang called them the best soldiers of the west.	刘备麾下精兵，以白牦牛尾为饰。诸葛亮称其为“西方上兵”。
+8a658a2b	The Trap-Breakers	陷阵营
+10d55703	Gao Shun's command, some seven hundred men and called a thousand. Their armor and weapons are kept in perfect order, and nothing they attack holds.	高顺所部，七百余人，号称千人。铠甲兵器精练齐整，攻击无不破者。
+a055fa8d	The White Horse Volunteers	白马义从
+d80927a2	Picked archers, all mounted on white horses and drawn up on both wings. The Wuhuan warned one another to keep clear of the Chief Clerk on the White Horse.	选善射者组成，皆乘白马，分列左右两翼。乌桓人相告须避开白马长史。
+006fadf4	The First-to-Die	先登死士
+9ac5861a	They lie still beneath their shields until the enemy horse are a few dozen paces off, then rise together and shoot with powerful crossbows.	伏于盾下不动，待敌骑进至数十步，同时跃起，以强弩射击。
+b77009b6	The Iron Cavalry of Xiliang	西凉铁骑
+eb8e8e61	Known for the great horses of Liang. Qiang and Han serve side by side, and in that country even the women can fight with the bow.	以凉州大马著称，羌汉混编，其地妇女亦能挟弓而斗。
+3af94014	Danyang Foot	丹阳兵
+cf3331b6	Danyang is a land of steep hills and tough people. Cao Cao, Liu Bei and Tao Qian all recruited here.	丹阳山险，民多果劲。曹操、刘备、陶谦均曾在此募兵。
+a987e444	The Qingzhou Army	青州兵
+fa5d0785	Yellow Turbans who surrendered and were kept together as an army of their own. They obey only the one who took them in.	黄巾降众自成一军，仅听命于收编者。
+487adab8	The Matchless Flying Army	无当飞军
+e563248f	More than ten thousand households of tough Qiang from Nanzhong, moved to Shu and formed into five corps. Nothing could stand before them, and they were called the Flying Army.	南中青羌劲卒万余家，移至蜀地，编为五部，所当无前，号为飞军。
+4c407958	The Grand Repeating Crossbows	元戎连弩士
+f73bca29	A repeating crossbow made by Zhuge Liang. It shoots ten bolts at once, each of iron and eight inches long.	诸葛亮所制连弩，一弩十矢俱发，以铁为矢，矢长八寸。
+dacf9036	The Troubleshooters	解烦兵
+29c255c0	Picked troops of Wu, named for relieving their lord's cares in times of danger.	吴国精兵，因应急赴难、为君解忧而得名。
+ce6d0c63	The Dongzhou Troops	东州兵
+5e61335f	Tens of thousands of households fled from Nanyang and the capital region into Yi Province, and its governor enrolled them as soldiers. They are on bad terms with the great clans of the province.	南阳、三辅流民数万户入益州，州牧收编为兵。其众与当地大族不和。
+bd0f3794	Bing Riders	并州骑
+18fc75c8	Bing Province has long been at war with the Xiongnu, and its people learn to ride and shoot from childhood.	并州长期与匈奴交战，其民自幼熟习骑射。
+b974c9af	The Tiger and Feathered Guards	虎贲羽林
+82c25aab	The guard of the Son of Heaven. The orphans of the fallen are brought up by the guard and trained in the five weapons; they are called the Orphans of the Feathered Forest.	天子宿卫。战死者的遗孤由羽林收养，教以五兵，称羽林孤儿。
+06f063b2	The Tiger Warriors	虎士
+ddfd5ede	The commander's own guard, led by mighty warriors such as Dian Wei and Xu Chu. They march beside their lord and keep watch at night.	主将的亲卫，由典韦、许褚等猛士统领，出则随行，入则宿卫。
+4bb1ff7b	Wuhuan Shock Cavalry	乌桓突骑
+6e85e81a	Wuhuan tribesmen moved inside the frontier after the battle of Liucheng. They serve under their own chiefs and were known as the finest horsemen in the realm.	柳城之战后内迁的乌桓部众，由其首领统率，随军征伐，号为天下名骑。
+52c09e77	Towered Ships	楼船
+3103dc99	Three-decked ships with battlements and fighting platforms, hung with hides against arrows and stones, for war on rivers and lakes.	船上起楼三重，列女墙战格，外蒙皮革以防矢石，用于江湖作战。
+b06ff9b9	Yellow Turban Champions	黄巾力士
+9dfbd324	Picked fighters of the Yellow Turbans who drink charmed water and firmly believe that it protects them from weapons.	黄巾精兵，饮用符水，深信可避刀兵。
+6a0e1230	The Rattan Armor	藤甲兵
+27cfd602	Their armor is of rattan steeped in oil. Blades and arrows hardly pierce it, and it floats, but it cannot resist fire. (From the Romance of the Three Kingdoms)	以藤条浸油制成甲胄，刀箭难入，渡江不沉，唯惧火攻。（据《三国演义》）
+87dfa5ee	The Praetorian Guard	禁卫军
+324d8933	Stationed just outside Rome and paid three times as much as legionaries. They guard the emperor, and have more than once deposed or chosen one.	驻于罗马城外，军饷三倍于军团士兵。负责护卫皇帝，亦曾多次废立皇帝。
+4e10d19f	The Danube Veterans	多瑙老兵
+c1c7a4e2	Legionaries who have long guarded the frontier rivers and can fight in formation on the ice.	长期戍守边境河流的军团士兵，可在封冻的河面上列阵作战。
+7065e378	The Dalmatian Horse	达尔马提亚骑兵
+52edc8d6	Gallienus gathered the cavalry of every army into a single force stationed at Milan, ready to ride wherever it was needed.	加里恩努斯将各军骑兵集中为一支，驻于米兰，机动驰援各地。
+3a59465b	Armored Camels	铁甲驼骑
+1b43dc62	Rider and camel both wear scale armor. Horses cannot bear the smell of camels and often take fright.	人与骆驼均披鳞甲。战马不耐骆驼气味，往往受惊。
+521fc7f5	Desert Archers	沙漠弓手
+18ae5aa5	Archers of Palmyra and Osrhoene in Roman service, who guard the wall in Britain and the edge of the Sahara.	帕尔米拉与奥斯若恩的弓手，受罗马雇用，戍守不列颠边墙与撒哈拉边境。
+be45d6f9	Ten thousand men. Losses are made good at once, so that the number never changes. The name goes back to the time of Cyrus.	员额一万，缺员即时补足，人数始终不变。其名沿自居鲁士时代。
+f075c6d2	The Cataphracts	全甲铁骑
+8633bb72	Man and horse are covered in armor with only the eyes showing. A Roman historian compared them to statues of bronze.	人马全身披甲，仅露双目。罗马史家称其状如铜像。
+4790c16f	Kushan War Elephants	贵霜战象
+33766f47	A wooden tower on the elephant's back carries two archers. Kushan coins also show the king riding an elephant.	象背设木楼，载弓手两名。贵霜钱币上亦有国王骑象之像。
+e9548c29	The Yuezhi Lancers	月氏铁骑
+8445dcf0	Their ancestors moved west from Dunhuang to the Oxus. They have been skilled horse breeders and mounted archers for generations.	先祖自敦煌西迁至妫水，世代善于养马骑射。
+fdc830c3	The Royal Elephant Stables	王家象厩
+ba2e3a3f	The Arthashastra says that a king's victory depends above all on elephants. They are used to break lines, trample camps and batter gates.	《利论》称王者之胜首在于象。战象可用于破阵、踏营与撞击城门。
+217c2b84	The Guild Companies	行会兵
+98f2fe0e	Armed companies kept by the guilds of weavers, oil merchants and goldsmiths. In peace they escort caravans, and in war they are hired by the king.	织工、油商与金匠行会各自供养的武装，平时护送商队，战时受雇于国王。
+e0281a48	The King's Champions	王前勇士
+0c09050c	Before a campaign the king gives them flowers of war. A warrior wounded in the back holds it a disgrace and starves to death facing north.	出征前由国王赐予战花。背部负伤者以此为耻，面北绝食而死。
+484632fe	The Queen's Spearmen	女王持兵者
+eed3a6b6	The queen's halls and towers are strongly fenced with palisades, and armed men are always on guard.	女王宫室楼观、城栅严设，常有人持兵守卫。
+fa400c82	The Iron Arrowheads	铁镞队
+dce2112a	Their wooden bows are short below and long above, and their bamboo arrows are tipped with bone or with iron from Byeonjin.	木弓短下长上，竹箭用骨镞或铁镞，铁料来自弁辰。
+3f35d82a	The Iron Horsemen	铠马武士
+689fc482	Man and horse wear armor of iron plates. They are pictured in the wall paintings of Goguryeo tombs.	人马均披铁札甲，其形象见于高句丽古墓壁画。
+a954d366	The Sandalwood Bows	檀弓手
+a0d30db4	The sandalwood bows of Lelang come from here. The people fight well on foot with spears thirty feet long, sometimes several to one spear.	乐浪檀弓出其地。能步战，矛长三丈，或数人共持之。
+3b130af2	Maek Bowmen	貊弓手
+86662de4	The fine bows made by the Maek of the Little River are known in the Han lands as Maek bows. The people live in the mountains and go everywhere at a run.	小水貊所产良弓，汉地称为貊弓。其人居于山地，行步皆走。
+5b41986b	Fruit-Tree Horse Riders	果下马骑兵
+e4d9b4ca	The horses stand three feet high and can pass beneath a fruit tree. They cross hills and ravines as easily as level ground.	马高三尺，能行于果树之下，登山涉谷与平地无异。
+1aa6ff05	Yilou Archers	挹娄射手
+ac917b36	Their bows are four feet long and as strong as crossbows. The arrows are of thornwood tipped with green stone and poison, and whoever is struck dies at once.	弓长四尺，力如弩；箭用楛木，青石为镞，施毒于上，中人即死。
+e5a1a32a	The Great Ships of Funan	扶南大船
+b680dd3b	Each boat carries a hundred men. The paddlers sit along both sides and pull together on command.	每船可载百人，桨手分列两舷，依号令同时划桨。
+da492e8f	The Elephant Line	象阵
+71a43be5	They ride elephants in battle, with men carrying rattan shields before and behind to protect the animals' feet.	战时乘象作战，前后以持藤牌者护卫象足。
+7008f079	The Eagle Shooters	射雕手
+edd0b3e0	Xiongnu bowmen skilled enough to shoot eagles. Three of them, met by Li Guang, shot down dozens of Han horsemen.	匈奴中善射猎雕者。李广所遇三人，曾射伤汉军数十骑。
+beaba134	Riders of the Blood-Sweating Horse	汗血骑
+bc4953d7	They ride the fine Ershi horses of Dayuan, for which Emperor Wu of Han fought for four years.	所乘为大宛贰师良马，汉武帝曾用兵四年求取。
+3176a6c8	The Wolfskins	狼皮战士
+df248ae2	They wear no armor but a wolf skin and charge shouting. They are said to feel no pain.	不着甲，仅披狼皮，作战时狂呼冲锋，据称不觉伤痛。
+ad143f54	The Long Lances	长矛铁骑
+0f4a07fe	Their lances are so long that they must be held in both hands, and they guide their horses with their knees.	矛长两丈，须双手持握，以双膝控马。
+1da237f3	The Bedouin Camel Corps	贝都因驼骑
+fc27412a	Two men ride each camel, one to drive and one to shoot. The inscriptions of South Arabia call them the king's Arabs.	一驼乘两人，前者驾驭，后者射箭。南阿拉伯碑铭中称其为“国王的阿拉伯人”。
+60864ae2	The Spears from Across the Sea	渡海矛兵
+95b1fe1d	They embark at Adulis to fight across the sea. The tribes they have conquered are listed on the king's stone throne.	自阿杜利斯乘船渡海作战。所征服的部族均刻于国王石座之上。
+14ee770e	The Nubian Bowmen	努比亚弓手
+ede5f7a8	The ancient Egyptians called this country the Land of the Bow. The archers wear stone rings on their thumbs.	古埃及人称此地为“弓之国”。弓手拇指佩戴石制扳指。
+e3d8cfbe	Men-at-Arms of the Buddha's Land	佛国甲士
+da92967c	They wear iron armor with a high collar and two round plates on the breast. They are pictured in the cave paintings of Kucha.	着高领铁甲，胸前有圆护两面。其形象见于龟兹石窟壁画。

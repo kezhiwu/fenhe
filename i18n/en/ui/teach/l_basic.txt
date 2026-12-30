@@ -1,0 +1,142 @@
+bf7e6f08	The Lesson Card	说明卡
+36df62bc	Each step is written on this card. A red frame marks the place to act, and the next step follows once the action is done. “Demonstrate” carries out the step, and “Back” returns to an earlier one. Hold and drag the card to move it aside. The two buttons at its upper right open the lesson list and fold the card.	每一步的内容写在此卡上。红框标示操作的位置，办成后自动进入下一步。「代为操作」演示此步，「上一步」返回重看。按住此卡可将其移开，右上角的两个按钮为课目表与收起。
+941f0831	The Objective	目标
+aa2fe639	A campaign is the rule of a single realm, with commanderies to govern, people to employ, and war and peace to weigh. Victory comes with most of the commanderies under Heaven, or with a final ending in the [[mission|mission tree]]. The lessons follow Liu Bei’s Host in 184, the first year of Zhongping.	每局统治一方势力：经营郡县，任用人物，或战或和。据有天下多数郡县，或完成[[mission|任务书]]中的最终结局，即为获胜。以下以中平元年的刘备军为例。
+c1a4c093	Layout of the Screen	界面布局
+140ea150	The resource bar and the date are at the top, and the map of the world fills the center. Alerts are at the upper left, five groups of pages at the lower left, and the time controls at the lower right. This lesson introduces each in turn.	上方为资源栏与日期，中央为天下大图。左上为提醒，左下为五组功能页，右下为时间控制。本课依次介绍各处的用途。
+db7ce6fe	The Resource Bar	资源栏
+63effe28	From the left: [[grain|Grain]], [[coin|Coin]], [[manpower|Manpower]] and [[prestige|Prestige]]. Large figures show the amount in hand and small figures the change each month, green for a gain and red for a loss.	左起为[[grain|粮]]、[[coin|钱]]、[[manpower|兵源]]、[[prestige|名望]]。大字为现有数量，小字为每月增减，绿色为增，红色为减。
+dc57b55c	Income and Expenses	收支明细
+9e3fd167	Click Grain in the resource bar.	点击资源栏中的「粮」。
+f7de678b	Every resource opens into a [[ledger|ledger]] that itemizes income and expenses. Grain comes from the surplus of the commanderies and feeds the armies. Anything above the [[storage|storage]] limit spoils month by month.	每一项资源均可点开，逐条列出收入与支出，即[[ledger|账簿]]。粮产自各郡余粮，用于供养军队；超出[[storage|仓储]]上限的部分逐月腐坏。
+c6e6f675	Other Resources	其余资源
+d8e81caa	Next come [[iron|Iron]], [[horse|Horses]], [[sci|Learning]] and [[legit|Legitimacy]]. Iron is needed to raise archers and Horses to raise cavalry. Learning pays for Statecraft and Ideals. Legitimacy affects Support, Loyalty and rank.	其后为[[iron|铁]]、[[horse|马]]、[[sci|学]]、[[legit|大义]]。铁用于征募弓弩手，马用于征募骑兵，学用于研究方略与学习理念，大义影响民心、忠诚与爵位。
+f34d7e7b	Moving the Map	移动地图
+10ef53f6	Hold the mouse button anywhere on the map and drag.	按住地图任意处并拖动。
+5092e49e	Drag the map with one finger.	单指按住地图并滑动。
+f1ae1bb6	East and west are joined, so the map can be moved in one direction without end. Everything from Wa in the east to Rome in the west lies on the same map.	地图东西相连，可一直向一个方向移动。东起倭地，西至罗马，均在同一幅图上。
+bcc5b27d	Zooming the Map	缩放地图
+013f8928	Scroll the mouse wheel over the map, or slide two fingers up or down on a trackpad.	在地图上滚动鼠标滚轮，或在触控板上双指上下滑动。
+cea430a0	Spread or pinch two fingers on the map.	双指在地图上张开或合拢。
+fad9374d	Zoomed out, the map shows only the names and borders of the realms. Zoomed in, it shows county towns, passes and banners.	缩小后只显示各势力的名号与疆域，放大后显示县城、关隘与军旗。
+44e0332c	Back to the Capital	返回治所
+26d64a9b	Click the round crosshair button on the right.	点击右侧的圆形准星按钮。
+348416e3	Wherever the map has been moved, this button returns the view to the [[capital|capital]].	无论地图移到何处，此按钮均将画面移回本方[[capital|治所]]。
+173a30ac	Cities	城池
+f12568a6	Click Zhuo on the map.	点击地图上的涿郡。
+7e6c62f0	A red emblem marks the capital of a realm, a gate tower the seat of a [[county|commandery]], and a dot a county town. Passes, camps and tribal settlements have symbols of their own. A dark emblem means that the city has walls.	红色城徽为势力治所，城楼图形为[[county|郡治]]，圆点为县城，关隘、营垒与部落各有图形。深色城徽表示该城筑有城墙。
+e29ed7b0	The City Panel	城池面板
+2d8e9e43	Click the “×” to close the panel. Clicking an empty part of the map also works.	点击「×」关闭面板。点击已选中的城池以外的空白处亦可。
+97c252a8	Tap the “×” to close the panel.	点按「×」关闭面板。
+18bb36cc	The panel on the right lists the city's Population, Support, garrison, output and building work. Lesson 4 covers it in detail.	右侧面板列出该城的人口、民心、守备、产出与营建，第四课详述。
+2a49ad06	Banners	军旗
+f50364e7	A banner stands for an [[army|army]]. The general's initial is on it, with the number of troops below. The armies of other realms are shown only within [[fog|sight]] of the player's own lands.	旗帜表示一支[[army|军团]]，旗上为主将之姓，旗下为兵数。其他势力的军队仅在本方[[fog|视野]]之内显示。
+b748f6fd	Click “Realms” at the upper right.	点击右上角的「势力」。
+9e5320cf	The map has seven [[modes|modes]]: Realms, Development, Population, Support, Diplomacy, Supply and Trade routes.	地图共有七种[[modes|显示模式]]：势力、开发、人口、民心、外交、补给、商路。
+f0aef2fe	The Diplomacy Map	外交图
+cde7a68b	Click the upper right to open the map modes.	点击右上角，展开地图模式。
+56b0ae42	Choose “Diplomacy.”	选择「外交」。
+bbc34283	The diplomacy map colors each realm by its relation to the player's realm: red for war, green for alliance. The legend of each mode is shown below the button.	外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。各模式的图例显示在按钮下方。
+c20ae780	Back to the Realm Map	恢复势力图
+0b868699	Open the list again and choose “Realms.”	再次展开，选择「势力」。
+f3c3f19d	The realm map is the default mode. Each color marks the lands of one realm.	势力图为默认模式，各色代表各势力的疆域。
+43283775	Click “Overview” at the left edge of the screen.	点击屏幕左缘的「大纲」。
+a0db52a9	The overview lists the realm's armies, dealings and marriages in progress, wars, and recent events.	大纲列出本方各军团、进行中的往来与婚约、战事及近事记录。
+e9bcfd36	Going There from the Overview	由大纲前往
+b4c85778	Click any army in the overview.	点击大纲中的任一军团。
+907f0060	Clicking a line moves the map to that place and opens the matching panel.	点击其中一行，地图即移至该处并打开对应面板。
+57ce78c3	Folding the Overview	收起大纲
+be276053	Click “Fold” to fold the overview.	点击「收」，收起大纲。
+7dfdf1e0	The map then returns to its full width.	收起后地图恢复原有宽度。
+f96d077c	Five Groups of Pages	五组功能页
+8fff53f1	“Aims” holds the missions. “Realm” holds commanderies, commerce, court, works and decisions. “War” holds military affairs and schemes. “People” holds people, household and diplomacy. “Plans” holds Statecraft and Ideals.	「志」为任务；「政」为郡县、工商、朝堂、大役与决议；「军」为军务与计策；「人」为人物、家室与外交；「略」为方略与理念。
+3f7d739c	Opening a Page	打开功能页
+68ba76f2	Clicking a group opens its first page. Clicking the same group again closes it.	点击其中一字，打开该组的首页。再次点击同一字即可关闭。
+e2192588	Switching Tabs	切换页签
+bf4342b0	Click the “Commerce” tab at the top.	点击上方的「工商」页签。
+08d17228	The pages of a group are arranged as tabs along the top. Time is paused while a page is open.	同组各页以页签排列于上方。页面打开期间时间暂停。
+c611f0a3	Back to the Map	返回地图
+16f98252	Click the “×” at the upper right.	点击右上角的「×」。
+e9dacb57	Closing the page returns to the map. Time remains paused.	关闭页面后回到地图，时间仍处于暂停状态。
+2ecbc116	The Calendar	日历
+4375ad92	Time advances day by day. A month has thirty days, and three months make a [[season|season]]. Grain and Coin come in at the end of each month. Schemes, overtures and personnel matters are resolved at the end of the season.	时间逐日推进，每月三十日，三月为一[[season|季]]。钱粮于每月月底入账，计策、招抚与人事于季末判定。
+890b40e2	Click “Advance” at the lower right, or press the space bar.	点击右下角的「推进」，或按空格键。
+75071db8	Tap “Advance” at the lower right.	点按右下角的「推进」。
+4d5c7a6c	Time is paused when a game begins. Once it advances, the date changes day by day, armies march and building work goes on.	本局开始时时间处于暂停状态。推进后日期逐日变化，军队行军，工程施工。
+450c6204	Click the same button again, or press the space bar.	再次点击该按钮，或按空格键。
+720d1f8b	Tap the same button again.	再次点按该按钮。
+8d7a921d	Time can be paused at any moment, as often as needed. While it is paused, every page can be read and every order can be given.	时间可随时暂停，次数不限。暂停期间可查看任何页面并下达任何命令。
+f2fdffbb	Speed	速度
+8af597ad	Click “Swift,” or press 3.	点击「疾」，或按数字键 3。
+5a66cd28	Tap “Swift.”	点按「疾」。
+617de7dd	There are four speeds: Slow, Steady, Swift and Flying, at about one, three, ten and thirty days a second. Time starts to advance as soon as a speed is chosen.	速度分缓、常、疾、飞四档，每秒分别推进约一日、三日、十日、三十日。选定速度后时间即开始推进。
+c72c55ae	Click “Advance to the next event,” or press N.	点击「推进至下一事件」，或按 N 键。
+7d2db52d	Tap “Advance to the next event.”	点按「推进至下一事件」。
+3c187c8b	Time runs quickly and stops by itself when an army arrives, a city changes hands, an enemy attacks or the season changes. It is useful when nothing needs attention.	快速推进，遇军队抵达、城池易主、敌军来犯或换季时自动停止。无事可办时宜用此键。
+7a66c0d0	Notices	通知
+4b8925bd	Click the “Summer begins” notice at the bottom of the screen.	点击屏幕下方的「入夏」通知。
+12597da4	The notice has gone. This step can be skipped.	通知已消失。可跳过此步。
+cb3a0a79	Finished buildings, arriving armies, battles and changes of season are announced by notices at the bottom of the screen. Clicking a notice shows the details. Otherwise it disappears after a few seconds.	营建落成、军队抵达、战事与换季均以通知形式显示于屏幕下方。点击通知可查看详情，不点击则数秒后消失。
+1a993f31	The Season Report	季报
+e7b05e39	At the start of each season the report on the last season can be read. It covers income and expenses, building, battles and changes of personnel.	每季之初可查阅上一季的季报，内有收支、营建、战事与人事变动。
+a6a08754	Closing the Report	关闭季报
+4e3d315c	Click the “×” to close the report.	点击「×」关闭季报。
+bb85c344	The report never opens by itself. Only a notice is shown.	季报不会自动弹出，仅以通知提示。
+81944e48	Alerts	提醒
+2644f24c	The icons at the upper left are alerts. Red is urgent, yellow should be dealt with soon, and the rest are optional. The number at the lower right of an icon counts matters of the same kind.	左上角的图标为待办提醒：红色为紧急，黄色为应尽快处理，其余为可选事项。图标右下的数字为同类事项的数量。
+d84fe81f	Acting on an Alert	处理提醒
+b3d1fd82	Click the marked “No statecraft chosen” alert.	点击「方略未定」提醒。
+12d8ada5	Clicking an icon leads straight to the matter. The alert disappears once the matter is settled.	点击图标可直接前往处理。事项办妥后，提醒自行消失。
+c883e486	Click the “×” to return to the map.	点击「×」返回地图。
+f2a51e4b	Lesson 9 covers research into Statecraft. Checking the alerts before time advances helps to avoid omissions.	方略的研究见第九课。推进时间之前先查看提醒，可避免遗漏。
+f59786bd	Rest the pointer on Coin for a moment to show the tooltip again.	将指针停在「钱」上片刻，重新显示提示框。
+0e311caa	Press and hold Coin for about half a second to show the tooltip again.	长按「钱」约半秒，重新显示提示框。
+7f746233	Showing an Explanation	显示说明
+b1781dbb	Rest the pointer on Coin for a moment. No click is needed.	将指针停在「钱」上片刻，不必点击。
+60e8af60	Press and hold Coin for about half a second, then let go.	长按「钱」约半秒，然后松开。
+ec9029d5	Most figures, icons and buttons come with an explanation. The tooltip lists where a figure comes from and the rules that apply.	界面中的数字、图标与按钮大多附有说明。提示框列出数值的来源，以及相关规则。
+4621026c	Pinning a Tooltip	钉住提示框
+57d200cb	Move the pointer into the tooltip and click “Pin” at its upper right.	将指针移入提示框，点击右上角的「钉」。
+962edc65	Tap “Pin” at the upper right of the tooltip.	点按提示框右上角的「钉」。
+634e1fa4	A tooltip closes when the pointer moves away or something else is clicked. “Pin” fixes it on the screen, so that it can be consulted while other pages are in use.	移开指针或点击别处，提示框即自动收起。点击「钉」可将其固定在屏幕上，操作其他页面时仍可对照查看。
+2357050e	Terms	词条
+597ba784	Click “army pay” in the tooltip.	点击提示框中的「军饷」。
+953b0bf7	Words with a dashed underline are terms. Clicking one opens its explanation alongside, and the first tooltip stays as it is.	带虚线的词为词条。点击后在旁展开该词条的释义，原提示框保持不变。
+beb54dee	Opening Further Layers	逐层展开
+2f877a2c	Click another word with a dashed underline inside the new tooltip.	在新展开的提示框内，再点击一个带虚线的词。
+3ae3b66e	This term contains no further terms. The step can be skipped.	此词条没有下一级词条，可跳过此步。
+13fe7eae	Terms inside an explanation can be opened in turn. Up to three layers are shown at once, and each can be pinned on its own.	释义中的词条可继续展开，最多同时显示三层，每一层均可单独钉住。
+bfab55e2	Closing Tooltips	关闭提示框
+ae807b48	Click the “×” of each tooltip, or press Esc to close them all.	点击各提示框的「×」，或按 Esc 键全部关闭。
+b6cf0c67	Tap the “×” of each tooltip until all are closed.	点按各提示框的「×」，直至全部关闭。
+f17a3aec	Tooltips that are not pinned close when anything else is clicked. Pinned ones stay until the “×” is clicked.	未钉住的提示框在点击别处时自动收起；已钉住的须点击「×」关闭。
+21263e02	Explanations in Panels	面板中的说明
+b5fc708c	Rest the pointer on Support.	将指针停在「民心」一项上。
+fbe4aa75	Press and hold Support.	长按「民心」一项。
+1efaa518	Every figure in a panel can be read in this way. The explanation of Support lists the current value, the value it is moving toward, and each factor behind it.	各面板中的数值均可如此查看。民心的说明列出当前值、趋向值，以及每一项影响因素。
+6d116d38	Click the date at the top to open the Annals.	点击上方的日期，打开典籍。
+cff4e3ef	The Annals hold every term, arranged by subject. They can also be opened from the menu and the title screen.	典籍收录全部词条，按类编排。菜单与标题画面亦设有入口。
+1c037676	Searching	检索
+43a2f938	Type “grain” at the upper left.	在左上角输入「粮」。
+a57a38c8	When anything is typed, the list on the left shows only the terms whose name or explanation contains it.	输入任意字词，左侧即只列出名称或释义中含有该字词的词条。
+a05c80d3	Reading a Term	查阅词条
+6d7c1809	Click any term on the left.	点击左侧任一词条。
+c22aabb4	The explanation appears on the right. “See also” below it lists other terms that refer to this one.	右侧显示该词条的释义，下方「相关」列出引用该词条的其他词条。
+f082c3e2	Cross-References	词条互见
+0ef9b486	Click a term in the explanation, or one under “See also.”	点击释义中的词条，或「相关」中的词条。
+ce492cf6	Terms lead directly to one another, so that a whole system can be followed step by step.	词条之间可直接跳转，便于循序了解一项制度的全貌。
+f15b4ca3	Closing the Annals	合上典籍
+36d59cf3	Click the “×” to close the Annals.	点击「×」合上典籍。
+ec508832	In all later lessons, any word with a dashed underline can be clicked for its explanation.	此后各课的说明文字中，凡带虚线的词均可点击查阅。
+a53a08c5	Interface and Map	界面与地图
+f9c4e8bc	The resource bar, income and expenses	资源栏与收支明细
+643719e8	Moving and zooming the map; selecting cities and armies	移动、缩放地图，选取城池与军团
+8a47394e	Map modes, the overview and the five groups of pages	地图模式、大纲与五组功能页
+4b9301d2	Time and Alerts	时间与提醒
+1e85bd2e	Advancing, pausing and the four speeds	推进、暂停与四档速度
+1f77a80c	Notices and the season report	通知与季报
+41530f8c	The alerts at the upper left	左上角的待办提醒
+76cca9c0	Terms and the Annals	词条与典籍
+faf6f7c9	Explanations shown by hovering or holding	以悬停或长按查看说明
+a6a9b59e	Opening terms layer by layer and pinning tooltips	点开词条，逐层展开，钉住提示框
+c350915a	Searching the Annals	在典籍中检索词条

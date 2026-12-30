@@ -1,0 +1,16 @@
+74439f07	Cede land	割地
+3404a10d	Indemnity	赔款
+b36bfb3c	Submit as vassal	称臣
+137900c9	Break alliance	断盟
+24a3426e	{0} cedes {1}	{0}割让{1}
+dee3379b	{0} pays {1} Coin	{0}纳钱 {1}
+0626121f	{0} submits to {1}	{0}向{1}称臣
+2f652134	{0} sends {1} as hostage	{0}遣{1}入质
+b1377733	{0} has broken with its allies	{0}与盟友绝交
+bf253627	At most {0} places can be ceded at once	一次最多割让 {0} 处
+2d13536e	Gains in the field are insufficient (war score {0}, asking {1})	战果不足（战争分 {0}，要价 {1}）
+2d190966	Accepts peace on these terms	愿依此议和
+8980fbff	Wishes to fight on (about {0} more must be conceded)	仍欲继续作战（须再让出约 {0} 分）
+163200a0	Demands too high (short by {0})	要价过高（差 {0} 分）
+78a18556	Treaty: {0}	和约：{0}
+2b44c5fa	{0} has completed the term as hostage and returned home	{0}质期已满，归国

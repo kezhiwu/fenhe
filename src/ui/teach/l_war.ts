@@ -1,8 +1,8 @@
 // 第六、七课：军队与作战、计策与议和
-import type { Army } from '../../engine/types';
-import { armiesOf, county, rel, size } from '../../engine/util';
-import type { Lesson, Step, View } from './kit';
-import { find } from './kit';
+import { armiesOf, armyById } from '../../engine/core/armies';
+import type { Army } from '../../engine/core/types';
+import { county, rel, size } from '../../engine/core/util';
+import { find, type Lesson, type Step, type View } from './kit';
 
 const G = 'guangyang', S = 'shanggu';
 const led = (v: View, gen: string): Army | undefined => v.st.armies.find((a) => a.gen === gen);
@@ -13,7 +13,7 @@ const bound = (v: View, gen: string, id: string) => { const a = led(v, gen); ret
 const picked = (id: string) => () => !!find(`.tpl.on[data-tpl="${id}"]`);
 
 const ARMY: Step[] = [
-  { t: '选中军团', in: 'map', at: '[data-gen~="guanyu"]', look: 'zhuojun', done: (v) => v.ui.sel?.kind === 'army' && v.st.armies.find((a) => a.id === v.ui.sel!.id)?.gen === 'guanyu', op: '点击涿郡的军旗。', b: '本课以攻取广阳为例，讲解征兵、行军、攻城与补给。广阳为黄巾军所据，与本方交战。' },
+  { t: '选中军团', in: 'map', at: '[data-gen~="guanyu"]', look: 'zhuojun', done: (v) => v.ui.sel?.kind === 'army' && armyById(v.st, v.ui.sel!.id)?.gen === 'guanyu', op: '点击涿郡的军旗。', b: '本课以攻取广阳为例，讲解征兵、行军、攻城与补给。广阳为黄巾军所据，与本方交战。' },
   { t: '兵种', at: '.side .statrow.big', b: '[[army|军团]]由[[inf|步卒]]、[[arc|弓弩手]]与[[cav|骑兵]]组成。步卒费用最低；弓弩手长于守城；骑兵长于平原与草原，于山林泽地减弱。' },
   { t: '士气与主将', at: '.side .statrow.big ~ .statrow', b: '[[morale|士气]]随作战与缺粮下降，驻守时回升，过低则接战即溃。[[general|主将]]统率每高一点，[[power|战力]]约 +3%，可在下方更换。' },
   { t: '军务页', in: 'sheet:army', at: '[data-tut="grp-jun"]', done: (v) => v.ui.sheet === 'army', op: '点击左下角的「军」。', b: '征募新军与设定编制，均在「军务」页办理。' },

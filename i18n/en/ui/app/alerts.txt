@@ -1,0 +1,40 @@
+ed2a458a	{0} Advises	{0}献策
+cc863f91	{0} has submitted a proposal for decision.	{0}提出一项建议，待裁定。
+7783a070	Standing order: take {0}	军令：攻取{0}
+da5545a8	Take it within {0} seasons for Prestige +100; if the time runs out, Prestige −50.	{0}季之内攻下，名望 +100；逾期名望 −50。
+8ae21394	Grain for only {0} months	存粮仅支{0}个月
+e1f2c876	{0} in store, {1} a month. Reduce [[relief|relief]], cut garrisons or [[trade_grain|buy]] grain.	存粮 {0}，每月 {1}。宜减少[[relief|赈济]]、裁减驻军或[[trade_grain|籴]]粮。
+c8d2f5f5	No statecraft chosen	方略未定
+bc2afdb0	Learning is accumulating; a [[tech|statecraft]] can be chosen for study.	学正在积累，可选择一项[[tech|方略]]研究。
+c13e550f	{0} cities idle, nothing building	{0}城闲置，无营建
+44e7d0b5	Tap to assign work, or entrust it to the Administrator in the city view.	点击安排营建，亦可在城中托付太守办理。
+12d1ad8c	{0} ideal slots empty	理念空缺{0}席
+b58c91af	A school of [[idea|ideals]] can be placed in the empty slot.	可选择一组[[idea|理念]]放入空槽。
+05a6fe96	Crisis: {0}	危机：{0}
+43656f03	The listed conditions must be met within the time limit, or a penalty follows. See [[mission|Missions]].	期限之内须达成所列条件，否则承受代价。点开[[mission|任务]]查看。
+3d1ccaa8	{0} months left	余 {0} 个月
+f44ed769	A mission can be begun	有任务可以推行
+cd4ae839	All requirements are met. Choose one to begin under [[mission|Missions]].	前置与条件均已满足，可在[[mission|任务]]中选择一项推行。
+a9ca61f9	{0} armies without a general	{0}军无主将
+201a77a6	{0} may leave	{0}有离去之意
+f3450115	Below 20 [[loyalty|Loyalty]], an officer may leave or defect. Rewards, titles and feasts raise it.	[[loyalty|忠诚]]低于 20 时可能出走或投敌。可赏赐、加官或宴饮群臣。
+06b66744	Loyalty	忠诚 
+4088e576	{0} under siege	{0}被围
+75727f81	Siege {0}%	围城 {0}%
+3a986755	{0}{1} may be won over	可招抚{0}{1}
+a53d75c7	 and others ({0} in all)	等{0}处
+6e312f72	Guest of {0}	客居{0}
+007c430e	Host's trust {0}. Tap to see whether taking leave, independence or supplanting the host is possible.	宾主之谊 {0}。点击查看可否辞行、自立或反客为主。
+93a8c2de	May rise to {0}	可进位为{0}
+3ef71be7	See [[rank|Rank]].	见[[rank|爵位]]。
+980f35a1	The treasury is full: a great work is possible	府库充盈，可兴大役
+8dae4b19	See [[works|Great Works]].	见[[works|国之大役]]。
+2b31afe2	The book may be closed: {0}	可以收官：{0}
+4fe9e34f	See [[closing|Closing the Book]]. The game can also go on.	见[[closing|收官]]。亦可继续游戏。
+5f0c1468	The ruler is {0} and has named no heir	主公年{0}，尚未立嗣
+b896ff85	If the ruler dies without a successor, the generals elect one and Legitimacy falls sharply. See [[heir|Heir]].	主公去世后若无人可继，由众将推举，大义大幅下降。见[[heir|储君]]。
+20e0d234	Favor	好感 
+ca01643d	See [[estates|Great Clans]].	见[[estates|世家豪族]]。
+a31a428d	Unrest in {0} commanderies	{0}郡民心不稳
+c9dd3733	Support	民心 
+47bfdef3	Below 30 [[order|Support]], output falls sharply and rivals may incite defection.	[[order|民心]]低于 30 时产出大减，敌国可施招降。

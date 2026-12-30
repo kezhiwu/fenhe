@@ -1,0 +1,12 @@
+c8e31101	{0} becomes lord of {1}	{0}成为{1}之主
+4d6bcc4a	Everyone's Loyalty {0}	众人忠诚 {0}
+1fea0c0f	Morale of all armies {0}	全军士气 {0}
+a96c8253	Peace with {0}	与{0}停战
+f0f34c98	{0} has broken away	{0}脱离治下
+923eadae	The great houses of {0} refuse to provide troops: Manpower halved, Morale sharply reduced, recruitment harder for 16 seasons	{0}的大族拒不出兵：兵源减半，士气大跌，十六季内征兵困难
+ad95d333	The great houses wait and see	大族观望
+24cf69b3	{0} have changed sides and joined us	{0}倒戈来归
+41cb12da	{0} dies	{0}死
+2ca12924	died in the upheaval	死于变乱
+3405b9d5	Unknown reward:	不认得的好处：
+c86c1caa	No longer recognizes a foreign overlord	不再奉他国为宗主

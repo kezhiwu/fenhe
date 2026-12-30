@@ -1,0 +1,8 @@
+c78f39f9	Tier {0}	第 {0} 级
+9958a7aa	Realm of {0} commanderies	疆域 {0} 郡
+e4fc43d7	{0} years ahead of its time	超前 {0} 年
+e4109729	{0} years behind; earlier work can be followed	落后 {0} 年，可循前人成法
+5f7858f6	Inspiration	鼓舞
+4f370623	Statecraft cost	方略花费
+a5fe0c75	Inspiration: “{0}” costs {1}% less to study	鼓舞：「{0}」研究花费减少 {1}%
+0de70fa2	Statecraft complete: “{0}”	方略完成：「{0}」

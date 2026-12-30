@@ -1,11 +1,12 @@
 // 地块：每处地方的底色、边界，选中和可去之处的提亮。
 // 一条一条地记着上次画成什么样，没变的那几条原样留着，不再比对。
 import { useMemo } from 'preact/hooks';
-import { demandAt, supplyMap } from '../../engine/supply';
-import { GOODS } from '../../engine/tradedata';
-import type { County, GameState } from '../../engine/types';
-import { allied, atWar, county, junSites, rel } from '../../engine/util';
-import { type Geo, mix, steep, tint, wash } from '../geo';
+import { armyById } from '../../engine/core/armies';
+import { GOODS } from '../../engine/core/tradedata';
+import type { County, GameState } from '../../engine/core/types';
+import { allied, atWar, county, junSites, rel } from '../../engine/core/util';
+import { demandAt, supplyMap } from '../../engine/econ/supply';
+import { type Geo, mix, steep, tint, wash } from './geo';
 import { facColor, type MapMode, Seg, type Sel } from './parts';
 
 const SEASON_TINT = [['#CFE2B4', 0.16], ['#EAD9A0', 0.1], ['#E2B57A', 0.18], ['#C6D3DD', 0.26]] as const;
@@ -92,7 +93,13 @@ function Borders({ G, sg, rim }: { G: Geo; sg: Strip; rim: (Rim | null)[] }) {
   }, [rim.join()]);
 }
 
-export function Ground({ st, G, mode }: { st: GameState; G: Geo; mode: MapMode }) {
+/** 势力图上看得出来的变化：城归了谁、各家什么颜色、和谁交战、什么季节。没变就整层留着，不必一块块地比对。
+ *  别的图式画的是民心、人口、存粮，随时在变，棋局一动就重算 */
+const looks = (st: GameState, mode: MapMode) => (mode !== 'owner' ? st : `${(st.turn - 1) % 4}|${st.counties.map((c) => c.owner).join()}|${Object.values(st.facs).map((F) => F.color + (F.id !== st.player && atWar(st, st.player, F.id) ? '!' : '')).join()}`);
+export function Ground(p: { st: GameState; G: Geo; mode: MapMode }) {
+  return useMemo(() => <Land {...p} />, [p.mode, looks(p.st, p.mode)]);
+}
+function Land({ st, G, mode }: { st: GameState; G: Geo; mode: MapMode }) {
   const me = st.player;
   const paint = painter(st, mode), [tc, ta] = SEASON_TINT[(st.turn - 1) % 4];
   const tone = new Map<string, string>(); // 底色再染一层季节色
@@ -146,7 +153,7 @@ export function Picked({ st, G, sel }: { st: GameState; G: Geo; sel: Sel }) {
       </Seg>
     );
   }
-  const id = sel?.kind === 'county' ? sel.id : sel?.kind === 'army' ? st.armies.find((a) => a.id === sel.id)?.loc : undefined;
+  const id = sel?.kind === 'county' ? sel.id : sel?.kind === 'army' ? armyById(st, sel.id)?.loc : undefined;
   const i = id ? G.index.get(id) : undefined, sg = i === undefined ? undefined : G.strips.find((x) => x.cells.includes(i));
   return sg ? <Seg x0={sg.x0} x1={sg.x1}><path d={G.cells[i!]} fill="none" stroke="#A8322A" stroke-width="2.2" clip-path={`url(#land${sg.k})`} /></Seg> : null;
 }

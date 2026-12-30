@@ -1,5 +1,5 @@
 // 汉地近海的两座大岛、到不了的地方、史书里有路可走的山口与海道。海外诸国的城在 data/abroad/。
-export type LandRow = [id: string, name: string, lon: number, lat: number, pop: number, note?: string, zhou?: string];
+type LandRow = [id: string, name: string, lon: number, lat: number, pop: number, note?: string, zhou?: string];
 
 /** 近海的大岛 */
 export const NEAR_LANDS: LandRow[] = [

@@ -1,18 +1,20 @@
 // v1.1 世家豪族与政令
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { EST_IDS, ORIGIN, POLICIES } from '../src/engine/estdata';
-import { ask, canConcede, crisisCandidate, curb, estateTarget, gift, giftCost, policyCost, polOf, refuse, setPolicy, whyGift, whyPolicy } from '../src/engine/estates';
-import { granaryCap, ledger } from '../src/engine/econ';
-import { checkEvents } from '../src/engine/events';
-import { dropMods, mod, modParts } from '../src/engine/mods';
-import { char, countiesOf, turnOf } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
-import { estateOf } from '../src/engine/posts';
-import { total } from '../src/engine/facts';
+import { season } from './help';
+import { EST_IDS, ORIGIN, POLICIES } from '../src/engine/core/estdata';
+import { dropMods } from '../src/engine/core/memo';
+import type { GameState } from '../src/engine/core/types';
+import { char, countiesOf, turnOf } from '../src/engine/core/util';
+import { total } from '../src/engine/world/facts';
+import { mod, modParts } from '../src/engine/world/mods';
+import { granaryCap, ledger } from '../src/engine/econ/ledger';
+import { ask, canConcede, crisisCandidate, curb, estateTarget, gift, giftCost, policyCost, polOf, refuse, setPolicy, whyGift, whyPolicy } from '../src/engine/people/estates';
+import { estateOf } from '../src/engine/people/posts';
+import { checkEvents } from '../src/engine/tales/events';
+import { newGame } from '../src/engine/game/start';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 5 }); st.pending = []; return st; };
-const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = endTurn(st); st.pending = []; } return st; };
+const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = season(st); st.pending = []; } return st; };
 
 describe('集团与出身', () => {
   it('开局各家都有五个集团，影响力合计为 1；朝廷、叛军不设', () => {
@@ -133,10 +135,10 @@ describe('史实事件与钱粮出路', () => {
     const F = st.facs.cao;
     const cap = granaryCap(st, 'cao');
     F.grain = cap + 10000;
-    const line = ledger(st, 'cao').rep.grain.find((l) => l.label.startsWith('存粮腐坏'))!;
+    const line = ledger(st, 'cao').grain.find((l) => l.label.startsWith('存粮腐坏'))!;
     expect(line.v).toBeLessThan(-1000);
     F.grain = cap - 10;
-    expect(ledger(st, 'cao').rep.grain.some((l) => l.label.startsWith('存粮腐坏'))).toBe(false);
-    expect(total(ledger(st, 'cao').rep.grain)).toBeGreaterThan(-1000);
+    expect(ledger(st, 'cao').grain.some((l) => l.label.startsWith('存粮腐坏'))).toBe(false);
+    expect(total(ledger(st, 'cao').grain)).toBeGreaterThan(-1000);
   });
 });

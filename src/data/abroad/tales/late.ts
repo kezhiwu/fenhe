@@ -1,5 +1,5 @@
 // 二二〇年以后海外各国的大事：罗马一年换六个皇帝，波斯人把皇帝捉走，女王的使者渡海去洛阳，林邑人往北打。
-// 史料出处见 docs/海外史料.md。写法见 engine/abroad/tales.ts。史实只给由头，怎么收场由玩家定。
+// 史料出处见 docs/海外史料.md。写法见 engine/tales/abroad.ts。史实只给由头，怎么收场由玩家定。
 export const LATE_TALES_ABROAD = `
 daqin:yali y222 Y234 ?c:alexander_s ?^R:alexander_s =alexander_s %50 | 近卫军与亚历山大
 皇帝尊奉埃米萨的太阳神，将黑石神像迎入罗马，并要求元老参加祭祀，近卫军与元老院均有不满。其表弟亚历山大年十三岁，受过良好教育，近卫军倾向于拥立他。

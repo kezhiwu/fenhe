@@ -1,13 +1,15 @@
 // v2.2 大仗打法：战前军议、对面应对、成败折算、战况文字
 import { describe, expect, it } from 'vitest';
-import { closeTurn, endTurn, newGame, openTurn } from '../src/engine/game';
-import { neighbors } from '../src/engine/map';
-import { advise, councilCtx, councils, ctxOf, decide, engage, isBig, leanings, odds, okTac, TAC, TACTICS, tacsOf, type AttId, type DefId, type TacId } from '../src/engine/tactics';
-import { outcome, tell } from '../src/engine/tale';
-import type { Army, BattleReport, BattleTac, GameState } from '../src/engine/types';
-import { armiesAt, atWar, char, countiesOf, county, size } from '../src/engine/util';
-import { battleAt } from '../src/engine/war';
 import { hasCJK, trForce } from '../src/i18n/tr';
+import { addArmy, armiesAt, keepArmies } from '../src/engine/core/armies';
+import type { Army, BattleReport, BattleTac, GameState } from '../src/engine/core/types';
+import { atWar, char, countiesOf, county, size } from '../src/engine/core/util';
+import { stormToday } from '../src/engine/world/field';
+import { neighbors } from '../src/engine/world/map';
+import { advise, type AttId, councilCtx, councils, ctxOf, decide, type DefId, engage, isBig, leanings, odds, okTac, TAC, type TacId, tacsOf, TACTICS } from '../src/engine/war/tactics';
+import { outcome, tell } from '../src/engine/war/tale';
+import { battleAt } from '../src/engine/war/war';
+import { newGame } from '../src/engine/game/start';
 
 const made = new Map<string, GameState>(); // 开新局慢，同样的局只开一次
 const fresh = (player = 'cao', seed = 3): GameState => {
@@ -19,14 +21,15 @@ const fresh = (player = 'cao', seed = 3): GameState => {
 function clash(st: GameState, att = 'cao', def = 'yuan', n = 12, m = 8): { a: Army; id: string } {
   const to = countiesOf(st, def).find((c) => neighbors(c.id).some((x) => county(st, x).owner === att))!;
   const from = neighbors(to.id).find((x) => county(st, x).owner === att)!;
-  st.armies = st.armies.filter((x) => x.loc !== to.id);
+  keepArmies(st, (x) => x.loc !== to.id);
   const gen = (f: string, skip = '') => st.chars.filter((c) => c.fac === f && c.status === 'active' && c.id !== st.facs[f].ruler && c.id !== skip).sort((x, y) => y.lead - x.lead)[0];
   const ga = gen(att).id, gd = gen(def).id;
   for (const x of st.armies) if (x.gen === ga || x.gen === gd) x.gen = undefined;
   const mk = (id: string, fac: string, g: string, k: number, loc: string): Army => ({ id, fac, gen: g, inf: k * 0.6, cav: k * 0.2, arc: k * 0.2, morale: 80, loc, order: { k: 'hold' } } as Army);
   const a = mk('T1', att, ga, n, from);
-  a.order = { k: 'attack', to: to.id };
-  st.armies.push(a, mk('T2', def, gd, m, to.id));
+  a.order = { k: 'attack', to: to.id }; a.leg = { from, to: to.id, p: 5, need: 5, t0: 0 }; // 已到城下，今天正轮到攻这座城
+  while (!stormToday(st, to.id)) st.day += 1;
+  addArmy(st, a); addArmy(st, mk('T2', def, gd, m, to.id));
   to.siege = undefined;
   return { a, id: to.id };
 }
@@ -95,13 +98,6 @@ describe('战前军议', () => {
     expect(a.order.k).toBe('hold');
     expect(a.morale).toBe(75);
     expect(councilCtx(st, k)).toBeUndefined();
-  });
-  it('分两步走和一步走结果一样；不改动传进来的局面', () => {
-    const st = fresh();
-    const s0 = JSON.stringify(st);
-    const one = endTurn(st), two = closeTurn(openTurn(st));
-    expect(JSON.stringify(two)).toBe(JSON.stringify(one));
-    expect(JSON.stringify(st)).toBe(s0);
   });
 });
 

@@ -1,0 +1,24 @@
+ed8429d9	Zhangsun	长孙
+34330e4a	Zhongli	钟离
+6f920a22	Budu	步度
+318c64a6	Masterless	无主
+3e450648	Spring	春
+ce0a21de	Summer	夏
+8d8f4aec	Autumn	秋
+d5ca75a9	Winter	冬
+d274eee8	1	一
+1d5639f7	2	二
+49ddb069	3	三
+4f88740b	4	四
+8f07f53d	5	五
+3d72c724	6	六
+7db1eeb5	7	七
+2142fb62	8	八
+27a2b9f1	9	九
+431e5b51	Jian'an	建安
+e5331c84	Xingping	兴平
+05a36089	Chuping	初平
+23c29ad1	Zhongping	中平
+407d07ee	{0} CE	公元 {0} 年
+dbe930d6	{0} {1}	{0}{1}年
+622f3c5a	@skip	元

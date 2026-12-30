@@ -1,0 +1,13 @@
+5fb61d5a	@skip	攻下
+5e8b931e	{0} {1} · Season Report	{0}{1} · 季报
+de3ef967	This season {0}	本季 {0}
+36b31c71	Attacker	攻方
+625d3cd0	{0} vs {1}	{0} 对 {1}
+5d7fd32e	Losses	折损
+02b83ec7	vs	对
+f2c142f1	Details	查看经过
+d9effcb9	Completed: {0}	落成：{0}
+82943d87	A quiet season.	本季无事。
+74a726d2	Fighting broke out in {0} other places.	天下另有{0}处交兵。
+e7ffa77b	All is quiet under Heaven.	天下无事。
+d492ed25	Loads the autosave from the first day of last season.	读入上一季首日的自动存档。

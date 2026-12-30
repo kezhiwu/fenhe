@@ -1,0 +1,412 @@
+55a94eab	Receiving a Surrender	受降
+11afa4af	{0} has come out in a plain carriage drawn by white horses to surrender, presenting the registers and seals of the state. Former officers of {1} line the road. Those who have not yet submitted are watching how {2} will be treated.	{0}素车白马，衔璧出降，献上图籍与印绶。{1}旧将立于道旁。尚未归附的各方均在观望{2}所受的待遇。
+6e50841a	Release him, grant a marquisate and a residence in the capital	释其缚，封列侯，赐第京师
+a528e46a	Prestige +6, Legitimacy +2	名望 +6，大义 +2
+689d84aa	Known for generosity to those who surrender: later calls to surrender are more likely to succeed	以厚待降人知名，日后招降更易成
+36ae2f0f	Leave him to govern his old commandery and calm his people	仍令他守故郡，抚其旧民
+4268a0ab	{0} Support +25; the other new lands +8	{0}民心 +25，其余新附之地 +8
+562ec11d	The old commandery	故郡
+e1223fb5	The former ruler remains in the old territory, and loyalties may be divided	旧主仍在故土，人心未必全附
+57764210	Move the whole clan to a distant commandery	徙其宗族于远郡
+bed7c0b5	{0} leaves office for distant exile	{0}去位远徙
+7eb7b0e2	Support −6 in the new lands, Legitimacy −2	新附之地民心 −6，大义 −2
+9ebcfd9f	Kill him all the same, and leave no trouble behind	既降，仍诛之，以绝后患
+4cdd1806	{0} is put to death	{0}被杀
+a10338e4	Legitimacy −12, officers' Loyalty −4	大义 −12，部下忠诚 −4
+b88d5f49	Known for killing those who surrender: later calls to surrender are less likely to succeed	有杀降之名，日后招降更难成
+c7d71262	Surrendered; made a marquis	归降，封列侯
+4b4506d2	Surrendered; moved to a distant commandery	归降，徙于远郡
+1369111b	Surrendered, and was put to death	既降被诛
+649dc215	An Envoy Urges Surrender	来使劝降
+625916f9	{0} has sent an envoy to call for surrender. In respectful terms he states that most of the realm is united and that our few commanderies cannot hold out for long. He has brought a draft edict granting a marquisate, with the name left blank.	{0}遣使劝降，言辞恭敬，称天下大半已归一统，本方仅余数郡，难以久守，并携来封侯诏书草稿，待填姓名。
+e79838ee	Execute the envoy and burn the letter in the market	斩使，焚其书于市
+ddd848c9	Morale +15 across the army, Prestige +8	全军士气 +15，名望 +8
+bb9fc93a	Reward the envoy and give an evasive answer	厚赠来使，婉辞拖延
+02edf613	Truce with {0} for 8 seasons, Favor +10	与{0}停战 8 季，好感 +10
+483cb573	Surrender to spare the people	开城归降，以全百姓
+57936a66	The game ends	本局结束
+ee8de158	The event is entered in the histories	史书将记载此事
+9cd94a81	The annual returns have reached the court. Of the {0} commanderies in the realm, {1} are ours. The strongest of the others, {2}, holds only {3}. {4}	各郡上计簿册已呈送朝廷：天下{0}郡，本朝据有{1}郡；其余各方以{2}最强，仅有{3}郡。{4}
+04e4dc53	{0} considers the outcome decided and proposes discussing how to conclude.	{0}认为大势已定，当议收官之策。
+eb70bddb	The ministers ask for instructions.	群臣请示后续方略。
+d7a9d4fe	The annual returns have reached the court. Of the {0} commanderies in the realm, {1} are ours, and no rival of comparable strength remains. {2}	各郡上计簿册已呈送朝廷：天下{0}郡，本朝据有{1}郡，四海之内已无可相抗衡者。{2}
+6c3acf2c	Conclude here and compile the record	就此收官，编修史录
+19b43670	The game ends with “The Tide Has Turned for Good”	本局以“大势已定”结束
+1dc80b30	A historical verdict is written on the reign	依据历年作为写成史评
+09112d4c	Call on the remaining states to submit	传檄天下，招谕未附
+4545975e	Prestige −{0}, and one season's income	名望 −{0}，另耗一季收入
+86458123	Small states may surrender outright, large ones may submit as vassals, tribes may send envoys to come over	小国或举众来降，大国或奉表称臣，部族或遣使内附
+fe35e8f7	Those who refuse will be dealt with later	拒不归附者，日后另议
+b695452c	Continue the war until the whole realm is taken	继续用兵，尽取天下
+37a2cddb	For twelve seasons: attack strength +8%, siege progress +15%	十二季内进攻战力 +8%，围城进度 +15%
+5f7fbbdf	Legitimacy −2	大义 −2
+c38a3342	The matter can be raised at any time under “Decisions”	可随时在“决议”中提出收官
+685c6694	Every Last Foot of Land	必待尽取
+49201b2b	The Bronze Men Leave Han	金人辞汉
+4d5415a4	In the old palace at Chang'an stand the bronze figures cast under Emperor Wu, holding a dew basin twenty zhang above the ground. The Court Architect proposes moving the figures, the bronze camels and the bell stands to the new capital as a sign of the change of mandate. Many elders of Guanzhong disapprove.	长安旧宫仍存汉武帝时所铸铜人，手托承露盘，高二十丈。将作大匠奏请将铜人、铜驼、钟架迁至新都，立于宫门之外，以示天命有归。关中父老多不以为然。
+65072991	Move them all to the palace gate	全部迁移，立于宫门
+b6f4b250	Prestige +14	名望 +14
+ffab5884	Jingzhao Support −15, Legitimacy −3	京兆民心 −15，大义 −3
+3f62ca4b	Take only the dew basin	仅取承露盘
+b29ef13a	5 in 10: Prestige +8	五成把握：名望 +8
+8ae5b82d	On failure the basin breaks on the way with a sound heard for tens of li: Support −3	若失败，承露盘折毁于途中，声闻数十里，民心 −3
+51fe4ba8	Leave them in place and repair the walls	留于原处，修缮垣墙
+dd42d85f	Jingzhao Support +12, Legitimacy +4	京兆民心 +12，大义 +4
+43c3f93f	The bronze men of Chang'an, too heavy to move, are left by the road at Bacheng	徙长安铜人，重不可致，半途留于霸城
+fd006412	The dew dish reaches the capital and stands before the great hall	承露盘至都，立于殿前
+8465ed57	The dew dish snaps on the road with a crack heard for miles	承露盘折于道中，声闻数十里
+025a7b81	A Hill in the Park	园中起土山
+5c51fe08	An artificial hill is being raised in the northwest corner of the imperial park. The deadline is short, and even the ministers must carry earth. {0}	苑囿西北角正在营建土山，工期紧迫，公卿以下均须负土。{0}
+a66f84bf	{0} has removed the cap of office and objects: “Yao was content with a thatched roof and the myriad states lived in peace. Yu kept a modest palace and the realm was glad in its work.” The farming season has been missed, and fields lie unworked.	{0}免冠进谏：“尧尚茅茨而万国安其居，禹卑宫室而天下乐其业。”并称农时已失，田地荒废。
+c1936f85	A senior minister has removed his cap and objects that the farming season has been missed and fields lie unworked.	有老臣免冠进谏，称农时已失，田地荒废。
+9c772a09	Stop the work and walk home with the ministers	罢役，与群臣俱归
+17193dea	{0}: Loyalty +15	{0}忠诚 +15
+b6de5d1a	Officers' Loyalty +2	部下忠诚 +2
+a14db166	Commend the advice and continue the work	下诏嘉勉，工程照旧
+f817c5f0	Prestige +12	名望 +12
+5acf46bc	Support −4 in every commandery	各郡民心 −4
+64b013da	Send the people home and hire laborers	遣散百姓，出资雇工
+1ea9cc3c	Prestige +10, and no loss of Support	名望 +10，民心不损
+e044c082	Imprison the critic for seeking fame	以沽名之罪下狱
+8bca5f70	{0}: Loyalty −40	{0}忠诚 −40
+589df03f	Officers' Loyalty −4	部下忠诚 −4
+b0ebfbcf	Legitimacy −6, officers' Loyalty −3	大义 −6，部下忠诚 −3
+7e553761	The hill is finished: Prestige +8	山成，名望 +8
+75c70229	Bared his head to stop the building of the hill	免冠谏止土山之役
+6d21edb5	Filling the Capital	实京师
+c1f55b92	{0} has suffered long wars, and half its houses stand empty. The officials propose moving one hundred thousand soldier households from other commanderies to the capital. Locusts have struck this year. {1}	{0}久经兵火，城中宅舍半数空置。有司奏请徙外郡士家十万户以充实京师。时逢蝗灾，{1}
+7134b582	{0} was refused a hearing and caught hold of the ruler's robe: “To move them now is to lose the people's hearts, and there is no food for them.”	{0}进谏受拒，牵裾力争：“今徙，既失民心，又无以食也。”
+32c26bd7	Several senior ministers kneel in protest, saying that the move would lose the people's hearts and that there is no food for them.	数名老臣跪谏，称此时徙民既失民心，又无粮食供给。
+0687f3b6	Reject the advice and move all one hundred thousand	不纳其言，仍徙十万户
+0dd73c7b	{0} Population +4	{0}人口 +4
+6e364a0d	Support −6 in every commandery	各郡民心 −6
+10df44ab	Accept the advice in part and move half	采纳部分意见，徙其半数
+d6fbf0e7	{0} Population +2	{0}人口 +2
+aa3a1a56	Support −2 in every commandery, Legitimacy +2	各郡民心 −2，大义 +2
+6c41367f	Cancel the order and rely on volunteers	停止徙民，听民自愿
+2fe384ae	Support +4 in every commandery	各郡民心 +4
+cf691266	Held the lord's sleeve to stop the moving of the people	牵裾谏徙民
+6f6ccbba	On Rivers and Granaries	济河论
+75d1907b	{0} The land between Chen and Cai is fertile but short of water. If canals are dug for irrigation and transport, and twenty thousand men are settled north of the Huai and thirty thousand to the south, with two in ten off duty in rotation, forty thousand would always be farming and on guard, and thirty million measures of grain could be stored on the Huai within six or seven years.	{0}陈、蔡之间土地肥沃而缺水。若开凿河渠，引水灌溉并通漕运，令淮北屯二万人、淮南屯三万人，十二分休，常有四万人且田且守，六七年间可积谷三千万斛于淮上。
+719ec12b	{0} has inspected the Huai region and submitted a treatise, On Crossing the River:	{0}巡视淮上后呈《济河论》：
+4d5ff43b	Officials who inspected the Huai region report:	有司巡视淮上后上奏：
+0eaa184a	Do all of it: a hundred miles of canal	尽从其议，穿渠三百里
+3e73d720	Coin −{0}, Grain −{1}	钱 −{0}，粮 −{1}
+e87d39c4	Permanent: Grain +8%, grain lost hauling abroad −20%	永久：粮 +8%，境外转运粮耗 −20%
+88230f10	Begin with a trial section in Runan	先开汝南一段试行
+0d584ae7	Permanent: Grain +3%	永久：粮 +3%
+5b7fb0e6	Decline: the Huai is a war zone unsuited to long projects	淮上为用兵之地，不宜久役
+648546aa	Farms along the Huai	淮上屯田
+c21a80ed	Hidden Households	隐户
+330ffd09	The number of registered households has not grown in ten years, while the farmland outside the cities expands every year. {0} The great clans shelter hundreds or thousands of tenant households that pay no tax and perform no labor, and the magistrates are unable to investigate.	十年之间，户籍总数未见增长，城外田地却逐年扩大。{0}大姓荫庇佃客成百上千户，不纳租调，不服徭役，县令无从查核。
+cf4cd041	{0} has established the facts:	{0}查得实情：
+ec46d4e2	Officials have established the facts:	有司查得实情：
+d2c55c76	Survey the land and register every household	度田括户，全面清查
+d436f9d4	Permanent: Coin +5%, Manpower +5%	永久：钱 +5%，兵源 +5%
+f913802a	Local Magnates Favor −30, Support −3 in every commandery	豪强好感 −30，各郡民心 −3
+fcc86abe	Limit the number of dependents and register the rest	限制荫客户数，余者归籍
+947f8ad1	Permanent: Coin +2%	永久：钱 +2%
+ee9e6fe0	Local Magnates Favor −10	豪强好感 −10
+968c473f	Do not pursue the matter	不予深究
+902e979c	Local Magnates Favor +15	豪强好感 +15
+0cbf80d0	The Household Count	括户
+35261cdc	Limits on Tenants	限客
+d6ce4627	Clerks' Pay	吏俸
+74faab35	Since the wars began, official salaries have been cut repeatedly and now stand at one fifth of the old level. Local clerks cannot support their families and demand payments from the people at checkpoints, tax offices and courts. A memorial argues that low pay is the cause of the corruption.	军兴以来，百官俸禄屡减，现仅为旧制五分之一。郡县小吏不足以养家，多借过关、量租、递状等事向百姓索取。有人上书，认为吏不廉平的原因在于俸禄过薄。
+b500a599	Raise salaries to half the old level	增加吏俸，恢复旧制之半
+bd002f61	For twenty seasons: Coin −6%, Support +5, officer Loyalty +5	二十季内：钱 −6%，民心 +5，人物忠诚 +5
+497a436c	Keep salaries unchanged and send inspectors against corruption	俸禄不变，遣使按察贪墨
+2cd958a3	For twenty seasons: Support +2	二十季内：民心 +2
+41958084	Scholar-Gentry Favor −8, officers' Loyalty −2	士族好感 −8，部下忠诚 −2
+3da1fbe6	For twenty seasons: Coin +3%	二十季内：钱 +3%
+29e13282	Better Pay for Clerks	增吏俸
+14250e36	The Inspectors	按察贪墨
+6e9ac35e	Thin Pay	薄俸
+8ae6ab1b	The Great Plague	大疫
+b85ea94b	Plague	疫
+a364c35e	A great epidemic has struck {0}. The dead are many, and whole families and clans have been wiped out. Most of the sick are poor, and the disease has reached the army camps.	{0}大疫流行，死者众多，有合门而绝者，有举族而亡者。患者多为贫民，军营亦出现疫情。
+72497fc5	Distribute medicine and bury the dead	发放医药，掩埋死者
+2db5a53a	{0}: Population −{1} in every commandery, Support +6	{0}各郡人口 −{1}，民心 +6
+aad2ccb3	Open the granaries to feed the sick	开仓为病者供粥
+97b50e0f	{0}: Population −{1} in every commandery, Support +4	{0}各郡人口 −{1}，民心 +4
+111aed49	Close the roads to stop the spread	封闭关道，阻止蔓延
+c59613a0	{0}: Population −{1} in every commandery, Support −12	{0}各郡人口 −{1}，民心 −12
+fcb750de	Troops stationed there −{0}%	在彼诸军兵力 −{0}%
+00aec85a	Plague in {0}	{0}大疫
+4ce3fbdf	The River Breaks Its Banks	河水决溢
+8ffbf192	Flood	水
+e0d2b738	After weeks of rain the river broke its banks at night. The land outside {0} is flooded, and people have taken refuge on rooftops. The administrator has sent boats to rescue them and asks whether the dikes should be rebuilt and taxes remitted.	霖雨连月，河水夜间决堤，{0}城外尽成泽国，灾民避于屋顶。郡守已派官船救援，并上书请示是否修筑堤防、免除租调。
+5bdf9db2	Provide relief and rebuild the dikes	赈济灾民，大筑堤防
+fb75de9f	{0} Support +15	{0}民心 +15
+9e7ec499	With the dikes finished, the population limit here rises by 2	此地河堤既成，人口上限 +2
+ca73b1d2	Forgive this year's taxes	免今年租调
+e40ab4b3	{0} Population −1, Support +8	{0}人口 −1，民心 +8
+f9d53c91	Move the victims to other commanderies	徙灾民至他郡就食
+a5514d69	{0} Population −3, Support −8	{0}人口 −3，民心 −8
+7ff915ae	The Sun Is Eaten	日有食之
+15917f3b	Sun	日
+0330b249	On the first day of the year there was a total eclipse of the sun. The officials wore plain dress, and the Grand Astrologer reported it as a reproof from Heaven for which someone must answer. By custom one of the Three Excellencies is dismissed after such an event. Others hold that changes of yin and yang follow fixed laws and have nothing to do with human affairs.	正月朔，日食既。百官素服避殿，太史奏称天有所谴，须有人承担其咎。旧制以天地灾异策免三公；亦有人主张阴阳之变自有常数，与人事无关。
+24462dda	Issue an edict of self-reproach and invite criticism	下诏罪己，令百官直言得失
+c907670d	Legitimacy +6, Support +3	大义 +6，民心 +3
+e3212134	Prestige −6	名望 −6
+bf1b0fde	Dismiss a senior minister according to custom	依旧制策免大臣
+babc222a	{0} loses his posts; Loyalty −25	{0}去职，忠诚 −25
+04cb028d	Officers' Loyalty −3	部下忠诚 −3
+aaba217c	Treat it as natural and have future eclipses calculated	视为常数，命太史推算其期
+39414cd3	dismissed on account of the eclipse	因日食策免
+3a6822f4	White Bones in the Fields	白骨蔽野
+67015c58	Years of war have exhausted the supply of men, and recruiters report that few villages can provide three. War weariness is spreading in the camps, where dirges are sung at night despite the officers' orders.	连年征战，兵源枯竭，募兵者称一里之中难觅三名丁男。营中厌战情绪蔓延，夜间常有人唱挽歌，督军禁而不止。
+13101cb2	Suspend campaigns for three years	息兵三年，与民休息
+29952e22	For twelve seasons: Support +6, population growth +25%, attack strength −10%	十二季内：民心 +6，人口增长 +25%，进攻战力 −10%
+9ea8417a	War weariness falls to nothing	厌战清零
+527eb5cd	Support the families of the fallen and continue the war	优恤阵亡者家属，继续用兵
+294282be	War weariness halved, Morale +10 across the army	厌战减半，全军士气 +10
+73a89878	Concentrate all forces and end the war quickly	集中兵力，速定全局
+f9de5b7a	For eight seasons: attack strength +10%, cost of raising troops −20%	八季内：进攻战力 +10%，征兵花钱 −20%
+a4ea9c55	War weariness +6, Support −5	厌战 +6，民心 −5
+27bb5b02	A New Start for the People	与民更始
+e280d7db	A Quick Conclusion	速定全局
+96b1ebc0	The Bright Young Men	浮华交会
+9c570b5c	A circle of privileged young men in the capital praise one another under titles such as the Four Clever, the Eight Accomplished and the Three Worthy, and devote themselves to abstract debate. Their judgments are widely repeated and now influence official appointments.	京师贵游子弟结为朋党，互相标榜，有“四聪”“八达”“三豫”之称，以清谈相尚。其品评流传京师，已影响吏部选官。
+7585340e	Dismiss them and bar them from office	罢免官职，予以禁锢
+539ec4ff	Scholar-Gentry Favor −15	士族好感 −15
+7327ab84	Support +3 in every commandery, officers' Loyalty +3	各郡民心 +3，部下忠诚 +3
+5505d016	Test them in office and retain the capable	试以吏事，能者留用
+b135b2ba	Gain a gifted young officer	得一位年轻才俊
+eaa23a68	Prestige +5, Learning +60	名望 +5，学 +60
+999e057f	A well-born youth, tried in office and found able	贵游少年，试以吏事而能
+1a32ddd3	{0} proves himself and is given office	{0}以才见用
+ffa74906	The office of inspector-informant was created to uncover hidden wrongdoing and exposed several cases of corruption at first. It now watches the palace and every bureau and reports the smallest matters. {0} The officials are resentful.	校事一职专察官府隐事，初设时揭发贪墨数起；其后上察宫庙，下摄众司，细微之事亦加举劾。{0}百官多有怨言。
+cd92f891	It recently accused {0} of taking thirty thousand strings' worth of government cloth. After half a month of interrogation in prison, a clerk was found to be responsible.	近日控告{0}私取官布三万缗，下狱审查半月，方知系小吏冒领。
+d2f30697	It recently accused a minister of taking government cloth. After half a month of interrogation in prison, a clerk was found to be responsible.	近日控告一名大臣私取官布，下狱审查半月，方知系小吏冒领。
+f1bd9928	Arrest and execute the informants	收捕校事，斩之以谢百官
+6d3f367a	Officers' Loyalty +8, Legitimacy +4	部下忠诚 +8，大义 +4
+2862da29	Keep the office and limit its powers	保留其官，削减其权
+54f0bd0e	For twenty seasons: Coin +2%	二十季内：钱 +2%
+ddda3c6b	Keep the present system	维持现制
+9c0e96e3	For twenty seasons: Scheme odds +10%, Support −3	二十季内：计策胜算 +10%，民心 −3
+09b0ab4a	Officers' Loyalty −8	部下忠诚 −8
+e26ff6a5	The Watchers Unleashed	校事横行
+29175d1b	What to Do with the Princes	宗室之议
+a68732ad	The ministers are debating the position of the imperial clan. Some cite the Zhou, which enfeoffed its kin and lasted eight hundred years, and the Qin, which did not and fell in two generations. Others cite the Rebellion of the Seven States. {0} The decision will shape the balance of power for generations.	群臣议论宗室制度。一说以周封同姓而享国八百年、秦废诸侯而二世亡为据，主张分封；一说以七国之乱为鉴，主张抑制。{0}此议将影响后世的权力格局。
+a62a726f	{0} is present and has expressed no opinion.	{0}在列，未发表意见。
+e164c79a	The princes are present and have expressed no opinion.	诸王与公子在列，均未发表意见。
+4966cdf9	Give the princes lands and troops, to be a hedge around the throne	分封诸王，使拥兵藩卫
+04a33f32	Permanent: defense strength +5%, Coin −4%	永久：守防战力 +5%，钱 −4%
+a77ad9ac	Loyalty of the clan +20	宗室忠诚 +20
+2be575c9	No minister will easily overshadow the throne, but the princes may fight each other	日后权臣难起，诸王却可能相争
+677b9f14	Grant titles only and appoint supervisors	仅给封号，设监国防范
+dca09513	Permanent: Coin +3%	永久：钱 +3%
+60bc5a19	Loyalty of the clan −20	宗室忠诚 −20
+35a9be81	The princes cannot rebel, but nothing checks an overmighty minister	诸王不能为乱，权臣亦难受制约
+53560122	Bring the ablest into the government	择贤者入朝辅政
+70cd9c8b	Loyalty of the clan +10, officers' Loyalty −2	宗室忠诚 +10，部下忠诚 −2
+0894e1aa	A Hedge of Princes	诸王藩卫
+4e94440d	Princes under Watch	监国防王
+e7049c95	The Princes Quarrel	诸王争道
+96783318	Two princes are disputing a salt lake. Both have called out their troops and faced each other for ten days, each claiming to defend his fief by edict. Imperial mediation has failed.	两位诸侯王争夺一处盐池，各发国中之兵，对峙十日，均称奉诏守土。朝廷遣使调解未果。
+cc286a22	Extend the favor: let each prince divide his land among all his sons	推恩：令诸王分国与众子弟
+5c66ea84	Permanent: Support +2	永久：民心 +2
+f596ea74	Legitimacy +2, and the hedge around the throne is gone	大义 +2，藩卫之利消去
+690f6180	Take their fiefs and call them back to the capital	夺其封户，召还京师
+0d2ab0c7	Legitimacy −4, officers' Loyalty −3	大义 −4，部下忠诚 −3
+6f3f4bd7	The hedge is gone and the revenues of the princedoms come to the court: Coin +3%	藩卫之利消去，国入归于朝廷：钱 +3%
+ab19f995	Reward both and give each a salt lake	分别赏赐，各给盐池一处
+9a959160	Neither is satisfied, but the fighting is avoided	双方均不满意，但未再动兵
+bf76659a	The Extended Favor	推恩诸侯
+b66fc0cb	The Princedoms Recalled	收诸王国
+d3457aa6	A Shadow over the Court	权倾朝野
+28899ad8	{0} is increasingly dominant. State papers go to the private residence first and then to the palace, court etiquette has been waived, and followers fill the ministries. A secret note warns: “Government belongs to that house, and only the sacrifices are left to the throne. Is Your Majesty not concerned?”	{0}专权日甚：奏事公文先送其府，再送宫中；入朝不趋，剑履上殿，门生故吏遍布台阁。有人密奏：“政由彼氏，祭则寡人，主上独不虑乎？”
+c489dff2	Grant special honors to reassure him	加殊礼以安其心
+4bd9b373	The danger is still there	隐患仍在
+31035743	Promote him and remove his command	名为升迁，实夺兵权
+367c751d	{0}: Loyalty −20 and removed from all duties	{0}忠诚 −20，解除一切职事
+70a51c8d	Officers' Loyalty −2	部下忠诚 −2
+4643bdd8	Seize him at court with hidden guards	于殿中设伏，趁朝会收捕
+269f2639	{0} odds: {1} dies, Legitimacy −3, and the court falls silent	{0}把握：{1}伏诛，大义 −3，朝堂肃然
+42d2346a	On failure he rebels	若失败，其人将反
+ae3639e1	Wait for a better moment	暂作隐忍，以待时机
+0c140a83	{0} is growing old	{0}年事渐高
+6cb01849	{0} slips out of the capital by night and raises troops “to cleanse the ruler's side”	{0}夜走出都，举兵以清君侧为名
+a5fd1e69	{0} gets away	{0}脱身而走
+5c502041	A General on the Frontier	边将拥兵
+204b5042	{0} has commanded at {1} for many years and is trusted by the troops. Recently the walls have been strengthened, grain stored, and the family moved out of the capital. A secret report of treason and a letter of explanation arrived on the same day.	{0}镇守{1}多年，恩信著于军中，近来修城积谷，并将家眷自京师迁出。告发其谋反的密报与其本人辩白的文书同日送达。
+b0de95f1	Summon him to court as Minister of Works	征召入朝，任为司空
+6adbe410	{0} odds: he obeys the edict, Loyalty +5	{0}把握：他奉诏而来，忠诚 +5
+f6f76851	On failure he rebels, and the cities follow	若失败，其人举兵，诸城随之叛离
+6dde36a9	Higher office and rich gifts, and his son sent back to him	加官厚赐，遣其子还镇
+2a2052df	Send an overseer and split his command	遣监军分其兵
+dbb48ea9	{0} gives up three men in ten to the capital	{0}所部减三成，归于京师
+41001ef2	Send light cavalry to surprise him	遣轻骑兼程，突入其营
+4207d880	60% chance: seize the command without a battle, Prestige +6	六成把握：夺其兵权，不战而定，名望 +6
+6bc66aa4	On failure he rebels and is prepared	若失败，其人必反，且已有防备
+276356a9	{0} seizes {1} and rebels	{0}据{1}而叛
+5874bc1a	Cities in Revolt	连城而叛
+64aaa3ba	{0} has killed the army inspector, burned the edict and sent a proclamation to nearby commanderies, and {1} cities have responded. The stated aim is to “clear away evil at the ruler's side,” but in fact this is a declaration of independence.	{0}杀监军，焚诏书，传檄旁郡，{1}城响应。檄文以“清君侧”为名，实已自立。
+0d1c68d2	Send the army against him	发兵讨之
+43328453	War with {0}	与{0}交战
+338a33f3	{0} obeys the summons and comes to court	{0}奉诏入朝
+6d3a8cf1	Light cavalry surprise {0} and seize the command	轻骑突入，夺{0}兵权
+e0c581e2	No Poor Men in the Upper Grades	上品无寒门
+82cd963d	The commandery rectifiers who grade candidates once relied on local reputation, then on the rank of a man's forebears, and now on family name alone. A scholar of humble birth walked a thousand li to present his essays. They were widely praised, and he was still graded low.	各郡中正品第人物，初据乡里清议，后据父祖官位，如今仅看门第。有寒门书生徒步千里投递文章，众人称善，仍被列为下品。
+d0bf2b80	Abolish the Judges; let each province nominate the filial and the gifted	罢中正，州郡各举孝廉秀才
+5b4c68ec	Scholar-Gentry Favor −25	士族好感 −25
+2cc54824	Gain two scholars of humble birth	得两位寒门之士
+fee28f01	Permanent: cost of summoning to office −10%	永久：征辟花费 −10%
+12f5c237	Judges must set down their reasons, and answer for false ones	中正须具行状，妄举者同坐
+3b4c80e6	Scholar-Gentry Favor −8	士族好感 −8
+855521e6	Gain one scholar of humble birth	得一位寒门之士
+6311d064	Keep the present system	沿用旧制
+6633b2a1	Scholar-Gentry Favor +15	士族好感 +15
+e1b3b588	Permanent: Learning +3%	永久：学 +3%
+0dae106d	A student of no family, who came on foot to hand in his writings	寒门书生，徒步投卷
+357f2366	{0}, of humble birth, is given office	{0}以寒门得用
+bdfe3903	Chosen by the Villages	乡举里选
+2c4dcf94	The Learning of Great Houses	门第家学
+c4646d66	Asking for His Old Bones	乞骸骨
+aed895b1	{0}, now {1}, has petitioned to retire: “My teeth and hair are gone, and I cannot rise from a bow without help. I fear that I may die before repaying the great kindness of the state.” After many years of service, few of that generation remain at court.	{0}今年{1}岁，上表请求致仕：“臣齿发俱落，拜起须人，恐一旦填沟壑，负国厚恩。”其人历仕多年，朝中旧臣已所余无几。
+08034ed8	Refuse; grant a stool and staff, and no kneeling at court	不许，赐几杖，朝会不拜
+c6cb6877	{0}: Loyalty +15, and he stays at court	{0}忠诚 +15，仍在朝中
+f727512c	Accept and hold a farewell banquet	准其致仕，百官设宴送行
+40367f8b	{0} goes home in honor	{0}荣归故里
+91662a60	Legitimacy +3, officers' Loyalty +3	大义 +3，部下忠诚 +3
+fe83743e	Ask for a recommendation before departure	临别，询问继任人选
+b029a1d8	Recommends a person of equal ability	举荐一人，才能相当
+9d649fbd	Retired to the home district	致仕还乡
+5318eb5a	Named by {0} on leaving	{0}临去所荐
+5342de82	{0} names {1} to take his place	{0}荐{1}自代
+3144be67	Places in the Temple	功臣配飨
+cea58541	The Minister of Ceremonies asks for a decision on which officers are to share in the sacrifices at the Imperial Ancestral Temple. The list includes those who led assaults, those who planned campaigns and those who supplied the armies. Nearly half died in battle, and their graves are unknown.	太常奏请确定功臣配飨太庙的名次，名单包括先登陷阵、运筹帷幄与转漕军粮者。其中近半已经阵亡，葬地不详。
+3b1caac0	Paint their portraits in the temple, with offerings every season	图其形于庙，四时配飨
+eb9e1c80	Legitimacy +4, Prestige +6, officers' Loyalty +6	大义 +4，名望 +6，部下忠诚 +6
+7675fd0c	Give their descendants office	录用其子孙，各授一官
+df669407	Gain two descendants of distinguished officers	得两位功臣之后
+0563240b	Military Families Favor +10	将门好感 +10
+12b12710	Send envoys to recover and bury the remains	遣使四方，收葬遗骸
+80de9463	Support +4 in every commandery, Morale +8 across the army	各郡民心 +4，全军士气 +8
+de259dee	Descendant of one who died in service	死事功臣之后
+dc3f362c	The Historian's Brush	史笔
+b2654979	The court historian's draft records several discreditable events of earlier years with exact dates and without comment. The historian refuses to alter it, stating that a revised history would be believed by no one.	史官的草稿如实记载早年数件不光彩之事，时日俱全，未加褒贬。史官拒绝修改，称改后之史将无人采信。
+d8278ea5	Return the draft without changing a word	不改一字，原稿发还
+27818572	Later ages will see the truth	后世得见其真
+f07e8260	Order minor changes for the sake of decorum	以避讳为由，略作修改
+3a2b2462	Prestige +8, Legitimacy −4	名望 +8，大义 −4
+ce0e91a6	Later ages may not believe it	后世未必信
+e0c424db	Burn the draft and appoint another historian	焚毁草稿，另择史官
+258fd77b	Prestige +3, Legitimacy −10, officers' Loyalty −5	名望 +3，大义 −10，部下忠诚 −5
+fdd560fa	A copy of the court diary survives elsewhere	起居注另有副本存世
+bf890244	Hunting by Night	夜猎
+8dda25e2	{0}, who came to power young, is fond of riding and archery, and last night went out by the north gate with a few dozen riders to hunt a tiger, returning at dawn. {1}	{0}年少嗣位，喜好弓马，昨夜率数十骑出北门射虎，天明方归。{1}
+6ec0e5ba	{0} blocked the way and objected that the late ruler won this land in a hundred battles and that a sovereign should not take such risks.	{0}拦马进谏，认为先君百战而得此土，君主不宜以身涉险。
+09674386	A senior minister blocked the way and objected that the late ruler won this land in a hundred battles and that a sovereign should not take such risks.	有老臣拦马进谏，认为先君百战而得此土，君主不宜以身涉险。
+29248ede	Accept the advice and burn the hunting gear	采纳其言，焚毁猎具
+66133d01	Legitimacy +4, officers' Loyalty +4	大义 +4，部下忠诚 +4
+10dff9f7	{0}: POL +1	{0}政 +1
+c9e49236	Replace hunting with military exercises	停止游猎，改行讲武
+0a5f30d3	{0}: CMD +1	{0}统 +1
+42012b0c	Ride around him	绕道而过
+18e112eb	{0}: VAL +1	{0}武 +1
+38961eaa	Officers' Loyalty −5	部下忠诚 −5
+5019ec94	People of the Old Reign	遗民
+db6754b5	In {0} the elders still sacrifice in private to their former ruler at festivals and use the old era name, above all in {1}. Repeated bans by local officials have had no effect.	{0}父老每逢年节仍私祭旧主，沿用旧时年号，{1}尤甚。郡吏多次查禁无效。
+3771c353	Permit a shrine and provide offerings in spring and autumn	准其立祠，春秋由官府供给祭品
+5e2c1c20	Support +12 in the commanderies of {0}, now treated as home territory	{0}各郡民心 +12，视同故地
+d7be0aa1	Employ former officials in the administration	起用旧吏，参与治理
+4696adbf	Support +8 in every commandery of {0}	{0}各郡民心 +8
+b358b69a	Gain one former local official	得一位当地旧吏
+b87cde5b	Move three thousand leading families to the capital	迁大姓三千家至京师
+5303a511	Support −10 in every commandery of {0}, Population of the capital +2	{0}各郡民心 −10，治所人口 +2
+ea90631f	The private rites end after twelve seasons	十二季后私祭绝迹
+39d99e20	Ban the rites and punish offenders collectively	禁止私祭，犯者连坐
+f74fb3b8	Support −15 in every commandery of {0}	{0}各郡民心 −15
+1c41b00e	A former clerk of {0}	{0}旧吏
+49426f34	Moving the Tribes Out	徙戎之议
+621bff3e	{0} have long been settled inside the frontier among the registered population, and more than ten thousand camps now follow a single chanyu. {1} they live in the heart of the country, would be hard to control if trouble arose, and should gradually be moved beyond the frontier.	{0}内附日久，与编户杂居，一位单于之下部众已逾万落。{1}此众聚居腹心之地，一旦有变难以控制，宜渐次迁出塞外。
+c49d219f	{0} submits that	{0}上言：
+18663d02	A minister submits that	有大臣上言：
+8372ef27	Split them into several divisions, each with its own chief and an overseer	分其国为数部，各置帅，设司马监之
+4c48effb	Permanent: cavalry strength +5%	永久：骑兵战力 +5%
+0769aaf9	Move them beyond the frontier with a year's grain	迁往塞外，给粮一年
+9ce87d28	Support +8 in the border commanderies	边郡民心 +8
+4c38b551	4 in 10 they rebel	四成会反
+7ad5e593	Register them on the same terms as the Han population	编入户籍，与汉民同等
+ec17269e	{0} Favor +20	{0}好感 +20
+e8163fa0	Manpower +8, Scholar-Gentry Favor −10	兵员 +8，士族好感 −10
+6ac3b2b9	A Chief for Each Division	分部置帅
+88395f1d	{0} will not move, and rises in revolt	{0}不肯徙，举众而反
+6915a68c	Wine and Medicine	酒与药
+881b6ec0	{0} and {1} face each other on the frontier. Both restrain their men, return wounded game and pay in silk for grain cut by mistake. When {2} recently fell ill, {3} sent medicine, which was taken without suspicion. There has been no fighting on this border for several years.	{0}与{1}在边境对峙，双方约束士卒，互还猎物，以绢抵偿误割的谷物。近日{2}患病，{3}赠药，对方服用不疑。边境已数年无战事。
+8ad604a4	The commanders of two states face each other on the frontier. Both restrain their men, return wounded game and pay in silk for grain cut by mistake. There has been no fighting on this border for several years.	两国边将在边境对峙，双方约束士卒，互还猎物，以绢抵偿误割的谷物。边境已数年无战事。
+0564e54f	Approve and keep the border quiet	准其所为，维持边境安定
+c65e6776	Favor +20 with {0}	与{0}好感 +20
+2582091c	Exploit their trust and attack	乘其不备，择日进攻
+1b7314d1	For eight seasons: attack strength +12%	八季内：进攻战力 +12%
+6c730cb8	Favor −40 with {0}, Legitimacy −8	与{0}好感 −40，大义 −8
+83bb1121	Reprimand the commander for private dealings with the enemy	下书切责，禁止私交敌国
+7fe5842a	{0} Loyalty −15	{0}忠诚 −15
+879059c8	Honored by the enemy general across the border	与敌将对境相敬
+55ac4608	Off Guard	乘其不备
+a23546b8	The Surrendered Ruler	归降之君
+a53a6c98	Music from the old lands of {0} was played at a banquet. The former officials were moved, but {1} seemed unaffected and, when asked about longing for the old country, replied that life here was pleasant and there was none.	宴席上演奏{0}旧地乐曲，随从旧臣多有感怀，{1}神色如常。问及是否思念故国，答称安居于此，不再思念。
+27ab533c	Continue the banquet as before	待之如常，继续宴饮
+98eadf4e	Have him watched	暗中留意其言行
+4f82562b	{0}: Loyalty −20, under surveillance	{0}忠诚 −20，并受监视
+9f2fc549	Scheme odds +5% (12 seasons)	计策胜算 +5%（12 季）
+484116f0	Have the musicians play something else	命乐工改奏他曲
+aa950127	Support +4 in the new lands	新附之地民心 +4
+7a4f7900	Reading Faces	察言观色
+f6929132	To Conquer a State	伐国之议
+183a164e	The court debates war against {0}. {1} argues: “Their ruler is benighted and his ministers corrupt, and one campaign will settle the matter. If a worthy ruler takes his place, not even a million men will bring us to the Yangtze.” {2} replies that the troops are tired, the people exhausted, and the gains would not cover the cost.	廷议伐{0}。{1}主张：“彼主暗臣佞，可一举而定；若更立贤主，虽有百万之众，长江未可窥也。”{2}认为兵疲于外，民困于内，所得不足以偿其费。
+2f9da15d	The court debates war against {0}. The war party argues that their ruler is benighted and his ministers corrupt, so that one campaign will settle the matter. The peace party replies that the troops are tired, the people exhausted, and the gains would not cover the cost.	廷议伐{0}。主战者认为彼主暗臣佞，可一举而定；主和者认为兵疲于外，民困于内，所得不足以偿其费。
+37bafbdb	Decide on war, and make great preparations	决策伐之，大治军实
+27fcf150	Claim on all the land of {0}; declaring war costs no Legitimacy	宣称{0}全境，宣战不耗大义
+0eb52b7c	For ten seasons: attack strength +10%, siege progress +10%	十季内：进攻战力 +10%，围城进度 +10%
+5d0e8ddb	Attend to internal affairs and wait	修明内政，以待时机
+cc2245b1	For ten seasons: Support +4, Legitimacy +0.5 per season	十季内：民心 +4，大义每季 +0.5
+5ffb40c1	Use money instead of troops	以财离间，暂缓出兵
+2b9dbfd6	Loyalty −30 among the generals of {0}	{0}主将忠诚 −30
+b6b9895f	The Conquest	伐国
+82bef4e8	Good Government	修德
+f8277a8c	A Clever Pair of Hands	巧思
+414f66c9	Maker	匠
+83c22f42	Ma Jun, an academician from Fufeng, is a poor speaker and an ingenious engineer. When scholars at court denied that the south-pointing carriage of the old books had ever existed, he replied: “Empty argument is worth less than a trial.” He built one within months and is ready for another assignment.	扶风博士马钧不善言辞而长于机巧。朝中名士认为古书所载指南车不实，马钧答以“虚争空言，不如试之易效也”，数月后造成其车。现可交付其他工程。
+76dc8c88	Commission chain pumps for irrigation	令造翻车，引水灌溉
+971f6145	Permanent: Grain +4%, population growth +5%	永久：粮 +4%，人口增长 +5%
+4fe04006	Commission better crossbows and stone throwers	令改进连弩与发石车
+d0861d63	Permanent: Archer strength +5%, siege progress +8%	永久：弓兵战力 +5%，围城进度 +8%
+961c2745	Commission a water-driven mechanical theater	令造水转百戏，献于殿上
+b54cd478	Prestige +15, Learning +80	名望 +15，学 +80
+ee608935	Senior ministers disapprove	老臣多不赞同
+4094c10c	Dismiss it as a curiosity and send him home with silk	视为奇技，赐帛遣归
+dacca250	Chain Pumps	翻车灌园
+eeaef25a	The Stone Wheel	轮转发石
+188a994d	A Dragon in the Well	龙见井中
+c1af19e8	{0} reports that a yellow dragon has been seen in a well by many witnesses. The ministers offer congratulations and request a new era name and an amnesty. The ruler observes: “It is neither in the sky above nor in the field below, but confined in a well. This is no good omen.”	{0}上报，黄龙见于井中，多人目击。群臣拜贺，请改元、大赦。君主认为“上不在天，下不在田，而数屈于井，非嘉兆也”。
+1a2ef233	Proclaim a new era and an amnesty	改元大赦
+61785645	Prestige +10, Support +3 in every commandery	名望 +10，各郡民心 +3
+d8c4a904	Historians may doubt it	史家或不采信
+fc44ce20	Compose the Poem of the Hidden Dragon as a warning	作《潜龙诗》以自儆
+344e0fdd	Legitimacy +3, Learning +40	大义 +3，学 +40
+c23e4d69	Some at court understand its meaning	部分朝臣领会其意
+989db40f	Reject the report and punish its authors	不予采信，处罚妄言者
+c97787ce	Legitimacy +2, Prestige −4	大义 +2，名望 −4
+760df841	Few omens will be reported from now on	日后少有人进献祥瑞
+dc926062	The Bamboo Grove	竹林
+7886d001	Bamboo	竹
+5e951dbf	Several noted men live in seclusion in the bamboo groves of Shanyang, drinking, playing the zither and forging iron without regard for etiquette. Three summonses from the court have failed. One man stayed drunk for sixty days so that the envoy could not speak to him. Another wrote a letter breaking with the friend who had recommended him and listing the reasons why he was unfit for office, which has been widely copied.	数名名士隐居山阳竹林，以饮酒、弹琴、锻铁自适，不拘礼法。朝廷三次征辟均未成：一人大醉六十日，使者不得进言；一人致书绝交，历陈不堪为官的理由，其书传抄甚广。
+b5de0a0c	Leave them in peace	听其自便，不予强求
+85721a33	Legitimacy +3, Learning +100	大义 +3，学 +100
+4c36dde2	Visit the grove in person with wine	亲往竹林，赠酒致意
+91dfdd56	5 in 10: gain a famous scholar	五成把握：得一位名士
+b75e78b6	On failure the visit is still talked of: Prestige +5	若失败，仍传为佳话，名望 +5
+e89513f4	Arrest them for slandering the rites	以非毁礼法之罪收捕
+1400a312	Three thousand students ask to have him as their teacher, and are refused	太学生三千人请以为师，未获准许
+43691623	Legitimacy −10, Scholar-Gentry Favor −20, officers' Loyalty +4	大义 −10，士族好感 −20，部下忠诚 +4
+13bb6e58	The Guangling Melody is lost	《广陵散》由此失传
+e5b1a53e	A recluse of the bamboo grove, known for whistling	竹林名士，善啸
+75e261ed	{0} has come, offering a bow but no prostration	{0}应召而至，长揖不拜
+da6f5a9a	News from the Four Quarters	四方来报
+e8c69c9f	Where the proclamation reached, these have come over: {0}.	檄文所至，奉表归附者：{0}。
+f47a004e	No one has yet responded to the proclamation.	檄文发出后，尚无一方回应。
+dfdbb7ed	Still not submitted: {0}	仍未归附者：{0}
+23710d97	All parties in the realm have submitted	天下各方均已归附

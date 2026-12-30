@@ -1,0 +1,15 @@
+78cb337e	{0} · {1} sites in all	{0} · 全郡{1}处
+82df2ab3	All {0}	全郡 {0}
+e0464db0	{0} people in all	全郡 {0}人
+4196e0b2	No Administrator	无太守
+ca3b23de	Building {0}, done in {1}	修{0}，{1}后成
+db5efd97	Entrusted, {0}	已托付，{0}
+ac2ceb96	Idle; tap to assign work	闲置，点击安排营建
+8b8e7aba	Build everywhere at once	合郡动工
+9cf19b35	Gives every idle city the work it needs most.	为各闲置城池安排当前最需要的一项营建。
+1681e1be	{0} cities idle	{0}城闲着
+16f6f0ff	{0} is building {1}	{0}修{1}
+3d5dabcd	The whole commandery is under one realm: yields +10%, Support +5.	全郡归一：产出 +10%，民心 +5。
+4b8efb76	Taking {0} brings the whole commandery under one realm: yields +10%, Support +5.	再取得{0}即可全郡归一：产出 +10%，民心 +5。
+5e4ed14a	This commandery is split between {0}.	此郡分属{0}。
+6d29aeaf	Not every garrison in the city may have been scouted.	城中驻军可能未全部探明。

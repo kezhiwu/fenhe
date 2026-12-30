@@ -1,8 +1,7 @@
 // 第一至三课：界面与地图、时间与提醒、词条与典籍
 import { EN } from '../../i18n/lang';
-import type { Lesson, Step, View } from './kit';
-import { find, stageOf } from './kit';
 import { press, write } from './hand';
+import { find, type Lesson, stageOf, type Step, type View } from './kit';
 
 /** 涿郡在画面上的位置，和它到广阳的距离：前者变了是拖动过，后者变了是缩放过 */
 const town = (id: string) => { const r = find(`[data-town="${id}"]`)?.getBoundingClientRect(); return r ? [r.left + r.width / 2, r.top + r.height / 2] : null; };

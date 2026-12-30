@@ -1,0 +1,112 @@
+104fda22	Selecting an Army	选中军团
+6917d621	Click the banner at Zhuo.	点击涿郡的军旗。
+2a181824	This lesson covers raising troops, marching, sieges and supply, with the capture of Guangyang as the example. Guangyang is held by the Yellow Turbans, who are at war with the player's realm.	本课以攻取广阳为例，讲解征兵、行军、攻城与补给。广阳为黄巾军所据，与本方交战。
+3fd13891	Troop Types	兵种
+4e1b4c29	An [[army|army]] is made up of [[inf|foot]], [[arc|archers]] and [[cav|cavalry]]. Foot are the cheapest. Archers excel at holding cities. Cavalry are strongest on plains and steppe, and weaker in mountains, forest and marsh.	[[army|军团]]由[[inf|步卒]]、[[arc|弓弩手]]与[[cav|骑兵]]组成。步卒费用最低；弓弩手长于守城；骑兵长于平原与草原，于山林泽地减弱。
+098632b0	Morale and the General	士气与主将
+07684496	[[morale|Morale]] falls in battle and when Grain runs short, and recovers in garrison. An army whose Morale is too low breaks at first contact. Each point of the [[general|general]]'s Command adds about 3% to [[power|Strength]]. The general can be changed below.	[[morale|士气]]随作战与缺粮下降，驻守时回升，过低则接战即溃。[[general|主将]]统率每高一点，[[power|战力]]约 +3%，可在下方更换。
+ae5882eb	The Military Page	军务页
+64ac649f	New armies are raised and formations are set on the “Military” page.	征募新军与设定编制，均在「军务」页办理。
+41bc4fee	Click “Garrison” in the “Formations” row.	在「编制」一栏中点击「守军」。
+32e2aa24	A [[template|formation]] is a preset mix of troops. Main Body, Vanguard and Garrison are ready-made. The selected formation can be changed on the right, one [[ying|battalion]] at a time, and new formations can be added.	[[template|编制]]为预设的兵种配比，已有中军、先锋、守军三种。选中之后，右侧可逐[[ying|营]]增减人数，亦可另立新编制。
+27c68bcb	Muster Point and General	集结地与主将
+b3b5754e	The new army forms at the muster point, which must be a city of the realm that is not under siege. A general can be assigned at the same time or left for later.	新军于集结地成军，须为本方未被围困的城池。主将可在征召时一并指派，亦可暂缺。
+4db95bb1	Raising New Troops	征召新军
+d78e075c	Click the “Raise” button.	点击「征召『守军』」。
+cae76257	[[muster|Raising troops]] costs Coin and [[manpower|Manpower]], plus Iron for archers and Horses for cavalry. Each city can raise 1,000 men a season, and 1,000 more for every level of its barracks.	[[muster|征兵]]费钱与[[manpower|兵源]]，弓弩手另耗铁，骑兵另耗马。每城每季可征一千人，军营每级再加一千。
+d3aba197	[[corps|Famous corps]] are elite units named in the histories. Each requires certain people and places as well as Coin and Grain. They fight in the front rank, and their losses are made good over time in the realm's own lands.	[[corps|精兵]]为史书有载的精锐部队，须具备相应的人物、地点与钱粮方可练成。作战时位于前列，伤亡后在本方地界逐渐补足。
+78a40eb9	The new army has formed at Zhuo and has no general yet.	新军已在涿郡成军，尚无主将。
+fe1d0705	Click “Merge.”	点击「合兵」。
+1e4360a6	Armies in the same city can be merged into one under the present general. “Split” beside it turns half into a new army, and “Dismiss” returns half of the Manpower.	同城的军团可并为一支，由当前主将统领。其旁「分兵」分出一半另成一军，「遣散」退回一半兵源。
+e4888954	Click “Vanguard” in the “Refill” row.	在「补满」一栏中点击「先锋」。
+babfb482	An army in one of the realm's own cities can be brought up to the chosen formation. The men are drawn from the nearest places.	驻于本方城池的军团，可按所选编制补足缺额，兵员由全境就近征集。
+611282ca	Click Guangyang on the map.	点击地图上的广阳。
+b61a44ad	When an army is selected, neighboring cities are colored: green can be entered and red can be attacked. Clicking one gives the order.	选中军团后，相邻各城以颜色标示：绿色为可以前往，红色为可以进攻。点击即下达军令。
+6c67f7ab	A Two-Pronged Advance	两路并进
+00c27d5b	Several armies can attack the same city. When there are more men than the field can hold, the surplus moves [[flank|around the flanks]].	数支军团可同攻一城。兵力多于战场所能容纳时，多出之兵自侧翼[[flank|包抄]]。
+634b9405	Marching	行军
+896f55db	Click “Advance” and wait for both armies to reach Guangyang.	点击「推进」，等待两军抵达广阳。
+26bef84e	The banners move forward day by day, and the order line shows the days remaining. On arrival the army begins a [[siege|siege]] and attacks once every ten days.	军旗逐日前移，军令一栏注明尚余几日。兵临城下后即行[[siege|围城]]，每十日进攻一次。
+2e8cc05f	A [[council|war council]] is held before a major battle. The generals, numbers and Morale of both sides are at the top, with terrain, [[walls|defenses]] and season in the middle. “Scouts” below estimates the enemy's plan. A [[pass|pass]] favors the defender, and a [[river|river crossing]] hinders the attacker.	大战开始之前召开[[council|军议]]。上方为双方主将、兵力与士气，中间为地形、[[walls|城防]]与时节，其下「探报」推测敌方的打法。[[pass|关隘]]利于守方，[[river|渡河]]不利于攻方。
+16187043	Battle Plans	打法
+07d53806	The [[odds|odds]] are shown beside each plan, out of ten. “Advised” marks the plan the advisers favor. Selecting a plan lists the results of success and failure and the factors behind the odds.	每种打法旁为[[odds|胜算]]，以「成」计；标有「荐」者为谋士所荐。点选任一打法，下方列出成败的后果与影响胜算的因素。
+f645f11e	Settling the Plan	定计
+10ce0619	Click the button at the lower right to adopt the plan.	点击右下角的「采用」。
+cbe62ca2	The council is over. This step can be skipped.	军议已结束，可跳过此步。
+cd6a3545	“Leave it to the general” lets the general choose. “Call off the attack” lifts the siege.	「主将自决」为交由主将选择，「暂且收兵」为解围而去。
+66bd4cb2	The Battle Report	战况
+51a7e45d	After the battle, both plans, their outcome, the course of the fighting and the losses are shown. They can be read again in the season report.	战后列出双方打法、成败、经过与折损。此后可在季报中再次查阅。
+22a2e1f1	Closing the Battle Report	合上战况
+3a952cfb	Click “Close.”	点击「关闭」。
+d704e765	One attack may not take the city. Siege progress builds up with each attack, and the city falls when it is full.	一次进攻未必攻克。围城进度随历次进攻累积，满值即告城破。
+cb31a057	The Fall of Guangyang	攻克广阳
+fcfad763	Wait for Guangyang to fall. If time is paused, click “Advance.”	等待广阳攻克。时间暂停时，点击「推进」。
+fe3e5bb4	“Swift” and “Flying” speed up time. During a siege the city is cut off from supply, and the defenders' Morale declines.	点击「疾」或「飞」可加快时间。围城期间，城中粮道断绝，守军士气渐低。
+5061390f	A Newly Taken City	新得之城
+df679a26	Support is low in a city that has just changed hands and recovers over two years. Troops and relief help to keep it from being turned.	新近易手之城民心偏低，两年之内逐渐恢复。宜留兵驻守，并施赈济，以防策反。
+0a6dd4e0	Click Shanggu on the map.	点击地图上的上谷。
+2889ea4f	A destination that is not adjacent can also be selected directly. This is a [[march|long march]], and the army goes from city to city until it arrives.	目的地不相邻时，亦可直接点选，称为[[march|远行]]。军团沿途逐城前行，直至抵达。
+9b408275	Click “March.”	点击「出发」。
+38d199de	The days needed and any cities that must be taken on the way are shown below. The army sets out only after confirmation.	下方注明全程日数，以及途中须攻破的城池。确认之后，军团方始动身。
+7618b9b8	Click “Hold fast instead.”	点击「改为固守」。
+8753443f	Orders can be changed at any time. An army told to hold fast stays where it is.	军令可随时更改。改为固守后，军团就地驻扎，不再前行。
+1abab8b2	The Supply Map	补给图
+07e4b407	Choose “Supply.”	选择「补给」。
+f3a4c458	Each place can feed a limited number of troops, from local Grain and from what arrives along the [[supply|supply line]]. An army above that number is [[starve|short of grain]]: men desert and Strength falls.	每处可供养的兵力有限，由就地之粮与[[supply|粮道]]转运之粮合计。驻军超过此数即为[[starve|缺粮]]，士卒逃散，战力下降。
+40ce7cbf	When Supply Falls Short	补给不足时
+d6226fc5	The army panel also shows the local supply ratio. Below 100%, the army should be divided, or granaries built in commandery seats near the front. Beyond the realm's borders, armies eat half as much again.	军团面板亦注明当地的补给比例，低于 100% 即须分兵就食，或在前线郡治修建粮仓。出境作战时，军粮消耗加半。
+13561c27	Opening Moves	开局次序
+e8cc384c	At the start of a campaign, the alerts at the upper left are best cleared in turn: [[build|works]] in every city, an [[governor|Administrator]] for each and a [[advisor|Strategist]] for the realm, a subject in [[tech|Statecraft]], and one [[mission|mission]] under way. Time can then advance. The same round is repeated each season.	正式开局之初，宜依左上角的提醒逐项办理：各城安排[[build|营建]]，任命[[governor|太守]]与[[advisor|军师]]，选定[[tech|方略]]，推行一项[[mission|任务]]，然后推进日期。此后每季重复一次。
+62531af9	Select Guan Yu's army.	选中关羽所部。
+cd7e6f5e	Click “Sue for peace.”	点击「议和」。
+9e323e9b	The Diplomacy Page	外交页
+91bf0c04	Open “Diplomacy” in the “People” group.	打开「人」一组中的「外交」。
+cfebcd1e	The page lists every known realm with its commanderies, troops, relations and Favor. The strength of other realms is an estimate by [[fog|scouts]].	外交页列出已知的各方势力，注明其郡县、兵力，以及与本方的关系与好感。他方兵力为[[fog|斥候]]估计之数。
+bbba99b7	Opening the Black Mountain Army	打开黑山军
+b2c3b3b6	Click “Black Mountain Army” in the table.	在表中点击「黑山军」。
+598a4f8d	Clicking the name of a realm opens its panel and moves the map to its capital. Clicking the seal at the upper left of a city panel has the same effect.	点击势力名称，即打开其面板，地图同时移至其治所。点击城池面板左上角的印章，效果相同。
+8559c54a	The Balance of Strength	双方强弱
+2a4b20e3	“Balance of strength” compares the two sides. Above 100%, the player's realm has the advantage. The top of the panel lists the other side's cities, troops, treasury and [[exhaustion|war weariness]].	「军力对比」为本方军力与对方之比，高于 100% 即本方占优。面板上方另列其城池、兵力、府库与[[exhaustion|厌战]]。
+4eda021f	A war should have a [[cb|just cause]], such as a claim on the land, the recovery of lost territory, aid to an ally, a [[revenge|blood feud]], or the defense of the Son of Heaven. War without one costs 120 Legitimacy. The player's realm already has a claim on Zhongshan.	宣战宜有[[cb|出师之名]]，如宣称其地、收复故地、援助盟友、报[[revenge|血仇]]、奉天子讨不臣。无名而战，大义 −120。本方对中山郡已有宣称。
+cf43318b	Click “Declare war.”	点击「宣战」。
+e952d4da	After a [[war|declaration]], the other side's allies, overlord and vassals may join the war. Cities without an owner can be attacked without a declaration.	[[war|宣战]]后，对方的盟友、宗主与附庸可能一同参战。攻取无主之城则无须宣战。
+3d56895a	The Schemes Page	计策页
+c6939481	Open “Schemes” in the “War” group.	打开「军」一组中的「计策」。
+d3b8b6c4	One [[scheme|scheme]] can be carried out each season and is resolved at the end of it. The [[advisor|Strategist]] directs it, and greater Wit gives better [[odds|odds]].	[[scheme|计策]]每季可施行一项，季末判定成败。主谋为[[advisor|军师]]，其「谋」越高，[[odds|胜算]]越大。
+ef694a6a	Four Schemes	四种计策
+3da6a59c	Raid the Granaries burns enemy Grain and cuts supply. Rumors lower Support in an enemy commandery. Sow Discord lowers an enemy officer's Loyalty. Incite Defection brings over a neighboring enemy commandery whose Support is below 30.	劫粮焚毁敌方存粮，并断其粮道；流言降低敌郡民心；离间降低敌将忠诚；招降使民心低于 30 的邻近敌郡改旗归附。
+b8794e28	Spreading Rumors	施行流言
+d3e642a8	Click Zhongshan in the “Rumors” row.	在「流言」一栏中点击中山。
+ae15ce83	The present state and the odds follow each target. The choice can be changed or dropped until the end of the season, when the cost is paid.	各目标之后注明现状与胜算。选定之后，季末之前仍可更换或作罢，费用于季末支付。
+cc834fc2	The scheme takes effect at the end of the season. The army need not wait.	计策于季末见效，出兵不必等候。
+5d581b30	Attacking Zhongshan	进攻中山
+d066406f	Click Zhongshan on the map.	点击地图上的中山。
+48ea12fd	Taking cities and winning battles both build up [[warscore|war score]], which pays for the terms of peace.	攻取城池与获胜均累积[[warscore|战争分]]，议和时以此折算条款。
+19d852db	The Fall of Zhongshan	攻克中山
+17da1ce5	Click “Advance” and wait until Zhongshan falls.	点击「推进」，直至中山攻克。
+912d737b	Small actions are left to the general, without a war council. This one takes about sixty days. “Swift” or “Flying” speeds it up.	小规模的战斗不召开军议，由主将自行决断。此役约需六十日，点击「疾」或「飞」可加快。
+6fb7a38f	Results at the End of the Season	季末判定
+32d82964	Schemes, [[woo|overtures]] and personnel matters are resolved at the end of the season. The results are in the season report and among the recent events in “Overview.”	计策、[[woo|招抚]]与人事均于季末判定，结果载于季报与「大纲」的近事之中。
+d01c262e	Back to the Black Mountain Army	再议黑山军
+636e73fb	A positive figure in the “War score” column means that the player's realm has the advantage.	表中「战争分」一栏为正，表示本方占优。
+ecf478f8	War Score and War Weariness	战争分与厌战
+057690bb	The longer a war lasts, the higher the [[exhaustion|war weariness]] of both sides, and the lower their Support and output. Once the aim is achieved, an early peace is advisable.	战争越久，双方[[exhaustion|厌战]]越高，民心与产出随之下降。目的已达时，宜及早议和。
+fda0ecaf	Other Measures	其余举措
+1f87518c	“A Great Campaign” spends reserves to raise new troops and improves Strength for two years, after which its results are judged. A realm with four times the land of another and the stronger army can [[summon|demand its surrender]]. Bribing the ruler's attendants improves the odds.	「大举出征」动用储备征募新军，两年内战力提高，到期依战果论功过。疆域达到对方四倍且兵力占优时，可[[summon|遣使招降]]，使其举国归附；重赂其近臣，胜算更高。
+99282647	The terms of [[peace|peace]] include ceded land, indemnity, vassalage, a [[hostage|hostage]] and a broken alliance. Either side can offer them.	[[peace|和约]]条款有割地、赔款、称臣、[[hostage|质子]]与断盟，双方均可让出。
+7e4c5b48	Drafting the Terms	拟定条款
+2a906024	Click “Draft at their limit.”	点击「按对方底线拟定」。
+3f4f49b6	The figure beside each term is its cost in war score. Demands cannot exceed what has been won. A positive “Will to make peace” means that the other side can still concede. Terms can also be selected one by one.	各条款旁为折算的战争分。所要之数不得超过战果；「罢兵之意」为正，表示对方尚可让步。亦可逐条点选。
+8a04d8a8	Click “Propose treaty.”	点击「提出和约」。
+33d1abee	The line below the terms says whether the other side will agree. A treaty without terms is a white peace, and each side keeps what it holds.	条款之下注明对方是否应允。不附条款者为白和，双方各守现有之地。
+93a7cdcd	Truce and Threat	停战与威胁
+fba379d8	Peace brings a [[truce|truce]] of eight seasons. Taking land and forcing vassalage both add to [[threat|Threat]]. At 40, neighbors ally against the realm. At 60, they may attack while it is occupied elsewhere.	议和后[[truce|停战]]八季。攻取土地与迫人称臣均累积[[threat|威胁]]：达到 40，邻国结盟相抗；达到 60，邻国可能趁隙来攻。
+907df998	Armies and Battle	军队与作战
+88f65543	Troop types, Morale and generals	兵种、士气与主将
+776fd756	Formations, raising, famous corps, merging and refilling	编制、征召、精兵、合兵与补满
+e1e0b210	A siege by two armies, the war council and the battle report	两路攻城、战前军议与战况
+3ff3c461	Long marches, holding, supply and opening moves	远行、固守、补给与开局次序
+e9b71ae0	Schemes, War and Peace	计策、宣战与议和
+66dea9f4	Just cause, war and demands for surrender	出师之名、宣战与招降
+279af49c	Four schemes and their results	四种计策与季末判定
+5550beb9	War score, war weariness and peace terms	战争分、厌战与和约条款

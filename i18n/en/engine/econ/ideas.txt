@@ -1,0 +1,10 @@
+eb645ab4	No effect	无效
+f24ddc2b	Chosen	已选
+7b55bdd6	The next ideal slot requires {0} statecraft advances	下一个理念槽需 {0} 项方略
+ebca7243	All ideal slots are filled	理念槽已满
+c6cc0487	This school must first be placed in an ideal slot	须先将该组放入理念槽
+6d130ade	Fully mastered	已学满
+f6ffbc98	Not enough Learning (need {0})	学不足（需 {0}）
+7fbbf75e	Ideal: {0} · {1}	理念：{0}·{1}
+8f2a5eb6	{0} mastered	{0}理念学成
+90cbaba8	Ideal pairing “{0}” takes effect	理念组合「{0}」生效

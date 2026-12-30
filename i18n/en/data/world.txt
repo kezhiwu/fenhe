@@ -1,0 +1,81 @@
+4aeb4614	The old capital, emptied after Dong Zhuo burned it	旧都，董卓焚毁后人口凋敝
+7f1cd451	Cao's foothold north of the Yellow River	大河以北的曹方据点
+5601e7b1	Home of the salt lakes	盐池所在
+7eae28d2	West of Hangu Pass	函谷关以西
+bcd593e0	Where the generals of Guanzhong jostle	关中诸将杂处
+992f1507	Ma Teng garrisons Mei	马腾屯郿
+0cd1d17b	Seat of the Son of Heaven, where Cao Cao's military farms began	天子所在，曹操屯田之地
+7f18b2da	Full of the Yuan clan's protégés and former clerks	袁氏门生故吏多在此
+19783662	Home of Qiao County, Cao Cao's birthplace	曹操故乡谯县在此
+0fce154b	Guandu lies to its west	官渡在其西
+bf9570d3	The White Horse Ford lies to its northwest	白马津在其西北
+265e6b0b	Held by Zang Ba and his fellow generals	臧霸诸将所据
+ea8a9b30	Where Lü Bu met his end	吕布败亡之地
+df9096ea	Guarded by Chen Deng	陈登镇守
+fd7dc3b8	Seat of Qing Province, where Yuan Tan holds court	青州治所，袁谭坐镇
+d0077167	Yuan Shao's seat	袁绍治所
+87f2c06b	In the Taihang range, where Zhang Yan gathers his followers	太行山中，张燕聚众于此
+0e3b00a5	Seat of You Province	幽州治所
+9a09d420	Held by Tadun of the Wuhuan	乌桓蹋顿所据
+86daa3a6	Gongsun Du has made himself Marquis of Liaodong	公孙度自立为辽东侯
+b2a7c320	Guarded by Gao Gan	高干镇守
+97b5683c	Near the court of the Southern Xiongnu chanyu	南匈奴单于庭附近
+837d4007	Xianbei raiders roam here; Han officials have withdrawn	鲜卑出没，汉官已撤
+97abcda5	Qiang and Hu live side by side	羌胡杂居
+cae9e432	Han Sui's heartland	韩遂根本
+3a5b2d66	Home to Di tribes among the Han	氐人杂居
+c863bf26	Ruled by Zhang Lu through the Five Pecks of Rice	张鲁以五斗米道治之
+dbe61237	Liu Zhang's seat, the Land of Abundance	刘璋治所，天府之国
+85ed8b38	Held by the Yong, a great family of Nanzhong	南中大姓雍氏所据
+30ce4507	Joined Cao when Zhang Xiu surrendered	张绣降曹后归曹
+b12f69c7	Liu Biao's seat	刘表治所
+e4940024	Guarded by Huang Zu, blood foe of the Sun clan	黄祖镇守，与孙氏世仇
+28b86d62	Passed to Cao after Yuan Shu's fall	袁术败亡后归曹
+3d19596f	Sun Ce's seat	孙策治所
+6e9e16c2	The Shanyue hold the high ground	山越据险
+728ac4e9	Famed for pearls	产珠
+cb532064	Shi Xie's seat	士燮治所
+a9a93fef	Holds the Emperor to command the lords, but troops are few and grain is short	挟天子以令诸侯，兵少粮缺
+27b0009f	Four generations of Excellencies, master of four provinces	四世三公，据有四州
+9a5f2183	Sits secure in Jing Province, watching the Central Plains	坐保荆州，观望中原
+5cb1bcee	Newly master of Jiangdong and eager to push west	新定江东，锐意西进
+3ed79270	Holds the passes; his own province is divided	据险自守，州中离心
+9b1a2ef5	The Five Pecks of Rice, where faith and rule are one	五斗米道，政教合一
+e4f7639e	First among the generals of Guanzhong, nominally loyal to the court	关中诸将之首，名义上奉朝廷
+929cd689	A veteran of Liang Province; Qiang and Hu follow him	凉州宿将，羌胡归附
+d01eb015	Lord of Liaodong, who crosses the sea to take Donglai	雄踞辽东，越海收东莱
+d028385c	Bandit chief of the Black Mountains and foe of Yuan Shao	黑山贼帅，与袁绍为仇
+7454383f	The Taishan generals, clients of Cao Cao	泰山诸将，依附曹操
+f050a925	The Shi clan of Jiao Province, far from the Central Plains	交州士氏，远离中原
+6b4dad03	Chanyu Tadun, bound to the Yuan by marriage	蹋顿单于，与袁氏和亲
+b5aa657b	Of the imperial clan, sheltering in Runan and waiting to rise again	汉室宗亲，寄身汝南，伺机再起
+57ffb7d9	Chanyu Huchuquan, wavering between Yuan and Cao	呼厨泉单于，依违于袁曹之间
+70368eaf	Lord	主公
+061e8569	Holds Xu	坐镇许都
+2d0ff26e	Surrendered along with Zhang Xiu	随张绣来降
+b1c53858	His heart lies with Liu Bei	心在刘备
+608ff0bf	Of the clan	宗室
+c935c070	The Mad Tiger	虎痴
+805de6c8	Keeps Guanzhong in hand	镇抚关中
+ceab9704	Newly surrendered	新降之将
+7419cac2	Administrator of Guangling	广陵太守
+155b5c1d	Guards Wuchao	屯守乌巢
+0c975196	Upright and unafraid to remonstrate	刚直敢谏
+c37f59ca	Guards Ye	镇守邺城
+0a21c32e	Famed for his prose	以文章名
+29f7bbe5	Greedy and lawless	贪而不治
+484fbe29	Inspector of Bing Province	并州刺史
+ccefe623	Inspector of You Province	幽州刺史
+e9b05477	Eldest son, Inspector of Qing Province	长子，青州刺史
+0aa66fe3	Youngest son	幼子
+e0827737	Administrator of Jiangxia	江夏太守
+3d42ec50	The old general of Changsha	长沙老将
+ccbb6d6f	Passed over	不得志
+530af1ab	Ma Teng's eldest son	马腾长子
+07f92d86	Chanyu	单于
+5f9fe4e4	A noted scholar	名士
+7c501cce	Skilled with military farms	精于屯田
+f2821cd8	Brave and righteous	勇而有义
+cab9732d	Studying abroad in Jing and Xiang	游学荆襄
+4ece5b4b	Of a great Henei family; declines every summons	河内名族，不应征辟
+56b43519	Yangtze	江

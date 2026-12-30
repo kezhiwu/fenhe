@@ -1,0 +1,318 @@
+65f26473	The brother helps to rule	男弟佐治
+efa925e5	According to the Records of the Three Kingdoms, the queen is of mature age and unmarried, attended by a thousand maids and rarely seen. Her younger brother helps her govern, and a single man carries messages in and out. Envoys from the chiefdoms cannot be sure which orders are her own.	据《魏志》记载，女王年长不嫁，以婢女千人自侍，很少露面，由其弟佐理国政，仅一名男子出入传辞。诸国使者难以分辨何为女王本意。
+c224a3b1	Leave government to her brother	国政交由其弟处理
+34101793	The queen hears business in person from behind a screen	女王隔帘亲自听政
+2fb81e85	Require two people to be present when orders are passed on	规定传辞须有两人在场
+7bef9fc8	An Embassy to China	遣使中国
+13f1983f	An embassy across the sea is under discussion. The only gifts available are ten slaves and two lengths of patterned cloth. The journey takes more than a year, and with China at war its rulers change often.	国中商议渡海遣使。可供进献的仅有生口十人、班布二匹。往返需一年以上，且中原战乱，执政者屡有更替。
+cc88c95a	Send the embassy and ask for a title	照常遣使，请求册封
+ac63e37a	Seeking Investiture	请求册封
+1a6265c4	First make inquiries in Daifang	先向带方郡了解情况
+08dbdd32	Cast a mirror and present it as a gift from China	自铸铜镜，称为中国所赐
+67146430	Home-cast Mirror	自铸铜镜
+9ccb15e8	None of the chiefdoms questions it	诸国未提出质疑
+245dc469	Solar Eclipse	日食
+e3bd6e4a	The sun has been eclipsed at noon. The people have gathered outside the palace and are waiting for the queen to read the omen.	正午发生日食，民众聚集于宫门之外，等候女王占断吉凶。
+76f4d5ae	The queen ascends the tower and leads the rites	女王登楼观主持祭祀
+b4ca73ae	Declare it sorcery by Kuna	宣称此为狗奴国的咒术
+753f5726	War on Kuna	讨伐狗奴
+6f15907b	Close the gates and offer no explanation	关闭宫门，不作解释
+08db5fdf	The Great Mound	修筑大冢
+5649187d	The queen is now old and has chosen a hill for her tomb. By her wish the mound is to be more than a hundred paces across, which will take several thousand laborers three years.	女王年事已高，指定一处丘陵作为陵地。按其要求，陵墓直径须达百余步，需征发数千人施工三年。
+2756150a	Begin at once	立即动工
+c6a5a9d8	Great Mound	大冢
+247376c5	Reduce its size	缩小规模
+a6a97b68	Postpone it so that farming is not disturbed	暂缓工程，不误农时
+20ce2048	The Death of Himiko	卑弥呼之死
+58158dbf	Himiko has died, and more than a hundred servants were buried with her. A king was set up, but the chiefdoms refused to obey him, and more than a thousand people have been killed in the fighting. Some chiefs propose Iyo, a girl of thirteen from the royal clan, as queen to end the dispute.	卑弥呼去世，殉葬奴婢百余人。国中改立男王，诸国不服，互相攻杀，死者千余人。宗女壹与年十三岁，部分首领主张立为女王，以平息争端。
+c9fbee92	Make Iyo queen	立壹与为女王
+e3439d07	Keep the king and subdue the chiefdoms by force	维持男王，以武力平定
+7c5e3474	Rule of a King	男王
+a63f97c1	Call the chiefdoms together to choose again	召集诸国重新推举
+91b490f7	Mirrors for the Dead	随葬铜镜
+7e0fe1d5	By custom, Han-style bronze mirrors are broken and placed in royal tombs. More than forty have come down from earlier kings. The royal tomb is about to be closed, and the craftsmen ask what is to be done with them.	依旧俗，王族下葬时以汉式铜镜打碎随葬。先代遗留四十余面，王陵即将封闭，工匠请示处理办法。
+d0167422	Break and bury them by custom	依旧俗打碎随葬
+c507e612	Keep them and give them to other chiefdoms	保留铜镜，分赐诸国
+e094744d	Gifts of Mirrors	分赐铜镜
+5e478acf	Melt them down and cast new ones	熔化重铸
+18990e9d	The Ships of Tsushima	对马的商船
+70f352ba	Tsushima has little good farmland, and its people live by trading grain to north and south. More ships than usual have come this year for grain and iron, and all must wait at the island for the wind.	对马岛良田不足，居民乘船南北交易粮食。今年前来购粮与换铁的船只增多，均须在岛上候风停泊。
+d0e183cc	Build warehouses and charge for storage	设仓储货，收取费用
+102900ae	Tsushima Warehouses	对马货栈
+b33a2cdf	Enroll the islanders in the navy	将岛民编为水军
+6b75f07e	Tsushima Navy	对马水军
+c41eef8c	Let the islanders collect the mooring fees	由岛民自行收取泊船费
+8dcfd591	Ritual Jar Stands	祭祀器台
+a0f569fa	The potters have made a tall ceramic stand decorated with curving bands, for rites at the tombs of former kings.	窑工烧制出高大的陶制器台，器身饰有弧带纹，用于先王陵墓的祭祀。
+d5ebb51b	Make a hundred and set them on the royal tomb	烧制百件，陈列于王陵
+95d676d1	Send several to Yamatai	赠送数件给邪马台
+716f03fa	Have the potters teach the craft to apprentices	命工匠传授技艺
+b229a79f	Pirates of the Inland Sea	内海海盗
+262ff2f1	The Inland Sea has many islands. Some of the islanders fish by day and rob passing ships by night, and merchants no longer dare to sail after dark.	内海岛屿众多，部分岛民白天捕鱼，夜间劫掠过往商船，商船不敢夜航。
+55608a5f	Recruit them into the navy	招募为水军
+207b130b	Inland Sea Navy	内海水军
+68b339a5	Clear the islands one by one	逐岛清剿
+28bce048	Safe Sea Lanes	海路畅通
+c0891df5	Tolerate them and take a tenth of the gains	默许其活动，抽取一成所得
+0a20db59	Volcanic Eruption	火山喷发
+8898b694	The volcano has erupted and covered houses and fields with ash. The smiths report that the ash contains more iron sand than in other years.	火山喷发，火山灰覆盖屋舍与农田。冶匠报告，灰中所含铁砂较往年增多。
+fc97351f	Make it all into arrowheads	全部用于打造箭镞
+06e39e07	Plentiful Iron Arrowheads	铁镞充足
+1fbeef6a	Clear the fields first	先清理农田
+1610d338	Declare that the mountain god is angry and march on the queen's country	宣称山神发怒，出兵女王国
+089e2b1f	Wrath of the Mountain God	山神之怒
+a1e8143b	Mediation from Daifang	带方郡的调停
+c902eacb	An official from Daifang has come to the front with a yellow banner and read out a proclamation calling on Kuna and the queen's country to stop fighting.	带方郡官员携黄幢来到阵前，宣读檄文，要求狗奴国与女王国停战。
+2b1932d0	Ignore it and fight on	不予理会，继续作战
+4657e1bc	Cease fighting for half a year	停战半年
+ed686ac7	Receive the official courteously and ask about China	礼待来使，询问中原情形
+b08f4e79	The Dragon Snake Rite	龙蛇祭
+c42041b4	A sea snake has washed ashore in Izumo. By custom the priests receive it at the great shrine as the “dragon snake,” which guides the gods to their yearly assembly. A foreign wooden shoe has washed up with it.	海蛇随浪漂至出云海岸，依惯例由祝人供奉于大社，称为“龙蛇”，视为引导诸神前来集会的使者。同时漂来的还有一只外国木鞋。
+f6613e7f	Hold the rites for seven days as usual	依旧例祭祀七日
+d3e309b5	Send a ship to find where the shoe came from	派船探访木鞋来处
+c9a9f617	Northern Sea Route	北海航路
+6cab623c	Enshrine the shoe as well	将木鞋一并供奉
+b8b564f3	The Demand to Cede the Land	让国之议
+2b538f24	Envoys from Yamato have landed on the beach and demand that Izumo give up its rule over the land. The Kojiki later relates that the envoy set a sword point upward in the waves and sat cross-legged on its tip.	大和使者乘船抵达海滨，要求出云交出国土的统治权。据后世《古事记》记载，使者将长剑倒插于浪上，盘坐于剑尖发问。
+57fb756b	Settle it by a contest of strength	以角力决定
+f0aa6a65	Contest of Strength	角力
+2f579502	Yield, in return for a great shrine	让国，以修建高大神社为条件
+78b51272	Refuse and expel the envoys	拒绝要求，驱逐来使
+de34dd9a	The Sodo	苏涂
+c4c2673d	By the custom of the Han lands, a tall pole hung with bells and drums stands in the sodo for the worship of spirits, and no fugitive is handed over from it. A killer has now taken refuge there, and the victim's family asks {0} to give the killer up.	依韩地旧俗，苏涂立大木，悬铃鼓，用以祭祀鬼神，逃入者一律不得交还。现有一名杀人者逃入其中，死者家属要求{0}交人。
+881f8be8	Uphold the custom and refuse	依旧俗不予交出
+19e0ec0f	Have the killer come out and pay compensation	令其出面赔偿
+3717f0fe	Hand the killer over	交出其人
+704c6d57	Baekje's Stockade	百济筑栅
+6d2c5ef2	When the founders of Baekje crossed the Han River, they were granted a hundred li of land in the northeast. Baekje has now built walls and a stockade and has sent a deer taken in the hunt as a gift. Ministers warn that its strength can no longer be ignored.	百济先祖渡汉水南下时，曾获割让东北百里之地。如今百济筑城立栅，并以猎获之鹿相赠，大臣认为其势力已不可轻视。
+2ddc2f30	Write to ask the purpose of the stockade	致书质问筑栅用意
+3c5633fc	Accept the gift and send rice in return	接受赠礼，回赠粮米
+f4be4ebb	Take the land back before Baekje grows stronger	趁其势力未成，收回土地
+23e12968	Biryu and Onjo	沸流与温祚
+205d8aef	According to tradition the founder Onjo settled at Wirye, while his elder brother Biryu chose Michuhol, where the water was salty and the ground wet, and died regretting it. The wells of the capital are now turning brackish, and old people recall the story as a warning.	相传始祖温祚定都慰礼城，其兄沸流居于弥邹忽，因水咸地湿不能安居，悔恨而终。如今都城水井渐涩，老人多引此事为戒。
+66b6ccb8	Dig deeper wells	加掘深井
+1bd87510	Fresh Deep Wells	深井甘水
+b7aa404f	Open salt fields on the coast	于海滨开辟盐田
+37837fc1	Michuhol Salt Fields	弥邹忽盐田
+6f049875	Record the story on wooden slips	将此事刻于木简
+459fc1b8	Malgal Raiders	北部来犯
+fab76f83	Malgal horsemen came from the north, besieged the city for ten days and withdrew when their food ran out. The commander of the garrison expects them to return.	靺鞨骑兵自北方来犯，围城十日，粮尽后退去。守将认为其必将再来。
+1e78d93e	Pursue them	出城追击
+a1972411	Build two stockades on the road	于要道修筑两座栅垒
+843da6be	Northern Stockades	北境栅垒
+425eb9f0	Pay them to attack someone else	出资收买，使其转攻他方
+01277b77	Malgal in Our Pay	雇用靺鞨
+fb5643ca	A Marriage Offer from Daifang	带方太守许婚
+cc95a42f	The Administrator of Daifang has offered a daughter in marriage and hopes for an alliance. Ministers point out that the two sides have been at war for years and that the tie may not last.	带方太守遣使提议以女相嫁，希望结为盟好。大臣指出，双方连年交战，联姻未必能够持久。
+91cbdb5f	Accept and become kin	应允，结为姻亲
+70176638	Father-in-law and son-in-law	甥舅之国
+a6146d03	Accept, but do not stop the attacks	应允，但不停止进攻
+fd42515b	Decline	谢绝
+7d20cd0f	The Weather Signs of Beolhyu	伐休占候
+16c95048	According to the Samguk Sagi, Beolhyu could read wind and cloud and foretell drought, flood and harvest, and the people called the king a sage. After today's observation Beolhyu has told the court that the small northern state of Somun will rebel.	据《三国史记》记载，伐休能占风云，预知水旱丰歉，国人称为圣人。今日占候之后，伐休告知左右，北方小国召文将反。
+6d126fdb	Appoint two army commanders and strike first	设左右军主，先行征讨
+8d90e306	Army Commanders	军主
+f9260f4b	Open the granaries for relief first	先开仓赈济
+f5a31d56	Watch for three more days	继续观察三日
+2ae9086c	Famine Refugees from Wa	倭人渡海求食
+09cce03e	There is famine in Wa, and more than a thousand people have crossed the sea to beg for food. They are gathered on the shore, and the garrison asks for orders.	倭地大饥，千余人渡海前来求食，聚集于海滨。守军请示如何处置。
+26e57ca8	Give them grain and settle those who wish to stay	发粮赈济，愿留者安置
+46ae385d	Give them grain and send them home	发粮后遣返
+0846063e	Drive them off by force	以武力驱离
+4adb2aab	The Eight Coastal States Attack Garak	浦上八国攻加罗
+44910dd5	Eight states of the southern coast have joined forces against Garak. A prince of Garak has come to ask for help and says that without it the country will fall.	南方沿海八国合兵进攻加罗，加罗王子前来求援，称若无救兵，国将灭亡。
+21ad5e2f	Send the crown prince with the troops of the six districts	命太子率六部兵救援
+35a5866b	Relief of Garak	救援加罗
+4c3a7c9b	Send iron and grain	提供铁器与粮食
+6d002ff4	Stay out until both sides are exhausted	暂不介入，待双方疲敝
+e5a69911	The Retirement of Mulgyeja	勿稽子归隐
+1d2cd9fc	Mulgyeja was among the foremost in the war against the eight coastal states, but received no credit because of a quarrel with the king's grandson. Mulgyeja has now taken a zither and withdrawn to the mountains.	勿稽子在浦上八国之战中功居前列，因与王孙不和，未获记功，现已携琴入山隐居。
+a4c2f037	Go to the mountains in person with an invitation to return	亲自入山相请
+0cae0fa0	Record the merit and punish those responsible	补记其功，惩处失职者
+ce3adcf3	By the time the messenger arrives, Mulgyeja is gone	使者到时，其人已不知去向
+2e9b5200	Accept the retirement	听任其归隐
+bcfee62a	Talhae's Challenge	脱解争位
+a3c4fc0d	The Garakguk-gi relates that Talhae came to claim the throne of King Suro and that the two contested it by magic. Talhae became a hawk and then a sparrow, and Suro an eagle and then a falcon. Talhae admitted defeat and took leave to go to sea.	据《驾洛国记》记载，脱解前来向首露王争夺王位，二人以变化之术较量。脱解化为鹰与雀，首露王化为鹫与鹯，脱解认输，辞别出海。
+ff08eb94	Send five hundred ships to escort Talhae out to sea	派五百船护送其出海
+27b9fef2	Give a banquet and part on good terms	设宴款待，以礼送别
+1a8145fa	Ask about the art of transformation	询问其变化之术
+e8dd0ea7	Lelang Demands Iron	乐浪征铁
+0162d1a4	Lelang Commandery wants thirty percent more iron this year at the same price. Ships from Wa are waiting in the harbor and offer half as much again.	乐浪郡要求今年的铁增供三成，价格不变。倭国商船亦在港中等候，出价比郡中高出一半。
+8314e7d9	Supply the commandery	按郡中要求供应
+1b45cfdb	Sell to the ships from Wa	售予倭国商船
+6d8ce3a0	Raise the price for both	对双方一律提价
+84aee175	Higher Iron Prices	铁价上涨
+9f908bac	Yeonu and Balgi	延优与拔奇
+1ac49dcc	The king has died. The queen kept the death secret and went by night to his brother Balgi, who reproached her for going out after dark. She then went to another brother, Yeonu, who received her with courtesy. Citing the late king's will, the queen now intends to place Yeonu on the throne.	先王去世，王后秘不发丧，夜访王弟拔奇，拔奇以妇人夜行非礼相责。王后转访延优，延优以礼相待。王后遂称先王遗命，欲立延优为王。
+ad7c9798	Yeonu takes the throne	延优即位
+4bc4ebab	Balgi is the elder and should succeed	拔奇为长，应当即位
+f19f27d6	Pass over both and let the five districts choose	两人均不立，由五部另行推举
+7b4c67cc	The Recommendation of Eul Paso	举荐乙巴素
+bf7f5b02	The man recommended by the four districts has instead named Eul Paso, who farms at Jwamul village in the West Amnok valley. {0} offered Eul Paso a post of middle rank. Eul Paso pleaded lack of ability and asked that a worthier person be chosen and given high office.	四部共同举荐一人，其人转荐西鸭渌谷左勿村的农人乙巴素。{0}遣使以中畏大夫之职相召，乙巴素自称才短，请另选贤良，授以高官。
+c411f279	Make Eul Paso chief minister, on pain of death for any who disobey	拜为国相，不从者族诛
+921febc3	Chief Minister	国相
+5f7076e1	Insist on the original post	坚持授以中畏大夫
+c3e2ddd8	Eul Paso declines and returns to the farm	乙巴素辞谢，返乡务农
+e9aa4a0b	Ask Eul Paso to teach the crown prince	请其教导太子
+8d12c5e5	The Woman of Jutong Village	酒桶村女
+951dd9a4	A pig meant for sacrifice ran off and was caught by a young woman of Jutong village, and in this way the king met her. The queen sent soldiers against her, but they did not dare harm her when she said that she was carrying the king's heir.	祭祀所用之猪走失，为酒桶村一名女子捉获，国王因此与其相识。王后得知后派兵前往，女子称腹中已有王嗣，士兵未敢加害。
+77317306	Bring her to the palace as second queen	迎入宫中，立为小后
+410267c5	Leave her in the village under guard	留居村中，派人护卫
+da172c04	Leave the matter to the queen	交由王后处置
+135ff9d9	A Bride from Liaodong	辽东宗女许婚
+7c7df33a	Buyeo lies between Goguryeo and the Xianbei. The Administrator of Liaodong, wishing to win its friendship, has given a daughter of the clan in marriage to {0}. The bridal train has already arrived.	夫余地处高句丽与鲜卑之间，辽东太守有意结好，以宗女许嫁{0}，送亲车队已抵达国中。
+e4c43a1b	Receive her with the honors of a queen	以王后之礼相待
+e819930d	Marriage Tie with Liaodong	与辽东联姻
+c8ff5983	Ask her about the Han calendar	询问汉朝历法
+12733a7e	A simple wedding	婚礼从简
+5421e62a	The King Blamed for Drought	旱灾归咎于王
+9367355c	By old Buyeo custom, the king is blamed when drought or flood ruins the harvest, and some call for him to be replaced or even killed. It has not rained for two months, and such talk has begun again.	夫余旧俗，水旱不调、五谷不熟时归咎于国王，或主张废立，或主张处死。今年已有两月未雨，类似言论再度出现。
+d1fd4536	{0} leads the rites for rain in person	{0}亲自祭天求雨
+df1313c0	Open the granaries and requisition the stores of the Maga and Uga lords	开仓，并征用马加、牛加的存粮
+5d255dce	Banish those who spread such talk	驱逐散布言论者
+e7d38123	The Han Princess's Pipa	汉公主的琵琶
+471ff2ff	A pipa that belonged to a Han princess has been found in the storerooms. Married to a Wusun king far from home, she wrote a song with the lines “I think always of my own land, and my heart aches; would that I were a yellow swan and could fly home.”	库中发现汉朝公主遗留的琵琶。公主远嫁乌孙，曾作歌，有“居常土思兮心内伤，愿为黄鹄兮归故乡”之句。
+b61e595f	Repair it and return it to Han	修复后送还汉朝
+3ee836db	Pipa Returned	归还琵琶
+45573d12	Keep it and have the young learn to play	保留，令子弟学习
+962b2191	Use it for Wusun songs	用于演奏本族歌曲
+eddc49d9	The Lesser Kunmi's Hunt	小昆弥来猎
+fc60f682	The Lesser Kunmi has crossed the mountains with three thousand horsemen, citing a hunt, and has camped on the winter pastures of the Greater Kunmi.	小昆弥率三千骑以狩猎为名越山而来，扎营于大昆弥的冬季草场。
+7055b766	Hunt together and share the game	共同狩猎，分享所获
+cc5579a5	Require them to lay down their arms	要求其解除武装
+df49cf18	Attack by night	夜间突袭
+0ed96dff	The Horses of Ershi	贰师良马
+18e8a8a2	The master of horses reports that the best horses have been moved to the mountains and that foreign envoys are shown only the second grade. In the time of Emperor Wu of Han, Dayuan's refusal to sell its horses led to a Han campaign and the death of its king.	马官报告，良马已转移至山中，供外来使者观看的仅为二等马。汉武帝时，大宛因拒绝出售良马而招致汉军远征，国王被杀。
+d75d7822	Tell the truth and give three fine horses	如实告知，赠送良马三匹
+e18316c1	Gift Horses	赠马通好
+6117b5f5	Say again that there are none	仍称没有良马
+4f3c71df	Hidden Horses	隐匿良马
+04fae0c2	Sell them to the highest bidder	公开出售，价高者得
+9d2e6c19	The Old Wine Cellar	旧酒窖
+f9c56963	Workmen repairing the walls have found an old cellar with grape wine several decades old. The Records of the Grand Historian state that the rich of Dayuan stored wine by the ten thousand shi and that it kept for decades.	修筑城墙时发现一处旧酒窖，藏有数十年前的葡萄酒。据《史记》记载，大宛富人藏酒可达万余石，久者数十年不坏。
+8f19331d	Share it with the whole city	供全城饮用
+dbd180cc	Sell it to Sogdian merchants	售予粟特商人
+89b97370	Open one jar and seal up the rest	启用一坛，其余封存
+541d8373	The Seat of the Han Envoy	汉使座次
+3f812290	By Kangju custom the king and nobles eat and drink first at a banquet, and only then the envoys of the Protector-General. Today's envoy has protested.	依康居旧例，宴席上国王与贵人先行饮食，其后才及都护的使者。今日来使对此提出抗议。
+bfa04c65	Keep to the custom	依旧例行事
+250c91d7	Slighted Envoys	礼遇不周
+916d3aa0	Give the envoy a place of honor	改设尊位
+4bd2cb3a	Place of Honor for Han	汉使尊位
+30d027c0	Accept the gifts and send the envoy back	收下礼物后遣返
+1bd3b9b8	The Sogdian traders	粟特商人
+d6c9948a	Later histories relate that when a Sogdian child is born, honey is put in its mouth and glue in its palm, so that it will grow up well-spoken and hold on to money. Ten young Sogdians now ask to travel with the Kangju horsemen and learn.	据后世史书记载，粟特人生子，以石蜜喂食，置胶于掌，希望其长大后善于言辞，财物不失。今有十名粟特青年请求随康居马队见习。
+137d4b6f	Put them in charge of accounts	令其管理账目
+53a00326	Sogdian Bookkeepers	粟特账房
+3e0e07ab	Have them guide caravans to the east	令其担任东行商队向导
+7225a651	Sogdian Guides	粟特向导
+85c2050f	Have them learn riding and archery	令其学习骑射
+be080571	The Caucasus Gate	高加索关隘
+451220c1	The garrison of the Caucasus pass offers to open the gate for one night, on condition that the Yancai cavalry ride through and attack Armenia.	高加索山口的守军遣使前来，愿意开放关隘一夜，条件是奄蔡骑兵通过后进攻亚美尼亚。
+b8367dbf	Ride through and split the plunder	通过关隘，所获各取一半
+f7926c01	Decline to fight for others	不受他人驱使
+6b097d42	Take the payment and do not go	收取报酬，不出兵
+7452853d	Armor for Man and Horse	人马具装
+7521bf43	Smiths have made a trial set of horse armor from iron scales sewn on oxhide, and an armored horse can still gallop. Making it in quantity would take a great deal of iron.	工匠试制马铠，以铁鳞缀于牛皮，披挂后的战马仍能奔跑。若大量制造，需耗费大量铁料。
+c4b7f130	Make a hundred sets	制造一百副
+0bb9084a	Armored Lancers	重甲长矛骑兵
+fb0397a2	Make ten for the bravest	制造十副，授予勇士
+5c7e6637	Reject it as too heavy	过于沉重，不予采用
+06fb2f82	The Legend of the Wolf Ancestor	狼祖传说
+bd991019	According to a Dingling legend, a chanyu set his two daughters on a high terrace in the north, meaning to marry them to Heaven. An old wolf came and waited there. The younger daughter took it for the will of Heaven and married it, and the Dingling are their descendants.	据丁零人传说，单于有二女，置于北方高台之上，愿以配天。后有老狼前来守候，幼女认为是天意，遂嫁与狼，丁零人即其后裔。
+13e503eb	Hold a yearly song rite below the terrace	每年于高台下举行祭歌
+7c343f54	Put a wolf's head on the banners	以狼头为旗徽
+8dc5ffb0	Pass it on only within the tribe	仅在族内传授
+eca12c08	Strife among the Xianbei	鲜卑内乱
+ac02030a	Since the death of Tanshihuai the Xianbei have been fighting one another, and wide pastures north of the desert stand empty.	檀石槐死后，鲜卑诸部相互攻伐，漠北大片草场无人放牧。
+eb06f613	Move the whole people south	全族南迁
+ecdd18c2	Send scouts first	先派人侦察
+e8d3d570	Pasture Scouts	草场侦察
+5f6328cf	Gather what they have left behind	收集其遗弃的物资
+f88e9a99	The Descendants of Li Ling	李陵后裔
+744ebdeb	Most Jiankun have red hair and green eyes. The New Book of Tang records that those with black eyes were held to be descendants of the Han general Li Ling. One family claims such descent and keeps a broken sword engraved with Chinese characters.	坚昆人多赤发绿瞳。据《新唐书》记载，黑瞳者被认为是汉将李陵的后裔。有一户人家自称出于李陵，藏有一柄刻有汉字的残剑。
+47b67f67	Honor the family with a place at court	以礼相待，准其近侍
+84db7999	Find someone who can read the inscription	请识汉字者辨认铭文
+31ea5f8c	Line of Li Ling	李陵苗裔
+4a59a369	Forge a copy	依样仿制
+a0fa8a1f	Iron after Rain	雨后采铁
+6890f7db	After days of rain, floods have washed iron ore onto the riverbanks. The New Book of Tang records that iron was found here after every heavy rain and made very sharp weapons.	连日大雨，山洪将铁矿冲至河滩。据《新唐书》记载，当地每逢大雨即可得铁，所制兵器极为锋利。
+92b24a2f	Forge weapons	锻造兵器
+207db9b1	Rain-iron Weapons	雨铁兵器
+a7ea041b	Trade it for grain	换取粮食
+1e1a785b	Offer half to the mountain god	以一半献祭山神
+13add354	The Retreat of Lop Nur	蒲昌海水退
+a6521926	The waters of Lop Nur have been retreating year after year, and the piles of the landing stage now stand clear. Officials estimate that without repairs the land around the capital can no longer be farmed in a few years.	蒲昌海水面连年后退，码头木桩已露出水面。官员估计，若不治理，数年之内都城周边将无法耕种。
+3106137a	Build a dam to bring back the water	筑坝引水
+d44c1561	Dam on the Zhubin	横断注滨河
+155ac1cb	Move part of the population to Yixun	迁部分居民至伊循
+6f0952d3	Plant trees along the river	沿河植树
+287dc875	Poplar Belt	胡杨林带
+27bcf706	A Lawsuit on Wooden Tablets	木牍诉讼
+6d997107	A resident named Sujaya has sued a neighbor for returning a borrowed camel months late and lame in one leg. Both sides have produced the wooden tablets that record the contract.	居民苏遮耶控告邻人借用骆驼逾期不还，归还时骆驼已跛一足，双方均持有木牍契约为证。
+f3882f8b	Award a young camel in compensation	判赔幼驼一头
+b7578aa0	Fine each side a bolt of cloth	双方各罚布一匹
+60aaee91	File the case as a precedent	存档，作为此后判案依据
+ba2a5f8c	Legal Precedent	判案成例
+9fd8c025	Jushi lies between the Han and the Xiongnu, and each regards it as the eyes and ears of the other. Envoys from both have arrived on the same day, one asking for grain and the other for passage.	车师地处汉与匈奴之间，双方均视其为对方耳目。今日两方使者同时到来，一方要求供粮，一方要求借道。
+16dc5db4	Give grain but no passage	供粮，不准借道
+662f916b	Even-handed Policy	居中周旋
+6669c8e8	Give passage but no grain	准其借道，不供粮
+2b3075df	Refuse both	一律拒绝
+bd5ddf74	Resentment on Both Sides	两方不满
+a80de6bc	Underground Channels	开凿井渠
+a350ce56	Evaporation here is high, and much water is lost from open canals. The craftsmen propose digging a line of wells and joining them underground into a channel.	当地蒸发强烈，地表水渠损耗甚大。工匠建议先掘竖井，再于地下连通成渠。
+69fc46c1	Dig as proposed	依议开凿
+2e210614	Karez	井渠
+7974773a	Dig one as a trial	先试开一条
+a5dbfa40	Keep the labor for the defense of the city	人力用于守城
+992e56ed	Reinforced Garrison	加强守备
+e6a715f7	The Insult at Kucha	龟兹之辱
+68a87c4a	The king of Kucha once publicly insulted the father of {0}, who asked on his deathbed that it be avenged.	龟兹王曾当众羞辱{0}之父，其父临终嘱咐复仇。
+ad922ba8	Swear to make war on Kucha	立誓讨伐龟兹
+b03acec6	War on Kucha	讨伐龟兹
+4d580097	Build up the country first	先充实国力
+a1ed1a19	Send gifts and observe the defenses of Kucha	遣使送礼，察看龟兹虚实
+dd8bd8c0	A Great Fish Ashore	大鱼上岸
+5dd5394e	After days of wind on the lake, a very large fish has washed ashore. Salt workers, fishermen and reed cutters all claim it.	湖上连日大风，一条罕见的大鱼被冲上岸，盐工、渔民与割苇人均称应归己有。
+711e4a62	Salt it and share it out in the city	腌制后分给全城
+8da03bad	Give it to passing caravans	赠予过往商队
+ae878c7b	Let them divide it and tax the shares	准其分取，按份征税
+42951684	The Music of Kucha	龟兹乐
+3c9008ff	In the mountains north of the city, dripping water makes musical sounds, and every year the musicians go there to note them down and compose melodies. This year {0} has gone with them.	城北山中有水滴成音，乐工每年前往采集其声，编为曲调。今年{0}随同前往。
+def71033	Establish the seven modes	定立七调
+e0119a7c	Seven Modes	七调
+7836a7f1	Send musicians east with the caravans	派乐工随商队东行
+e6ee6e8c	Kuchean Music in the East	龟兹乐东传
+a240598f	Reserve it for the court	仅供宫廷演奏
+c71813e3	The Great Temple of Queli	雀梨大寺
+1bfe88c9	The king's sister often attends sermons at the great temple of Queli and can recite a sutra after a single hearing. She asks to become a nun. The king's uncle objects and wants her married.	王妹常往雀梨大寺听经，过耳成诵，请求出家。王舅反对，主张为其择婿。
+b95697c9	Allow her to enter the order	准其出家
+43700d70	Marry her to the royal teacher from India	许配给来自天竺的国师
+23ba58e6	Put off the decision	暂缓决定
+08eb7581	The Silk Princess	东国公主与蚕种
+c304a53a	The Great Tang Records on the Western Regions relate that Khotan once had no silkworms. A princess from the east, on her way to marry the king, hid silkworm eggs in the padding of her headdress, which the border guards did not dare to search. The mulberry trees have now grown into groves.	据《大唐西域记》记载，于阗原无桑蚕，东国公主下嫁时将蚕种藏于帽絮之中，守关者不敢检查，蚕桑由此传入。如今桑树已成林。
+dbf32abb	Decree that silk may be reeled only after the moths have flown	立约：蚕蛾飞尽，方可缫丝
+73097b35	Protected Silkworms	禁杀蚕蛾
+d49f6e33	Weave more brocade for sale in the west	扩大织锦，向西销售
+c914458e	Khotanese Brocade	于阗锦
+6ac50005	Build a temple in the princess's memory	建寺纪念公主
+df7ec185	The Shaman's Demand	于阗巫师求马
+2a6f2b4b	The shaman says that the god is angry and that {0} must sacrifice the foreign envoy's dun horse. When Ban Chao came to Khotan, he beheaded a shaman who made the same demand.	巫师称神明发怒，要求{0}以外来使者的浅黑色马献祭。昔日班超出使于阗，曾因同样的要求斩杀巫师。
+987b5c4d	Forbid the shaman to go	禁止巫师前往
+e0b64139	Let the shaman go and ask for the horse	准许巫师前往索马
+53162b59	The envoy kills the shaman	巫师为使者所杀
+821c8ec4	Offer a sheep instead	改以羊献祭
+07e1f928	The Killing at the Hunt	猎场旧案
+2c48af0f	More than ten years ago {0} shot the former king during a hunt and took the throne of Kashgar. Liang Province sent thirty thousand men, who besieged Zhenzhong for more than forty days and withdrew without taking it. The killing is still talked about in the country.	十余年前，{0}于猎场射杀先王，自立为疏勒王。凉州曾发兵三万讨伐，围攻桢中城四十余日未下而退。国中至今仍有议论。
+521274a9	Rebury the late king with honor and make his son heir	厚葬先王，立其子为嗣
+075cfd21	Forbid all talk of it on pain of severe punishment	严禁议论，违者重罚
+8893a522	Forbid discussion of it	禁止议论
+59d67840	Burn the bow in public as a sign of remorse	当众焚弓，以示悔过
+ec660e86	Relics of Ban Chao	班超遗迹
+c3c72ba3	A Han wooden tablet has been found under the old wall of Pantuo. The words that survive, “I dare not hope to reach Jiuquan Commandery,” come from the memorial in which Ban Chao asked to be allowed home.	盘橐城旧墙下发现汉代木牍，残存“臣不敢望到酒泉郡”等字，出自班超请求归国的上疏。
+858a3692	Build a shrine	立祠祭祀
+fd4d7a91	Shrine of Ban Chao	班超祠
+69218fd6	Store it in the treasury	收入府库
+ee2ccd00	Train for night raids after the example of Ban Chao's thirty-six	效法其三十六人夜袭之事
+b0e7b85f	Night Raiders	夜袭之法

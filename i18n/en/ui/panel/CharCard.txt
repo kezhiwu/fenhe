@@ -1,0 +1,71 @@
+fd6c156a	Regard {0}	交情 {0}
+1d78b4ff	fading	渐淡
+6a27a46a	Retired to his village	归老于乡
+03d11d2c	Deceased	已故
+f193e03a	Not yet of age	尚未成人
+323ee4c4	Not yet in service ({0})	尚未出仕（{0} 年）
+01024f5c	Second wife	侧室
+a615e2a9	Wife	妻
+f6b9226d	Lives in {0}	居{0}
+811438c0	late	故
+79b38a8c	Husband	夫
+0b27d61a	Father	父
+78ce0b02	Mother	母
+13bc78a9	Children	子女
+9ef31224	Adoptive father	义父
+021a21d9	Tutor	师
+2cd0fa6c	Entrusted as regent	受托辅佐
+2e2465ca	At odds	不和
+aa9eb3f6	Not possible now	暂不可行
+3fe000db	At once	即时
+a830a3d1	Person	其人
+9752aad2	Self-cultivation	修身
+17b13bfe	born {0}	生于 {0} 年
+f804f122	Aged {0}	年{0}
+42f23602	{0} years old	{0}岁
+c54cac30	View of the ruler: {0}	对主公的看法：{0}
+4797396d	Loyal	忠
+db53746b	Heir	储
+c531c5d2	Debts of kindness	欠情
+1ad87ab7	Owes the ruler a favor	欠主公人情
+ba0b6241	Benefactor	恩人
+88c26f16	The ruler owes a favor	主公欠其人情
+1dccf37b	Likes: {0}	喜{0}
+f738cea8	Unknown. It can be learned by visiting, drinking together or investigating.	未详。可经登门、对酌或打探得知。
+50704872	Source	出处
+cd41014c	Origins	出身
+879a0bbf	Faction: {0}	集团{0}
+764d4134	Life	其事
+cf1e2400	Days Gone By	往事
+1a61cc5e	View of the ruler	对主公的看法
+0ced2ed5	No dealings between them.	素无往来。
+67ac9611	Close to	亲厚
+0de997fc	No close friends.	无亲近之人。
+ba0d1e1d	At odds with	嫌隙
+dfa63bb7	No grudges.	无嫌隙。
+e4e99322	, another	，尚需
+3b90b835	days.	日。
+d21970bb	Under way:	正在进行：
+2aa0b15d	Dealings with {0} are still under way:	与{0}的来往尚未结束：
+dfe5a318	Open	公开
+f772a572	Secret	暗中
+94a28d7d	Horses {0} Coin {1}	马{0} 钱{1}
+e7e3254d	Coin {0}	钱{0}
+3ddf1b58	Horses {0}	马{0}
+df75c6b6	Takes effect at once	立即生效
+f29039f8	Authority	恩威
+9eac2fce	Loyalty +{0}	忠诚 +{0}
+58f9a6c8	Already ennobled	已封过
+f3285dc6	Loyalty +{0}, lasting +15	忠诚 +{0}，长期 +15
+a5c3c03b	Lasting Loyalty +40; immune to sowing discord	忠诚长期 +40，不受离间
+f6282d73	Matchmaking	做媒纳室
+f8099676	Find a match	做媒
+4dd7dbb0	A family is chosen and a go-between sent. Regard rises when the marriage is made, and rises further if a woman of the ruler's clan is given.	为其选择人家并遣媒，成婚后交情上升；许以本家宗女则上升更多。
+f88962cc	A Clan Bride	许以宗女
+2e806a70	Lasting Loyalty +15	忠诚长期 +15
+4cef5882	Lasting Loyalty +20; may be named heir	忠诚长期 +20，可立为储
+d3e34168	WIT +1, and CMD or POL +1	谋 +1，统或政 +1
+06317836	{0} Favor +{1}	{0}好感 +{1}
+b688d087	Send home	放归乡里
+18d42580	{0}'s view of {1}	{0}对{1}的看法
+577f28f9	{0}'s view	{0}的看法

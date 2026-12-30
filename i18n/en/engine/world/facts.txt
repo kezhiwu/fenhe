@@ -1,0 +1,9 @@
+abfe2a2d	horses and yaks	马匹、牦牛
+bb2a5a31	sheep, horses and patterned cloth	羊马、殊缕布
+58843b12	sable, red jade and fine horses	貂皮、赤玉、名马
+83656968	scented rugs, grapes and good horses	香罽、葡萄、良马
+30c0e573	bright pearls, pepper and fire-washed cloth	明珠、胡椒、火浣布
+503991a8	Governor	州牧
+587ffe10	Main Body	中军
+d56ad33f	Vanguard	先锋
+a01a2593	Garrison	守军

@@ -1,0 +1,23 @@
+c2cde776	Devoted	亲附
+cd07f949	Friendly	交好
+b1939e69	Watchful	观望
+2f1feaca	Hostile	仇视
+11a79365	Enemy territory blocks the road	道路为敌境所阻
+6f465b52	Must border its territory	须与其疆域相接
+c99ecd77	{0} and {1} open a border market	{0}与{1}开关互市
+ea224862	{0} closes its market with {1}	{0}与{1}罢市
+60120a7c	They already answer to {0}	它已依附{0}
+6eec4557	The troops last borrowed are still in camp	前次所借之兵仍在营中
+34fc6f4b	Troops were returned only recently; available again in {0} seasons	借兵方毕，{0} 季后可再借
+120a777a	It has too few troops to lend	对方兵力不足，无兵可借
+72f967b0	{0} has sent troops to aid {1}, stationed at {2}	{0}发兵助{1}，屯于{2}
+57ce4d71	The {0} troops have completed their term and returned home	助战的{0}兵期满归部
+cf3a70a1	None of our enemies lies near it	其邻近无本方的敌对势力
+ef9ba205	Incited only recently; available again in {0} seasons	近期已煽动过，{0} 季后可再试
+38e8e8d1	{0} sent a seal of office to {1}, which accepted the gifts but did not march	{0}授予{1}印绶，对方受礼而未出兵
+cd891993	{0} has accepted a seal of office from {1} and marched against {2}	{0}受{1}印绶，起兵攻{2}
+d8b9d433	{0} has revolted, and {1} is in arms again	{0}复叛，{1}再度起兵
+a5a3c7fa	The border market with {0} has closed	与{0}的互市中断
+d1ac7a37	{0} has turned against {1}, and the troops on loan have dispersed	{0}与{1}反目，助战的番兵离散
+9f1dc9ba	The peoples of Nanzhong acclaim Meng Huo as their lord	南中诸部共推孟获为主
+b45358ee	{0} has raided {1}, and {2} is sending troops in response	{0}寇掠{1}，{2}发兵征讨

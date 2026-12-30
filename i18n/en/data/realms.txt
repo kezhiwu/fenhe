@@ -1,0 +1,55 @@
+b01a86a8	patterned cloth, pearls and green jade	班布、真珠、青玉
+d9adaae8	Wa oarsmen	倭人操舟
+adea866a	After more than a thousand li at sea, past Tsushima, Iki and Matsuro, the envoys reached the queen's capital. Her halls and towers are strongly fenced, and armed men are always on guard. Few have seen the queen. One man alone serves her food and carries her words.	渡海千余里，历对马、一支、末卢诸国，始至女王之都。宫室楼观，城栅严设，常有人持兵守卫。女王少有见者，唯有男子一人给饮食、传辞出入。
+774f4059	Request skilled weavers and fishermen	征求善织善渔之人
+e8d4629e	ivory, kingfisher feathers and aloeswood	象牙、翡翠、沉香
+0dc53c20	Elephants of Linyi	林邑犀象
+4fd191b5	The envoys went south from Rinan along the coast, through high mountains and thick forest. The people live in raised houses whose doors all face north. When the king goes out he rides an elephant to the sound of conches and drums, under parasols and banners of cotton.	出日南，沿海南行，其地山高林密。居处为阁，门户皆北向。国王出则乘象，吹螺击鼓，以吉贝为伞与幡旗。
+91d50b94	Request a tame elephant	征求驯象一头
+008a042d	Ivory, aloeswood, gold and silver ware	象牙、沉香、金银器
+61f37eb9	Great ships of Funan	扶南大舶
+e8f1f3e7	The country lies on a great bay. The king lives in a storied palace, and the city is walled with timber. The king travels by elephant, and the women can ride them as well. Taxes are paid in gold, silver, pearls and incense. The ships are eight or nine zhang long, with bow and stern shaped like a fish.	其国在海大湾中，国王居重阁，以木栅为城。国王出行乘象，妇人亦能乘象。贡赋以金银珠香。所造船长八九丈，头尾似鱼。
+114ba125	Request rice that grows in deep water	征求耐水稻种
+5a0706d5	Cowries, cotton cloth, amber	珂贝、帛叠、琥珀
+5f1051c8	Conjurors and dancers	幻人乐舞
+1e6fc200	Beyond the Yongchang frontier the hills are steep and thickly wooded. The king gave a banquet at which conjurors performed. They breathed fire, took themselves limb from limb and exchanged the heads of oxen and horses. Asked where they came from, they said they were people from west of the sea. West of the sea is Daqin.	出永昌徼外，山深林密。国王设宴，席间有幻人献技，能吐火、自支解、易牛马头。问其来处，自称海西人。海西即大秦。
+0682f767	Invite musicians and conjurors to come back with the envoys	请其乐工与幻人同行
+4da7ef27	Fine horses, hides	良马、皮毛
+aea77839	Wusun horses	乌孙良马
+00f0671c	King of Wusun	乌孙王
+939207e5	The kunmi resides at Red Valley. Tents cover the plain, and the herds of horses are large. Many of the people have blue eyes and red beards. The kunmi showed the Han envoys things said to have belonged to Princess Jieyou and asked for news of the heartland.	昆弥居赤谷城，帐幕连野，蓄马甚多，其人多青眼赤须。昆弥向汉使出示相传为解忧公主所遗之物，并问及中原近况。
+73dd6aaf	Request several hundred breeding horses	征求种马数百匹
+a7b553b4	Blood-sweating horses, grape wine	汗血马、葡萄酒
+d335b8a2	Blood-sweating horses	汗血宝马
+e6cf2f77	The country has walled towns and houses, more than seventy towns large and small. Wine is made from grapes; the rich store more than ten thousand measures, and it keeps for decades. The king showed the envoys his fine horses, which sweat blood and are said to be descended from the heavenly horses.	有城郭屋室，属邑大小七十余城。以葡萄酿酒，富人藏酒至万余石，久者数十年不败。国王引使者观其善马，马汗如血，号为天马之后。
+5f816884	Request heavenly horses for breeding	征求天马为种
+a41e1a01	Furs, grape wine	毛皮、葡萄酒
+74ffbf2b	Sogdian traders	粟弋胡商
+2ef5794d	The king of Kangju winters at Beitian and in summer follows the grass and water. The Sogdians, who are subject to Kangju, are mostly traders and travel far and wide. When the envoys arrived, the merchants crowded in to ask the price of silk.	康居王冬居卑阗，夏逐水草。其属国粟弋多商贾，往来贩运。使者抵达后，胡商争相询问丝价。
+545f089c	Invite the Sogdian merchants to Han markets	招其胡商入市
+60b5f7fd	Sable, horses	貂皮、马匹
+6a4f4fad	High carts of the Dingling	丁零高车
+d20bdcd1	King of Dingling	丁零王
+777fab06	The envoys traveled north to the country south of the Northern Sea, where the people ride in high-wheeled carts and follow the grass and water. The winters are severe. The chieftain entertained the envoys with mare's milk and sables and told them of the Xiongnu of old.	北行至北海之南，其人乘高轮车，逐水草而居，冬季严寒。大人以马酪与貂裘款待使者，并述匈奴旧事。
+2fcc6d36	Request sables and fine horses	征求貂裘名马
+e25d23bb	Bright pearls, coral, fire-washed cloth	明珠、珊瑚、火浣布
+26d09f97	Yuezhi translations	大月氏译经
+3bc52a48	King of the Great Yuezhi	大月氏王
+2d7de088	The envoys crossed the Onion Range and the Hanging Passage, where travelers are drawn across by ropes. The land is level and mild. Its coins are of gold and silver and bear the king's face. Tall stupas stand in the capital, and many monks copy and translate the scriptures.	逾葱岭，过悬度，行人以绳索相引而度。其国土地和平，以金银为钱，钱文为王面。都城有高大浮屠，沙门众多，译写经文。
+f57c31d8	Invite monks to come east and translate the scriptures	延请沙门东来译经
+8c7dc893	Pepper, rock sugar, glass	胡椒、石蜜、琉璃
+f8222e71	The Buddha's teaching	浮屠之教
+3d2da2c3	The country lies beside a great river, and its people fight on elephants. They are weaker than the Yuezhi, follow the way of the Buddha, and by custom do not kill or make war. They have schools of medicine, astronomy and spells, of which the envoys saw a good deal.	其国临大水，乘象而战。其人弱于月氏，修浮图道，不杀伐，遂以成俗。国中有医方、历算与咒术诸学，使者多有见闻。
+4b9ce61d	Request books on medicine and astronomy	征求医方与历算之书
+63d0c8dc	Perfumed rugs, storax, treasures	香罽、苏合、宝货
+9a6d38a8	Parthian treasures	安息宝货
+8dad5bd7	The country is several thousand li across and has several hundred towns. Its silver coins bear the king's face, and its people write crosswise on leather. When the envoys wished to go on to Daqin, the sailors said that the sea was vast and that even with a fair wind the crossing took three months.	其国地方数千里，属城数百。以银为钱，钱文为王面；画革旁行，以为书记。使者欲往大秦，船人称海水广大，往来者逢善风三月乃得度。
+10b39567	Request treasures and curiosities	征求珍宝与奇物
+bd6689a9	glass, coral and cloth of gold	琉璃、珊瑚、织成金缕罽
+cd30401f	Craftsmen from west of the sea	海西奇工
+59f7bd78	The city walls are of stone, post stations line the roads, and the palaces have pillars of crystal. The throne is not hereditary: the worthiest is chosen, and is replaced when disasters occur. The king asked where silk came from. The envoys replied that it was spun by worms, and few of those present believed it.	以石为城郭，列置邮亭，宫室皆以水精为柱。其王无有常人，皆简立贤者，国中有灾异则废而更立。国王问及丝的来历，使者答以蚕所吐，在座者多不信。
+a15aa378	Ask about glassmaking and building	询问琉璃与营造之法
+8ddb6e59	Silks, lacquer, iron	缯帛、漆器、铁
+da71a919	silks of the Land of Silk	丝国缯帛
+7b5b38bb	After a journey of tens of thousands of li the envoys reached the land of Han. The capital is large and its streets are straight, and at night watchmen beat a clapper to mark the hours. The envoys learned that silk does not grow on trees but is spun by worms.	使者远行数万里，始抵汉地。其都城广大，街道平直，夜间有人击柝报时。使者得知丝并非生于树上，而是由蚕吐成。
+05dd4d4d	Request several hundred bolts of silk	征求缯帛数百匹

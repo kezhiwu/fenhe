@@ -1,0 +1,3 @@
+d7f48a05	Zoom in	放大
+11f8516f	Zoom out	缩小
+3dc57282	Back to the capital	回到治所

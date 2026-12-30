@@ -1,0 +1,52 @@
+136089a2	Tribes are won over by other means	部族须以招抚方式处理
+843f0517	The court does not consider calls to surrender	朝廷不受招降
+8339500b	Already our vassal	已为本方附庸
+a9aca282	Their overlord is {0}	有{0}为其宗主
+5d5860bc	Must hold {0} times their land (now {1} against {2})	疆域须是对方的 {0} 倍（现 {1} 对 {2}）
+a90f6ac0	Our military advantage is insufficient	兵力优势不足
+56f38c41	No common border	疆界不相接
+b3616f99	The last envoy was refused; available again in {0} seasons	前次使者被拒，{0} 季后可再遣
+2ed1abfd	An envoy has already been sent elsewhere this season	本季已向他方遣使
+81e17adc	Weight of territory	疆域悬殊
+2aed8639	Balance of forces	兵力对比
+f74a45e4	The state of the realm	天下形势
+3d87ed00	Relations between the two	双方关系
+67e55499	Armies at their gates	兵临城下
+7126b4cb	Gifts to the ruler's attendants	厚赠其左右
+24f0cd49	The ruler has imperial ambitions	其主志在天下
+7b34a2ca	Already styled duke or king	已称公称王
+daf26aa3	We have executed men who surrendered	本方曾杀降者
+806d871c	We treat the surrendered well	本方善待降者
+db5b7bbf	{0} surrenders to {1} with all its people	{0}举众降于{1}
+4a0e1694	{0} will not hear of surrender; the envoy comes home empty-handed	{0}不受招降，使者空还
+87a70d3f	A vassal cannot issue proclamations	附庸不能传檄
+6cec5387	Requires more than half the realm ({0} commanderies)	须据有天下过半（{0} 郡）
+18ee135a	The last proclamation is still on the roads; try again in {0} seasons	前檄方下，{0} 季后再议
+86978471	{0} proclaims to all under Heaven, calling the four quarters to submit	{0}传檄天下，招谕四方
+45f83cdb	Not a vassal of {0}	不依附于{0}
+cbd65a85	Victory Assured	大势已定
+abe1da9f	No rival comes near our strength. The undertaking can be declared complete, and the historians will give their verdict.	各方实力均已远不及本方，可就此宣告大业完成，由史录作出评定。
+098c3dc7	Hold {0} commanderies (now {1})	据有 {0} 郡（现 {1}）
+95a9ef20	The strongest rival has less than a quarter of our strength ({0}, {1} commanderies)	最强对手不及本方四分之一（{0} {1} 郡）
+09316969	No rival remains	已无敌手
+f33f69c1	The Treaty of the Three States	三国会盟
+1d58feec	Divide the realm by treaty with the other states, end the war and leave each to its heirs.	与并立之国分疆立约，停战休养，各传子孙。
+e4149716	Available from the year {0}	{0} 年之后方可提出
+ccea871b	Evenly matched with {0}; neither can absorb the other	与{0}实力相当，互不能兼并
+35c6ae1e	One or two other states of comparable strength	另有一至两国并立
+b6b20fc6	First make peace with {0}	须先与{0}停战
+6bc298bc	No war with the neighboring states	与并立之国没有战事
+d73ae035	Surrender	归降
+bd7ac4b5	Defeat is certain. We can surrender our maps and registers and spare the people.	败局已定，可奉图籍出降，保全境内百姓。
+094fbfb1	Hold no more than {0} commanderies (now {1})	疆域不过 {0} 郡（现 {1}）
+b9a69ac7	Someone holds half the realm ({0}: {1} commanderies)	有人据天下之半（{0} {1} 郡）
+77f86866	Someone holds half the realm	有人据天下之半
+b0554573	In the year {0}, {1} holds {2} of the {3} commanderies of the realm. Only {4} remains, and it is no longer a threat.	公元 {0} 年，{1}据有天下 {2} 郡（共 {3} 郡），其余仅存{4}，已不足为敌。
+52c45c71	In the year {0}, {1} holds {2} of the {3} commanderies of the realm, and no rival remains.	公元 {0} 年，{1}据有天下 {2} 郡（共 {3} 郡），已无敌手。
+29713dd9	The Tripod Stands	鼎足而立
+0228ff34	In the year {0}, {1}, with {2} commanderies, has concluded a treaty with {3}. The borders are fixed, each keeps its own land, and the war is over.	公元 {0} 年，{1}据有 {2} 郡，与{3}会盟，分疆立约，各守其土，天下停战。
+cca564f4	In the year {0}, {1} surrendered its maps and registers to {2}. {3} came out of the city to submit, and the people were spared.	公元 {0} 年，{1}奉图籍归降{2}。{3}出城请降，境内百姓得以保全。
+e792206b	the new dynasty	新朝
+21f9e391	It took {0} seasons.	用时 {0} 季。
+4399b005	In {0} CE {1} was hailed as {2}; of the {3} places of the great work, {4} were in hand, and the neighbors on every side paid homage. {5}	公元 {0} 年，{1}称{2}，大业之地 {3} 处已据有 {4} 处，四邻宾服。{5}
+21a6eab9	In the year {0}, {1} holds {2} of the {3} commanderies, and the realm is united. {4}	公元 {0} 年，{1}据有天下 {2} 郡（共 {3} 郡），天下归于一统。{4}

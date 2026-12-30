@@ -49,7 +49,7 @@ export const LIFE: Record<string, [number, number, string[]?, string?]> = {
  * 新增人物：[id, 名, 统, 武, 谋, 政, 个人倾向, 生, 卒, 登场年, 去向, 父, 特质, 注]
  * 登场年 ≤ 200 的开局就在；去向是势力 id（开局所属或投奔对象）或郡县 id（由当地主人收用，没有主人就在野）。
  */
-export type NewCharRow = [id: string, name: string, lead: number, war: number, wit: number, pol: number, loyMod: number, born: number, dies: number, debut: number, hint: string, father?: string, traits?: string[], note?: string];
+type NewCharRow = [id: string, name: string, lead: number, war: number, wit: number, pol: number, loyMod: number, born: number, dies: number, debut: number, hint: string, father?: string, traits?: string[], note?: string];
 export const NEW_CHARS: NewCharRow[] = [
   // 刘备集团
   ['liubei', '刘备', 17, 12, 12, 15, 0, 161, 223, 200, 'liubei', undefined, ['仁德'], '汉室宗亲，屡败屡起'],

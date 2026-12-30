@@ -1,21 +1,22 @@
 // 任务怎么走：一家一套；前置不齐就锁着；推行中条件一时不够就停下来等，再也达不到就中止退费；目标、危机、互斥各按各的规矩
 import { describe, expect, it } from 'vitest';
-import { TREE_SRC } from '../src/data/trees';
-import { SCENARIOS } from '../src/data/scenarios';
-import { TRIBE } from '../src/data/tribes';
-import { startClock, tickDay } from '../src/engine/clock';
-import { setOwner } from '../src/engine/land';
-import { MISSIONS, missionsIn } from '../src/engine/missions';
-import { modsOf } from '../src/engine/mods';
-import { hasOwn, treeOf } from '../src/engine/tree';
-import { linesOf, slotted, startNode, stopNode, treeState, view, whyStart } from '../src/engine/tree/run';
-import type { FacId, GameState } from '../src/engine/types';
-import { absDay, char, countiesOf, county } from '../src/engine/util';
 import { fresh } from './fresh';
+import { SCENARIOS } from '../src/data/scenarios';
+import { TREE_SRC } from '../src/data/trees';
+import { TRIBE } from '../src/data/tribes';
+import { keepArmies } from '../src/engine/core/armies';
+import type { FacId, GameState } from '../src/engine/core/types';
+import { absDay, char, countiesOf, county } from '../src/engine/core/util';
+import { setOwner } from '../src/engine/world/land';
+import { modsOf } from '../src/engine/world/mods';
+import { hasOwn, treeOf } from '../src/engine/tree';
+import { MISSIONS, missionsIn } from '../src/engine/tree/missions';
+import { linesOf, slotted, startNode, stopNode, treeState, view, whyStart } from '../src/engine/tree/run';
+import { tickDay } from '../src/engine/game/clock';
 
-const game = (player: string, scenario: string) => { const st = fresh({ player, scenario, seed: 3 }); startClock(st); return st; };
+const game = (player: string, scenario: string) => { const st = fresh({ player, scenario, seed: 3 }); return st; };
 /** 只看任务本身：别家都停手，城不会易主 */
-const still = (st: GameState) => { st.armies = st.armies.filter((a) => a.fac === st.player); for (const a of st.armies) { a.order = { k: 'hold' }; a.dest = undefined; } return st; };
+const still = (st: GameState) => { keepArmies(st, (a) => a.fac === st.player); for (const a of st.armies) { a.order = { k: 'hold' }; a.dest = undefined; } return st; };
 const days = (st: GameState, n: number) => { const says: string[] = []; for (let i = 0; i < n; i++) { still(st); st.pending = []; says.push(...tickDay(st, { ask: false }).notes.filter((x) => x.k === 'mission').map((x) => x.text)); } return says; };
 /** 当作这几项早已做过（写的是选了第几项，没有选项的写 0） */
 const have = (st: GameState, f: FacId, picks: Record<string, number>) => {

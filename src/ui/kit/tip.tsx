@@ -1,0 +1,230 @@
+// 总提示：仿 P 社的提示框。手机长按、电脑悬停任何带 data-tip 的东西弹出；提示里带虚线的词可以再点开一层（最多三层），可以钉住。
+// 界面上不写说明小字，解释都放这里；词条正文统一写在 codex.ts（典籍就是它的目录）。
+import { EN } from '../../i18n/lang';
+import { tr } from '../../i18n/tr';
+import { CODEX } from './codex';
+import type { ComponentChildren } from 'preact';
+import { useEffect, useRef, useState } from 'preact/hooks';
+
+/** 一条提示的内容。g 是词条编号，填了就把词条正文接在后面 */
+export interface TipData {
+  h?: string; // 标题（毛笔字）
+  s?: string; // 标题下一行小字，如“每季 +15万”
+  b?: string; // 正文，可用 [[词条]] 或 [[词条|显示的字]] 标出关键词
+  rows?: [string, string, ('good' | 'bad' | '')?][]; // 明细：名目、数值、好坏
+  why?: string[]; // 红字：现在不能做的原因
+  ok?: string[]; // 绿字：已满足的条件
+  g?: string;
+}
+
+/** 生成元素上的属性：tip('grain') 指向词条，tip({...}) 是现写的内容 */
+export function tip(d: TipData | string | null | undefined, tap = false): Record<string, string> {
+  if (!d) return {};
+  const v = typeof d === 'string' ? 'g:' + d : JSON.stringify(d);
+  return tap ? { 'data-tip': v, 'data-tip-tap': '1' } : { 'data-tip': v };
+}
+
+function read(el: Element): TipData | null {
+  const v = el.getAttribute('data-tip');
+  if (!v) return null;
+  if (v.startsWith('g:')) return { g: v.slice(2) };
+  try { return JSON.parse(v) as TipData; } catch { return null; }
+}
+
+/** 把 [[id|字]] 变成可再点开的关键词 */
+export function Rich({ text: raw, onGo }: { text: string; onGo?: (id: string) => void }) {
+  const text = tr(raw); // 英文界面：带 [[词条|文字]] 标记整句译，标记原样保留
+  const out: ComponentChildren[] = [];
+  const re = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g;
+  let last = 0, m: RegExpExecArray | null, i = 0;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    const id = m[1], e = CODEX[id];
+    const label = m[2] ?? e?.t ?? id;
+    out.push(e ? <u key={i++} class="kw" data-tip={'g:' + id} data-go={id} data-jump={onGo ? '1' : undefined} onClick={onGo ? (ev) => { ev.stopPropagation(); onGo(id); } : undefined}>{label}</u> : label);
+    last = re.lastIndex;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return <>{out}</>;
+}
+
+function TipBody({ d }: { d: TipData }) {
+  const e = d.g ? CODEX[d.g] : undefined;
+  const h = d.h ?? e?.t;
+  return (
+    <>
+      {h && <div class="tip-h">{h}{d.s && <small>{d.s}</small>}</div>}
+      {d.why?.map((w, i) => <div key={'w' + i} class="tip-why">{w}</div>)}
+      {d.ok?.map((w, i) => <div key={'o' + i} class="tip-ok">{w}</div>)}
+      {d.rows && d.rows.length > 0 && (
+        <table class="tip-rows"><tbody>
+          {d.rows.map(([a, b, t], i) => <tr key={i}><td>{a}</td><td class={t ?? ''}>{b}</td></tr>)}
+        </tbody></table>
+      )}
+      {d.b && <p class="tip-b"><Rich text={d.b} /></p>}
+      {e && e.b !== d.b && <p class={'tip-b' + (d.b || d.rows ? ' tip-g' : '')}><Rich text={e.b} /></p>}
+    </>
+  );
+}
+
+/** 把没钉住的提示框都收起来（教程里提示框挡住了要点的地方时用）；tapped：只收点出来的，指着看的不动 */
+export const dropTips = (tapped = false) => document.dispatchEvent(new CustomEvent('fenhe-tips-off', { detail: tapped }));
+/** 点一下就开释义的词：带虚线的词条；写在按钮里的、典籍里点了要跳转的不算 */
+const isTerm = (a: Element | null) => !!a && a.classList.contains('kw') && !a.hasAttribute('data-jump') && !a.closest('button, a, [role="button"]');
+
+interface Layer { el: Element; d: TipData; x: number; y: number; up: boolean; pin: boolean; sticky: boolean }
+const W = 844, H = 390, TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
+const MAX = 3;
+
+/** 挂在舞台上的提示层 */
+export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
+  const [stack, setStack] = useState<Layer[]>([]);
+  const ref = useRef<HTMLDivElement>(null);
+  const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, quiet: null as Element | null, tapAt: [-99, -99], wait: null as Element | null, finger: false });
+  S.current.stack = stack;
+
+  useEffect(() => {
+    const s = S.current;
+    const stage = () => ref.current?.closest('.stage') as HTMLElement | null;
+    const boxes = () => Array.from(ref.current?.querySelectorAll('.tip') ?? []) as HTMLElement[];
+    /** 元素在第几层：不在提示里是 0，在第 k 个提示框里是 k+1 */
+    const depthOf = (el: Element) => { const bs = boxes(); for (let i = bs.length - 1; i >= 0; i--) if (bs[i].contains(el)) return i + 1; return 0; };
+    const place = (el: Element): { x: number; y: number; up: boolean } | null => {
+      const st = stage(); if (!st) return null;
+      const sr = st.getBoundingClientRect(); const k = sr.width / W;
+      const r = el.getBoundingClientRect();
+      const l = (r.left - sr.left) / k, t = (r.top - sr.top) / k, b = (r.bottom - sr.top) / k, w = r.width / k;
+      const x = Math.max(4, Math.min(W - TW - 4, l + w / 2 - TW / 2));
+      const up = t + (b - t) / 2 > H * 0.55;
+      return { x, y: up ? H - t + 4 : b + 4, up };
+    };
+    const open = (el: Element, sticky = false) => {
+      const d = read(el); if (!d) return;
+      const p = place(el); if (!p) return;
+      const depth = Math.min(MAX - 1, depthOf(el));
+      const keep = s.stack.slice(0, depth);
+      if (s.stack[depth]?.el === el) { if (sticky) { const L = [...s.stack]; L[depth] = { ...L[depth], sticky: true }; setStack(L); } return; }
+      const pinnedDeeper = s.stack.slice(depth).filter((L) => L.pin);
+      setStack([...keep, { el, d, ...p, pin: false, sticky }, ...pinnedDeeper].slice(0, MAX + pinnedDeeper.length));
+    };
+    const closeFrom = (i: number, force = false) => {
+      const L = s.stack;
+      const next = L.filter((x, j) => j < i || x.pin || (!force && x.sticky));
+      if (next.length !== L.length) { for (const x of L) if (!next.includes(x)) onClose?.(x.el); setStack(next); }
+    };
+    const anchorOf = (t: EventTarget | null) => (t instanceof Element ? t.closest('[data-tip]') : null);
+
+    // —— 鼠标：悬停 ——
+    const still = (e: PointerEvent) => Math.hypot(e.clientX - s.tapAt[0], e.clientY - s.tapAt[1]) < 4;
+    const over = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse' || (s.finger && e.isTrusted)) return; // 用手指时浏览器补发的鼠标事件不算
+      const t = e.target as Element;
+      const a = anchorOf(t);
+      const d = depthOf(t);
+      // 还在用的层：指针所在的框，以及它下面的
+      let hot = d - 1;
+      s.stack.forEach((L, i) => { if (L.el === a || L.el.contains(t)) hot = Math.max(hot, i); });
+      clearTimeout(s.closeT);
+      if (hot < s.stack.length - 1) s.closeT = window.setTimeout(() => closeFrom(hot + 1), 220);
+      clearTimeout(s.openT);
+      if (a !== s.quiet) s.quiet = null;
+      // 鼠标没动、底下的东西换了（关掉一页、翻到下一步）：先不弹，等它真动了再说
+      s.wait = a && d === 0 && still(e) ? a : null;
+      if (s.wait) return;
+      if (a && a !== s.quiet && s.stack[Math.min(MAX - 1, depthOf(a))]?.el !== a) s.openT = window.setTimeout(() => open(a), d > 0 ? 180 : 320);
+    };
+    // —— 触屏：长按 ——
+    const down = (e: PointerEvent) => {
+      if (e.isTrusted) s.finger = e.pointerType !== 'mouse';
+      if (e.pointerType === 'mouse') return;
+      s.swallow = false; // 上一次长按后手指滑开、没触发 click，别把这一次点击吞掉
+      const a = anchorOf(e.target);
+      clearTimeout(s.pressT);
+      if (!a || depthOf(a) > 0) return; // 提示里的词点一下就开，见 click
+      s.pressAt = [e.clientX, e.clientY];
+      s.pressT = window.setTimeout(() => { s.swallow = true; open(a, true); }, 430);
+    };
+    const move = (e: PointerEvent) => {
+      if (e.pointerType === 'mouse') {
+        if (e.isTrusted) s.finger = false;
+        const a = s.wait;
+        if (!a || still(e)) return;
+        s.wait = null; s.tapAt = [-99, -99];
+        if (a.isConnected && a.contains(e.target as Element) && a !== s.quiet) { clearTimeout(s.openT); s.openT = window.setTimeout(() => open(a), 320); }
+        return;
+      }
+      if (!s.pressT) return;
+      if (Math.hypot(e.clientX - s.pressAt[0], e.clientY - s.pressAt[1]) > 10) { clearTimeout(s.pressT); s.pressT = 0; }
+    };
+    const up = () => { clearTimeout(s.pressT); s.pressT = 0; };
+    const click = (e: MouseEvent) => {
+      if (s.swallow) { s.swallow = false; e.stopPropagation(); e.preventDefault(); return; }
+      const t = e.target as Element;
+      if (e.detail) s.tapAt = [e.clientX, e.clientY]; // 键盘触发的点击没有位置
+      if (t.closest('.tip-pin, .tip-x')) return;
+      const d = depthOf(t);
+      const a = anchorOf(t);
+      if (d > 0) { // 点在提示框里
+        if (a && depthOf(a) > 0 && !a.closest('[data-go-only]')) { e.stopPropagation(); open(a, true); }
+        else closeFrom(d, true);
+        return;
+      }
+      if (a && isTerm(a)) { // 点词条：开；再点一下：收
+        e.stopPropagation(); clearTimeout(s.openT);
+        const again = s.stack.some((L) => L.el === a && L.sticky && !L.pin);
+        closeFrom(0, true); s.stack = s.stack.filter((L) => L.pin);
+        if (again) s.quiet = a; else open(a, true);
+        return;
+      }
+      if (a?.hasAttribute('data-tip-tap')) { closeFrom(0, true); open(a, true); return; }
+      if (t.closest('.coach')) return; // 教程的说明卡：翻页不收提示框
+      // 点了按钮：悬停提示收起，指针离开前不再弹
+      clearTimeout(s.openT); s.quiet = a;
+      if (s.stack.length) closeFrom(0, true);
+    };
+    const off = (e: Event) => {
+      if ((e as CustomEvent<boolean>).detail) { const gone = s.stack.filter((L) => L.sticky && !L.pin); for (const x of gone) onClose?.(x.el); if (gone.length) setStack(s.stack.filter((L) => !gone.includes(L))); return; }
+      clearTimeout(s.openT); closeFrom(0, true);
+    };
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { for (const x of s.stack) onClose?.(x.el); setStack([]); } };
+    document.addEventListener('pointerover', over, true);
+    document.addEventListener('pointerdown', down, true);
+    document.addEventListener('pointermove', move, true);
+    document.addEventListener('pointerup', up, true);
+    document.addEventListener('pointercancel', up, true);
+    document.addEventListener('click', click, true);
+    document.addEventListener('keydown', key);
+    document.addEventListener('fenhe-tips-off', off);
+    const noMenu = (e: Event) => { if (anchorOf(e.target)) e.preventDefault(); };
+    document.addEventListener('contextmenu', noMenu);
+    return () => {
+      document.removeEventListener('pointerover', over, true);
+      document.removeEventListener('pointerdown', down, true);
+      document.removeEventListener('pointermove', move, true);
+      document.removeEventListener('pointerup', up, true);
+      document.removeEventListener('pointercancel', up, true);
+      document.removeEventListener('click', click, true);
+      document.removeEventListener('keydown', key);
+      document.removeEventListener('fenhe-tips-off', off);
+      document.removeEventListener('contextmenu', noMenu);
+      clearTimeout(S.current.openT); clearTimeout(S.current.closeT); clearTimeout(S.current.pressT);
+    };
+  }, []);
+
+  // 锚点不在了（面板关了）就收起；内容按锚点上最新的属性重读
+  const live = stack.filter((L) => L.el.isConnected || L.pin);
+  return (
+    <div class="tips" ref={ref}>
+      {live.map((L, i) => {
+        const d = (L.el.isConnected && read(L.el)) || L.d;
+        return (
+          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')} style={{ left: `${Math.min(L.x + i * 6, W - TW - 4)}px`, ...(L.up ? { bottom: `${L.y}px` } : { top: `${L.y}px` }) }}>
+            <button class="tip-pin" aria-label="钉住" onClick={() => setStack(stack.map((x) => (x === L ? { ...x, pin: !x.pin } : x)))}>{L.pin ? '钉' : '钉'}</button>
+            {(L.pin || L.sticky) && <button class="tip-x" aria-label="关闭" onClick={() => { onClose?.(L.el); setStack(stack.filter((x) => x !== L)); }}>×</button>}
+            <TipBody d={d} />
+          </div>
+        );
+      })}
+    </div>
+  );
+}

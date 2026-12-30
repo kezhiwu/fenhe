@@ -1,0 +1,18 @@
+8d94d31e	First month	正月
+cd2a4bdc	Second month	二月
+14aba5f4	Third month	三月
+03ce1d56	Fourth month	四月
+93e2b9f9	Fifth month	五月
+8f3cddd5	Sixth month	六月
+dfd42b9c	Seventh month	七月
+384f3abe	Eighth month	八月
+d5712c61	Ninth month	九月
+5b17a061	Tenth month	十月
+dfef764f	Eleventh month	十一月
+37b5ae5f	Twelfth month	十二月
+4ca906d8	day	初
+a472c51c	Lost {0} · slew {1}	折{0} · 斩{1}
+3aa30f2d	{0} finished	{0}落成
+0e819224	{0}: {1}. Lost {2}, killed {3}	{0}之战{1}：折{2}，斩{3}
+57518fb6	An error occurred and this action was not fully carried out. The error has been recorded.	此项操作出错，已记录，未能全部完成。
+857bdb86	An error occurred in part of the reckoning. It has been recorded and skipped, and the game goes on.	部分结算出错，已记录并跳过，游戏继续。

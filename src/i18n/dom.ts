@@ -7,7 +7,7 @@ const ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
 const orig = new WeakMap<Text, string>(); // 节点原来的中文
 const mine = new WeakMap<Text, string>(); // 我们写进去的英文（用来认出自己的改动）
 
-/** 玩海外之国时，把“郡、太守”这些英文通称换成当地的叫法（ui/dress.ts 设定）；标了 data-lit 的正文照原话，正文里标 data-lens 的一段仍旧换 */
+/** 玩海外之国时，把“郡、太守”这些英文通称换成当地的叫法（ui/kit/dress.ts 设定）；标了 data-lit 的正文照原话，正文里标 data-lens 的一段仍旧换 */
 let lens: ((s: string) => string) | null = null;
 export const setDomLens = (f: typeof lens) => { lens = f; };
 export const isLit = (el: Element | null | undefined): boolean => !!el?.closest('[data-lit],[data-lens]')?.hasAttribute('data-lit');
@@ -104,8 +104,9 @@ export function startDomTranslate() {
     const roots = new Set<Node>();
     for (const r of recs) {
       if (r.type === 'characterData') {
+        // 是 Preact 写的（自己写的已在末尾丢掉）：旧账作废。改成空字也算改，不然整句还照旧文译着
         const t = r.target as Text;
-        if (mine.get(t) === t.data) continue;
+        orig.delete(t); mine.delete(t);
         roots.add(t);
       } else if (r.type === 'childList') {
         r.addedNodes.forEach((a) => roots.add(a));
@@ -116,6 +117,7 @@ export function startDomTranslate() {
       }
     }
     roots.forEach((n) => { if (n.isConnected) sweep(n); });
+    mo.takeRecords(); // 刚才自己写进去的，不必再看一遍
   });
   mo.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
   document.title = tr(document.title);

@@ -1,0 +1,4 @@
+2ee79775	Grain exhausted: Morale falls sharply in every army and a tenth of the troops desert	粮尽：各军士气大跌，逃散一成
+1935e0d8	Grain exhausted: Morale falls sharply in every army and troops desert	粮尽：各军士气大跌，士卒逃散
+0e1058a7	Treasury empty, pay overdue: Morale −10 in every army	府库空虚，欠饷：各军士气 −10
+3e1b52aa	Treasury empty, pay overdue: Morale falls in every army	府库空虚，欠饷：各军士气下降

@@ -43,7 +43,7 @@ if brush:
     for f in glob.glob(os.path.join(root, 'src/**/*.ts*'), recursive=True) + [os.path.join(root, 'index.html')]:
         used |= set(open(f, encoding='utf-8').read())
     used |= set(chr(c) for c in range(0x20, 0x7F)) | set('　、。，：；！？「」『』（）《》·—…０１２３４５６７８９')
-    title = set(open(os.path.join(root, 'src/ui/Title.tsx'), encoding='utf-8').read()) | set('分合')
+    title = set(open(os.path.join(root, 'src/ui/app/Title.tsx'), encoding='utf-8').read()) | set('分合')
     for fn, key, keep in (('MaShanZheng-Regular.ttf', 'mashanzheng', used), ('ZhiMangXing-Regular.ttf', 'zhimangxing', title)):
         path = next(iter(glob.glob(os.path.join(brush, '*' + fn))), None)
         if not path: print('缺', fn); continue

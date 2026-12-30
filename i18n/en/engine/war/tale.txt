@@ -1,0 +1,95 @@
+c7502452	{0} formed up outside {1}. The vanguard attacked three times and kept its order throughout.	{0}在{1}城外列阵，前军三度进攻，阵形始终保持完整。
+c51e84d2	{0} assaulted the walls with scaling ladders, sending the units up in turn from dawn to sunset.	{0}架设云梯强攻，各部轮番登城，自清晨持续至日落。
+7cc0cf82	The vanguard attacked three times with battering rams and was thrown back each time.	前军三次以冲车攻城，均被击退。
+3bfbfd23	The armies fought from dawn to dusk, and the center under {0} was the first to give way.	两军自清晨交战至黄昏，{0}的中军首先动摇。
+accff9bd	{0} sent picked men at midnight. They overpowered the watch and set fires, and the garrison's camp fell into confusion.	{0}选派精锐于三更时分秘密接近，制服更夫后放火，守军营中陷入混乱，人马自相践踏。
+0c7f2a96	On a moonless night {0} led light cavalry around behind {1} and attacked before the defenders could arm.	{0}乘无月之夜率轻骑绕至{1}城后发起攻击，守军未及披甲。
+4c3a26bf	{0} approached the palisade by night, but the defenders were ready and drove the raiders back with massed archery.	{0}夜间接近营栅，守军已有防备，以弓弩齐射将其击退。
+e4f5d5cd	The night raiders lost their way. Dawn was breaking when they reached {0}, and they were seen.	夜袭部队途中迷路，抵达{0}时天已微明，行动暴露。
+fd167e32	{0} sent light cavalry by side roads to burn the grain stored outside the walls. The garrison began slaughtering its horses that night.	{0}派轻骑由小路迂回，焚毁城外存粮，守军当夜开始宰杀战马充食。
+e4d94f64	The supply column was intercepted at the pass. The garrison of {0} waited three days, and no supplies arrived.	粮队在山口遭到截击，{0}守军等候三日，补给仍未抵达。
+540cb0aa	The raiding party met the main escort on the road and withdrew after losing several dozen horses.	截粮部队在途中遭遇敌军接应的主力，损失战马数十匹后撤回。
+4baa829a	{0} had already moved the grain inside the walls, and the raiders burned only a little fodder.	{0}已提前将粮草运入城中，截粮部队仅焚毁少量草料。
+65ee0f5c	{0} feigned a shortage of grain, broke camp and left banners and drums along the road. {1} came out in pursuit and was counterattacked.	{0}佯称粮尽，拔营撤退，沿途丢弃旗鼓。{1}出城追击，中途遭到反攻。
+ad9bf19f	For three days {0} sent only old and weak soldiers to challenge the walls. On the fourth day {1} came out and fell into the trap.	{0}连续三日仅派老弱士兵到城下挑战，{1}于第四日出城迎战，落入圈套。
+077bdd94	{0} withdrew thirty li to draw the enemy out, but the garrison of {1} kept its gates closed.	{0}后撤三十里诱敌，{1}守军始终闭门不出。
+834317c9	The feigned retreat threw the vanguard into real confusion, which spread to the rear. It took a long time to restore order.	诈败引发前军混乱，波及后军，整顿多时方才恢复秩序。
+5ceeb8dc	{0} set fire to bundles of reeds with the wind behind them. The flames spread quickly and destroyed the camps outside the walls.	{0}乘风势以芦苇纵火，火势迅速蔓延，城外连营尽毁。
+2c84d3d0	Fire arrows were loosed after dark, and the palisades, haystacks and tents caught fire one after another.	入夜后火箭齐发，营栅、草垛与营帐相继起火。
+8f446f54	The wind changed after the fires were lit and blew the smoke back, and {0} had to order a withdrawal.	点火后风向突变，浓烟倒灌本阵，{0}被迫下令后撤。
+98dd7e50	Rain fell on the day of the attack. The kindling was soaked and would not catch.	纵火当日降雨，柴草受潮，未能引燃。
+0af2cd5c	{0} had laborers breach the dike and let the water into {1}. The city flooded overnight, and the inhabitants took to the rooftops.	{0}征发民夫决堤，引水灌入{1}，一夜之间城内积水，居民登上屋顶避水。
+ed07f07e	The besiegers dammed the river for ten days and then released it. A corner of the wall of {0} collapsed, and the garrison moved about on door planks.	攻军筑坝蓄水十日后放水，{0}城墙一角被浸塌，守军以门板代舟往来。
+7362123c	The river fell before the breach was complete, and the water that reached the walls was only ankle-deep.	决堤尚未完成，上游水势已退，流抵城下之水仅没过脚背。
+91b18e84	{0} sent men by night to close the breach, and they also captured a boatload of spades and picks.	{0}夜间派人堵塞决口，并缴获一船锹镐。
+ff25acc1	{0} released the prisoners with three sheng of rice each. Within days the morale of the garrison of {1} had visibly declined.	{0}释放俘虏，每人发给三升米。数日之后，{1}守军士气明显下降。
+4d193ead	The besiegers sang local songs below the walls. The defenders grew homesick, and some let themselves down by rope to surrender.	攻军在城下传唱本地乡歌，守军思乡，陆续有人缒城出降。
+6b99f32d	{0} read the call to surrender aloud and burned it, and the garrison's resolve was unaffected.	{0}将射入城中的劝降书当众宣读后焚毁，守军斗志不减。
+1a4bd374	The envoy called on the city to surrender for a whole day and received no reply.	使者在城下劝降一日，守军未作回应。
+7ae75f29	{0} stayed behind deep ditches and high ramparts, ignored every challenge and kept strengthening the walls.	{0}深沟高垒，不理会城下挑战，持续增筑城防。
+83a24d66	{0} ate and slept on the walls with the soldiers and made the night rounds in person.	{0}与士卒同在城上食宿，夜间亲自巡视。
+30c8b9af	{0} opened the gates before the enemy was settled and charged the center under {1} twice.	{0}乘敌军立足未稳，开城突击{1}的中军，往返冲杀两次。
+e17c28cd	{0} led a sortie from the city, which the attackers had not expected.	{0}率先出城突击，攻军未料到守军会主动出战。
+41664c0b	{0} pursued too far from the city, and the line of retreat was cut.	{0}出城追击过远，归路被敌军切断。
+d5da3996	{0} fought in the open for half a day and returned to the city with heavy losses.	{0}在野外苦战半日，伤亡甚重，退回城中。
+88f1ee2b	{0} laid an ambush in the valley outside {1} and attacked when half the enemy vanguard had passed.	{0}在{1}城外山谷设伏，待敌前军过半后发动攻击。
+2d3ead12	The vanguard under {0} was ambushed in the woods before it could form up.	{0}的前锋行至林间遭到伏击，未及列阵。
+19b76d52	{0} halted at the mouth of the valley and probed it with arrows, which forced the ambushers to show themselves early.	{0}在谷口止步，以弓弩试探，伏兵被迫提前现身。
+906840ce	The ambushers waited a day and a night, but the enemy took another road.	伏兵守候一昼夜，敌军改由他路行进。
+0387a482	In the fourth watch {0} lowered five hundred men from the walls to raid the headquarters of {1}. In the confusion the enemy fought one another.	{0}于四更派五百人缒城而下，突袭{1}的中军大帐，敌营陷入混乱，自相攻杀。
+ed4f1de0	{0} raided the enemy camp by night with about a hundred riders and brought every one of them back before dawn.	{0}率百余骑夜袭敌营，天明前全数返回。
+b8977ff8	The raiders found the camp empty and were then ambushed by {0}.	劫营部队发现敌营为空帐，随即遭到{0}伏击。
+c5b200b0	A rope broke as the men were being lowered and alerted the sentries. The party sent by {0} was surrounded.	缒城绳索断裂，惊动敌军哨兵，{0}派出的部队遭到围攻。
+f63c9fb8	Within thirty li of {0} the wells were filled, the crops cut and the houses pulled down. The troops of {1} could find no supplies.	{0}城外三十里内水井填塞，庄稼收割，房屋拆除，{1}的部队难以就地补给。
+9664acf0	{0} moved the people of the countryside into the city and burned whatever could not be carried.	{0}将城外居民迁入城中，无法运走的物资全部焚毁。
+11265ccd	{0} reached the walls and found the four gates of {1} open, a few old soldiers sweeping the streets and {2} playing the qin on the tower. {3} suspected an ambush and ordered a withdrawal.	{0}兵临城下，见{1}四门大开，老兵数人清扫街道，{2}在城楼上抚琴。{3}疑有伏兵，下令退兵。
+6a302170	{0} lowered the banners, silenced the drums and opened the camp gates. {1} suspected an ambush and withdrew.	{0}偃旗息鼓，大开营门。{1}疑有埋伏，引兵撤退。
+6296cdeb	{0} judged that the open gates were a bluff and that few troops were inside, and ordered the attack.	{0}判断城中兵力空虚，识破空城之计，下令进攻。
+f8a0945c	{0} was not deceived by the open gates and marched straight in, and {1} abandoned the tower.	{0}未受空城之计迷惑，挥军直入，{1}弃城楼撤退。
+cb4eae7e	the marshal	军司马
+009e2c48	the warden	守将
+8c3a317a	{0} continued the siege of {2} with {1} troops, and the trenches moved closer each day.	{0}率{1}人继续围攻{2}，壕沟逐日向前推进。
+43fa0359	{0} had long been under siege. {1} still had {2} troops, and fighting resumed.	{0}被围已久，{1}所部尚有{2}人，双方再度交战。
+b15d1e4e	In spring, as the rivers rose, {0} advanced on {2} with {1} troops.	春季水涨，{0}率{1}人进抵{2}。
+32f0abec	{0} attacked {2} with {1} troops during the spring planting, and the farmers outside withdrew into the city.	春耕时节，{0}率{1}人进攻{2}，城外农民撤入城中。
+20508163	Rain fell throughout early summer, and {0} reached {2} over muddy roads with {1} troops.	入夏后降雨不断，{0}率{1}人沿泥泞道路进抵{2}。
+a53c39ce	At the height of summer {0} arrived before {2} at dusk with {1} troops.	时值盛夏，{0}率{1}人于傍晚抵达{2}城下。
+f4e97fc1	Once the autumn harvest was in, {0} attacked {2} with {1} troops.	秋粮入仓之后，{0}率{1}人进攻{2}。
+90495ad8	In autumn the garrison of {0} sighted the {2} troops of {1} when they were already within ten li of the city.	秋季，{0}守军发现敌踪时，{1}所部{2}人距城已不足十里。
+5efd8aab	In the damp cold of the southern winter, {0} encamped outside {2} with {1} troops, short of firewood.	南方冬季湿冷，{0}率{1}人在{2}城外扎营，薪柴短缺。
+b1d5e974	After half a month of winter rain {0} reached {2} with {1} troops, their arms and armor damp and rusting.	冬雨持续半月，{0}率{1}人抵达{2}时，兵甲多已受潮生锈。
+da0bfa9d	In the depth of winter {0} encamped outside {2} with {1} troops, and the frozen ground slowed the siege works.	时值严冬，{0}率{1}人在{2}城外扎营，冻土难掘，工事进展缓慢。
+d5f6b480	After heavy snow {0} reached {2} with {1} troops and set up camp outside the walls.	大雪之后，{0}率{1}人进抵{2}，在城外设立营寨。
+51c0c8af	Inside, {0} had {1} men.	城中{0}有{1}人。
+d17db9e5	There were {0} troops in the city and no general to command them.	城中守军{0}人，无将领统率。
+20619e46	Only {0} garrison troops held the city, under {1}.	城中仅有守备{0}人，由{1}指挥。
+52d6f448	Only {0} garrison troops held the city.	城中仅有守备{0}人。
+9d6f54fa	{0} had anticipated the enemy's plan and prepared for it.	{0}预料到对方的部署，事先作了准备。
+f74919c8	{0} noticed fewer cooking fires in the enemy camp and concluded that something was planned.	{0}发现敌营炊烟减少，判断对方另有部署。
+737c0628	{0} laid an ambush on both banks of the crossing and attacked when half of the vanguard under {1} was over.	{0}在渡口两岸设伏，待{1}的前军半渡时发动攻击。
+52ea3ba2	{0} killed {1} in the fighting.	交战中，{0}斩杀{1}。
+dceef943	{0} recognized the banner of {1}, broke through the ranks and killed the enemy general.	{0}认出{1}的旗号，突入阵中将其斩杀。
+a3505b13	{0} later explained that the enemy commander was cautious and would take undefended gates for an ambush.	{0}事后说明，敌将用兵谨慎，见城门不设防，必疑有伏。
+6233ea37	The plan failed, but the attackers advanced steadily by weight of numbers.	计策未能奏效，攻军仍凭兵力优势逐步推进。
+83cc771d	{0} then ordered a direct assault.	{0}转为正面强攻。
+c168e648	{0} directed the assault in person and had those who fell back executed.	{0}亲临城下督战，后退者处斩。
+f45c42f2	The rear units did not come up in time, and the advantage was not exploited.	后军未能及时跟进，战果未能扩大。
+4421b023	The plan worked, but the troops of {0} defended stubbornly and the city held.	计策奏效，但{0}所部防守顽强，城池未能攻克。
+e47ade41	The gates opened at sunset. {0} entered the city and ordered that the inhabitants be left unharmed.	日落时城门开启，{0}率军入城，下令不得侵扰居民。
+02dbedf6	{0} fell and passed under the control of {1}.	{0}失守，由{1}接管。
+b5740030	The besiegers' camp was overrun, and the siege of {0} was lifted.	攻军营垒被击破，{0}解围。
+05c82ebc	Neither side gained the advantage, and both withdrew.	双方均未取得优势，各自收兵。
+b091cd84	The outer wall was lost and the garrison fell back to the inner city. {0} may fall within the next season.	外城失守，守军退入内城。{0}可能在下一季内失陷。
+722dc96e	The garrison withdrew inside the walls, and {0} moved the siege camp forward by one li.	守军退回城内，{0}将围城营垒向前推进一里。
+0c4fc649	{0} made no progress and called off the attack.	{0}进攻受阻，收兵。
+5446c59b	{0} was defeated and withdrew, abandoning a great quantity of banners, drums and baggage.	{0}兵败撤退，遗弃大量旗鼓辎重。
+14b73d07	The attackers lost {0} men and the defenders {1}.	此战攻军损失{0}人，守军损失{1}人。
+d10e24ca	Taken	攻克
+b01c5188	Lost	失守
+73acdb7c	Withdrew	退兵
+eb4ba356	Turned Away	退敌
+beb7816e	Stalemate	相持
+ae2d57df	Triumph	大捷
+c1c01b10	Victory	小胜
+8e7343e2	Setback	失利
+d306bedb	Rout	大败

@@ -1,0 +1,51 @@
+d051e2b5	Hold {0} commanderies	据有 {0} 郡
+337780af	Hold {0}	据有{0}
+4247b7bb	Hold {1} of {0}	{0}中据有 {1} 处
+2c65477c	All of {0} under one rule	{0}全境归一
+bd32a8c0	Hold an entire province (at least 3 commanderies)	完整据有一州（至少 3 郡）
+5d105260	Have an ally	拥有一个盟友
+c7f4848d	Have {0} allies	有 {0} 个盟友
+b303c5e4	Serve a lord as vassal, or ally with one	依附一方诸侯，或与之结盟
+dbe1d2a3	Have {0} vassals	有 {0} 个附庸
+f351acbf	{0} is our subject	{0}为本方附庸
+b3afce73	Bring relations with {0} to {1}	与{0}关系达到 {1}
+17a9ad3d	Rise to King	进位为王
+d5177a8e	Take the imperial throne	即皇帝位
+dda3e0f3	Hold the Son of Heaven	天子在本方控制之下
+3557b481	Have {0} officers in service	麾下人物达到 {0} 位
+1c60c394	{0} in our service	{0}在麾下
+6e4087d8	Have {1} of {0} in service	{0}中有 {1} 位在本方麾下
+fd4eebf6	{0} is alive and serves no one else	{0}在世，且未仕他方
+239dfe7d	Win {0} battles in all	累计获胜 {0} 场
+39c70604	Field {0} battalions	兵力达到 {0} 营
+8cfe6382	Grain stores of {0}	存粮 {0}
+27d5a7aa	Hold {0} {1}	拥有 {0} 处{1}
+e98f7bb3	Build {0} {1}	建成 {0} 座{1}
+c4f2ae6c	Average Support of {0} across commanderies	各郡民心平均 {0}
+1763267a	{0} destroyed or submitted	{0}覆灭或称臣
+1047d729	{0} is still lord	{0}仍为主公
+104b5cfc	Master {0} Statecraft reforms	学成方略 {0} 项
+a3e380b2	Hold {1} places in {0}	{0}据有 {1} 处
+603444d7	{0} {1} in store	存{0} {1}
+7e3347fe	Hold a commandery seat in {0} provinces	在 {0} 个州据有郡城
+ff063438	Not at war	未处于战争状态
+c7827a0a	Exchange envoys with foreign realms: {0}	与 {0} 个外国通使
+6adcf5ee	Send envoys to {0} distant realms	与 {0} 个远方之国通使
+94ddf882	Exchange envoys with {0}	与{0}通使
+ba469ae6	Exchange envoys with {1} of: {0}	{0}中与 {1} 国通使
+90a05e05	Open a market with {0} or {1}	与{0}或{1}互市
+a68254ca	Open markets with foreign realms: {0}	与 {0} 个外国互市
+1fbda15b	Invest foreign kings: {0}	册封 {0} 个外国
+da000627	Hold {0} cities	据有 {0} 处城邑
+90c688c8	Hold {0} places of the Great Design	大业之地据有 {0} 处
+4da34f2c	Take the title of {0}	进称{0}
+8bcb5b2b	Coin {0} in store	存钱 {0}
+c96066e9	Prestige {0}	名望 {0}
+5478015b	Legitimacy {0}	大义 {0}
+a4b09ce6	Trade with {0} realms	与 {0} 家互市
+8bcdec11	Exchange envoys with any realm of Han China, or reach Favor 25 with one	与汉地任意一方通使，或好感达到 25
+7eb8b5c7	On good terms with {0} (Favor 20)	与{0}交好（好感 20）
+137e8a74	Have foreign auxiliaries in the army	军中有外国援兵
+6405e692	, and	，且
+ec7f383e	, or	，或
+9eb5d1fa	Unknown goal:	不认得的目标：

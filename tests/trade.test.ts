@@ -1,16 +1,20 @@
 // v1.2 物产、商路与奇观
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { buildOptions, countyOut, dequeue, enqueue, ledger, rushCost } from '../src/engine/econ';
-import { modParts, modsOf } from '../src/engine/mods';
-import { goodCounties, openRoute, priceOf, routeCandidates, routeSlots, tradeTick, whyOpen, whyWonder, WONDER_RUSH } from '../src/engine/trade';
-import { GOOD_IDS, GOOD_SITES, GOODS, WONDER, WONDERS } from '../src/engine/tradedata';
-import { county, rel, turnOf } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
-import { setOwner } from '../src/engine/land';
+import { season } from './help';
+import { GOOD_IDS, GOOD_SITES, GOODS, WONDER, WONDERS } from '../src/engine/core/tradedata';
+import type { GameState } from '../src/engine/core/types';
+import { county, rel, turnOf } from '../src/engine/core/util';
+import { setOwner } from '../src/engine/world/land';
+import { modParts, modsOf } from '../src/engine/world/mods';
+import { buildOptions, dequeue, enqueue, rushCost } from '../src/engine/econ/build';
+import { ledger } from '../src/engine/econ/ledger';
+import { goodCounties, openRoute, priceOf, routeCandidates, routeSlots, tradeTick, whyOpen, whyWonder, WONDER_RUSH } from '../src/engine/econ/trade';
+import { countyOut } from '../src/engine/econ/yields';
+import { tickDay } from '../src/engine/game/clock';
+import { newGame } from '../src/engine/game/start';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 5 }); st.pending = []; return st; };
-const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = endTurn(st); st.pending = []; } return st; };
+const step = (st: GameState, n = 1) => { for (let i = 0; i < n; i++) { st = season(st); st.pending = []; } return st; };
 
 describe('物产', () => {
   it('产地和奇观的地点都在地图上，古迹开局就在', () => {
@@ -27,7 +31,7 @@ describe('物产', () => {
     const st = fresh();
     for (const g of GOOD_IDS) { expect(priceOf(st, g)).toBeGreaterThanOrEqual(GOODS[g].base * 0.5 - 0.05); expect(priceOf(st, g)).toBeLessThanOrEqual(GOODS[g].base * 2.5 + 0.05); }
     expect(modParts(st, st.facs.cao, 'order').some((p) => p.label === '物产「盐」')).toBe(true); // 曹操有东海、广陵的盐
-    expect(ledger(st, 'cao').rep.coin.some((l) => l.label === '物产' && l.v > 0)).toBe(true);
+    expect(ledger(st, 'cao').coin.some((l) => l.label === '物产' && l.v > 0)).toBe(true);
     expect(modParts(st, st.facs.cao, 'sci').some((p) => p.label.startsWith('古迹「太学」'))).toBe(true); // 洛阳在曹操手里
   });
 });
@@ -39,13 +43,13 @@ describe('商路', () => {
     expect(cands.length).toBeGreaterThan(0);
     const x = cands.find((c) => c.val.foreign)!;
     expect(x).toBeTruthy();
-    const before = ledger(st, 'cao').rep.coin.find((l) => l.label === '商路')?.v ?? 0;
+    const before = ledger(st, 'cao').coin.find((l) => l.label === '商路')?.v ?? 0;
     expect(openRoute(st, 'cao', x.from, x.to)).toBe(true);
-    const after = ledger(st, 'cao').rep.coin.find((l) => l.label === '商路')!.v;
+    const after = ledger(st, 'cao').coin.find((l) => l.label === '商路')!.v;
     expect(after - before).toBeCloseTo(x.val.v, 3);
     // 终点那一家也分一份
     const o = county(st, x.to).owner;
-    expect(ledger(st, o).rep.coin.some((l) => l.label === '外邦商旅' && l.v > 0)).toBe(true);
+    expect(ledger(st, o).coin.some((l) => l.label === '外邦商旅' && l.v > 0)).toBe(true);
     // 条数有限
     while ((st.facs.cao.routes?.length ?? 0) < routeSlots(st, 'cao')) { const y = routeCandidates(st, 'cao')[0]; if (!y || !openRoute(st, 'cao', y.from, y.to)) break; }
     const z = routeCandidates(st, 'cao')[0];
@@ -60,7 +64,7 @@ describe('商路', () => {
   });
   it('电脑也会修市坊、开商路', () => {
     let st = newGame({ player: 'cao', scenario: '200', seed: 3, aiAll: true });
-    for (let i = 0; i < 24; i++) st = endTurn(st, { aiAll: true });
+    for (let i = 0; i < 24; i++) st = season(st, { aiAll: true });
     const n = Object.values(st.facs).filter((F) => F.alive && (F.routes?.length ?? 0) > 0).length;
     expect(n).toBeGreaterThanOrEqual(3);
   });
@@ -113,11 +117,17 @@ describe('奇观', () => {
     expect(B.coin).toBe(500);
     ca.queue[0].done = ca.queue[0].cost - 0.1;
     cb.queue[0].done = 40;
-    const s2 = step(st);
-    expect(county(s2, A.capital).wonders?.lingyun).toBe(1);
-    expect(county(s2, B.capital).queue.some((q) => q.target.kind === 'wonder')).toBe(false);
-    expect(s2.facs.yuan.coin).toBeGreaterThan(B.coin + 100); // 退了开工钱和已用的工（扣掉军饷、聘礼这些花销，仍明显多了）
-    expect(modsOf(s2, s2.facs.cao).order ?? 0).toBeLessThan(modsOf(st, A).order ?? 0 + 0.001);
+    const order0 = modsOf(st, A).order ?? 0;
+    let back = 0; // 作罢的那一天，袁绍府库多了多少
+    for (let i = 0; i < 90; i++) {
+      const was = B.coin, had = cb.queue.some((q) => q.target.kind === 'wonder');
+      tickDay(st, { ask: false });
+      if (had && !cb.queue.some((q) => q.target.kind === 'wonder')) back = B.coin - was;
+    }
+    expect(ca.wonders?.lingyun).toBe(1);
+    expect(cb.queue.some((q) => q.target.kind === 'wonder')).toBe(false);
+    expect(back).toBeGreaterThan(100); // 退了开工钱和已用的工
+    expect(modsOf(st, A).order ?? 0).toBeLessThan(order0 + 0.001);
   });
   it('古迹可修缮一次，修缮后加成变大', () => {
     const st = fresh();

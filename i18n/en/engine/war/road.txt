@@ -1,0 +1,8 @@
+cb1b72cf	A force of {0}	{0}一部
+3be5445b	{0}, leading the main army in person,	{0}亲率大军
+f1924f45	{0} is at the gates of {1}	{0}兵临{1}城下
+dd1af89e	{0} has reached {1}; first assault in {2} days	{0}兵抵{1}城下，{2}日后攻城
+2acf3893	{0} is marching on {1}, about {2} days away	{0}向{1}进兵，约{2}日可至
+90a4a9fa	{0} is advancing on us from {1} directions: {2}{3}. The nearest force is {4} days away	{0}分{1}路来犯：{2}{3}，最快{4}日可至
+8e17b375	and more	等地
+3fd8146e	{0} and {1} meet between {2} and {3}; {4} is beaten back	{0}与{1}相遇于{2}、{3}之间，{4}败退

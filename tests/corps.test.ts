@@ -1,18 +1,19 @@
 // 各国官职与精兵：名单对得上，任免、成军、打仗、折损、合分兵都算得清
 import { describe, expect, it } from 'vitest';
-import { CULTS } from '../src/data/cultures';
+import { fresh } from './fresh';
+import { season } from './help';
 import { CORPS, CORPS_BY } from '../src/data/corps';
+import { CULTS } from '../src/data/cultures';
 import { OFFICES } from '../src/data/offices';
 import { TRIBE, TRIBE_DEFS } from '../src/data/tribes';
-import { corpsCap, corpsEdge, corpsFor, corpsGoal, corpsHeld, corpsText, corpsTick, raiseCorps, whyCorps } from '../src/engine/corps';
-import { endTurn } from '../src/engine/game';
-import { MOD_INFO, modsOf } from '../src/engine/mods';
-import { fillOffices, holderOf, officeOpen, officeSet, officesOf, officeTick, setOffice } from '../src/engine/office';
-import type { GameState } from '../src/engine/types';
-import { armiesOf, char, county, isFree, postOf, size } from '../src/engine/util';
-import { mergeArmies, splitArmy } from '../src/engine/war';
-import { fresh } from './fresh';
-import { setGeneral as setGeneralOf } from '../src/engine/posts';
+import { armiesOf } from '../src/engine/core/armies';
+import type { GameState } from '../src/engine/core/types';
+import { char, county, idleOf, postOf, size } from '../src/engine/core/util';
+import { MOD_INFO, modsOf } from '../src/engine/world/mods';
+import { holderOf, officeOpen, officeSet, officesOf, officeTick } from '../src/engine/world/office';
+import { fillOffices, setGeneral as setGeneralOf, setOffice } from '../src/engine/people/posts';
+import { corpsCap, corpsEdge, corpsFor, corpsGoal, corpsHeld, corpsText, corpsTick, raiseCorps, whyCorps } from '../src/engine/war/corps';
+import { mergeArmies, splitArmy } from '../src/engine/war/war';
 
 const open = (player: string, scenario = '200') => { const st = fresh({ player, scenario, seed: 7 }); st.pending = []; return st; };
 const rich = (st: GameState, f: string) => Object.assign(st.facs[f], { coin: 9000, grain: 9000, manpower: 80, iron: 300, horse: 300, legit: 80, prestige: 200, rank: 2 });
@@ -26,7 +27,7 @@ describe('官职', () => {
   });
   it('任命当场生效；一人一职；改去带兵就让出来；人死了椅子空着', () => {
     const st = open('cao'), F = st.facs.cao; F.offices = {}; F.rank = 2;
-    const c = st.chars.filter((x) => x.fac === 'cao' && x.status === 'active' && isFree(st, x.id) && x.id !== F.ruler).sort((a, b) => b.pol - a.pol)[0], g0 = modsOf(st, F).grain ?? 0;
+    const c = idleOf(st, 'cao').sort((a, b) => b.pol - a.pol)[0], g0 = modsOf(st, F).grain ?? 0;
     setOffice(st, 'cao', 'nong', c.id);
     expect(postOf(st, c.id)).toEqual({ kind: 'office', ref: 'nong' }); expect(modsOf(st, F).grain!).toBeGreaterThan(g0);
     setOffice(st, 'cao', 'xue', c.id); expect(holderOf(st, F, 'nong')).toBeUndefined(); expect(holderOf(st, F, 'xue')?.id).toBe(c.id); expect(modsOf(st, F).grain ?? 0).toBeCloseTo(g0);
@@ -72,7 +73,7 @@ describe('精兵', () => {
   });
   it('电脑也养精兵；走两年账目不乱', () => {
     let st = open('cao'); for (const f of ['yuan', 'sunce', 'daqin', 'guishuang']) if (st.facs[f]) rich(st, f);
-    for (let i = 0; i < 8; i++) { st.pending = []; st = endTurn(st, { aiAll: true }); st.over = undefined; }
+    for (let i = 0; i < 8; i++) { st.pending = []; st = season(st, { aiAll: true }); st.over = undefined; }
     expect(st.armies.some((a) => a.corps?.length)).toBe(true);
     for (const a of st.armies) for (const x of a.corps ?? []) { expect(Number.isFinite(x.n)).toBe(true); expect(CORPS_BY[x.id]).toBeTruthy(); }
     for (const F of Object.values(st.facs)) for (const v of [F.coin, F.iron, F.horse, F.manpower]) expect(Number.isFinite(v), F.id).toBe(true);

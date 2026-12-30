@@ -1,0 +1,228 @@
+99004a79	A Merchant from Afar	远方商人
+173f01f8	A caravan has reached {0} after more than a year on the road. The merchant who leads it has passed through many countries and knows of changes of ruler, the safety of the roads and the price of goods.	一支商队历时一年余抵达{0}。领队的商人沿途经过多国，熟悉各地王位更替、道路安危与物价行情。
+cfee3f3e	Offer lodging and ask for a full account	留其居住，详询各国情形
+9947710c	Waive the tax and invite regular visits	免其赋税，邀其常来
+b1048270	Traders speak well of us	商旅称道
+c6cc3c96	Collect the usual tax	依章征税
+657a09ec	An Old Minister Pleads Illness	老臣称病
+0a185eb9	An old minister of the late ruler has missed several councils, pleading illness. A visitor reports that the minister is in good health but believes that no one takes advice from the old any longer.	一位先王旧臣称病，多次缺席议事。据前往探视者回报，其人并无病状，只是认为自己的建议不再被采纳。
+e1b2bc65	{0} pays a visit in person	{0}亲自登门探访
+3640ef88	Send medicine and clothing	送去药物与衣物
+ea5b45c4	The Boundary Stone	界石之争
+c3dc33bc	Two villages on the border have fought over a boundary stone that was moved, and three people have died. Each side accuses the other of moving it.	边境两村因界石移位发生械斗，死三人。双方互指对方私自移动界石。
+8da725e2	Settle the boundary in person and reset the stone	亲自勘定边界，重埋界石
+8441ca35	Fine both sides and confiscate the disputed land	双方各罚一半，争议土地充公
+7098fbf6	Let each side name a champion, by old custom	依旧俗各出一人比试
+2a6d20b3	The losing side moves away	败方迁离原地
+cb999873	Grain Prices in Rome	罗马粮价
+a6dc4924	The price of wheat in Rome has doubled, and crowds in the amphitheater are shouting for bread. The prefect of the grain supply asks for immediate action.	罗马城内麦价上涨一倍，民众在竞技场中齐声呼喊，要求供给面包。粮食供应长官请求立即处置。
+d2bb6a5a	Open the imperial stores and sell at a fair price	开放皇家仓储，平价出售
+9cf6bbab	Punish the merchants who are hoarding grain	查办囤积粮食的商人
+16a421e4	Add ten days of games	增办十日赛会
+ec34f8c4	Discontent subsides for a time	民怨暂时平息
+1c4a6cab	A Legion Demands a Donative	军团要求赏金
+4fbd4d6f	A legion on the Danube has shut its gates and demands to speak with the governor. The soldiers complain of sand in the bread and of men kept on after twenty-five years of service, and say that the last donative was three years ago.	多瑙河一处军团封闭营门，要求总督出面对话。士兵抱怨口粮掺沙，服役满二十五年仍不得退役，并称上次发放赏金已在三年之前。
+b95489b2	Pay the donative	发放赏金
+12446a96	Discharge the veterans with grants of land	准许老兵退役，授予田地
+8f78b6eb	Decimate the legion	施以十一抽杀
+7f8876d2	Strict Discipline	军纪森严
+b151bd7f	A Cold Reception in the Senate	元老院的冷遇
+1ab8120a	{0} presented this year's expenditure to the Senate. The senators neither approved nor objected. Advisers believe that resentment toward the emperor is growing.	{0}在元老院陈述本年开支，在场元老未表示赞同，也未提出异议。近臣认为，元老院对皇帝的不满正在积累。
+dd656391	Invite several senators to dinner	设宴款待数位元老
+888f6589	Grant senators some posts of honor	授予元老若干荣誉职务
+7f54ed37	Investigate the discontented in secret	暗中调查不满者
+6923cc93	Network of Informers	密探网
+f7dac29a	Those Who Refuse to Sacrifice	拒绝献祭者
+fa7aefbd	A governor reports that a number of Christians refuse to burn incense before the emperor's image. They pay their taxes and have committed no other crime, but they are numerous, and the governor asks how to proceed.	总督来信报告，境内有若干基督徒拒绝在皇帝像前焚香。据查，此类人照常纳税，并无其他罪行，但人数不少，总督请示处置办法。
+fc3e12dd	Do not seek them out; try only those who are denounced	不主动搜捕，经告发再行审理
+8cfefa5d	Punish all who refuse to sacrifice	拒绝献祭者一律治罪
+1508d671	Leave it to the cities	由各城自行处理
+3b7a933e	The Protest of the Seven Houses	七大家族的抗议
+7616b7e5	The heads of the seven great houses have come to the palace to protest against royal tax collectors on their estates. By old custom these families hold many privileges, including the right to ride into the palace on horseback.	七大家族的族长入宫，抗议税官在其领地征税。依旧制，这些家族享有多项特权，包括骑马直入王宫。
+a8bd01c0	Blame the collectors and return the money	归咎于税官，退还税款
+6df9dc15	Confirm that the tax was ordered by the king	确认征税出于王命
+7e6d70c0	Give a banquet and leave the matter for another day	设宴款待，容后再议
+960cb8c1	The Royal Hunt	王室狩猎
+fc872ed4	By custom {0} shoots first at the royal hunt. A young noble has loosed an arrow ahead of the king, in breach of etiquette.	王室围猎时，依惯例由{0}首先发箭。一名年轻贵族抢先射出，违反礼制。
+0aec8467	Praise the shot	称赞其箭术
+f2b6cbba	Have the arrow broken in public	令其当众折箭
+6744f229	Present the noble with the royal bow	赐以御弓
+e9a42b3b	The Sacred Fire Burns Low	圣火减弱
+cf0f3335	The priests report that the sacred fire has weakened. They say that the wood is not to blame and that it should be taken as a warning from the god. The decision rests with {0}.	祭司报告，圣火近日减弱，并认为这与柴薪无关，应视为神意示警，请{0}定夺。
+bd12f4c5	Offer a hundred loads of sandalwood	进献檀木百担
+c74c0571	Hold a great sacrifice and feast with the people	举行大祭，与民共食
+142b8e6a	Have craftsmen inspect the flue	命工匠检查烟道
+f07e133d	The flue proves to be blocked	经查，烟道确有堵塞
+fa8fe5a4	The Design of the New Coins	新币图案
+ad1cb7d7	The mint has submitted designs for the new coins. The front bears the portrait of {0}, and a deity must be chosen for the back. Many faiths are followed in the realm, and opinions differ.	铸币匠人呈上新币样式，正面为{0}像，背面神像尚待选定。国中信奉多种宗教，各方意见不一。
+0932b5cc	Choose Shiva with the bull	采用湿婆与牛
+37cc6e38	Choose the Buddha	采用佛像
+a0a5366f	Choose the sun god and the moon god	采用日神与月神
+ca489b56	Strike all the designs	各式并铸
+e370f5ee	Coins of Many Gods	众神钱币
+53b13fd5	The Yabghus Ask for Relief	翕侯请减贡赋
+b71872b4	The yabghus of Daxia have sent gifts and a letter saying that heavy snow has done great damage this year. They ask for their tribute to be reduced.	大夏诸翕侯遣使送礼，并致书称今年雪灾严重，请求减免贡赋。
+3c1364b9	Waive this year's tribute	免除今年贡赋
+76130ea9	Accept the gifts and collect the tribute as usual	收下礼物，贡赋照征
+7850781f	Send someone to verify the damage	派人核实灾情
+c501695d	Tribute Audited	核实贡赋
+0ca235c6	The Debate of the Schools	部派之争
+88925369	Masters of the Sarvastivada and the Mahayana have debated in public for seven days without a result and ask {0} to judge.	说一切有部与大乘法师公开辩论七日，未分胜负，请{0}裁定。
+f6e192ea	Attend the debate and give alms to both	前往听讲，两派均予布施
+dbfac7d5	Give no ruling and let each teach its own doctrine	不作裁定，准其各自传法
+d511dd20	Rule in favor of the Mahayana	裁定大乘胜
+04097836	The Great Almsgiving on the Ganges	恒河大施会
+97fdf901	By custom the king holds a great almsgiving every few years where the two rivers meet. Gifts go to monks, Brahmans and the poor in turn until everything set aside for it is gone.	依照惯例，国王每隔数年在两河交汇处举行大布施，依次施予僧人、婆罗门与贫民，直至所备财物用尽。
+a7c7eb55	Give everything	布施全部财物
+7b076c90	Give half	布施一半
+4622f077	Hold none this year	今年停办
+189c634c	A War Elephant Runs Loose	战象失控
+0fc921fd	A war elephant broke its chains and ran into the market, wrecking more than ten shops. No one was killed.	一头战象挣断锁链闯入市集，毁坏十余家店铺，未造成死亡。
+fe55af5f	Make it the lead elephant for ceremonies	选为仪仗头象
+c0d26b60	Compensate the shops and replace the elephant master	赔偿店铺，撤换管象官
+213e8181	Assign it to the war elephants	编入战象部队
+b9c90558	Elephant troops	象兵
+a4965cbe	The Late Monsoon	雨季迟至
+857f2139	The rains are forty days late, and the fields have cracked. The Brahmans advise a sacrifice to Indra; the merchants propose paying for canals.	雨季较往年推迟四十日，田地干裂。婆罗门建议祭祀因陀罗，商人建议出资开渠。
+d1aa4c46	Hold the sacrifice	举行祭祀
+0db73543	Dig Canals	开凿水渠
+73dbf646	Reduce the rents	减免田租
+0538ecff	A Visiting Poet	诗人来访
+1bf487a6	A poor poet has come to court and offers to sing in praise of {0}. Sangam literature describes how poets traveled from king to king and how kings won fame by the generosity of their gifts.	一位贫寒诗人前来求见，愿作诗颂扬{0}。据桑伽姆文学记载，诗人巡游各国，诸王以赏赐厚薄博取名声。
+b2d1635f	Hear the poem and give an elephant	听其颂诗，赐象一头
+ecfcdd81	Hear the poem and give a cartload of rice	听其颂诗，赐米一车
+7c7dc18a	Refuse to receive the poet	不予接见
+151d05c1	The poet leaves and writes a satire	诗人离去后作诗讥讽
+91cf8ab9	The Cattle Raid	掠牛之战
+5cf5390b	By Tamil custom a war begins with the seizure of the enemy's cattle. Last night the herds of a border village were driven off, and flowers were left at the pen as a declaration of war.	依泰米尔旧俗，开战之前先掠取对方牛群。昨夜边境村庄的牛被尽数掠走，牛圈前留有花枝，以示宣战。
+a063e47a	Go and take them back	出兵夺回
+9e83a7e7	Send word to fix a day for battle	遣使约定会战之日
+df32ddea	Battle by Appointment	约期会战
+08e68f0b	Let it pass and buy new cattle	不作追究，另行购置
+35b5b2a5	Ships from the West	西方商船
+3ab9284f	Ships from the west have arrived and are exchanging gold coins for pepper, pearls and fine cloth. The customs officer reports a fifth more ships than last year and recommends raising the lighthouse.	西方商船抵达港口，以金币交换胡椒、珍珠与细布。税官报告，今年到港船只较去年增加两成，建议加高灯塔。
+f653e4f6	Raise the lighthouse	加高灯塔
+a868cfdf	Lighthouse	灯塔
+a3ac1a75	Hire their men to guard the gates	雇用其人守卫城门
+01b74747	Western Guards	西方卫士
+4f631a1d	Raise the duty by a tenth	加征一成关税
+03596a7e	Divination by Bone	灼骨占卜
+0d1a7440	A shrine maiden has read the cracks in a heated deer bone. She finds that the voyage is favored, though not at the new moon, and that someone at court is lying.	巫女灼烧鹿骨占卜，据裂纹断定宜于出海，但须避开新月，并称近臣之中有人说谎。
+9c85817c	Follow the reading and delay the voyage	依占卜结果，推迟出海
+394f8508	Find out who is lying	追查说谎之人
+6a708f81	Sail today	今日即行出海
+5b3c1c29	The Abstainer	持衰
+07727594	By custom one man on every ship that crosses the sea must leave himself unwashed, eat no meat and keep from women. He is richly rewarded after a safe voyage and put to death for negligence after a disaster. This time the ships have come back with half their people lost.	依旧俗，渡海船只须有一人不梳洗，不食肉，不近妇人，称为“持衰”。航行平安则予以厚赏，遇险则以不谨之罪处死。此次船队归来，折损过半。
+30616224	Put him to death by custom	依旧俗处死
+4dcfda39	Abolish the custom	废除持衰之俗
+12bd7f77	Reading the Weather	观测天候
+1dfc16f0	Burying the Bronze Bells	埋藏铜铎
+43c2198c	The bronze bells that the villages have used in worship for generations are seldom needed now that the chiefdoms honor a single ruler. The elders ask to bury them in the hillside with due rites.	村中世代祭祀所用的铜铎，近年因诸国共尊一王而少有使用。长老请求依礼埋入山坡。
+769815c1	Allow it, with wine for the rite from {0}	准许埋藏，{0}赐酒致祭
+f18cff35	Melt them down for arrowheads	收取熔化，铸造箭镞
+e04edf49	Keep one for display in the palace	留取一件，陈列宫中
+5d57f7ec	The Festival of Heaven	十月祭天
+dae48536	The great festival of Heaven is held in the tenth month, with days of drinking, song and dance. Two chiefs have quarreled over precedence and nearly come to blows.	十月举行祭天大会，各邑首领盛装前来，连日饮酒歌舞。其间两名首领因位次先后发生争执，几至动武。
+e8a17d08	Give precedence to the elder	以年长者居前
+8815c8e9	Give precedence to the one with military merit	以有战功者居前
+ac251e5a	{0} leads the rites in person and fixes no order	{0}亲自主祭，不论位次
+ceff53d7	Iron for Trade	铁铤贸易
+372e7efc	Ships from Wa have come to exchange pearls for iron ingots and are offering a high price.	倭人船只前来，以真珠换取铁铤，愿出高价。
+c5fc5f34	Make the exchange	以铁铤交换
+fb6cf292	Exchange, and ask for laborers as well	交换，并要求提供劳力
+6627d431	Refuse and keep the iron for the army	拒绝交换，留作军用
+50da6e93	New Blades	新造刀剑
+5eacb7ed	Refugees from the Commanderies	郡县流民
+011c8281	There is unrest around Lelang and Daifang, and several hundred people have crossed the mountains. Among them are men who can read and write, brickmakers and deserters.	乐浪、带方一带动乱，数百人越山而来，其中有识字者与窑工，亦有逃兵。
+8c3518db	Take them all in and give them land	全部接纳，授予田地
+4fc08aad	Take only those with skills	仅接纳有技艺者
+ea6cadf8	Persuade them to go home	劝其返回原籍
+865d1c8a	The White Elephant	捕获白象
+4836dabd	Hunters have trapped more than twenty wild elephants in the hills, one of them white. The Brahmans call it a good omen, while the trainers say that it is dangerous.	猎人于山中设栅，捕获野象二十余头，其中一头为白象。婆罗门视之为吉兆，驯象人则称其性情暴烈。
+3a941504	Present it to the temple	献予寺庙
+6c84fc8a	Ride it in procession	用于巡行
+dc29405b	Trade it for ship timber and iron	换取船用木料与铁
+4b23eeaa	A Brahman from across the Sea	渡海而来的婆罗门
+31c1f644	A Brahman has come by sea with palm-leaf scriptures. Versed in astronomy and the calendar, the visitor offers to compose a royal title in Sanskrit.	一名婆罗门携贝叶经典渡海而来，通晓天文历法，愿以梵语为国王拟定尊号。
+df81a6d2	Ask for the royal title	请其拟定尊号
+ada3ebb0	Ask for instruction in the scriptures	请其讲授经典
+f552734e	Ask for advice on irrigating the rice fields	请其指导稻田水利
+630c0e62	Brahman Irrigation	婆罗门水利
+700b38e5	The Late Turn of the Monsoon	季风迟转
+eab7d83b	The monsoon is two weeks late in turning, and more than a hundred ships are held up in the harbor. Fights have broken out among the crews, and some owners are selling their cargo cheaply.	信风较往年迟转半月，百余艘商船滞留港中，船员屡起争斗，部分船主开始低价出售货物。
+627efff9	Buy up the cargo	低价收购货物
+da48d085	Stockpiled Goods	囤积货物
+c3beadd9	Provide food and keep order	供给饮食，维持秩序
+30c187bb	A Port of Good Repute	港口声誉
+15e2fb54	Charge mooring fees	征收泊船费
+12f9ba1d	The White Disaster	白灾
+8ef95af0	Heavy snow has covered the pastures and frozen over, so that the animals cannot reach the grass, and sheep are dying in great numbers. The people of the steppe call such a winter a white disaster.	大雪覆盖草场，其上结冰，牲畜无法刨食，羊群大量冻死。草原居民称此类雪灾为“白灾”。
+ec76f043	Slaughter sheep, share the meat and stay for the winter	宰羊分肉，就地过冬
+39a47c45	Move south	向南迁徙
+bcfa2eec	Southward Migration	逐草南下
+bad410f8	Winter on a neighboring tribe's pastures	进入邻部草场过冬
+4704cccb	Resentful Neighbors	邻部怨恨
+11f9aa8d	The Tribal Horse Race	部族赛马
+a98f07fb	The tribes have held a thirty-li race for young riders. The winner is an orphan on a horse that no one valued.	各部举行三十里赛马，由少年骑手参赛。夺冠者为一名孤儿，所乘之马原本无人看重。
+aaaaf26e	Adopt the winner	收为养子
+ca1249a5	Keep the horse for breeding	留其马配种
+d3479268	A Good Breeding Line	良马配种
+791c8a13	Reward the chiefs of all the tribes	赏赐各部首领
+87346294	A Caravan in Transit	过境商队
+19805937	A caravan of two hundred camels asks to cross the steppe. By custom it has first sent silk and salt, and it asks {0} what the toll will be this year.	一支有二百头骆驼的商队请求通过草原，依惯例先行送上绸缎与食盐，询问{0}今年过境费用的数目。
+8a4b879b	Take a fifth and provide an escort	收取两成，派兵护送
+f5b92c42	Caravan Escort	护送商队
+d11ad837	Take a tenth and invite them back next year	收取一成，邀其明年再来
+c5744b32	Seize everything	全部扣留
+a5559fd2	Caravans Avoid the Steppe	商队改道
+cbc0d55c	The Tribal Assembly	部落大会
+503ad232	According to Tacitus, the Germans meet in assembly at the new or full moon, clash their spears to approve and murmur to reject. {0} presides over this assembly, and the question is whether to go to war or work the land.	据塔西佗记载，日耳曼人于新月或满月之时集会，赞成者撞击长矛，反对者以喧哗表示。此次大会由{0}主持，议题为出兵或务农。
+fda40a9a	Side with those who want war	顺从主战一方
+0b5f776d	Persuade them to farm first	说服众人先行务农
+72e0df2d	Propose a compromise	提出折中方案
+ef742ce6	Supporting the Retinue	亲兵的供养
+7c856fad	A chief supports a retinue with feasts and gifts, and the retinue is sworn to follow him to the death. More warriors than usual have come this winter, and the stores are running out.	首领以宴饮与财物供养亲兵，亲兵则誓死追随。今年冬季前来投效者增多，储备即将耗尽。
+79163745	Take them all in and open the stores	尽数收留，开仓供养
+6e15a4d9	The companions	亲兵
+8abde359	Keep only the best fighters	仅收善战者
+7209fd75	Lead them on a raid	率其外出劫掠
+ee170e90	The Runes	卢恩文字
+19241204	An elder knows how to carve runes, which a god is said to have won by hanging on a tree for nine nights. Warriors often ask to have them carved on their spear shafts for protection.	一位长者能刻卢恩文字，相传为神倒悬于树九夜所得。战士多请其在矛柄上刻字，以求护佑。
+9653b697	Have every spear in the army carved	为全军长矛刻字
+095b426d	Rune-carved Spears	刻字长矛
+88546238	Have the runes taught to the young	令其教授子弟
+61b1fb95	Forbid the practice	禁止刻写
+c5db3215	A Leaking Dam	水坝渗漏
+8e3003bb	The keepers of the dam report by night that it is leaking and that the flow is growing. If it breaks, the fields on both banks will have no water.	守坝人连夜报告，坝体出现渗漏，且水量不断增大。若水坝溃决，两岸农田将无法灌溉。
+d87322e9	Call up the tribes and repair it at once	征发各部，立即抢修
+5d54c7c5	Reinforced Dam	水坝加固
+1bff1fed	Hire workers to repair it	出资雇工修复
+d8f476d3	Plug it for now and repair it after the rains	临时封堵，雨季后再修
+10fdb2fc	Dam in Disrepair	水坝失修
+1b58dafb	The Incense Caravan Is Late	香料驼队逾期
+8e02bc52	The incense caravan that went north is two months overdue. Some say that a tribe on the road has seized it, some that its leader has run off with the goods, and others that the wells are dry.	北上的香料驼队逾期两月未归。原因说法不一，或称为沿途部落扣留，或称领队携货逃走，或称水井干涸。
+12808d43	Send riders to meet it	派骑手接应
+7b028dda	Caravan Guard	护送驼队
+b7e8c19b	Send gifts to the tribes along the road	向沿途部落赠礼
+5f8d220e	Friendly Tribes along the Road	沿途通好
+ba143320	Shipment by Sea	改由海路运输
+b7f77d09	The masons ask what is to be carved on the stone this year. Earlier kings recorded wars, waterworks and vows fulfilled.	石匠请示今年石碑应刻的内容。历代国王多刻战功、水利与还愿之事。
+a6290622	Record the canal built this year	记载今年所修水渠
+302226a8	Record this year's war	记载今年的战事
+4b052bb6	Record the names of those who died on the road	记载途中亡故者的姓名
+d0e5ed50	Two Envoys at the Gate	两国使者争先
+5b8045d2	Envoys from the east and the north have reached the gate on the same day. Each asks to enter first and to have the only guesthouse in the city.	东方与北方两国使者同日抵达城门，均要求先行入城，并要求入住城中唯一的客馆。
+4b1a86a6	Entertain both at one table	同席款待双方
+a64f37fb	Good Terms with Both	两面通好
+4b0333c3	Let the value of the gifts decide	以礼物厚薄定先后
+5507dfaf	{0} pleads illness and receives neither	{0}称病，均不接见
+2639b328	The Dispute over Canal Water	渠水之争
+b5c8998d	People upstream opened an extra outlet by night, and the fields downstream are short of water. Each side has a wooden tablet recording an old judgment by the late king, but the two do not agree.	上游居民夜间私开渠口，下游田地缺水。双方各持先王旧时判决的木牍，所载内容却不一致。
+44fb1d00	Survey the canal again and write a new tablet	重新丈量，另立新牍
+c5785d64	Uphold the upstream tablet	依上游所持判决
+20a71dcc	Uphold the downstream tablet	依下游所持判决
+b6df8b3d	A Monk Bound for the East	东行僧人
+a64b4b3c	A monk on the way east to teach asks to stay for a few days with only the simplest baggage. Many people come in the evenings to hear tales of the Buddha's former lives.	一名僧人拟前往东方传法，行装简陋，请求在此停留数日。其夜间讲说佛本生故事，听者甚众。
+9c14056b	Invite the monk to stay until spring	留其居住至春季
+ce1f0532	Give a good horse and a guide	赠予良马与向导
+529e99b1	Ask for one scripture to be translated before the journey continues	请其译完一部经典后启程

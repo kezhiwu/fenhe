@@ -1,0 +1,5 @@
+518f60d3	The garrison ahead is too strong; halted to await support	前方守军较强，停止前进待援
+99fa8a13	Morale is low; halted to rest	士气低落，停止前进休整
+b8a4a7b7	Supplies have run short; halted to resupply	粮草不继，停止前进就地补给
+c33b7059	{0} has found the road to {1} closed and halted in place	{0}前往{1}的道路不通，就地驻扎
+308b8950	An army	一支军团

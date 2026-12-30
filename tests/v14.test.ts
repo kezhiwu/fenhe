@@ -1,10 +1,11 @@
 // v1.4：势力按史书命名、国号、主公降敌、地图势力名不重叠
 import { describe, expect, it } from 'vitest';
-import { newGame, endTurn } from '../src/engine/game';
-import { kill, stateName } from '../src/engine/life';
-import { persuade } from '../src/engine/court';
-import { char } from '../src/engine/util';
-import { boxOf, layoutRealms, overlap } from '../src/ui/realm';
+import { season } from './help';
+import { char } from '../src/engine/core/util';
+import { persuade } from '../src/engine/people/court';
+import { kill, stateName } from '../src/engine/people/life';
+import { newGame } from '../src/engine/game/start';
+import { boxOf, layoutRealms, overlap } from '../src/ui/map/realm';
 
 describe('势力名', () => {
   it('割据势力叫“主公＋军”，朝廷、起义军、部族用史书叫法', () => {
@@ -75,7 +76,7 @@ describe('地图势力名', () => {
   });
   it('打了几十季以后也不重叠，字号随地盘大小', () => {
     let st = newGame({ player: 'cao', scenario: '200', seed: 5, aiAll: true });
-    for (let i = 0; i < 40; i++) st = endTurn(st, { aiAll: true });
+    for (let i = 0; i < 40; i++) st = season(st, { aiAll: true });
     const L = check(st);
     const big = L.find((l) => l.fac === 'cao' || l.fac === 'yuan')!;
     const small = L.find((l) => l.fac === 'zhangyan');

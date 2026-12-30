@@ -1,0 +1,38 @@
+b9340489	An officer of the court may not take service with a lord	身为朝廷命官，不能投奔诸侯
+cd894ee4	Already in another's service	已依附他人
+138604bb	Still holds cities of its own	仍据有城池，无须投奔
+5c1af0bd	A foreign realm cannot be joined	外国不可投奔
+54a91bf9	This realm cannot be joined	该势力不可投奔
+06a5c99a	The host is itself in another's service	对方亦依附他人
+37f209d5	Its territory is too small to take in others	对方疆域过小，无力收留
+328a91e0	The two realms are at war	双方正在交战
+410a9372	Short of officers and willing to offer a place	对方人才不足，愿意收留
+dfad659b	Knows the name well and is willing to offer a place	对方久闻其名，愿意收留
+ac3ce6e1	Regard too low (needs {0}, now {1})	交情不足（需 {0}，现 {1}）
+73fbddb9	{0} takes service with {1}{2}	{0}投奔{1}{2}
+2b56e619	, quartered at {0}	，屯于{0}
+f1c8b6e9	{0} takes leave of {1}	{0}辞别{1}
+e4c450dd	{0} seizes {1} and stands alone{2}	{0}据{1}自立{2}
+1a7d5982	; {0} marches to demand an answer	，{0}兴兵问罪
+371804f7	; {0} cannot retaliate for now	，{0}暂时无力追讨
+5e1f659f	Not a guest here	并非客居
+5678c470	Footing not yet secure: {0} more seasons	根基未稳，尚需 {0} 季
+ceb3e813	The host's trust must reach {0} (now {1})	宾主之谊须达 {0}（现 {1}）
+6b239245	Standing of the two names	名望高下
+9141e585	Trust of soldiers and people	军民相得
+e2080356	Weight of arms	兵马强弱
+ca8586b5	An aging host	主人年迈
+032d81b5	Measure of the two men	才具相较
+1acc544d	Supporters inside the city	城中有内应
+4d6440d5	None of the host's cities lies near enough	附近没有宿主的城池可取
+4d746b49	{0} has supplanted the host and taken {2} from {1}	{0}反客为主，取{1}{2}
+fabd3544	{0} plotted to seize cities of {1}, but the plan was discovered	{0}图谋{1}的城池，事泄未成
+75cb1062	{0} has lost the last city and broken out with the remaining troops	{0}失去最后一城，率残部突围出走
+9b01afca	Defeated, {0} has returned in secret to {1} to gather old followers	{0}兵败，潜归{1}，收拢旧部
+1f428b34	Old Followers	收拢旧部
+1a251ea8	The army has been defeated and scattered. Traveling by night with a few attendants, the ruler has reached {0} in secret. Old followers have been arriving as the news spreads; they are few, but can be relied on.	本军战败溃散，主公率少数亲随昼伏夜行，潜至{0}。旧部闻讯陆续来归，人数不多，皆可信赖。
+a9b58610	Two battalions reassemble here	在此重新集结两营人马
+646f0a6d	Prestige −8	名望 −8
+a8b0bcc6	Another defeat destroys the realm	若再次战败，势力即告覆灭
+2c76d8da	This can happen at most once more	此类机会至多再有一次
+6eaad681	{0} has found no refuge, and its followers have dispersed	{0}无处容身，部众离散

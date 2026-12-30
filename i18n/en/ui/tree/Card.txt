@@ -1,0 +1,17 @@
+09910b1b	Route ending	路线结局
+f0b7f02e	The game goes on, and Volume {0}, “{1},” opens at once.	游戏继续进行，第{0}卷「{1}」随即开放。
+dc68a4ca	End here and see the reckoning	就此结束，进入结算
+0f3f4d5b	Play on	继续游戏
+2b3881a5	Crisis	危机
+068c6957	Aftermath	后续
+178ef2ac	Not achieved	未能达成
+b08906a3	{0} CE · {1}	公元 {0} 年 · {1}
+7a90adf0	The Romance	演义
+e13990ae	History	史实
+5a7a8820	Folds this event away. Tap “Pending events” at the lower right to reopen it.	收起此事件，可点击右下角「待决事件」重新打开。
+66a23de0	Final ending	最终结局
+6ad857eb	See the Chronicle	查看史录
+a545b0ae	Missions done	完成任务
+7fe47801	Major choices	重大抉择
+0af527cc	Permanent claims	永久宣称
+15f307b7	Permanent modifier	永久修正

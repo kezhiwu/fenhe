@@ -1,0 +1,2 @@
+61d6ba77	{0} leaves {1} for {2}{3}	{0}离开{1}，投奔{2}{3}
+c251bc73	, taking {0} battalions along	，带走 {0} 营

@@ -1,7 +1,7 @@
 // 海外常用人名的英文：顺序和 data/cultures.ts 里的 men、sur 一一对应。
 // 中文里连写的两截（罗摩跋摩）和用间隔号隔开的（马尔库斯·科尔内利），英文各按当地的习惯拼。
-import { CULTS } from '../data/cultures';
 import type { CultId } from '../data/abroad/kit';
+import { CULTS } from '../data/cultures';
 
 const N: Partial<Record<CultId, [men: string, sur: string, join: string]>> = {
   rome: ['Marcus Lucius Gaius Titus Publius Quintus Aulus Sextus Gnaeus Decimus Tiberius Servius', 'Cornelius Valerius Aemilius Claudius Flavius Junius Cassius Annius Pomponius Servilius Licinius Manlius', ' '],

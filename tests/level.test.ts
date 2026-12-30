@@ -1,12 +1,12 @@
 // 难度三档：寻常等于没有这回事；从容和艰难改的都看得见，算赢的线也跟着动
 import { describe, expect, it } from 'vitest';
-import { unifyNeed } from '../src/engine/closing';
-import { endTurn } from '../src/engine/game';
-import { LEVEL, LEVELS, levelMods, lure, spared } from '../src/engine/level';
-import { mod, modSources } from '../src/engine/mods';
-import { grandNeed, grandOf } from '../src/engine/spheres';
-import type { GameState, Level } from '../src/engine/types';
 import { fresh } from './fresh';
+import { season } from './help';
+import { LEVEL, levelMods, LEVELS, lure, spared } from '../src/engine/core/level';
+import type { GameState, Level } from '../src/engine/core/types';
+import { mod, modSources } from '../src/engine/world/mods';
+import { grandNeed, grandOf } from '../src/engine/world/spheres';
+import { unifyNeed } from '../src/engine/realm/closing';
 
 const at = (level: Level | undefined, player = 'cao', scenario = '200'): GameState => { const st = fresh({ player, scenario, seed: 7 }); st.level = level; return st; };
 const row = (st: GameState, f: string) => modSources(st, st.facs[f]).filter((s) => s.kind === 'level');
@@ -51,7 +51,7 @@ describe('难度三档', () => {
   it('三档各走几季都不出错，中途换档也行', () => {
     for (const l of LEVELS) {
       const st = at(l);
-      for (let i = 0; i < 4; i++) { st.pending = []; if (i === 2) { st.level = l === 'hard' ? 'easy' : 'hard'; } endTurn(st); }
+      for (let i = 0; i < 4; i++) { st.pending = []; if (i === 2) { st.level = l === 'hard' ? 'easy' : 'hard'; } season(st); }
       expect(Number.isFinite(st.facs.cao.coin)).toBe(true);
     }
   });

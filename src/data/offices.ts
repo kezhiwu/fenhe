@@ -1,7 +1,7 @@
 // 各国自己的官职：军师、长史之外，朝中还有几把椅子，坐什么人、管什么事，各国不一样。
-// by 是看哪一样本事；mods 是由十六分本事的人坐着时的好处，本事高低按成数增减（engine/office.ts）。
+// by 是看哪一样本事；mods 是由十六分本事的人坐着时的好处，本事高低按成数增减（engine/world/office.ts）。
 import type { CultId } from './abroad/kit';
-import type { Mods } from '../engine/mods';
+import type { Mods } from '../engine/world/mods';
 
 export type StatKey = 'lead' | 'war' | 'wit' | 'pol';
 export interface OfficeDef { id: string; /** 汉地的官名随位号升：州牧、公、王、帝 */ name: string | [string, string, string, string]; by: StatKey; mods: Mods; note: string }

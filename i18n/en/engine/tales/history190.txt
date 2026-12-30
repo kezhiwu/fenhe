@@ -1,0 +1,71 @@
+3bcc02af	Honors of the Campaign	讨董论功
+8fc3a2cb	A year after the league was formed at Suanzao, few of its members have fought. Yuan Shao now convenes the lords to weigh merit. Our army's {0} victories and {1} captures are undisputed. Several commanderies lack an administrator, and Yuan Shao offers to nominate us for one of our choice. This is the last round of appointments before the league dissolves.	酸枣会盟一年，出战者寥寥，盟主袁绍升帐论功。本军胜仗{0}场，攻取{1}处，诸侯均无异议。数郡长官空缺，袁绍愿表奏一处，任由选择。此为联军解散前最后一次授官。
+92c41dd3	Ask to be named {0}	请表奏为{0}
+1e60f342	Refuse privately granted posts and call for a new advance	辞谢，请诸侯再度进兵
+d20dae2b	Prestige +18, Legitimacy +10	名望 +18，大义 +10
+1a2583ef	Main body +2 battalions, morale +10 across the army	主力加兵 2 营，全军士气 +10
+e407470d	For merit against Dong Zhuo, {0} receives {1}	讨董论功，{0}得{1}
+32ab2437	Designs on Ji Province	图冀州
+f66987c6	{0} has asked for a private audience and advises that Han Fu, though strong in numbers, is timid. If Gongsun Zan is secretly invited south and a persuasive envoy follows, Ye can be taken without a fight. Each of the nine commanderies has its own commander, however, and holding Ye is not the same as holding Ji.	{0}屏退左右进言：韩馥据有冀州，兵力虽众而性怯；若密约公孙瓒南下，再遣辩士陈说利害，邺城可不战而得。冀州九郡各有守将，得邺城不等于得冀州。
+41c99ced	Invite Gongsun Zan south and send an envoy to Ye	约公孙瓒南下，遣说客入邺
+18235257	{0}: Han Fu gives up Ye, and Ju Shou, Tian Feng and others join with the city	{0}把握：韩馥让出邺城，沮授、田丰等人随城来归
+7c771a51	The other cities of Ji remain independent: claim them; Overtures are more likely to succeed for three years	冀州其余各城自守：宣称其地，三年内招抚更易成
+01b178ee	On failure Han Fu is alerted: Favor −30	若失败，韩馥有所戒备，好感 −30
+e8fc61d5	Reject the scheme and march openly	弃用此计，公开出兵
+7e5a16b1	War with Han Fu	与韩馥开战
+d57ab08c	Siege +20% for two years, morale +10 across the army	两年内围城 +20%，全军士气 +10
+4ef63da6	Ally with Han Fu against Dong Zhuo	与韩馥结盟，合力讨董
+0ac69066	Alliance with Han Fu, Favor +40	与韩馥同盟，好感 +40
+c371dc37	Legitimacy +8, Grain +120	大义 +8，粮 +120
+ad956cbf	{0} allies with Han Fu	{0}与韩馥结盟
+675da746	Toward Ji Province	兵向冀州
+f179d28a	{0} sends an envoy to Han Fu, who refuses	{0}遣使游说韩馥，未获允从
+9f3ab75c	Han Fu cedes Ye to {0}; the commanderies of Ji remain uncommitted	韩馥让邺城与{0}，冀州诸郡观望未附
+a76103ad	Han Fu Yields Ji Province	韩馥让冀州
+1933c7b5	Following Pang Ji's plan, Yuan Shao has forced Han Fu to give up Ye and made himself Governor of Ji Province. Geng Wu and Min Chun drew their swords to stop him, without success. The other commanderies of Ji have closed their gates and have not yet submitted.	袁绍用逢纪之计，迫使韩馥让出邺城，自领冀州牧，耿武、闵纯拔刀阻拦未果。冀州其余各郡闭门观望，尚未归附。
+53c1c6d1	Dong Commandery in Peril	东郡告急
+f6b73a9d	Liu Dai has killed Qiao Mao and placed Wang Gong in charge of Dong. Yu Du, Bai Rao and more than one hundred thousand Black Mountain men have taken the opportunity to invade, and Wang Gong cannot hold Puyang. The elders of Dong are asking for help, and Yuan Shao promises to nominate whoever repels the invasion as Administrator of Dong.	刘岱杀桥瑁，以王肱代领东郡。黑山于毒、白绕等率十余万众乘机进犯，王肱无力抵御，濮阳告急。东郡父老遣使求援，袁绍亦承诺：能退敌者，上表举为东郡太守。
+aba307fe	Enter Dong and engage Bai Rao at Puyang	领兵入东郡，在濮阳迎击白绕
+cc38ea19	The main body loses 10%; the Black Mountain men are beaten back	主力折损一成，击退黑山
+b5d0d64b	Puyang submits; the other towns of Dong remain uncommitted (claimed)	濮阳开城归附；东郡其余县城观望未附（宣称其地）
+56a447d3	Strike the Black Mountain base to force them to withdraw	以精兵袭击黑山后方，迫其撤围
+cf758e89	The main body loses 20%; hostility with Zhang Yan	主力折损两成，与张燕结怨
+be701983	Prestige +14; captured supplies: Grain +100, Horses 4	名望 +14，获黑山辎重：粮 +100、马 4
+c28e4b4a	Claim Dong	宣称东郡
+bff16e54	Stay out and farm to supply the army	不予介入，屯田养兵
+9cfe050c	Grain +100	粮 +100
+0037739f	Qiao Mao's old followers hold Dong for themselves	桥瑁旧部自守东郡
+07d8b1d2	Killed by Liu Dai	为刘岱所杀
+8d1ab369	Cao Cao Takes Dongjun	曹操领东郡
+d5b575b5	Liu Dai killed Qiao Mao, Administrator of Dong, and the Black Mountain army then invaded. Cao Cao defeated Bai Rao at Puyang, and Yuan Shao nominated him as Administrator of Dong.	刘岱杀东郡太守桥瑁，黑山军随即进犯东郡。曹操领兵在濮阳击破白绕，袁绍上表举其为东郡太守。
+eea41653	Yan Province Without a Master	兖州无主
+f6ac7172	The Yellow Turbans of Qing, said to number a million, have entered Yan Province. Inspector Liu Dai ignored Bao Xin's advice, gave battle too soon and was killed. Chen Gong offers to persuade the provincial officials to accept a new governor. Whether the commanderies obey will depend on the outcome against the Yellow Turbans. {0}	青州黄巾号称百万，涌入兖州。刺史刘岱不听鲍信劝阻，仓促出战，兵败身死。陈宫求见，愿说服州中官员迎立新任州牧；各郡守将是否听命，取决于能否击退黄巾。{0}
+3fea4e29	Bao Xin, Chancellor of Jibei, has also sent word that he will join the fight.	济北相鲍信亦遣使前来，愿合力作战。
+40e329f4	Accept the governorship and enter the provincial seat	受迎领州，先入刺史治所
+53a083d0	Gain Liu Dai's seat; Chen Gong joins	刘岱治所归属本方，陈宫来归
+034e1bf1	The cities of Yan remain independent: claim them; Overtures are more likely to succeed for three years	兖州各城自守：宣称其地，三年内招抚更易成
+5903fc57	War with the Qing Province Yellow Turbans	与青州黄巾开战
+2f60ede0	Defer the governorship and defeat the Yellow Turbans first	暂不领州，先破黄巾
+88daf6c4	The main body loses 10%, Prestige +12, Legitimacy +5	主力折损一成，名望 +12，大义 +5
+0eb59207	Chen Gong enters our service; claim Yan Province	陈宫来投；宣称兖州
+b9f6b67e	Take no part	不予介入
+6859a273	Each commandery of Yan goes its own way	兖州诸郡各自为政
+a28aa1b6	Killed by the Yellow Turbans	为黄巾所杀
+7ff4bc8c	Chen Gong welcomes {0} as master of Yan Province	陈宫迎{0}入主兖州
+f192edd2	Liu Dai is killed; {0} marches against the Yellow Turbans	刘岱败死，{0}进讨黄巾
+65de0a85	Cao Cao Becomes Master of Yan Province	曹操入主兖州
+9dc0f357	Liu Dai was killed by the Yellow Turbans of Qing, and Chen Gong and Bao Xin welcomed Cao Cao as Governor of Yan. Some commanderies have submitted and others have refused, and Cao Cao is fighting the Yellow Turbans while bringing the province under control.	刘岱死于青州黄巾之手，陈宫、鲍信迎曹操领兖州牧。州中诸郡或附或拒，曹操一面征讨黄巾，一面安抚州郡。
+881d0379	Since winter began the Yellow Turbans of Qing have been in severe difficulty, with more than a million men and women in their train, three hundred thousand of them fit to fight. A letter sent to the camp recalls that Cao Cao once destroyed altars in Jinan and finds this in keeping with the way of the Central Yellow. They are willing to surrender but fear a massacre.	入冬以来，青州黄巾处境窘迫，男女百余万口随军，其中能战者三十万。黄巾致书营中，提及曹操昔年在济南毁坏神坛、与中黄太乙之道相合。其众有意归降，但恐遭坑杀。
+9a69bd10	Select the best and form the Qing Province Army	择其精锐，编为青州兵
+586b48d0	Main body +6 battalions of foot; army pay +8% for six years	主力加步卒 6 营，此后六年军饷 +8%
+413674b9	The Yellow Turbans disperse and their land is masterless	黄巾散去，其地无主
+0fdab34b	Manpower +4 battalions	兵员 +4 营
+9750f62d	Accept them all and settle them on farmland	全数受降，授田安置
+5b528d4e	Population +1 in every city held, Grain −120	所据诸城人口各 +1，粮 −120
+36c0c451	Supply them with grain and disband them	给粮遣散
+a1421827	Grain −60, Legitimacy +5	粮 −60，大义 +5
+c06670d1	Main body +1 battalion	主力加兵 1 营
+b58252f3	died fighting to save Cao Cao	救曹操力战而死
+8a6c7fce	Bao Xin, Chancellor of Jibei, falls in battle; his men go over to Cao Cao	济北相鲍信战死，旧部归曹操
+99080b8a	The Qing Yellow Turbans surrender to {0}	青州黄巾降于{0}
+2fdce97f	Cao Cao pursued the Yellow Turbans to Jibei and accepted the surrender of more than three hundred thousand soldiers. The best were formed into the “Qing Province Army.”	曹操追击黄巾至济北，收降卒三十余万，选其精锐编为“青州兵”。

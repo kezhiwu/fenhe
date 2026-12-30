@@ -1,0 +1,72 @@
+3e3c8068	Failed	失败
+0e5415f9	Passed over	已略过
+4132822a	Underway	推行中
+328d0c63	Crisis under way	危机进行中
+60080300	Available	可推行
+71ff4338	Conditions unmet	条件未达成
+b25a509d	Locked	未解锁
+f628761b	Closed	已关闭
+9679f2af	{0} months	{0} 个月
+3dbfe281	Needs one of {0}	前置：{0} 项之一
+9af02596	Requires: {0}	前置：{0}
+1d4f6511	Under way · {0} left	推行中 · 余 {0}
+e97a5e8b	Crisis · {0} left	危机 · 余 {0}
+5c90f3d8	Ready · {0}	可推行 · {0}
+f6d61353	Awaiting a decision	待抉择
+10aede77	A crisis approaches	危机将至
+77bd6459	About to happen	即将发生
+e86a2c33	Volume {0}: {1}	第{0}卷 {1}
+adf03240	Not yet in effect	尚未启用
+bf885591	{0} left	余 {0}
+c317ad1f	Whole volume	全卷
+c2fd4177	Ready: {0}	可推行 {0}
+4fb53363	✗	败
+2172d350	Back to the overview	返回总览
+e4e46c72	Type	类型
+62e951a6	Status	状态
+279b2368	Time needed	所需时间
+a1b22e16	Time left	余下时间
+d984d98f	Basis	依据
+df61da00	Imagined	架空
+c5b0a285	The exclusive mission “{0}” has been completed; this mission and all that follow from it are closed.	已完成互斥任务「{0}」，此任务及其后续关闭。
+619c2eb6	A required mission has closed, or a condition can no longer be met; this mission is closed.	前置任务已关闭，或条件已无法达成，此任务关闭。
+04cb98f5	Passed over because: {0}	略过原因：{0}
+531e7967	Final ending · Victory	最终结局 · 游戏胜利
+e5813bac	Route ending · The game goes on	路线结局 · 游戏继续
+10b840fe	On completion the game ends in victory with a full-screen ending, followed by the Chronicle and the final reckoning. Play may continue afterwards.	完成后游戏以胜利告终，显示全屏结局画面与史录，并进入结算。结算后可继续经营。
+084c93ce	On completion the ending of this route is shown and a permanent modifier is gained. The game goes on, and Volume {0}, “{1},” opens at once.	完成后显示该路线的结局画面，并获得一项永久修正。游戏继续进行，第{0}卷「{1}」随即开放。
+875ab9c6	Required missions	前置任务
+30f36501	Hold for {0} months	须坚持 {0} 个月
+f82e6e7b	To be met within {0} months	须于 {0} 个月内达成
+04d7bd91	Conditions	完成条件
+221ee0cc	Options	选项
+2278dc41	Rewards on success	成功奖励
+1154399e	Rewards	完成奖励
+293751ac	If it fails	失败后果
+56473dba	Completing this closes {0} later missions	完成后另有 {0} 项后续任务关闭
+d7bf0f67	Leads to	后续任务
+25aa161a	Confirm: half the cost is refunded	确认中止，退还半数花费
+b4abf19b	Abandon	中止推行
+6caa46e0	Select an option first	请先选定一项
+a7dd4706	Reach this ending	达成结局
+fa1dfd2a	Now	进行
+7a52d716	Summary	概要
+a9882048	Gains	所得
+5bb5b483	Underway	正在推行
+73f5ec1d	No mission is under way. One may be pursued at a time.	尚未推行任何任务。同一时间可推行一项。
+c0a784e0	No mission is ready to begin.	目前没有可推行的任务。
+0ba1ab74	Ready to begin or decide	可推行与待抉择
+d6157b24	Goals not yet met	待达成的目标
+7d3c35c2	Measures	属性
+8bb38ef0	Not in effect	未启用
+f6986925	For every 10 points above 50:	高于 50 时每 10 点：
+c22b98a3	Carry out	施行
+18ef40fc	Missions in all	任务总数
+8ca0fad0	On completion the ending of the route is shown and a permanent modifier is gained; the game goes on and the last volume opens at once. The routes exclude one another.	完成后弹出该路线的结局画面，并获得一项永久修正；游戏继续进行，最后一卷随即开放。各路线互斥。
+15dea59d	On completion the game ends in victory with a full-screen ending and the Chronicle. Play may continue after the final reckoning.	完成后游戏以胜利告终，显示全屏结局画面与史录。结算后可继续经营。
+4a6f4156	Mission types	任务类型
+d7c9bb13	Reward types	奖励类型
+fb94cbe2	None yet. Missions bearing the claim mark are listed here once completed.	尚未获得。完成带有“宣”字标记的任务后列于此处。
+30b9068e	Permanent modifiers, totalled	永久修正合计
+eaa86bfc	None yet. Missions bearing the permanent mark are listed here once completed.	尚未获得。完成带有“永”字标记的任务后列于此处。
+c430a5b3	Where each came from	各项来历

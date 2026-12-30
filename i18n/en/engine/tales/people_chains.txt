@@ -1,0 +1,139 @@
+0fb33666	A Sworn Brother Captured	义兄被俘
+5b6693b4	A Younger Sworn Brother Captured	义弟被俘
+27447ee0	{0} has been defeated and captured by {1}. The prisoner is a sworn sibling of the ruler, and the officers are watching how the matter is handled.	{0}兵败，被{1}俘获。其与主公为结义兄弟，部下诸将关注主公的处置。
+73084668	Send an envoy with a ransom	遣使赎回
+f7708afe	70% chance: {0} agrees to release the prisoner; {1} Loyalty +15	七成可能：{0}释放，{1}忠诚 +15
+25a1a0f8	Go to war for the rescue	起兵营救
+07ae818a	Loyalty +5 for all sworn siblings	结义诸将忠诚 +5
+6d0f914c	Take no action for now	以大局为重，暂不行动
+149ff3c0	Loyalty −15 for the other sworn siblings	其余结义兄弟忠诚 −15
+ec0913ca	{0} will be resentful on returning	{0}日后归来时将心存不满
+44608514	Defeated and captured; ransomed by {0} at a high price	兵败被俘，{0}以重金赎回
+322e8709	{0} has ransomed {1} at a high price	{0}以重金赎回{1}
+bbd98e38	{0} has refused to release {1}	{0}拒绝释放{1}
+c9fbd4a4	War for a Sworn Brother	营救义兄弟
+c356c63c	Captured; {0} went to war for the rescue	被俘，{0}起兵营救
+f3a19512	{0} has gone to war with {2} to rescue {1}	{0}为营救{1}，与{2}开战
+71678f3a	Captured by {0}; {1} made no attempt at rescue	被{0}俘获，{1}未予营救
+b2c30dfb	A Sworn Brother Asks to Lead	义兄请战
+9a419e7b	A Younger Sworn Brother Asks to Lead	义弟请战
+a93ab1bf	{0} asks to lead the vanguard with the troops already under command.	{0}请求率本部兵马担任先锋。
+dc447cc2	{0} asks to lead the vanguard with the troops already under command, in return for the trust shown.	{0}请求率本部兵马担任先锋，以报知遇。
+5dbfc2bf	Agree, and give a farewell banquet	准其所请，设酒饯行
+99b62ef7	{0}'s host: morale +20	{0}所部士气 +20
+1dfbd18d	{0} Loyalty +5; 10% chance of a wound (Lifespan −2 years)	{0}忠诚 +5；一成可能负伤（寿数 −2 年）
+dd54ee6b	Refuse; the time is not right	时机未到，不予批准
+f3d51fbe	Asked to lead the vanguard and was sent off with a banquet	请任先锋，主公设酒饯行
+070c6180	{0} Leads the Vanguard	{0}出任先锋
+15ca6202	{0} has been severely wounded in action	{0}作战时身负重伤
+cf329b45	A Secret Report	密告
+6ca30321	A secret report states that {0} has been corresponding with {1} and may be disloyal. {2} controls {3}, and a rebellion would do great harm.	有人密告，{0}近来与{1}通信，可能有异心。{2}掌握{3}，一旦反叛，危害甚大。
+a9cbc239	troops	兵马
+e4a29d57	a commandery	一郡
+8e5febfa	Reward generously as a sign of trust	厚加赏赐，以示信任
+3914bf7d	{0} Loyalty +20; the inquiry is dropped	{0}忠诚 +20，不再追查
+b8d8e8de	Say nothing and keep watch	暂不声张，暗中监视
+430e13a5	Letters may be intercepted within a few seasons and provide proof	数季后可能截获密信，取得确证
+54bc1965	Recall to the capital without command	解除兵权，调回中枢
+58f39503	{0} loses all commands and governorships	{0}解除兵权与郡守之职
+cc320de8	{0} Loyalty −10	{0}忠诚 −10
+a5fd1f1d	{0} Loyalty +5	{0}忠诚 +5
+c59b5d57	If the report is true, a rebellion will follow	如确有异心，日后将会反叛
+5eb94f5b	A Letter Intercepted	截获密信
+cd92e8a1	A patrol has caught a messenger carrying a letter from {0} to {1} that promises to open the city from within. The evidence is conclusive.	巡逻部队截获一名信使，搜出{0}致{1}的密信，内容为献城内应的约定，证据确凿。
+4b371e09	Arrest and execute at once	立即逮捕处决
+1adf7b16	{0} has been executed	{0}被处决
+500f0046	Loyalty −3 for the other officers	部下诸将忠诚 −3
+ff15a4a5	Burn the letter in public and take no action	当众焚毁信件，不予追究
+18ee0c1d	Prestige +5, officers' Loyalty +3	名望 +5，部下诸将忠诚 +3
+a21d77d2	An Officer Rebels	部下反叛
+a9202b37	{0} has rebelled, {1}, and gone over to {2} by night. The ruler had been warned and did not believe the report.	{0}反叛，{1}，连夜投奔{2}。此前有人密告，主公未予采信。
+2c9c0b52	taking the troops along	带走本部兵马
+84438207	abandoning the post	弃职而去
+83e3e895	Send troops to punish him	发兵讨伐
+d4f210a8	was executed for plotting rebellion	因谋反被处决
+29c9fdc3	The secret letter was found; the ruler burned it in public and took no action	密信败露，主公当众焚毁信件，不予追究
+400d1873	{0} has burned the secret letter of {1} in public	{0}当众焚毁{1}的密信
+583d1627	{0} has defected together with {1}	{0}随{1}一同倒戈
+cb53b52b	Punishing the Traitor	讨叛
+7925316d	The Regent's Power	辅政大臣掌权
+924950b2	{0} is only {1}, and all affairs of state are decided by {2}, who was named regent. Some at court object that every order comes from {3}; others maintain that no one but {4} can keep the country stable.	{0}年方{1}岁，军国大事均由受命辅政的{2}裁决。朝中有人批评政令皆出于{3}，亦有人认为非{4}不能安定局势。
+e429c911	Leave the government to the regent	继续委以国政
+95264a6e	Support +3 in every commandery (8 seasons)	各郡民心 +3（8 季）
+9ecde8ae	Take back part of the authority	收回部分权力，亲自理政
+493c4130	{0}: POL +1, WIT +1	{0}政 +1、谋 +1
+11cbd3ef	Entrusted with the government by {0}	{0}委以国政
+fc709de3	{0} took back part of the authority	{0}收回部分权力，亲自理政
+5c50a4c0	{0} as Regent	{0}辅政
+daa30a69	The Regent Resigns Power	归还政权
+462a5085	{0} is now {1}. {2} has submitted a memorial asking to hand back the government and retire to a minor post.	{0}已满{1}岁。{2}上表，请求归还政权，退居闲职。
+43a1adbf	Accept and rule in person	准其所请，亲政
+39623f07	{0} Loyalty +10; the regency ends	{0}忠诚 +10，不再辅政
+aa434984	Ask the regent to continue	挽留，请其继续辅政
+3df72f0e	{0} Loyalty +5; remains regent	{0}忠诚 +5，继续辅政
+9a79df45	The Regent Keeps Power	辅政大臣不归政
+82c56132	{0} is now {1}, but {2} has not handed back the government. The regent's followers fill the court, and memorials go to the regent's residence first.	{0}已满{1}岁，{2}仍未归还政权，其党羽遍布朝中，奏章须先送其府邸审阅。
+eb017cea	Take back power with trusted men	密召亲信，收回政权
+16b417bb	60% chance: power is recovered; {0} loses every office, Loyalty −30	六成可能：收回政权，{0}解除全部职务，忠诚 −30
+3f884158	40% chance: the plan leaks and {0} flees; Support −10 in every commandery	四成可能：事情败露，{0}出走，各郡民心 −10
+a82aa5f6	Tolerate it for now	暂且容忍
+79db8a07	Prestige −10, Legitimacy −5	名望 −10，大义 −5
+ffb352e5	{0} remains in power	{0}继续掌权
+f86c4658	Handed the government back to {0}	上表归还政权予{0}
+bf57747c	{0} has handed the government back to {1}	{0}归还政权予{1}
+cd712c49	{0} has recovered power, and {1} has been dismissed	{0}收回政权，{1}免职
+665f76b3	The plan to recover power leaked, and {0} has fled	夺权计划败露，{0}出走
+2eea403f	In-laws Ask for Help	姻亲求援
+663c3c8f	{0} is under attack from {1} and has sent an envoy to ask for military help on the strength of the marriage between the two houses.	{0}遭{1}围攻，派使者前来，以两家姻亲之谊请求出兵救援。
+3c7879ef	Send troops	出兵救援
+051a39d2	{0} Favor +30	{0}好感 +30
+cf62a759	Send only grain	仅提供粮草
+8d6cb4da	{0} Favor +10	{0}好感 +10
+8bf05a7b	Refuse help	不予援助
+7dedf07a	The marriage tie is broken: Favor −40	姻亲关系破裂：好感 −40
+22a09812	{0} has sent troops to help {1}, its in-laws	{0}发兵救援姻亲{1}
+6b8a5151	{0} refused to help {1}, and the marriage tie is broken	{0}未援助{1}，两家姻亲关系破裂
+d61baefa	A Child of Both Houses	姻亲得子
+337f8ce0	{0} has announced the birth of a child of the marriage between the two houses. {1} asks the ruler to choose a name.	{0}遣使告知，两家联姻所生之子已经出生，{1}请主公赐名。
+d34351e3	Choose a name and send generous gifts	赐名，并赠厚礼
+9cc57352	Send a letter of congratulation	致信祝贺
+a5e611f6	{0} Favor +5	{0}好感 +5
+5c1b357a	Choosing a Tutor	择师
+51108e4b	{0} is {1} years old, quick and studious. {2} intends to choose a tutor for the classics, history and military matters.	{0}现年{1}岁，聪敏好学。{2}拟为其选择老师，教授经史与兵法。
+439ee7af	Study the classics under {0}	拜{0}为师，学习经史
+2a9e617e	{0}: WIT +2, POL +1	{0}谋 +2、政 +1
+cb7aadfb	Study archery and riding under {0}	拜{0}为师，学习弓马
+53c67d26	{0}: CMD +2, VAL +1	{0}统 +2、武 +1
+92f4dd12	Teach the child in person	亲自教导
+a57e6210	{0}: CMD +1, WIT +1	{0}统 +1、谋 +1
+d9017d87	Higher Loyalty in later years	日后忠诚更高
+d56b79f8	Taught from childhood by the father	自幼由父亲亲自教导
+3234dc31	becomes the pupil of {0}	拜{0}为师
+eb3084b2	a famed teacher	名师
+33c8772b	Appointed tutor to {0}	受命教导{0}
+65ab3f27	{0} is being taught by the father in person	{0}由父亲亲自教导
+6c0b3181	{0} takes {1} as his tutor	{0}拜{1}为师
+d7b5476f	Gaining Experience	外出历练
+b0f876fa	{0} has come of age and asks for a post away from the court.	{0}已经成年，请求外出历练。
+cc02082f	Command an army	领军出征
+cdf2c117	{0} takes command of an army	{0}出任一支军团的主将
+4e47c1e4	{0} CMD +2, VAL +1; 10% chance of a wound	{0}统 +2，武 +1；一成可能负伤
+2ccc56f5	Serve as Administrator of {0}	出任{0}太守
+f1138698	{0}: POL +2	{0}政 +2
+e13f51a2	Stay with the ruler	留在主公身边
+e4813df5	{0}: WIT +1, Loyalty +10	{0}谋 +1，忠诚 +10
+a90ff854	First command of an army	初次领军出征
+8118e9d7	First governorship	初次出任太守
+5c6d0a33	Remained with the father	留在父亲身边
+4228b43b	{0} has been wounded on campaign	{0}出征负伤
+b5a297cb	The Struggle for the Succession	储位之争
+75107b45	{0} has precedence, but {1} is known for ability, and their retainers are quarreling at court. Some ministers favor the principle of seniority; others would choose the more capable.	{0}名分在先，{1}亦有才名，两人的门客在朝中相互争斗。群臣或主张立嫡以长，或主张择贤而立。
+b0cac647	By seniority: {0} is heir	立长：{0}为储君
+b49f0431	{0} Loyalty −20	{0}忠诚 −20
+06388ad1	By ability: {0} becomes heir	立贤：改立{0}为储君
+c12f8c80	{0} Loyalty −25	{0}忠诚 −25
+8fd4c062	Grant each a fief	分别授予封邑
+1b726443	Loyalty +5 for both; the heir is unchanged for now	两人忠诚各 +5，储位暂不变动
+a98624a7	{0} names {1} heir instead	{0}改立{1}为储君
+f69759cf	Named heir	立为储君
+9d9ac527	Lost the contest for the succession to {0}	争储失利，{0}得立

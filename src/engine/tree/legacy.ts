@@ -2,11 +2,10 @@
 // 旧任务书（missions.ts）照原样读过来，换成 model.ts 的结构，推行、界面、存档都走同一条路。
 import { SITE_BY_ID } from '../../data/sites';
 import { TRIBE } from '../../data/tribes';
-import { grant, rewardLines, treesOf, missionsIn, turnsOf, type MissionDef, type Reward } from '../missions';
-import type { Mods, ModKey } from '../mods';
-import { modWord } from '../mods';
-import type { FacId } from '../types';
-import { tx } from '../units';
+import type { FacId } from '../core/types';
+import { tx } from '../core/units';
+import { type ModKey, type Mods, modWord } from '../world/mods';
+import { grant, type MissionDef, missionsIn, type Reward, rewardLines, treesOf, turnsOf } from './missions';
 import type { Item, Need, Node, Tree } from './model';
 
 const text = (m: Mods) => (Object.entries(m) as [ModKey, number][]).map(([k, v]) => modWord(k, v)).join('，');

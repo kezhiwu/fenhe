@@ -1,0 +1,285 @@
+f2e42993	The provinces east of the passes rise against Dong Zhuo, and from this day the realm is divided	关东州郡起兵讨董卓，天下自此分裂
+1311e35d	The court's authority collapses, the provinces and commanderies govern themselves, and the realm is divided	朝廷威令不行，州郡各自为政，天下自此分裂
+c5104b53	The post the court first proposed	朝廷原定的任所
+436abcea	A prosperous district nearby	邻近的富庶之地
+6237983e	A border commandery close to the horse country, where military merit is easily won	边郡，邻近胡马产地，亦易立军功
+a6b69790	Populous and thriving	户口殷实
+7f55d5e7	The Great Worthy Teacher Dies	大贤良师病逝
+c9761877	Zhang Jue has died of illness at Guangzong, and tens of thousands of followers kneel to chant the Scripture of Great Peace in mourning. With the Han army still besieging the city, Zhang Liang and Zhang Bao ask whether the death should be announced and who should lead the faithful.	张角病死于广宗，数万信众跪诵《太平经》致哀。汉军围城未解，张梁、张宝请示：是否公布死讯，以及由何人统领余众。
+62693e1e	Mourn him before the host: the Yellow Heaven shall rise, and none will yield	发丧誓师：黄天当立，死战不降
+45fd4507	Zhang Liang or Zhang Bao succeeds	由张梁或张宝继位
+41c6bafa	The Han armies learn of his death: attack +10% for a year	汉军得知主将已死，一年内攻势 +10%
+9e72c41d	Conceal the death and hold council as usual	秘不发丧，照常升帐
+ed1b3f2f	The army stays steady for now; Prestige −5 when the news gets out	军心暂稳；死讯日后泄露时，名望 −5
+a410187c	Disperse into small bands and preach in the villages	化整为零，散入乡里传道
+1cc5323a	Manpower +8 battalions	兵员 +8 营
+71544fcf	Striking in Mourning	乘丧进讨
+f7609dc9	Zhang Jue Dies of Illness	张角病死
+f9c2a2aa	The Yellow Turban leader Zhang Jue has died of illness at Guangzong. Huangfu Song opened the coffin, beheaded the corpse and sent the head to Luoyang. The remaining forces follow Zhang Liang and Zhang Bao, much weakened.	黄巾首领张角病死于广宗。皇甫嵩开棺戮尸，将首级送往洛阳。黄巾余众由张梁、张宝统领，声势大减。
+5972ed9c	Two Calls for Help	两路告急
+db1f9ec9	Since autumn the court has been calling for troops on two fronts. In Hebei, Zhang Jue is dead, but Zhang Liang and Zhang Bao still hold Guangzong and Xiaquyang, and Huangfu Song intends to surround them. In Nanyang the Yellow Turbans hold Wancheng, which Zhu Jun has besieged for two months without success, to criticism at court. Refugees are also numerous and could be recruited locally.	入秋以来，朝廷两路征兵。河北方面，张角病死，张梁、张宝仍据广宗、下曲阳，皇甫嵩拟趁势合围；南阳方面，黄巾据守宛城，朱儁围攻两月未克，朝中已有非议。各地流民亦众，可就近收编。
+7e5f7812	March north to Guangzong to aid Huangfu Song	北上广宗，助皇甫嵩
+4ae60e86	The main body marches to the walls of Guangzong	主力开赴广宗城外
+55fffd28	One merit recorded, to be counted when rewards are given	记功一次（计入日后论功）
+bdf60f4b	Prestige +4, slight losses	名望 +4，兵马略有折损
+62401ba4	March south to Wancheng to aid Zhu Jun	南下宛城，助朱儁
+611a93c3	The main body marches to the walls of Wancheng	主力开赴宛城城外
+0f7ce743	Gather refugees locally and train them as soldiers	就地收拢流民，编练成军
+c1158e92	Main body +2 battalions	主力加兵 2 营
+fc7aa957	No deed recorded	不记战功
+49d3a1e8	{0} obeys the summons and marches {1}	{0}奉诏从征，{1}
+205278b2	north to Guangzong	北上广宗
+68154ad3	south to Wancheng	南下宛城
+e1562933	The Yellow Turban Host Is Destroyed	黄巾主力覆灭
+19df0127	falls in battle at Guangzong	战死于广宗
+0e1bd732	falls in battle at Xiaquyang	战死于下曲阳
+296f037b	falls in battle at Wan	战死于宛城
+42c7d261	is killed after surrendering	降后被杀
+2f5f3037	is defeated and killed at Yangdi	败死于阳翟
+5777185e	falls in battle at Xihua	战死于西华
+3c06e686	is captured at Cangting	被擒于仓亭
+65492100	Huangfu Song breaks Zhang Liang at Guangzong and slays Zhang Bao at Xiaquyang; Zhu Jun takes Wan; the Yellow Turban host is destroyed	皇甫嵩破张梁于广宗、斩张宝于下曲阳，朱儁克宛城，黄巾主力覆灭
+2fcc1948	In the tenth month Huangfu Song attacked by night and routed Zhang Liang at Guangzong, taking thirty thousand heads while fifty thousand drowned in the river. In the eleventh month he killed Zhang Bao at Xiaquyang, and Zhu Jun took Wancheng. Survivors scattered into the hills and later rose again. {0}	十月，皇甫嵩乘夜出兵，于广宗大破张梁，斩首三万，投河而死者五万；十一月，于下曲阳斩张宝。朱儁亦攻克宛城。余党散入山谷，日后仍有复起。{0}
+7f4c5d82	{0}, under siege by our forces, has surrendered and is now in our charge.	本军所围的{0}开城请降，归本军镇守。
+2a35b7bc	Gain {0}	得{0}
+aaee5725	The Imperial Armies Arrive	官军大至
+e8f00e8e	The court has gathered its armies against the movement. Huangfu Song, Zhu Jun and Lu Zhi have joined forces and attack day and night, with Guangzong and Xiaquyang bearing the brunt. Opinion in the camp is divided between fighting on, withdrawing west into the Taihang, and offering to surrender.	朝廷调集大军来攻，皇甫嵩、朱儁、卢植诸将合兵，昼夜攻城，广宗、下曲阳首当其冲。营中对去留意见不一：死战、西入太行、遣使请降，各有主张者。
+2bcb89c3	The Yellow Heaven shall rise: fight to the end	黄天当立，死战到底
+26d14e35	All armies: morale +10	各军团士气 +10
+01d7a0c8	Han attack +10% for a year	汉军一年内攻势 +10%
+63a97674	Abandon the plain and join Zhang Yan in the Taihang	弃平原，入太行，与张燕合兵
+c8cf5671	Zhang Yan is no longer in power	张燕势力已不存在
+80929500	Alliance with Zhang Yan, who lends two battalions	与张燕同盟，得他两营兵
+b6be7d8c	Suited to defense: attack −10% and army grain −20% for two years	利守不利攻：两年内进攻 −10%，军粮消耗 −20%
+79324793	Send envoys and surrender	遣使请降，以求保全
+7bc0da0e	Become a vassal of the Han; peace with the court	成为汉室附庸，与朝廷罢兵
+1a5c07b8	Legitimacy +15, Prestige −15	大义 +15，名望 −15
+95744515	The Zhangs' old followers are discontented: Loyalty −10 for all officers	张氏旧部不满：众将忠诚 −10
+f646cdfc	Against the rebels	讨贼
+469af0f1	Holding the Taihang	太行据险
+7cdf8736	The Yellow Turbans sue for peace; the court pardons them, and each band keeps where it stands	黄巾请降，朝廷赦之，各守所在
+62c6f553	The Liang Province Rebellion	凉州之乱
+78e4432f	Liang Province rebels	凉州叛军
+677ce16a	Beigong Boyu, of the submitted tribes at Huangzhong, has risen with the Xianling Qiang. They forced the Liang Province notables Bian Zhang and Han Sui to lead them, killed the Protector of the Qiang and the Administrator of Jincheng, and are raiding the Three Adjuncts.	湟中归附的胡人北宫伯玉与先零羌起兵，劫持凉州名士边章、韩遂为首领，杀护羌校尉与金城太守，攻掠三辅。朝廷再添一路叛军。
+2f78e757	With the main Yellow Turban armies broken, the court rewards merit. Huangfu Song becomes General of Chariots and Cavalry on the Left and Zhu Jun on the Right. Our army is credited with {0} victories and {1} places taken, {2}, and may be granted {3}, with the choice of post left open. This is the last large round of appointments; later expansion must rely on our own strength.	黄巾主力已破，朝廷论功行赏：皇甫嵩为左车骑将军，朱儁为右车骑将军。本军胜仗{0}场，攻取{1}处，{2}，可授{3}地方，任所可自行择定。此为朝廷最后一次大规模授官，日后扩地须凭自力。
+c76a048d	first in merit among the commanders	功在诸将之上
+dfc73ac3	merit of a high order	功次甚高
+998339cc	some heads taken	略有斩获
+a273154d	a little service noted	仅录微劳
+9e577c87	one place	一处
+70601c4c	two places	两处
+b583a917	three places	三处
+32a7dce4	four places	四处
+214ea628	Take office as {0}	领命出任{0}
+d4e882e5	Decline the post and serve without rank	辞官不受，愿以白身报国
+fae4613e	Prestige +20, Legitimacy +8	名望 +20，大义 +8
+c807ae3f	Volunteers arrive from all quarters: main body +3 battalions, Coin +100	四方豪杰来投：主力加兵 3 营，钱 +100
+591e4615	Still not an inch of land	仍无寸土
+c4125581	The court weighs merit, and {0} takes office as {1}	朝廷论功，{0}出任{1}
+0301f005	{0} declines all office	{0}辞官不受
+5c36e183	Flogging the Inspector	鞭督邮
+13ec2e6d	By imperial edict, local officials appointed for military merit are to be dismissed. The inspector has arrived in the county and refuses to be seen on the pretext of illness, in expectation of a bribe.	朝廷下诏，凡因军功授官的地方长吏一律裁汰。督邮抵达本县，称病不见，意在索贿。
+635836a5	Zhang Fei, enraged, tied the inspector to the hitching post in front of the county office and beat him with willow branches.	张飞大怒，将督邮缚于县前马桩，折柳条鞭打。
+6104d98e	(According to the Records of the Three Kingdoms, Liu Bei himself beat the inspector; the Romance attributes the act to Zhang Fei.)	（据《三国志》，鞭杖督邮者为刘备本人；《三国演义》改作张飞。）
+2ac88a7c	Hang the seal of office on the inspector and abandon the post	解印绶系督邮之颈，弃官而去
+08fc2dea	The lands granted for merit revert to the court	论功所得地方归还朝廷
+a3232211	Prestige +15, Legitimacy +5	名望 +15，大义 +5
+cf5d2461	The volunteers follow: main body +2 battalions; Zhang Fei Loyalty +10	义勇随行：主力加兵 2 营；张飞忠诚 +10
+831c7ee8	Exercise restraint and pay him off	隐忍不发，以财货打点
+1076d0ad	Keep the present post	保住任所
+0efb8a7e	Coin −40, Legitimacy −5	钱 −40，大义 −5
+56d68eb9	Zhang Fei Loyalty −5	张飞忠诚 −5
+7ecf6249	Submit a record of service and request a review	上书自陈军功，请求查验
+52e7e099	50% chance: keep the post, Prestige +8	五成可能：保住任所，名望 +8
+efa65f1c	50% chance: the petition is rejected and the post is lost	五成可能：陈请被驳，任所照旧收回
+bb517c62	Liu Bei flogs the inspector, abandons his post and flees	刘备鞭督邮，弃官亡命
+649b579a	Liu Bei sets out his record, and the court lets him stay	刘备自陈军功，朝廷准其留任
+2796663a	Liu Bei sets out his record in vain, and loses his post	刘备自陈军功，不准，去官
+b1950476	Zhang Yan Submits to Han	张燕降汉
+7c805a89	Submits	归附
+a7326ab3	Zhang Yan sends envoys to surrender and is made General of the Household Who Pacifies Disorder, in charge of the valleys north of the river	张燕遣使乞降，拜平难中郎将，领河北诸山谷事
+e3e2d134	Zhang Yan of the Black Mountains claims a million followers, and the court lacks the strength to subdue him. He sent envoys to submit, was appointed General of the Household Who Pacifies Disorder, and may recommend men for office.	黑山张燕号称部众百万，朝廷无力征讨。张燕遣使请降，受拜平难中郎将，并获准向朝廷举荐人才。
+cbd897ce	West to Liang	西征凉州
+0bd916e5	Bian Zhang and Han Sui have led tens of thousands of cavalry into the Three Adjuncts and threaten the imperial tombs. The court has appointed Zhang Wen General of Chariots and Cavalry to lead more than one hundred thousand men west, and our army is among those called up. Longxi is distant, the Qiang cavalry are fast, and the campaign is closely watched at court.	边章、韩遂率数万骑进犯三辅，逼近园陵。朝廷拜张温为车骑将军，发诸郡兵十余万西征，本军亦在征调之列。陇西路远，羌胡骑兵行动迅速，朝中对此战极为关注。
+a3b61920	Join the campaign and advance on Meiyang	领兵从征，与诸将同进美阳
+d2d93cb3	Horses +6; the army loses 10%	得马 6，兵力折损一成
+5ba6f88d	Service alongside Dong Zhuo: Favor +10	与董卓同军共事：好感 +10
+9ceefdb0	Propose cutting their supply lines and avoiding battle	献策：断其粮道，避免决战
+2a6dce5d	Prestige +12 with a skilled strategist, otherwise +3	有善谋之士者名望 +12，否则 +3
+f14f55ae	No losses	兵马无损
+b465f606	Cite unrest at home and decline the summons	称本地未安，不赴征调
+769db26d	Support +6 in every city held	所据诸城民心 +6
+6fec6563	{0} follows Zhang Wen west to Liang	{0}从张温西征凉州
+191404a4	Shi Xie Holds Jiaozhi	士燮守交趾
+f3c5e010	Liang Province Rises Again	凉州再乱
+9779fae6	Killed by Han Sui	为韩遂所杀
+8bc96296	Han Sui has killed Bian Zhang and Beigong Boyu and absorbed their followers. {0}	韩遂杀边章、北宫伯玉，兼并其众。{0}
+2b1dfae7	Geng Bi, Inspector of Liang Province, marched against him and was defeated and killed. His major Ma Teng also rebelled and, together with Han Sui, acknowledged Wang Guo of Hanyang as leader and raided the Three Adjuncts.	凉州刺史耿鄙率兵讨伐，兵败身死；其军司马马腾亦反，与韩遂共推汉阳人王国为首，劫掠三辅。
+fe7d2da6	Zhang Chun's Rebellion	张纯之乱
+ce1099b9	Zhang Chun and Zhang Ju lead Qiuliju of the Wuhuan in revolt; Zhang Ju proclaims himself Son of Heaven	张纯、张举引乌桓丘力居反，张举自称天子
+2d849c7c	Zhang Chun, former Chancellor of Zhongshan, and Zhang Ju, former Administrator of Taishan, have risen in alliance with the Wuhuan chieftain Qiuliju and are plundering Qing, Xu, You and Ji. Zhang Ju has proclaimed himself Son of Heaven. The court has ordered Cavalry Commandant Gongsun Zan against them.	前中山相张纯与前泰山太守张举联合乌桓首领丘力居起兵，劫掠青、徐、幽、冀四州，张举自称天子。朝廷命骑都尉公孙瓒领兵征讨。
+db1e1566	The Battle of Shimen	石门之战
+db59de1e	Gongsun Zan has routed Zhang Chun at Shimen in the Dependent State and recovered the captives. The enemy abandoned their families and fled north across the frontier. The White Horse Volunteers ask to continue the pursuit, but heavy snow is approaching and the grain carts are three hundred li behind.	公孙瓒于属国石门大破张纯，夺回被掠百姓，敌军弃妻子越塞北走。白马义从请求继续追击。塞外大雪将至，粮车尚在三百里外。
+1aa1fb02	Cross the frontier and hunt them down	出塞穷追
+1254ce3e	Every Wuhuan army loses 30%, Prestige +12	乌桓各军折损三成，名望 +12
+f61d18e9	60% chance: surrounded at Guanzi, the main body loses 30%	六成可能：反被围于管子城，主力折损三成
+a3eda37f	Halt the pursuit and resettle the people	收兵，安置百姓
+c6f97b94	Prestige +6	名望 +6
+adac6994	Manpower +4 battalions, Support +5 in every city held	兵员 +4 营，所据诸城民心 +5
+6f5f8bdb	Return the captives and make peace with Qiuliju	放还俘虏，与丘力居通好
+77c78dbf	Peace with the Wuhuan, Favor +35	与乌桓罢兵，好感 +35
+e24fc2bc	Horses +8	得马 8
+3e4abc7f	Criticism at court: Legitimacy −4	朝中有所非议：大义 −4
+f544ad98	Gongsun Zan advances too far beyond the frontier, is surrounded at Guanzi and returns when his grain runs out	公孙瓒深入塞外，被围于管子城，粮尽而还
+d5886513	Gongsun Zan runs down the Wuhuan beyond the frontier	公孙瓒追破乌桓于塞外
+e27300ea	Changsha in Peril	长沙告急
+0708b5fd	Ou Xing of Changsha has proclaimed himself general, gathered more than ten thousand men and taken several towns, and Zhou Chao and Guo Shi have risen in support in Lingling and Guiyang. The region is distant, troops are few, and no one at court has volunteered. An edict promises the office of Administrator of Changsha to whoever restores order there.	长沙人区星自称将军，聚众万余攻陷城邑，周朝、郭石于零陵、桂阳响应。荆南路远兵少，朝中无人请行。诏书许诺：平定长沙者，授长沙太守。
+c28e6e70	Volunteer to lead the campaign south	请命南下，亲自讨贼
+de5ccd65	The main body marches to Changsha; its towns no longer obey the court and must be taken by force	主力开赴长沙城外；长沙诸城已脱离朝廷，须自行攻取
+97621e20	Claim Changsha; attack +10% and siege +25% for two years	宣称长沙，两年内进攻 +10%、围城 +25%
+c7c15f78	Recommend another man	举荐别人
+f4ebafb6	Recommend Sun Jian	举荐孙坚
+5dd35c7d	Prestige +4, Legitimacy +2	名望 +4，大义 +2
+ce9b322c	Sun Jian leads the campaign; Favor +25	孙坚领兵南下，好感 +25
+b3f68095	Petition for tax relief in the south	上书请免荆南赋税，以安民心
+0a206073	Legitimacy +6	大义 +6
+1ce4989e	Coin −30 (payments to the eunuchs)	钱 −30（打点中官）
+6ae4304a	By Edict Against Ou Xing	奉诏讨区星
+9639d7d3	Ou Xing rises in Changsha; {0} is ordered south against him	长沙区星作乱，{0}奉诏南下讨贼
+f5cd0721	Tao Qian in Xu Province	陶谦刺徐州
+d3e27891	The Yellow Turbans have risen again in Xu Province, and the court has appointed Tao Qian as its Inspector. He defeated them on arrival, took Zang Ba and Sun Guan into service, and restored order for the time being.	徐州黄巾复起，朝廷以陶谦为徐州刺史。陶谦到任后击破黄巾，任用臧霸、孙观为将，徐州暂告安定。
+d11b2092	The White Wave Rising	白波起事
+be20d5b2	The White Wave bandits rise	白波贼起
+ae66e4a4	Guo Tai and other Yellow Turban survivors have risen in the White Wave Valley in Xihe. Known as the White Wave Army and numbering more than one hundred thousand, they are plundering Taiyuan and Hedong.	黄巾余党郭太等人在西河白波谷起事，号称白波军，部众十余万，劫掠太原、河东。
+5217f547	From Inspectors to Governors	废史立牧
+d3f28fe2	Liu Yan becomes Governor of Yi Province	刘焉为益州牧
+9fc0bdb7	Liu Yu becomes Governor of You Province	刘虞为幽州牧
+374e767a	The Minister of Ceremonies, Liu Yan, attributes the spread of rebellion to the limited powers of the inspectors and proposes appointing ministers of standing as governors instead. The court agrees: {0}. Governors control both the army and the administration of a province, which opens the way to regional warlords.	太常刘焉认为，四方叛乱频起，原因在于刺史权轻，建议改设州牧，由有声望的重臣出任。朝廷采纳其议：{0}。州牧总揽一州军政，群雄割据之势由此开端。
+6990a860	Liu Yan, Minister of Ceremonies, has petitioned the throne to replace inspectors, whose powers are too limited, with governors. The court agrees, and Liu Yan and Liu Yu each receive a province. The governorship of {0} is still open and may be sought with money and Prestige. It confers only a title; whether the cities submit will depend on actual strength.	太常刘焉上书，认为四方叛乱频起在于刺史权轻，应改设州牧。朝廷采纳，刘焉、刘虞各领一州，{0}人选未定。州牧之任可凭财力与名望争取，但仅为名分，州中诸城是否归附仍取决于实力。
+753bf642	Spend money to be named to {0}	使钱求领{0}
+2964835a	Coin −150, Legitimacy −3	钱 −150，大义 −3
+8397342f	Claim the three richest commanderies of {0}	宣称{0}最富的三个郡
+ec5534d1	Overtures in {0} are more likely to succeed for three years	三年内在{0}招抚更易成
+c0e51ac4	Argue that governors would be too powerful and oppose the proposal	力陈州牧权重难制，请罢此议
+0ba311c9	The court does not agree, but the scholars approve	朝廷未予采纳，但士林称许
+ae3f56b1	Forgo the title and concentrate on administration	不争名位，专务经营
+673bcf46	Support +5 in every city held	所据诸城民心 +5
+e6c15093	{0} seeks the governorship of {1}	{0}求领{1}
+c063b0c7	Qiangqu Is Killed	羌渠被杀
+08d7d5ca	is killed by his own people	为国人所杀
+5c4a9b35	The court has repeatedly levied Southern Xiongnu troops. Fearing that the levies would never end, the Xiongnu killed their chanyu Qiangqu. His son Yufuluo, stranded in Han territory, has proclaimed himself chanyu and raids together with the White Wave bands.	朝廷屡次征发南匈奴兵助战，匈奴部众忧虑征发无已，杀单于羌渠。其子於夫罗滞留汉地，自立为单于，与白波各部共同劫掠。
+aa1dc669	The Eight Colonels of the Western Garden	西园八校尉
+bde4aab9	Emperor Ling has created the Eight Colonels of the Western Garden under the eunuch Jian Shuo, Colonel of the Upper Army. Yuan Shao commands the Central Army, {0}, and the others include Bao Hong and Chunyu Qiong. Membership brings access to the emperor, but also the appearance of siding with the eunuchs.	灵帝设西园八校尉，以宦官蹇硕为上军校尉，统领诸将。袁绍为中军校尉，{0}，同列者另有鲍鸿、淳于琼等。入列者可接近天子，但亦将被视为依附宦官。
+dc812a6e	Cao Cao is named Colonel Who Arranges the Army	曹操为典军校尉
+1f7e03c3	one place is still open and our name has been put forward	尚有一席空缺，朝中有人举荐本方
+88ff9978	Accept the post and befriend the other colonels	受命入列，结交诸校尉
+919ff28b	Prestige +8	名望 +8
+769d8c41	Later Favor with Yuan Shao and Bao Xin +15	日后与袁绍、鲍信好感 +15
+812f8490	Cultivate Jian Shuo and command an additional guard unit	交结蹇硕，多领一部禁军
+48963220	Coin −80, Legitimacy −5	钱 −80，大义 −5
+b403e310	Main body +2 battalions of foot and 1 of horse	主力加兵 2 营、骑 1 营
+94f01551	Plead duties on the frontier and return to train troops	辞以边事，归镇练兵
+9667a87e	The Yellow Turbans Rise Again	黄巾复起
+66596d5f	The remaining Yellow Turbans of Qing and Xu have risen again. They number in the hundreds of thousands and are overrunning commanderies and counties.	青州、徐州黄巾余众再度起事，攻破郡县，部众数十万。
+f6d64e30	Claim Le'an and Jinan	宣称乐安、济南
+f0dae6a7	Overtures in Qing Province are more likely to succeed for three years	三年内在青州招抚更易成
+17a82175	Manpower +6 battalions	兵员 +6 营
+ebf879d5	At Fuhan, Song Jian styles himself King Who Pacifies Han, proclaims a reign title and appoints a court	宋建在枹罕自号河首平汉王，改元，置百官
+eb155fbe	Zhang Chun's Head Is Taken	张纯授首
+6a2f961f	Liu Yu sends envoys to win over the Wuhuan, and Qiuliju submits; Zhang Chun is killed by his retainer Wang Zheng, who sends the head to Liu Yu	刘虞遣使招谕乌桓，丘力居归降；张纯为门客王政所杀，传首刘虞
+96bbb18e	Emperor Ling Dies	灵帝崩
+fe95a5ad	dies in the Southern Palace	崩于南宫
+11179b88	In the fourth month of Zhongping 6, Emperor Ling died in the Hall of Excellent Virtue in the Southern Palace. Prince Liu Bian succeeded him under the regency of Empress Dowager He, assisted by General-in-Chief He Jin and Grand Tutor Yuan Wei. He Jin and Yuan Shao planned to destroy the eunuchs, but the Empress Dowager refused. He Jin then summoned Dong Zhuo, Governor of Bing Province, Qiao Mao, Administrator of Dong, and others to march on the capital and put pressure on her.	中平六年四月，灵帝崩于南宫嘉德殿。皇子刘辩即位，何太后临朝，大将军何进与太傅袁隗辅政。何进与袁绍谋诛宦官，太后不许；何进召并州牧董卓、东郡太守桥瑁等引兵向京城，以胁太后。
+43bb3149	A Secret Letter from the General-in-Chief	大将军密信
+72205dca	Emperor Ling has died, leaving a young successor. General-in-Chief He Jin wishes to destroy the eunuchs, but Empress Dowager He refuses, and he is secretly summoning regional commanders to the capital to put pressure on her. His letter has arrived, and the messenger awaits a reply. {0}	灵帝驾崩，少帝年幼。大将军何进欲诛宦官，何太后不许，遂密召各地将领率兵入京，以向太后施压。密信已送达本镇，使者等候答复。{0}
+ac4e02b2	Dong Zhuo has written to the throne: “Your servant now marches on Luoyang to the sound of bells and drums, and asks leave to arrest Zhang Rang and the others and cleanse the court of corruption.”	董卓上书称：“今臣辄鸣钟鼓如洛阳，请收让等，以清奸秽。”
+e314c6d2	Chen Lin and Cao Cao both object, arguing that a single jailer would suffice to deal with the eunuchs and that no outside generals are needed.	陈琳、曹操均持异议，认为诛除宦官仅需一名狱吏，不必召外将。
+ef5a713d	Assemble the troops and march on Luoyang	即日点兵，开赴洛阳
+2448ecee	The main body moves up to Luoyang	主力进至洛阳附近
+1e759fe6	If unrest breaks out in Luoyang in the autumn, our army can intervene	入秋若洛阳有变，可就近介入
+09524cbf	Urge him to punish only the ringleaders and summon no troops	回信力劝：仅诛首恶，勿召外兵
+2c3d10b4	The better the strategist, the higher the chance of success; if He Jin agrees, Dong Zhuo does not enter the capital	谋略越高，劝阻成功的可能越大；若成功，董卓不入京
+24e44c8c	Take no part and attend to local affairs	按兵不动，整顿本地
+9c9aef24	Grain +60, morale +8 across the army	粮 +60，全军士气 +8
+0a5be71c	No involvement in events at Luoyang	不介入洛阳之变
+002d2534	He Jin follows the advice of {0} and summons no outside troops	何进听从{0}之言，未召外兵
+210b59f1	{0} advises He Jin against summoning outside troops, without success	{0}上书劝何进勿召外兵，未获采纳
+176b7d17	Fire over Luoyang	洛阳火起
+8530cee1	He Jin entered the palace alone and was killed by the eunuchs. Yuan Shao and Yuan Shu set fire to the Southern Palace and put more than two thousand eunuchs to death. Zhang Rang has taken the young emperor and the Prince of Chenliu out through the north gate toward the Yellow River. Our army is camped outside the city. {0}	何进独自入宫，为宦官所杀。袁绍、袁术纵火攻南宫，诛杀宦官两千余人；张让挟少帝与陈留王出北门，奔往黄河。本军驻于城外。{0}
+9da1b8ca	Dong Zhuo's troops from Liang are also approaching the Mang Hills from the west.	董卓的凉州兵亦自西面赶往北邙。
+8eccf07b	Ride to the Mang Hills overnight and recover the emperor	星夜赶赴北邙，迎回天子
+b93d2e02	{0} to arrive first: escort the emperor to Luoyang and gain the city	{0}把握抢先抵达：奉天子入洛阳，得洛阳一城
+264c68cc	Success makes an enemy of Dong Zhuo; failure costs 20% of the troops	若成功，与董卓结怨；若失败，折兵两成
+5510934d	Enter the city, restore order and absorb the scattered Northern Army	入城弹压，收编北军散卒
+cda91e9d	Main body +3 battalions of foot and 1 of horse	主力加兵 3 营、骑 1 营
+f393b430	Seal the treasuries, secure the archives and withdraw	封存府库，保全图籍，率军退出
+3a407868	Coin +200, Learning +60	钱 +200，学 +60
+8b46dbd2	is killed by the eunuchs	为宦官所杀
+085a5ff7	drowns himself in the river	投河而死
+dd978d05	is killed by Yuan Shao	为袁绍所杀
+4c8df245	{0} meets the Emperor in the Mang Hills and brings him home to Luoyang	{0}迎天子于北邙，奉还洛阳
+339d8b1e	{0} reaches the Mang Hills after Dong Zhuo has already taken charge of the emperor	{0}赶至北邙，天子已被董卓迎走
+c2e3f9a3	Dong Zhuo Enters the Capital	董卓进京
+277668b1	He Jin entered the palace and was killed by Zhang Rang and other eunuchs. Yuan Shao and Yuan Shu then led troops inside and put more than two thousand eunuchs to death, while Zhang Rang fled with the young emperor and drowned himself in the river. Dong Zhuo met the emperor at the Mang Hills and entered Luoyang, absorbed the troops of He Jin and his brother, and induced Lü Bu to kill Ding Yuan and bring over his army. All military power in the capital is now in Dong Zhuo's hands.	何进入宫，为宦官张让等所杀。袁绍、袁术领兵入宫，诛宦官两千余人；张让劫少帝出逃，投河而死。董卓于北邙迎回天子，进入洛阳，兼并何进兄弟部众，又诱使吕布杀执金吾丁原，收编其军，京城兵权尽归董卓。
+68a98039	Depose the young emperor, enthrone the Prince of Chenliu and become Chancellor of State	废少帝，立陈留王，自任相国
+3349436a	Gain the Luoyang country and the Son of Heaven	得洛阳一带与天子
+15c41490	Lü Bu, Zhang Liao and Gao Shun enter our service	吕布、张辽、高顺来投
+e03801d2	Prestige +15, Legitimacy −15; the provinces east of the passes will rise	名望 +15，大义 −15；关东州郡必将起兵
+63868382	Serve the young emperor as regent for the time being	奉少帝辅政，徐图后计
+2de8afe6	Prestige +5, Legitimacy +5	名望 +5，大义 +5
+b18dc619	Withdraw to Hedong with the emperor	奉天子还镇河东，避开险地
+3dc3b26d	The emperor moves to Hedong; Luoyang is left to the ministers	天子移驾河东，洛阳交由公卿留守
+70132a93	Prestige +8, +2 battalions of horse	名望 +8，兵马加骑 2 营
+2111ec3d	is killed by Lü Bu	为吕布所杀
+11a29ea4	Dong Zhuo takes the Emperor back to Hedong	董卓奉天子还镇河东
+43f8a0de	Dong Zhuo deposes the young emperor as Prince of Hongnong and raises Liu Xie, Prince of Chenliu, who becomes Emperor Xian	董卓废少帝为弘农王，立陈留王刘协，是为献帝
+78b479a2	He Jin was killed by the eunuchs, and Yuan Shao put all the eunuchs to death. Dong Zhuo entered Luoyang with the Liang Province army, induced Lü Bu to kill Ding Yuan and absorbed his troops. He deposed the young emperor, enthroned the Prince of Chenliu and made himself Chancellor of State, with the privilege of entering the hall armed and shod. Yuan Shao and Cao Cao both fled the capital.	何进为宦官所杀，袁绍尽诛宦官。董卓引凉州兵入洛阳，诱吕布杀丁原而并其众，废少帝，立陈留王，自任相国，剑履上殿，入朝不趋。袁绍、曹操先后出逃。
+5748aea0	Upheaval in the Palace	宫中之变
+b0bf88f3	He Jin Destroys the Eunuchs	何进诛宦官
+e08a95a2	He Jin summoned no outside troops and had only Zhang Rang, Zhao Zhong and the other ringleaders arrested. The eunuchs were executed and the empress's kin now dominate the court, but the capital has no strong army and the provinces increasingly ignore its orders.	何进未召外兵，仅令狱吏收捕张让、赵忠等首恶。宦官伏诛，外戚专权，但京师缺乏强兵，州郡渐不听命于朝廷。
+4860c048	He Jin was killed by the eunuchs, and Yuan Shao put all the eunuchs to death. The capital has no strong army, the court's orders carry no further than Luoyang, and governors and administrators keep armies of their own.	何进为宦官所杀，袁绍尽诛宦官。京师无强兵可依，朝廷威令不出洛阳，州牧郡守各自拥兵。
+db03fe27	The Three Adjuncts Hold Out	三辅未附
+4573b46d	Huangfu Song commands thirty thousand men in the Three Adjuncts and has an old grudge against Dong Zhuo. His chief clerk Liang Yan urges him to act on the edict against the traitor and join Yuan Shao in attacking from both sides. Dong Zhuo holds the emperor and can summon Huangfu Song to court by edict.	皇甫嵩率三万兵驻扎三辅，与董卓素有旧怨，其长史梁衍劝其奉诏讨逆，与袁绍东西夹击。当前天子在董卓手中，可下诏征召皇甫嵩入朝。
+97f1d44c	Summon him to court by edict	以诏书征其入朝
+bd2eb489	70% chance: Huangfu Song obeys and Jingzhao comes under our control	七成可能：皇甫嵩奉诏入朝，京兆归属本方
+884bc30e	Claim the Three Adjuncts; Overtures in Sili are more likely to succeed for three years	宣称三辅，三年内在司隶招抚更易成
+94061842	Send troops through the passes and take Chang'an	发兵入关，先取长安
+4078f141	Claim the Three Adjuncts; siege +25% for two years	宣称三辅，两年内围城 +25%
+3f107e4a	Main body +2 battalions, Legitimacy −4	主力加兵 2 营，大义 −4
+c257f5b1	Approach him with courtesy and ask him to help defend Guanzhong	折节下交，请其共守关中
+62941e47	Huangfu Song joins, Legitimacy +5	皇甫嵩来归，大义 +5
+56896df8	Claim the Three Adjuncts	宣称三辅
+c3160131	Huangfu Song obeys the edict; Jingzhao passes to Dong Zhuo	皇甫嵩奉诏入朝，京兆归董卓
+d11b9453	Huangfu Song pleads illness and ignores the edict	皇甫嵩称病不奉诏
+65f08e72	Toward the Passes	兵向关中
+baef7fd5	The Realm Divides	天下分裂
+50c09ab9	is poisoned by Li Ru	为李儒所鸩
+afcbfc38	{0} The provinces and commanderies now govern themselves, and {1}. Cities the court can no longer control are open to whoever arrives first, and every party is deciding on its first move.	{0}州郡各自为政，{1}。朝廷已无力统辖的城邑，可由先至者占据。各方均在确定初步方略。
+8332ca08	In the first month of 190, the provinces east of the passes rose against Dong Zhuo and chose Yuan Shao, Administrator of Bohai, as their leader. Han Fu, Kong Zhou, Liu Dai, Wang Kuang, Zhang Miao, Qiao Mao, Yuan Yi, Bao Xin and Yuan Shu each command tens of thousands of men. Dong Zhuo holds the emperor and intends to move west to Chang'an.	初平元年正月，关东州郡起兵讨董卓，推渤海太守袁绍为盟主。韩馥、孔伷、刘岱、王匡、张邈、桥瑁、袁遗、鲍信、袁术各拥数万之众。董卓挟天子，有意西迁长安。
+bfaad060	The emperor is in Dong Zhuo's hands, but his edicts carry no further than Luoyang. The lords east of the passes keep their own armies and, though nominally loyal, wait on events.	天子在董卓手中，但诏令不出洛阳。关东州郡各拥兵马，名为汉臣，实则观望。
+be598777	In 190 the court's authority has collapsed, and governors and administrators each hold their own territory.	初平元年，朝廷威令不行，州牧郡守各据一方。
+7e97a1d6	the {0} places already taken remain ours	此前攻取的{0}处城邑仍归本方
+81e510bb	our side holds no city	本方尚无城邑
+11c70ecc	Spend the family fortune to raise volunteers	散家财，募义兵
+65589dd5	Main body +4 battalions	主力加兵 4 营
+909ea354	Send a proclamation to the provinces	传檄州郡，表明立场
+da2cae26	Prestige +12, Legitimacy +6	名望 +12，大义 +6
+b215b5b4	Favor with the lords of the East +8	关东各家好感 +8
+f49ea122	Close the borders and consolidate	闭境安民，巩固根本
+6c8bf349	Support +12 in every city held	所据诸城民心 +12
+7b3f161c	Grain +120, Coin +60	粮 +120，钱 +60
+ff67273d	The Eastern Coalition	关东会盟
+8b610310	Qiao Mao, Administrator of Dong, has issued a proclamation in the name of the Three Excellencies listing Dong Zhuo's crimes. The eastern lords have met at Suanzao, chosen Yuan Shao as leader and invited us to join them. Dong Zhuo has also sent an envoy, with a seal of office and gold.	东郡太守桥瑁假托三公名义传檄州郡，历数董卓罪状。关东诸侯会盟于酸枣，推袁绍为盟主，并遣使邀请本方共同讨董。董卓亦派使者前来，赠以印绶与黄金。
+06d8fccd	Swear the oath and join the war against Dong Zhuo	歃血为盟，共讨董卓
+5a0418cd	War with Dong Zhuo	与董卓开战
+2142be7b	Prestige +10, Legitimacy +5	名望 +10，大义 +5
+0fd40ca4	Favor +20 with the eastern lords	与关东诸侯好感 +20
+922d2ba6	Merit won against Dong Zhuo will be rewarded later	讨董有功者，日后论功受赏
+d9ba0704	Take no part and await developments	按兵不动，静观其变
+2297d77f	Legitimacy −5	大义 −5
+d52c0f50	Grain +60	粮 +60
+b45308f5	Secretly accept Dong Zhuo's seal and offend neither side	暗受董卓印绶，两不开罪
+2ced739b	Coin +150, Favor with Dong Zhuo +40	钱 +150，与董卓好感 +40
+0432eee9	Legitimacy −8; 30% chance of exposure, with Favor −20 among the eastern lords	大义 −8；三成可能事泄，关东诸侯好感 −20
+426f6aa6	{0} joins the oath at Suanzao	{0}会盟酸枣
+449efb6e	{0} has secretly accepted Dong Zhuo's seal; the matter is exposed and the eastern lords are displeased	{0}私受董卓印绶，事泄，关东诸侯不满

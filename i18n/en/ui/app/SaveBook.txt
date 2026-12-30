@@ -1,0 +1,17 @@
+01d621ae	{0} · Season {1}	{0} · 第 {1} 季
+ed416b63	The save of the present campaign cannot be read; writing may have been interrupted, or it comes from a newer version. There is no usable autosave either.	当前战役的存档无法读取，可能写入时中断，或来自更新的版本；亦无可用的自动存档。
+8b786bc1	The save of the present campaign cannot be read. An autosave has been loaded instead: {0}.	当前战役的存档无法读取，已改用自动存档：{0}。
+6a239018	This save cannot be read; writing may have been interrupted, or it comes from a newer version. Please choose another.	该存档无法读取，可能写入时中断，或来自更新的版本。请选择其他存档。
+645f0c7f	The save could not be written, possibly because storage is full.	存档写入失败，可能因存储空间不足。
+b4129fb0	@skip	壹贰叁
+f91b8204	Empty	空档
+c54d0ff7	Overwrite?	确认覆盖
+5fd96211	Save	存入
+b6b97ac6	Load	读取
+3c06abe1	Delete?	确认删除
+38cadf48	Del	删
+3755f56f	Delete	删除
+ac8a7384	Manual saves	手动存档
+00a9a6b2	Autosaves	自动存档
+a8e08580	Saved automatically before each season ends; the last five are kept	每季结束前自动存档，保留最近五季
+6682cbab	No autosaves yet.	尚无自动存档。

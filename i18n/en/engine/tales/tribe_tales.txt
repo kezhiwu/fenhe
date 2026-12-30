@@ -1,0 +1,315 @@
+01dfaa74	cinnabar and tribute cloth	丹砂、賨布
+c53ebf44	copper, iron and timber	铜铁、竹木
+fe0ca9db	sheep, horses and cloth	羊马、布匹
+1732f9b3	cattle, horses and hides	牛马、皮毛
+c665dffa	horses and furs	马匹、皮毛
+6eeed018	sable and fine horses	貂皮、名马
+be57b1a2	scented rugs and good horses	香罽、良马
+dcfb211d	patterned cloth and pearls	班布、真珠
+5ec227ad	ivory and aloeswood	象牙、沉香
+8ffdeaaa	bright pearls and pepper	明珠、胡椒
+38086a2d	glass and coral	琉璃、珊瑚
+2dd7232c	In autumn several thousand horsemen crossed the frontier, carried off livestock and people, and rode up to the city walls.	秋季，胡骑数千越过边塞，劫掠牲畜人口，前锋一度抵达城下。
+8774e822	Qiang horsemen came through the pass, took the autumn grain, burned two outposts and drove off the livestock.	羌骑自山口进入，劫掠秋粮，焚毁两处亭障，驱赶牲畜返回。
+470286f1	The Di came down from the hills at night, surrounded a frontier stronghold and emptied its granary.	氐人夜间下山，围攻边境坞堡，搬空仓中粟米。
+c9e1b09e	Man warriors came down the streams in small boats, plundered a government granary and returned to the mountains.	蛮兵乘小舟沿溪而下，劫掠官仓后返回山中。
+994f7011	Hill people broke into two post stations, took oxen and iron tools and withdrew.	山民出山攻破两处乡亭，夺取耕牛与铁器后撤回。
+76faadb1	Eastern Yi foot and horse crossed the river to raid. The border counties shut their gates, and crops and people outside the walls were lost.	东夷步骑渡水入寇，边县闭城自守，城外庄稼与人口多有损失。
+bd5f684a	Horsemen cut the post road and robbed a merchant caravan. The border city has lit its beacons for help.	胡骑切断驿道，劫掠商旅，边城举烽火求援。
+f45edbd9	Several dozen Wa ships landed at night, plundered the fishing villages and left before dawn.	倭船数十艘夜间泊岸，劫掠渔村，天明前离去。
+76e849a2	Troops from beyond the southern frontier came up the coast, burned a county office and carried off several hundred officials and commoners.	徼外兵沿海北上，焚毁边县官署，掳走吏民数百人。
+de17fea6	Horsemen from the west crossed the pass, plundered the market of a border city and returned with the goods.	西方骑兵越过山口，劫掠边城市集后携财物返回。
+0bc15d58	Foreign troops crossed the border and besieged a city for several days, withdrawing once a ransom was paid.	外国兵马越境围攻边城数日，取得赎金后撤退。
+86d03ea0	Raid on the Border	边城告警
+f9829da7	{0} raids {1}. {2}	{0}来犯{1}。{2}
+9532c668	Send {0} beyond the wall in pursuit	令{0}出塞追击
+59789d4c	Send troops in pursuit	派兵出塞追击
+8f96cc79	{0}: people and goods are recovered, Prestige +5	{0}把握：夺回人口财物，名望 +5
+55f650a6	On failure: 15% of the force is lost and the raid goes unpunished	若失败，损失兵力一成半，边境仍受劫掠
+c69fa65b	No troops available on the frontier	边境无兵可调
+0d3853f4	Clear the countryside and do not pursue	坚壁清野，不予追击
+6cd1fca4	Slight losses of Grain and Coin	粮、钱略有损失
+621cfb5b	Support −4 in the border city	边城民心 −4
+e62c4a9d	Send an envoy with silk to negotiate	遣使交涉，赠以缯帛
+ba07fc4a	Most of the captives are returned, Favor +18	索回大部分人口，好感 +18
+40abf703	Allow them to trade	准许互市
+f13e1d5e	Favor +25; no raids while the market is open	好感 +25，互市期间不再犯边
+66041e38	{0} has pursued and defeated {1}, recovering people and livestock	{0}出塞追击，击败{1}，夺回人口牲畜
+dc6c4cbe	The pursuit of {0} has failed with some losses	出塞追击{0}失利，兵马有所损失
+f1a336b1	A Policy for the Tribes	安置部众
+6987f3d4	{0} is now part of our territory, but its people are not yet reconciled. Without a garrison the area may rebel again. A policy must be chosen.	{0}已经纳入版图，当地民心尚未归附。若无兵驻守，日后可能再度反叛。治理方式有待决定。
+cc283bb4	Keep their customs and their chiefs	因其旧俗，沿用原有首领
+35929826	Support here +35	此地民心 +35
+9e83efa9	Favor +10 with kindred tribes, less risk of revolt	同族好感 +10，再度反叛的可能降低
+a781c60c	Conscript their warriors	征其精壮为兵
+7df94ea3	Gain {0} battalions of tribal troops, Manpower +{1}	得番兵{0}营，兵员 +{1}
+4db60fce	Local Support −15, greater risk of unrest	此地民心 −15，易生变乱
+c7961b2f	Resettle them inland as registered households	迁其部众入内地，编为民户
+cbec131f	Population +1 in the nearest city, Manpower +1	邻近郡城人口 +1，兵员 +1
+f3a461fa	Population here halved, Support +15	此地人口减半，民心 +15
+291266f0	Make it policy: newly joined tribes keep their customs	定为常例：此后新附部众均沿用旧俗
+702000ad	Support +35 here, Favor +10 among their kin	此地民心 +35，同族好感 +10
+449d7806	Applied automatically from now on	此后自动照此处理，不再询问
+43423887	A Request for Grain	荒年乞粮
+c2a7ccbc	Heavy snow for a month has killed half the herds of {0}. {1} has sent to the frontier to ask for a season's loan of grain. The frontier commander warns that, if refused, they may raid in spring.	大雪持续三旬，{0}牲畜冻死过半。{1}遣人到边塞请求借粮一季。边将认为，若予拒绝，其部开春后可能入塞劫掠。
+99961e16	Grain −80	粮 −80
+4910dcf1	Favor +28, Prestige +4	好感 +28，名望 +4
+d73669d7	Trade grain for iron	以粮易铁
+b7462094	Trade grain for horses	以粮易马
+ec6cd96c	Grain −60, Iron +8	粮 −60，铁 +8
+7a411277	Grain −60, Horses +8	粮 −60，马 +8
+727e7ddf	Favor +8	好感 +8
+99224f89	Admit the hungry and register them as households	准许饥民入塞，编为民户
+881f94c4	Population +1 in a border city, Manpower +1	边城人口 +1，兵员 +1
+04b25e08	Their forces −20%, Favor −8	其部兵力减少两成，好感 −8
+5daece32	Close the pass	闭关不纳
+f46acdde	Favor −20	好感 −20
+50bbb9c5	A raid in spring is likely	开春后很可能入寇
+2067209c	A Contested Succession	部中争立
+bff6b381	The old ruler of {0} has died and {1} has succeeded, but another branch of the family refuses to accept this. The two sides face each other across a river, and both have sent envoys to ask for recognition.	{0}故主去世，{1}即位，族中另有一支拒绝承认，双方隔河对峙，并各自遣使前来，要求承认其地位。
+96cc8f8c	Send an envoy to invest {0}	遣使册立{0}
+1ce1aff3	Favor +28, Legitimacy +2	好感 +28，大义 +2
+14c00aef	Secretly support the other branch	暗中资助另一支，使其相攻
+e580780e	Coin −70, {0}: the tribe splits and its forces are halved	钱 −70，{0}把握：其部分裂，兵力减半
+cc9cacff	If exposed: Favor −35	若败露，好感 −35
+c2fe419a	Attack while they are divided	乘其内乱出兵
+c6d35a67	War on them, with a valid cause	对其开战，具备开战理由
+3d808d60	Their Morale −30, our Morale +8	其军士气 −30，本军士气 +8
+fb819eea	Prestige +2	名望 +2
+81e5ccb7	{0} has attacked {1} during its internal conflict	{0}乘{1}内乱出兵
+f0c7cac7	The two branches of {0} have fought each other, with heavy losses	{0}两部相攻，实力大损
+a862cdfb	The secret support for a rival branch of {0} has been exposed	暗中资助{0}别部之事败露
+5049d2cb	A Killing at the Market	关市命案
+6f92e7aa	There has been a killing at the frontier market. Tribesmen of {0}, trading {1} for salt and iron, found that a Han merchant had given short measure and adulterated his ironware, and one of them cut him down. Several hundred people from each side are confronting one another at the gate.	关市发生命案。{0}部众以{1}交换盐铁，发现汉商短缺斤两，并在铁器中掺假，遂拔刀杀死商人。双方各聚集数百人，在市门对峙。
+efc80f60	Punish the fraud first, then try the killing	先惩处奸商，再审理命案
+be03b8b7	Favor +14, Prestige +2	好感 +14，名望 +2
+815ee613	Prosecute the killing and demand compensation	追究命案，责令其部赔偿
+17bf12f6	Coin +50	钱 +50
+2031606b	Have {0} settle it by their customary compensation	派{0}依其旧俗议定赔偿
+d3acaa0a	Settle it by their custom, with livestock as compensation	依其旧俗，以牲畜赔偿
+6774b686	Favor +6, Grain +20	好感 +6，粮 +20
+7f72f45f	Legitimacy −1	大义 −1
+efcd6495	Close the market for three years	闭市三年
+7522fef6	The market is closed, Favor −10	互市停止，好感 −10
+e8e387c9	A Hostage Prince	遣子入侍
+2c31b429	After submitting, {0} has followed custom and sent a son to attend at court. He is about fifteen and speaks little Chinese. The elder accompanying him awaits instructions.	{0}归附后，依惯例遣子入侍。其子年约十五，汉语尚不熟练，随行长者等候主公安排。
+f749da1c	Keep him in the household and educate him	留于府中，教其读书
+56c86792	Favor +20, Legitimacy +3	好感 +20，大义 +3
+c78b49a6	Enroll him in the guard with his own horsemen	编入宿卫，统领本部骑兵
+83436dbb	Gain a tribal officer and 1 battalion of picked cavalry	获得番将一员，精骑 1 营
+79e355d7	Send him home with rich gifts	厚赐衣冠，送其返回
+1b50adc4	Prestige +8, Favor +30	名望 +8，好感 +30
+e45b2764	Son of {0}, at court as a hostage	{0}之子，入侍为质
+52771b2e	The Auxiliaries' Term Ends	番兵期满
+ca4f9e6d	The troops borrowed from {0} have served their agreed term and are ready to return. Their leader asks for a decision.	自{0}借调的兵马约定期限已满，准备返回，其首领请求主公决定去留。
+cb3781c9	Reward them generously and send them home	厚加赏赐，送其返回
+3676a71d	Favor +14, easier to borrow troops again	好感 +14，日后更易再次借兵
+6a9272b8	Pay more and keep them for another year and a half	增发钱粮，延留一年半
+46e5b68c	They stay 6 more seasons; Favor −3	再留 6 季，好感 −3
+29eb16ac	Send them back as agreed	依约送还
+42b20ff0	The warriors go home	番兵归部
+9c2be257	Refuse, and enroll them in our own army	拒绝放还，编入本军
+a6561478	The auxiliaries become our troops	其兵马归本方所有
+7631243b	Favor −40, Legitimacy −4	好感 −40，大义 −4
+d0c16587	{0} has kept the troops of {1} and enrolled them in its own army	{0}扣留{1}兵马，编入本部
+c493afff	King of the Five Streams	五溪蛮王
+481e1363	The Man of the Five Streams live on the upper Yuan River under Shamoke, where commandery troops can hardly penetrate. {0} advises against an attack, proposes to win them over with gifts and a seal, and offers to go in person.	五溪诸蛮居于沅水上游，由沙摩柯统领，郡兵难以深入其地。{0}认为不宜强攻，主张以金帛印绶招抚，并自请前往。
+6a08dc64	Send {0} to the Five Streams with a seal	派{0}持印绶入五溪
+2e538918	Coin −80, {0}: the Man of the Five Streams submit to us	钱 −80，{0}把握：五溪蛮归附本方
+9150a93c	On failure: Favor +15 all the same	若失败，好感仍 +15
+f54818d5	Go in person with {0} for an archery contest with Shamoke	由{0}随行入山，与沙摩柯比试射术
+91fd1fc8	{0}: victory, Favor +45 and an alliance	{0}把握：获胜，好感 +45，结为同盟
+491bf38d	On defeat: Favor +10, Prestige −3	若落败，好感 +10，名望 −3
+fa59c325	March up the Yuan River against them	沿沅水进兵征讨
+aeb86521	War on the Five Streams, with a claim on their land	对五溪蛮开战，获得其地宣称
+310204de	{0} is marching up the Yuan River against the Five Streams	{0}沿沅水进兵，征讨五溪蛮
+e5aaa250	{0} has won an archery contest with Shamoke, and the Five Streams are now friends of {1}	{0}与沙摩柯比试射术获胜，五溪蛮与{1}结好
+3f27f042	{0} has lost an archery contest with Shamoke	{0}与沙摩柯比试射术落败
+87db1589	{0} has visited the Five Streams, and Shamoke has accepted a seal from {1}	{0}入五溪招抚诸蛮，沙摩柯接受{1}印绶
+8c861e05	The Wuxi Man Submit	五溪蛮归附
+297bdd0c	{0} went to the Five Streams with gifts and a seal, and Shamoke and the lesser chiefs have submitted to {1}.	{0}奉命入五溪，赠以金帛，授予印绶，沙摩柯率诸溪小帅归附{1}。
+5b80fe50	{0} has visited the Five Streams; Shamoke accepted the gifts but made no commitment	{0}入五溪招抚，沙摩柯收下金帛，未作承诺
+e5119809	Shamoke Offers to Fight	蛮王请战
+8f5651a2	On learning of our war with {0}, Shamoke has come down from the mountains with several thousand warriors and asks to join the campaign.	得知本方与{0}交战，沙摩柯率蛮兵数千人出山，请求参战。
+060bb470	Appoint him to the vanguard	任为先锋，随军出征
+674bed08	Shamoke himself brings {0} battalions for 10 seasons	沙摩柯亲领番兵{0}营来助，留 10 季
+5217ec5f	Have him operate independently against the enemy's flank	请其独立作战，袭扰敌军侧后
+b9ed01e0	The Wuxi Man go to war with {0}	五溪蛮对{0}开战
+5e5f0017	Their morale +20	其军士气 +20
+6a32f679	Have him guard the rear and help with supplies	请其守卫后路，协助运粮
+9a366621	Grain +90	粮 +90
+0b6f41ba	Shamoke leads the Wuxi Man to harry {0}	沙摩柯率五溪蛮兵袭扰{0}
+0b533948	Shamoke has joined {0} in the vanguard with the warriors of the Five Streams	沙摩柯率五溪蛮兵协助{0}，担任先锋
+f65742ca	Shamoke Joins the War	沙摩柯助战
+1fde4a88	{0} is at war with {1}, and Shamoke, king of the Five Streams, has come down from the mountains with his people to help.	{0}与{1}交战，五溪蛮王沙摩柯率部出山助战。
+49c49b73	Fire in the Camps	连营失火
+1c07d52a	The camps are on fire and the army is in confusion. Shamoke says that his men know the mountain paths and offers to hold the rear while {0} withdraws.	连营起火，军中大乱。沙摩柯表示其部熟悉山路，愿意断后，请{0}先行撤离。
+b39ede53	Let him hold the rear while the army withdraws	由其断后，大军撤退
+c130a426	The main force recovers two battalions, Morale +25	主力收拢残部两营，士气 +25
+5f65a29e	Shamoke will probably be killed, Favor −15 with the Five Streams	沙摩柯很可能战死，五溪蛮好感 −15
+e05e64bb	Withdraw together by the mountain paths	与其一同由山路撤退
+c14dc96e	The main force loses another 10%	主力再损失一成
+f454c5a6	Shamoke survives, Favor +30 with the Five Streams	沙摩柯生还，五溪蛮好感 +30
+7faae184	Join forces and counterattack	合兵反击
+8c0709ab	{0}: the pursuers are driven off, Prestige +15, Morale +20 across the army	{0}把握：击退追兵，名望 +15，全军士气 +20
+80185b77	On failure: half the main force is lost and Shamoke is killed	若失败，主力损失一半，沙摩柯战死
+51665114	died holding the rear	断后战死
+b9243b35	The Death of Shamoke	沙摩柯战死
+ce5c7e39	On the night of the fire Shamoke, king of the Five Streams, held the rear for {0} and died fighting.	连营起火之夜，五溪蛮王沙摩柯为{0}断后，力战身亡。
+d063083d	Shamoke held the rear and fought his way out	沙摩柯断后，突围生还
+2c272683	Shamoke has led {0} out by the mountain paths	沙摩柯引导{0}由山路撤出
+32b8115b	{0} and Shamoke have counterattacked together and driven off the pursuers	{0}与沙摩柯合兵反击，击退追兵
+6e8bf508	An Elder from the Five Streams	五溪来使
+1ff2fc9f	The people of the Five Streams have sent an elder with the bow Shamoke left behind, to ask what {0} will do in his memory.	五溪蛮派一名长者携沙摩柯遗弓前来，询问{0}如何处置其身后之事。
+4c594294	Hold a memorial in person and provide for his family	亲自主持祭奠，抚恤其家属
+b10823a9	Coin −60, Grain −40	钱 −60，粮 −40
+1b05f175	Favor +40 with the Wuxi Man, Prestige +6	五溪蛮好感 +40，名望 +6
+6b83ee17	Grant him posthumous honors and confirm his son as chief	追赠印绶，令其子统领诸溪
+f389a96e	The Five Streams submit, Favor +20	五溪蛮归附，好感 +20
+894a9f17	Promise revenge and ask for more troops	承诺复仇，请五溪再度出兵
+d58fa4c1	2 battalions of warriors join us for 8 seasons	番兵 2 营来助，留 8 季
+0659adce	No attention to spare at present	暂时无暇处理
+264de6b0	Favor −30 with the Wuxi Man, Legitimacy −2	五溪蛮好感 −30，大义 −2
+d804008f	A Seal for the Shanyue	山越受印
+9a21b579	{0} has sent agents into the hills with a seal for {1} and is inciting the Shanyue to rise. {2} notes that they are numerous but poorly organized, and proposes setting out banners, drums and horns in several valleys at night to throw them into confusion.	{0}遣人入山，授予{1}印绶，煽动山越诸寨起兵。{2}认为其众虽多，但组织松散，可于夜间多布旗鼓号角，在数处山谷同时鼓噪，使其自乱。
+de1c798b	Send {0} into the valleys by night with banners and drums	派{0}夜布旗鼓，潜入山谷
+99536b4a	{0}: the Shanyue scatter; gain three battalions, Manpower +4	{0}把握：山越溃散，得精壮三营，兵员 +4
+337af45a	On failure: the Shanyue attack	若失败，山越起兵进攻
+3b074576	Offer a seal of our own first	先行授予印绶，加以笼络
+5aee0a32	Favor +35 with the Shanyue; they can no longer be incited	山越好感 +35，不再受人煽动
+6b27ed41	Post troops at the mountain passes	分兵驻守山口
+fa5b34d8	War with the Shanyue, who are kept in the hills	与山越开战，山越无法出山
+ba9312bb	All morale +5; Support −5 in the border counties	全军士气 +5，边县民心 −5
+260589ca	The Shanyue have risen, and {0} has posted troops at the passes	山越起兵，{0}分兵驻守山口
+77ee4d57	{0} has scattered the Shanyue by night with banners and drums, enlisting the able-bodied and registering the rest as households	{0}夜布旗鼓，击溃山越，精壮编入军队，余者编为民户
+a209ee29	The Shanyue Defeated by Night	夜破山越
+32feb315	The Shanyue had accepted a foreign seal and were preparing to rise. {0} set out banners and drums at night, attacked through several valleys at once and scattered them, gaining several thousand able-bodied men.	山越接受外来印绶，准备起兵。{0}于夜间多布旗鼓，由数处山谷同时进攻，将其击溃，得精壮数千人。
+f2af4c81	The night attack on the Shanyue has failed, and the strongholds have risen	夜袭山越失败，诸寨起兵
+a67615bf	The Hill Folk of Danyang	丹阳山民
+be2994bf	Danyang is mountainous, its hill people forge their own arms, and every campaign against them has failed. {0} proposes to avoid battle: the counties would hold their borders, and troops would cut the grain in the hills just before it ripens, forcing the people to come out for lack of food.	丹阳山地险阻，山民自造兵甲，历次征讨均无成效。{0}提议不与交战，命各县固守边界，待其谷物将熟时派兵收割，迫使山民因缺粮出降。
+45968a12	Adopt the plan	采纳此策
+1cadec56	Grain −70	粮 −70
+e4e321e6	Shanyue forces −40%; gain four battalions of Danyang troops, Manpower +5	山越兵力减少四成，获得丹阳兵四营，兵员 +5
+01a84dbe	Open trade in salt and iron and teach farming	开放盐铁贸易，传授农耕
+fa4981e7	Coin −80; a market with the Shanyue	钱 −80，与山越互市
+95f50c3f	Favor +30	好感 +30
+db5ad999	Send an army into the hills	发兵入山征讨
+f555b58f	War with the Shanyue, with a claim on their land	与山越开战，获得其地宣称
+42b8f6f5	Reject the plan	拒绝此策
+44e85a75	{0} has opened trade in salt and iron with the Shanyue, with a market at the pass	{0}与山越开放盐铁贸易，于山口设市
+c072bb59	{0} has sent an army into the hills against the Shanyue	{0}发兵入山，征讨山越
+d3075a4b	{0} has blockaded the Shanyue in Danyang, and the hill people have come out for lack of food	{0}围困丹阳山越，山民因缺粮出降
+9d0dbc82	The Shanyue of Danyang Surrender	丹阳山越出降
+997daba1	{0} had the counties hold their borders and cut the grain just before it ripened. The hill people came out for lack of food, and {1} gained several thousand soldiers.	{0}命各县固守边界，待谷物将熟时派兵收割。山民因缺粮陆续出山，{1}得兵数千人。
+3fbac49b	Balgi Seeks Refuge	拔奇来奔
+471142ed	The king of Goguryeo has died. The queen first approached the eldest brother, Balgi, who rebuked her, and she then supported his younger brother Yeonu, who has taken the throne. Balgi refuses to accept this. He has come over to {0} with the Yeonno chief and more than thirty thousand people, asking for military help.	高句丽王去世，王后先访长弟拔奇，遭其斥责，转而支持次弟延优，延优遂即王位。拔奇不服，与涓奴加率三万余口前来投奔{0}，请求出兵相助。
+bc739e70	Accept and provide troops	接受归附，出兵相助
+87ea23e2	War with Goguryeo; Balgi leads three battalions as our guide	与高句丽开战，拔奇领三营为向导
+475949f2	Gain claims on the land of Goguryeo	获得高句丽诸地宣称
+e2b86ad1	Settle them on the Biryu River as a check on the king	安置于沸流水一带，牵制其王
+4037c7e7	Balgi joins us; Goguryeo's army −30%	拔奇来归，高句丽兵马减三成
+fdd3b8ce	Favor −20 with Goguryeo, Manpower +2	高句丽好感 −20，兵员 +2
+3f44b0dd	Hand Balgi over and make friends with Yeonu	将拔奇押送回国，与延优修好
+05732e12	Favor +45 with Goguryeo, and a border market	高句丽好感 +45，并开互市
+ccf439ef	Another family's quarrel; stay out of it	别家兄弟的事，两不相帮
+7a7c2d08	Handed over to his own country; took his own life on the bank of the Liang River	被押送回国，自刎于梁水之上
+d4b2fed3	{0} has handed Balgi over and made friends with Goguryeo	{0}将拔奇押送回国，与高句丽修好
+53d570a3	Balgi and the Yeonno clan join {0} and settle on the Biryu River	拔奇率涓奴部归附{0}，居沸流水上
+7232d045	{0} is supporting Balgi against Goguryeo	{0}协助拔奇攻打高句丽
+693fd06e	Brothers at War	兄弟争国
+93c20b90	The king of Goguryeo has died and Yeonu has succeeded. His elder brother Balgi refuses to accept this and has gone to {0} to borrow troops against his own country.	高句丽王去世，延优即位。其兄拔奇不服，投奔{0}，借兵攻打本国。
+eed301be	The Road to Hwando	束马悬车
+a1e46593	King Wigung of Goguryeo has repeatedly raided Xi'anping. {0} asks to lead a punitive expedition and believes that Hwando can be reached despite the steep road, with horses hobbled and wagons roped.	高句丽王位宫屡次侵扰西安平。{0}请求出兵征讨，认为丸都山虽险，仍可束马悬车而上。
+5edb1484	Send {0} straight to Hwando	派{0}直取丸都
+b4f6689c	{0}: their army is broken; gain 150 Coin and 10 Horses, Prestige +15	{0}把握：击破其军，得钱 150、马 10，名望 +15
+2efa0e52	and they become our vassal; on failure 20% of the force is lost and war begins	并迫使其称臣；若失败，损失兵力两成并进入战争
+ee148fb7	Attack from both sides together with Buyeo	联合夫余南北夹击
+8eb28b31	We and Buyeo both go to war with Goguryeo	本方与夫余同时对高句丽开战
+919ca699	Buyeo cannot take part	夫余无法参战
+651818e0	Send an envoy to protest and demand a hostage	遣使责问，要求送交质子
+e15cec32	Favor −10 with Goguryeo, Prestige +4	高句丽好感 −10，名望 +4
+6d59f193	No raids by Goguryeo for two years	高句丽两年内不再犯边
+9d455834	Strengthen the walls of Xuantu	增筑玄菟城防
+dcd80280	Coin −60; walls +1 in a border city	钱 −60，边城城防加一级
+527b53f1	{0} and Buyeo are attacking Goguryeo from both sides	{0}联合夫余夹击高句丽
+cd236f73	{0} has taken Hwando and returned after setting up an inscription	{0}攻克丸都，刻石纪功而还
+90957eea	{0} has taken Hwando. King Wigung of Goguryeo fled with his wife and children and later submitted as a vassal.	{0}攻克丸都，高句丽王位宫携妻子出逃，其后上表称臣。
+7f756b91	{0} has failed to take Hwando and returned with losses	{0}攻打丸都失利，损兵而还
+dd1a389a	A Marriage Proposal from Buyeo	夫余请婚
+95649ccf	Buyeo lies between Goguryeo and the Xianbei and is hard pressed. {0} has sent an envoy with red jade and sable furs to propose a marriage with the house of {1} and a promise of mutual aid.	夫余地处高句丽与鲜卑之间，处境艰难。{0}遣使携赤玉与貂裘前来，请求与{1}联姻，约定相互援助。
+1f259755	Agree, and send a daughter of the clan	以宗室女许配
+b284ccbd	The houses are joined; Favor +30	两家联姻，好感 +30
+086455e8	Coin −40, Horses +8	钱 −40，马 +8
+24506438	Grant a seal and a jade burial suit and recognize its hereditary rule	赐予印绶与玉匣，承认其世守之地
+7893884b	Coin −60, and a border market	钱 −60，并开互市
+b7d75981	Legitimacy +3, Favor +18	大义 +3，好感 +18
+c1608c25	Decline the marriage but form an alliance	不联姻，仅结为同盟
+6ef90000	An alliance; Favor +10	两家结盟，好感 +10
+9d1f528b	As a vassal we cannot form alliances of our own	本方为附庸，不能自行结盟
+92700866	Decline the marriage and keep the horses	婉拒婚事，收下马匹
+be0defdb	Horses +4, Favor −15	马 +4，好感 −15
+dd43260d	{0} has given a daughter of the clan in marriage to the king of Buyeo	{0}以宗室女嫁予夫余王
+52e3d56c	Marriage with Buyeo	夫余和亲
+e066d879	Buyeo lies between Goguryeo and the Xianbei. {0} has given a daughter of the clan in marriage to its king, gaining an ally in the north.	夫余地处高句丽、鲜卑之间，{0}以宗室女嫁予其王，结为北方外援。
+10b5c91a	{0} and Buyeo are allies	{0}与夫余结盟
+73595230	The Di King at the Pass	氐王叩关
+9bad94a5	The Di of Wudu hold Mount Chouchi, and some of them speak Chinese. {0} has come with several lesser chiefs. They complain that the neighboring lords take turns requisitioning grain and horses, no longer wish to serve them, and ask for a settlement.	武都氐人据守仇池山，部分通晓汉语。{0}率小帅数人前来，称周边诸侯轮番征发粮马，不愿继续受其役使，希望得到安置。
+e3e37895	Resettle the tribe in Fufeng and Tianshui	迁其部落至扶风、天水界内
+2227dfdd	Population +2 in the nearest city, Manpower +3	邻近郡城人口 +2，兵员 +3
+8752b37d	Di army −40%, Favor −15	氐人兵马减四成，好感 −15
+6ec4dcea	Honor the king and have him guard the land beyond San Pass	厚待其王，令其守卫散关以外
+b9c19ce4	Coin −70	钱 −70
+7c694acd	Favor +35, and a border market	好感 +35，并开互市
+e339cd3f	Form their best warriors into the Green Di Corps	选其精壮，编为青氐军
+086c7e69	3 battalions of warriors join us for 10 seasons	番兵 3 营来助，留 10 季
+487ed124	Favor +10, Legitimacy +2	好感 +10，大义 +2
+93eb6931	Three battalions of Di warriors have joined the army of {0} as the Green Di Corps	氐人精壮三营编入{0}军中，号青氐军
+0cad4d07	{0} has moved tens of thousands of Di households from Wudu to the interior	{0}迁武都氐数万落入内地
+151507b0	The Di Moved from Wudu	徙武都氐
+f9f81aed	To keep the Di from being used by the enemy, {0} has moved more than fifty thousand of their households to Fufeng and Tianshui.	为防氐人为敌所用，{0}将其五万余落迁至扶风、天水界内。
+f69758d1	The Meeting at the Cizhi Bend	赐支河曲之会
+9d9ba76a	The Qiang tribes, usually at feud, have settled their quarrels, exchanged hostages and are meeting at the Cizhi bend of the river. Frontier officials report that such meetings have always preceded a joint campaign. {0} is presiding and has invited our ruler.	羌人诸种平日互相攻伐，今年解仇交质，在赐支河曲会盟。边吏报告，羌人历来在联兵之前会盟。{0}主持此会，并邀请主公出席。
+d9d35c14	Attend in person and join the oath	亲自赴会，参与盟誓
+8bc1ee28	Favor +38, Prestige +5	好感 +38，名望 +5
+b2aeb44b	Send {0} to divide the tribes	派{0}离间诸种
+ace9e9a3	{0}: the tribes resume their feuds, Qiang forces −35%	{0}把握：诸种重新相攻，羌人兵力减少三成半
+3524002e	If exposed: Favor −30	若败露，好感 −30
+d2c57094	Dismiss corrupt frontier officials to conciliate the Qiang	罢免贪虐边吏，安抚诸羌
+a3ce4d55	Coin −40, Legitimacy +4	钱 −40，大义 +4
+726c855b	Favor +22	好感 +22
+eeb3b6ce	Attack the meeting first	先行袭击会盟之地
+43a84c2b	War with the Western Qiang; their morale −25	与西羌开战，其军士气 −25
+77818935	{0} has gone to the Cizhi bend and sworn an oath with the Qiang	{0}赴赐支河曲，与诸羌盟誓
+2b3da626	{0} has attacked the meeting place of the Qiang	{0}袭击诸羌会盟之地
+f1ecfca8	The plan has worked, and the Qiang tribes are fighting one another again	离间奏效，诸羌重新相攻
+1f86bc21	The plan to divide the Qiang has been exposed	离间诸羌之谋败露
+e296f919	Merchants from the West	西域商胡
+968c3519	Merchants from the Western Regions have come through the pass with scented rugs, grape wine and jewels, bound for the east. The great families of the border commandery have always held such caravans outside the walls and forced them to sell cheaply, and complaints are common.	西域商队携香罽、葡萄酒与珠宝入关，准备东行。边郡大姓历来将商队阻于城外，强行低价收购，商人多有怨言。
+c201f786	Issue passes, buy at fair prices and provide an escort	发给过所，平价收购，派兵护送
+d09a0cd2	Markets with the western states on our border; Favor +15	与接壤的西域诸国开市，好感 +15
+732ba1e6	Set up a customs post and tax one part in thirty	设关征税，三十取一
+9a6402ec	Coin +60	钱 +60
+18362a65	Prestige +1	名望 +1
+12bb9e21	Leave the trade to the great families	维持旧例，由大姓经营
+9940b4d2	Coin +120	钱 +120
+75bcdf3c	Favor −18 with the western states, Legitimacy −2	西域诸国好感 −18，大义 −2
+d56a386e	Buy only their horses	仅收购马匹
+57ca690f	Coin −60, Horses +12	钱 −60，马 +12
+f7c925b6	Favor +4	好感 +4
+d41bd66c	{0} has opened the road to the Western Regions, to the approval of merchants on both sides	{0}开通西域商路，胡汉商民均予称许
+139c5331	A Chief Clerk for the Western Regions	复置西域长史
+88f657f7	The Han beacon towers still stand west of Dunhuang but have long been abandoned. Since the time of Ban Yong the office of Chief Clerk has existed only at intervals, and Shanshan, Jushi and Yanqi govern themselves. Our authority now reaches the Jade Gate. {0}	敦煌以西仍有汉代烽燧，但久已废弃。班勇之后，西域长史时置时废，鄯善、车师、焉耆各自为政。本方势力现已抵达玉门。{0}
+952b3afb	{0} asks to go, citing Ban Chao, who secured the Western Regions with thirty-six men.	{0}请求前往，援引班超以三十六人定西域之例。
+31e0a6c3	The ministers advise restoring the office.	群臣建议恢复西域长史。
+2e2193ca	Appoint a Chief Clerk and set up farming colonies at Haitou	设置长史，屯田海头
+ca24d650	Coin −150, Manpower −2	钱 −150，兵员 −2
+50f6a2d5	States of the Western Regions with Favor of 0 or more submit	好感不为负的西域诸国归附
+038c6e2a	Exchange envoys only, without a garrison	仅互通使节，不驻军
+c25cd8a7	Favor +25 with the western states; markets with those on our border	西域诸国好感 +25，接壤者开市
+e13f5b61	Take Yanqi first	先攻取焉耆
+cad58289	War with Yanqi, with a claim on its land	与焉耆开战，获得其地宣称
+2dd89868	Favor +8 with the other states	其余诸国好感 +8
+79be2b19	Yanqi is no more	焉耆已亡
+a25eb769	Postpone the matter	暂缓此事
+0250a8e8	{0} has appointed {1} Chief Clerk of the Western Regions, with farming colonies at Haitou	{0}以{1}为西域长史，屯田海头
+16c73f09	{0} has sent {1} beyond the Jade Gate to restore the office of Chief Clerk, and Shanshan, Jushi and other states have sent envoys.	{0}派{1}出玉门，复置西域长史，鄯善、车师诸国遣使来朝。

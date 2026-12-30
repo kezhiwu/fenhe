@@ -1,28 +1,31 @@
 // 任务树的措辞。树里写着的话就是玩家看到的话，也就是实际发生的事：
 // 「赋税收入 +5%」「宣称：陈留郡」「据有东郡、济阴」这类固定写法，在这里读成规则；数目以文字里写着的为准。
 // 固定写法说不清的，文字后面跟一个花括号：里头写另一句固定写法，或写代号（verbs.ts）；{} 是单纯的说明，不带效果。
-import { SITES, SITE_BY_ID } from '../../data/sites';
+import { SITE_BY_ID, SITES } from '../../data/sites';
 import { TRIBE } from '../../data/tribes';
-import { TECHS } from '../content';
-import { EST, EST_IDS, type EstId } from '../estdata';
-import { anfu, claim, endWar, makeWar } from '../evkit';
-import { transfer } from '../factions';
-import { contact } from '../foreign';
-import { G, NAMES, type Goal } from '../goals';
-import { breakFree, kill, makeVassal } from '../life';
-import { dropMods, MOD_INFO, MOD_WORD, type ModKey, type Mods } from '../mods';
-import { isKin } from '../posts';
-import { WONDERS } from '../tradedata';
-import { openMart } from '../tribe';
-import type { Character, County, FacId, GameState, ResId, UnitType } from '../types';
-import { ageOf, allied, armiesOf, atWar, char, countiesOf, county, rel, yearOf } from '../util';
-import { allRels, build, cap, cede, come, corpsNamed, drop, hitArmies, leave, lucky, lure, moveCapital, people, reinforce, riot, setHeir, setRank, setState, takeThrone, teach, unlock, wise, wonder, zhouSites } from './acts';
+import { armiesOf } from '../core/armies';
+import { TECHS } from '../core/content';
+import { EST, EST_IDS, type EstId } from '../core/estdata';
+import { dropMods } from '../core/memo';
+import { WONDERS } from '../core/tradedata';
+import type { Character, County, FacId, GameState, ResId, UnitType } from '../core/types';
+import { ageOf, allied, atWar, char, countiesOf, county, rel, yearOf } from '../core/util';
+import { anfu, claim, endWar, makeWar } from '../world/evkit';
+import { G, type Goal, NAMES } from '../world/goals';
+import { MOD_INFO, MOD_WORD, type ModKey, type Mods } from '../world/mods';
+import { leave } from '../world/staff';
+import { breakFree, kill, makeVassal } from '../people/life';
+import { isKin } from '../people/posts';
+import { transfer } from '../realm/factions';
+import { contact } from '../realm/foreign';
+import { openMart } from '../realm/tribe';
+import { allRels, build, cap, cede, come, corpsNamed, drop, hitArmies, lucky, lure, moveCapital, people, reinforce, riot, setHeir, setRank, setState, splitOff, takeThrone, teach, unlock, wise, wonder, zhouSites } from './acts';
 import type { Act, Item, Late, Meter } from './model';
 
 // ———————— 数目 ————————
 const CN = '〇一二三四五六七八九';
 /** “十二” “两” “8” → 数 */
-export function num(s: string): number {
+function num(s: string): number {
   if (/^[\d,]+$/.test(s)) return Number(s.replace(/,/g, ''));
   const t = s.replace('两', '二');
   if (t.includes('百')) { const [a, b] = t.split('百'); return (a ? num(a) : 1) * 100 + (b ? num(b.replace('零', '')) : 0); }
@@ -60,22 +63,20 @@ const FAC: Record<string, FacId> = {
   新罗: 'silu', 百济: 'baiji', 加耶: 'gouye', 倭: 'wo', 倭国: 'wo', 匈奴: 'xiongnu', 鲜卑: 'xianbei', 乌桓: 'wuhuan', 夫余: 'fuyu', 羌人: 'qiang', 氐人: 'di', 南中: 'nanman', 罗马: 'daqin', 大月氏: 'guishuang', 帕提亚: 'anxi', 萨珊: 'bosi', 哥特人: 'gete', 塞维鲁: 'rm_sev', 尼格尔: 'rm_nig', 阿尔比努斯: 'rm_alb', 帕尔米拉: 'h_palmyra', 高卢帝国: 'h_gallia',
 };
 let facBook: Map<string, FacId> | undefined;
-export function facId(name: string): FacId | undefined {
+function facId(name: string): FacId | undefined {
   if (!facBook) {
     facBook = new Map(Object.entries(FAC));
     for (const [id, t] of Object.entries(TRIBE)) for (const n of [t.name, t.native, id]) if (n && !facBook.has(n)) facBook.set(n, id);
   }
   return facBook.get(name) ?? facBook.get(name.replace(/(国|军|诸部|部)$/, ''));
 }
-const nameBook = new Map<string, string>();
-let nameN = 0;
-export function whoIs(name: string): string | undefined {
-  const all = Object.keys(NAMES);
-  if (all.length !== nameN) { nameN = all.length; for (const id of all) if (!nameBook.has(NAMES[id])) nameBook.set(NAMES[id], id); }
+let nameBook: Map<string, string> | undefined;
+function whoIs(name: string): string | undefined {
+  if (!nameBook) { nameBook = new Map(); for (const id of Object.keys(NAMES)) if (!nameBook.has(NAMES[id])) nameBook.set(NAMES[id], id); }
   return NAMES[name] ? name : nameBook.get(name);
 }
 /** 「陈留郡、济阴」「兖州全境」「乌桓诸部」→ 地点；认不出的放进 miss */
-export function places(s: string, miss: string[] = []): string[] {
+function places(s: string, miss: string[] = []): string[] {
   const out: string[] = [];
   // 先按顿号分；一整截不认得的，再从“与、及、和”处拆开（“比提尼亚与本都”“埃及”是一个地名）
   const known = (t: string) => zhous.has(t) || !!siteOf(t) || !!facId(t);
@@ -155,10 +156,10 @@ const RULES: Rule[] = [
   [/^(.*?)民心 ([+−])(\d+)$/, (m) => unknown(m[1]) ?? { acts: [(st, f) => { const ok = spot(m[1]); for (const c of countiesOf(st, f)) if (ok(c)) c.order = cap(c.order + sg(m[2]) * num(m[3])); }] }],
   [/^(主力|全军|)兵力 ([+−])(\d+)%$/, (m) => ({ acts: [(st, f) => hitArmies(st, f, m[1], sg(m[2]) * num(m[3]))] })],
   [/^(?:全军)?士气 ([+−])(\d+)$/, (m) => ({ acts: [(st, f) => { for (const a of armiesOf(st, f)) a.morale = Math.max(5, Math.min(100, a.morale + sg(m[1]) * num(m[2]))); }] })],
-  // 别家的得失
-  [/^(.+?)兵力 ([+−])(\d+)%$/, (m) => forFacs(m[1], (st, _f, t) => hitArmies(st, t, '', sg(m[2]) * num(m[3])))],
-  [/^(.+?)士气 ([+−])(\d+)$/, (m) => forFacs(m[1], (st, _f, t) => { for (const a of armiesOf(st, t)) a.morale = Math.max(5, Math.min(100, a.morale + sg(m[2]) * num(m[3]))); })],
-  [/^(.+?)(名望|大义|兵源|存钱|存粮|战马|铁) ([+−])([\d,]+)(?: (万|亿)(?:斛)?)?(%?)$/, (m) => forFacs(m[1], (st, _f, t) => { const k = RES[m[2]][0]; put(st, t, k, m[6] ? (st.facs[t][k] * sg(m[3]) * num(m[4])) / 100 : sg(m[3]) * amount(m[2], m[4], m[5])); })],
+  // 别家的得失。算作搅动天下：电脑诸侯做到这一项时略过，别家的兵粮只由仗和史事来减
+  [/^(.+?)兵力 ([+−])(\d+)%$/, (m) => forFacs(m[1], (st, _f, t) => hitArmies(st, t, '', sg(m[2]) * num(m[3])), true)],
+  [/^(.+?)士气 ([+−])(\d+)$/, (m) => forFacs(m[1], (st, _f, t) => { for (const a of armiesOf(st, t)) a.morale = Math.max(5, Math.min(100, a.morale + sg(m[2]) * num(m[3]))); }, true)],
+  [/^(.+?)(名望|大义|兵源|存钱|存粮|战马|铁) ([+−])([\d,]+)(?: (万|亿)(?:斛)?)?(%?)$/, (m) => forFacs(m[1], (st, _f, t) => { const k = RES[m[2]][0]; put(st, t, k, m[6] ? (st.facs[t][k] * sg(m[3]) * num(m[4])) / 100 : sg(m[3]) * amount(m[2], m[4], m[5])); }, true)],
   [/^获得(.+?)([〇一二三四五六七八九十两]+)营$/, (m) => {
     const n = num(m[2]), d = corpsNamed(m[1]);
     if (d) return { acts: [(st, f) => { unlock(st, f, d.id); reinforce(st, f, d.u, n, d.id); }] };
@@ -177,8 +178,8 @@ const RULES: Rule[] = [
     if (c.status === 'active' && c.fac !== f && st.facs[c.fac]?.alive && st.facs[c.fac].ruler === id) return; // 别家的主公不由这里定生死
     kill(st, c, m[2].replace(/^被/, ''), true);
   }, true)],
-  [/^(.+?)率部自立$/, (m) => forChars(m[1], (st, f, id, note) => leave(st, f, id, 6, note), true)],
-  [/^(.+?)离去$/, (m) => forChars(m[1], (st, f, id, note) => { const c = char(st, id); if (c?.fac === f && c.status === 'active' && st.facs[f].ruler !== id) { c.fac = 'none'; c.status = 'free'; c.loc = st.facs[f].capital; for (const a of st.armies) if (a.gen === id) a.gen = undefined; for (const x of st.counties) if (x.governor === id) x.governor = undefined; note.push(`${c.name}去职。`); } }, true)],
+  [/^(.+?)率部自立$/, (m) => forChars(m[1], (st, f, id, note) => splitOff(st, f, id, 6, note), true)],
+  [/^(.+?)离去$/, (m) => forChars(m[1], (st, f, id, note) => { const c = char(st, id); if (c?.fac === f && c.status === 'active' && st.facs[f].ruler !== id) { leave(st, c, st.facs[f].capital); note.push(`${c.name}去职。`); } }, true)],
   [/^(.+?)即位$/, (m) => forChars(m[1], (st, f, id, note) => takeThrone(st, f, id, note), true)],
   [/^立(.+?)为(?:太子|嗣|继承人|世子)$/, (m) => forChars(m[1], (st, f, id, note) => setHeir(st, f, id, note))],
   [/^(士族|豪强|将门|宗亲|外戚|道门)好感 ([+−])(\d+)$/, (m) => ({ acts: [(st, f) => { const F = st.facs[f], E = F.estates?.[EST_WORD[m[1]]]; if (E) { E.app = Math.max(-100, Math.min(100, E.app + sg(m[2]) * num(m[3]))); dropMods(F); } }] })],
@@ -215,8 +216,8 @@ const RULES: Rule[] = [
 ];
 
 /** 一句里的几样，用「，」隔开；认不出的返回缘由 */
-export interface Deed { acts: Act[]; late?: Late[]; pay?: [ResId, number][]; bold?: boolean; bad?: string }
-export type Ctx = { meters: Meter[] };
+interface Deed { acts: Act[]; late?: Late[]; pay?: [ResId, number][]; bold?: boolean; bad?: string }
+type Ctx = { meters: Meter[] };
 function segments(text: string, ctx: Ctx): Deed {
   const out: Deed = { acts: [] };
   for (const seg of text.split('，')) {

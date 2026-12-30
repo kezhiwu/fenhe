@@ -1,0 +1,177 @@
+4ea81bfd	Former followers of Liu Yu, sworn to avenge him	刘虞旧部，誓为故主复仇
+9b33cf37	Slaying Hua Xiong While the Wine Is Warm	温酒斩华雄
+35b06f73	Dong Zhuo's general Hua Xiong came out of the pass and killed several of the coalition's officers. Guan Yu, a mounted archer under Liu Bei, asked to fight him. Cao Cao offered a cup of hot wine, which Guan Yu left for after the battle, and he returned with Hua Xiong's head while the wine was still warm. (From the Romance of the Three Kingdoms; in the histories Hua Xiong was killed by Sun Jian.)	董卓部将华雄出关挑战，连斩联军数将。刘备部下马弓手关羽请战，曹操斟热酒相送，关羽辞以战后再饮，随即出阵斩华雄而还，其酒尚温。（据《三国演义》；正史中华雄为孙坚所斩）
+f4db6e5f	Send out Guan Yu	令关羽出战
+e4c6507d	Hua Xiong is slain	华雄被斩
+caae68c8	Prestige +10, Guan Yu Loyalty +10	名望 +10，关羽忠诚 +10
+9007e382	Morale −10 in all Dong Zhuo's armies	董卓各军士气 −10
+26061b0f	Favor +10 with the eastern lords	关东诸侯好感 +10
+94872412	Send out all three brothers	兄弟三人一同出阵
+58f907f0	Hua Xiong avoids battle and stays behind the pass	华雄避战，不出关
+aa1b2b1d	Prestige +4; Loyalty of Guan Yu and Zhang Fei +5	名望 +4，关羽、张飞忠诚 +5
+bfec94ee	Leave the credit to the other lords	不与诸侯争功
+17c68b24	The main body uses the time to drill: morale +10	主力乘隙操练：士气 +10
+07f6afff	The Battle of Yangren	阳人之战
+23cb7871	Sun Jian moved to Yangren, and Dong Zhuo sent Hu Zhen against him with five thousand foot and horse, the cavalry under Lü Bu. The two commanders were at odds, and a night panic scattered their army. Sun Jian attacked at once, routed the enemy and killed their commander Hua Xiong.	孙坚进驻阳人，董卓遣胡轸率步骑五千来攻，吕布统领骑兵。胡轸与吕布不和，军中夜惊，士卒溃散。孙坚乘势出击，大破敌军，斩都督华雄。
+ca5fc9f5	Pursue and kill Hua Xiong	乘胜追击，斩华雄
+957def7a	Capture Hua Xiong and recruit him (alternate history)	生擒华雄，收为己用（架空）
+67590e9a	50% chance: Hua Xiong joins	五成把握：华雄来归
+1d049b6c	On failure he escapes; Prestige +5	若失败，华雄脱走，名望 +5
+212fc7ea	Continue directly to Luoyang	不作停留，直趋洛阳
+bedce184	Attack +10% for two years	两年内进攻 +10%
+bf16d989	Claim Henan	宣称河南
+a16a5928	Hua Xiong escapes	华雄走脱
+f89f7960	Sun Jian captures Hua Xiong and takes him into service	孙坚生擒华雄，收为部将
+f7227fab	Straight for Luoyang	直趋洛阳
+7eb0257a	Guan Yu slays Hua Xiong while the wine is warm	关羽温酒斩华雄
+ed7e541d	Sun Jian breaks Hu Zhen at Yangren and slays Hua Xiong	孙坚破胡轸于阳人，斩华雄
+e2a4ff20	Hua Xiong killed several of the coalition's officers in succession. Guan Yu, serving under Liu Bei, asked to fight and returned with his head while the wine Cao Cao had poured was still warm.	华雄连斩联军数将。刘备部下关羽请战，斩华雄而还，曹操所斟之酒尚温。
+8c5b5d96	Sun Jian moved to Yangren, and Dong Zhuo sent Hu Zhen and Lü Bu against him. The two were at odds, a night panic broke out in their camp, and Sun Jian defeated them and killed their commander Hua Xiong.	孙坚进驻阳人，董卓遣胡轸、吕布来攻。二人不和，军中夜惊，孙坚乘势击破，斩都督华雄。
+52c82338	Three Heroes Fight Lü Bu	三英战吕布
+39f5559d	Lü Bu led his armored cavalry out of Hulao Pass, and the eastern lords fared badly against him. Zhang Fei fought him for fifty bouts without a decision, then Guan Yu and Liu Bei joined in. Pressed by all three, Lü Bu withdrew to the pass. (From the Romance of the Three Kingdoms.)	吕布率铁骑出虎牢关挑战，关东诸侯屡战不利。张飞与之交锋五十回合未分胜负，关羽、刘备相继加入，三人合战吕布，吕布力不能支，退回关上。（据《三国演义》）
+1567609f	The three brothers fight Lü Bu together	兄弟三人合战吕布
+78454dc8	Guan Yu and Zhang Fei Loyalty +5	关羽、张飞忠诚 +5
+749b1553	Lü Bu's troops: morale −15	吕布所部士气 −15
+a058eec7	Call across the lines to turn Lü Bu against Dong Zhuo	阵前喊话，离间吕布与董卓
+e20748e5	Lü Bu's Loyalty −15, Prestige +4	吕布忠诚 −15，名望 +4
+b61482e8	Avoid him and seize supplies in the confusion	避其锋芒，乘乱夺取辎重
+ddfae858	Grain +60, Iron +3	粮 +60，铁 +3
+6bacbea7	Liu Bei, Guan Yu and Zhang Fei fight Lü Bu at Hulao Pass	刘备、关羽、张飞合战吕布于虎牢关下
+1815a023	Lü Bu came out of Hulao Pass, and the lords fared badly against him. Liu Bei, Guan Yu and Zhang Fei fought him together until he withdrew to the pass.	吕布出虎牢关挑战，诸侯屡战不利。刘备、关羽、张飞三人合战吕布，吕布力不能支，退回关上。
+acc8a421	Burn Luoyang, Move to Chang'an	焚洛阳，迁长安
+fb08f8e6	The provinces east of the passes have risen, Luoyang is threatened on three sides, and Dong Zhuo proposes moving the capital to Chang'an. Minister over the Masses Yang Biao and Grand Commandant Huang Wan objected and were dismissed. A full evacuation would drive millions of people west, burn the palaces, offices and homes, and have Lü Bu open the imperial tombs for their treasure.	关东州郡起兵，洛阳三面受敌，董卓提议迁都长安。司徒杨彪、太尉黄琬反对，均被罢官。若全面西迁，将驱数百万百姓入关，焚毁宫殿、官府与民宅，并由吕布发掘帝陵、收取珍宝。
+38549d62	Move the emperor to Chang'an and burn Luoyang	挟天子西迁长安，焚毁洛阳
+f8b4a370	The capital and the Son of Heaven move to Jingzhao (Chang'an)	治所与天子迁到京兆（长安）
+981b68ee	Coin +300 (from the tombs)	钱 +300（掘陵所得）
+16138771	Henan population −40%, Support −30	河南尹人口 −40%、民心 −30
+8c7f15b0	Move the court west without burning the palaces	奉驾西迁，不焚宫室
+e001f3ad	Legitimacy +2, Henan Support −10	大义 +2，河南尹民心 −10
+015d1480	The imperial clan and the officials are reassured	宗室与百官稍安
+4af99560	Hold Luoyang to the death	死守洛阳
+9baa0d05	Stay in Luoyang and fight the eastern lords	留守洛阳，与关东诸侯决战
+e6a1f41b	Legitimacy +3, defense +10% (8 seasons)	大义 +3，守方战力 +10%（8 季）
+78786987	Dong Zhuo escorts the Emperor west to Chang'an	董卓奉天子西迁长安
+c111df4e	Dong Zhuo burns Luoyang and moves the emperor to Chang'an	董卓焚洛阳，挟天子西迁长安
+12445e8b	Dong Zhuo has moved the emperor west to Chang'an and driven millions of people through the passes. The palaces and offices were burned, and no buildings remain within two hundred li of Luoyang. Lü Bu was ordered to open the imperial tombs.	董卓挟天子西迁长安，驱数百万百姓入关，宫殿官府尽毁，洛阳周围二百里内屋舍荡尽；又令吕布发掘历代帝陵。
+f2649d2f	The Son of Heaven moves to Chang'an	天子迁到长安
+c9f82983	The Imperial Seal	传国玉玺
+01ccc368	Sun Jian has entered Luoyang, where the palaces lie in ruins and the imperial tombs have been opened. He cleared the ancestral temple and made the grand sacrifice. In the Zhenguan well south of the city, his soldiers found a jade seal four inches square, crowned with five intertwined dragons and inscribed “Having received the Mandate of Heaven, may the reign be long and prosperous.” It is the Imperial Seal of State.	孙坚进军洛阳，时宫室已毁，帝陵遭掘。孙坚清扫宗庙，以太牢致祭。军士于城南甄官井中得玉玺一方，方圆四寸，上纽交五龙，印文为“受命于天，既寿永昌”，即传国玉玺。
+5a0cb1a3	Hide the seal	密藏玉玺
+0661d983	Prestige +15, Legitimacy −3	名望 +15，大义 −3
+f7b1305e	The seal can later be pledged to Yuan Shu for troops	日后可以玉玺为质，向袁术借兵
+73346e48	Yuan Shu Favor −10	袁术好感 −10
+de6d80db	Return it to the emperor	遣使送还天子
+73aac6e6	Legitimacy +15, Prestige +8	大义 +15，名望 +8
+fb0c2327	The Sun family gains a name for loyalty	孙氏以忠义知名于天下
+fc9a5cb6	Present it to Yuan Shu	献于袁术
+1d9b3e26	Yuan Shu Favor +30	与袁术好感 +30
+12518b64	With the seal in hand, Yuan Shu begins to consider the throne	袁术得玉玺，渐有称帝之意
+6a9eb96d	Sun Jian returns the Imperial Seal to the Son of Heaven	孙坚遣使送传国玉玺归于天子
+b6377205	Sun Jian presents the Imperial Seal to Yuan Shu	孙坚以传国玉玺献袁术
+aac810d4	Sun Jian finds the Imperial Seal in the Zhenguan well at Luoyang	孙坚于洛阳甄官井中得传国玉玺
+ef83edeb	Sun Jian entered Luoyang and cleared the ancestral temple. His soldiers found the Imperial Seal in the Zhenguan well, inscribed “Having received the Mandate of Heaven, may the reign be long and prosperous.” Sun Jian kept it in secret.	孙坚进军洛阳，清扫宗庙。军士于甄官井中得传国玉玺，印文为“受命于天，既寿永昌”。孙坚将其私藏。
+577e3af2	Mount Xian	岘山
+169c955e	Yuan Shu has sent Sun Jian against Jing Province. Liu Biao's general Huang Zu met him between Fancheng and Deng and was defeated, and Sun Jian crossed the Han River and besieged Xiangyang. Huang Zu slipped out by night to gather troops. Sun Jian pursued him and rode ahead alone to Mount Xian, where an ambush lay in the bamboo.	袁术遣孙坚征讨荆州。刘表部将黄祖在樊城、邓县之间迎战，兵败，孙坚渡汉水围襄阳。黄祖夜出调兵，孙坚乘胜追击，单骑进至岘山，山中竹林设有伏兵。
+cef22895	Pursue Huang Zu alone	单骑追击黄祖
+34b6764a	Sun Jian is killed in the ambush; his eldest son Sun Ce succeeds him	孙坚中伏身亡，长子孙策继位
+38641a79	Blood feud with Liu Biao (wars of vengeance cost no Legitimacy)	孙氏与刘表结仇（复仇之战不耗大义）
+1f63ded5	Call off the pursuit and continue the siege	停止追击，继续围城
+d2a861a5	Sun Jian survives; war with Liu Biao	孙坚幸免，与刘表开战
+4c9276d4	Siege +20% for a year	一年内围城 +20%
+7937f80b	The long siege tires the troops: main body morale −10	士卒久攻疲惫：主力士气 −10
+d5303189	Make peace with Liu Biao (alternate history)	与刘表议和（架空）
+60e97122	Sun Jian survives and lives longer	孙坚幸免，寿数延长
+0ee754e0	Peace with Liu Biao (truce for 8 seasons)	与刘表罢兵（停战 8 季）
+bb7f7640	Yuan Shu blames him for the delay: Prestige −10	袁术责其逗留不进：名望 −10
+6d0cea58	Siege of Xiangyang	围襄阳
+98d2fc3a	is ambushed and killed at Mount Xian	中伏身亡于岘山
+58650956	The Death of Sun Jian	孙坚之死
+48bb4871	Sun Jian attacked Jing Province, crossed the Han River and besieged Xiangyang. While pursuing Huang Zu alone on Mount Xian, he was shot dead by soldiers hidden in the bamboo at the age of thirty-seven. His eldest son, Sun Ce, is seventeen.	孙坚征讨荆州，渡汉水围襄阳。追击黄祖时单骑进至岘山，为竹林中的伏兵射杀，年三十七。长子孙策年方十七。
+2bd715a5	Jieqiao	界桥
+c9e67d5e	Gongsun Yue, a cousin of Gongsun Zan, died in the fighting between the Yuan and the Sun, and Gongsun Zan holds Yuan Shao responsible. He has marched south and camped twenty li below Jieqiao, with thirty thousand foot in square formation and more than ten thousand horse on the wings. Yuan Shao has placed Qu Yi in the van with eight hundred picked men, supported on both sides by a thousand crossbows.	公孙瓒之弟公孙越死于袁、孙相争，公孙瓒归咎于袁绍，起兵南下，屯于界桥以南二十里，以步兵三万为方阵，白马义从万余骑分列两翼。袁绍令麴义率精兵八百为先锋，强弩千张在两侧接应。
+62434c23	Order Qu Yi to attack first	令麴义先登
+1ebd2faf	War with Gongsun Zan (if not already at war)	与公孙瓒开战（若未开战）
+5e9c78df	Gongsun Zan's largest army loses 30%, morale −30	公孙瓒最大一支军团折损三成、士气 −30
+cc906574	Qu Yi becomes arrogant: Loyalty −5	麴义恃功而骄：忠诚 −5
+c68b2b5f	Contact Liu Yu and attack from both sides	遣使刘虞，两面夹击
+a71f9310	Favor with Liu Yu +25; Favor between Gongsun Zan and Liu Yu −30	刘虞好感 +25，公孙瓒与刘虞好感 −30
+bebd253c	Defense +15% for a year	一年内守方战力 +15%
+42306b63	Fortify, clear the countryside and avoid battle	坚壁清野，避免决战
+99fd4b8d	Gongsun Zan Favor +10	与公孙瓒好感 +10
+ecd21f0f	A Firm Line, Waiting	坚阵以待
+cf002ffa	Qu Yi leads the charge and routs Gongsun Zan at Jieqiao	麴义先登，大破公孙瓒于界桥
+28efb9ec	The Battle of Jieqiao	界桥之战
+a8afe339	Gongsun Zan marched south with the White Horse Volunteers on his wings. Qu Yi's eight hundred men lay beneath their shields until the enemy cavalry were within a few dozen paces, then rose and shot together. Gongsun Zan was routed.	公孙瓒南下，白马义从分列两翼。麴义率八百精兵伏于盾下，待敌骑进至数十步内方起而齐射，公孙瓒大败。
+de82e3e1	The Interlocking Stratagem	连环计
+ea3c1e28	Minister over the Masses Wang Yun plots to remove Dong Zhuo. He promised Diaochan, a singing girl of his household, to Lü Bu and then gave her to Dong Zhuo, and Lü Bu now bears a grudge. Li Ru recalls how King Zhuang of Chu won a man's devotion by overlooking an offense, and advises giving Diaochan to Lü Bu. (From the Romance of the Three Kingdoms.)	司徒王允密谋除去董卓，以府中歌女貂蝉先许吕布，后献董卓，吕布因此怀恨。李儒进言，请效楚庄王绝缨之事，以貂蝉赐吕布，换取其效忠。（据《三国演义》）
+dbc9f701	Refuse and keep Diaochan	不允，留貂蝉于府中
+63f9f5d2	8 in 10: Wang Yun and Lü Bu conspire to kill Dong Zhuo at the North Side Gate	八成可能：王允、吕布合谋，于北掖门刺杀董卓
+6f44dab4	After Dong Zhuo's death, Li Jue and Guo Si take over the Liang army, storm Chang'an and kill Wang Yun	董卓死后，李傕、郭汜接掌西凉军，攻破长安，杀王允
+98a7c567	Lü Bu, Zhang Liao and Gao Shun flee east	吕布、张辽、高顺出奔关东
+3be0328b	Follow Li Ru's advice and give Diaochan to Lü Bu (alternate history)	采纳李儒之言，以貂蝉赐吕布（架空）
+b5b7d34f	Requires Li Ru in service	需李儒在任
+1e7ec11d	Lü Bu is grateful: Loyalty +25 and immune to being turned	吕布感恩：忠诚 +25，不再受离间
+350a74b1	Wang Yun's plan fails and he withdraws, pleading illness	王允计谋落空，称病不出
+b89d529a	Dong Zhuo's life is lengthened	董卓寿数延长
+f3f43048	Arrest Wang Yun first (alternate history)	先行收捕王允（架空）
+dc0b39a6	Wang Yun dies in prison, Legitimacy −8	王允下狱而死，大义 −8
+b9d9bd3a	The scholars of Chang'an turn away: Loyalty of Han ministers −15	长安士族离心：汉臣忠诚 −15
+a8ed6c30	60% chance: Lü Bu flees in fear	六成可能：吕布惊惧出奔
+8a8e522a	given to Lü Bu as a concubine	已赐吕布为妾
+5b83dd2e	Dong Zhuo gives Diaochan to Lü Bu	董卓以貂蝉赐吕布
+6f9bd9ec	died in prison	下狱而死
+35bf9a1d	Wang Yun is thrown into prison, and Lü Bu takes fright and flees	王允下狱，吕布惊惧出奔
+e3beab4b	Killed when the plot came to light	事泄被杀
+f431acfe	Wang Yun is killed when his plot comes to light	王允谋泄被杀
+3a73adcc	Wang Yun's Plot Exposed	王允事泄
+16ded2bb	Minister over the Masses Wang Yun plotted to kill Dong Zhuo but was discovered and put to death. Lü Bu is alarmed.	司徒王允密谋诛杀董卓，事泄被杀，吕布因此惶恐。
+cdb2074d	flees with Lü Bu	随吕布出奔
+888b558e	is killed by Li Jue	为李傕所杀
+1cc3d484	Wang Yun and Lü Bu kill Dong Zhuo; Li Jue and Guo Si storm Chang'an	王允、吕布诛董卓；李傕、郭汜攻破长安
+ebb9be3f	Wang Yun used Diaochan to turn Lü Bu against Dong Zhuo. As Dong Zhuo came to court, Lü Bu killed him at the North Side Gate, edict in hand, and the people of Chang'an celebrated. Soon afterward Dong Zhuo's former officers Li Jue and Guo Si, on Jia Xu's advice, gathered more than one hundred thousand men, stormed Chang'an and killed Wang Yun. Lü Bu escaped east through Wu Pass with a few hundred riders, accompanied by Zhang Liao and Gao Shun.	王允以貂蝉离间董卓与吕布。董卓入朝时，吕布在北掖门持诏将其刺杀，长安军民相庆。不久，董卓旧部李傕、郭汜用贾诩之计，聚兵十余万攻破长安，杀王允。吕布率数百骑出武关东走，张辽、高顺随行。
+3efeb357	Lü Bu, Zhang Liao and Gao Shun are unattached (around Henei) and can be recruited	吕布、张辽、高顺在野（河内一带），可供招揽
+4e8c68c9	The Death of Liu Yu	刘虞之死
+e8be3a1f	The feud between Liu Yu and Gongsun Zan has deepened, and Liu Yu has marched against him with one hundred thousand men. He has little knowledge of war and ordered his soldiers: “Harm no one else. Kill only Bogui.” Gongsun Zan recruited a few hundred picked men, set fires with the wind behind him, broke through Liu Yu's lines and captured him at Juyong.	刘虞与公孙瓒积怨日深，起兵十万来攻。刘虞不谙军事，并告诫士卒“无伤余人，杀一伯圭而已”。公孙瓒募锐士数百人，乘风纵火，直冲其阵，大破之，于居庸擒获刘虞。
+1ec37c6e	Execute Liu Yu in the market of Ji	斩刘虞于蓟市
+fbc5b7c5	Gain only the commandery of Ji; Support −20, Legitimacy −10	仅得蓟城一郡，民心 −20，大义 −10
+7e68b4b0	Xianyu Fu gathers Liu Yu's followers, holds Yuyang and vows revenge	鲜于辅收集旧部，据守渔阳等地，誓言复仇
+5d92a4d6	Hostility with the Wuhuan and the Xianbei	与乌桓、鲜卑结怨
+6ddd0add	Hold him at Ji and govern You Province in his name	囚于蓟城，以其名义号令幽州
+e33a6eb9	Gain the commandery of Ji, Legitimacy −4	得蓟城一郡，大义 −4
+85d7d7f0	Claim the commanderies of You; for three years Overtures there come easier	宣称幽州诸郡，三年内在幽州招抚更易成
+18b95e27	The other cities of You remain independent	幽州其余各城自守
+fbca57c2	Keep Liu Yu as governor (alternate history)	仍奉刘虞为州牧（架空）
+b8f45750	Make peace and ally with Liu Yu	与刘虞罢兵结盟
+d81cf3ee	Legitimacy +8, Prestige +8	大义 +8，名望 +8
+28292f63	is beheaded by Gongsun Zan in the marketplace of Ji	被公孙瓒斩于蓟市
+2a8a7421	Gongsun Zan has killed Liu Yu; Xianyu Fu rises at Yuyang to avenge him	公孙瓒杀刘虞，鲜于辅据渔阳起兵报仇
+0891278d	Gongsun Zan holds Liu Yu at Ji and commands You Province in his name	公孙瓒囚刘虞于蓟城，挟其名以令幽州
+0c141b8b	Liu Yu, Governor of You Province, attacked Gongsun Zan, but his inexperience led to defeat. He was captured at Juyong and executed in the market of Ji. He had governed with kindness and good faith, and many people in the north wept for him. Xianyu Fu, Yan Rou and others have gathered his followers and vowed revenge.	幽州牧刘虞进攻公孙瓒，因不谙军事而败，于居庸被擒，斩于蓟市。刘虞素有恩信，北州百姓多为之流涕；鲜于辅、阎柔等收集旧部，誓言复仇。
+679e43b4	The Murder of Cao Song	曹嵩被害
+0b400042	Cao Cao's father Cao Song, who had left office and was living in Langya, was to be escorted home by Ying Shao, Administrator of Taishan. Between Hua and Fei, Tao Qian's officer Zhang Kai murdered him for his wealth. Cao Cao's brother Cao De and more than forty members of the household were killed with him.	曹操之父曹嵩去官后避居琅邪，曹操令泰山太守应劭前往迎接。陶谦部将张闿贪其财物，在华县、费县之间截杀曹嵩，曹操之弟曹德及家人四十余口同时遇害。
+8d6c59b3	March on Xu Province with the full army	尽起兵东征徐州
+087da60d	War with Tao Qian (vengeance, no Legitimacy cost)	与陶谦开战（复仇，不耗大义）
+2998bf45	Army of vengeance: attack +15% (6 seasons)	复仇之师：进攻 +15%（6 季）
+377f9b0b	Massacres along the way: Support −20 in Tao Qian's cities, Legitimacy −10	沿途多所残戮：陶谦诸城民心 −20，大义 −10
+b08ee374	Punish only the guilty and protect the people	仅诛首恶，安抚百姓
+28d62cd2	Put affairs of state first and postpone vengeance	以国事为重，暂缓复仇
+1c3ccdf7	Army of vengeance	复仇之师
+94031907	Cao Song is murdered by Tao Qian's officer, and Cao Cao marches east against Xu Province	曹嵩为陶谦部将所害，曹操兴兵东征徐州
+de6af037	Cao Cao Marches on Xu Province	曹操征徐州
+af8eb3be	Cao Cao's father Cao Song was living in Langya when he was murdered by Tao Qian's officer Zhang Kai. Cao Cao marched east and took more than ten cities, with massacres along the way so great that the Si River was blocked.	曹操之父曹嵩避居琅邪，为陶谦部将张闿所杀。曹操起兵东征，连下十余城，所过多所残戮，泗水为之不流。
+aff507c7	Moving to Shouchun	移屯寿春
+64b3b726	Yuan Shu holds Nanyang, with a population in the millions, but his extravagance and heavy taxes have exhausted it. After Liu Biao cut his supply lines he moved into Chenliu and camped at Fengqiu, was defeated by Cao Cao at Kuangting, and withdrew to Xiangyi and Ningling. His advisers recommend taking Shouchun in Jiujiang, a wealthy district whose inspector, Chen Wen, has recently died.	袁术据南阳，户口数百万，但奢淫肆欲，征敛无度。刘表断其粮道，袁术引军入陈留，屯于封丘，在匡亭为曹操所败，退至襄邑、宁陵。谋士建议转取九江寿春：该地富庶，且扬州刺史陈温新近去世。
+8e5c7dee	Leave Nanyang and move to Shouchun	弃南阳，移屯寿春
+7ba078f5	Gain the one city of Shouchun and move the seat there; claim Jiujiang and Lujiang	得寿春一城，治所移往；宣称九江、庐江
+b0d0d33e	Overtures in Yang Province are more likely to succeed for three years	三年内在扬州招抚更易成
+602f8fff	The cities of Nanyang are left without a master	南阳诸城归于无主
+ec2177e4	Hold Nanyang and reform its administration	固守南阳，整顿吏治
+134831ac	Nanyang Support +12	南阳诸城民心 +12
+1f2c9803	Coin −60, Prestige −3	钱 −60，名望 −3
+cc19b55b	March north again against Cao Cao	再度北上，与曹操交战
+2fcf2964	Morale +10 across the army, attack +10% for a year	全军士气 +10，一年内进攻 +10%
+4cd4d7cd	Grain −80; the main body loses 10%	粮 −80，主力折损一成
+e1518129	The Shame of Kuangting	雪匡亭之耻
+20ee0cdb	Yuan Shu is beaten at Kuangting, abandons Nanyang, and moves to Shouchun	袁术败于匡亭，弃南阳，移屯寿春
+d30cc4bd	Yuan Shu Moves to Shouchun	袁术移屯寿春
+beacb278	Yuan Shu camped at Fengqiu and was defeated by Cao Cao at Kuangting. He abandoned Nanyang, fled to Jiujiang, killed Chen Wen, Inspector of Yang Province, and seized Shouchun. The area around Wancheng is without a master.	袁术屯于封丘，在匡亭为曹操所败，遂弃南阳，奔九江，杀扬州刺史陈温而据寿春。宛城一带归于无主。

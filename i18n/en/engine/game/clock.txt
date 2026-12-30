@@ -1,0 +1,3 @@
+af4f016e	{0} reaches {1}	{0}抵达{1}
+181c2fa2	{0} has halted at {1}: {2}	{0}停在{1}：{2}
+54f14376	All requirements of the mission “{0}” are met, and it can begin	任务「{0}」的前置已满足，可以推行

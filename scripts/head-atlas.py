@@ -1,7 +1,7 @@
 # 把立绘拼成大图，减少发布时的文件数（上限 512 个）
 #   圆头像  art/heads/<id>.webp      → public/portraits/heads-<n>.webp（每张 10×10 格，每格 128×128）
 #   半身像  art/portraits/<id>.webp  → public/portraits/p-<n>.webp（每张 3×3 格，每格 430×602）
-#   清单    src/ui/artlist.ts：ART_IDS（按 id 排序，第 i 个在图集第 i//100 张第 i%100 格、拼图第 i//9 张第 i%9 格）、HEAD_V（版本号，换图后浏览器不用旧缓存）
+#   清单    src/ui/art/artlist.ts：ART_IDS（按 id 排序，第 i 个在图集第 i//100 张第 i%100 格、拼图第 i//9 张第 i%9 格）、HEAD_V（版本号，换图后浏览器不用旧缓存）
 # 用法：python3 scripts/head-atlas.py（portrait-import.py 结束时会自动调用）
 import os, json, hashlib, glob
 from concurrent.futures import ThreadPoolExecutor

@@ -1,0 +1,7 @@
+59a684ee	Fold	收
+f0931ada	Overview	大纲
+403a2a9c	Armies	军团
+b4283309	No general	无主将
+efb7ea69	Dealings	往来
+497ea005	Battles	战事
+3047182d	Recent	近事

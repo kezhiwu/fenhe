@@ -1,4 +1,4 @@
-// 安息、波斯、高加索、红海各国自己的大事。写法见 engine/abroad/tales.ts。
+// 安息、波斯、高加索、红海各国自己的大事。写法见 engine/tales/abroad.ts。
 export const AN_TALES = `
 anxi:luoma ?R:vologases4 | 泰西封旧创
 二十年前，罗马军攻入{都}，焚毁王宫，掠走神像。其归途中瘟疫流行，传遍罗马全境，据称因士兵开启神庙金匣所致。

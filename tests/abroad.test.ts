@@ -1,21 +1,22 @@
 // 海外诸国：任务树、专属大事、罗马三分、逐国开局
 import { describe, expect, it } from 'vitest';
+import { fresh } from './fresh';
+import { season } from './help';
 import { LENT_FACE } from '../src/data/abroad/faces';
 import { NATIONS, ROMAN_PARTS } from '../src/data/abroad/nations';
 import { TREES } from '../src/data/abroad/trees';
 import { SCENARIOS } from '../src/data/scenarios';
 import { ABROAD, SITE_BY_ID } from '../src/data/sites';
 import { TRIBE_CHARS, TRIBE_DEFS } from '../src/data/tribes';
-import { ABROAD_TALES, forRealm } from '../src/engine/abroad/tales';
-import { chooseEvent } from '../src/engine/events';
-import { endTurn } from '../src/engine/game';
-import { grant, MISSIONS, missionsIn, rewardLines, treesOf } from '../src/engine/missions';
+import { armiesOf } from '../src/engine/core/armies';
+import type { GameState } from '../src/engine/core/types';
+import { char, countiesOf, rel } from '../src/engine/core/util';
 import { hasOwn, treeOf } from '../src/engine/tree';
+import { grant, MISSIONS, missionsIn, rewardLines, treesOf } from '../src/engine/tree/missions';
 import { view } from '../src/engine/tree/run';
-import type { GameState } from '../src/engine/types';
-import { armiesOf, char, countiesOf, rel } from '../src/engine/util';
-import { ART_IDS } from '../src/ui/artlist';
-import { fresh } from './fresh';
+import { ABROAD_TALES, forRealm } from '../src/engine/tales/abroad';
+import { chooseEvent } from '../src/engine/tales/events';
+import { ART_IDS } from '../src/ui/art/artlist';
 
 const realms = TRIBE_DEFS.filter((d) => d.sphere && !d.id.startsWith('rm_')).map((d) => d.id);
 const scOf = (f: string) => ['190', '184', '200'].find((s) => SCENARIOS.find((x) => x.id === s)!.facs.some((y) => y.id === f))!;
@@ -82,7 +83,7 @@ describe('一年五帝', () => {
     for (const f of foes) { expect(st.facs[f].alive).toBe(true); expect(countiesOf(st, f).length).toBeGreaterThan(8); expect(armiesOf(st, f).length).toBeGreaterThan(0); }
     expect(countiesOf(st, 'daqin').length + foes.reduce((n, f) => n + countiesOf(st, f).length, 0)).toBe(n0);
     expect(foes.filter((f) => rel(st, 'daqin', f).war).length).toBe(1);
-    sane(st); let s = st; for (let i = 0; i < 4; i++) { s.pending = []; s = endTurn(s); } sane(s);
+    sane(st); let s = st; for (let i = 0; i < 4; i++) { s.pending = []; s = season(s); } sane(s);
   });
   it('赏了近卫军，帝国不分裂', () => {
     const { st, go } = eve(); st.facs.daqin.coin = 900; go('ab_daqin_wudi', 'd');
@@ -106,14 +107,14 @@ describe('逐国开局', () => {
       expect(L.length, f).toBeGreaterThanOrEqual(1);
       expect(countiesOf(st, f).every((c) => ABROAD.has(c.id) || c.kind === 'tribe'), f).toBe(true);
     }
-    let st = open('daqin'); for (let i = 0; i < 6; i++) { st.pending = []; st = endTurn(st); }
+    let st = open('daqin'); for (let i = 0; i < 6; i++) { st.pending = []; st = season(st); }
     expect(st.log.map((l) => l.text).join()).not.toMatch(/曹操|袁绍|董卓|洛阳/);
   });
   it.each([['wo'], ['guishuang'], ['bosi'], ['ximuye']])('%s：走八季，事事应付，不出错', (f) => {
     let st = open(f);
     for (let i = 0; i < 8 && !st.over; i++) {
       for (let g = 0; st.pending.length && g < 30; g++) { const e = st.pending[0], ok = e.options.filter((o) => !o.disabled); expect(e.title + e.body).not.toMatch(/undefined|NaN/); chooseEvent(st, e.id, (ok[(i + g) % ok.length] ?? e.options[0]).id); if (st.pending[0] === e) st.pending.shift(); }
-      st = endTurn(st);
+      st = season(st);
     }
     sane(st);
   });

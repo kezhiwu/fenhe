@@ -1,12 +1,12 @@
 // 任务送到案前的弹窗：事件要裁定、任务完成、危机来了、路线结局；最终结局另有整屏的画。
 import { TRIBE } from '../../data/tribes';
+import type { GameEvent, GameState } from '../../engine/core/types';
+import { modWord } from '../../engine/world/mods';
 import { treeOf } from '../../engine/tree';
 import { did, epilogue, keepsakes, keptOf, permSum, view } from '../../engine/tree/run';
-import { modWord } from '../../engine/mods';
-import type { GameEvent, GameState } from '../../engine/types';
-import { I } from '../icons';
-import { tip } from '../tip';
-import { useFit, Win } from '../Win';
+import { useFit, Win } from '../kit/Win';
+import { I } from '../kit/icons';
+import { tip } from '../kit/tip';
 import { Gains, Keeps, KIND, Mark, Pic, readGain, Tint } from './bits';
 
 const backOf = (st: GameState) => (TRIBE[st.player] ? 'haidong' : 'sili');

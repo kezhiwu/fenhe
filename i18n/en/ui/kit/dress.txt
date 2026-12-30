@@ -1,0 +1,26 @@
+9a82e237	Ask for nominations	请其举荐
+a1d6fc0f	Learning +4 seasons' output; notables out of office within the realm take service	学 +4 季产出；境内在野名士随之出仕
+21bae740	Denounced to His Face	当众指斥
+bac043aa	Its members gather in public and list the failings of the government point by point. The charges have spread through the city.	其成员公开聚会，逐条指斥主政之失，城中传播甚广。
+6a63f82c	Two people of standing leave; Learning −30%, Legitimacy −5	两名有声望的人物离去，学 −30%，大义 −5
+a712121d	Send rich gifts	厚礼相待
+2c26f5ed	Ask for Coin and Grain	请其出钱粮
+42d36a46	Doors Shut Against the Tax	闭门抗税
+c66b7d5f	The great houses have shut their gates, hidden their grain and refused entry to the tax officers.	各家闭门藏粮，拒绝税吏入内。
+f077967c	The city with the lowest Support shuts its gates and breaks away	民心最低的一城闭门自立，脱离治下
+b9519586	Lighten the rents	减免租税
+64e167da	Ask for private troops	请其献出私兵
+deb067d9	The generals give up their private troops, which form an infantry army in the capital (no Manpower used)	诸将献出私兵，于都城编成一支步军（不耗兵源）
+35c7fd3f	The Soldiers Are Shouting	兵士鼓噪
+1ef6a519	The troops are dissatisfied with their pay. They have gathered outside the command tent and refuse to disperse.	将士不满赏赐，聚集于大帐之外，拒绝解散。
+c0836586	Hand out bounties	发放赏钱
+0d0ee837	Ask the royal family for support	请王族出面
+d43c7d88	Trouble in the Palace	宫中生变
+ee08646f	The royal family has split into two factions, and private meetings are frequent.	王族分为两派，私下往来频繁。
+70cd2ab7	Honor the royal kin	封赏王族
+7464d866	Ask for prayers	请其祈福
+852db501	Support everywhere +8	各地民心 +8
+079d1868	A Bad Oracle	神谕不祥
+356ee854	The priests declare that the gods no longer favor the realm.	祭司宣称神意不再眷顾本国。
+ebd8c7db	The city with the lowest Support rises and breaks away; Support −15 in neighboring cities, Manpower −20%	民心最低的一城起事自立，邻近各城民心 −15，兵源 −20%
+58148138	Sacrifices and alms	献祭施食

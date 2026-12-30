@@ -1,21 +1,22 @@
 // 任务书：整屏一棵树。拖动、缩放看全局，点一项在右边看详情；没点时右边是进行中的事、总览、已得的宣称和修正。
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { TRIBE } from '../../data/tribes';
-import type { Deed, Node } from '../../engine/tree/model';
-import { modWord } from '../../engine/mods';
-import { closes, did, doDeed, keepsakes, keptOf, linesOf, meterOn, monthsLeft, permSum, shown, slotted, startNode, stopNode, view, waiting, whyDeed, whyOpt, whyStart, MONTH, type Line, type Status, type View } from '../../engine/tree/run';
-import { lordsIn } from '../../engine/tree/words';
-import type { GameState } from '../../engine/types';
 import { EN } from '../../i18n/lang';
 import { tr } from '../../i18n/tr';
-import { q } from '../../engine/units';
-import type { ActFn } from '../Panels';
-import { Seal } from '../common';
-import { I } from '../icons';
-import { tip } from '../tip';
+import type { GameState } from '../../engine/core/types';
+import { q } from '../../engine/core/units';
+import { modWord } from '../../engine/world/mods';
+import type { Deed, Node } from '../../engine/tree/model';
+import { closes, did, doDeed, keepsakes, keptOf, type Line, linesOf, meterOn, MONTH, monthsLeft, permSum, shown, slotted, startNode, type Status, stopNode, view, type View, waiting, whyDeed, whyOpt, whyStart } from '../../engine/tree/run';
+import { lordsIn } from '../../engine/tree/words';
+import { Seal } from '../kit/common';
+import { I } from '../kit/icons';
+import { useKept, useMore } from '../kit/more';
+import { tip } from '../kit/tip';
+import { ActFn } from '../state/live';
 import { thumb } from './art';
 import { chop, gainOf, Gains, giftName, Keeps, KIND, kindName, Mark, Pic, say, Tint, TYPE } from './bits';
 import { H, layout, W } from './lay';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 
 type Cam = { x: number; y: number; k: number };
 type Tab = 'now' | 'about' | 'kept';
@@ -28,10 +29,10 @@ const STATE: Record<Status, [string, string]> = {
 };
 const months = (n: number) => `${n} 个月`;
 const price = (n: Node) => [n.coin ? `钱 ${q('coin', n.coin)}` : '', n.grain ? `粮 ${q('grain', n.grain)}` : ''].filter(Boolean).join(' · ');
-const prog = (l: Line) => (l.prog ? `（${l.prog[0]}/${l.prog[1]}${l.unit ?? ''}）` : '');
+const prog = (l: Line) => (!l.prog ? '' : EN ? ` (${l.prog.join('/')})` : `（${l.prog.join('/')}${l.unit ?? ''}）`);
 /** 前置写在卡片上要短：去掉引号，任选其一的只写几项之一 */
 const brief = (l: Line) => {
-  if (l.kind !== 'node' && l.kind !== 'pick') return l.text;
+  if (l.kind !== 'node' && l.kind !== 'pick') return say(l.text); // 后面还要接进度，得先译好
   const t = l.text.replace(/[「」]/g, ''), or = t.split('或').length;
   if (or > 2) return `前置：${or} 项之一`;
   if (EN) return `After ${tr(l.text).replace(/[“”]/g, '')}`;
@@ -55,6 +56,13 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
   const [sel, setSel] = useState<string | null>(null), [tab, setTab] = useState<Tab>('now'), [open, setOpen] = useState(true), [vol, setVol] = useState(0);
   const pane = useRef<HTMLDivElement>(null), world = useRef<HTMLDivElement>(null), cam = useRef<Cam>({ x: 0, y: 0, k: 1 });
   const go = waiting(v), foot = useMemo(() => Object.fromEntries(T.nodes.map((n) => [n.id, footLine(v, n)])), [v]);
+  /** 开页先看哪一项：推行中的、可推行的、差一步的 */
+  const start = () => S.run?.id ?? go[0]?.id ?? T.nodes.find((n) => v.status[n.id] === 'aim')?.id ?? T.nodes[0].id;
+  // 卡片由近及远分几帧写出来：头一帧只写眼前这一片
+  const rank = useMemo(() => {
+    const c = last.id === T.id ? last.cam : null, a = box.at[start()], x = c ? (innerWidth / 2 - c.x) / c.k : a.x, y = c ? (innerHeight / 2 - c.y) / c.k : a.y, far = (id: string) => Math.hypot(box.at[id].x - x, box.at[id].y - y);
+    return new Map(T.nodes.map((n) => [n.id, far(n.id)] as const).sort((p, q) => p[1] - q[1]).map(([id], i) => [id, i]));
+  }, [T]), upTo = useMore(T.nodes.length, 24, 16), kept = useKept();
 
   // —— 看哪里 ——
   const size = () => ({ w: pane.current!.offsetWidth, h: pane.current!.offsetHeight });
@@ -94,7 +102,7 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
   const begin = () => {
     if (last.id === T.id && last.cam) { cam.current = { ...last.cam }; place(); return; }
     cam.current.k = usual();
-    const to = S.run?.id ?? go[0]?.id ?? T.nodes.find((n) => v.status[n.id] === 'aim')?.id ?? T.nodes[0].id, n = T.by[to];
+    const to = start(), n = T.by[to];
     if (n.y - Math.min(...T.nodes.filter((x) => x.vol === n.vol).map((x) => x.y)) < 2) { goVol(n.vol, false); if (!inSight(to)) goNode(to, false); } else goNode(to, false);
   };
   useLayoutEffect(begin, []);
@@ -159,7 +167,7 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
               })}
               {box.forks.filter((f) => f.x2 - f.x1 > 40).map((f) => <line key={f.a + f.b} class="tl-or" x1={f.x1 + 3} x2={f.x2 - 3} y1={f.y} y2={f.y} />)}
             </svg>
-            {T.nodes.map((n) => (shown(v, n) ? <Card key={n.id} v={v} n={n} foot={foot[n.id]} sel={sel === n.id} at={box.at[n.id]} onTap={() => tap(n.id)} /> : null))}
+            {T.nodes.map((n) => (rank.get(n.id)! < upTo && shown(v, n) ? kept(n.id, [v, sel === n.id], () => <Card key={n.id} v={v} n={n} foot={foot[n.id]} sel={sel === n.id} at={box.at[n.id]} onTap={() => tap(n.id)} />) : null))}
             {box.forks.map((f) => <span key={f.a + f.b} class="tl-orb" style={{ left: `${(f.x1 + f.x2) / 2}px`, top: `${f.y}px` }}>或</span>)}
           </div>
           <div class="tp-now">

@@ -1,0 +1,260 @@
+8723c062	Lady Ding	丁氏
+e90dc7ff	The Ding of Pei	沛国丁氏
+eaa5d84b	Cao Cao's first wife, who raised Cao Ang as her own	曹操原配，抚养曹昂如己出
+04ddce24	Lady Bian	卞氏
+33754d7e	The Bian of Langya	琅邪卞氏
+e957d685	Frugal and averse to finery, praised for the conduct of an empress	性俭约，不尚华丽，有母仪德行
+a6b51103	Cao Jie	曹节
+4783f194	The Cao of Pei	沛国曹氏
+d03ebc4b	Daughter of Cao Cao; rebuked the envoys who came to seize the imperial seal and threw it to the floor	曹操之女，怒斥夺玺之使，掷玺于轩下
+b90af21e	Lady Zhen	甄氏
+b56c8986	The Zhen of Zhongshan	中山甄氏
+ecfe5301	Daughter of the magistrate Zhen Yi; fond of books at nine, she persuaded her family to give out grain to the neighborhood	上蔡令甄逸之女，九岁喜书，劝家中散谷济乡里
+c5c2a123	Benevolent	仁德
+84bb02f0	Lady Guo	郭氏
+1d81eeaf	The Guo of Anping	安平郭氏
+ab9e482c	Her father thought her exceptional and styled her “Queen”; shrewd, she often offered counsel	其父奇之，字以“女王”；有智数，时时进言
+0e489820	Cunning Plans	奇谋
+9ec85a28	Zhang Chunhua	张春华
+e339f0ec	The Zhang of Henei	河内张氏
+bcd227a1	Virtuous from an early age and of uncommon insight	少有德行，智识过人
+7e6a4a82	Wang Yuanji	王元姬
+29db1afa	The Wang of Donghai	东海王氏
+9161ee2f	Granddaughter of Wang Lang; recited the Odes and Analects at eight, and warned early that Zhong Hui put gain before duty	王朗孙女，八岁诵诗论；早言钟会见利忘义
+4f5ef6bc	Xin Xianying	辛宪英
+40b57249	The Xin of Yingchuan	颍川辛氏
+4fb3be86	Daughter of Xin Pi; clear-minded and discerning, her judgment of events often proved right	辛毗之女，聪朗有才鉴，料事多中
+09166da7	Xiahou Lingnü	夏侯令女
+7e7d8a2b	The Xiahou of Pei	沛国夏侯氏
+2aadc1ff	Refused to remarry, cutting off her hair and ears to show her resolve	守义不移，断发截耳以明志
+5630a067	Lady Xiahou	夏侯氏
+783e1cb3	Cousin of Xiahou Ba; met Zhang Fei while gathering firewood	夏侯霸从妹，出行樵采，遇张飞
+a1fb7ec7	Lady Liu	刘氏
+68aef8de	The Liu of Bohai	渤海刘氏
+c2598653	Second wife of Yuan Shao and mother of Yuan Shang; recorded as fiercely jealous	袁绍后妻，袁尚之母，性酷妒
+0082f4f1	Lady Cai	蔡氏
+b06bb57f	The Cai of Xiangyang	襄阳蔡氏
+4b62a054	Sister of Cai Mao; with her brother she praised Liu Cong and spoke against Liu Qi	蔡瑁之姊，与弟共誉刘琮而毁刘琦
+dd302c5b	Lady Lü	吕氏
+6c190548	The Lü of Wuyuan	五原吕氏
+56580f71	Daughter of Lü Bu, who tied her to his horse in an attempt to break out for aid	吕布之女，父缚之马上突围求援
+5470ae64	Lady Yan	严氏
+28174d8c	The Yan of Wuyuan	五原严氏
+47e5bb02	Wife of Lü Bu; urged him not to leave the besieged city	吕布之妻，临危劝勿轻出
+52599b04	Lady Gan	甘夫人
+ff0a5ffe	The Gan of Pei	沛国甘氏
+e8dee7dd	Followed Liu Bei in Jing Province and managed his household; mother of Liu Shan	随先主于荆州，屡摄内事，刘禅之母
+ce6db373	Lady Mi	糜夫人
+e54ea3c1	The Mi of Donghai	东海糜氏
+9f7a4226	Sister of Mi Zhu; married Liu Bei when his army was short of supplies	糜竺之妹，先主军资困匮时来归
+98fa6f04	Lady Wu	吴氏
+d808d363	The Wu of Chenliu	陈留吴氏
+1a79b6ef	Sister of Wu Yi; a physiognomist foretold that she would rise to high rank	吴懿之妹，相者言其当大贵
+7a956ec9	Lady Huang	黄氏
+4dcc2dd4	The Huang of Miannan	沔南黄氏
+c4e77b4d	Daughter of Huang Chengyan; fair-haired and dark-skinned, and judged a match for Kongming in talent	黄承彦之女，黄头黑色，而才堪配孔明
+9dffc8d5	Lady Zhang	张氏
+3b709882	The Zhang of Zhuo	涿郡张氏
+e16c5289	Zhang Fei's eldest daughter, later Liu Shan's empress	张飞长女，后为刘禅皇后
+8de79eb8	Lady Guan	关氏
+357d84a0	The Guan of Hedong	河东关氏
+5ea72591	Daughter of Guan Yu; Sun Quan once asked for her on behalf of his son	关羽之女，孙权曾遣使为子求婚
+19a354ef	Lady Wu of Wu	吴夫人
+b9b0afad	The Wu of Wu Commandery	吴郡吴氏
+267eda15	Mother of Sun Ce and Sun Quan; assisted in military and state affairs to good effect	孙策、孙权之母，助治军国，甚有补益
+494c73bb	Da Qiao	大乔
+a2bc532e	The Qiao of Lujiang	庐江桥氏
+42561555	Elder daughter of Lord Qiao, noted for her beauty	桥公长女，国色
+5ce22f54	Xiao Qiao	小乔
+3968d535	Younger daughter of Lord Qiao, noted for her beauty	桥公次女，国色
+f71dba3c	Lady Sun	孙夫人
+9752f3f5	The Sun of Wu Commandery	吴郡孙氏
+a93da4cf	Sister of Sun Ce and Sun Quan; quick and bold, attended by over a hundred armed maids	孙策、孙权之妹，才捷刚猛，侍婢百余人皆执刀
+8f5e53ac	Lady Bu	步氏
+dbc5b9c4	The Bu of Linhuai	临淮步氏
+eb0ae3da	Kinswoman of Bu Zhi; free of jealousy, she recommended many others	步骘同族，性不妒忌，多所推进
+7187805d	Lady Xu	徐氏
+4f1ed9e0	The Xu of Wu Commandery	吴郡徐氏
+455e48e1	Wife of Sun Yi; planned the killing of the rebel officers who had murdered him	孙翊之妻，设计诛杀叛将，为夫报仇
+ad4a4e53	Sun Luban	孙鲁班
+a598f0d3	Eldest daughter of Sun Quan, the Quan Princess; repeatedly involved in court politics	孙权长女，全公主，屡预朝政
+25d91d87	Sun Luyu	孙鲁育
+8da01fcf	Youngest daughter of Sun Quan, the Zhu Princess; refused to side with her sister	孙权少女，朱公主，不肯附和其姊
+6c915fbf	The Yuan	袁氏
+3a09ac09	The Yuan of Runan	汝南袁氏
+9a69327f	Daughter of Yuan Shu, noted for her integrity	袁术之女，有节行
+ab33050c	Empress He	何皇后
+02ab04db	The He of Nanyang	南阳何氏
+da1d314d	From a family of butchers, sister of He Jin; recorded as proud and jealous	家本屠者，何进之妹，性强忌
+8de53d64	Cai Yan	蔡琰
+57bdc6f1	The Cai of Chenliu	陈留蔡氏
+26518cc9	Daughter of Cai Yong; learned, eloquent and accomplished in music	蔡邕之女，博学有才辩，妙于音律
+a3b4d41c	Wang Yi	王异
+df36b0a1	The Wang of Tianshui	天水王氏
+2b383ddd	Wife of Zhao Ang; took up arms to help him hold the city and proposed nine stratagems	赵昂之妻，躬著布韝佐昂守备，出奇计者九
+ffe4b1e5	Zhao Ang	赵昂
+bc67775f	Xun	荀
+a958cc83	Descended from Xun Shu; the House of the Eight Dragons	荀淑之后，八龙之家
+6a5d848e	Chen	陈
+d54cf3b4	The family of Chen Shi, respected for its conduct	陈寔之家，德行为世所宗
+9923d64a	Zhong	钟
+fcd38335	Masters of criminal law, father to son	世善刑律
+2a4e9b96	Han	韩
+f7d4611c	Descended from Han Shao	韩韶之后
+505646da	Yuan	袁
+ecebcc7f	Excellencies in four generations, with pupils and former subordinates across the realm	四世三公，门生故吏遍天下
+b3480eb0	Ying	应
+9df3d62d	Hereditary scholars, versed in precedent	世传儒学，多识故事
+91959850	Xu	许
+1c91d31a	Known for the “First of the Month” appraisals of public figures	以“月旦评”品评人物
+48229032	Yang	杨
+18d6a9b3	Grand Commandants for four generations since Yang Zhen	自杨震以来四世太尉
+d67112dd	Wei	韦
+e4870aae	A family of the classics	经学传家
+9e3afca3	Du	杜
+9705e3ac	The great name south of the city	城南著姓
+b63bf92d	Geng	耿
+8e15dd0e	A family of generals	将门之后
+7a0e2015	Dou	窦
+bfa54f3e	Descended from an empress's kin	后族之裔
+40149728	Wei	卫
+41297edf	Calligraphers for generations	世以书法名
+769f4e85	Pei	裴
+3a2150f1	An old clan of Wenxi	闻喜旧族
+cfaeb612	Sima	司马
+d0245afa	A strict upbringing	家教严整
+29e28bde	The family of Wang Ze and Wang Rou	王泽、王柔之家
+85453135	Guo	郭
+7c128c2a	Of Guo Tai's clan	郭泰之族
+7a6d6c08	Cui	崔
+cc023ec4	The clan of Cui Yan, foremost in Ji Province	崔琰之族，冀州冠冕
+d45aa3e0	Zhen	甄
+18460da8	Officials of the two-thousand-bushel rank for generations, with large grain stores	世吏二千石，家多积谷
+b4ecbd5e	Lu	卢
+49cc981a	The family of Lu Zhi	卢植之家
+9273cc90	Zhang	张
+4a2fc8db	A great name of the commandery	郡中大姓
+b096b3f5	Gao	高
+384866dc	The Gao of Bohai	渤海高氏
+2380e671	Tian	田
+f0cd555d	Of Tian Chou's clan	田畴之族
+77e69982	Gongsun	公孙
+74829549	A great name of the frontier	边郡著姓
+9ae0f6ca	The family of Wang Xiang, known for filial devotion	王祥之家，以孝闻
+ff08bf72	Zhuge	诸葛
+7342da4c	Descended from Zhuge Feng	诸葛丰之后
+de338f83	Yang	羊
+994d6602	Two-thousand-bushel officials for nine generations	九世二千石
+3f464bce	Mi	糜
+a94368ba	A household of ten thousand dependents and an immense fortune	僮客万人，资产巨亿
+dc732cf2	The family of Chen Gui and Chen Deng	陈珪、陈登之家
+cfa36720	Kong	孔
+bbe6aa39	Descended from the Sage	圣人之后
+4994bf40	Hua	华
+d432340c	Of Hua Xin's clan	华歆之族
+6a1661ff	Sun	孙
+60221784	The family of Sun Song, known for sheltering the persecuted	孙嵩之家，好义
+72b4020d	Cai	蔡
+1220575b	Held its property in common for three generations	三世不分财
+586e4f0c	Bian	边
+0f4b7186	The clan of Bian Rang, skilled in verse	边让之族，能辞赋
+71e78b6e	Man	满
+b73537f4	The Man of Shanyang	山阳满氏
+2632e15e	Foremost of the magnates of Jing Province	荆州豪右之首
+dd2603c9	Kuai	蒯
+48936328	Descended from Kuai Tong	蒯通之后
+9022c90f	Pang	庞
+bea844aa	The family of Master Pang Degong	庞德公之家
+b047fcdc	Xi	习
+42ff3b2c	A large and wealthy clan, locally powerful for generations	宗族富盛，世为乡豪
+cc6cbbb3	Deng	邓
+6cb064fd	Descended from Deng Yu	邓禹之后
+ae381eda	Yin	阴
+9b9d340a	Of the Empress Guanglie's clan	光烈皇后之族
+7720f8ea	Huang	黄
+37bf982d	Descended from Huang Xiang	黄香之后
+145be4fc	Huan, the Far-Reaching	桓
+51dc3ce4	The family of Huan Jie	桓阶之家
+5ed246c2	Gu	顾
+6b85697f	The family of Gu Yong	顾雍之家
+87644e68	Lu	陆
+c4493de7	Long a great clan of Jiangdong	世江东大族
+8f4837f6	Zhu	朱
+3842c034	The fighting family of Wu	吴中武宗
+37b18bc8	The family of Zhang Wen	张温之家
+b656baca	Yu	虞
+51367cc7	Five generations at the Book of Changes	五世治易
+4c0d7627	He	贺
+3b63a9ea	Keepers of the learning of the Rites	世传礼学
+451b8670	Zhou	周
+8961123c	Great-uncle: Zhou Jing, Grand Commandant	从祖父太尉周景
+91e3def7	Hu	胡
+395b23a0	A great name of Shouchun	寿春著姓
+ea38fe60	Xu	徐
+01cea69d	Descended from Xu Zhi	徐稚之后
+78c483e7	The family of Zhang Su and Zhang Song	张肃、张松之家
+ece26404	Zhao	赵
+8e287b4a	Descended from Zhao Jie; an Excellency in each of two generations	赵戒之后，两世三公
+dcf74183	Peng	彭
+c6a3dc5c	The Peng of Guanghan	广汉彭氏
+f07ab143	Fei	费
+7dfc9ad2	Of Fei Shi's clan	费诗之族
+405fd8c3	The family of Huang Quan	黄权之家
+14232f50	Yan	阎
+caacc4ab	The Yan of Baxi	巴西阎氏
+8135a2ce	Yong	雍
+c4675277	Descendants of the Marquis of Shifang and a great clan of Nanzhong	什方侯之后，南中大姓
+c8d730fb	Huangfu	皇甫
+0df0f943	A house of generals	将门世家
+b4ac3dd1	Liang	梁
+c055c88f	Fu	傅
+39762d47	Descended from Fu Jiezi	傅介子之后
+cdd2c6d4	Li	李
+bdbb981d	Descended from Li Guang	李广之后
+fdfae0a5	Jiang	姜
+0634d72f	Tianshui	天水
+fe5879ea	One of the four great names of Tianshui	天水四姓
+b8194391	Hexi	河西
+1a3e32db	An old name of Liang Province	凉州旧姓
+3955785d	Shi	士
+81b6b343	Of Lu origin; the family took refuge in Jiao Province	其先鲁国人，避地交州
+b6cdfecb	Ou	区
+c6707d3f	An old name beyond the southern ranges	岭南旧姓
+6d87cc89	Wan	婉
+d0da8744	Yan	琰
+9bd8db9d	Jin	瑾
+d7d1b734	Lan	兰
+f75fe10c	Jing	静
+b0b84b26	Zhen	贞
+014b304e	Hui	徽
+51eeda9a	@skip	昭
+30d1607d	Xian	宪
+9044735f	Jie	节
+a8cbaf24	Wan	琬
+45eda49c	Hui	蕙
+4fe26c7e	Shu	淑
+d8a659f5	@skip	嘉
+70e7a111	Ning	宁
+bf4c968b	Zhi	芷
+5faa133f	Heng	蘅
+849c3cd5	Yuan	媛
+cc1eaa24	Shao	韶
+bd2871e6	Yi	仪
+e577cd81	Qing	清
+2ea617b5	Yun	云
+82ec01b7	Cai	采
+ca612ecb	Xiu	秀
+d9b59879	Yue	月
+c7acd3b0	Ying	英
+4c3c30aa	Proclaimed	宣
+bd65e37c	Ling	令
+80e6fb11	Kind	惠
+597f864e	Su	素
+5c0390b7	Qi	绮
+39a4be94	Ling	苓
+95679c6b	Luan	鸾
+12a4ac00	Yao	瑶
+8857ed68	Jing	敬
+90717bac	eldest daughter	长女
+76c0aabc	second daughter	次女
+22d9b9af	youngest daughter	少女

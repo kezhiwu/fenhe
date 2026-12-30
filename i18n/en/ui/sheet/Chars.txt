@@ -1,0 +1,18 @@
+47ca8d6b	Sworn	义
+01df1a8d	Kin	姻
+91694e08	Regent	托
+d581c3f9	No heir named	尚未立储
+098a3def	Coin {0}, Loyalty +{1}	钱 {0}，忠诚 +{1}
+5dfd0b62	Prestige {0}, Loyalty +{1}, lasting +15	名望 {0}，忠诚 +{1}，长期 +15
+fc3f04e7	Costs {0}; every officer's Loyalty +{1}	花钱 {0}，群臣忠诚 +{1}
+b36cd9ec	Now {0}: attack +{1}%	现任 {0}：进攻 +{1}%
+3b0e109d	{0} WIT {1}	{0} 谋{1}
+2ed93474	Now {0}: Coin +{1}%	现任 {0}：钱 +{1}%
+5cda5bb8	Retainers	麾下
+4495dbd4	Notables out of office	在野名士
+05b16b9f	Each costs Prestige {0}, Coin {1}	每人名望 {0}、钱 {1}
+b59b126e	Prestige {0}, Coin {1}	名望 {0}、钱 {1}
+f229e2fc	{0} · persuasion {1}	{0} · 劝降{1}
+da0aa4e4	Prestige {0}, {1}	名望 {0}，{1}
+6967b59e	Free	放
+3d6e9f95	Execute	斩

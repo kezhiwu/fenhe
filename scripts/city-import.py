@@ -1,5 +1,5 @@
-# 导入城市图：把 16:9 原图缩成游戏用的 public/cities/<代号>.webp（1280×720），并更新清单 src/ui/citylist.ts
-# 州的风物图（region_<代号>）存到 public/regions/，清单 src/ui/regionlist.ts；结局图（end_<代号>）存到 public/ui/
+# 导入城市图：把 16:9 原图缩成游戏用的 public/cities/<代号>.webp（1280×720），并更新清单 src/ui/art/citylist.ts
+# 州的风物图（region_<代号>）存到 public/regions/，清单 src/ui/art/regionlist.ts；结局图（end_<代号>）存到 public/ui/
 # 用法：python3 scripts/city-import.py <原图文件夹> [<原图文件夹> ...]   文件名 city_<代号>.<webp|png|jpg>
 import sys, os, glob, re, json
 from concurrent.futures import ThreadPoolExecutor

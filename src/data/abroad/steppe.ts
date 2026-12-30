@@ -1,5 +1,5 @@
 // 葱岭东西与漠北。据《汉书·西域传》《后汉书·西域传》《魏略·西戎传》；诸王名字大多没有留下，只写称号。
-import { P, T, type Region } from './kit';
+import { P, type Region, T } from './kit';
 
 export const STEPPE: Region = {
   provs: [

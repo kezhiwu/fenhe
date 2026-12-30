@@ -1,0 +1,1167 @@
+2dafea63	@skip	甲乙丙丁戊己庚辛壬癸
+0425c3d4	@skip	子丑寅卯辰巳午未申酉戌亥
+3470b89a	Two-Season Rotation	双季轮作
+cb905894	Village Settlement	村社屯垦
+5f8e33dd	Tanks and Reservoirs	陂池水库
+ba73d8bf	The Sixth Share	六一之税
+fc32d940	Royal Granaries	官仓
+6592fe58	Royal Salt and Mines	盐矿官营
+0c3a3c66	Water-Lifting Wheel	提水轮
+581a79f6	Ganges Shipping	恒河舟运
+cd505a9c	The Gold Dinara	金币第纳拉
+f52276b3	Land for Brahmins	赐地婆罗门
+17dc3ab7	No Tax on New Land	垦荒免税
+fa27c87e	Guild Dues	商会之税
+90a01bb6	Drill of the Four Arms	四军操练
+0038c2cb	The Long Bamboo Bow	长竹弓
+5d842189	Yuezhi Horse Archery	月氏骑射
+f14326d0	Elephants at the Gate	战象撞城
+fb5583da	The Lotus Array	莲花阵
+f367096e	Stone-Throwers	抛石机
+a4dc9b72	Mail Coats	锁甲
+9171c7c2	Fire Arrows	火箭
+288c5e5b	The Wheel Array	车轮阵
+f6c2742f	Wootz Blades	精钢刀
+4feac910	Armored Elephants	铁甲战象
+15ddff71	Council of Guildmasters	会首议事
+88c3dcf0	The Laws of Manu	摩奴法论
+5d217a0c	Inns on the Trade Roads	商道客舍
+6e9b00d0	Learning in Sanskrit	雅语文教
+d0634936	Court of the Great Satrap	大总督府
+d4197512	Edicts on Stone	石上敕令
+95c063e5	The Horse Sacrifice	马祭
+90a56627	Registers of Descent	种姓谱牒
+6d86bcef	The Schools of Taxila	呾叉始罗学舍
+f92c25dd	Officers of the Law	正法官
+05890ce2	The Middle Way of Nagarjuna	中观之学
+e90e6621	The Arthashastra	利论
+c3fcfd39	Consul	执政官
+249a1f37	Caesar	恺撒
+2688c376	King	国王
+588fbac9	Augustus	奥古斯都
+d82a8494	Princeps	元首
+664d8aa4	Rightful rule	法统
+bbe912f1	Legate	总督
+ead22a8d	The nations	列国
+3ecbcec0	Praetorian Prefect	近卫长官
+3c28cea1	Quaestor	财务官
+eba4fa1a	Provincial seat	省治
+b19e8870	Provinces and cities	行省与城市
+38341523	Proposed by the Senate	元老院举荐
+e4fd3f5d	Companions	扈从
+37ac410d	Province	行省
+f1d5efc1	AUC {0}	罗马建城 {0} 年
+7785a090	The Senate	元老院
+b8965264	The house of the old senatorial families. It confers honors and legality and shapes the writing of history, but commands no troops.	元老世家议政之所，掌名分与法统，主导史书撰写，不领军队。
+e1279cab	Provincial Notables	行省显贵
+54cea707	The great landowners and equestrians of the provinces. They pay for baths and theaters, and many of them are behind with their taxes.	各行省的大地主与骑士，出资修建浴场与剧场，亦多有欠税。
+04fbdab9	The Legions	诸军团
+5c81cf4a	Some thirty legions that hold the Rhine, the Danube and the eastern frontier. They have more than once proclaimed emperors.	约三十个军团，分守莱茵河、多瑙河与东方边境，屡次拥立皇帝。
+3011148f	House and Guard	皇族与禁卫
+89307bde	The empress, the princes, the freedmen of the palace, and the Praetorian Guard stationed just outside Rome.	皇后、皇子、宫中释奴，以及驻于罗马城外的禁卫军。
+d5711a6b	Priests and New Faiths	祭司与新教
+b0273cf6	The priests of the gods, the worshippers of Isis and the Sun, and the growing number of Christians.	诸神祭司、伊西斯与太阳神的信众，以及日渐增多的基督徒。
+416e3c85	Great Estates	大庄园
+422d5c04	Estates of senators and equestrians, worked by slaves and tenants	元老与骑士的庄园，由奴隶与佃户耕种
+ff84fdec	Land for Veterans	老兵授田
+3e46b211	Discharged soldiers receive land and cultivate the empty ground of the frontier	退伍老兵分田落户，开垦边省荒地
+75042496	The Census	户口普查
+81afdd4b	Population and land are surveyed every fourteen years	每十四年清查一次人口与田亩
+0ea0e86d	Senatorial Career	元老荐举
+05006e8b	Advancement step by step, by birth and seniority	依出身与资历逐级升任
+0e90a526	Knights in Office	骑士入仕
+3907f3c1	Grain, finance and the government of Egypt are entrusted to equestrians	粮务、财务与埃及政务交由骑士掌管
+9f7d94ba	The Emperor's Choice	皇帝亲选
+5a267949	The emperor draws up the roll of the Senate himself and favors the loyal	元老名册由皇帝亲定，忠诚者优先
+649e1caf	The Old System	旧制
+7422e3e2	The provinces pay tribute, and citizens no land tax	行省纳贡，公民免田税
+134bf844	Remission of Arrears	免除欠税
+840dd651	The registers of unpaid taxes are burned publicly in the Forum	于广场公开焚毁欠税账册
+7035c6f3	State Mines	矿山官营
+15de9b6c	The silver of Spain and the gold of Dacia go to the emperor's own estate	西班牙之银与达契亚之金收归皇帝私产
+fcdc2621	The Army Levy in Kind	军粮征调
+6741f785	Grain, meat and cloth are levied on land and delivered straight to the camps	按田亩征收谷物、肉类与衣料，直接供应军营
+0eebba1f	Recruited Soldiers	募兵
+c7a4c614	Citizens serve in the legions and provincials in the auxiliaries	公民编入军团，行省居民编入辅助军
+4a9eab01	Twenty-Five Years	二十五年役
+465a069f	Soldiers serve for twenty-five years, and towns grow up beside the camps	服役期为二十五年，军营附近形成城镇
+b7851bd2	Barbarian Allies	蛮族同盟军
+48fdb727	Tribes allowed across the river fight in their own units under their own chiefs	准许渡河部落由本部首领率领，自成编制参战
+cbb161b8	The Gods and the Emperor	诸神与皇帝
+a4a55069	The gods of Rome are worshipped, and incense is burned before the emperor's image	奉祀罗马诸神，并向皇帝像上香
+d8dbc263	Toleration	容许新教
+4cad2b93	Every cult may worship freely as long as public order is kept	各教自行礼拜，以不扰乱秩序为限
+2adf08e0	Ban on the New Faiths	禁绝新教
+1bab62b6	Those who refuse to sacrifice are treated as rebels	拒绝献祭者以谋反论处
+d3eb74a9	Legionaries	军团兵
+58798cdd	Cavalry	骑兵
+afb44722	Ballistae	弩炮
+8ddfdd6f	Two-Field Rotation	二圃轮作
+3b85b3f7	Legionary Farms	军团垦殖
+ec1cf99c	Aqueducts	引水渠
+7928678f	The Poll-Tax Roll	人头税册
+cf82948c	Public Granaries	公共粮仓
+0390504c	Water-Mills	水车磨坊
+a898a86e	The Grain Fleet	粮船队
+6d4c3709	Silver Recoinage	银币重铸
+a0255353	Barbarian Settlers	蛮族屯田
+95b6dfca	Perpetual Leases	永佃令
+bd19df12	The Yearly Assessment	年征估定
+29e5e5ed	The Drill Manual	军团操典
+78734ee9	The Heavy Crossbow	重弩
+030b6387	Scaled Auxiliary Horse	鳞甲辅骑
+5796417b	Siege Towers	攻城塔
+692ca236	The Triple Line	三列轮战
+be3d4786	The Onager	野驴投石
+e2f282e6	Banded Armor	环片甲
+11deb120	The Scorpion	蝎子弩车
+7de7ef9f	The Tortoise	龟甲阵
+44770c63	Ring Mail	锁子甲
+8353a77c	Cataphracts	铁甲骑
+9c56e648	The Field Army	野战军
+e8e505eb	Equestrian Ranks	骑士官阶
+e7c4cb0e	The Praetor's Edict	大法官告示
+cf1896ac	The Imperial Post	帝国邮驿
+658d6ca9	Schools of Rhetoric	修辞学校
+521d2be4	The Emperor's Bureaus	元首官署
+7b0285b5	Opinions of the Jurists	法学家答复
+5b84aae9	The Imperial Cult	皇帝崇拜
+5ba0ed00	The Chairs at Athens	雅典讲席
+573f703d	The Antonine Constitution	安东尼敕令
+6e080b6d	Plato's Academy	柏拉图学园
+817e4e27	The Digest of Roman Law	罗马法汇编
+81073974	Marcus	马尔库斯
+f7a405b6	Lucius	卢基乌斯
+1dd4787e	Gaius	盖乌斯
+4686b3d0	Titus	提图斯
+49d58b27	Publius	普布利乌斯
+9ab9e3b4	Quintus	昆图斯
+f5e1349e	Aulus	奥卢斯
+fb375f2f	Sextus	塞克斯图斯
+3360526b	Gnaeus	格奈乌斯
+4e302ae7	Decimus	德西穆斯
+9a613eb0	Tiberius	提比略
+bb7dfc47	Servius	塞维乌斯
+ff8568d7	Cornelius	科尔内利
+fe9d64a1	Valerius	瓦莱里
+1836f64c	Aemilius	埃米利
+cc7fa37e	Claudius	克劳狄
+13623337	Flavius	弗拉维
+9f78076e	Junius	尤尼
+3bf9faab	Cassius	卡西
+419d0e18	Annius	安尼
+70ce1947	Pomponius	庞波尼
+b3d35812	Servilius	塞尔维利
+e6cef939	Licinius	李锡尼
+57952d1b	Manlius	曼利
+ffee3ec0	Julia	尤利娅
+4a60b19a	Cornelia	科尔内利娅
+9ad0eec4	Valeria	瓦莱里娅
+8f74cae9	Faustina	福斯蒂娜
+9316b262	Claudia	克劳狄娅
+5a4608ed	Flavia	弗拉维娅
+ff6d8c0f	Antonia	安东尼娅
+d9c333c5	Livia	利维娅
+5a24f848	Lord of a City	城主
+54917757	Great King	大王
+8787c7b9	The King of Kings	万王之王
+66121b8a	Farr	灵光
+da874a22	The many kings	诸王
+936f3b03	Close attendant	近臣
+9657e1c7	Chief of the Scribes	书吏长
+81944af0	Chief city	首府
+ed5651c7	The provinces	各省
+d93996d8	Proposed by the nobles	贵族举荐
+45ad4f70	Province	省
+ce2e153e	Seleucid Era {0}	塞琉古 {0} 年
+555abe09	Scribes and Greeks	书吏与希腊人
+f1ce0d46	The scribes of Ctesiphon and the Greek citizens of Seleucia, who manage documents, the calendar and the post roads.	泰西封的书吏与塞琉西亚的希腊市民，掌管公文、历法与驿道。
+f863ac5e	The Seven Houses	七大家族
+24e0b1d6	Suren, Karen, Mihran and other houses, each with its own lands and troops. At a coronation the house of Suren presents the crown.	苏伦、卡伦、米赫兰等家族，各有封地与私兵。国王加冕时由苏伦家族奉上王冠。
+440adfc3	The Iron Riders	铁骑武士
+8ea07601	Heavy cavalry, man and horse in iron, and the mounted archers who ride with them.	人马俱披铁甲的重骑兵，以及随行的弓骑兵。
+96a9a001	The Royal Kin	王族诸支
+bb632b15	The branches of the royal family. Every prince, and every kinsman who rules a vassal kingdom, has a claim to the throne.	王室各支。诸王子与分封属国的宗王均有继位资格。
+fef5354c	The Magi	祆教祭司
+51229d0e	The priests who keep the sacred fires. A priestly family in Persis is growing in power.	掌管圣火的祭司。法尔斯的祭司家族势力日盛。
+59d133c6	Lands of the Nobles	贵族封田
+881e87b5	The great houses manage their own lands and keep the revenue	大家族自理封地，收入归己
+5ceee0e8	Land for Garrisons	驻军授田
+2e46d726	Horsemen on the frontier receive land according to the horses they keep	边镇骑士依所备马匹授田
+9e60d1af	Survey of the Royal Land	丈量王田
+ad922cc0	The irrigated land along the Euphrates is surveyed again	重新丈量幼发拉底河沿岸的灌溉田
+57daa290	Hereditary Office	世袭官职
+304f7544	Offices are hereditary within families	官职由家族世袭
+eae1918d	The King's Attendants	王家近侍
+3d7c4c20	Attendants of the court are appointed to posts in the provinces	由宫中近侍出任地方官职
+d771d7e3	Ranks of the Nobility	贵族品级
+041b9f2b	Seats at court are assigned by rank	朝会座次依品级而定
+171828f0	Tribute from vassal kings, and rent from the royal land	属国纳贡，王畿收租
+01e029f5	Lighter Canal Duty	减免河渠役
+aca0c369	Less labor service is demanded for digging canals	减少开挖河渠的徭役
+c818c34e	Tolls on the Silk Road	丝路关税
+c142535b	Duties are charged at every post from Merv to Zeugma	自木鹿至泽乌格马，逐关征税
+06682121	The Head Tax	人丁税
+ef304b52	Levied on people and livestock; priests and warriors are exempt	按人口与牲畜征收，祭司与武士免征
+aebda3d3	The Nobles' Muster	贵族点兵
+53950b34	In war each house supplies its own men and horses	战时由各家族自备人马
+ea8a0284	The Royal Standing Army	王家常备军
+93f7ed87	A force of armored cavalry under the king's direct command	由国王直辖的具装骑兵
+d4708e19	Vassals' Troops	属国出兵
+c0c1b4f0	Vassal kings join the campaign in person with their own armies	属国国王亲率本国军队从征
+4725ea85	All Gods Together	诸神并祀
+0c76d952	The gods of Greece, Babylon and Iran each have their temples	希腊、巴比伦与伊朗诸神各有神庙
+9c94b1dd	Room for Other Faiths	容纳外教
+1a233fbb	Jews, Buddhists and Christians may keep their own religions	准许犹太人、佛教徒与基督徒各守其教
+64aefe90	The One Sacred Fire	独尊圣火
+7339d4ec	Only the sacred fire is worshipped, and images are removed	仅奉圣火，撤除各处偶像
+49bb8e7b	Spearmen	矛手
+53c465b9	Cataphracts	铁骑
+1dab0cac	Horse Archers	弓骑手
+6b87796f	The Qanat	暗渠
+3a4edf2f	Garrison Villages	驻屯村社
+02d052be	Canals and Tanks	引河陂池
+8c2b53ce	House and Head Tax	户税丁税
+f0b86b8c	The King's Barns	王家仓廪
+815544e4	The King's Silver Mines	银矿王营
+115be74b	The Bucket Wheel	戽水轮
+8bcd80fd	Two-River Shipping	两河漕运
+1090b681	Moving People, Founding Cities	迁户筑城
+f78a9bba	The Fief System	封田之制
+787841ea	Survey and Assessment	税亩丈量
+fdf21200	Nobles' Retinues	贵族私兵
+875e772e	The Composite Bow	复合弓
+a83de96e	The Parthian Shot	安息回射
+28cfe7a8	Battering Rams	攻城槌
+767b88cc	The Feigned Retreat	诈败
+5b0e3ccd	Scale Armor	鳞甲
+ba6ad22a	Arrows in Relays	轮番箭雨
+42d71dfb	The Crescent Array	新月阵
+7235cd0c	Mask and Horse Armor	铁面马甲
+e44c5c05	Armored Lancers	具装甲骑
+0f7392a8	Council of the Seven	七族共议
+c665121d	Edict of the King of Kings	王中王敕令
+037ff54f	The Royal Road	王家大道
+5e0eade8	Greek Plays	希腊戏文
+a735dc3c	Office of the Chiliarch	千夫长府
+b877a2f1	Judgment by the Magi	祭司断事
+d584b620	Registers of the Nobility	贵族谱牒
+2f9bef47	The Priests' School	祭司学舍
+2f462a19	The Two Principles	善恶二宗
+28845e31	The Teaching of Mani	摩尼之教
+5f0b8de1	The Gathering of the Scriptures	圣书结集
+bfefb1a6	Arda	阿尔达
+765ba4fe	Mihrdat	米赫达
+4926ec87	Faraz	法拉兹
+ce4d6381	Bahram	巴赫拉
+e741f2c4	Hormizd	霍尔米
+13b4db10	Zamasp	扎马斯
+2dcef801	Tus	图斯
+b775da46	Rostam	罗斯坦
+e25d50ec	Barz	巴尔兹
+cf2a53b8	Sasan	萨桑
+32495845	Godarz	古达尔兹
+9b10cd98	Mihran	米赫兰
+994dce42	Ispahan	伊斯潘
+e41a806a	Varaz	瓦拉兹
+4f21bd33	Zik	齐克
+2e13291f	Sukhra	索赫拉
+33a8e02d	Roxane	罗克珊
+89ff747a	Azar	阿扎尔
+da3b307e	Shirin	希林
+1b8e4e0a	Pari	帕丽
+f235bad2	Anahi	安娜希
+8917eb5c	Rata	拉塔
+07bb843b	Yabghu	翕侯
+c7b16c7c	King	王
+11faf123	King of Kings	王中之王
+8e50fa4e	The many lands	诸国
+b82074d4	Counselor	谋臣
+710341c0	Treasurer	司库
+ca4daf66	Proposed by the yabghus	翕侯举荐
+48c7fd28	Year {0} of Kanishka	迦腻色伽纪元 {0} 年
+08870357	Monks and Scholars	译经沙门与学士
+0d11a589	The monks and physicians of Lanshi and Purushapura. Kanishka once convened the monks to compile the scriptures.	蓝氏城与弗楼沙的僧人和医者。迦腻色伽曾召集僧众结集佛经。
+64055c78	Caravan Magnates	商队大贾
+c35bffef	Merchants who trade in silk, gems and pepper on both sides of the Onion Range and supply the gold for the coinage.	经营葱岭两侧丝绸、宝石与胡椒贸易的商人，亦为铸币提供黄金。
+264036da	The Yuezhi Captains	月氏骑将
+27021d44	Descendants of the five yabghus who keep the dress and the mounted archery of the steppe.	五翕侯的后裔，仍保持草原的服饰与骑射之俗。
+af776ebf	The Kushan House	贵霜王家
+74a21a74	The branches of the royal family worship the images of past kings in the ancestral temple and often dispute precedence.	王室各支共奉祖庙中的历代国王造像，位次之争时有发生。
+7b46640b	Temples of All the Gods	诸神之庙
+406970b6	The cults of Shiva, Nana, the Sun, the Buddha and others, all of whom appear on the gold coins.	奉祀湿婆、娜娜女神、太阳神与佛陀等诸神，其像均见于金币。
+48752842	The Old Village Fields	村社旧田
+6376839c	The village assembly allots water and land	由村社公议分配水源与田地
+9e191a93	Land for Monasteries	赐田寺院
+01abf59a	Waste land is given to monasteries, which bring in settlers to farm it	将荒地赐予寺院，招徕人口开垦
+913ff798	Survey of the Ganges Fields	丈量恒河田
+bcfaac46	The rice land of the eastern provinces is registered anew	重新登记东部各省水田
+3e33f6d3	Hereditary Yabghus	翕侯世袭
+eaa18325	Posts go first to the sons of the five yabghu houses	官职优先授予五翕侯子弟
+8c1baadf	Greek Clerks	任用希腊书吏
+4dac8d77	The Greeks of Bactria are employed in accounting, sculpture and fortification	任用大夏希腊人掌理账目、造像与城防
+9488ef81	The Satrap System	大总督制
+bab05526	Each province has a great satrap and a satrap, who check each other	各省设大总督与小总督，相互牵制
+31f20112	The tax is one sixth of the harvest	税率为收成的六分之一
+c3c2b27f	Light Taxes	轻税
+0df153bc	Only a tenth is collected for the first three years	前三年仅征收十分之一
+49355cdd	The Gold Mint	金币专铸
+57473f5f	Only the royal mint may strike gold, and its purity is guaranteed	金币仅由王室铸造，保证成色
+bf2e0126	Tolls on the Trade Roads	商道抽分
+b02afa3d	Caravans are taxed at every post station and given an escort	于各驿站向商队征税，并提供护卫
+dd0c2255	Hired Horsemen	募骑
+bc140932	Horsemen are recruited from the steppe in time of war	战时自草原招募骑手
+f775f42f	Frontier Soldier Families	边镇军户
+8712f342	The soldier families of Gandhara guard the passes, generation after generation	由健驮罗军户世代守关
+6bc0cec9	Vassal Kings' Troops	属王出兵
+651bd1c9	Vassal kings join the campaign with their own elephants and chariots	各属王自备战象与战车从征
+8d112427	Greek, Iranian and Indian gods all appear on the gold coins	希腊、伊朗与天竺诸神均见于金币
+123c7133	Stupas Everywhere	广立浮屠
+e6eafe48	Stupas are built in every great city to house relics	于各大城建塔供奉舍利
+86db7010	The King's Temple Alone	只祀王庙
+02e9ce35	The royal ancestral temple takes first place in worship	以王室祖庙为首要祭祀
+b430590a	Spear and Shield	矛盾手
+f8635349	Yuezhi Horse	月氏骑
+46435cf5	Archers	弓手
+92589f8f	Kujula	丘就
+1a36b81f	Vima	阎膏
+7954979f	Kanishka	迦腻
+905cecec	Huvishka	胡毗
+8466c9dc	Vasudeva	婆苏
+7f9e8863	Vasishka	瓦希
+d43e52cb	Miro	米罗
+2424306d	Kusha	古沙
+44869ba8	Takshu	塔希
+28c0e0e3	Shaka	沙卡
+ee013753	Wema	维摩
+ffc9ae6f	Vada	法达
+ec992009	of Xiumi	休密
+70ffcf73	of Xidun	肸顿
+c1a0bed7	Nana	娜娜
+c932ad92	Ardokhsho	阿尔多
+d0404650	Sati	萨蒂
+2acb5c62	Lakshmi	吉祥天
+1727a640	Rohini	罗希尼
+f2392f37	Raja	罗阇
+888e3b6e	King of Great Kings	大王之王
+ecc252f2	The Wheel-Turning King	转轮王
+05d8675c	Dharma	正法
+141e34e0	Governor	长官
+20bc7401	Royal Teacher	国师
+a5b7fff5	The many countries	各国土
+1d312950	Proposed by the assembly	会众举荐
+cb1e2373	Shaka Era {0}	沙卡纪元 {0} 年
+92dd8c88	Brahmins	婆罗门
+39e132a4	They conduct the sacrifices, interpret the law, keep the calendar and tend the sacrificial fires.	掌祭祀、律法与历法，维持祭火不熄。
+980d8419	Elders and Guilds	长者与商会
+0e39e58d	City elders, guilds and shipowners. Many cave inscriptions record their donations.	城中长者、行会与船主。石窟铭文中多有其捐资记录。
+844510e8	Kshatriyas	刹帝利
+a68a10a9	The hereditary class of warriors.	世代从军的武士阶层。
+2a5542d8	The King's Mother's Kin	王族母党
+d66b28cf	The king's relatives on his mother's side. The Satavahana kings put their mothers' names before their own.	国王的母系亲属。百乘诸王均以母姓冠于名前。
+b2aa4cdf	The Sangha	僧伽
+0ce4cf0b	The orders of Buddhist and Jain monks, supported by kings and merchants and influential among the people.	佛教与耆那教僧团，受国王与商人供养，在民间影响甚大。
+f4655144	Village elders allot the water by established custom	由村中长老依旧例分水
+f1355efb	Gifts of Land	赐地
+3859ac23	Fields are granted to monks and Brahmins free of tax	将田地赐予僧人与婆罗门，免征赋税
+10b01887	The Register of Sixths	六一税册
+dacd8161	Every field is registered and taxed at one sixth of the harvest	逐亩登记，征收收成的六分之一
+9f34aeae	Hereditary Governors	世袭长官
+540db5eb	The local governors hand it on from father to son	各地长官父子相传
+c80255b4	Office by Talent	凭才取士
+e970f300	Officials are chosen for arithmetic, writing and eloquence	依计算、书写与辩才选官
+2813531a	Office by Birth	种姓定位
+1ac0aebf	Occupations are determined by birth	职业依出身而定
+946929d0	The Sixth	六分之一
+bed07a0b	Lower Taxes	减赋
+33feedee	The tax is reduced to one eighth in years of poor harvest	歉收之年减至八分之一
+09a33433	Royal Salt and Mines	盐与矿专营
+3e89bfef	Salt, iron and gems are a royal monopoly	盐、铁与宝石由王室专营
+a5ff7d57	Guild Tax Farming	行会包税
+eb8ebe2b	The guilds collect and pay the tax themselves	由行会自行征收并缴纳
+717c7d13	The Four Arms	四军
+db89fa06	Elephants, chariots, horse and foot	象、车、马、步
+5f0c5d8d	Soldiers by Birth	世代为兵
+b1e9b52b	The sons of Kshatriyas are trained only for war	刹帝利子弟专习武艺
+43bbcaa9	Guild Companies	行会武装
+64523094	Guards kept by the guilds, who also fight for the king	商会供养的护卫，亦为国王作战
+bf371e03	Brahmin Rites	婆罗门祭礼
+5dbfb0e1	The horse sacrifice and the fire sacrifice	马祭、火祭
+053db080	Caves and Alms	施窟供僧
+7df06d2e	Caves are cut for the monks and lamp oil is supplied	为僧团开凿石窟并供给灯油
+cd6ec9c0	Suppression of the Monks	废佛
+ff0176c1	Monastery land is confiscated and the monks return to lay life	收回寺田，令僧人还俗
+51073570	Bamboo Bowmen	竹弓步
+81193076	War Elephants	战象
+a5cfa660	Longbowmen	长弓手
+6a99d147	Brahma	婆罗
+c6f2ed61	Indra	因陀
+6a7412f6	Surya	苏利耶
+7b8c1249	Vishnu	毗湿
+fdd2cc0f	Rama	罗摩
+b3140364	Rudra	楼陀
+c45a91d3	Chandra	旃陀
+bf63a746	Arjuna	阿周
+4267616a	Bhima	毗摩
+852a7d6d	Nara	那罗
+24c5ffec	Gautama	瞿昙
+2eb7182c	varman	跋摩
+345afbf8	gupta	笈多
+31205b63	datta	达陀
+ead6bdf6	sena	森那
+dbc0688d	mitra	弥多
+c95ee4eb	putra	普多
+c0d97c4a	naga	那伽
+22198f24	Lakshmi	拉克什米
+047befc1	Sita	悉多
+b4d8729e	Devi	提维
+230ae75c	Maya	摩耶
+a4fb1fdc	Shakuntala	沙恭
+6f61a2e8	Padma	帕德玛
+cd1c5fe0	Chieftain	酋长
+0dc5f7b1	Lord of the Three Lands	三国之主
+bef111e7	Good name	美名
+305c6f13	Poet	诗人
+ca630459	Harbormaster	港务官
+93adf6bd	The nadus	各乡
+96b5379e	Proposed by the villages	乡社举荐
+e615fdc2	Nadu	乡
+6abc673b	Reign Year {0}	王在位第 {0} 年
+730c936c	The Sangam poets, whose verses of praise or satire affect a king's reputation.	桑迦诗人，以诗作颂扬或讥讽君主，影响其声望。
+9cb52beb	Rice Lords and Shipowners	水田主与船商
+77b54007	Landowners and shipowners who control the water of the kambai and the pepper trade of the harbors.	掌握坎坝蓄水与港口胡椒贸易的地主和船商。
+b54fc90e	The Warriors	勇士
+107f2aca	They hold it an honor to die in battle, and hero stones are raised to the fallen.	以战死为荣，阵亡者立英雄石纪念。
+e5f1ad81	The Royal Marriages	王族姻亲
+db7e2a3e	The three royal houses are often at war and have always intermarried.	三国王室交战不断，仍世代通婚。
+0d3e969a	Temples and Monks	神庙与僧人
+6cd6d6aa	Murugan, Shiva, the Buddha and the Jinas are all worshipped.	并祀穆鲁甘、湿婆、佛陀与耆那。
+4bada04a	Village Tanks	水塘公管
+66de1d3b	The villages manage the tanks and release the water on schedule	由村社管理水塘，按时放水
+8af64f90	Dig Tanks, Settle Farmers	开塘屯田
+9b1362dc	The crown digs tanks and brings in settlers to farm	由王室开凿水塘，招民垦种
+7081cb9b	Survey of the Rice Land	丈量水田
+c616df67	Taxed by the extent of the water, not the area of the field	依水面而非田亩计税
+8be616ef	Hereditary Chieftains	酋长世袭
+d38acd61	The chieftains of the hills settle their own succession	山地酋长自行传位
+8c621f53	Office by Poetry	诗会取士
+d9ceccef	Those who win distinction in the assembly of poets are given office	于诗会中以辞采取胜者授官
+1c240813	The King's Own Officers	王命任官
+4ed7c027	Harbors and toll stations are placed under royal officers	港口与关卡由王室委派官员管理
+0171e31c	Taxes are paid in rice, salt and cattle	征收稻米、盐与牛
+413589e0	Nothing is collected in years of drought	旱年免征
+7e37e06e	The Pepper Monopoly	胡椒专营
+e46042ff	The exchange of pepper for gold is a royal monopoly	胡椒换取黄金的贸易由王室专营
+c3635bec	Harbor Dues	港税
+489ec81f	Ships from the western sea pay duty on their cargo	向西海来船按货征税
+e8bb04fd	The Call	征召
+7dd60f19	The villages are called up by the sound of the drum	击鼓为号，征召各村壮丁
+8faba298	Warriors by Birth	世代勇士
+66475d50	The king's warriors hold land free of tax	王帐勇士授田免税
+273df557	The Chiefs' Companies	酋长带兵
+5a5e8bcf	Each hill chieftain brings his own men on campaign	各山地酋长自领部众从征
+749274eb	The god of war is honored with toddy and the goddess with flowers	战神以酒祭祀，女神以花供奉
+fa39e6c2	Alms for Monks	供僧
+a2c9c29a	Stone beds are cut for monks in the hill caves	于山洞中为僧人凿设石床
+5e110f2d	The King as God	独尊王神
+bf952425	The king is praised together with the gods in the sacred songs	于颂神诗中并颂国王
+77e20e2a	Sword and Shield	刀盾
+00442396	Monsoon Ships	季风大船
+8133a3ad	War-Horses by Sea	海运战马
+722847a8	The Gathering of Poets	诗人会
+dd336f76	The Kural	箴言
+0d6d9110	Ila	伊拉
+bc5b4f37	Kunr	昆德
+3bc8bbd4	Nedun	内顿
+12b865bb	Cheran	切兰
+7b1c6be8	Kari	卡里
+d5239f72	Kannan	坎南
+baf35fe8	Vel	韦尔
+f588cef4	Agan	阿罕
+5c2ed6f3	Pari	帕里
+7f61bad2	Ko	科赫
+358d227f	Vira	维拉
+563a8f1b	Udi	乌迪
+c7342024	cheliyan	切利扬
+b3a6e1af	valavan	瓦拉万
+9b244510	adan	阿丹
+98fe76f7	cheral	切拉尔
+2cf50943	maran	马兰
+dcedab2c	ko	科
+9fdb591d	Kannagi	坎娜吉
+a622f001	Madhavi	玛妲维
+127ba244	Valli	瓦莉
+d7f30a8a	Nachi	娜奇
+15496a6e	Avvai	阿维
+c8d8bb89	Mina	密娜
+b31e5c05	Sovereign	国主
+8eaa0789	King of Wa	倭国王
+fb9376d0	Will of the gods	神意
+14de2120	Hiko	卑狗
+081c25f4	Shaman of the crossing	持衰巫者
+3b1b3937	Grandee	大夫
+f79e8c27	Foreign city	国邑
+a50393ff	Proposed by the great men	大人举荐
+f4bba564	Land	国
+7ac188bc	Year {0}	{0}年
+43976e21	Shamans	巫祝
+b93b3ffb	They burn bones and read the cracks for omens. The queen herself practices the way of spirits.	灼骨观兆，以占吉凶。女王本人亦事鬼道。
+40b9f66d	Great Men of the Many Lands	诸国大人
+72d30d2d	The nobles of the many lands, who often have four or five wives and control the taxes and storehouses. Commoners who meet them on the road withdraw into the grass.	诸国贵族，多有妻四五人，掌本国租赋与邸阁。下户途中相遇，须退入草中。
+99d88f20	The Spearmen	持兵者
+12401a12	They guard the palisades with spears, shields and wooden bows, short below and long above.	守卫城栅，兵器用矛、盾与木弓，木弓短下长上。
+47b94fa3	The Brother and the Clan	王弟与宗女
+28bf04ff	Few people ever see the queen. Her younger brother helps her to govern.	女王少有见者，由男弟佐治国事。
+21280f12	The Rites of Many Gods	诸神之祀
+5e97f719	The gods of the mountains are worshipped with bronze bells, mirrors and curved jewels.	以铜铎、铜镜与勾玉祭祀诸山之神。
+f4b9d8c4	Village Fields in Common	村邑共田
+4109c638	Households on the same ditch plant their rice together	同渠各户协力插秧
+ca4178b6	Settlers for New Valleys	移民垦谷
+88c49428	Settlers are sent to open up new valleys	迁民至新河谷开垦
+3ee70f1e	Count of the Fields	检田
+f700bb6f	The inspector sends men to survey the fields of every land	由一大率遣人核查诸国田数
+8ee90265	Hereditary Great Men	大人世袭
+3e4d1c95	The rank of great man passes from father to son	大人之位父子相承
+2eebd178	Office for Newcomers	任用渡来人
+a3c31b7c	Newcomers who know writing or ironworking are given office	授官予通晓文字与冶铁的渡来人
+37958d83	Names and Places	赐姓定位
+6e4a230e	Each house is given a clan name and a rank	为各家定立氏名与位次
+ffda5527	Rents to the Storehouse	邸阁收租
+0aff53aa	Every land has a market, and an officer to watch over it	国国有市，交易有无，使大倭监之
+56d4ff12	Lands with a poor harvest pay less	歉收之国减征
+572161f4	The Iron Monopoly	铁铤专易
+762d8d2d	Only royal ships may trade for iron ingots	仅准王室船只交易铁铤
+87f0eaeb	Market Tax	市税
+722c4024	Officials are posted at every market to collect the tax	于各市集派员征税
+ec8db559	Called When Needed	临事征召
+d1258956	Troops are called together by beacon when needed	遇事举烽火召集兵众
+d0a1b768	The Palace Spearmen	王家持兵
+e17c78ce	There are always armed men on guard outside the queen's palace	女王宫外常有人持兵守卫
+6663433d	Troops of the Many Lands	诸国出兵
+7c8bd998	Each land supplies its own ships and men	各国自备船只与兵员
+2aad23dd	Each land worships its own gods	各国奉祀本国之神
+19354222	The Queen's Sorcery	尊奉女王鬼道
+988fdfdf	In great matters all the lands are guided by the queen's divination	诸国大事皆依女王卜筮
+2038f826	Bury the Bells and Swords	毁铎埋剑
+129d77e2	Bronze bells and swords are buried, and mirrors take their place	埋藏铜铎与铜剑，改奉铜镜
+4b998c4e	Riders	骑者
+fe7f8b07	Bowmen	木弓手
+714eae57	Rice Planted Out	水田插秧
+43c88b37	Moated Settlements	环濠屯田
+d2aa8483	Dykes and Ponds	陂池堤堰
+1ac303e4	Rents and Storehouses	租赋邸阁
+8293ff77	Raised Storehouses	高床仓
+d1c57446	Iron Ingots for Money	铁铤为币
+5281b3ef	The Treadwheel	踏车
+808796e8	Ships for the Crossing	渡海船
+a31a7ec2	Bartering for Iron	铁铤易货
+74e5acf1	Newcomers from Over the Sea	渡来移民
+4a077d6a	Opening the Plains	开垦平野
+c74f8031	The Guild-People System	部民之制
+676b7027	Shield Drill	持盾演武
+4b8dc06c	The Long-Topped Bow	短下长上弓
+2e6feaef	The Art of Riding	乘马之法
+d95c9ef9	Fire on the Palisade	火攻环栅
+c8d02b91	Ambush at the Hill Fort	山城伏兵
+3743cefd	Stone-Throwing	抛石
+0081d42d	The Short Cuirass	短甲
+77348937	The Shield Wall	盾阵
+f81b604f	Lamellar Armor	挂甲
+e5a7daad	Armored Riders	重装骑
+dbd87b41	The Army of Five Divisions	五部军
+821ee011	Chosen by the Great Men	大人推举
+276ff175	Judgment by Burnt Bone	灼骨决狱
+fc310b85	The Inspector's Rounds	一大率巡检
+27538144	Tablets in Chinese	汉字简牍
+9ac26a1d	Six Offices	六官分职
+0e683486	Ban on Felling	山林之禁
+ed951be8	The gift of mirrors	铜镜之赐
+93c02000	The Body of Officials	部体之制
+087fa7f4	Scholars from Over the Sea	博士来渡
+d650cb67	Laws and Statutes	律令颁行
+6677b1c2	The Buddha's Law Arrives	佛法初传
+52ff805a	The Register of Names	氏姓录
+88987ed5	Yayako	掖邪狗
+efb05f2e	Saishi	载斯
+02c9fbc6	Uetsu	乌越
+b9771042	Mimasho	弥马升
+3d0ce157	Mimawakaki	弥马获支
+a0d307f9	Nukatei	奴佳鞮
+3fe53889	Tama	多模
+0196878e	Semoku	泄谟觚
+9b2e2bc4	Hekuko	柄渠觚
+e62a5b73	Shimako	兕马觚
+ca0ded5b	Toyo	台与
+6927f853	Toyo	丰
+416e5d52	Mawaka	真若
+7b6eb568	Hime	比卖
+b434ed25	Tamayori	玉依
+c081b425	Sinji	臣智
+6d4dd7ad	Eupcha	邑借
+15132acb	Registrar	主簿
+de19d9ab	The many towns	诸国邑
+8b7dfce3	Proposed by the clans	诸加举荐
+c70f1ffd	Settlers from Qin and Han	秦韩移民
+19645920	Descendants of people who fled the labor service of Qin and of migrants from Lelang. They can write and reckon, and their speech resembles that of Qin.	避秦役而来者与乐浪流民的后裔，通晓文字与计算，言语有似秦人。
+dc442f6f	Chiefs and Clan Heads	长帅与诸加
+573d5113	The leaders of the many lands. The greatest call themselves sinji and the next eupcha, and each governs his own town.	诸国首领，大者自名臣智，其次为邑借，各治其国邑。
+1f83ad47	The District Troops	部兵
+a06a4374	The able-bodied men of each district, who bring their own food to war.	各部壮丁，战时自备粮食从征。
+f212b472	The Royal House	王族
+a9f1f6f7	The royal clans. The throne passes among several surnames or from brother to brother, and disputes are frequent.	王室宗族。王位由诸姓相承或兄终弟及，屡起争执。
+9e18489f	The Heavenly Lord and the Sodo	天君与苏涂
+aad81175	The heavenly lord conducts the sacrifice to Heaven. In the sodo, where a tall pole is hung with bells and a drum, fugitives may not be seized.	天君主祭天神。苏涂立大木、悬铃鼓，逃入其中者不得追捕。
+55ea8a58	The Towns' Old Fields	国邑旧田
+44cc67d5	Each town allots its own land	各国邑自行分田
+fcbedb46	Settlers on New Land	移民屯田
+35f22789	People from newly won land are moved in to farm	迁新附之民垦种
+5f79929d	Land by the Head	计口授田
+f955bc76	The population is counted household by household	逐户核查人口
+9d34e09f	Hereditary Chiefs	长帅世袭
+15368533	The rank of sinji passes from father to son	臣智之位父子相承
+0448d1c0	Worthies from the Fields	举贤田间
+5398c243	As Eul Paso was called to office from the fields	如乙巴素自田间征召
+dd1ea691	Grades of Office	定官等
+64e5df1c	Sixteen grades of office, each with its own color of dress	官分十六等，服色各异
+97c821d9	Taxes are paid in grain and cloth	征收谷物与布帛
+6b8495b0	Relief Loans	赈贷
+eeb23e96	Public grain is lent in spring and returned in autumn	春季借贷官谷，秋季归还
+b22a7667	The Iron Market	铁市专营
+09b8771c	The iron of Byeonhan is used in every market, and the crown alone sells it	弁韩之铁诸市皆用，由王室专卖
+ae8e41eb	The Cloth Levy	布帛之征
+434e92a0	Cloth is levied by household and recorded on wooden slips	按户征布，记于木简
+c796737e	Men are called up from every district	由各部征发兵员
+4c922bbe	The Capital Guard	王京常备
+cdfac559	A standing force is kept in the royal city	于王城设常备军
+3b635f66	Dependent lands join the campaign with their own men	附属小国率本国兵众从征
+50751447	Sacrifice to Heaven	祭天
+42f46a8c	After the sowing in the fifth month and the harvest in the tenth, the spirits are honored with days of song and dance	五月下种、十月农功毕，皆祭鬼神，歌舞数日
+bf403673	Respect the Sodo	容苏涂
+fd6b7cdd	Those who take refuge in a sodo are not pursued	不追捕逃入苏涂者
+e39a25db	Level the Sodo	平毁苏涂
+59030aff	The sodo lose the right of asylum, and the king's law applies everywhere	废除苏涂庇护之权，一体适用王法
+f2f8d00d	Fighters on Foot	步战手
+f50c2b8e	Small-Horse Riders	果下马骑
+6799a1ed	The Byeokgol Dyke	碧骨堤堰
+7b2a92f6	Rent in Grain and Cloth	谷布之租
+9c252144	The Small Granary	椋仓
+4845fb79	Sea-Going Ships	海船
+181cd985	The Iron Market	铁市
+34ef0971	Settling the Frontier	徙民实边
+b95312a2	Drill of the Districts	部兵操练
+f367e5d1	The Sandalwood Bow	檀弓
+67b8e550	Storming Palisades	攻栅
+4cdafedd	Lamellar armor	札甲
+1adfb0da	Strong Crossbows	强弩
+73a88622	Iron Armor	铁铠
+8da3f65d	Council of the Clans	诸加会议
+b09c0817	The Eight Prohibitions	约法八条
+60bb00c7	Beacons	烽燧
+df58f593	The Law of Relief Loans	赈贷法
+edaf0d79	The Festival of Heaven	祭天大会
+b943a495	Grades of Office	官等
+03ed7323	The Scholars	博士
+9f7c7ea7	A National History	国史
+6041339d	Haeru	解娄
+ccfe7963	Biryu	沸流
+cfbba9d8	Onjo	温祚
+5ee7999f	Daru	多娄
+88195d2a	Giru	己娄
+1030b767	Gaeru	盖娄
+21318507	Goljeong	骨正
+2f05022f	Ieum	伊音
+9fd7d2e9	Semun	世闻
+0075e03d	Naeeum	奈音
+18df72a5	Bulsu	弗须
+d2feb31d	Hae	解
+e756c6ef	Jin	真
+cccfb185	Seok	昔
+ef324608	Pak	朴
+b59df8c4	Kim	金
+21877020	Sa	沙
+1ac8ac91	Yan	燕
+9d743b15	Baek	苩
+8294db3a	Mok	木
+52717485	Yuhwa	柳花
+ad88bc3e	Soseono	召西奴
+eefbce1e	Aryeong	阏英
+f9127e93	Unje	云帝
+bb68008d	Heo	许娘
+1e38bbf4	Jiso	只召
+bd174bb9	Master of a Stockade	寨主
+9fd5140f	King of the Mountain	山帝
+74000167	Gift of the gods	神授
+5f9b0533	Garrison commander	镇将
+5abee7da	Brahmin Teacher	婆罗门国师
+71078c27	Harbor Officer	市舶官
+fda8925b	The towns	诸邑
+08be7746	Proposed by the towns	诸邑举荐
+533c8253	Town	邑
+aa294225	Brahmins from India	天竺来的婆罗门
+55fbac6f	They came by sea and brought writing, the calendar and Indian court ritual.	自海路而来，传入文字、历法与天竺礼制。
+f6b7b1ee	Town Lords and Shipmasters	邑主与舶商
+0a63d226	Nobles and shipowners who hold the towns; their great ships can carry six or seven hundred people.	据有城邑的贵族与船主，所蓄大舶可载六七百人。
+23151a28	The general	大将
+2fc8f82a	The commanders of the army. The throne of Funan has more than once been taken by a general.	统军将领。扶南王位屡为大将所取。
+a84b4e65	Members of the royal house. The kings of Funan are said to be descended from Willow Leaf and Huntian.	王室成员。扶南王室相传出自柳叶与混填。
+fab46a53	Shrines and Viharas	神祠与精舍
+6add1dd0	The linga, the naga and the newly introduced images of the Buddha are all worshipped.	奉祀林伽、那伽与新近传入的佛像。
+e00bef6b	Fields are sown as the floods recede	随洪水涨落耕种
+b48c518a	Canals and New Fields	开渠屯田
+941a34fd	Canals drain the salt water, hold the fresh and extend the rice land	开凿运河，排咸蓄淡，扩种稻田
+78279b25	Survey of the Rice Fields	丈量稻田
+b911c289	Fields are measured in elephant paces	以象步计量田亩
+a271081c	Towns for the Princes	诸子分邑
+8fb662d0	Each prince governs a town	诸王子各领一城
+abffcee3	Rely on the Generals	任用大将
+4d02173d	Generals are put in charge of the regions	以大将镇守各地
+6020835d	Brahmin Ministers	婆罗门为相
+bf39f49b	Offices are created on the Indian model	依天竺制度设官
+eae49e86	Tribute in gold, silver, pearls and incense	贡赋以金银珠香
+5d3a1f36	Lighter Tribute	减贡
+c3585bd0	Distant towns send tribute once in three years	偏远城邑三年一贡
+983e53a7	The Scented Wood Monopoly	香木专营
+0a52c34b	Aloeswood, sappanwood and ivory are a royal monopoly	沉香、苏木与象牙由王室专营
+2775d94a	Ship Dues	舶税
+b596195d	Ships pay a duty each time they moor	船只每次停泊均须纳税
+079727fa	Troops are called up by the bronze drum in time of war	临战击铜鼓召集兵众
+1113fd38	The Standing Fleet	水军常备
+b11c4699	The paddlers stay with their boats all year	桨手常年驻船
+3ad88632	Elephants from the Towns	诸邑出象
+4d00e9e0	Each town sends troops according to its number of elephants	各邑依象数出兵
+39c03af0	The local water spirits and the gods of India are worshipped together	并祀本地水神与天竺诸神
+93ef68ea	Found Viharas	立精舍
+f647a74a	Monks from India are invited to settle	延请天竺沙门常住
+26889d99	The Mountain God Alone	独尊山神
+c0dd88ed	The king is worshipped as the mountain god on earth	奉国王为山神化身
+6bfbf744	Rattan Shields	藤牌手
+8b3fadbf	Poison Archers	毒箭手
+cdb8a1b4	Floating rice	浮稻
+addf45aa	Dams and Settlements	堰塘屯垦
+34026e8d	Canals	开运河
+a447ccc6	Tribute in Gold and Silver	金银之贡
+d616b82b	Stilt Granaries	干栏仓
+8b79db9b	Tin and Silver Mines	锡银矿
+9cd0a0a7	The Well-Sweep	桔槔
+3a42ce18	Silver Coin and Cowries	银币贝币
+06f387c2	Settling the Frontier	移民实边
+bf229d16	Fields for the Viharas	赐田精舍
+04bef4bf	Measured by Elephant Pace	象步量田
+f42e94bd	Rattan Armor Drill	藤甲操练
+8f2f18dc	The Bamboo Bow	竹弓
+88868e09	Elephant Riders	象骑
+b1ab3967	The Ram at the Gate	冲木撞城
+490b91e5	Ambush in the Marshes	水泽伏兵
+a5830f03	Rattan Shields	藤牌
+5e976a69	Poisoned Arrows	毒矢
+12b592a7	Iron Armor	铁甲
+c0c57b60	Armored Elephants	战象披甲
+f356515f	The Mountain King's Guard	山帝亲军
+22aefa09	Chosen by the Generals	大将推举
+bca47160	Sanskrit Law	梵文法典
+df7fbdcf	Sea Stations	海道驿
+3568a4df	Writing from India	天竺文书
+51d1a3b8	Generals over Regions	诸将分镇
+cc18816b	Trial by Ring and Boiling Water	金镮沸水之判
+d3245b4e	Worship of the Linga	林伽之祀
+2166cbb1	Registers of the Brahmins	婆罗门谱
+9cd8c285	Stupas and Viharas	浮屠精舍
+45e11d1a	The Name of Fan	赐名范氏
+4addc280	The Learning of the Three Gods	三神之学
+2e6a9b02	The Law of the Mountain King	山帝之律
+f584cc31	Huntian	混填
+3d4391f5	Pham Dat	范逸
+dafb7590	Pham Van	范文
+5ccad9d7	Jaya	阇耶
+b50b5781	Indra	因陀罗
+32ca7bf8	Fan Jin	范金
+bc94bfb5	Moyan	莫延
+d5fb6b65	Willow Leaf	柳叶
+b21b2ce5	Maha	摩诃
+ed4ac19c	Naga	娜伽
+c527ac8f	Soma	苏摩
+f664a239	Apa	阿钵
+46696e25	Great One	大人
+765c07fa	Lesser king	小王
+9508b0ed	Lord of All the Tribes	诸部共主
+48596b10	Favor of Heaven	天福
+6cb827e8	Old shaman	老萨满
+65998ff8	The interpreter	译长
+984546e2	The royal tent	王帐
+47133158	Pastures and towns	草场与城邑
+45512888	Raised by his own people	部中推举
+42de5439	Tribe	部
+0e5fff6f	Grass Year {0}	草青第 {0} 回
+3b0dd1ea	Interpreters and Traders	译长与胡商
+5685fd4c	Interpreters and merchants who speak several languages and handle accounts and news.	通晓多种语言的译长与商人，掌理账目与往来消息。
+cbd442d7	The Lesser Kings	诸部小王
+fa9ab2a2	Each has his own pastures and herds. They winter together and separate in the spring.	各有草场与牲畜，冬季聚居，春季分牧。
+99d19989	Those Who Draw the Bow	控弦之士
+70a93aed	Tribesmen who have learned to ride and shoot from childhood.	自幼习骑射的部众。
+c4aa17d3	Two branches, left and right, whose influence depends on how closely they are related to the king.	分左右两支，以与王的亲疏定其权势。
+308ea61d	Shamans	萨满
+8d958def	They conduct the worship of Heaven and the divinations, and are consulted before every campaign and move.	主持祭天与占卜，部众出征与迁徙前均询其意见。
+4388057b	After Grass and Water	随水草
+13702498	The people move along fixed routes with the seasons	依四季沿固定路线迁徙
+f47c92fb	Millet at the Winter Camp	冬营种粟
+6421d483	Millet is sown near the winter camps	于冬季营地附近种粟
+8fe4ac54	Divide the Pastures	划分草场
+d8b763e8	Wells and pastures are marked out, and trespass is forbidden	划定水井与草场，禁止越界
+a44b67a0	Hereditary Lesser Kings	世袭小王
+9d195387	The title passes from father to son or from brother to brother	小王之位父子相传或兄终弟及
+5d82ca6e	The Brave Lead	勇者为将
+f3692104	Rank depends on feats of arms and plunder	以战功与缴获论位次
+f37f069e	Two Wings	左右两翼
+49e92e80	The left and right wings check each other	分设左右翼，相互牵制
+5e163f31	Taxes are paid in cattle and sheep	征收牛羊
+9c2d9ab5	No Tribute in Bad Years	灾年免贡
+9f329d8b	No livestock is collected in years of heavy snow	雪灾之年免征牛羊
+06ddb8b2	The Caravan Tax	商队之税
+4fd13fb2	A tenth is taken from caravans that cross the steppe	向过境商队征收十分之一
+d061729f	Tribute from the Towns	城邑岁贡
+cf9fd0b5	The oasis towns pay in grain and cloth	绿洲城邑缴纳谷物与布帛
+4c1e1291	Everyone Rides	全部皆兵
+e33b47f1	All men over fifteen must serve in time of war	战时十五岁以上男子均须从军
+e2713170	A thousand guards are kept at the royal tent	于王帐设亲兵一千
+c80a2ccb	Followers' Troops	附部出兵
+d76dc0ab	Dependent tribes join the campaign with their own horses	附属部落自备马匹从征
+c94e5028	Worship of Heaven	拜天
+1f2ae50a	Heaven and Earth are worshipped at two great gatherings, in spring and autumn	春秋两季大会，祭祀天地
+15698369	Leave All Faiths Be	听任诸教
+76920d12	Buddhist monks and fire priests may put up tents and preach	准许僧人与祆教徒设帐传教
+d25365da	Shamans Alone	独尊萨满
+19c2e615	The priests of other religions are expelled	驱逐其他宗教的祭司
+2cf26d4b	Tribal Foot	徒步部众
+84f3018d	Bow Riders	控弦骑
+82b64f99	Moving Pasture	转场
+552997db	Tilling by the Winter Camp	冬营垦地
+8bb85b28	River Water for the Valleys	河谷引水
+1ee294a1	A Tax on Herds	牲畜之税
+a34c60fc	Store Pits	地窖
+d43814ca	Iron-Working Camps	冶铁营地
+c1ca7461	Pack Trains	驮队
+bca9c771	The Great Wagons	大车队
+f8ff7f83	A Market for Furs	皮毛互市
+2c928f8e	Room for Wanderers	收容流民
+7b04b9ec	Sharing the Pasture	分草场
+ac875bc1	Settled Villages	定居村社
+c97f7d54	Training by the Hunt	围猎练兵
+0054ccc5	Mounted Archery	骑射
+99233cf6	Burning Palisades	焚栅
+29505029	The Feigned Retreat	佯退
+b28d4e37	Captured Engineers	掳匠造械
+32bf785c	Leather Armor	皮甲
+c3cacac5	Orders by Whistling Arrow	响箭号令
+2c454ccf	The Wagon Ring	车阵
+deb9febd	Armored Lancers	长枪铁骑
+9d8cfb50	The Companions	亲兵团
+e2e7e24e	Agreed Law	约法
+5179bc14	Orders at the Gallop	快马传令
+8cb1a5d8	Notched Wood	刻木记事
+86faa4e0	The Royal Camp	牙帐
+c49bcf10	The Blood-Price	血价
+34beee50	Clan Registers	氏族谱
+c2364f68	Interpreters' Hall	译馆
+840ed670	The Pact of the Tribes	诸部共约
+92bcf6ec	Shamans and Prophets	萨满与先知
+2b1a8160	The Ten-Thousands	万骑之制
+5aeaa22d	Fuli	拊离
+cefa42d8	Anlimi	安犁靡
+600e05ef	Yuangui	元贵
+24fec5d5	Wujiutu	乌就屠
+15c8ddb8	Nimi	泥靡
+caa68dfd	Wenggui	翁归
+68f15386	Xingmi	星靡
+cec3b97f	Cili	雌栗
+14f0d9a8	Yizhi	伊秩
+549681f2	Baotian	抱阗
+9f50ab68	Nandou	难兜
+c839fe0d	Zanbu	赞布
+3ce70934	Xijun	细君
+4de78b90	Suguang	素光
+02b518c7	Ayi	阿伊
+210ad7df	Ulan	乌兰
+0d9ba7a7	Saran	萨仁
+4e850f77	Lady Lan	兰氏
+2eb8ebf6	Duke	公
+4d9e1c84	Chief	首领
+e3edb759	Blood	血统
+0101da4f	Headman	头人
+0441386b	White-haired elder	白发长老
+73d4bc37	Keeper of the grain	管粮人
+96b6b0fa	The king's hall	王厅
+961aef5e	The villages	各部村落
+cf7518b7	Chosen by the assembly	部众大会推举
+8a351d18	Winter Count {0}	第 {0} 个冬天
+c468a360	The Elders	长老
+90717c37	They preside over the assembly and know the old customs, and their opinions carry the most weight.	主持部众大会，熟知旧例，意见最受重视。
+be8162b2	The Freemen	自由民
+008bbe73	Each has his own land and weapons. At the assembly they show approval by clashing their arms.	各有田地与兵器，大会上以敲击兵器表示赞同。
+edb71070	Retainers kept by the chief who fight at his side and hold it a disgrace to survive him.	首领供养的扈从，随其作战，以弃主生还为耻。
+be456016	Kings are chosen for noble birth and war leaders for courage.	国王依高贵血统选立，将领依勇武推举。
+61ea0ef5	The Seeresses	女先知
+2989a327	Women revered for their prophecies. Veleda of the Bructeri lived in a high tower, and a relative carried her words.	以预言受人敬畏的女子。布鲁克特里部的魏勒妲居于高塔，由亲属代为传话。
+f6d7d7a3	Common Fields in the Forest	林间公田
+aa53257f	Fields are exchanged by lot every year	每年抽签轮换田地
+8ad50210	Settling the Valleys	河谷定居
+43fb09dd	The people settle in the valleys and plow more deeply	定居河谷，深耕土地
+3ec74eca	Measuring the Shares	丈量份地
+5cd8755e	Land is allotted by the number of men who bear shields	依持盾战士人数授田
+895e9cca	Chosen in Assembly	大会公推
+e1667ca0	The people meet under arms and elect their leaders	部众携兵器与会，公推首领
+5aacdd7c	Chosen for Courage	凭勇取人
+57904000	Headmen are chosen for feats of war	以战功选任头人
+e9ab9f35	Headmen are appointed by the king	头人由国王任命
+99aa69ec	The king receives gifts but levies no tax	仅受馈赠，不征赋税
+a5f8c720	Taking Less	少收
+7d409045	One sheep from every household	每户缴纳一羊
+7ed33f1e	Amber and Slaves	琥珀与奴隶
+275b78f3	The trade along the Amber Road is a royal monopoly	琥珀之路的贸易由国王专营
+6ae15d00	The Yearly Payment	岁币
+4181d7a0	Rome pays silver every year for peace on the frontier	罗马每年支付银钱以求边境安宁
+bc6d00f4	Everyone Fights	全民皆兵
+977413d6	All who can carry a spear must serve	凡能持矛者均须从征
+f3377656	The Standing Companions	亲兵常备
+8bc1b1a4	Three hundred retainers are kept in the king's hall all year	于王厅常年供养亲兵三百人
+ff15b4eb	The Tribes Together	诸部联军
+73063f92	The tribes elect one man to command them all	各部公推一人统军
+1ff679c0	Rites of the Sacred Grove	圣林之祭
+d4d6e871	Horses are sacrificed in the sacred grove	于圣林献马祭祀
+51fd2b82	Room for the New Faith	容新教
+34b831e6	Captive priests are allowed to preach Christianity	准许被俘的教士传布基督教
+11806bdb	The God of War Alone	独祀战神
+3dfa36b1	Captured weapons are sunk in the marsh as an offering	将缴获的兵器沉入沼泽献祭
+9d47b59b	Forest Riders	林中骑
+04204d8f	Javelin Men	投矛手
+a004db58	Fallow Rotation	休耕轮种
+6b54ae66	Clearings in the Forest	林间屯垦
+8cc1fe4e	Drainage Ditches	排水沟
+367c8224	Gifts and Tribute	送礼纳贡
+4ac09126	Bog Iron	沼泽铁
+ade58ff1	The Heavy Two-Ox Plow	双牛重犁
+042d9705	Hoarded Silver	银币窖藏
+2f23a602	Shelter for Runaways	收容逃奴
+7b789a54	Sharing Out Land	分份地
+2a20c000	Shield-Wall Drill	盾墙操练
+d51d7922	The Longbow	长弓
+cde4b6a2	Riders and Runners Together	骑步混编
+0d55e339	The Forest Ambush	林中伏击
+49fe0650	The Javelin Volley	投矛齐发
+20f1cc5c	The Wedge	楔形阵
+814aff0b	Captured Mail	缴获锁甲
+868f6e37	The Law of Blood-Price	血价之约
+5f8fdef2	Beacons	烽火传令
+4443b4be	Atonement in Silver	赎罪金
+16b0dbd5	The Line of Kings	王族谱系
+f034a725	The Translator's School	译者学舍
+950236be	The Tribal Code	部族法典
+9930e0e6	Maro	马罗
+186ce1bb	Vod	沃达
+468ed8e5	Hild	希尔德
+6590ec95	Ala	阿里
+d17ac628	Wid	韦德
+0bf1d394	Gunt	贡特
+5c64ceb0	Hrod	鲁多
+adbe7546	Had	哈德
+fa90823f	Sig	西格
+97591e22	Ath	阿特
+20be0440	Erman	埃尔曼
+f7898b82	Frida	弗里达
+49741901	ric	里克
+4e2f394b	mund	蒙德
+539baf52	gast	加斯特
+63b50c57	mar	马尔
+e194f64c	wald	瓦尔德
+4130cf2e	bert	伯特
+0756d2b6	Ganna	甘娜
+8c3d1c31	Aurinia	奥丽妮娅
+55277fcf	Hilda	希尔达
+7007dc7a	Freya	弗蕾达
+7aa08c51	Gunda	贡德
+b4d417a9	Amala	阿玛拉
+300833b3	King of the Two Lands	两地之王
+c4669899	Grace of the gods	神恩
+c40b0721	Tribal chief	部长
+2bfa32e1	Temple Priest	神庙祭司
+912c8352	Chief of the Tax Officers	税吏长
+a1fc76a5	The royal city	王城
+77f0a8c9	The districts	各地
+db593478	Proposed by the tribes	部落举荐
+ede5b1e6	District	地
+386fb9c4	Himyarite Era {0}	希木叶尔纪元 {0} 年
+39c768ee	Priests and Stonecutters	祭司与刻石人
+39e4b9a9	They conduct the rites and cut the inscriptions. Every great event is recorded in stone, and a mistake is atoned for with a bronze statue for the god.	掌祭祀与铭刻。国中大事均刻石为记，误刻者须向神献铜像赎罪。
+58f4f4d3	The Tribal Chiefs	部落酋长
+9f0de7ba	Each tribe has its own dams and terraces, and feuds are common.	各部自有水坝与梯田，彼此时有仇怨。
+39f1e340	Camel Riders and Archers	驼骑与弓手
+f24e1d07	They are used to marching in the desert and can go long without water.	惯于沙漠行军，耐旱善战。
+c109c717	The Royal House	王家
+dda5585b	Fathers, sons and brothers may all bear the title of king, and several are often named together in the inscriptions.	王室父子兄弟可并称国王，碑铭中常数王并列。
+b91d1eaa	Temples of Moon and Sun	月神与太阳神庙
+d139954d	Caravans must pay a tenth to the temple before they may enter the market.	商队须先向神庙缴纳十分之一，方可入市。
+0ad3ca8e	The Common Dam	水坝公管
+2b750ee3	Dozens of villages share the dam, and the water is divided by the water clock	数十村共用水坝，依水钟分水
+3f10a8c4	Terraces	梯田屯垦
+3f932049	Terraces are built on the hillsides	于山坡修筑梯田
+df8b9004	Survey of the Water	丈量水额
+6e291e57	Taxed by the quantity of water, not the area of land	以水量而非田亩计税
+f23679fd	The tribes decide their own affairs	部落事务由其自行决定
+be63f604	Trust the Merchants	重用商人
+21c5dfce	Merchants who know Greek serve as envoys	以通晓希腊语的商人充任使者
+47588bd5	The king stations an officer with every tribe	国王遣官常驻各部
+ef7d0e78	The Temple Tithe	神庙什一
+a2767211	The temple is paid first and the king second	先纳神庙，后纳国王
+0d350235	No Water Tax	免水税
+c82d6297	The Incense Monopoly	香料专营
+f93e4264	Frankincense may leave the city by one gate only	乳香限由一处城门运出
+2d548b74	Ships pay a quarter of their cargo	对来船按货征收四分之一
+1f3340c0	Tribal Levy	部落征召
+f21acf40	The tribes are called up by the sound of the horn	吹号召集各部兵众
+b81df2bf	The King's Guard	王家卫队
+1e493a1c	Nubian archers are hired	雇用努比亚弓手
+8992b137	The Tribes in League	部落联兵
+a9ca48b6	Each tribe brings its own camels	各部自备骆驼从征
+1bb8a57d	The Moon, the Sun and the Morning Star are all worshipped	并祀月神、太阳神与金星神
+66eec21e	Room for Foreign Faiths	容外教
+4c46fb9d	Jewish and Christian merchant ships may winter here	准许犹太教徒与基督徒商船停泊过冬
+071e6e4a	The God of the Country Alone	独尊国神
+80802ee3	Incense may be offered only to the national god	仅准向国神献香
+8da4c405	Sword and Shield	刀盾手
+a35c36b9	Camel Riders	驼骑
+0de87de1	The Great Dam	大坝
+9172378f	Cisterns	蓄水池
+88820dcf	The Incense Tithe	什一香税
+48d090a1	The King's Stores	王仓
+256c1473	The Salt Road	盐道
+778b4a00	Camel Caravans	骆驼商队
+788f69be	Silver Coinage	银币铸造
+65767458	Land for Freed Slaves	释奴授田
+acf08e14	Date-Grove Deeds	椰枣园契
+ef7fd364	Mounted Camel Corps	骆驼骑
+48911221	Scaling Ladders	攻城梯
+bf1b9a78	Ambush in the Dunes	沙丘伏击
+7738ec95	Hide Shields	皮盾
+bede010c	Poisoned Arrows	毒箭
+45c714d1	Stone Hill Forts	石砌山城
+f9e1b908	Armored Horses	披甲马
+aef06448	Council of Elders	长老会议
+ebfb727d	Temple Law	神庙之法
+364c94fa	Trading Posts	商站
+7c24a83c	Words in Stone	石上铭文
+c815d7a5	The King's House	王府
+1349f648	Trade Treaties	商约
+1d850e82	The Month of Pilgrimage	朝圣月
+6e7cab55	Tribal Genealogies	部落谱系
+2c361b86	Merchant Law	商法
+6e7e809b	The One God	一神之说
+63145725	The Law of the Kingdom	王国法典
+63fc9149	Harith	哈里斯
+59693dc9	Amr	阿姆尔
+a9b83654	Wahb	瓦赫布
+9b2b1704	Malik	马立克
+eed3aada	Aws	奥斯
+05690793	Ilfa	艾尔法
+beda47fc	Shammar	舍麦尔
+d64da829	Numan	努阿曼
+8c03e579	Yasir	雅苏尔
+9db22183	Karib	卡里布
+64447f0d	Nasha	纳沙
+b3a23a6e	Saad	萨阿德
+50df2ffd	Zaynab	泽纳布
+cdb00b58	Hafsa	哈芙莎
+58127a5c	Shama	沙玛
+b5f0780c	Layla	莱拉
+15f7f04a	Asma	阿斯玛
+20cc8a8f	Mawiya	玛维娅
+0d76e6c0	Great King	大国王
+9581ea1c	First among the Kingdoms	诸国之长
+f19c00f2	Lord of the Western Regions	西域之主
+a171c936	The cities	诸城
+7ee89220	Proposed in the city	城中举荐
+0579971e	City	城
+a8696044	Interpreters and Monks	译长与沙门
+378b6209	They know the scripts of many countries and handle documents and the translation of scriptures.	通晓诸国文字，掌理文书与译经。
+2bbe76d7	The Great Oasis Families	绿洲大户
+a594504c	They own the land on the upper canals and have first use of the water.	占有渠水上游田园，用水优先。
+73852217	Generals of Left and Right	左右将
+5ccbb4ef	Officers such as the General of the Left, the General of the Right and the Marquis Who Smites the Hu. Most of the titles came from the Han Protector General.	左将、右将与击胡侯等武官，官号多出自汉朝都护。
+a527ef76	The royal clan. Disputes over the throne often draw in neighboring states.	王室宗族。王位之争常引邻国介入。
+77c590e2	The Buddhist Temples	佛寺
+6ff439eb	There are a thousand stupas and temples. On the day of the image procession the king takes off his crown and goes out on foot to meet it.	塔庙千所。行像之日，国王脱冠徒步出迎。
+d03f0a5d	The Old Rule of the Canals	渠水旧规
+31b9acd9	Water is released in turn by established custom	依旧例轮流放水
+7a946c2c	Oasis Colonies	屯田绿洲
+917a8f7e	Farming colonies are set up outside the walls on the Han model	仿汉制于城外屯田
+42254d9b	Land by Water	量水授田
+815e79e3	Land is allotted according to the supply of water	依水量分配田地
+09827b3c	Hereditary Nobles	贵人世袭
+0be2abd7	Posts such as Marquis Who Upholds the State and Commandant are hereditary	辅国侯、都尉等官职由各家世袭
+ddae7b05	Office for Foreign Traders	任用胡商
+09e77a62	Merchants who travel between Merv and Luoyang handle foreign affairs	以往来木鹿与洛阳的商人掌理外事
+a7162006	Fixed Titles	定官号
+79270d83	Marquis, general, commandant, interpreter: so many of each	侯、将、都尉、译长，各有定数
+c83152e1	Taxes are paid in wheat and felt	征收麦与毡
+57033925	Lower Water Tax	减水税
+951771d7	The water tax is reduced by a tenth	水税减收一成
+ae69b32d	Jade and Copper Monopoly	玉与铜专营
+fdf04cb2	The king has first choice of the jade taken from the river	河中所采之玉由国王先选
+ad1585a7	A Share of the Caravans	商队抽分
+2239e826	Taxed by the number of camels that pass through	依过境骆驼数目征税
+e88f7378	Townspeople on the Walls	城民守城
+ad584fe6	When horsemen attack, the whole town mans the walls	敌骑来犯时，全城登城防守
+86f6e9c2	Standing Horsemen	常备骑士
+cb7fde06	Several hundred horsemen are kept all year	常年供养骑士数百人
+2f6a4f4f	Hired Nomads	雇游牧人
+51b13c56	Tribes from beyond the mountains are hired	出资招募山外部落
+122e40db	All Faiths Side by Side	诸教并存
+06bc187d	Buddhist temples and fire temples stand side by side	佛寺与火祠并立
+74f36069	Monasteries Everywhere	广立伽蓝
+87f29035	The crown supports three thousand monks	由王室供养三千僧人
+81c9bb7f	The God of Heaven Alone	只祀天神
+dd5f22f4	The monks are sent back beyond the Onion Range	将僧人遣返葱岭以西
+dc5c9e9f	Town Guard	城兵
+d33db74d	Riders	骑士
+6e92f411	Canals by Turns	渠水轮灌
+a962594f	The Karez	坎井
+6b709c43	Tax in Felt and Wheat	毡麦之税
+98331eb3	Jade and Copper Monopoly	玉铜专营
+74e3f0b3	The Windlass	辘轳
+5d785259	The Great Caravanserai	商队大站
+3f97fd20	Coins in Two Scripts	汉佉二体钱
+00821f86	Filling the Cities	移民实城
+aacd3d71	Vineyard Deeds	葡萄园契
+c4f58c63	Townspeople's Drill	城民操练
+18666774	Shooting at the Gallop	驰射
+77cb83d2	Siege Ladders	云梯
+f819db6a	Ambush in the Desert	沙碛设伏
+75bc0c08	Hide Armor	皮铠
+bbf0984a	The Camel Wall	骆驼阵
+fc599ae5	Armored Riders	披甲骑
+bf73884c	The King's Guard	王城卫士
+6a8bee23	Chosen by the Nobles	贵人推举
+acc0ce8f	Beacons and Post-Houses	烽燧驿站
+4ee6689d	Documents in Kharosthi	佉卢文书
+f0a2e506	Office of the Commandant	都尉府
+f01cf055	The Procession of Images	行像大会
+3e41c48a	Titles of Office	官号
+2c59cc4a	The Translation Hall	译经场
+4460271c	Law of the Garrison Towns	屯城律
+903415d8	The Pact of the Cities	诸国盟约
+ed840e39	Bai Ba	白霸
+f458057f	Youliduo	尤利多
+cd1664b1	Fangqian	放前
+d5bfd5e4	Junjiu	军就
+33c14b06	Qiuren	秋仁
+19e67829	Chenpan	臣磐
+203ae3b0	Chengda	成大
+ae242fab	Qili	齐黎
+2a89bef6	Jiangbin	绛宾
+c9eb12fb	Xiumoba	休莫霸
+9ded7deb	Guangde	广德
+c78ecc1f	Shubo	输僰
+dc9ddd14	Dishi	弟史
+213a79de	Ashi	阿史
+4e8d2f5f	Suye	素叶
+2b6746f6	Manga	曼伽
+91b087fe	Sala	娑罗
+bd1ea278	Jinhua	金花

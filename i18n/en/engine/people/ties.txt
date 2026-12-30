@@ -1,0 +1,68 @@
+70c81e6a	Hearty	豪爽
+0ec76096	Open-hearted and outspoken	性情豪放，直言不讳
+15bfc844	Drinking together, hunting, fine horses	对酌、同猎、名马
+d3d68bd6	evasive speech	言辞隐晦
+23601d05	Quiet	沉静
+f98301cd	Reserved and observant	寡言少语，善于观察
+bd5e855c	Visits, requests for advice, books	登门、求教、书卷
+4553cbf3	noisy hunting parties	喧闹游猎
+49fc7063	Upright	刚直
+3d0154ae	Speaks plainly and does not tolerate corruption	秉公直言，不容私弊
+e1dd60d7	Being consulted in good faith	坦诚求教
+b8d22ece	private gifts and underhand methods	私下馈赠与暗中手段
+eddccdf1	Smooth	圆融
+c7bd4dce	Tactful, and careful to offend no one	处事圆通，避免得罪他人
+1643d5fa	Any friendly approach	各类往来均可接受
+f2fa6302	open conflict	公开冲突
+7c90b290	Vain	好名
+2ee2f4d1	Attaches great weight to reputation	重视声望与体面
+767c3250	Visits, public requests for advice, titles	登门拜访、当众求教、授予官爵
+577de4ce	being neglected	受到冷落
+f0fcefb7	Covetous of wealth	重视财货
+a451c6b0	Lavish gifts	重礼
+96ef556c	promises without substance	没有实利的承诺
+65125567	Wary	多忌
+33f19d2f	Guarded in speech and suspicious of others	言语谨慎，对人多有猜疑
+fe2cf468	Drinking in private, secrets kept	私下对酌、保守秘密
+e6cbe9ff	seeing others favored	他人更受信任
+c6b44630	Loyal	重义
+5470d412	Values honor and repays every kindness	重视恩义，有恩必报
+5cd82e9a	Help in hardship, dangers shared	危难相助、共历艰险
+c00fde98	breaches of faith	背信弃义
+ba336393	Father and son	父子
+e28434c2	Mother and child	母子
+ebec1e46	Children of one father	异母手足
+039c64c3	Brother and sister	手足
+f91d1539	Husband and wife	夫妻
+e1a9649a	Wives of one husband	同事一夫
+33209f50	Sworn brother	结义
+12f94c44	Adopted father and son	义父子
+c115c362	In-law	姻亲
+70996ee3	Bound by a trust	受托之重
+c1b34a35	Teacher and pupil	师生
+a92254f5	Long at odds	素来不和
+f3e14939	Lord and subject	君臣之分
+1cf9c8c4	Temper	性情
+ce395f95	Kindred spirits	相投
+92614879	At odds by nature	不合
+50b05065	Serve different masters	各为其主
+51d714a4	Friends to the death	生死之交
+3e8dcdc2	Close friends	知交
+2b378e9e	Friendly	相善
+2d79d5fc	Acquaintances	泛泛
+299f63e7	On bad terms	不睦
+ae03228c	Enemies	仇隙
+b548d9a2	Theft of army grain	贪墨军粮
+f128b6ac	The granaries hold 30% less than the accounts show	仓中存粮较账目短少三成
+7e1200e5	Dealings with the enemy	私通外敌
+96a7e588	Has long corresponded secretly with the enemy	长期与敌方暗通书信
+1671dd34	False claim of merit	冒领军功
+a2e7f7aa	The head presented was taken by a junior officer	所报首级实为部下小校斩获
+53555358	Concealment of households	隐匿户口
+8cd73e85	Shelters ten times as many tenants as reported	家中荫庇的客户为上报数目的十倍
+bc909a13	Attachment to a former lord	心怀旧主
+768ead5b	Still bows toward the former lord at each new and full moon	每逢朔望，仍向旧主所在方向遥拜
+bda76109	False accusation of a colleague	构陷同僚
+4600d9b3	Wrote the anonymous accusation that ruined a colleague	昔日诬告同僚的匿名文书出自其手
+aa2cb309	Hides armor	私藏甲兵
+7227f3a7	Three hundred suits of armor lie in the cellar of the country house	田庄的地窖里，藏着三百领甲

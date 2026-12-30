@@ -1,18 +1,18 @@
 // 任务树：写着的都认得、位置不打架、每条走法都通到结局、奖励不过分、文字合规矩。
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { outOfPlace } from './artplace';
+import { follow } from './walk';
 import { TREE_FAR } from '../src/data/people_tree';
 import { TREE_SRC } from '../src/data/trees';
 import { TRIBE } from '../src/data/tribes';
-import { DEFS } from '../src/engine/events';
-import '../src/engine/game';
-import { MOD_INFO, type ModKey } from '../src/engine/mods';
+import { MOD_INFO, type ModKey } from '../src/engine/world/mods';
 import { treeOf } from '../src/engine/tree';
 import type { Item } from '../src/engine/tree/model';
-import { ART_IDS } from '../src/ui/artlist';
-import { UNIT_IDS } from '../src/ui/unitlist';
-import { outOfPlace } from './artplace';
-import { follow } from './walk';
+import { postsIn } from '../src/engine/tree/parse';
+import { DEFS } from '../src/engine/tales/events';
+import { ART_IDS } from '../src/ui/art/artlist';
+import { UNIT_IDS } from '../src/ui/art/unitlist';
 
 /** 客观陈述，不用第二人称、口语、设问和感叹。史书原文放在“”里，不查 */
 const TALK = /[你您咱俩谁啥吧呢吗嘛啊呀哦！？]|这一局|本局|就是|一下|没有人|什么|怎么|哪里|哪边|罢了|好看|其实|特别|做成|拿主意|好了|起来|一样|从此|往后|从前|当成|不用|想要|都是|有的|好几|老百姓|打仗|打赢|当兵|当官|的时候|一口气|——|……/;
@@ -99,3 +99,5 @@ describe('任务树里添的人', () => {
     expect(TREE_FAR.filter((r) => !TRIBE[r[10] ?? '']).map((r) => r[1])).toEqual([]);
   });
 });
+
+it('读档时只认开头几行的官职，和整本读出来的一样', () => { for (const id of Object.keys(TREE_SRC)) expect(postsIn(TREE_SRC[id]), id).toEqual(treeOf(id).posts); });

@@ -1,10 +1,10 @@
 // 女子的名册：史书上有名有事的几十位，加上各州名门、闺名用字，给无名的那些配出身。
 // 史书多只记姓氏（“甄氏”“步氏”），不另编名字；生年不详的按夫君、子女推估，成婚年从史，未满十八的一律推到成年以后。
-import type { TemperId } from '../engine/types';
 import type { Zz } from './people_early';
+import type { TemperId } from '../engine/core/types';
 
 /** 娘家：f 父、b 兄弟（人物 id）；都没有就只写郡望 */
-export interface LadyRow {
+interface LadyRow {
   id: string; name: string; born: number; dies: number;
   st: [lead: number, war: number, wit: number, pol: number];
   temper: TemperId; traits?: string[];

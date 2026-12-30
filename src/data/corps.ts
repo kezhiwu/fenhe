@@ -1,6 +1,6 @@
 // 各国的精兵：史书或传说里有名有姓的那几支。凑齐了人、地和本钱才养得起，编进军中，跟着主将打仗。
-// need 用 engine/abroad/parse.ts 的目标代号，| 是有一样就行；who 里 han 是汉地群雄，cult.xx 是一整套国风，其余是国名。
-import type { Terrain, UnitType } from '../engine/types';
+// need 用 engine/tree/reward.ts 的目标代号，| 是有一样就行；who 里 han 是汉地群雄，cult.xx 是一整套国风，其余是国名。
+import type { Terrain, UnitType } from '../engine/core/types';
 
 export interface CorpsDef {
   id: string; name: string; who: string[]; u: UnitType;

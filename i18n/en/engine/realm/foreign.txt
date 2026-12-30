@@ -1,0 +1,35 @@
+ed7acac2	A long road	道路遥远
+76e9c9b1	Storms at sea	海上风涛
+a7cb305a	Enemy land on the way	途经敌境
+878a07bf	The envoy's gifts	使者才辩
+b4b9229c	Only an interpreter	译长位卑
+5fdc547e	The road is known	旧路已熟
+0a72a9a6	That state is no more	其国已亡
+aca4156a	An envoy is already on the way	使者已在途中
+9575d03e	At most {0} embassies can be abroad at once	同时至多派出{0}路使者
+115199e2	No road leads there	无路可通
+e7c26ea3	An envoy returned only recently; available again in {0} seasons	使者新近归来，{0} 季后可再遣
+428ace32	{0} sets out as envoy to {1}	{0}奉命出使{1}
+24d04ced	The Road to {0} Opens	使通{0}
+968f21a6	{0} has sent {1} as envoy to {2}, a journey of {3} seasons there and back. The two realms now exchange envoys.	{0}遣{1}出使{2}，历{3}季而还，两国自此通使。
+61f01f93	The envoy of {0} has reached {1}. The two realms now exchange envoys.	{0}的使者抵达{1}，两国自此通使。
+8bcdc493	came home from an embassy to {0}	奉使{0}而还
+698daaa4	{1}, Friend of {0}	亲{0}{1}
+4f996c01	{0}, Friend of Han	亲汉{0}
+6b855ce1	It regards itself as an equal and accepts no investiture	其国自视甚高，不受册封
+5103f154	Already holds our investiture	已受本方册封
+00c9ef28	No envoys exchanged yet	尚未通使
+8d176c30	Requires control of the Emperor or an imperial title	须奉天子或已称帝
+e0cd2905	Already invested by {0}; a higher Favor is needed before it will change	已受{0}册封，好感更高时方肯改受
+a1943c36	{0} names {1} {2}	{0}册封{1}为{2}
+2d6fd21f	The embassy to {0} has turned back	出使{0}的使团中途折返
+a522c5e2	The envoy to {0} has returned	出使{0}的使者已归来
+cdff371c	{0}, on embassy to {1}, is overdue; the road is blocked	{0}出使{1}，道路阻绝，逾期未归
+0a2657d8	lost in a storm at sea	溺于风涛
+c17346e8	died at the far end of the world	殁于绝域
+dbc1759c	The Envoy Who Did Not Return	使者不返
+b227bab5	{0} was sent as envoy to {1}. {2} A few attendants have made their way home with the staff of office.	{0}出使{1}，{2}随从数人辗转归国，携回其节杖。
+c2d1ec54	The ship sank in a storm and the envoy was lost.	海船遇风沉没，使者遇难。
+cad65db1	The envoy fell ill and died on the road.	途中染病，卒于道。
+7bb0522b	{0}, envoy to {1}, found the road closed and has turned back	{0}出使{1}，道路不通，中途折返
+b35198b2	{0} sent envoys with tribute	{0}遣使来贡

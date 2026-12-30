@@ -1,0 +1,92 @@
+9b2ea8e2	Devoted	拥戴
+7f77471f	Content	安分
+961c44eb	Discontent	不满
+ba1acc9c	Resentful	怨望
+9f87499e	Scholar-Gentry	士族
+4b5a6a43	Great families of classical learning with wide networks of students and former subordinates. They care about legitimacy, appointments and schools.	累世研习经学、门生故吏众多的名门。关注名分、选官与学宫。
+988335e1	Recommend the Worthy	举荐贤才
+d8ae0182	Learning +4 seasons' worth; any notable out of office in our lands comes forward to serve	学 +4 季所得；境内若有在野名士，随之出仕
+067a9a84	A Storm of Criticism	清议沸腾
+45d74b69	Notables have submitted critical memorials, and students of the Imperial Academy have gathered to protest against an unjust government.	名士上书批评时政，太学生聚众请愿，指责当政者不仁不义。
+793d6286	Two scholar-gentry officials resign, Learning −30%, Legitimacy −5	两名士族人物辞官离去，学 −30%，大义 −5
+8cc85c97	Court the Notables	礼聘名士
+bde9839a	Local Magnates	豪强
+fe2e6d82	Local families with large estates and many kinsmen and retainers. They care about land and taxation and control money, grain and manpower.	田产广阔、宗族部曲众多的地方大姓。关注田制赋役，掌握钱粮兵源。
+c3924fd4	Urge Contributions	劝输钱粮
+b0145068	Three seasons' income of Coin and Grain	钱、粮各得 3 季收入
+75b4849e	Clan Bandits in Their Strongholds	宗贼据坞
+639bce75	The great families have shut themselves up in their strongholds with kinsmen and retainers and refuse to pay taxes.	各大姓据守坞堡，聚集宗族宾客，拒绝缴纳租税。
+8122fb47	The place with the lowest Support breaks away	民心最低的一处郡县据坞自立
+9fd00249	Ease Rents and Levies	宽假租调
+2a053edf	Military Families	将门
+e190d591	Families of hereditary commanders. They care about war and the military system and affect morale and recruitment.	世代领兵的武人。关注战事与兵制，影响士气与征兵。
+c6f50dcd	Call Up Retainers	征召部曲
+9c46b51a	The generals give up their private troops to form an army of foot at the capital (no Manpower cost)	诸将献出私兵，在治所组建一支步军（不耗兵源）
+82838c7e	The Generals Press the Throne	诸将逼宫
+8955aa7d	The generals complain of unfair rewards, refuse to advance and voice their discontent openly.	诸将以赏罚不公为由，拥兵不进，公开表示不满。
+2203290d	The least loyal general leaves with his troops; Morale −15 across the army	忠诚最低的一名将领率部离去；全军士气 −15
+fb54e1a1	Reward the Three Armies	犒赏三军
+47923a37	Kin and Consorts	宗亲外戚
+9da8870c	The ruler's family, in-laws and clan. They care about titles and the succession and affect Legitimacy and Support.	主公的骨肉、姻亲与同族。关注爵位与储位，影响大义与人心。
+e16e3f4f	Kinsmen in Council	宗亲辅政
+0d41a30a	Legitimacy +8, Prestige +10	大义 +8，名望 +10
+61cbce55	The Succession Dispute Worsens	储位争端激化
+43e4e05f	Members of the clan and the consort families are contending for power, and rumors fill the palace.	宗室与外戚结党争权，宫中流言不断。
+26cd8901	Legitimacy −10, Prestige −15, kinsmen's Loyalty −20	大义 −10，名望 −15，宗亲忠诚 −20
+5a5af9a7	Reward the Kinsmen	封赏宗亲
+3c3755ff	Daoist Sects	道门
+71bfdf6e	The Way of Great Peace, the Way of the Five Pecks of Rice and local cults. They have most followers in times of famine and war and affect Support and Manpower.	太平道、五斗米道及各地祠祀方士。饥荒战乱时信众最多，影响民心与兵源。
+a994b4eb	Prayers for Peace	祈禳安民
+6c32c536	Support +8 in every commandery	各郡民心 +8
+e19d6a58	Sorcerers Mislead the Masses	妖道惑众
+9b3fa4c0	Libationers and magicians are gathering crowds, and the hungry are flocking to them.	祭酒、方士聚众传教，饥民纷纷归附。
+80e82dbe	The place with the lowest Support breaks away; Support −15 in neighboring districts, Manpower −20%	民心最低的一处郡县起事自立，邻近郡县民心 −15，兵源 −20%
+1eaa964d	Hold Rites and Give Out Gruel	设醮施粥
+013471c9	Land	田制
+4f8ab80c	Appointments	选官
+4e442dba	Revenue	财赋
+9629b8f8	Military	兵制
+6953cc90	Open Claims	名田自占
+d4efb16b	The Han practice: land may be claimed freely, and the magnates' acquisitions are not restricted	沿用汉制，任民占田，不禁豪强兼并
+122cb6f6	Military Farm System	屯田制
+d336d013	Refugees farm state land with government oxen and seed and pay a share of the crop	招募流民屯垦官田，官给牛种，分成收租
+8097109d	Land Survey	度田清丈
+6ae93a4e	Land and households are surveyed, and tenants hidden by the magnates are registered	核实田亩户口，清查豪强隐匿的田客
+c889391c	Filial and Incorrupt Nominations	察举孝廉
+fbeffe6d	Commanderies recommend candidates each year in proportion to population, which favors the great families	郡国按户口每年举荐孝廉，名门子弟多得其利
+d8ca02b7	Talent Above All	唯才是举
+dd5ae669	Ability in government or war is enough, whatever a man's birth or conduct	不问出身品行，有治国用兵之才即予任用
+40972cd7	Rectifiers grade men in nine ranks by family and merit for appointment	州郡设中正，以家世才德评定九品授官
+07859f1c	The Old Han System	汉家旧制
+285a6e60	A land tax of one part in thirty, plus poll taxes and commutation of labor service	田租三十税一，另有算赋、口钱、更赋
+ffc591e7	Light Taxes, Light Labor	轻徭薄赋
+5c9719ac	Taxes and labor service are reduced to let the people recover	减免租赋徭役，与民休息
+c1850caa	Salt and iron are a state monopoly, taking the profits of the great merchants	盐铁由官府专卖，收归豪商之利
+a37fe0b3	The Household Levy System	户调之制
+67c64565	A land tax of four sheng per mu and two bolts of silk and two jin of floss per household, with no other levies allowed	田租每亩四升，每户出绢二匹、绵二斤，此外不得擅自征发
+bef9bf42	Soldiers are hired for war and dismissed afterwards	临战募兵，事毕遣散
+957b2742	Hereditary Soldiers	世兵制
+74956b9f	Soldier families serve for generations and are registered separately	士家世代为兵，另立户籍
+fb94a995	Private Retainers	部曲私兵
+e5a4228d	Generals and great families may keep retainers and pass on their commands	许诸将、大姓自领部曲，世袭领兵
+ac6d4553	Exalt Confucian Learning	尊崇儒学
+b94adc15	Erudites of the Five Classics are appointed, and officials are chosen for classical learning	立五经博士，以经术取士
+af89e9d0	Tolerate the Sects	宽容道门
+ebd14472	Charity lodges are permitted and libationers may govern, using the sects to settle refugees	许设义舍，由祭酒治民，借道门安抚流民
+427e58c7	Ban Illicit Cults	禁绝淫祀
+14135b8c	Shrines are demolished, and officials and commoners are forbidden to sacrifice to spirits	毁坏祠屋，禁止吏民祭祀鬼神
+d044abec	Xiahou	夏侯
+4ca0f4af	Cao	曹
+39a8c5bc	Taishi	太史
+079722dd	Chunyu	淳于
+7487d281	Guanqiu	毌丘
+a325ce44	Xianyu	鲜于
+42316377	Beigong	北宫
+6555d461	Chenggong	成公
+5efd206a	Dongfang	东方
+4b21d6d1	Ouyang	欧阳
+5736ec5d	Shangguan	上官
+f0c2c9bf	Linghu	令狐
+09e1c75c	Yuchi	尉迟
+a3650bcd	Huchu	呼厨
+f1766276	Kebi	轲比

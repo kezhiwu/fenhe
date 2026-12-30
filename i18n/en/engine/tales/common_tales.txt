@@ -1,0 +1,11 @@
+e5bbe612	@skip	春夏秋冬
+16fb9ddd	{0} Support {1}	{0}民心 {1}
+c3fc9158	{0} Loyalty {1}	{0}忠诚 {1}
+eef8160f	{0} Favor {1}	{0}好感 {1}
+9d036ac1	{0} has entered our service (Com {1}, Mar {2}, Int {3}, Gov {4})	{0}来投（统{1} 武{2} 谋{3} 政{4}）
+400dcde6	{0} enters our service: {1}	{0}来投：{1}
+a34801ad	@skip	时
+8e56f2e1	@skip	{0}：没说是哪座城
+e994e9db	@skip	{0}：没说是哪个人、哪一国
+d51dd8d1	@skip	都
+4170cd50	@skip	将

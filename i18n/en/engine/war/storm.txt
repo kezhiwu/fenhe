@@ -1,0 +1,3 @@
+cf112d60	{0} has no Morale left and has lifted the siege	{0}士气已尽，撤围而还
+627610ba	{0} is lost; {1} walks in	{0}失守，{1}入城
+fb33b90b	{0} is taken	攻克{0}

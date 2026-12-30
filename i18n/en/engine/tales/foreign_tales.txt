@@ -1,0 +1,244 @@
+c99d47ae	The Envoy Returns from {0}	使归{0}
+ee47faa0	{0} has returned and reported on the mission.	{0}持节复命。
+b102f19b	The chief interpreter has returned and reported on the mission.	译长持节复命。
+c1d83481	Record its geography and customs for the palace library	记录其山川风俗，存入秘府
+dcd4537d	Learning +{0}	学 +{0}
+bc9819c4	Display its products at court	将其方物陈列殿庭，供群臣观览
+32ffe2a7	Prestige +{0}, Legitimacy +{1}	名望 +{0}，大义 +{1}
+cf8e74aa	Agree on trade	与其约定通商
+0cfa8af3	Coin −40, open a market	钱 −40，开设互市
+a7afe118	Favor +5	好感 +5
+edfeb28c	There is a market already	已有互市
+d93cf31e	{0} and {1} open trade	{0}与{1}通商
+253ff5dc	A Rival Embassy	敌使同至
+af171e3b	{0} was received with honor at the court of {1}, but within days the welcome cooled. An envoy of {2} has also arrived and is lodged north of the city with more than a hundred followers. {3}	{0}抵达{1}王庭，起初颇受礼遇，数日后转为冷淡。经查，{2}的使者亦已抵达，率从者百余人驻于城北。{3}
+297afc73	{0} has only thirty-six men and must decide what to do.	随行吏士仅三十六人，听候{0}决断。
+d4dddc65	Our party awaits a decision.	随行吏士等候决断。
+0d52dd82	Attack the enemy envoy's camp by night	夜袭敌使营地
+9be1f326	{0}: the enemy envoy is killed, and the country deals only with us	{0}把握：敌使被杀，该国只与本方往来
+0bbf9fb1	On failure: our envoy will probably be killed	若失败，本方使者很可能遇害
+63783dae	Favor −20 with {0}	与{0}好感 −20
+af2d87ff	Debate with the enemy envoy before the king	次日在王庭辩论，争取支持
+7620c51b	{0}: the king changes his mind and the enemy envoy leaves	{0}把握：国王改变态度，敌使离去
+891cb0c9	On failure: the mission achieves little	若失败，此行难有成果
+e4f69eff	Double the gifts	加倍其赂
+d97dfbbf	Odds of this mission +15%	此行胜算 +15%
+f15aacf0	Take no action and observe	暂不行动，静观事态
+d1e6dc8a	Odds of this mission −10%	此行胜算 −10%
+e6c4c6b0	Out-argued the enemy envoy at the court of {0}	在{0}王庭辩胜敌使
+2f2fbff7	{0} has won the debate at the court of {1}, and the enemy envoy has left	{0}在{1}王庭辩胜，敌使离去
+8af833fa	{0} has lost the debate, and {1} is colder than before	{0}廷辩失利，{1}待之愈加冷淡
+a0471711	Attacked and killed the enemy envoy by night in {0}	在{0}夜袭并斩杀敌使
+237487d7	{0} has attacked by fire at night and killed the envoy of {1}, to the alarm of all {2}	{0}夜间火攻，斩杀{1}使者，{2}举国震动
+ecebe26e	Killed at a foreign court	战死于异国王庭
+2a091dec	{0} has failed in a night attack and fled home without the staff of office	{0}夜袭失败，弃节逃归
+99cb15bd	The Isle Beyond the Sea	海外之洲
+55bdcc17	A storm carried one of our ships for more than ten days to a large island. The inhabitants dress in the old Chinese manner, speak something close to the ancient tongue of the central plain, and claim descent from the party that went to sea with Xu Fu under the Qin in search of immortality. They number tens of thousands of households.	海船遇大风漂流十余日，抵达一座大岛。岛民束发着衣，语音近于中原古音，自称为秦时随徐福入海求仙者的后裔，现有数万家。
+e31f31e7	Tell them of the fall of Qin and the rise of Han, and agree to keep in touch	告以秦亡汉兴之事，约定往来
+ea495946	Prestige +8, Learning +20	名望 +8，学 +20
+6e730957	Bring back several hundred families who wish to come	载数百家自愿者返回
+5acfc788	Manpower +2	兵员 +2
+9e7b7e79	Population of the capital +1	治所人口 +1
+e825d3b3	Ask about the elixir	询问仙药下落
+fc52e966	50% chance: lingzhi is obtained, and {0} will live longer	五成可能：获得灵芝，{0}寿命延长
+735f6381	On failure: the voyage is delayed, Legitimacy −2	若失败，延误行程，大义 −2
+d6edea24	Took lingzhi from Danzhou	服用亶洲灵芝
+de067183	The elders of Danzhou have sent lingzhi, which {0} has taken	亶洲长老赠以灵芝，由{0}服用
+ff58d30e	There is no elixir on Danzhou	经查，亶洲并无仙药
+d036fea6	An Embassy from the Queen of Wa	倭女王遣使
+49b92a1a	Himiko, queen of Wa, has sent Nashime and other officials across the sea with ten male and female slaves and two rolls and two zhang of patterned cloth. They ask to be received by the Son of Heaven.	倭女王卑弥呼遣大夫难升米等渡海前来，献男女生口十人、班布二匹二丈，请求朝见天子。
+5cfaac8e	Issue an edict of praise and grant a gold seal with purple ribbon	下诏嘉奖，授予金印紫绶
+9c2c6b12	Name her King of Wa; Favor +30	册封倭王，好感 +30
+446d95f7	Prestige +8, Legitimacy +3	名望 +8，大义 +3
+ed42503d	Give a hundred bronze mirrors and brocade, and send them home	赐铜镜百枚及锦缎，送其返回
+0feebac4	Relations with Wa open; Favor +20, Prestige +4	与倭国通使，好感 +20，名望 +4
+1e4d0323	Have them escorted to the capital to see the Son of Heaven	派吏护送至京师，朝见天子
+530f8d88	Relations with Wa open; Favor +8	与倭国通使，好感 +8
+791afe5b	Legitimacy +4	大义 +4
+9b4f52e4	The Son of Heaven is already with us	天子已在本方
+d6409201	Send them back, citing the distance	以海路遥远为由遣还
+ce8b4241	Favor −20 with Wa	倭国好感 −20
+f5a5d922	Coin +10	钱 +10
+14fd07d1	Civil War in Wa	倭国之乱
+81c0984f	Envoys from Wa report that Queen Himiko has died and been buried under a great mound more than a hundred paces across, with over a hundred followers. A king was installed in her place, but the states refused to accept him, and more than a thousand people have been killed in the fighting.	倭使报告，女王卑弥呼去世，起大冢，径百余步，殉葬者百余人。国中另立男王，诸国不服，相互攻杀，死者千余人。
+4c00e059	Send an envoy and install her kinswoman Iyo	遣使宣谕，立其宗女壹与
+44498c7d	Iyo becomes ruler of Wa, and the land is at peace	壹与为倭王，国中遂定
+b1ef6a18	Favor +30 with Wa, Prestige +6	倭国好感 +30，名望 +6
+5083ef97	Grant the king a seal and help him restore order	授男王印绶，协助平乱
+a3e826de	Favor +10 with Wa	倭国好感 +10
+b81d9753	Their forces −30%	其国兵力损失三成
+1244e03a	Do not interfere	不加干预
+7e10fb31	Favor −8 with Wa	倭国好感 −8
+2fe00a7d	Wa has made Himiko's kinswoman Iyo queen, and peace has returned	倭国改立卑弥呼宗女壹与为王，国中安定
+e8761a17	A Voyage to Yizhou	出海寻夷洲
+8af17ed9	Sea traders of Kuaiji speak of two islands, Yizhou and Danzhou. By tradition Xu Fu went to sea under the Qin with several thousand boys and girls and settled on Danzhou, where their descendants now number tens of thousands of households. The generals ask for permission to sail. {0}	据会稽海商称，海中有夷洲、亶洲，相传秦时徐福率童男女数千人入海，留居亶洲，其后裔已有数万家。诸将请求出海。{0}
+8bc02d8c	{0} objects: “To raid across ten thousand li of sea is to trust to wind and wave. Men who change their land and water are sure to fall sick.”	{0}反对此议：“万里袭取，风波难测，民易水土，必致疾疫。”
+37b5ccbb	Some senior officials warn that the troops will fall sick in an unfamiliar climate.	亦有老吏认为，士卒水土不服，必有疾疫。
+7d75a413	Send ten thousand soldiers to sea	派甲士万人出海
+70ccb507	Coin −80; the largest army loses 35% to disease	钱 −80，兵力最多的军团因疾疫损失三成半
+57d55c0e	{0}: Yizhou is reached, Manpower +3	{0}把握：取得夷洲，兵员 +3
+a9875e3f	No army available	无可派遣的军团
+5c9eb319	Send light boats to explore first	先派轻舟探路
+f73d764e	Coin −30, Learning +15	钱 −30，学 +15
+ff7fa0c9	40% chance: the tribes of Yizhou are willing to submit	四成可能：夷洲诸部愿意归附
+38daa732	Let traders go on their own and tax them yearly	准许海商自行前往，按年征税
+74f1131a	Coin +40	钱 +40
+f188b023	Coastal Support +5	沿海民心 +5
+0b5f326f	Take the advice and drop the plan	采纳谏言，取消此议
+eb5345a8	{0}: Loyalty +8	{0}忠诚 +8
+94465999	The court's Loyalty rises a little	群臣忠诚略增
+49a90730	The tribes of Yizhou have submitted to {0}	夷洲诸部归附{0}
+1a3a8596	The boats have brought back only seashells; the people of Yizhou fled at the sight of them	探路船只仅带回海贝，夷洲居民见船即避走
+4dfb7d33	{0} has reached Yizhou by sea and brought back several thousand people	{0}出海抵达夷洲，带回数千人
+98f69178	{0} has spent a year at sea looking for Yizhou and Danzhou and returned with nothing, having lost many men to disease	{0}出海寻夷洲、亶洲，历时一年而返，士卒多死于疾疫，未有所得
+bc410f85	The Revolt at Xianglin	象林之变
+04f82828	An urgent report from Rinan: Qu Lian, son of a county official of Xianglin, has gathered several thousand followers, killed the magistrate and declared himself king of Linyi. The region is hemmed in by mountains and sea and is full of fever. A third of the governor's troops fell ill before they were halfway there, and he asks for instructions.	日南急报：象林县功曹之子区连聚众数千，攻杀县令，自称林邑王。当地山海险阻，瘴疠流行，太守所部行至半途已有三成患病，请求指示。
+dc11052d	Send troops against him	发兵征讨
+8d822d92	War with Linyi	与林邑开战
+a0a37f7f	Recognize him and grant a seal	予以承认，授予印绶
+9b197ab9	Relations with Linyi open; Favor +30	与林邑通使，好感 +30
+dbb58a77	Legitimacy −3	大义 −3
+8a059572	Support −10 in Rinan	日南民心 −10
+e854022c	Prestige −3	名望 −3
+95db1328	A Merchant from Daqin	大秦商人
+a6c445ba	Qin Lun	秦论
+ce9cc6ab	A merchant of Daqin named Qin Lun has arrived by ship at Jiaozhi and been sent on by the governor. He brings glass, coral and carpets woven with gold thread, speaks enough Chinese to answer questions, and can describe the sea route.	大秦商人秦论乘船抵达交趾，由太守遣人护送前来。其人携有琉璃、珊瑚与织成金缕罽，能以汉语应对，并能说明海路。
+7e90e584	Ask about the geography and customs of his country	询问其国地理风俗
+0e246d59	Learning +45	学 +45
+a858fd86	Send an official home with him to open relations with Daqin	派吏送其归国，借此通使大秦
+b7b74c7f	Coin −60, Prestige +3	钱 −60，名望 +3
+4454578c	50% chance: the official reaches Daqin, and relations are opened	五成可能：官吏抵达大秦，此后通使
+53b6de03	Keep him in Jiao Province to manage foreign trade	留居交州，主管诸国互市
+4584c048	Coin +30	钱 +30
+84d69b56	Foreign merchants gather: trade income +10% for twelve seasons	胡商云集：十二季内商路收益 +10%
+95a11e46	Foreign Traders Flock In	胡商云集
+29bae16d	The official who escorted Qin Lun has reached Daqin and returned with a letter of state	护送秦论的官吏抵达大秦，携国书返回
+474baffa	The official who escorted Qin Lun has died on the way, and Qin Lun has gone home alone	护送秦论的官吏途中病故，秦论自行归国
+60c7dc6d	Envoys to the South Seas	宣化南海
+ad6f157a	The Inspector of Jiao Province reports that relations with Funan have been opened, but that more than a hundred countries lie beyond it, and most of what is said of them is unreliable. Zhu Ying and Kang Tai ask to sail in Funan ships, visit them and record what they find.	交州刺史上表，扶南已通使节，其外尚有百数十国，所传多不可信。从事朱应、中郎康泰请求乘扶南大船遍访各国，记录见闻。
+149e79f8	Agree, to every country the ships can reach	批准，遍访船舶可达诸国
+a8fb1bed	Coin −90	钱 −90
+be787f5a	Learning +50, Prestige +6	学 +50，名望 +6
+47d4b6f7	Relations will probably be opened with most of India, Shan and Linyi	天竺、掸国、林邑多数可望通使
+8f47d366	Only as far as Funan and Linyi	仅访扶南、林邑
+bf853422	Coin −40, Learning +20	钱 −40，学 +20
+bcead633	Favor +15 with Funan and Linyi	扶南、林邑好感 +15
+dbacaf2c	Refuse the request	不予批准
+01c93715	Support +4 in Jiao Province	交州民心 +4
+7da79580	Favor −6 with Funan	扶南好感 −6
+d3749ff4	Kang Tai and Zhu Ying have visited the countries of the South Seas and written accounts of more than a hundred seen or heard of	康泰、朱应出使南海诸国，亲历及传闻者百数十国，据以著录
+1d7c9466	The Heavenly Horses	天马来
+d0b88bd2	Envoys from Dayuan have presented two heavenly horses whose sweat is red as blood. They let it be known that better ones are kept at Ershi, which the king does not wish Han envoys to see.	大宛使者献天马两匹，汗色如血。据其透露，贰师城另藏良马，国王不愿令汉使得见。
+4a3b9e7a	Horses +3	马 +3
+f49f2657	Cavalry strength +4% for twenty seasons	二十季内骑兵战力 +4%
+8e3c6eff	Give them to {0}	赐与{0}
+3c43dd06	Give them to one of the generals	赐予军中将领
+ab666da9	{0}: Loyalty +18	{0}忠诚 +18
+d8686293	Officers' Loyalty +3	诸将忠诚 +3
+ca07c0b8	Morale +6 in every army	各军士气 +6
+d153654d	Send an envoy with a thousand gold to buy the horses of Ershi	遣使以千金求购贰师良马
+b26f7e46	60% chance: Horses +8	六成可能：马 +8
+0a48d7ef	On failure: Favor −20 with Dayuan	若失败，大宛好感 −20
+2b69ee54	Return the horses as a sign that rarities are not prized	退还马匹，以示不重异物
+fe1215f3	Legitimacy +4, Prestige +4	大义 +4，名望 +4
+68327a04	Favor +10 with Dayuan	大宛好感 +10
+1cc57812	Heavenly Bloodstock	天马之种
+f7c34af9	Received a blood-sweating horse	获赐汗血天马
+a12a73ef	The king of Dayuan has accepted the gold and sold several dozen horses of Ershi	大宛王收取千金，售出贰师良马数十匹
+ab816d1c	The king of Dayuan has hidden his best horses, and our envoy smashed the golden horse and left	大宛王隐匿良马，使者击碎金马后离去
+9d88d47b	The Kunmi Proposes a Marriage	昆弥请婚
+8191f0e6	The kunmi of Wusun has sent a xihou to ask for a princess, offering a thousand good horses. The Han court once married two princesses to Wusun, first Xijun and then Jieyou.	乌孙昆弥遣翕侯前来，愿以良马千匹为聘，求娶公主。汉代曾先后以细君、解忧两位公主嫁往乌孙。
+2cead8ec	Make a daughter of the clan a princess and give her a rich dowry	以宗室女封公主，厚备妆奁
+d51d93a5	Joined by marriage; Favor +35, Horses +5	两家结为姻亲，好感 +35，马 +5
+bddf479e	Choose a girl of good family and give her the title of princess	选良家女子，假公主之号
+a763172e	Coin −40, Horses +4	钱 −40，马 +4
+ff0e0c67	70% chance of passing undetected: Favor +18	七成可能不被识破：好感 +18
+753f6184	If detected: Favor −25	若被识破，好感 −25
+0559b47e	Decline, citing troubles at home	以国内多事为由辞谢
+866fbd63	Favor −8 with Wusun	乌孙好感 −8
+fb9fe60d	{0} has given a daughter of the clan in marriage to the kunmi of Wusun	{0}以宗室女嫁予乌孙昆弥
+014089fc	The kunmi of Wusun has discovered that the princess was false, and relations have worsened	乌孙昆弥识破假冒公主，两国关系恶化
+be6ac8d6	The Hu Marquises Arrive	胡侯来会
+b489e3a3	Zhi Fu	支富
+341d5fee	The kings of the states of Liang Province have sent more than twenty Yuezhi and Kangju marquises, among them Zhi Fu and Kang Zhi, to place themselves under our command. They have brought horsemen with them.	凉州诸国王各遣月支、康居胡侯支富、康植等二十余人前来，愿受节度，并带有骑兵随行。
+76236a7d	Appoint them to the vanguard	任为先锋
+b50fd877	Zhi Fu and Kang Zhi join us	支富、康植加入
+07905db3	Gain four thousand Hu horsemen	获得胡骑四千
+3feff601	Employ them as guides and interpreters	任为向导与译长
+9bd41184	Favor +12 with the states of the west	西域诸国好感 +12
+f57318d4	Grain lost hauling abroad −10% for twelve seasons	十二季内境外转运粮耗 −10%
+6ccdacf1	Reward them and send them home	厚赏送归
+cc32467e	Favor +18 with the states of the west, Legitimacy +3	西域诸国好感 +18，大义 +3
+4dbfa32f	A Yuezhi marquis who brought his men and placed himself under our command	月支胡侯，率部前来，愿受节度
+6eabe9bf	A Kangju marquis who brought his men and placed himself under our command	康居胡侯，率部前来，愿受节度
+90d3b1df	Zhi Fu, Kang Zhi and other Yuezhi and Kangju marquises have placed themselves under the command of {0}	月支、康居胡侯支富、康植等投效{0}
+c5878ae6	Hu Marquises for Guides	胡侯为导
+38812758	The Fall of Parthia	安息之亡
+59359331	A prince of Parthia has crossed the frontier by night with seven followers and asks for an audience. Persia, once a vassal, rose in revolt and won three battles. The king fell in the last, and Hecatompylos has changed hands. The prince has brought several chests of books.	安息王子率随从七人连夜入塞求见，称属国波斯起兵，三战皆败，国王阵亡，和椟城已经易主。其随身携带书籍数箱。
+4d5139ca	Give him a residence and receive him as a guest of honor	赐予宅第，待以上宾
+23b517b0	The prince of Parthia joins us	安息王子加入
+d9a9464c	Learning +30	学 +30
+149b6281	Favor −25 with Persia	波斯好感 −25
+abba2aff	Send congratulations to the new king of Persia	遣使祝贺波斯新王
+b1540c62	Favor +15 with Persia, trade continues	波斯好感 +15，互市照旧
+3ef25d88	Provide arms and send him west to recover his country	资助兵甲，送其西归复国
+e30f4d7d	Coin −60, Iron −3	钱 −60，铁 −3
+327478c3	40% chance: civil war in Persia, its forces are halved, Prestige +10	四成可能：波斯内乱，兵力减半，名望 +10
+44596173	On failure: Favor −40 with Persia	若失败，波斯好感 −40
+641f74cd	The Prince of Parthia	安息王子
+204dc585	Fled here after the fall of his country; reads the scripts of the west	国亡来奔，通晓胡书
+8b83dab7	The prince of Parthia has gone west with our support, his old followers have risen, and Persia is at war with itself	安息王子得资助西归，旧部起兵，波斯内乱
+ac661cd9	The prince of Parthia has gone west and been defeated and killed	安息王子西归，兵败身亡
+f3651cd0	A Monk from the West	胡僧东来
+2dd6b6dc	The Foreign Monk	胡僧
+d6c47724	A foreign monk has arrived with a caravan from {0} and is translating scriptures in the south of the city, before a growing audience. Officials accuse him of misleading the people and ask for his expulsion. Others advise tolerance.	一名胡僧随{0}商队抵达，在城南译经，听讲者日众。属官认为其以左道惑众，请求驱逐；亦有人主张宽容。
+c44e4408	Build a retreat and let him translate	建立精舍，准其译经
+07fa0297	Learning +4% and Support +1 for sixteen seasons	十六季内学 +4%、民心 +1
+f622ab17	Summon him to debate with the ministers	召入朝堂，与群臣辩论
+203e0712	{0}: both sides learn from it, Learning +40, Prestige +3	{0}把握：各有所得，学 +40，名望 +3
+c5efdcd7	On failure: the ministers object, Legitimacy −2	若失败，群臣非议，大义 −2
+90749b57	Let him practice medicine but not hold gatherings	准其行医施药，禁止聚众
+3ad9032d	Support +3 in every commandery	各郡民心 +3
+c94c11a0	Expel him	驱逐出境
+6e99fbc6	Favor −10 with {0}	{0}好感 −10
+5f077e03	Scriptures at the Retreat	精舍译经
+bdb3589a	The Conjurors	幻人
+cdfa7c2d	At the New Year assembly the envoy of {0} presented a troupe of conjurors who breathe fire, dismember themselves, exchange the heads of oxen and horses, and juggle balls. {1}	岁首朝会，{0}使者献幻人一队，能吐火、自支解、易牛马头，并善跳丸。{1}
+63233339	{0} has protested: “The tricks of barbarians have no place at an imperial court.”	{0}进谏：“帝王之庭，不宜设夷狄之技。”
+aaf05b9b	Some senior ministers left the hall in protest.	有老臣离席表示反对。
+eb6fd039	Hold a three-day banquet and watch with the ministers	设宴三日，与群臣同观
+bc30ee1c	Court's Loyalty +4, Prestige +4	群臣忠诚 +4，名望 +4
+7abce36c	Let them perform in the market	准其在市中表演
+9866ecaf	Support +10 in the capital, +2 elsewhere	治所民心 +10，各郡 +2
+c550fb4c	Have the soldiers learn wrestling and juggling from them	令军中学习角抵与跳丸
+18a19855	Morale +10 in every army	各军士气 +10
+ae07d68c	Take the advice and send them away	采纳谏言，予以遣还
+843fd14f	{0} Loyalty +10	{0}忠诚 +10
+c27ae78c	Legitimacy +1	大义 +1
+11eb81d7	Weighing the Elephant	称象
+2d90fab1	An elephant has been sent from the south. The ruler asked the ministers how its weight could be found, and none could say. His young son Cao Chong, five or six years old, answered: “Put the elephant on a large boat and mark where the water reaches. Then load the boat with things that can be weighed, and compare.”	南方送来巨象一头。主公询问群臣如何得知其重量，无人能答。幼子曹冲时年五六岁，答曰：“置象大船之上，而刻其水痕所至，称物以载之，则校可知矣。”
+5838635f	Do as he says	依其言施行
+82bd7114	Prestige +6, Learning +20	名望 +6，学 +20
+786e53f5	Officers' Loyalty +3	群臣忠诚 +3
+d061c209	Keep the elephant with the army so that the troops grow used to it	留象于军中，使士卒熟悉
+f280653d	Attack strength +3% for twenty seasons	二十季内进攻战力 +3%
+bc0460dd	Keep it in the park for the people to see	置于苑中，供百姓观看
+73f6c3d9	Used to Elephants	习见巨象
+2d459c63	His young son Cao Chong weighed an elephant with a boat	幼子曹冲以舟称象
+2a92708a	Embassies at Court	重译来朝
+53f0afe9	At the New Year assembly the envoys of {0} attended on the same day, speaking through several interpreters in turn. Not since the Yongyuan era have so many embassies come at once.	正旦朝会，{0}的使者同日入朝，须经数重翻译方能相通。永元以后，未有诸国使节同至之例。
+7b6394da	Hold a grand reception with the guard on parade	陈列仪仗，大会诸国
+4a24eaff	Coin −100	钱 −100
+735b0bc4	Prestige +16, Favor +8 with them all	名望 +16，诸国好感 +8
+3cae80f1	The neighbors take alarm; Threat +6	邻国戒惧，威胁 +6
+b385e381	Open the markets for three days	开市三日
+4a38e99d	Favor +15 with them all, Coin +5% for eight seasons	诸国好感 +15，八季内钱 +5%
+2dbd060a	Receive them simply and send them home with silk	从简接待，各赐束帛送还
+984a0854	Legitimacy +8	大义 +8
+4b26286a	Favor +5 with them all	诸国好感 +5
+6d68d520	Trade with All Nations	诸国互市
+045b2d39	Embassies from several foreign countries attended the New Year assembly of {0}.	{0}正旦朝会，外国使者数国同至。
+377588a5	Horses +{0}	马 +{0}
+130096a4	Coin +{0}	钱 +{0}
+5949f1ec	Manpower +{0}	兵员 +{0}
+c9fc7956	Support +{0} in every commandery	各郡民心 +{0}

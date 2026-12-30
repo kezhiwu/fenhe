@@ -1,0 +1,112 @@
+aa49113b	Without a Base	失去据点
+1fb97ea8	{0}Our army of {1} men holds no city. Advisers suggest taking service with another lord for a time, borrowing a town to support the troops and waiting for an opportunity. {2}	{0}本方现有兵马{1}人，未据有任何城邑。左右建议暂时依附一方诸侯，借城养兵，等待时机。{2}
+843924dc	Every city has been lost.	城池尽失，
+95c8cf55	The following are willing to take us in:	下列势力愿意收留：
+99449d83	No one is willing to take us in at present.	目前尚无势力愿意收留。
+70efd94d	Go to {0}	投奔{0}
+beeaa542	Lend {0} as quarters	借予{0}屯驻
+fd5b3397	Quartered with the host's army; no town is lent for now	随军安置，暂不借城
+3b2e2df5	Enter its service and carry out its assignments	依附该势力，承担其委派的任务
+b0138851	Remain independent and take a city	不依附他人，自行夺取城邑
+13b784e0	The army may cross neutral land and forage on the way	行军途中可借道并就地取粮
+51f0012f	Taking or winning over any city without a master provides a base	攻下或招抚一处无主之城，即可立足
+d28b0bb1	The question will be raised again in a year	一年后可重新决定
+b418fe5f	Recruiting at Home	乡里募兵
+750bd978	We hold no city yet and have only {0} battalions. Young men of the district are willing to enlist, two horse dealers are ready to discuss funding, and former fellow students have written.	本方尚无城邑，兵力仅{0}营。乡里青年有意从军，两名贩马商人愿意商谈资助，旧日同窗亦来信问候。
+93da047a	Spend our own money on volunteers	出资招募乡勇
+eea61116	Coin −40; main body +2 battalions of foot	钱 −40，主力加步卒 2 营
+06c48541	Morale +10	士气 +10
+173db7c6	Ask the horse dealers for funds	请马商资助
+4e574afb	Coin +90, Horses +3, half a battalion of cavalry	钱 +90，马 +3，骑兵半营
+c5f9a9c7	Under an obligation: Prestige −2	欠下人情：名望 −2
+13a5b38d	Visit notables and old friends	拜访名士旧友
+60681b22	Prestige +6, Legitimacy +3, Grain +50	名望 +6，大义 +3，粮 +50
+6fd2c0f3	Someone may offer to serve	可能有人前来投效
+cd453b2b	{0} has joined {1}	{0}前来投效{1}
+57db2925	a lieutenant	部将
+8525dcba	A clerk	属吏
+8d90ee74	Assignment: Bandits	委派：讨伐山贼
+fd3279a5	Several thousand bandits are at large in the territory of {0}, robbing merchants. They have burned two post stations, and we have been assigned to suppress them.	{0}境内有山贼数千，劫掠商旅，焚毁两处乡亭，委派本方出兵讨伐。
+efa10cbf	Send {0} with the troops	派{0}领兵进剿
+a85185c9	Slight losses	兵力略有损失
+9741797e	Money and grain captured, Prestige +6	缴获钱粮各一份，名望 +6
+56c4ac34	Host's trust +10	宾主之谊 +10
+356a81a6	Ask for supplies before marching	先取得粮饷再出兵
+f045a3e3	The host provides 60 Grain and 40 Coin	主人拨给粮 60、钱 40
+75606186	Host's trust +3	宾主之谊 +3
+6ded1baf	Accept the leader's surrender and enlist the band	招降贼首，编入本部
+622eb308	Legitimacy −3, Manpower +2 battalions	大义 −3，兵员 +2 营
+7e7f93ae	Host's trust −5	宾主之谊 −5
+265672c0	Decline for lack of troops	以兵少为由推辞
+0e5219f2	Host's trust −12	宾主之谊 −12
+c134b6a7	Assignment: Grain	委派：筹措军粮
+6bc840e3	The army of {0} is short of grain, and we have been assigned to raise some locally, to be repaid after the harvest. The great families plead a poor year, though their granaries are not empty.	{0}军中缺粮，委派本方就近筹措，约定秋后归还。当地大户以歉收为由推托，实际仍有存粮。
+4f2a9d19	Send {0} to appeal to each family	派{0}逐户劝募
+438e73a1	Grain for both the host and ourselves	主人与本方各得粮一份
+edfcd3d0	Host's trust +8	宾主之谊 +8
+250fc766	Supply it from our own stores	由本方存粮支应
+b65dc465	Grain −60	粮 −60
+309a3bb8	Host's trust +16, Prestige +3	宾主之谊 +16，名望 +3
+4880f54c	Send soldiers and take it	派兵强征
+608194c6	90 Grain for us, Host's trust +4	本方得粮 90，宾主之谊 +4
+e263857b	Legitimacy −5; Support −12 where the army is quartered	大义 −5，驻地民心 −12
+e97cfe29	Assignment: Border Duty	委派：戍守边境
+09afc3a8	Cavalry of {0} has been raiding for days. {1} has assigned us to the most forward position, so that the guest army bears the defense.	{0}的骑兵连日袭扰，{1}委派本方移驻最前沿，以客军承担防御。
+0cf26e48	Move forward and fortify the position	移驻前沿，立栅固守
+a99483d0	10% of the troops are lost	兵力损失一成
+b94d4d0c	Prestige +8, host's trust +12	名望 +8，宾主之谊 +12
+3f892e9d	Morale +5 across the army	全军士气 +5
+9016e75b	Hold the town and train the troops	据城防守，整训士卒
+351b7e98	Morale +15 across the army	全军士气 +15
+d3da39d4	Host's trust −3	宾主之谊 −3
+94f5543c	Advise the host to seek peace	建议主人遣使求和
+5d29cfb3	40% chance: the two sides cease fighting (requires an officer with high WIT or POL)	四成可能：两方停战（须有谋或政出众的部下）
+3c733026	On failure: Host's trust −8	若失败，宾主之谊 −8
+c11aa5f8	the neighboring commandery	邻郡
+77db2052	Assignment: Embassy	委派：出使邻国
+56575204	{0} wishes to improve relations with {1} and has assigned us to lead the embassy. The gifts are ready.	{0}有意与{1}修好，委派本方代为出使，礼物已经备妥。
+3c99a6f6	Work for the host's interests	全力促成主人与该国修好
+e4837dc6	Favor between the host and {0} +20	主人与{0}好感 +20
+b06fc7f4	Host's trust +8, Prestige +3	宾主之谊 +8，名望 +3
+52bc186c	Use the occasion to make our own contacts	借机为本方结交该国
+10acc0b7	Our Favor with {0} +25	本方与{0}好感 +25
+08a73498	Host's trust −2	宾主之谊 −2
+24a35f57	Decline	推辞
+9dc09e9e	Host's trust −8	宾主之谊 −8
+c40ec375	The Host's Suspicion	主人起疑
+0d6fd7ac	Our troops are well treated, and local men of standing are joining us. {0} has warned {1} that a guest army with such support should be guarded against.	本方军中待遇宽厚，附近豪杰陆续前来投效。{0}向{1}进言，称客军深得人心，应早作防备。
+3c2969bb	Explain in person and offer to reduce the army	当面说明，主动裁减兵力
+378a113f	Army −1 battalion	兵马 −1 营
+da83a84e	Host's trust +12	宾主之谊 +12
+abf5864c	Send the accuser generous gifts	厚赠进言者
+aa664611	Host's trust +7	宾主之谊 +7
+238c4c23	Secretly befriend disaffected officials in the city	暗中结交城中失意官员
+fe0ac02b	Agents in place: +15% to a later attempt to take over the host's territory	安置内应：日后夺取主人基业的胜算 +15%
+045b01c9	{0} suppresses the bandits for {1}	{0}为{1}平定山贼
+64528d84	{0} mediates, and {1} and {2} cease fighting	{0}居中斡旋，{1}与{2}停战
+57079b56	A Province Entrusted	托以州事
+ce3b563a	{0} is gravely ill, believes that his sons cannot hold what he has built, and asks us to take charge after his death. His old followers are divided.	{0}病重，表示诸子难以守住基业，希望本方在其身后代理政务。其旧部对此反应不一。
+a4675810	Decline and offer to support his son	辞谢，愿辅佐其子
+344c21c0	Prestige +15, Legitimacy +10	名望 +15，大义 +10
+41004020	Host's trust +20; the host adds two battalions to our army	宾主之谊 +20，主人增拨兵力两营
+f90e98e7	Accept and administer the nearby cities	接受委托，代理附近诸城
+ca32e2cd	Gain every city in the commandery where we are stationed	获得驻地所在郡的全部城邑
+96a2970f	The other cities pass to his son, and some of the old followers object	其余城邑由其子继承，部分旧部不服
+eb7a207f	Ask for a written pledge and settle the matter later	要求立下文书，日后再议
+728afa0d	Gain a claim on the commandery of his capital	获得其治所所在郡的宣称
+40951ab1	Host's trust −10	宾主之谊 −10
+e0a753ff	{0} entrusts {1} to {2}	{0}以{1}托付{2}
+86f3da79	{0} Comes Asking	{0}来投
+fc26c837	{0} has lost every city and has reached the border with {1} men, asking for protection. Opinion is divided. Some favor admitting them as an act of generosity; others believe that such a leader will not remain a subordinate for long.	{0}失去全部城邑，率{1}人抵达边境，请求依附。群臣意见不一：或主张收留以示仁义，或认为其人不会久居人下，收留将成后患。
+5b73fd13	Accept as a guest army	收为客军
+590ed062	{0} is lent as quarters, and the guest army helps defend the border	{0}暂借予其屯驻，由其协防边境
+a601f96f	Quartered with the army	随军安置
+78fad05a	Becomes our vassal and fights at our side	对方成为附庸，随本方作战
+e87c8a97	Keep them with the army and grant no city	随军安置，不授城邑
+b9b36e02	Becomes our vassal but is dissatisfied: Favor −10	对方成为附庸，但有所不满：好感 −10
+f402ada8	Provide money and grain and ask them to go elsewhere	资助钱粮，请其另投他方
+df5e4170	Grain −40, Coin −40	粮 −40，钱 −40
+ed29fc68	Favor +10	对方好感 +10
+b3a20dd9	Disarm them while they are weak	乘其势弱，收缴兵器
+dfd4bdaf	Gain half their troops	获得其半数兵力
+c4642c67	Legitimacy −12; their faction is dissolved	大义 −12，其势力就此解散

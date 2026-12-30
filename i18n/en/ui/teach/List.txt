@@ -1,0 +1,5 @@
+17d27a20	In progress, step {0}	进行中，第 {0} 步
+e3fda2cc	{0} lessons, to be taken in order or one at a time. Each starts from a prepared position and does not affect saved campaigns.	共{0}课，可依次学习，亦可单独选择。各课均从预设局面开始，不影响正式存档。
+10b83831	Completed {0}/{1}	已完成 {0}/{1}
+6b9cb7cc	Basic Lessons	基础课目
+10772775	Advanced Lessons	进阶课目

@@ -1,0 +1,31 @@
+5934d192	Defender	守方
+3013ef24	Terrain ({0})	地形（{0}）
+d12982e6	Walls level {0}	城墙 {0} 级
+4ac26cce	Pass	关隘
+47c2e076	Fortified camp	营垒
+0493fb53	Defender's statecraft and ideals	守方方略理念
+a3a2ff49	Crossing the {0} ({1} is skilled on water)	渡{0}（{1}善水战）
+114a0874	Crossing the {0}	渡{0}
+09ecc79d	{0} is skilled on water	{0}善水战
+0ae00bd0	{0}'s valor	{0}勇猛
+fbe6181b	{0} excels in defense	{0}善守
+5ff9ab21	The attackers know the mountains	攻方习于山地
+092e5791	The defenders know the mountains	守方习于山地
+4ea84f4a	Attacker's statecraft and ideals	攻方方略理念
+a00822ed	Strategist {0}	军师{0}
+38a0548b	A rabble	乌合之众
+f7c5af28	Strange land and water	水土不服
+2281068b	Attacker short of grain	攻方缺粮
+9c15c802	Defender short of grain	守方缺粮
+f244015f	Encircled	围困
+c37d8935	{0} defeated {2} at {1}; {3} broke out and escaped	{0}于{1}击败{2}，{3}突围走脱
+22e04e5f	{0} slew {2} on the field at {1}	{0}于{1}阵斩{2}
+f26ed6e2	Fell in battle	阵亡
+cc0ff9c7	{0} took {1}{2}	{0}攻下{1}{2}
+b376d6de	 (formerly of {0})	（原属{0}）
+d171ef49	{0} moved its seat to {1}	{0}迁治所于{1}
+a70384f5	{0} was defeated and taken by {1}	{0}兵败被{1}所擒
+6ba0a2a0	The house of {0} has fallen	{0}势力覆灭
+2c770109	Not our commandery	不是本方的郡
+fea39c20	This commandery has already raised its quota this season	本郡本季已征满
+67eb90e5	Under siege	被围攻中

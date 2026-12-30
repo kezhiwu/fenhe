@@ -1,4 +1,4 @@
-// 同一类国家都会遇上的事。写法见 engine/abroad/tales.ts。
+// 同一类国家都会遇上的事。写法见 engine/tales/abroad.ts。
 export const CULT_TALES = `
 r*:shangren ?t1 %12 *26 | 远方商人
 一支商队历时一年余抵达{都}。领队的商人沿途经过多国，熟悉各地王位更替、道路安危与物价行情。

@@ -1,18 +1,21 @@
 import { describe, expect, it } from 'vitest';
-import { endTurn, mutate, newGame } from '../src/engine/game';
-import { graph } from '../src/engine/map';
-import { applyEconomy, buildOptions, enqueue } from '../src/engine/econ';
-import { resolveMilitary } from '../src/engine/war';
+import { mutate, season } from './help';
 import { SITES } from '../src/data/sites';
-import { allied, char, county } from '../src/engine/util';
-import { kill } from '../src/engine/life';
-import { canDeclare } from '../src/engine/diplo';
-import { RULES } from '../src/engine/rules';
-import type { GameState } from '../src/engine/types';
+import { addArmy, keepArmies } from '../src/engine/core/armies';
+import { RULES } from '../src/engine/core/rules';
+import type { GameState } from '../src/engine/core/types';
+import { allied, char, county } from '../src/engine/core/util';
+import { graph } from '../src/engine/world/map';
+import { buildOptions, enqueue } from '../src/engine/econ/build';
+import { townTick } from '../src/engine/econ/econ';
+import { kill } from '../src/engine/people/life';
+import { canDeclare } from '../src/engine/realm/diplo';
+import { tickDay } from '../src/engine/game/clock';
+import { newGame } from '../src/engine/game/start';
 
 const play = (player: string, seed: number, turns = 99): GameState => {
   let st = newGame({ player, seed, aiAll: true });
-  for (let i = 0; i < turns && !st.over; i++) st = endTurn(st, { aiAll: true });
+  for (let i = 0; i < turns && !st.over; i++) st = season(st, { aiAll: true });
   return st;
 };
 
@@ -46,7 +49,7 @@ describe('整局', () => {
     it(`扮演${player === 'cao' ? '曹操' : '袁绍'}跑 80 季，状态始终合法`, () => {
       let st = newGame({ player, seed: 42, aiAll: true });
       for (let i = 0; i < 80 && !st.over; i++) {
-        st = endTurn(st, { aiAll: true });
+        st = season(st, { aiAll: true });
         for (const f of Object.values(st.facs)) {
           for (const k of ['grain', 'coin', 'manpower', 'iron', 'horse', 'sci', 'prestige', 'legit'] as const) {
             expect(Number.isFinite(f[k]), `${f.id}.${k} T${st.turn}`).toBe(true);
@@ -74,7 +77,7 @@ describe('整局', () => {
   }
   it('跑满 80 年（到 280 年冬）能正常结束', () => {
     let st = newGame({ player: 'liubei', seed: 9, aiAll: true });
-    while (!st.over) st = endTurn(st, { aiAll: true });
+    while (!st.over) st = season(st, { aiAll: true });
     expect(st.turn).toBeLessThanOrEqual(RULES.maxTurn + 1);
     expect(st.over.title.length).toBeGreaterThan(0);
   }, 120000);
@@ -92,7 +95,7 @@ describe('人物与爵位', () => {
   it('人物到了年份会登场', () => {
     let st = newGame({ player: 'cao', seed: 12, aiAll: true });
     expect(char(st, 'zhugeliang')?.status).toBe('unborn');
-    for (let i = 0; i < 40; i++) st = endTurn(st, { aiAll: true });
+    for (let i = 0; i < 40; i++) st = season(st, { aiAll: true });
     expect(char(st, 'zhugeliang')?.status).not.toBe('unborn');
   });
   it('附庸与宗主互为盟友，附庸不能自行宣战', () => {
@@ -115,7 +118,7 @@ describe('土地开发', () => {
       const c = county(s, 'chenliu');
       c.queue = [];
       expect(enqueue(s, c, op!.target)).toBe(true);
-      for (let i = 0; i < 12 && c.queue.length; i++) applyEconomy(s, 'cao');
+      for (let i = 0; i < 12 && c.queue.length; i++) townTick(s, c);
     });
     expect(county(st, 'chenliu').tiles[tile].lvl).toBe(before + 1);
   });
@@ -128,15 +131,11 @@ describe('战斗', () => {
     const target = st.counties.find((c) => c.owner === 'yuan' && (adj.get(c.id) ?? []).some((n) => county(st, n).owner === 'cao'))!;
     const from = (adj.get(target.id) ?? []).find((n) => county(st, n).owner === 'cao')!;
     st = mutate(st, (s) => {
-      s.armies = s.armies.filter((a) => a.loc !== target.id);
+      keepArmies(s, (a) => a.loc !== target.id);
       const t = county(s, target.id);
       t.blds.walls = 0;
-      s.armies.push({ id: 'test', fac: 'cao', inf: 40, cav: 10, arc: 10, morale: 100, loc: from, order: { k: 'attack', to: target.id } });
-      for (let i = 0; i < 6 && county(s, target.id).owner !== 'cao'; i++) {
-        const a = s.armies.find((x) => x.id === 'test');
-        if (a && a.loc !== target.id) a.order = { k: 'attack', to: target.id };
-        resolveMilitary(s);
-      }
+      addArmy(s, { id: 'test', fac: 'cao', inf: 40, cav: 10, arc: 10, morale: 100, loc: from, order: { k: 'attack', to: target.id } });
+      for (let i = 0; i < 120 && county(s, target.id).owner !== 'cao'; i++) tickDay(s, { ask: false });
     });
     expect(county(st, target.id).owner).toBe('cao');
   });

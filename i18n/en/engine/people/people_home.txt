@@ -1,0 +1,329 @@
+230eb72c	A Daughter Is Born	弄瓦之喜
+6f7af0e6	A Son Is Born	弄璋之喜
+51fa07a2	{0} has given birth to {1}. {2}{3} is to choose a name.	{0}平安诞下一{1}。{2}请{3}为其取名。
+b72101a2	The lady	夫人
+2fe7d011	a daughter	名女婴
+2ed2972f	a son	名男婴
+b4ce3680	This is the ruler's first child.	这是主公的首名子女。
+4627014d	Name the child “{0}”	取名“{0}”
+6548bd82	Friendship with {0} +10	{0}交情 +10
+333f247a	A Birth in the Family	家中有喜
+a599a545	Abilities and temper are influenced by the parents	子女的能力与性情受父母影响
+a1d74769	the same	同上
+4fd5c938	A New Wife	纳室
+659614d1	The Wedding	亲迎
+bec256dc	{0} and {1} are to be married. {2}The scale of the wedding must be decided.	{0}与{1}成婚。{2}婚礼的规格有待决定。
+cfaa1b39	{0} has sent a large escort with the bride.	{0}派出大队车马送亲。
+7691b097	Her family	娘家
+44e4ab77	Hold a three-day banquet	大宴宾客三日
+375c3069	Prestige +{0}	名望 +{0}
+66f7ee99	Officers' Loyalty +3	部下忠诚 +3
+a73b106c	Friendship with {0} +12	{0}交情 +12
+22ad0742	Keep it simple and give the savings to the district	从简行礼，余财分赠乡里
+928e8779	Legitimacy +3, Support +5 in the seat of government	大义 +3，治所民心 +5
+d9f31f78	Friendship with {0} +{1}	{0}交情 +{1}
+fa39bbe6	Invite only close relatives	仅邀请两家至亲
+8fb05e63	No cost	无须花费
+1459e46f	Friendship +10 with relatives on both sides	两家亲属交情 +10
+dab443a6	{0} has {1}, named {2}	{0}得{1}，取名{2}
+4933bfda	A grand wedding	婚礼隆重
+db3a9cc0	Met at the wedding	婚宴相识
+430c48ad	A Daughter Comes of Age	女儿成年
+3c486572	{0} has come of age. Temper: {1}. {2}. The ruler must decide on her future.	{0}已经成年，性情{1}，{2}。主公须为其安排前程。
+7a23e8ec	Skilled with horse and bow	善于骑射
+42a9ceba	Quick in debate and well informed	善于言谈，见识出众
+4c9ea03d	Manages the household accounts with care	善于理财，掌管府中用度
+95a02e32	Kind and well liked by the household	待人温厚，颇得众心
+21b99a67	Hire a tutor in the classics and administration	延请名师，教以经史与政务
+7aad24da	{0}: Guile +2, Governance +2	{0}谋 +2、政 +2
+30e10c44	Coin −20	钱 −20
+fe17c8d7	Allow her to serve with the army	准其从军历练
+cc5d0d3b	{0} CMD +2, VAL +2; she may now command troops and govern	{0}统 +2，武 +2，此后可领兵并出任郡守
+0a36e132	Legitimacy −3, Scholar-Gentry Favor −5	大义 −3，士族好感 −5
+fcd202a4	Arrange a marriage for her	为其议婚
+9a34a262	Choose a husband for her on the Household page	可在“家室”页为其选择夫家
+56bda630	Friendship with {0} +5	{0}交情 +5
+5ecc80f1	Keep her at home for now	暂留家中
+4aa5cfe1	Allowed to study	获准读书
+e040e5b7	Kept at home	留居家中
+e72b96fa	Her marriage was arranged with care	婚事受主公关照
+74a1b545	{0} behaved strangely at the banquet and should be watched.	{0}在宴席上言行有异，应加留意。
+628d0de4	A maid from {0} has heard from home that the price of rice has risen three times in a month and that order is breaking down.	身边侍女为{0}人，据其家信，当地米价一月之内三度上涨，治安恶化。
+34905f29	{0} is talented but has long been left idle, and should be given a post.	{0}才干出众而长期闲置，应予任用。
+e0abbda5	Private Advice	夫人进言
+499a4ae7	{0} has offered the ruler advice: {1}	{0}向主公进言：{1}
+7a4d8827	Accept the advice	采纳建言
+d463f8e0	Reward {0}: Coin −25, Loyalty +15	厚待{0}：钱 −25，忠诚 +15
+befabb74	Open the barns and sell cheaply: Grain −30, Support +18 in {0}	开仓平粜：粮 −30，{0}民心 +18
+6b2e41e4	Send for {0}: Loyalty +12	召见{0}：忠诚 +12
+b2091731	Friendship with {0} −5	{0}交情 −5
+9bba1164	Rebuke her for interfering in politics	斥其干预政事
+855e3165	Friendship with {0} {1}	{0}交情 {1}
+1e58bebc	Scholar-Gentry Favor +4	士族好感 +4
+605633a8	Advice taken	建言获采纳
+19dd9380	Advice ignored	建言未获采纳
+48be108d	Rebuked in person	当面斥责
+03cd6140	father	父亲
+8cddefd1	elder brother	兄长
+59cf40c1	A Request for a Relative	为家人求官
+c63f0ead	{0} asks for the promotion of her {1} {2}, who has served for years without advancement.	{0}请求主公提拔其{1}{2}，称其任职多年，至今未获晋升。
+957300ee	relative	亲属
+05ba7c39	Grant the rank of general	授予将军号
+3acfe87f	{0} is promoted: Loyalty +15, lasting +15	{0}升任：忠诚 +15，长期 +15
+2b3f8478	Prestige −8; some veterans object	名望 −8；部分老将不满
+9868bc41	Give gold and silk but no office	赐予金帛，暂不授官
+d34989ce	Coin −30	钱 −30
+b022c49d	{0}: Loyalty +6	{0}忠诚 +6
+71e597d4	Refuse; office is given for merit	授官以功绩为准，不予批准
+82e608f9	Legitimacy +3, Military Houses Favor +6	大义 +3，将门好感 +6
+8246706c	Friendship with {0} −12; {1}: Loyalty −8	{0}交情 −12，{1}忠诚 −8
+7a9de4b7	A relative promoted	家人获得提拔
+529b7edd	Promoted through marriage ties	因姻亲晋升
+db28da3d	A relative passed over	家人未获任用
+aefc6e6f	War with Her Family	姻亲交战
+e29c889d	We are at war with {0}, and the family of {1} is on the enemy side. She asks how her relatives will be treated.	本方与{0}交战，{1}的娘家在敌方一侧。其请求主公说明日后对其家人的处置。
+9b15828a	Truce with {0} for 4 seasons	与{0}停战 4 季
+7c2a0e1b	Prestige −10, Military Houses Favor −6	名望 −10，将门好感 −6
+2cd961f8	Friendship with {0} +30	{0}交情 +30
+6f03ae02	Promise that her family will not be harmed	承诺保全其家人
+4a6b225b	Breaking the promise later will badly damage the friendship	日后违背承诺，交情将大幅下降
+a700142b	Send her back to her family	送其返回娘家
+be50d6b1	{0} returns to her family, and the marriage is dissolved	{0}返回娘家，婚姻解除
+c57d1e7a	Favor with {0} +15	与{0}好感 +15
+c02a967a	Refuse to answer	拒绝答复
+01a27e5d	Friendship with {0} −25	{0}交情 −25
+c5927fcb	A war ended for her sake	主公为其停战
+578fd556	{0} has ceased fighting {2} for the sake of {1}	{0}因{1}之故，与{2}停战
+3c9584a6	A promise to spare her family	承诺保全家人
+38f6d8da	Sent home because of the war	因两家交战送归娘家
+55a3bbab	{0} has returned to her family	{0}返回娘家
+56688a71	Disregarded the safety of her family	不顾其家人安危
+0d680c46	The Question of the Heir	嫡庶之争
+275761d6	{0} has asked that {1} be named heir, and {2} has made the same request for {3}. The succession is undecided, and officers are beginning to take sides.	{0}请求立{1}为嗣，{2}则为{3}提出同样请求。储位未定，部下已开始各附一方。
+3b26f56f	Name {0}, by precedence	立{0}，以定名分
+7133ea3b	{0} is heir	{0}为储
+2997c9ed	Scholar-Gentry Favor +6, Legitimacy +2	士族好感 +6，大义 +2
+8098af63	Friendship with {0} −20	{0}交情 −20
+fa6ea5d6	Name {0}, by ability	立{0}，以才为准
+bbb45f74	Military Houses Favor +5, Scholar-Gentry Favor −8	将门好感 +5，士族好感 −8
+ff217b1d	Friendship with {0} −30	{0}交情 −30
+7b1f4ee0	The children are young; postpone the decision	子嗣尚幼，暂缓决定
+45d6eba0	Friendship with both ladies −8	两位夫人交情各 −8
+63717fc5	The officers continue to wait and see	部下继续观望
+ee09b1d5	The succession left undecided	储位久悬未决
+aa0285f6	Her son named heir	其子立为嗣
+c92bf990	Her son passed over	其子未获立
+077cf4ad	Lost the place of heir	嗣位被夺
+42fb80d1	Rivals for the succession	争夺嗣位
+7d0b65cf	{0} names {1} as heir	{0}立{1}为嗣
+fd8dea1d	A Quarrel in the Household	夫人失和
+3bbf33f7	{0} and {1} are quarreling over a bolt of Shu brocade, and the steward asks the ruler to decide.	{0}与{1}为一匹蜀锦的归属发生争执，管家请主公裁断。
+a4f8e99d	Award it to {0}	判给{0}
+ca527f48	Friendship with {0} +10, with {1} −12	{0}交情 +10，{1}交情 −12
+e029c57d	Have it made into a banner and give it to neither	改作军旗，两人均不给予
+38f1b731	Morale of all armies +3	全军士气 +3
+93597767	Friendship −4 with both, but relations between them improve	两人交情各 −4，彼此关系略有缓和
+0c0e57ca	Give them separate residences and accounts	分别安置，各自管理用度
+0ba816b5	They stop quarreling over trifles	两人不再因琐事争执
+15acca42	Favored by the ruler	受主公偏爱
+c9d5fbd8	The ruler shows partiality	主公有所偏袒
+9a8c975a	The quarrel over the brocade	蜀锦之争
+99ca4861	The brocade made into a banner	以锦制旗
+a1490f09	Shared a grievance against the ruler	共同不满主公
+762b6476	Live in separate residences	各居别院
+4b90ca78	A Proposal of Marriage	他国求婚
+ed3af66d	An envoy from {0} has arrived with gifts to propose a marriage. {1} asks for the hand of {2}{3}. {4} has not yet expressed a view.	{0}遣使携礼前来，{1}求娶{2}{3}。{4}本人尚未表态。
+89a105bb	{0} personally	{0}亲自
+695327a9	{0}, on behalf of his {1} {2},	为{0}之{1}{2}
+5949e2ee	Accept the proposal	应允婚事
+8a2b482f	Kin by marriage to {0}, Favor +30	与{0}结为姻亲，好感 +30
+5a35d195	{0} marries into {1}	{0}嫁往{1}
+510acc61	Accept the bride-price: Coin +60	收聘礼：钱 +60
+fa568f07	Ask what she herself wishes	征询其本人意愿
+ac789cb8	If {0} agrees, the effects are as above	若{0}本人同意，效果同上一项
+f76ef41f	Friendship with her +10	她交情 +10
+590dbfe7	Decline politely	婉辞
+8d3dd733	Favor with {0} −8	与{0}好感 −8
+9a6d45f6	Was asked for her own wishes	征询过本人意愿
+6ef5e901	{0} has agreed	{0}表示同意
+b79864f7	{0} does not wish to leave home	{0}不愿远嫁
+ff69bfbf	Not married away	婚事未成，留居家中
+6f8e7c3a	Married far from home	被许配远方
+7ab894d9	{0} marries {1}, and the two houses are now kin	{0}嫁予{1}，两家结为姻亲
+e0598a6b	In Mourning	悼亡
+87e3d7f8	{0} has died of illness. {1}{2} is to decide on the funeral.	{0}病逝。{1}葬礼规格由{2}决定。
+e0925ae1	Her last request was that {0}, still a child, be cared for.	临终前请求照顾年幼的{0}。
+903f0b7c	She and the ruler had lived in harmony.	生前与主公相处和睦。
+cca2348d	Bury her with full honors and suspend banquets for three months	以礼厚葬，停止宴乐三月
+99285902	Coin −40	钱 −40
+fdf5e6d7	Legitimacy +5, Prestige +4	大义 +5，名望 +4
+e21d9379	Friendship +15 with her children	其子女交情 +15
+c0d57876	Follow her wish for a simple burial	遵其遗愿，从简安葬
+43a93fa0	Her mother buried with honors	厚葬其母
+926a8fce	Lost {0}	丧{0}
+18cf93fb	The Lady on the Walls	夫人登城
+675078ed	While the ruler is away with the army, {0} is besieging {1}. {2} has put on armor, is carrying arrows to the defenders on the wall and refuses to leave the city.	主公领兵在外，{0}围攻{1}。{2}披甲登城，亲自为守军运送箭矢，拒绝出城避难。
+b077ef64	Entrust the defense to her	委托夫人主持守城
+54163b66	The defense of {0} is strengthened: siege progress −30%	{0}城防加强：围城进度减少三成
+58ffff5a	Bond with {0} +15, renown +4	{0}交情 +15，名望 +4
+1f4ce2d0	Reward the garrison from the treasury	动用府库犒赏守军
+ef01580a	Coin −50	钱 −50
+6bba4f57	Siege progress at {0} is halved, Support +12	{0}围城进度减半，民心 +12
+e3fb4347	Send picked men to bring her out of the city	派精锐护送夫人出城
+6a7c5175	Bond with {0} +6	{0}交情 +6
+e2454fb7	The people of {0} −12	{0}民心 −12
+409b8fc0	Entrusted with the defense	受托主持守城
+3853a614	Took to the walls in armor during the siege of {0}	{0}被围，披甲登城
+3fef3190	Brought safely out of the city	被护送出城
+fefc8d6f	After the City Fell	城破之后
+1fafe530	Order has been restored in the city. Soldiers have found {0}{1} in the residence. {2}The ruler must decide what is to be done.	城中秩序恢复后，士兵在内府发现{0}{1}，{2}请主公决定如何安置。
+1df940a4	, of the family of {0}	，出自{0}
+78fb36e5	She belongs to the household of {0}.	其为{0}的家眷，
+486ab3aa	Return her to her family with courtesy	以礼送归本家
+e567b5c8	Legitimacy +5, Scholar-Gentry Favor +6	大义 +5，士族好感 +6
+51bcf133	Prestige +4	名望 +4
+d754d9ce	Settle her in the city with a house and an allowance	拨给宅第衣食，安置于城中
+083bcb09	{0} stays in our territory and may marry later	{0}留居治下，此后可议婚
+19d01d22	Friendship with {0} +15	{0}交情 +15
+3522dc2f	Marry her to a deserving general	许配予有功将领
+0519bafa	Loyalty +20 for the unmarried general with the most merit	战功最高的未婚将领忠诚 +20
+adf538f6	Friendship with {0} −15, Scholar-Gentry Favor −6	{0}交情 −15，士族好感 −6
+9f25ed6d	No suitable officer	部下没有合适人选
+e1fa778c	Treated with courtesy after the city fell	城破后以礼相待
+5b7094ef	Provided for after the city fell	城破后妥善安置
+15561b9e	Married into a great family	与名门结亲
+bb373283	Given away as a reward	被许配为赏
+3e1d2007	The Return of Cai Yan	文姬归汉
+69f0708a	Cai Yan, the daughter of Cai Yong, was carried off during the wars and has lived among the Southern Xiongnu for twelve years, where she has two sons. Cai Yong left no heir, and {0} wishes to ransom her. The Southern Xiongnu will accept gold and jade but insist that the children stay.	蔡邕之女蔡琰在战乱中流落南匈奴，居留十二年，已生二子。{0}念蔡邕无嗣，有意将其赎回。南匈奴同意以金璧交换，但要求留下其子。
+daf2cd53	Send an envoy with gold and jade to ransom her	遣使以金璧赎回
+11e42ca5	Coin −60	钱 −60
+6d11614f	Cai Yan returns, stays in our territory and may marry later	蔡琰归来，留居治下，此后可议婚
+08f5763f	Prestige +12, Scholar-Gentry Favor +12, Learning +40	名望 +12，士族好感 +12，学 +40
+314a1e20	Ransom her together with her two sons	连同二子一并赎回
+bc090243	Coin −160	钱 −160
+cb28ee2f	As above, Friendship +40 with Cai Yan	同上，蔡琰交情 +40
+0707fb4d	Southern Xiongnu Favor −10	南匈奴好感 −10
+2c1f1ad9	Leave matters as they are	不予赎回，维持现状
+788b6f1e	Returned from the Southern Xiongnu; can write out from memory more than four hundred works from her father's library	自南匈奴归汉，能默写亡父藏书四百余篇
+9c47ba6e	Ransomed together with her sons	母子一同赎回
+68ef5dce	Ransomed and brought home	被赎回归汉
+5bb4efae	Returned from the Southern Xiongnu	自南匈奴归汉
+3d99402e	{0} has ransomed Cai Yan from the Southern Xiongnu with gold and jade	{0}以金璧自南匈奴赎回蔡琰
+9e80b468	A Dispute over Merit	两将争功
+fc59404b	After the recent victory both {0} and {1} claim that their own troops were first over the wall. Each has witnesses, and the credit remains undecided.	日前破敌，{0}与{1}均称本部率先登城，双方各有部属作证，首功归属未定。
+3f59266b	Credit {0}	记{0}首功
+3ad8c933	{0} Loyalty +12	{0}忠诚 +12
+864cb5f8	{0} Loyalty −12 and resentful of {1}	{0}忠诚 −12，对{1}怀有怨恨
+8b0173a1	Credit both equally	两人同记首功
+ac2fed22	Both: Loyalty +4	两人忠诚各 +4
+bdadbd80	Credit the soldiers who died first on the wall and support their families	首功归于先登阵亡的士卒，抚恤其家属
+c6ca4bdb	Morale of all armies +6, Legitimacy +2	全军士气 +6，大义 +2
+4257b546	Both drop their claims, and relations improve	两人放弃争执，关系缓和
+d4b467fa	Rivals for military merit	争夺军功
+35bc3895	Credited with first merit	记为首功
+cc91b493	Rewards without justice	赏罚不公
+91bfb03e	Both gave up the claim	共同放弃争功
+11e5f449	Words over Wine	席上失言
+83c5b602	At a banquet {0}, the worse for drink, accused {1} and the other civil officials of living off the generals' victories. {2} left at once.	宴席间，{0}酒后指责{1}等文官坐享武将攻城之功。{2}当即告退。
+00a7633f	Confine {0} to quarters and order an apology to {1}	令{0}闭门思过，并向{1}登门致歉
+d78324ba	{0}: Loyalty +12, friendship +12	{0}忠诚 +12，交情 +12
+6e8d9260	{0}: Loyalty −8	{0}忠诚 −8
+152f160c	Mediate and have them drink together	居中调解，命两人共饮
+4e928f66	50% chance: they are reconciled	五成可能：两人和解
+4552d67d	50% chance: both hold a grudge	五成可能：双方怀怨
+21fd1902	Treat it as drunken talk and take no action	视为酒后失言，不予追究
+c47d2d40	{0}: Loyalty −10, and bears a grudge against {1}	{0}忠诚 −10，记恨{1}
+3f538c4d	{0}: Loyalty +4	{0}忠诚 +4
+87e927c4	Apologized in person	登门致歉
+342072f2	Reconciled at a banquet	宴席和解
+db50478b	The insult at the feast	席上之辱
+a0b97407	Too lenient with the generals	纵容武将
+462030cf	A Letter from an Old Friend	故人来书
+35dd811d	{0} has handed over an unopened letter from an old friend, {1}, who now serves {2}. It says nothing of military matters but suggests dissatisfaction.	{0}呈交一封未拆的书信。来信者为其故交{1}，现在{2}任职。信中未涉军事，但流露出对现状的不满。
+47cb4ecf	Have {0} write back and invite the friend to join us	由{0}回信，劝其来投
+ed353ad2	{0}% chance: {1} enters our service	{0}% 机会：{1}来投
+7de83675	On failure: Favor with {0} −8	若失败，与{0}好感 −8
+9c6cc542	Return the letter and let the officer reply freely	归还原信，由其自行回复
+11d146e0	{0}: Loyalty +10, friendship +12	{0}忠诚 +10，交情 +12
+7b821158	Keep the letter and investigate {0} in secret	扣留信件，暗中调查{0}
+4d055a49	{0}: Loyalty −12	{0}忠诚 −12
+6f4542e5	May uncover leverage	可能查获把柄
+be73c51e	Joined after a letter from an old friend	因故交来信而投奔
+17d41bd0	Came at the invitation of {0}	应{0}之邀前来投奔
+f93e9564	{0} has left {2} to join us at the invitation of {1}	{0}应{1}之邀，离开{2}前来投奔
+a7fc1852	{0} has written back to decline	{0}回信婉拒
+fbbaf496	Trusted by the ruler	获主公信任
+7acd1f9d	Suspected of dealings with the enemy	被疑私通外敌
+78f057f9	Confirmed against {0}: {1}	查实{0}{1}
+18b32373	A Visitor at Midnight	夜半叩门
+a8880f1c	A retainer dismissed by {0} has come at night offering to sell evidence against the former master. The heading of the document reads “{1}.”	{0}门下一名被逐的宾客深夜求见，愿出售其旧主的罪证，文书首行写有“{1}”。
+3eff25ef	Buy the evidence	买下罪证
+cf11041b	Coin −25	钱 −25
+d25eee7c	Gain leverage over {0}, usable from the character page	取得{0}的把柄，可在人物页使用
+238af551	Burn it and send the man away	当场焚毁，逐走来人
+4ca7fe50	If {0} learns of it: Friendship +25	若{0}得知此事，交情 +25
+e02d9aec	Legitimacy +2	大义 +2
+cb5267b1	Hand the document to {0}	将文书交给{0}
+1ba34341	A favor is owed, Loyalty +10	对方欠下一份人情，忠诚 +10
+c531f24f	The person may also become uneasy	对方亦可能因此不安
+51c99303	Burned the document and took no action	焚毁文书，不予追究
+2b80b0bd	Returned the evidence	交还罪证
+a38adbed	The ruler knows the secret	主公知其隐情
+cffc336e	An Old Favor	偿还人情
+53a684b0	{0} has asked for an audience and recalled an old favor owed by the ruler ({1}). The reason for the request: {2}.	{0}求见，提及主公昔日所欠人情（{1}），因{2}，请求相助。
+275f875e	an aging mother hopes to see her child in high office	老母年高，希望其子获授官职
+4502e7be	floods at home have left more than a hundred relatives without food	家乡遭受水灾，宗族百余口缺粮
+8134cb5f	Give generously from the treasury	开库资助
+a8d5c956	Prestige −10, and {0} is promoted	名望 −10，{0}加官
+e5520e94	{0} Loyalty +15; the debt is settled	{0}忠诚 +15，人情就此抵消
+24d1d152	Put off the answer	暂缓答复
+b4f4dabc	{0} Loyalty −5	{0}忠诚 −5
+11a5fe19	The favor is still owed	人情仍未偿还
+76e83f9b	Refuse; public and private matters are separate	以公私有别为由拒绝
+ccb45c9e	Legitimacy +2; officers who value honor are displeased	大义 +2；性情重义的部下不满
+8a367969	Repays a favor	有恩必报
+86f0b1a9	Forgets a favor	忘恩负义
+569900d7	Heard about the matter	得知其事
+eca2fe99	Working Through Illness	抱病视事
+a03977bb	{0} has been ill for half a month but kept working every day, and collapsed at the desk last night. Only then did the family report it.	{0}患病半月，仍每日理事，昨夜昏倒于案前，其家人方才上报。
+cfab811e	Visit the sickbed in person	亲往探视
+46e452ea	Friendship with {0} +25, Loyalty +12	{0}交情 +25，忠诚 +12
+934bb0db	Loyalty +3 for officers who value honor	性情重义的部下忠诚 +3
+6f0d3f58	Search for the best physicians	遍寻名医
+0cbf1f50	{0} may live two years longer, Loyalty +8	{0}寿命可能延长两年，忠诚 +8
+754d8f6f	Grant leave to rest	准其休养
+481286e5	{0}: Loyalty −4	{0}忠诚 −4
+f8417b87	The ruler visited the sickbed	主公亲往探病
+250faea5	Visited by {0} in person during an illness	患病期间，{0}亲往探视
+119bbf69	The ruler sent physicians	主公延医诊治
+c425ee66	Kindred Spirits	知己
+23767d28	{0} and {1} have become close, working together by day and discussing strategy at night. Some at court approve; others fear a faction.	{0}与{1}近来交往密切，日间共事，夜间论兵。群臣或予称许，或担心两人结党。
+bca362bb	Commend them and send wine	予以嘉许，赐酒
+e3d7f3e9	Both: Loyalty +8, and their friendship +15	两人忠诚各 +8，彼此交情 +15
+6f387471	Post them apart to prevent a faction	分置两地，以防结党
+62106aac	Both: Loyalty −8	两人忠诚各 −8
+444289e2	Royal Kin Favor +4	宗亲外戚好感 +4
+fbdd89b2	Join their discussions	主公一同参与
+5ac02b11	Friendship +15 between the ruler and both	两人与主公交情各 +15
+6e87e2f6	My lord sent us wine	主公赐酒
+c5465de7	Posted away from a close friend	被分置两地
+f59b3aa9	Talked through the night	同席夜谈
+9c539ea1	Inspected the camp together	一同巡营
+9a32dfd9	Brought medicine in an illness	病中送药
+ce33e480	Spoke up for a reward	代为请功
+a3533ca6	Shared a meal on a snowy night	雪夜共食
+7ec1c617	Helped out at a banquet	席间代为解围
+03fffd4c	Drafted dispatches together all night	彻夜共拟军书
+f1c4b0cd	Exchanged swords	互赠佩刀
+4a05ce64	Competed for a fine horse	争夺良马
+1ee1ec1b	Fell out over wine	酒后失和
+383c5031	Overheard criticism	背后议论为对方所知
+dc0ce415	A late delivery of grain	调粮延误
+de6f052d	A dispute over precedence	争论席次
+251335fc	A disagreement over policy	意见不合
+a33014dc	A book borrowed and not returned	借书不还
+3c69ea3b	Broke the enemy side by side	并肩破敌
+56ab7d61	Close friends with {0}	与{0}引为知交
+540d3c2a	{0} and {1} are now close friends	{0}与{1}引为知交
+062ba40f	Has fallen out with {0}	与{0}结怨
+99ca10dd	{0} and {1} have quarreled and no longer speak	{0}与{1}结怨，不再往来

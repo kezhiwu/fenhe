@@ -1,8 +1,8 @@
 // 导出人物画像清单（CSV）：id、姓名、生卒、外貌要点、英文提示词，给自己生成正式立绘用
 // 用法：npx vite-node scripts/portrait-list.ts > 人物画像清单.csv
-import { newGame } from '../src/engine/game';
-import { turnOf } from '../src/engine/util';
-import { describeLook, lookOf, TRIBE_OF } from '../src/ui/portrait';
+import { turnOf } from '../src/engine/core/util';
+import { newGame } from '../src/engine/game/start';
+import { describeLook, lookOf, TRIBE_OF } from '../src/ui/art/portrait';
 
 const seen = new Map<string, { sc: string; st: ReturnType<typeof newGame>; ch: ReturnType<typeof newGame>['chars'][number] }>();
 for (const sc of ['200', '190', '184']) {

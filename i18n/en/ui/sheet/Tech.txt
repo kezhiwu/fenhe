@@ -1,0 +1,11 @@
+72168b66	 · per season	· 每季
+dbefd040	 · about	· 约
+0bdef6ee	months	个月
+dcf3d0d5	Studying “	研究「
+68ac0fc5	No statecraft chosen; Learning is accumulating	方略未定，学正在积累
+2e4ab846	Tier {0} · {1}	第{0}级 · {1} 年
+9cd082b0	Tier {0}	第{0}级
+fc053930	 · {0} Tier {1} · {2}	 · {0}第{1}级 · {2} 年 
+1c7c7992	Acquired	已得
+621da42f	{0} years ahead of its time	超前{0}年
+282de5f7	Inspiration:	鼓舞：

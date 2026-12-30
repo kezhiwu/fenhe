@@ -1,0 +1,6 @@
+1f3629c9	@skip	公元
+54bf9a69	{0} · {1} a month	{0} · 每月 {1}
+467d185e	The player's realm. Tap for an overview; for the origin of the name see [[names|Realm Names]].	本方势力。点击查看概况；名称由来见[[names|势力名]]。
+d35a7e21	Time advances day by day and can be paused at any moment. Sieges make one assault every ten days, Coin and Grain are settled at month's end, and matters of people at the end of each [[season|season]]. The codex holds every entry.	时间逐日推进，可随时暂停。攻城每十天一次，钱粮于月底结算，人事于[[season|季]]末判定。点击典籍可查阅全部词条。
+2d2208e3	The End	终局
+70824562	Menu	菜单

@@ -1,0 +1,242 @@
+c5ca3950	Resources	资源
+53c0a62f	Realm	内政
+d87b7051	Statecraft	方略
+86a53247	The Realm	天下
+2fae07e2	Each commandery first feeds its own [[pop|people]]; sixty percent of the surplus goes to the treasury and forty percent to growth. An army eats 10,000 bushels per thousand men each season, and half as much again when fighting abroad. Grain can be used for [[relief|relief]] and [[settle|settlement]], or [[trade_grain|sold]] for Coin. Stores above the limit rot; see [[storage|Storage]].	各郡[[pop|人口]]先行食用，余粮六成上缴，四成用于生息。军队每千人每季食粮一万斛，出境作战加半。粮可用于[[relief|赈济]]与[[settle|募民]]，亦可[[trade_grain|粜]]售换钱。存粮超过上限则霉坏，见[[storage|仓储]]。
+9e82b73e	Comes from the taxes and trade of the commanderies: market towns, markets, fisheries and salt works, [[goods|goods]] and [[route|trade routes]]. Spent on [[muster|raising troops]], [[upkeep|army pay]], administrators' salaries, hurrying construction, gifts, [[scheme|schemes]] and rewards for officers.	来自各郡赋税与商旅，包括市镇、市坊、渔盐、[[goods|物产]]与[[route|商路]]。用于[[muster|征兵]]、[[upkeep|军饷]]、太守俸禄、花钱赶工、赠礼、[[scheme|计策]]与赏赐人物。
+077b6270	Men available for service. They come from the population of the commanderies, with more from barracks and military farms. Every thousand soldiers raised costs a thousand Manpower, and half is returned when an army is disbanded.	可征之丁，来自各郡人口，军营与军屯另有增加。每征一千兵耗兵源一千，遣散军团时退回一半。
+972e6312	Produced by mines and forges. Every thousand [[arc|archers]] raised costs 10 Iron. Holding an iron source gives a further bonus; see [[goods|Goods]].	矿冶所出。每征一千[[arc|弓弩手]]耗铁 10。据有铁的产地另有加成，见[[goods|物产]]。
+b1df45e1	Produced by pastures and counted by the head. Every thousand [[cav|cavalry]] raised costs a thousand horses. Liang, Bing and You provinces and the lands beyond the Wall are rich in horses.	牧场所出，以匹计。每征一千[[cav|骑]]耗马一千匹。凉州、并州、幽州与塞外多马。
+7610c204	Produced by academies, commandery towns and idle hands. Used to research [[tech|statecraft]] and to learn [[idea|ideals]], both from the same pool.	由学宫、郡城与闲置人口产出。用于研究[[tech|方略]]与学习[[idea|理念]]，二者共用。
+3afabce5	Grows slightly each season, and is also gained by taking cities, winning battles and completing [[mission|missions]]. Spent to [[title|ennoble]], [[recruit|summon to office]], [[persuade|urge surrender]], [[rank|rise in rank]], move the capital and [[scheme|incite defection]]. Anything above what is needed (1,500, plus 500 for each rank) fades by 3% each season.	每季略有增长，攻城、获胜与完成[[mission|任务]]亦可获得。用于[[title|加官]]、[[recruit|征辟]]、[[persuade|劝降]]、[[rank|进位]]、迁都与[[scheme|招降]]。超出所需的部分（1500，每进一级爵位再加 500）每季消退 3%。
+90024747	The right to rule. High Legitimacy raises [[order|Support]] in every commandery and the [[loyalty|Loyalty]] of every officer. [[war|Declaring war]] without just cause, ordering a loyal servant to die and breaking a marriage tie all reduce it.	表示统治的正当性。大义高则各郡[[order|民心]]与人物[[loyalty|忠诚]]上升。无名义而[[war|宣战]]、赐死功臣、背弃姻亲均损大义。
+20970b48	Counted in people, a hundred thousand to a level. A larger population works more land and yields more tax and Manpower. Growth depends on surplus grain. Each commandery town has a limit, which is raised by building and by clearing land.	以口计，每级十万口。人口增加则耕作之地、赋税与兵源增加。人口增长依赖余粮，郡城有人口上限，可由修城与开垦提高。
+fad68033	The labor a commandery has each season, used for [[build|construction]]. It rises with population, mines, timber yards and the administrator's Politics. While a [[wonder|wonder]] is being built, laborers from every commandery help.	一郡每季可用的工力，用于[[build|营建]]。人口、矿冶、林场与太守政事均可提高。营造[[wonder|奇观]]时，各郡民夫协助施工。
+b72ebf56	From 0 to 100, moving each season toward a target value. The target depends on [[legit|Legitimacy]], the administrator, whether the land is a homeland, whether it has recently changed hands, [[policy|edicts]] and more; long-press a commandery's Support for details. Below 30, output falls sharply and rivals can [[scheme|incite defection]].	取值 0 至 100，每季向目标值变动。目标值取决于[[legit|大义]]、太守、是否故地、是否新近易手与[[policy|政令]]等，长按郡县的民心可查看明细。民心低于 30 时产出大减，敌国可用[[scheme|招降]]策反。
+c07e7562	Storage	仓储
+877f1b57	The grain limit depends on the number of commanderies held and the level of their granaries. Fifteen percent of anything above it rots each season, and 40% of anything above twice the limit. The surplus can be used for [[relief|relief]] or [[settle|settlement]], or [[trade_grain|sold]].	存粮上限取决于郡县数目与粮仓等级。超出上限的部分每季霉坏 15%，超出上限两倍的部分每季损耗 40%。余粮可用于[[relief|赈济]]、[[settle|募民]]或[[trade_grain|粜]]售。
+7da93b88	About 3,500 cash per thousand men each season. After 200 it rises every year, and again with each [[tech|statecraft]] advance beyond the twelfth; by the 260s it is more than ten times what it was at the start. The ledger shows it as “Army pay (military system ×N).”	每千人每季约 3500 钱。200 年以后逐年上涨，[[tech|方略]]超过 12 项后每多一项亦随之上涨，至 260 年代约为开局的十余倍。收支账中写作“军饷（军制 ×倍数）”。
+c6e96569	Ledger	账簿
+0c63730e	Long-press any resource on the top bar to see its seasonal income and spending: green for income, red for spending.	长按顶栏任一资源可查看每季收支明细，绿色为收入，红色为支出。
+517d8d81	Commanderies and Counties	郡与县
+793d2af3	The realm has 104 commanderies, with county towns, passes and forts beneath them. [[tribe|Tribes]] live beyond the Wall and in Nanzhong, and [[foreign|foreign realms]] lie farther away. [[governor|Administrators]] are appointed at the commandery seat and govern the whole commandery. When one side holds every place in a commandery, it is [[whole_jun|united]].	天下共 104 郡，郡下另有县城、关隘与营垒；塞外与南中有[[tribe|部族]]，更远处为[[foreign|外国]]。[[governor|太守]]于郡治任命，兼管全郡。一方据有全郡各处，即为[[whole_jun|全郡归一]]。
+03f6a02e	When the seat, county towns and passes of a commandery all belong to one side: output +10% across the commandery, Support +5.	一郡的郡治、县城与关隘均归一方所有：全郡产出 +10%，民心 +5。
+119a928c	Administrator	太守
+2f8b28ec	Appointed at the commandery seat; Politics is the ability that counts. High Politics raises output and Support across the commandery, by half as much again where there is a government office. Administrators draw a salary.	于郡治任命，以“政”为准。政事高则全郡产出与民心上升，建有官署时加成再增五成。太守领取俸禄。
+295d80d5	Capital	治所
+dbcfcae8	The seat of government, a major source of grain with a stronger garrison. The capital can be [[move_capital|moved]] in Decisions.	本方都城，为主要粮源，守备较厚。可于决议中[[move_capital|迁都]]。
+b44a85fa	Move the Capital	迁都
+67aca016	Costs 200 Prestige. The capital moves to another commandery town, whose walls rise by one level.	花费名望 200，将治所迁至其他郡城，新治所城墙提高一级。
+ea36ca6e	Plots	地块
+42bded4f	Each commandery has one city and six plots, which may be plain, river valley, hills, mountains, forest, marsh, steppe or water. The larger the population, the more plots are worked. Farmland, pastures, mines, timber yards, fisheries and salt works, market towns and military farms can be built on them, each with two or three levels.	每郡有一座城与六块地，地形分平原、河谷、丘陵、山地、林地、泽地、草原与湖海。人口越多，可耕作的地越多。地上可开垦农田、牧场、矿冶、林场、渔盐、市镇与军屯，各可升两三级。
+829ce207	Building	营建
+b44344e8	Walls, barracks, markets, granaries, academies and government offices can be built in the city, and the land around it can be cleared. Each commandery queues up to three projects, which are completed season by season with local [[prod|Works]] or hurried with Coin.	城中可修建城墙、军营、市坊、粮仓、学宫与官署，地上可开垦。每郡最多排列三项，以本地[[prod|工]]逐季建成，亦可花钱赶工。
+666e3f7b	Relief	赈济
+3c4d9780	Costs 400,000 bushels of Grain: Support +15 in the commandery.	花费粮 40万斛，本郡民心 +15。
+810768df	Settle people	募民
+2adaf4ae	Costs 800,000 bushels and 200,000 cash to settle refugees: Population +100,000 in the commandery. Once every four seasons per commandery.	花费粮 80万斛、钱 20万，招募流民屯垦，本郡人口 +10万。同一郡每四季限一次。
+4bbd9438	Selling and Buying Grain	粜籴
+edce1d79	Sell: 1,000,000 bushels for 400,000 cash. Buy: 700,000 cash for 1,000,000 bushels.	粜：粮 100万斛换钱 40万。籴：钱 70万买粮 100万斛。
+24f84be7	Great Clans	世家豪族
+cf61e66f	Five groups: the Scholar-Gentry, the Local Magnates, the Military Families, the Kin and Consorts, and the Daoist Sects, each with its own [[clout|Influence]] and [[estate_app|Favor]]. Devoted groups give bonuses, discontented ones penalties, and resentful ones cause incidents: public criticism, manors that break away, generals who leave with their troops, disloyal kinsmen and sectarian risings.	士族、豪强、将门、宗亲外戚与道门五个集团，各有[[clout|影响力]]与[[estate_app|好感]]。拥戴者提供加成，不满者带来减益，怨望者会引发事端，包括清议、据坞自立、诸将带兵出走、宗亲离心与妖道起事。
+165d5d59	Group Favor	集团好感
+6c653f2f	From −100 to 100, moving each season toward a target value. Above 30 the group is devoted, below −30 discontented, below −60 resentful. It can be rewarded (once every four seasons), leaned on (a gain at the cost of Favor) or restrained (costs Legitimacy, lowers Influence).	取值 −100 至 100，每季向目标值变动。30 以上为拥戴，−30 以下为不满，−60 以下为怨望。可施以赏赐（每四季一次）、借重（获得收益，降低好感）或抑制（损失大义，降低影响力）。
+056e650a	Influence	影响力
+c542fcfa	The influence of the five groups adds up to 100%. The greater it is, the larger the bonus when a group is devoted and the penalty when it is discontented. [[policy|Edicts]] and restraint change it.	五个集团的影响力合计为 100%。影响力越大，拥戴时加成越高，不满时减益亦越高。[[policy|政令]]与抑制可改变影响力。
+0ca89541	Edicts	政令
+3b2a14e8	There are five kinds: Land, Appointments, Revenue, Military and Teaching, with one edict in force for each. Enacting one costs Coin and takes full effect after four seasons, and it cannot be replaced for twelve. The likes and dislikes of each group are listed under [[estates|Great Clans]].	分田制、选官、财赋、兵制、教化五类，每类施行一项。推行须花钱，四季后完全生效，同类政令十二季内不得再改。各集团对政令的好恶见[[estates|世家豪族]]。
+fe0aaf7c	Salt, iron, horses, silk and copper each come from certain places. Holding one source gives a bonus: salt for Support and growth, iron for attack and Iron output, horses for cavalry and Horse output, silk for Prestige and diplomacy, copper for Coin. Each source brings in Coin every season at a price that moves with supply and demand.	盐、铁、马、丝、铜各有产地。据有一处产地即获加成：盐提高民心与人口增长，铁提高进攻与铁产出，马提高骑兵与马产出，丝提高名望与外交，铜提高钱收入。产地每季产生收入，价格随供需浮动。
+14936ffb	Places with a market can open trade routes to other places of our own or of realms we are not at war with. The limit is 1 plus the square root of the total market levels. Income depends on distance and on the markets and population at both ends. Routes to other realms carry goods they lack, give them a little over 30% of the income and improve relations. War ends a route, and it is closed in any season when enemy troops stand at the border.	有市坊的郡县可开设商路，通往本方或未交战的他方郡县。条数上限为 1 加市坊总级数的平方根。收益取决于路程、两端市坊与人口。通往他方的商路可运去对方所缺物产，对方分得三成余，并增进好感。开战即中断，敌军压境的季度停运。
+86356796	Relics exist from the start and can be restored once. Wonders that must be built require a certain year and possession of the city; there is only one of each in the realm, and it passes to whoever takes the city. The cost is paid at the start, laborers from every commandery help, and work can be hurried with Coin. If another realm finishes first, the starting payment is refunded.	古迹开局即存在，可修缮一次。营造类须达到年份并据有该城方可动工，天下仅有一座，城破后归新主。动工须先付钱，各郡民夫协助施工，可花钱赶工。若他方先行建成，退还开工费用。
+20cb2816	Auto-build	自动营建
+d4ed9c6f	When this is on, any city without a project is given one automatically, and surplus Coin is used to hurry work at the end of the season. To hand over only certain cities, choose [[tend|Entrust]] inside them.	开启后，无工程的城自动安排一项营建，季末以余钱赶工。仅需托付个别城池时，可于城中选择[[tend|托付]]。
+74d14e78	Entrusted Building	托付营建
+747092cd	The city's construction is left to its administrator, with a choice of priorities: farming, trade, war or learning. Work begins whenever nothing is being built. It uses only the city's own Works and no money from the treasury, and can be revoked at any time.	将一城的营建交由太守办理，方针可选重农、重商、备战或兴学，无工程时自行开工。仅用本城之工，不动用府库，可随时收回。
+1ebb6e15	Rank of a city	城的等第
+e3b569ef	When the total levels of cleared land and buildings and the population are high enough, a city rises one grade: waste settlement, small town, prosperous town, great town, famous city. Each grade slightly raises output and Support.	开垦与营建的总级数和人口达到要求后，城池升一等，依次为荒邑、小邑、丰邑、大邑、名都。每升一等，产出与民心略有提高。
+d6a23679	Three branches, Agriculture, Warcraft and Governance, each with twelve tiers tied to a year. Researching ahead of time costs more: +24% a year early, +200% five years early, +600% ten years early. Behind the times, it costs 5% less for each year, down to −50%. A larger realm pays more. Meeting an [[boost|inspiration]] gives −30%.	分农政、军略、治术三支，各十二级，每级对应一个年份。提前研究则费用上升：早 1 年 +24%，早 5 年 +200%，早 10 年 +600%；落后于年份则每年 −5%，最多 −50%。疆域越大，费用越高。达成[[boost|鼓舞]]条件则 −30%。
+48cb1d13	A particular condition for a statecraft advance, such as holding a certain commandery or building a number of academies. Once it is met, that advance costs 30% less.	某项方略的特定条件，如“据有某郡”“建成若干学宫”。达成后，该项方略费用 −30%。
+2e129747	Ideals	理念
+e46d92a9	An ideal slot opens at 2, 6, 10, 14, 18, 23, 28 and 33 statecraft advances. Each slot holds one school of ideals, learned one at a time with Learning. All five ideals of a school together give the school's bonus, and certain pairs of completed schools give a [[combo|pairing bonus]]. If a school is removed, what was learned is lost.	方略达到 2、6、10、14、18、23、28、33 项时，各开放一个理念槽。每槽放置一组理念，以学逐条学习；一组五条全部学成后获得组奖励，特定两组均学成后另有[[combo|组合奖励]]。撤下一组时，已学内容作废。
+04d77e48	Pairing bonus	组合奖励
+06b54ef8	A bonus for completing two schools, such as the Art of War and Mounted Archery, which give “Iron Horse Through the Line.”	两组理念均学成后获得的加成，如兵法与骑射组合为“铁骑突阵”。
+3172b317	Missions	任务
+43da7d9b	Each realm has one set of missions, arranged in volumes. Required missions, years and conditions are listed one by one, and those not yet met are shown in red; a mission can begin only when all are met. Policies and verses cost money and take time, and only one may be pursued at a time. Goals are completed as soon as their conditions are met. A crisis must be resolved before its deadline. If a condition lapses while a mission is under way, progress stops; if it can no longer be met, the mission ends and its cost is returned. Most rewards are permanent claims and permanent modifiers.	每个势力有一套任务，分卷排列。前置任务、年份与完成条件逐条列出，未满足的以红字标明；全部满足后方可推行。政策、诗作等任务需支付花费并经过所需时间，同一时间只能推行一项；目标任务在条件达成后自动完成；危机任务须在限期内达成条件。推行期间条件暂时不足，进度停止；条件已无法达成，任务中止，花费退还。奖励以永久宣称和永久修正为主。
+c5df8a63	Mutually exclusive missions	互斥任务
+94f4cedd	Only one mission of the group can be completed; the others, and all that follow from them, are then closed. They are joined on the tree by the word “or.”	同组任务只能完成一项，完成后其余任务及其后续随即关闭。以「或」字相连。
+f83c6742	Route endings and final endings	路线结局与最终结局
+6d74c95a	A route ending grants a permanent modifier; the game goes on and the last volume opens. A final ending wins the game and leads to the final record, after which play may continue.	路线结局完成后获得一项永久修正，游戏继续进行，最后一卷随即开放。最终结局完成后游戏以胜利告终，进入结算，结算后可继续经营。
+1c91c2a4	Tap a banner on the map to select the army. Neighboring places it can move to are marked green and those it can attack red; tap one to give the order. The character on the banner is the general's surname, or foot, horse or bow if there is no general.	点击地图上的军旗可选中军团，相邻可前往的郡标为绿色，可进攻的标为红色，点击即下达命令。旗上文字为主将之姓，无主将时写步、骑或弓。
+dd0cab79	Battalion	营
+5738f34d	The unit of organization: one battalion is a thousand men. Strength on the map and in panels is always given in men.	军队的编制单位，一营为千人。地图与面板上的兵力均以人数表示。
+6ee750da	Balanced in attack and defense, and the cheapest.	攻守平均，费用最低。
+1099c637	Strongest on the walls, a little weaker in attack. Each thousand men cost 10 Iron.	守城最强，进攻稍弱。每千人耗铁 10。
+e0c63523	Strongest on plains and steppe, weaker in mountains, forest and marsh. Each thousand riders cost a thousand horses.	于平原与草原冲击力最强，于山林泽地减弱。每千骑耗马一千匹。
+540fa4b0	Famous Corps	精兵
+5ef913b8	Elite units named in the histories. They require certain people, places and a good deal of money to raise, and serve within an army, where they count among its foot, horse and bow. They fight in the front rank and are worth more than the same number of ordinary soldiers. Losses are slowly replaced on our own land. More cities allow more of these units, and larger ones.	史书有载的精锐部队。须具备相应人物、地点与钱粮方可练成，编入军团并计入步、骑、弓人数。作战时位于前列，战力高于同等数量的寻常兵，伤亡后在本方地界逐渐补足。城池越多，可编练的支数与人数越多。
+f9e75df1	Formations	编制
+00f4342d	Set the number of battalions of foot, bow and horse, choose a muster point and a general, and the whole army is raised at once. Armies on our own land can be refilled to full strength.	设定步、弓、骑的营数，选择集结地与主将，即可一次征募成军。本方地界内的军团可按编制补足兵员。
+cc38bc77	Raise troops	征兵
+3d0f1336	Men are raised from the nearest places first: a thousand from each commandery every season, and a thousand more where there are barracks. Costs Coin and Manpower, plus Iron for archers and Horses for cavalry. The morale of recruits depends on [[idea|ideals]] and statecraft.	自全境就近征集：每郡每季出兵一千，有军营者再加一千。花费钱与兵源，弓弩手另耗铁，骑另耗马。新兵士气取决于[[idea|理念]]与方略。
+a69ce2a7	General	主将
+2065ff4d	Each point of Command adds about 3% to strength. An army without a general counts as Command 8. Valor matters in duels and charges. The ruler may also lead troops in person.	统率越高则战力越高，每点约 +3%。无主将时按统率 8 计算。武艺影响单挑与冲阵事件。主公亦可亲自领兵。
+dc89dbfe	Morale	士气
+a2989b09	From 0 to 100. Battle and [[starve|hunger]] lower it, and it recovers each season in garrison. An army with very low morale breaks as soon as it is engaged.	取值 0 至 100。作战与[[starve|缺粮]]降低士气，驻守时每季回升。士气过低的军团接战即溃退。
+63a0e9b5	Strength	战力
+c8103a8d	The product of troop numbers, troop type, the general's Command, morale, terrain, walls, river crossings and [[supply|supply]]. The [[siege|siege]] advances only when the attacker's strength exceeds the defender's.	由兵力、兵种、主将统率、士气、地形、城墙、渡河与[[supply|补给]]等项相乘得出。攻方战力高于守方时，[[siege|围城]]方能推进。
+f77cbfb4	Odds	胜算
+d35d2d27	“N in 10” gives the approximate chance of success; the outcome is decided at the end of the season. When the resolution mode is “Expected,” battles follow the average result.	“胜算几成”表示大致的成功率，季末判定成败。结算方式选“期望值”时，胜负按平均结果计算。
+269f8d74	Flanking	包抄
+495eabbb	Armies engage across the width of the battlefield. The surplus of the larger army attacks the flanks and adds up to 80% to its strength.	两军依战场宽度接战，兵力占优一方的多余兵力自侧翼包抄，战力最多 +80%。
+dc16edb3	Siege	围城
+3b677f1c	An army before the walls attacks once every ten days, on a different day for each city. When the attacker prevails, siege progress accumulates, and the city falls when it is full. With twice the defenders' numbers, progress advances a little at every attack even without success.	兵临城下后，每十天进攻一次，各城日期不同。攻方占优时累积围城进度，满值即攻克。兵力达到守方两倍以上时，即使未能取胜，每次进攻仍可推进少许。
+edc2e74b	Each level of walls adds 12% to the defenders' strength and enlarges the garrison.	每级城墙使守方战力 +12%，并增加守备。
+37c18413	Garrison	守备
+7897adf2	Troops permanently stationed in the city. Their number grows with population and walls and is larger at the capital. They defend the city when no field army is present.	常驻城中的兵力，随人口与城墙增加，治所较多。野战军团不在时由守备守城。
+80c0fef6	Defender strength +50%. Forts +25%.	守方战力 +50%。营垒 +25%。
+b8c984b1	River Crossing	渡河
+315b3bb9	Attacking across a great river: strength −15%; across a small river: −7%. The River Fleets ideals reduce the penalty.	渡大河进攻战力 −15%，渡小河 −7%。舟师理念可减轻。
+7c9647b5	Supply	粮道
+c843473e	Each place can support a limited number of troops: local supply, based on population, plus grain sent from the capital, commandery seats and granaries through our own and allied land, which shrinks with distance. Nothing gets through to a besieged city or along a raided supply line. The Supply map shows how many men each place can support.	每处可供养的兵力有限：就地供给依人口计算，另加治所、郡治与粮仓沿本方及盟友地界输送的粮食，距离越远折损越多。城池被围或粮道被劫时停止输送。“补给”地图显示各处可供养的人数。
+1482d424	When troops exceed what a place can support, some desert each season, morale falls, and strength may drop to 70%. Large forces are better spread out, and granaries at frontline seats help.	驻军超过当地供养上限时，每季有士兵逃散，士气下降，战力最低降至 70%。兵力宜分散驻扎，前线郡治宜修粮仓。
+67c7b0e6	Long March	远行
+1c1f76b8	Select an army and tap a distant city; the army advances one stage each season until it arrives. It passes freely through our own and allied land. Enemy and empty cities on the way must be taken first, and the army halts outside them if it is too weak, its morale too low or its supplies cut. It can be ordered to hold at any time.	选中军团后点击远处城池，军团每季行进一程，直至抵达。本方与盟友地界可直接通过；途中的敌城与空城须先攻取，兵力不足、士气过低或粮草不继时于城外停驻。可随时改为固守。
+fb428bf5	Scouts	斥候
+bcc0131d	The map shows only our own troops and those of allies, overlords and vassals. Other armies are seen when they enter our land or a neighboring commandery, and their numbers are estimates. The Stratagem and Mounted Archery ideals extend the range of vision.	地图仅显示本方、盟友、宗主与附庸的军队。他方军队进入本方地界或邻郡时方可侦知，且兵力为估计值。谋略与骑射理念可扩大视野。
+7df18e1e	Schemes	计策
+3febd5f3	One scheme may be carried out each season and is resolved at its end. Raid the Granaries: burns 30% of the enemy's grain and cuts its supply lines for two seasons. Rumors: Support −25 in an enemy commandery. Sowing Discord: an enemy officer's Loyalty −25; below 20, the officer may come over. Incite Defection: an enemy commandery with Support below 30 changes sides. The [[odds|odds]] depend on the Wit of the officer in charge.	每季可施行一项计策，季末判定。劫粮：焚毁敌方三成存粮，截断其粮道两季。流言：敌郡民心 −25。离间：敌将忠诚 −25，低于 20 时可能来投。招降：民心低于 30 的敌郡易帜。[[odds|胜算]]取决于主谋的谋略。
+11eb52e3	Declare war	宣战
+27ffa437	A [[cb|just cause]] is required; without one, Legitimacy −120. A Han subject may not declare war on its own authority. War on [[kin|in-laws]] breaks the marriage tie and costs further Legitimacy.	须有[[cb|出师之名]]，否则大义 −120。汉臣不得自行向他方宣战。对[[kin|姻亲]]开战视为背弃姻亲，大义另有损失。
+0b6ebc8f	Just Cause	出师之名
+8970b6e2	A reason for war: the other side occupies our homeland, the Son of Heaven's authority is being upheld, there is a [[revenge|blood feud]], the other side is in rebellion, and so on. With a just cause, war costs no Legitimacy.	宣战的理由，包括对方占据本方故地、奉天子讨不臣、为[[revenge|血仇]]复仇、对方为叛逆等。有名义则不损大义。
+4d195159	Sue for peace	议和
+016f3d30	While at war, tap the other side's seal to draft a treaty. Terms include ceded land, indemnity, vassalage, hostages and breaking off alliances. Each is valued in [[warscore|war score]]; demands may not exceed the score gained, and the other side must accept. The side that is losing, has fought long or has high [[exhaustion|war weariness]] concedes more readily.	交战期间点击对方印章可拟定和约，条款包括割地、赔款、称臣、质子、与盟友绝交。各条款折算为[[warscore|战争分]]，要求不得超过已有战争分，并须对方接受。战败、久战或[[exhaustion|厌战]]较高的一方更易让步。
+fdfa9b33	War score	战争分
+2ea8d1b4	Gained by taking cities and winning battles, and used to pay for treaty terms.	攻取城池与获胜时累积，议和时用以折算条款。
+e936539d	Rises the longer a war lasts, lowering Support and output and making peace more likely. It fades slowly after the fighting ends.	战争持续越久越高，民心与产出随之下降，并更倾向议和。停战后逐渐消退。
+d9f1e6d2	Threat	威胁
+3a80316c	Builds up from conquest and from forcing others to cede land or submit, and fades a little each season. When it is high, others refuse to ally. At 40, neighbors ally against the threat; at 60, they attack together while it is at war elsewhere.	攻取土地、迫使他方割地或称臣时累积，每季略有消退。威胁较高时他方不愿结盟；达到 40，邻国相互结盟以抗；达到 60，邻国趁本方与他方交战时联合来攻。
+d885992f	Requires enough Favor. Allies can be asked to join a war, and each may draw supplies in the other's land. Breaking an alliance costs Prestige and Favor.	好感足够方可结盟。盟友可应请出兵，彼此可于对方地界取得补给。断盟损失名望与好感。
+4e3f679f	No new war may be declared for eight seasons after peace is made.	议和后八季内不得再次开战。
+5c8bf670	Favor	好感
+af01d5a1	From −100 to 100. Gifts, marriage, trade and common enemies raise it; war, broken alliances and a high threat lower it.	取值 −100 至 100。赠礼、联姻、通商与共同敌人使其上升，交战、背盟与过高的威胁使其下降。
+9ca0e7da	Send gifts	赠礼
+8a2781ab	Costs 600,000 cash: their Favor +15.	花费钱 60万，对方好感 +15。
+e467a81c	Costs 1,000,000 cash: Favor +30, lasting, and alliance becomes easier. War on in-laws breaks the tie: Legitimacy −100.	花费钱 100万，好感 +30 并长期维持，更易结盟。向姻亲宣战视为背弃姻亲，大义 −100。
+6a7ecd01	A treaty may require the other side to send a son or brother as a hostage for six years. While the hostage is held, the side that sent him may not declare war on the side that holds him.	和约可要求对方送子弟为质，为期六年。质子在押期间，送质一方不得向扣质一方宣战。
+40c00a6f	Overtures	招抚
+7c635e66	Masterless cities and tribes beyond the frontier can be won without war. Choose one that borders our land and send an envoy at a cost in [[prestige|Prestige]] and [[coin|Coin]]; the result comes at the end of the season. Prestige, [[legit|Legitimacy]], a claim and troops on the border improve the odds, and a strong garrison lowers them. The more places are won within two years, the more the next one costs. One envoy may be sent each season, and a place that has refused may be approached again after a year.	无主之城与塞外部落可不经战争取得。选择与本方相接的无主之地，花费[[prestige|名望]]与[[coin|钱]]遣使，季末判定。名望、[[legit|大义]]、宣称与边境驻军提高胜算，城中守备降低胜算。两年内招抚越多，后续费用越高。每季限派一位使者，被拒后须隔一年方可再次遣使。
+20abb695	Tribes	部族
+99efc2c1	The peoples beyond the Wall and in the hills each have their own leaders: Xiongnu, Wuhuan, Xianbei, Qiang, Di, Wuxi Man, Shanyue, Goguryeo, Buyeo, Samhan and the states of the Western Regions. They act according to their Favor toward us and do not compete for commanderies. Friendly ones will [[mart|trade]] and [[borrow|lend troops]], and may be persuaded to submit if Prestige is high enough; resentful ones raid the frontier in autumn and winter. Conquered tribal land revolts again if Support is low and no troops are stationed there.	塞外与山地诸族各有首领：匈奴、乌桓、鲜卑、羌、氐、五溪蛮、山越、高句丽、夫余、三韩与西域诸国。其行动取决于对本方的好感，不主动争夺郡县。亲附者可[[mart|互市]]、[[borrow|借兵]]，名望足够时可劝其归附；怨望者于秋冬犯边。攻取的部族之地若民心低落且无驻军，会再度叛离。
+ce0a2e4f	Foreign realms	外国
+c9a42bbf	Wa lies to the east, Linyi and Funan to the south, and Wusun, Dayuan, Kangju, Kushan, India, Parthia and Daqin beyond the Western Regions. They have their own lands and take no part in the struggle for the heartland. Without a common border or an [[envoy|exchange of envoys]] there can be no dealings. Once envoys have been exchanged, [[mart|trade]], [[fief|investiture]] and marriage become possible, and nearer states may lend troops. On a distant campaign only 35% of supplies arrive, and disease causes losses. The map wraps around from east to west: beyond the Eastern Sea lies Daqin. Only Han lands count toward uniting the realm, and distant campaigns are not required.	东有倭国，南有林邑、扶南，西域以西有乌孙、大宛、康居、贵霜、天竺、安息与大秦。诸国自有疆土，不参与中原争夺。疆界不相接且未[[envoy|通使]]时无法往来；通使后可[[mart|通商]]、[[fief|册封]]与联姻，邻近者可借兵。远征外国时补给仅余 35%，且有疾疫之损。地图东西相连，越过东海即达大秦。一统天下仅计汉地，不要求远征。
+88067702	An officer without a post, or an interpreter, may be sent abroad with the staff of office. The party travels stage by stage and avoids enemy land. The longer the road and the more sea and enemy land along it, the greater the danger. Eloquence and Politics improve the odds. Envoys may meet the enemy's envoys at a foreign court. While abroad they cannot lead troops or hold office.	选派无职务的人物或译长持节出使外国。使团逐站行进并绕避敌境；路程越远、渡海与途经敌境越多，归途风险越高。口才与政事较高者胜算较高。于外国王庭可能遇见敌方使者。出使期间不得领兵或任官。
+029a4ff0	Grant a Title	册封
+53d96cef	A ruler who holds the [[emperor|Son of Heaven]] or has claimed the throne may invest a foreign ruler as king once Favor reaches 30. Invested states send tribute each spring, which brings Coin, Prestige and Legitimacy. A state is invested by one side only and may be won over by another with higher Favor. Parthia and Daqin do not accept investiture.	奉[[emperor|天子]]或已称帝，且好感达到 30，可册封外国之主为王。受封之国每年春季入贡，增加钱、名望与大义。一国仅受一方册封，好感更高者可取而代之。安息与大秦不受册封。
+59187d1e	A border market with a neighboring tribe benefits both sides each season: horses from the nomads and the Qiang, iron from the Shanyue, goods from the Western Regions. While it is open, Favor rises and the tribe does not raid. It ends with war or when the two lands no longer touch.	与接壤部族开设互市，双方每季获益：胡羌出马，山越出铁，西域多财货。互市期间好感上升，对方不犯边。开战或疆界隔断时终止。
+b4109e83	Borrow Troops	借兵
+4a500ce8	With enough Favor, a neighboring tribe will lend warriors for two years. They form a separate unit and cannot be merged with other troops. At the end of the term they may be rewarded and sent home or paid to stay. Keeping them by force makes an enemy.	好感足够时，可向接壤部族借兵助战，为期两年。番兵自成一营，不与本部合并。期满可厚赏遣归或加饷续留，强行扣留则结怨。
+c28c830a	Incite	煽动
+7b83726c	A seal of office is sent to a tribe so that it attacks a neighbor with whom we are at war. Success depends on its Favor toward both sides and on the Strategist's Wit. Enemies can do the same.	遥授印绶，使部族进攻与本方交战的邻国。成败取决于部族与双方的好感及军师的谋略。敌方亦可施行。
+380facc7	Guest Army	客军
+36f737d5	A realm with no city, or only one, may seek shelter from another through that realm's panel. The host usually provides a border town and every few seasons assigns a task: fighting bandits, moving grain, defending a city or going on an embassy. Completing tasks raises the host's trust. Later the guest may take leave, declare independence or [[usurp|supplant the host]].	无城或仅余一城时，可于他方面板中投奔。宿主通常拨给边城屯驻，每隔数季委派差事，如讨贼、运粮、守城、出使。完成差事提高宾主之谊。此后可辞行、据城自立或[[usurp|反客为主]]。
+d2f9be48	Supplant the Host	反客为主
+20c9b88c	After six seasons as a guest, with the host's trust at 45, up to three of the host's nearby cities may be seized. Success depends on the Prestige and troops of both sides and on the host's age. Whatever the outcome, war with the host follows, with a heavy loss of Legitimacy.	客居满六季且宾主之谊达到 45 后，可谋取宿主的邻近城池，至多三座。成败取决于双方名望、兵力与宿主年龄。无论成败，均与宿主开战，大义大幅下降。
+17ff416e	Demand Surrender	遣使招降
+39a5616f	A realm with at least four times the land of another and the stronger army may send an envoy to demand surrender without a battle. The [[odds|odds]] depend on territory, troops, Favor and [[legit|Legitimacy]], and improve if the ruler's attendants are bribed. Treating those who surrender well makes later surrenders easier; killing them makes them harder.	疆域达到对方四倍以上且兵力占优时，可遣使劝其举国归降。[[odds|胜算]]取决于疆域、兵力、好感与[[legit|大义]]，贿赂其近臣可提高胜算。厚待降者使后续劝降更易，杀降则更难。
+4899b8d6	Vassals	附庸
+b76419f3	A minor realm in a weak position may be urged to submit. A vassal pays 15% of its revenue each season and joins its overlord's wars. With enough Favor it may be [[annex|annexed]].	弱小势力处于劣势时可劝其归附。附庸每季缴纳赋税的 15%，并随宗主参战。好感足够时可[[annex|吞并]]。
+1dc724d0	Annex	吞并
+3c912de3	Costs 300 Prestige. The vassal is absorbed into our realm.	花费名望 300，将附庸并入本方。
+18b03873	Ask Them to March	请其出兵
+6b9cc87c	An ally is asked to go to war with an enemy: the ally's Favor −10. The ally may refuse.	请求盟友对某敌国开战，盟友好感 −10。盟友可能拒绝。
+8f108d60	Several hundred figures enter service, grow old and die in their historical years, and may also fall in battle. Long-press a name for a summary, or tap it for details.	数百位人物按史实年份出仕、老去、病逝，亦可能战死。长按人名查看概要，点击查看详情。
+362e0dc5	Command, Valor, Wit, Politics	统武谋政
+e640e403	Four abilities, each out of 20. Command: leading armies. Valor: duels and charges. Wit: strategists and schemes. Politics: administrators and chief clerks. See [[rating|How Abilities Are Rated]].	四项能力，满分 20。统：领兵作战。武：单挑与冲阵。谋：军师与计策。政：太守与长史。见[[rating|能力评定]]。
+64548381	How Abilities Are Rated	能力评定
+e9249355	Rated by one rule. Those with a biography in the Records of the Three Kingdoms may reach 20, those mentioned only in other histories 18, and those found only in the Romance of the Three Kingdoms 17. A score of 19 or 20 also requires a major role in the Romance.	依统一规则评定：《三国志》有传者上限为 20，仅见于其他史籍者为 18，仅见于《三国演义》者为 17。达到 19 或 20，还须为《三国演义》中的重要人物。
+8afbffb4	Loyalty	忠诚
+afd59296	From 0 to 100, moving each season toward a target value. The target depends on Legitimacy, rank, rewards, the officer's group, temperament and personal ties; long-press Loyalty for details. Below 20, an officer may defect or leave.	取值 0 至 100，每季向目标值变动。目标值取决于大义、爵位、恩赏、出身集团、性情与恩怨，长按忠诚可查看明细。低于 20 时可能投敌或出走。
+b14e8ed3	Traits	特质
+427ecaee	Valiant, Naval, Stalwart, Military Farms, Benevolent, Suspicious and others. They affect war, output and loyalty. Long-press a trait to see its effects.	勇猛、水战、善守、屯田、仁德、多疑等，影响作战、产出与忠诚。长按特质可查看效果。
+4ffe06c7	Posts	职务
+9ca458e6	Ruler, general, administrator, strategist, chief clerk, and the posts of the [[office2|Offices]]. Those without a post are marked “[[idle|Unemployed]].”	主公、主将、太守、军师、长史，以及[[office2|官职]]所设各职。无职务者标为“[[idle|赋闲]]”。
+103c939e	Unemployed	赋闲
+4eba7639	In service but without a post. Available as general, administrator, strategist or chief clerk, or for the [[office2|Offices]].	在本方而无职务，可任主将、太守、军师、长史或[[office2|官职]]之职。
+3ad38c65	Based on Wit: attack strength +(Wit−10)%, and better odds for schemes.	取决于谋略：进攻战力 +（谋−10）%，并提高计策胜算。
+da7caa39	Based on Politics: Coin +Politics%.	取决于政事：钱 +政%。
+407b75f1	Offices	官职
+66627668	Besides the strategist and chief clerk, every realm has several offices of its own. Each depends on one ability, with 16 as the standard: the effect is smaller below it and larger above it. A higher title opens more posts. Taking office gives Loyalty +5, dismissal −8. A general or administrator who takes an office gives up the former post.	除军师与长史外，各国另设若干本国官职。每职对应一项能力，以 16 为标准，低于标准则效果降低，高于标准则提高。位号越高，可设官职越多。就任忠诚 +5，免职忠诚 −8。主将与太守转任官职时须交出原有职务。
+77f80312	Feast the Court	宴饮群臣
+7dcaba0a	A feast for all officers: costs 200,000 cash plus 40,000 for each guest. Everyone's Loyalty +8. Once every eight seasons.	宴请麾下文武：花费 20万钱，每人另加 4万。众人忠诚 +8，每八季一次。
+e6c2c313	Reward	赏
+61cec208	Costs 500,000 cash: the officer's Loyalty +15, which fades gradually.	花费钱 50万，该人物忠诚 +15，此后逐渐回落。
+4bcc52c1	Ennoble	封
+877c83a3	Costs 120 Prestige to grant a higher title: Loyalty +25 at once and +15 for the long term. Once for each officer.	花费名望 120，加授官爵：忠诚立即 +25，此后长期 +15。每人限一次。
+b5834a2e	Costs 250 Prestige. The ruler swears brotherhood with an officer of Loyalty 70 or more; three at most. Loyalty +40 for the long term, and immunity to discord. After a victory a brave general may ask for the oath, at half the Prestige. If a sworn brother is left in danger without help, the bond may break.	花费名望 250，与忠诚 70 以上者结为兄弟，至多三人。忠诚长期 +40，且不受离间。获胜后，勇将可能于庆功时请求结义，名望花费减半。兄弟遇险而未救援，关系可能破裂。
+c1a14f1c	Counsel	献策
+238d9ab5	Each season the [[advisor|Strategist]] advises on war and the [[steward|Chief Clerk]] on civil affairs, with one proposal each at most; other advisers may also speak. Adopting a proposal gives its author Loyalty +4, refusing it −4, doubled for the Proud and the Ambitious. After three refusals in a row the adviser offers nothing for four seasons. A proposal left unanswered lapses at the end of the season without penalty.	每季由[[advisor|军师]]议军事、[[steward|长史]]议民政，各至多献一策，其他谋士亦可能进言。采纳则献策者忠诚 +4，驳回则 −4，骄傲与野心者加倍；连续驳回三次，该人物四季内不再献策。未予答复者季末作废，无惩罚。
+dd7be3bb	Standing Order	军令
+4e130eea	Adopting a proposal to attack creates an order: take the city within six seasons for Prestige +100 and a further Loyalty +6 for its author. If time runs out, Prestige −50.	采纳攻取之策即立下军令：六季内攻下目标城池，名望 +100，献策者忠诚另 +6；逾期名望 −50。
+20c07a3d	Household	家室
+e3107239	The ruler's wives, children, brothers and sisters. The principal wife runs the household: a good manager adds coin and grain, a clever one helps schemes, and a martial one steadies the army. Children take their abilities and temperament from their parents, may have a tutor from the age of six and enter service at sixteen or seventeen. A grown daughter may be married, serve as an officer or be named heir.	包括主公的夫人、子女与兄弟姊妹。正室主持家务：长于理财者增加钱粮，有谋略者有助计策，尚武者稳定军心。子女的能力与性情承自父母，六岁起可择师，十六七岁出仕。成年女儿可出嫁、出仕或立为储君。
+e1544d68	Marriage talks	议婚
+429fd5ac	Choose in turn who is to marry, the other family, the bride's standing and the betrothal gifts. A bride from a great family raises the Favor of the gentry, an officer's daughter raises loyalty, another ruler's daughter ties two realms together, and a foreign bride brings horses. The go-between needs time to travel, and the gifts are paid in advance. After a refusal, a year must pass before the next proposal.	依次选定议亲之人、对方家族、名分与聘礼。名门之女提高士族好感，部将之女提高忠诚，诸侯之女联结两方，外族之女带来马匹。媒人往返需时，聘礼预付；未成则一年后方可再议。
+69bbf09d	What people think of one another, with a reason for every entry: a life saved, credit taken, a horse given, a careless word. Small matters fade within six years; great ones last for life. An officer's friendship with the ruler counts toward Loyalty. Enemies are best not posted together, and officers with a close friend in another realm are more easily enticed away.	人物之间的看法，各条均列出缘由，如救命、夺功、赠马、失言。小事于六年内逐渐淡化，大事终身保留。部下与主公的交情计入忠诚。有仇怨者不宜同任一处，至交在他方者较易被招诱。
+f12e2e11	There are eight temperaments: hearty, quiet, upright, smooth, vain, greedy, wary and loyal. An approach that suits the person works better. The upright return gifts.	分豪爽、沉静、刚直、圆融、好名、贪财、多忌、重义八种。投其所好则效果较佳；刚直者会退回礼物。
+6e980e8a	Dealings	来往
+3420e6aa	The ruler deals with people in person. Open dealings are Visit, Drink Together, Hunt Together, Give a Gift, Ask for Teaching and Make Peace; secret ones are Investigate, Sow Discord and Entice. One of each kind may be under way at a time. All take time, and the outcome depends on temperament, ability and past relations.	主公亲自与人物往来。公开往来有登门、对酌、同猎、送礼、求教、劝和，暗中行动有打探、离间、招诱，两类各限同时办理一件。均需时日，成败取决于性情、能力与旧日交情。
+357a5803	A hold on them	把柄
+05ce47cb	Something shameful learned by investigation or over wine. It can be used to coerce (a great rise in Loyalty, and lasting hatred), made public (the officer loses the post, Legitimacy +3) or covered up (the officer owes a favor).	经打探或酒后得知的短处。可用以胁迫（忠诚大增，但结下怨恨）、公之于众（使其去职，大义 +3）或代为遮掩（对方欠下人情）。
+eb61872d	Marriage alliance	联姻
+1a136ede	Costs 600,000 cash. The officer marries a woman of the ruler's clan: Loyalty +15 for the long term. Requires Loyalty 40 or more.	花费钱 60万，以宗女许婚，忠诚长期 +15。要求忠诚 40 以上。
+4cd3ce2a	Costs 150 Prestige to adopt an officer under 25 with Loyalty 55 or more: Loyalty +20 for the long term, and eligible to be named [[heir|heir]].	花费名望 150，收 25 岁以下、忠诚 55 以上者为义子：忠诚长期 +20，可立为[[heir|储君]]。
+acdec01d	The heir is entrusted to a senior minister, who will support the heir and stay loyal at the succession.	将储君托付于重臣。受托者辅佐储君，继位时不离心。
+4001b018	Urge to study	劝学
+6ebb0d6c	Costs 500,000 cash to urge an officer under 35 to study: WIT +1, and CMD or POL +1. Once every eight seasons.	花费钱 50万，劝 35 岁以下者读书：谋 +1，统或政 +1。每八季一次。
+b4fa321d	Banish	放逐
+65c9041f	The officer is dismissed from service and becomes a commoner. Legitimacy −30.	将人物逐出麾下，使其在野。大义 −30。
+548e8e3a	Order suicide	赐死
+96918553	Legitimacy −80; everyone's Loyalty −5.	大义 −80，众人忠诚 −5。
+79b36c11	Summon to office	征辟
+21559e38	Costs Prestige and Coin to call a recluse into service. Most live in retirement near their homes.	花费名望与钱，征召在野名士出仕。名士多隐居于家乡附近。
+364e4bc9	Captives	俘虏
+510e00dc	Enemy officers may be captured in sieges and field battles. They can be [[persuade|urged to submit]], released or executed.	攻城与野战均可能擒获敌将。可[[persuade|劝降]]、释放或斩首。
+1d9ed8c4	Urge to submit	劝降
+bc78d55b	Costs 100 Prestige to urge a captive to submit. The [[odds|odds]] depend on the captive's loyalty and ties to the former lord and on our Legitimacy.	花费名望 100 劝俘虏归降，[[odds|胜算]]取决于其忠诚、与旧主的情分及本方大义。
+9671a0b2	The captive is sent home: Prestige +30, and the captive's lord gains Favor +15.	释放俘虏：名望 +30，其主好感 +15。
+862dd68e	Behead	斩首
+24a76cd4	Legitimacy −30, Prestige +20. If the captive is a close relative or sworn brother of the enemy ruler, a [[revenge|blood feud]] begins.	大义 −30，名望 +20。若为敌主亲属或结义兄弟，则结下[[revenge|血仇]]。
+ab215e9e	The person who succeeds when the ruler dies. A son, brother or adopted son may be named in Decisions; otherwise seniority decides. If there is no one to succeed, the generals elect a ruler, and Legitimacy −250. A son of five or older may succeed, with senior ministers as regents.	主公去世后的继位者。可于决议中册立子弟或义子，未立则按长幼。无人可继时由众将推举，大义 −250。五岁以上之子可嗣位，由重臣辅政。
+d02b3ddb	Begins when a close relative or sworn brother of the ruler is killed by another realm: war on it costs no Legitimacy, and attacks on it gain +10%. It ends when the ruler dies.	主公亲属或结义兄弟为他方所杀时结下：对其宣战不损大义，复仇之师进攻 +10%。主公去世后消除。
+f3ca48c9	With 18, 26 or 32 commanderies and enough Prestige and Legitimacy, a ruler may become duke, king and emperor; after the fall of Han, 16 are enough for the throne. Each rank: Coin and Manpower +5%, Support +2, officers' Loyalty +3. An emperor proclaims a new era. Claiming the throne while another realm holds the Han emperor brings war with every other realm.	据有 18、26、32 郡，且名望与大义足够，可依次进位为公、王、帝；汉亡之后称帝仅需 16 郡。每进一级：钱、兵源 +5%，民心 +2，部下忠诚 +3。称帝则改元；汉帝在他方控制下时称帝，将受各方共同讨伐。
+22e69989	The Son of Heaven	天子
+a5458c05	Whoever holds the commandery where the Han emperor resides holds the Son of Heaven: Legitimacy and Prestige grow a little each season, wars may be declared to uphold the Son of Heaven against the disloyal, and the throne may be received by abdication.	据有汉帝所在之郡者即挟天子：大义与名望每季略增，宣战可用“奉天子讨不臣”之名；称帝时可受禅让。
+b0817cc6	Realm Names	势力名
+4aed6d7a	Warlords are named after their leader, as in Cao Cao's Host or Liu Bei's Host, and the name changes with the leader. The court, rebel armies and tribes keep the names used in the histories. After rising in rank a realm takes a dynastic name: Cao Wei, Shu Han, Sun Wu and so on as in history, and others after their capital or a great commandery.	割据势力以“主公＋军”为名，如曹操军、刘备军，随主公更替而改。朝廷、起义军与部族沿用史书名称。进位后改用国号：曹魏、蜀汉、孙吴等依史实，其余取都城或大郡之名。
+47c33b80	Days, months and seasons	日月与季
+89f0eaf4	Time passes day by day and can be paused or changed in speed at the lower right; orders can be given while it is paused. Armies march by distance, about thirty li a day for a large one. Sieges make one attack every ten days, on a different day for each city. Grain, coin and pay are settled at the end of each month; construction, population and statecraft on a fixed day of the month for each city and realm; schemes, overtures and appointments at the end of the season. One third of any figure given “per season” is applied each month.	时间逐日推进，右下角可暂停与调速，暂停时亦可下令。行军按里程计，大军每日约三十里；攻城每十天一次，各城日期不同；钱粮与军饷于月底结算；营建、人口与方略每月于各城各方的固定日期结算；计策、招抚与人事于季末判定。标为“每季”的数值，每月计入三分之一。
+550e3280	Events	事件
+f009e6ba	Events from history and the Romance depend on where people are, whether they are alive and who is at war. If someone is absent or a place has changed hands, an event does not occur or takes a different form. Dated events come at their historical time; ordinary events are spread evenly over the whole game. The consequences are listed under each option.	历史与《三国演义》中的事件，依人物所在、存亡与各方交战情况触发。人物缺席或领地易手时，事件不发生或内容改变。有明确年月的史事按期发生，寻常事件均匀分布于整局。各选项下方列出其后果。
+e30bed4e	War council	战前军议
+63eb892f	A council of war is held before any large battle involving our troops. Attackers may choose Frontal Assault, Night Raid, Cut Supplies, Feigned Retreat, Fire Attack, Flooding or War of Hearts; defenders may choose Hold Fast, Sally Out, Ambush, Camp Raid, Scorched Earth or The Empty Fort. Each shows its odds, which depend on the commander and strategist, the season and terrain, troop types and morale, and the enemy's likely response. An enemy with high Wit may see through the plan, and repeated use makes a tactic less effective. An account of the battle can be read in the season report. Choose “Always leave it to the general” to stop being asked; this can be reversed in the menu.	本方参与的大规模战斗开始前召开军议。攻城可选正攻、夜袭、断粮、诱敌、火攻、水攻、攻心，守城可选坚守、出城迎战、设伏、劫营、坚壁清野、空城计。各项标明胜算，取决于主将与军师的能力、季节与地形、兵种与士气，以及敌方可能的应对。敌方谋略较高时可能识破，重复使用同一打法则效果降低。战后生成战况记录，可于季报中查看。选择“以后都由主将自决”后不再询问，可于菜单中恢复。
+c3158a9f	Great Works	国之大役
+af3dffd0	With fifteen commanderies, great works may be undertaken: canals, coinage, the Long Wall, the state history. One at a time, paid for each season in coin and grain according to [[pop|Population]]; if payment fails, work stops. [[order|Support]] falls while work is under way, and the effects are permanent once it is finished. A finished work can be extended through four stages, each costing more and adding more.	据有十五郡后可兴办大役，如凿漕渠、铸五铢、缮塞垣、修国史。同时限办一项，钱粮依[[pop|人口]]分季支付，不足则停工。施工期间各郡[[order|民心]]下降，建成后效果永久。建成后可续修，共四期，费用与效果逐期提高。
+8ba1e7d1	Closing the Book	收官
+e54da868	The game may be ended without taking every city. With 65% of the realm and no rival of comparable strength, it can end with “The Tide Has Turned for Good.” If several states have coexisted for years without war, they can swear the Oath of the Tripod. In a hopeless position, the ruler can submit. In every case the historians write a verdict on the whole reign.	无须攻占全部城池即可结束。据有天下 65% 且无势均力敌者，可以“大势已定”收官；数方并立且久未交战，可以会盟；处于绝境时可以归命。收官时史官依全局作为撰写评语。
+07045fa8	Victory and Defeat	胜负
+a3e9c38a	The realm is united when one side and its vassals hold 85% of the commanderies, not counting lands beyond the Wall (70% on At Ease, 90% on Uphill). The game is lost if another side does so first or if our realm is destroyed. In the winter of 280 the realms are ranked by commanderies. The game can also be [[closing|ended early]].	本方与附庸合计据有 85% 的郡（不含塞外；难度从容为 70%，艰难为 90%）即一统天下。他方先达成则告负，势力覆灭亦告负。至 280 年冬按郡数排名。亦可提前[[closing|收官]]。
+775869ff	Zhongping 1	中平元年
+235e2631	184, the Yellow Turban Rebellion. The realm still belongs to Han, and our side serves the court against the Yellow Turbans, keeping the land it takes. The death of Zhang Jue, the rebellion in Liang Province, the replacement of inspectors by governors and Dong Zhuo's entry into the capital follow, until the east rises in 190 and the realm divides.	184 年黄巾之乱：天下仍属汉室，本方为汉臣，随朝廷讨伐黄巾，攻取之地归本方所有。其后有张角病死、凉州之乱、废史立牧与董卓入京，至 190 年关东起兵，天下分裂。
+be1ad264	Chuping 1	初平元年
+cae61d75	190, the coalition against Dong Zhuo. The eastern lords swear their oath at Suanzao, and Dong Zhuo takes the Son of Heaven west to Chang'an.	190 年群雄讨董：关东诸侯会盟酸枣，董卓挟天子西迁长安。
+d71af6cd	Jian'an 5	建安五年
+a8217c1c	200, the Battle of Guandu. Yuan Shao holds the four northern provinces, Cao Cao holds the emperor at Xu, and their armies meet at Guandu.	200 年官渡之战：袁绍据河北四州，曹操奉天子都许，两军决战于官渡。
+ed258be2	Map Modes	地图模式
+ecfd8637	Switch at top right: Realms, Development, Population, Support, Diplomacy, Supply, Trade.	右上角可切换：势力、开发、人口、民心、外交、补给、商路。
+9b726706	A commandery consists of its seat and other cities. A [[governor|governor]] is appointed at the seat and governs the whole of it. When one side holds every place in a commandery, it is [[whole_jun|united]]. Distant realms that do not border ours can be dealt with only after an exchange of envoys.	一郡下辖郡治与其他城邑。[[governor|太守]]于郡治任命，兼管全郡。一方据有全郡各处，即为[[whole_jun|全郡归一]]。与本方不接壤的远方国家，须遣使后方可往来。
+209ff3d9	The realm has five factions, each with its own [[clout|Influence]] and [[estate_app|Favor]]. Devoted factions give bonuses, discontented ones penalties, and resentful ones cause incidents: public reproach, refusal of taxes, mutiny, quarrels over the succession and unfavorable oracles.	国中有五个派别，各有[[clout|影响力]]与[[estate_app|好感]]。拥戴者提供加成，不满者带来减益，怨望者会引发事端，包括公开指斥、抗税、兵变、王族争位与不祥神谕。
+3f9eb0ec	A [[cb|just cause]] is required; without one, Legitimacy −120. War on [[kin|kin by marriage]] breaks the tie and costs further Legitimacy.	须有[[cb|出师之名]]，否则大义 −120。对[[kin|姻亲]]开战视为背弃姻亲，大义另有损失。
+307338b2	With 30%, 50% or 70% of the places in the Great Design and enough Prestige and Legitimacy, a ruler may take the next title, whose name differs from realm to realm. Each rank: Coin and Manpower +5%, Support +2, officers' Loyalty +3.	据有大业之地的 30%、50%、70%，且名望与大义足够，可进一级位号，各国称号不同。每进一级：钱、兵源 +5%，民心 +2，部下忠诚 +3。
+b7738a2b	Realms abroad use their own names. When a great realm splits, the part that leaves takes a name of its own and may later be reunited with it.	海外各国使用本国称号。大国分裂时，脱离一方另立名号，此后可能重新归并。
+97263faa	Every realm has its own Great Design. It is completed by holding enough of its places and reaching the corresponding title; the places still missing are listed on the Decisions page. Play may continue afterward. The game is lost if the realm is destroyed, and is judged in the winter of 280 by what is held. It can also be [[closing|ended early]].	各国有各自的大业：据有足够的大业之地，且位号达到相应等级，即告完成，所缺各处列于“决策”页。完成后可继续游戏。势力覆灭则告负，至 280 年冬依所得评定。亦可提前[[closing|收官]]。

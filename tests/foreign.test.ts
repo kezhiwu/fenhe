@@ -1,24 +1,26 @@
 import { describe, expect, it } from 'vitest';
+import { fresh } from './fresh';
+import { season } from './help';
 import { REALM } from '../src/data/realms';
 import { isFar, TRIBE_CHARS } from '../src/data/tribes';
-import { declareWar } from '../src/engine/diplo';
-import { checkEvents, chooseEvent } from '../src/engine/events';
-import { contact, enfeoff, envoys, fiefTitle, foreignTick, met, sendTrip, tripAt, tripCost, tripOdds, tripSeasons, whyFief, whyTrip } from '../src/engine/foreign';
-import { FOREIGN_TALES } from '../src/engine/foreign_tales';
-import { transfer } from '../src/engine/factions';
-import { endTurn } from '../src/engine/game';
-import { kill } from '../src/engine/life';
-import { G, type Goal } from '../src/engine/goals';
-import { roadTo } from '../src/engine/roads';
-import { alienAt, supplyTick } from '../src/engine/supply';
-import { borrow, borrowCost, openMart, whyBorrow, whyMart } from '../src/engine/tribe';
 import { hasCJK, trForce } from '../src/i18n/tr';
-import type { BattleReport, GameState } from '../src/engine/types';
-import { armiesOf, countiesOf, char, county, isFree, rel, size } from '../src/engine/util';
-import { battleAt } from '../src/engine/war';
+import { armiesOf, moveArmy } from '../src/engine/core/armies';
+import { drain } from '../src/engine/core/steps';
+import type { BattleReport, GameState } from '../src/engine/core/types';
+import { char, countiesOf, county, postOf, rel, size } from '../src/engine/core/util';
+import { FAR_IDS, fiefOf, martOf } from '../src/engine/world/facts';
+import { G, type Goal } from '../src/engine/world/goals';
+import { roadTo } from '../src/engine/world/roads';
+import { alienAt, supplyWork } from '../src/engine/econ/supply';
+import { kill } from '../src/engine/people/life';
+import { declareWar } from '../src/engine/realm/diplo';
+import { transfer } from '../src/engine/realm/factions';
+import { contact, enfeoff, envoys, fiefTitle, foreignTick, met, sendTrip, tripAt, tripCost, tripOdds, tripSeasons, whyFief, whyTrip } from '../src/engine/realm/foreign';
+import { borrow, borrowCost, openMart, whyBorrow, whyMart } from '../src/engine/realm/tribe';
+import { battleAt } from '../src/engine/war/war';
+import { checkEvents, chooseEvent } from '../src/engine/tales/events';
+import { FOREIGN_TALES } from '../src/engine/tales/foreign_tales';
 
-import { fresh } from './fresh';
-import { FAR_IDS, fiefOf, martOf } from '../src/engine/facts';
 const game = (player = 'cao', scenario = '200', seed = 7) => { const st = fresh({ player, scenario, seed }); st.pending = []; const F = st.facs[player]; F.coin = 900; F.prestige = 200; F.iron = 40; return st; };
 const def = (id: string) => FOREIGN_TALES.find((x) => x.id === id)!;
 const fire = (st: GameState, id: string, f: string, opt?: string) => {
@@ -56,7 +58,7 @@ describe('遣使、通商、册封、借兵', () => {
       const e = envoys(st, 'cao')[0], coin = st.facs.cao.coin, k = tripCost(st, 'cao', 'wusun');
       sendTrip(st, 'cao', 'wusun', e.id);
       expect(st.facs.cao.coin).toBeCloseTo(coin - k.coin);
-      expect(isFree(st, e.id)).toBe(false);
+      expect(postOf(st, e.id).kind).toBe('envoy');
       expect(whyTrip(st, 'cao', 'wusun')).toBe('使者已在途中');
       const x = st.facs.cao.trips![0];
       expect(x.path).toContain(tripAt(st, x).id);
@@ -100,13 +102,13 @@ describe('远征', () => {
   it('中原兵到外国水土不服，外国兵在自家不受影响', () => {
     expect(alienAt('cao', 'yidu')).toBe(true); expect(alienAt('wo', 'yidu')).toBe(false); expect(alienAt('cao', 'yingchuan')).toBe(false);
     const st = game(); declareWar(st, 'cao', 'wo');
-    const a = armiesOf(st, 'cao')[0]; transfer(st, 'touma', 'cao'); a.loc = 'touma'; const n = size(a);
-    supplyTick(st); expect(size(a)).toBeLessThan(n * 0.97); expect(st.log.some((x) => x.text.includes('水土不服'))).toBe(true);
+    const a = armiesOf(st, 'cao')[0]; transfer(st, 'touma', 'cao'); moveArmy(st, a, 'touma'); const n = size(a);
+    drain(supplyWork(st)); expect(size(a)).toBeLessThan(n * 0.97); expect(st.log.some((x) => x.text.includes('水土不服'))).toBe(true);
     const rep: BattleReport[] = []; battleAt(st, county(st, 'yematai'), [a], rep);
     expect(JSON.stringify(rep)).toContain('水土不服');
   });
   it('兵士在本国作战没有这一条', () => {
-    const st = game(); const a = armiesOf(st, 'cao')[0]; const n = size(a); supplyTick(st); expect(st.log.some((x) => x.text.includes('水土不服'))).toBe(false); expect(size(a)).toBeGreaterThan(n * 0.9);
+    const st = game(); const a = armiesOf(st, 'cao')[0]; const n = size(a); drain(supplyWork(st)); expect(st.log.some((x) => x.text.includes('水土不服'))).toBe(false); expect(size(a)).toBeGreaterThan(n * 0.9);
   });
 });
 
@@ -145,7 +147,7 @@ describe('外国的故事', () => {
       const said = [ev.title, ev.body, ...ev.options.flatMap((x) => [x.label, ...x.effects, ...(x.disabled ? [x.disabled] : [])]), ...st.log.slice(0, st.log.length - n0).map((x) => x.text), ...(st.news ?? []).filter((x) => !had.has(x.h)).flatMap((x) => [x.h, x.b])];
       expect(said.filter((x) => x && hasCJK(trForce(x))), '英文版里还有中文').toEqual([]);
       expect(ev.title.length + ev.body.length).toBeGreaterThan(20); expect(ev.title + ev.body).not.toMatch(/undefined|NaN/);
-      sound(st); st.pending = []; endTurn(st);
+      sound(st); st.pending = []; season(st);
     }
   });
   it('象林之变后林邑立国，有主有地', () => {

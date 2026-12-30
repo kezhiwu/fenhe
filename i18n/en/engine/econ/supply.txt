@@ -1,0 +1,3 @@
+6bee088a	{0} is no longer friendly territory; the garrison withdraws to {1}	{0}已非友方疆域，驻军撤回{1}
+e57dc65b	The expeditionary army is unused to the climate; disease is spreading and many soldiers have died	远征军水土不服，疾疫流行，士卒多有死者
+5c900fd5	The army at {0} is short of grain (supply {1}%): desertions and falling Morale	{0}驻军缺粮（补给 {1}%）：士卒逃散、士气下降

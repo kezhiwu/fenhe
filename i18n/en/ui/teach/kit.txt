@@ -1,0 +1,20 @@
+10663fca	Click the “×” to close this page and return to the lesson.	点击「×」关闭当前页面，返回教程所在位置。
+20f24999	Click “Back to the campaign.”	点击「返回游戏」。
+d341ddd7	Close the battle report to continue the lesson.	合上战况，继续教程。
+c41b3249	Decide the war council first.	先裁定战前军议。
+c21512b1	An event awaits a decision. Choose one of the options.	有一件待决之事，选择其中一项。
+fb659623	Close this message.	合上这条消息。
+fa461076	Click “Aims” at the lower left.	点击左下角的「志」。
+df6dec57	Click “Realm” at the lower left.	点击左下角的「政」。
+4e98d50d	Click “War” at the lower left.	点击左下角的「军」。
+c9a84338	Click “People” at the lower left.	点击左下角的「人」。
+98c57352	Click “Plans” at the lower left.	点击左下角的「略」。
+3c5f84af	Click “Pending events” at the lower right to reopen it.	点击右下角的「待决事件」，重新打开。
+111c4f8e	Switch to the marked tab.	切换到标出的页签。
+368617d3	Click the marked realm in the table.	在表中点击标出的势力。
+1bd2d9ff	Cancel the current march route.	取消当前的远行路线。
+f89ec54a	Fold the list of map modes.	收起地图模式列表。
+4b5288ac	Click the marked city on the map.	在地图上点击标出的城池。
+634d45fa	Double-click the marked city on the map.	双击地图上标出的城池。
+1a86592a	Another army is in the same city. Click the marked one.	同城另有军团，点击标出的一支。
+7c6fff61	Click the marked banner on the map.	在地图上点击标出的军旗。

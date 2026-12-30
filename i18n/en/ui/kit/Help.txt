@@ -1,0 +1,4 @@
+2534e4fa	Search the Annals	检索词条
+de95f2f5	No such entry	无此词条
+0072c315	Close	合上
+6aa33cd9	See also	相关

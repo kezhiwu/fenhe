@@ -1,22 +1,25 @@
 import { describe, expect, it } from 'vitest';
+import { fresh } from './fresh';
+import { season } from './help';
 import { SCENARIOS } from '../src/data/scenarios';
 import { ABROAD, SITES } from '../src/data/sites';
 import { HOME_TRIBE, TRIBE, TRIBE_CHARS, TRIBE_DEFS } from '../src/data/tribes';
-import { casusBelli, declareWar } from '../src/engine/diplo';
-import { chooseEvent } from '../src/engine/events';
-import { endTurn, newGame } from '../src/engine/game';
-import { kill, makeVassal, vassalAcceptance } from '../src/engine/life';
-import { TRIBE_TALES } from '../src/engine/tribe_tales';
-import { borrow, incite, inciteTarget, moodOf, openMart, raidOdds, revoltOdds, rise, sendHome, tribeTick, whyBorrow, whyMart } from '../src/engine/tribe';
-import { transfer } from '../src/engine/factions';
-import { armiesOf, char, countiesOf, county, rel, size } from '../src/engine/util';
-import { mergeArmies } from '../src/engine/war';
-import type { GameState } from '../src/engine/types';
+import { armiesOf, keepArmies, moveArmy } from '../src/engine/core/armies';
+import { drain } from '../src/engine/core/steps';
+import type { GameState } from '../src/engine/core/types';
+import { char, countiesOf, county, rel, size } from '../src/engine/core/util';
+import { auxOf, isTribe, power } from '../src/engine/world/facts';
+import { garrison } from '../src/engine/world/field';
+import { setOwner } from '../src/engine/world/land';
+import { kill, makeVassal, vassalAcceptance } from '../src/engine/people/life';
+import { casusBelli, declareWar } from '../src/engine/realm/diplo';
+import { transfer } from '../src/engine/realm/factions';
+import { borrow, incite, inciteTarget, moodOf, openMart, raidOdds, revoltOdds, rise, sendHome, tribeWork, whyBorrow, whyMart } from '../src/engine/realm/tribe';
+import { mergeArmies } from '../src/engine/war/war';
+import { chooseEvent } from '../src/engine/tales/events';
+import { TRIBE_TALES } from '../src/engine/tales/tribe_tales';
+import { newGame } from '../src/engine/game/start';
 
-import { fresh } from './fresh';
-import { setOwner } from '../src/engine/land';
-import { power, auxOf, isTribe } from '../src/engine/facts';
-import { garrison } from '../src/engine/field';
 const game = (player: string, scenario = '200', seed = 7) => fresh({ player, scenario, seed });
 const fire = (st: GameState, id: string, f: string, opt: string) => {
   const d = TRIBE_TALES.find((x) => x.id === id)!;
@@ -69,7 +72,7 @@ describe('抚夷', () => {
     expect(rel(st, 'liubiao', 'wuxi').mart).toBe(st.turn);
     expect(raidOdds(st, 'wuxi', 'liubiao')).toBe(0);
     declareWar(st, 'liubiao', 'wuxi');
-    tribeTick(st);
+    drain(tribeWork(st));
     expect(rel(st, 'liubiao', 'wuxi').mart).toBeUndefined();
   });
   it('借兵自成一营，到期归部，不与本部合并', () => {
@@ -82,7 +85,7 @@ describe('抚夷', () => {
     const [x] = auxOf(st, 'liubiao', 'wuxi');
     expect(size(x)).toBeGreaterThan(1);
     expect(armiesOf(st, 'wuxi').reduce((s, a) => s + size(a), 0)).toBeLessThan(had);
-    const mine = armiesOf(st, 'liubiao').find((a) => !a.aux)!; mine.loc = x.loc;
+    const mine = armiesOf(st, 'liubiao').find((a) => !a.aux)!; moveArmy(st, mine, x.loc);
     mergeArmies(st, mine, x);
     expect(auxOf(st, 'liubiao').length).toBe(1);
     sendHome(st, x);
@@ -126,7 +129,7 @@ describe('抚夷', () => {
   it('攻下的部族之地：民心不附又无驻军会复叛，亡了的部族能再起', () => {
     const st = game('liubiao');
     for (const id of ['wuxi', 'linjun']) transfer(st, id, 'liubiao');
-    st.armies = st.armies.filter((a) => a.fac !== 'wuxi'); st.facs.wuxi.alive = false;
+    keepArmies(st, (a) => a.fac !== 'wuxi'); st.facs.wuxi.alive = false;
     const c = county(st, 'linjun'); c.order = 10;
     expect(revoltOdds(st, c)).toBeGreaterThan(0.05);
     rise(st, 'wuxi', 'linjun', 'liubiao');
@@ -170,7 +173,7 @@ describe('沙摩柯', () => {
 describe('全电脑代打', () => {
   it.each([['200', 'liubei'], ['190', 'yuan']])('%s 年四十季：部族有存有亡，也有归附，不出错', (S, P) => {
     let st = newGame({ player: P, scenario: S, seed: 3, aiAll: true });
-    for (let i = 0; i < 40 && !st.over; i++) st = endTurn(st, { aiAll: true });
+    for (let i = 0; i < 40 && !st.over; i++) st = season(st, { aiAll: true });
     const left = TRIBE_DEFS.filter((d) => st.facs[d.id]?.alive);
     expect(left.length).toBeGreaterThanOrEqual(6);
     for (const d of left) for (const ch of st.chars) if (ch.status === 'active' && ch.fac === d.id) expect(ch.name.length).toBeGreaterThan(1);

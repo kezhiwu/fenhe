@@ -1,3 +1,0 @@
-8e17b375	and more
-4ab4b865	Support everywhere {0}{1}
-2b0aa76f	answered the call

@@ -1,22 +1,32 @@
 // 英文界面：译文表覆盖全部源码字面量，常见拼接句能整句译出
 import { describe, expect, it } from 'vitest';
-import { readdirSync, readFileSync } from 'fs';
-import { knowNames, trForce } from '../src/i18n/tr';
+import { readFileSync } from 'fs';
 import { NATIONS } from '../src/data/abroad/nations';
 import { TRIBE_CHARS } from '../src/data/tribes';
-import { openBio } from '../src/engine/abroad/tales';
+import { knowNames, trForce } from '../src/i18n/tr';
+import { openBio } from '../src/engine/tales/abroad';
+import book from '../scripts/i18n-en.cjs';
+import { learnNames } from '../src/i18n/learn';
 
 const CJK = /[㐀-鿿]/;
-const strings: { id: string; zh: string; args?: string[] }[] = JSON.parse(readFileSync(new URL('../i18n/strings.json', import.meta.url), 'utf8'));
+const strings = book.strings(), { ids, bad, dup } = book.read();
 
 describe('i18n 英文', () => {
   it('源码里每一条不带插值的中文都有译文', () => {
-    // 译文表里标 @skip 的是不上界面的字（数字表、程序画像的外貌词、随机人名用字）
-    const dir = new URL('../i18n/en/', import.meta.url);
-    const skip = new Set<string>();
-    for (const f of readdirSync(dir).filter((x) => x.endsWith('.txt'))) for (const ln of readFileSync(new URL(f, dir), 'utf8').split('\n')) { const m = ln.match(/^([0-9a-f]{8})\t@skip/); if (m) skip.add(m[1]); }
-    const bad = strings.filter((s) => !skip.has(s.id) && !/\{\d+\}/.test(s.zh) && CJK.test(trForce(s.zh.replace(/\{[王都]\}/g, '曹操'))));
-    expect(bad.map((s) => s.zh).slice(0, 10)).toEqual([]);
+    // 译文里标 @skip 的是不上界面的字（数字表、程序画像的外貌词、随机人名用字）
+    const none = strings.filter((s) => ids.get(s.id) !== '@skip' && !/\{\d+\}/.test(s.zh) && CJK.test(trForce(s.zh.replace(/\{[王都]\}/g, '曹操'))));
+    expect(none.map((s) => s.zh).slice(0, 10)).toEqual([]);
+  });
+  it('译文放在和源码对应的文件里，旁边的中文就是原文，没有作废的、写坏的、两处不一样的', () => {
+    const live = new Map(strings.map((s) => [s.id, s])), off: string[] = [];
+    for (const f of book.files()) for (const ln of readFileSync(f, 'utf8').split('\n')) {
+      const at = f.split('i18n/en/')[1], [id, , zh] = ln.split('\t');
+      if (!/^[0-9a-f]{8}$/.test(id)) continue;
+      const s = live.get(id);
+      if (!s || book.homeOf(s) !== at || s.zh.replace(/\n/g, '\\n') !== zh) off.push(`${at} ${ln.slice(0, 60)}`);
+    }
+    expect(off.slice(0, 5), '跑一遍 node scripts/i18n-sort.cjs').toEqual([]);
+    expect([...bad, ...dup]).toEqual([]);
   });
   it('年号、季节、势力名', () => {
     expect(trForce('建安五年')).toBe("Jian'an 5");
@@ -50,5 +60,19 @@ describe('i18n 英文', () => {
     expect(trForce('河南尹矿冶二级')).toBe('Henan mines and forges (level 2)');
     expect(trForce('✗ 230 年之后方可提出')).toMatch(/^✗ /);
     expect(trForce('女王国、伊都国、投马国')).toBe("the Queen's Country, Ito, Toma");
+  });
+  it('某家某人、分家的国名、只有姓的女子、一季一月的通报', () => {
+    learnNames();
+    const say: [string, string][] = [
+      ['袁绍军文丑向鄄城进兵，约六日可至', "Wen Chou of Yuan Shao's Host is marching on Juancheng, about 6 days away"],
+      ['魏张辽向鄄城进兵，约六日可至', 'Zhang Liao of Wei is marching on Juancheng, about 6 days away'],
+      ['小亚细亚大秦', 'Daqin of Asia Minor'], ['东大秦', 'Eastern Daqin'],
+      ['曹操娶马氏为妻', 'Cao Cao marries Lady Ma'], ['自马氏归于袁谭', 'leaves the Ma family for the house of Yuan Tan'],
+      ['孙权娶颍川钟氏为妻', 'Sun Quan marries Lady Zhong of Yingchuan'],
+      ['曹操军南征收兵：攻取三城。', "Cao Cao's Host ends the southern campaign. 3 cities were taken."],
+      ['本月落成七处：迦湿弥罗粮仓、呾叉始罗军屯等', '7 works finished this month: Kashmir granary, Taxila military farm and others'],
+      ['士族拥戴', 'Scholar-Gentry devoted'], ['司马懿前来任职', 'Sima Yi comes to serve'],
+    ];
+    for (const [zh, en] of say) expect(trForce(zh)).toBe(en);
   });
 });

@@ -1,6 +1,6 @@
 # How *Fenhe* was made — a design log
 
-I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16 and 21–25 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16, 21–25 and 29–30 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
 
 Quotes are my own messages, translated from Chinese and shortened; many were voice messages, so slips of the transcription have been corrected. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
@@ -61,6 +61,7 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 24 Dec | build 13 | "All of the copy is very colloquial … it should be neutral and objective"; then the rest of the game in the same voice | About 14,000 strings rewritten in Chinese and English; this repository updated |
 | 24 Dec | v3.0.1 | "It may open in English, but Settings must be able to switch directly to Chinese, and then every page has to change" | The language switch is back in Settings and in the menu of a campaign |
 | 25 Dec | v3.1 | "Give the player a complete, detailed walk through every feature, step by step … and teach them to click the terms and use the pin" | A tutorial of thirteen lessons and 215 steps on the real pages |
+| 29–30 Dec | v3.2 | "Improve the architecture of the whole game, as a software architect would … so that later updates are easier" | Code in ordered layers, a calendar that no longer stalls, saves that upgrade themselves, a serious bug in the year 200 removed |
 
 ---
 
@@ -232,6 +233,20 @@ I had held the tutorial back until everything it teaches was in place. On 25 Dec
 - **Terms and pins.** The third lesson teaches the tooltips: open, pin, follow a term to the next level, close. All 138 terms come up somewhere in the lessons.
 - **Checked by walking it.** A script followed the red frame through all 215 steps with a mouse and by touch, in both languages. It found a frame hidden behind tooltips, a card covering its own target, a button under a toolbar, and several English sentences assembled in the wrong order; all were corrected.
 
+## Phase 17 — Architecture, smoothness, stability (v3.2, 29–30 Dec)
+
+On 29 December I asked for a pass over the code itself: *"Improve the architecture of the whole game, in the role of a software architect, so that it runs more smoothly and later updates are easier. Remove the unnecessary, redundant code along the way and fix bugs, so that the game becomes smoother and more stable … up to commercial grade."*
+
+- **The rules were locked first.** Eight games with fixed seeds were recorded season by season. After each change to the code they were played again and had to match the record to the letter, so moving things around could not alter the game without being noticed.
+- **Layers.** The engine is now ten folders and the interface twelve, each allowed to refer only to those before it, and a test enforces the order. What happens in a day, at the end of a season and in the turn of a computer player became three lists of named steps. Each kind of change, such as a city changing hands or an officer changing sides, goes through one function.
+- **A calendar that does not stall.** The work of a heavy day is cut into slices of a few milliseconds and spread over several frames. Long lists draw one screen first and the rest afterwards, and saves are compressed piece by piece. With the processor slowed to a quarter of its speed, in a campaign twelve years old, the fastest setting rose from 16 to 34 frames per second, and the longest pause at normal speed fell from 0.39 to 0.08 seconds.
+- **A faster start.** The map and the mission trees are prepared while the player is still on the title screen. Returning to a saved game takes 0.7 seconds in place of 1.5 under the same conditions, and the page *Choose a Lord* opens in 0.25 seconds in place of 2.
+- **Faults stay small.** If one step of a day fails, it is recorded and skipped. If the running game cannot be read, the newest readable automatic save is opened and the player is told. Saves from the previous version are upgraded when they are opened.
+- **A serious bug came to light.** In the year 200, whenever the computer played Cao Cao, his mission tree completed the Battle of Guandu and the raid on Wuchao on the first day. A player who chose Yuan Shao began with three fifths of the army and two fifths of the grain, and two generals had already changed sides. Computer players now wait for the same dates and terms as the player.
+- **English filed by source.** Every English line is now kept under the source file it belongs to, with the Chinese beside it. The search that went with this found nearly a hundred missing or wrong lines, among them the Ma clan, which had been rendered as "Lady Horses".
+- **Closing the page no longer changes the game.** Reopening a save used to lose the bonuses of offices granted by the mission tree until the next season, and it reshuffled the year's deaths and debuts. A saved game now plays on exactly as if the page had never been closed. A test loads a save into a fresh copy of the engine and compares every number.
+- **Checked again.** 867 automated tests, 40 games played by a script and searched for impossible data, about 10,000 random clicks and all thirteen lessons, in both languages, without an error.
+
 ---
 
 ## Decisions that shaped the game
@@ -260,13 +275,14 @@ I had held the tutorial back until everything it teaches was in place. On 25 Dec
 | Neutral, objective text throughout | Me | Colloquial text read oddly in a game of this kind |
 | The tutorial comes last | Me | Everything it teaches should be in place first |
 | The tutorial covers every feature by doing, not by reading | Me | A new player should never be unsure what to do next |
+| Rework the architecture of the whole game | Me | Later updates should be easier, and the game smoother and more stable |
 | Fantasy over simulation | Me | It is a PvE game; enjoyment comes before strict historical accuracy |
 
 ## Problems we found and how they were solved
 
 - **Stalemate in the paper prototype** → three fronts and Yuan Shao's succession crisis.
 - **Money and grain with nothing to buy** → buildings and policies (v0.2), then clans and edicts, a granary cap, trade, wonders, and rising army pay.
-- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended as the largest power in China in 15 of 21 computer-only games from 200 CE and Yuan Shao's in 5, and Xu You defected to Cao Cao in 17.
+- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended as the largest power in China in 36 of 42 computer-only games from 200 CE and Yuan Shao's in 6, and Xu You defected to Cao Cao in 30.
 - **Missions completing after they became impossible** → explicit failure conditions.
 - **Faction names like "荀和"** (random names inherited by a dynasty) and anachronistic Warring States titles → historical naming rules.
 - **Map labels overlapping** in crowded periods → a label layout that rotates, shrinks, moves and finally hides labels.
@@ -287,6 +303,8 @@ I had held the tutorial back until everything it teaches was in place. On 25 Dec
 - **A blank page on slow connections** while several megabytes of script arrived → the page now shows the title first and loads the script last.
 - **A missing language switch**: it was taken out of Settings during the change to the calendar and not put back. I found this when I opened the web version → it is now the first line of Settings and of the campaign menu, and a test fails if any module is written but not used (v3.0.1).
 - **Lost days**: leaving through the menu or closing the page while the calendar was running returned to the last pause → the game is now saved whenever a page opens, every eight seconds while time runs, and at the moment the page closes (v3.0.1).
+- **Yuan Shao lost two fifths of his army on the first day** whenever the computer played Cao Cao, because the computer's missions could be completed at once → they now keep the same calendar as the player's, and a completed mission of a computer player no longer takes troops or grain from another realm (v3.2).
+- **Busy days stopped the screen** for up to 0.4 seconds in a long campaign → the day is cut into slices of a few milliseconds (v3.2).
 
 ## Numbers
 
@@ -297,9 +315,9 @@ I had held the tutorial back until everything it teaches was in place. On 25 Dec
 - 595 scripted events, 261 of them overseas
 - 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
 - 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
-- 14,646 interface and content strings, all available in English
-- About 65,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
-- 829 automated tests in 36 files; batch simulation of whole games; headless-browser checks in both languages
+- 14,641 interface and content strings, all available in English
+- About 67,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
+- 867 automated tests in 39 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 

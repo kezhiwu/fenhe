@@ -1,0 +1,14 @@
+40975243	@skip	永久
+916e24ce	@skip	限时
+afd1f966	@skip	宣称
+471d1e0b	Aims	志
+1bae85f8	Beyond the Passes	异域之志
+c8ddb146	Ambitions Under Heaven	天下之志
+1316e7e5	Expansion, government and diplomacy of the realm.	本国的开拓、治理与邦交。
+579df1f5	A regional power strengthens its army and government with the aim of pacifying the realm.	割据一方，整军经武，以求安定天下。
+01c1743c	@skip	一二三
+dae8fb11	Far Designs	远图
+53a2474a	Founding	立国
+8e6bb02a	Statebuilding	经略
+ad08bb69	@skip	岔
+a48f3ad0	@skip	想

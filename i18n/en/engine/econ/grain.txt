@@ -1,0 +1,5 @@
+6fa117ab	Relief already given this season	本季已赈济
+6537954f	Not enough Grain	粮不足
+2d24af0f	Support is already full	民心已满
+cfde63c7	Settlers can be recruited again in {0} seasons	{0} 季后可再次募民
+4c44bda3	Population is at its limit (a granary raises it)	人口已达上限（修建粮仓可提高）

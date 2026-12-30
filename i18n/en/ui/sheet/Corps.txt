@@ -1,0 +1,5 @@
+50dad7e3	{0} raised, {1} at most	已有{0}支，至多养{1}支
+4d159daa	/{0} men	/{0}人
+adc052d3	Raise	成军
+d0f11fc3	Raise the {0}	练成{0}
+66d40914	{0} men, forming a battalion of their own at the muster point	{0}人，于集结地自成一营

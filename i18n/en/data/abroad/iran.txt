@@ -1,0 +1,208 @@
+8f8bdb3b	Parthia	安息
+0aa02d57	Babylonia	巴比伦尼亚
+4b99dc1b	Ctesiphon	斯宾
+d6b4e304	Ctesiphon	泰西封
+b78e0d5f	The royal capital on the east bank of the Tigris, facing the Greek city of Seleucia	底格里斯河东岸的王都，对岸为希腊人所建的塞琉西亚
+291d5661	Babylon	巴比伦
+7676b628	The capital of ancient Babylonia, now in decline, with only its astronomer priests remaining	古巴比伦王国旧都，今已衰落，仅存观星的祭司
+ea0d815c	Nehardea	尼哈迪亚
+a5f8f1d9	A center of Jewish learning and the seat of the Exilarch	犹太人学术中心，流亡者领袖驻于此
+8a9996c7	Adiabene	阿迪亚波纳
+9e399692	Arbela	阿尔贝拉
+c8fb119d	Near here, at Gaugamela, Alexander defeated Darius	其附近的高加米拉为亚历山大击败大流士之地
+e93cb5a0	Hatra	哈特拉
+a04a6c11	A round city in the desert devoted to the Sun, which neither Trajan nor Severus could take	沙漠中的圆城，供奉太阳神，图拉真与塞维鲁均未能攻克
+b6a811d5	Characene	查拉塞尼
+7db4762d	Tiaozhi	条支
+8ff0038e	Charax	喀拉克斯
+d6154dcf	It lies on the western sea. Gan Ying came this far, meant to cross, and turned back	临西海，甘英至此，欲渡而还
+23179c36	Elymais	埃利迈斯
+9d758dd1	Susa	苏萨
+6635ec72	The winter capital of old Persia	古波斯的冬都
+48a68b31	The temple in the mountains holds gold and has been plundered by many kings	山中神庙藏有黄金，屡遭诸王劫掠
+f30b174f	Persia	波斯
+554d9a71	Persis	法尔斯
+e10bd650	Stakhr	伊斯塔赫尔
+f220fec6	It lies near Persepolis, the old Persian capital, and the sacred fire in the temple of Anahita never goes out	邻近波斯故都波斯波利斯，阿娜希塔神庙的圣火长燃不熄
+a59f8373	Darabgerd	达拉布吉尔德
+9675f5bb	A round city that Ardashir once commanded	圆形之城，阿尔达希尔曾任此地城主
+e8015ae9	Gor	戈尔
+162284df	A basin ringed by mountains where Ardashir built a new round city	四面环山的盆地，阿尔达希尔在此营建圆形新城
+b5921358	Carmania	卡尔马尼亚
+22c5cb53	Southern Parthia	安息南境
+c5729c65	A thousand li of shifting sand, with towns only where there is water	流沙千里，城邑依水而居
+043dd342	Hormuz	奥尔穆兹
+bfe5f539	A port on the strait from which dates and horses are shipped	海峡上的港口，由此输出椰枣与马匹
+22e674e9	Media	米底
+0d183937	Ecbatana	阿蛮
+2b6910b0	Ecbatana	埃克巴坦那
+e98b75a1	It lies thirty-four hundred li west of Parthia proper and is the king's summer capital	自安息西行三千四百里至此，为国王夏都
+66ba00c2	Rhagae	拉伊
+c68bafe0	The great city of eastern Media	米底东部的大城
+2620ad68	Aspadana	阿斯帕达纳
+2d798b4d	An oasis in the middle of the plateau	高原中央的绿洲
+ddc4ed92	Atropatene	阿特罗帕特尼
+a3976ee8	Northern Parthia	安息北境
+55e4f3ae	Ganzak	甘扎克
+3be3acb5	A land of deep mountains and many horses, and the seat of a sacred fire	山深多马，为圣火所在
+42dfeb67	Kabala	卡巴拉
+ba304d11	The capital of the Caucasian Albanians, with the pass of the Alans to its north	高加索阿尔巴尼亚人的都城，其北为阿兰人的山口
+9bacedfc	Parthia	帕提亚
+95c9c16f	Hedu	和椟城
+28800b17	Hecatompylos	赫卡托姆皮洛斯
+3a69db8d	The old seat of the Parthian kings, twenty-five thousand li from Luoyang	安息王旧都，去洛阳二万五千里
+aa3e837a	Nisa	尼萨
+f9ad16bc	The site of the royal tombs and wine stores of the Arsacids	阿尔萨息王室的陵墓与酒窖所在
+821e8381	Hyrcania	希尔卡尼亚
+57f1d771	Forest land on the Caspian coast, with many tigers	里海沿岸的林地，多虎
+8484c5bd	Abarshahr	阿帕沙尔
+c18fe9c0	The old pastures of the Parni	帕尔尼人的旧牧地
+1fc679fb	Merv	木鹿
+5bfc07f6	Merv	木鹿城
+98ca5050	Margiana	马尔吉亚那
+2d1e6c80	The eastern edge of Parthia, called Lesser Anxi	安息东界，号为小安息
+6da35377	Aria	阿里亚
+b75081fc	An oasis on the Hari	哈里河上的绿洲
+418bfeef	Wuyi	乌弋
+7ac8e7c9	Sakastan	塞斯坦
+34983d5e	Alexandria Prophthasia	乌弋山离
+27a4b7b6	A hot, flat country with lions and rhinoceroses, the lands of the house of Suren	地暑热莽平，有狮子、犀牛，为苏伦家族封地
+ee580e08	Arachosia	阿拉霍西亚
+fcde061c	A city founded by Alexander on the southern road to India	亚历山大所建之城，位于通往天竺的南道
+b4d00111	Armenia	亚美尼亚
+86a39d75	Artaxata	阿尔塔沙特
+c1efe5e3	Hannibal is said to have chosen the site for the king of Armenia	相传由汉尼拔为亚美尼亚王选定城址
+e56c910a	Karin	卡林
+2f5e18f5	The uplands at the source of the Euphrates	幼发拉底河源头的高地
+c94186fc	Tigranocerta	提格拉诺凯尔塔
+3371fb01	A city founded by Tigranes the Great	提格兰大帝所建之城
+18b671d1	Iberia	伊比利亚
+92f131a9	Mtskheta	姆茨赫塔
+7043aa49	The royal city south of the passes of the Caucasus	高加索山口以南的王城
+6a1633ce	Phasis	法西斯
+00003e37	The place where Jason sought the Golden Fleece in Greek legend	希腊传说中伊阿宋求取金羊毛之地
+71c1e599	Arabia	阿拉伯
+01a28391	Saba	萨巴
+d1de13b5	Marib	马里卜
+e0ce501f	Its great dam waters the gardens on both banks	以大坝灌溉两岸田园
+f8046efb	Sanaa	萨那
+dabcf3aa	A city of the highlands, where the palace of Ghumdan stands	高原城市，加乌姆丹宫即建于此
+a1963c82	Najran	纳季兰
+d321b884	The first stop for the incense going north	香料北上的第一站
+98072e88	Himyar	希木叶尔
+bbcb3351	Zafar	扎法尔
+56f89256	The royal city on the hilltop	山顶上的王城
+6020f8fd	Muza	穆扎
+8a8e3d90	A market town near the mouth of the Red Sea, whose ships and sailors are mostly Arab	红海口的市镇，船只与水手多为阿拉伯人
+dca1aa3a	Aden	亚丁
+d914738f	Known as Arabia the Blessed, where ships from India and Egypt meet to trade	有“幸福的阿拉比亚”之称，印度与埃及的船只在此交易
+836eb563	Hadramawt	哈德拉毛
+458f624c	Shabwa	沙卜瓦
+7bf5fa8b	It has sixty temples, and frankincense is taxed at one tenth	有神庙六十座，乳香按十分之一征税
+0760229a	Qana	卡纳
+543ed581	The harbor where frankincense is loaded	乳香装船的港口
+4d5cfb22	Sumhuram	苏姆胡兰
+8d418b0d	It stands below the hills where the frankincense trees grow	背靠乳香树生长的山坡
+978ca472	Yathrib	雅特里布
+ae457378	An oasis of date palms where caravans stop	产椰枣的绿洲，商队停驻之地
+b153d50c	Gerrha	格拉
+a20c7f67	A rich city on the western shore of the Persian Gulf, built of blocks of salt	波斯湾西岸的富庶之城，以盐块筑成
+5ed772e5	Dumatha	杜马特
+ecf19850	Wells and a castle in the middle of the desert	沙漠中的水井与城堡
+0b15752b	Omana	奥马纳
+2b8c7192	It produces copper and builds ships of sewn planks	产铜，以缝合之法造船
+edefe3f5	Ethiopia	埃塞俄比亚
+0e249ea3	Aksum	阿克苏姆
+5172869b	The royal capital, famous for its great stelae	王都，以方尖巨碑著称
+b6c440a0	Adulis	阿杜利斯
+9c7df089	A port that ships ivory, tortoiseshell and rhinoceros horn	输出象牙、玳瑁与犀角的港口
+0d35ce32	Avalites	阿瓦利特斯
+fbb213f2	A market on the southern shore of the strait, where myrrh is loaded	海峡南岸的市集，没药由此装船
+174c471a	Kush	库施
+5a0dfe12	Meroe	麦罗埃
+24d6b2ff	A center of ironworking with great heaps of slag; the queen mother is called the Kandake	冶铁中心，炉渣堆积如山；太后称坎达刻
+106e72a4	Napata	纳帕塔
+f1523dc9	The holy mountain of Amun	阿蒙神的圣山
+4c7ae45c	Primis	普里米斯
+75679b43	North of the Second Cataract; the border zone with Rome is twelve schoinoi long	位于第二瀑布以北，与罗马以十二舍诺斯之地为界
+a54792aa	Africa	阿非利加
+9a59a24d	Garama	加拉马
+3e36186f	The Garamantes have dug hundreds of li of water channels beneath the desert	加拉曼特人在沙漠之下开凿数百里水渠
+0613520f	Vologases	沃洛加西斯
+f19763de	King of Parthia, on the throne since 147. He reigned forty-four years, and in his last years a rival also claimed the title	安息王，公元一四七年即位；在位四十四年，晚年国中另有人称王
+45b77418	Valarsh	瓦加尔什
+be32181f	First king of Armenia and then of Parthia; his support for Niger brought an attack by Severus	先为亚美尼亚王，后继安息王位；因支持尼格尔招致塞维鲁来攻
+389cc0f0	Osroes	奥斯罗伊斯
+9ebef5a1	He made himself king in Media and struck his own coins	于米底自立为王，自行铸钱
+aa94c52f	Vologases VI	沃洛加西斯六世
+1e63a0ca	He held Ctesiphon and divided the kingdom with his brother Artabanus	据泰西封，与兄弟阿尔达班分国而治
+d86f0187	Artabanus	阿尔达班
+d29b2abd	The last king of Parthia; he fought the Romans for three days at Nisibis and made them pay, and later fell at Hormozdgan	安息末代国王；于尼西比斯激战三日，迫使罗马赔款，后战死于霍尔木兹甘
+95341bd5	Suren	苏伦
+e66dfab7	Head of one of the seven great houses, with the hereditary right to crown the king; his name is not recorded	七大家族之一的族长，世袭为国王加冕之权；名字史书不载
+72082c8f	Karen	卡伦
+f7b16898	Of one of the seven great houses, holding Nahavand in Media; his name is not recorded	七大家族之一，据米底的纳哈万德；名字史书不载
+00fd36a8	Narses	纳尔西斯
+3200302d	King of Adiabene, friendly to Rome; the Parthian king had him drowned in the Great Zab	阿迪亚波纳王，亲近罗马；后为安息王沉于大扎卜河
+1b81767f	Gochihr	戈奇赫尔
+0b161cdf	King of Persis, of the Bazrangid house; killed by Pabag	法尔斯王，出自巴兹兰吉家族；为帕佩克所杀
+0bfecbd1	Papak	帕佩克
+4fda308f	Priest of the sacred fire in the temple of Anahita; his sons killed the old king for him	阿娜希塔神庙的圣火祭司；由其子杀死旧王
+c5368870	Shapur son of Papak	沙普尔·帕佩克
+f0300eb3	Eldest son of Pabag; killed by a falling stone in an old palace	帕佩克长子；于旧宫中为坠石击中身亡
+df4d52f0	Ardashir	阿尔达希尔
+de98e653	Commander of Darabgerd; he later united Iran and became King of Kings	达拉布吉尔德城主；后统一伊朗，称万王之王
+2f641f82	Denag	德纳格
+b590dd89	Ardashir's queen	阿尔达希尔的王后
+59952438	Tansar	坦萨尔
+32271e9b	High priest, who wrote to the vassal kings for Ardashir urging them to submit, and collected the scattered scriptures	大祭司，曾代阿尔达希尔致书诸侯劝降，并整理散佚的经文
+295b9f0e	Shapur	沙普尔
+8ab1aa1d	King of Persia; he captured a Roman emperor and built Gundeshapur	波斯王；曾俘获罗马皇帝，兴建军迪沙普尔
+3c8bb906	Kartir	卡尔提尔
+fd360718	High priest under several kings, who had his own achievements carved on the royal reliefs	大祭司，历事数王，将自身功绩刻于王室石壁
+0c13b675	Mani	摩尼
+f62554ba	Painter and prophet, founder of Manichaeism; his religion later spread as far as Tang China	画师与先知，创立摩尼教；其教后传至唐土
+60345016	Khosrov	霍斯罗夫
+6605b0c6	King of Armenia and son of the Parthian king; Caracalla later lured him away and held him prisoner for two years	亚美尼亚王，安息王之子；后为卡拉卡拉诱捕，囚禁两年
+a9c2b1f1	Tiridates	梯里达底
+2e34b1cb	Son of Khosrov, who received his crown from Rome	霍斯罗夫之子，王冠由罗马授予
+e2828a2a	Mamikonian	马米科尼扬
+7b1044bc	Hereditary commander of Armenia, whose family tradition says that its ancestors came from the land of the Qin in the east	亚美尼亚世袭统帅，家传其先祖来自东方秦人之国
+b9c288ec	Amazasp	阿马扎斯普
+72ab1204	King of Iberia, of the line of Pharasmanes II	伊比利亚王，法尔斯曼二世之后
+7d505537	Rev	雷夫
+cb694e2a	King of Iberia, called the Just, who ended the sacrifice of children	伊比利亚王，有“公正者”之称，废止以儿童献祭的旧俗
+8b7fe9e4	Abdsamiya	阿卜杜萨米亚
+2888b63d	King of the Arabs; he sent mounted archers to help Niger and twice held Hatra	阿拉伯人之王；曾派弓骑援助尼格尔，两度守住哈特拉
+73a442d8	Sanatruq	萨纳特鲁克
+a52cf185	The last king of Hatra; the Persians took the city, and legend says that his daughter opened the gate	哈特拉末代国王；城为波斯攻破，传说由其女打开城门
+6279538c	Orodes	奥罗德斯
+69aafeec	King of Elymais, known only from coins	埃利迈斯王，事迹不详，仅见于钱币
+22fd1d3a	The Sakastan Shah	塞斯坦沙
+04a3163c	Lord of Wuyi Shanli, of the Indo-Parthian royal house; his name is not recorded	乌弋山离之主，出自印度帕提亚王室；名字史书不载
+0f64d267	Alhan	阿勒罕
+f4561e25	King of Saba, in full Alhan Nahfan, of the Hamdan; an ally of Aksum	萨巴王，全名阿勒罕·纳赫凡，出自哈姆丹部，与阿克苏姆结盟
+fc038497	Shair	沙伊尔
+05b055f5	King of Saba, in full Sha'ir Awtar; he took Shabwa and later turned against the Aksumites	萨巴王，全名沙伊尔·奥塔尔；曾攻取沙卜瓦，后转而讨伐阿克苏姆人
+4b38b9fc	Tharan	塔兰
+a9985f6a	King of Himyar, in full Tharan Yuhan'im	希木叶尔王，全名塔兰·尤哈尼姆
+9145ca8d	Laziz	利阿兹
+f0176c09	King of Himyar, in full Li'azz Yuhanif; he joined Saba in driving out an Aksumite prince	希木叶尔王，全名利阿兹·尤哈尼夫；曾与萨巴联合驱逐阿克苏姆王子
+40cee52d	Shammar	沙马尔
+70c76b7b	Shammar Yuhar'ish, who united South Arabia	沙马尔·尤哈里什，统一南阿拉伯
+21e74726	Yadail	亚达伊勒
+e253cad9	King of Hadramawt, in full Yada'il Bayin	哈德拉毛王，全名亚达伊勒·巴因
+9afe7db7	Iliazz	伊利阿兹
+df6ba5d0	King of Hadramawt, in full Il'azz Yalut, married to a princess of Saba; his wife's brother later took him captive to Marib	哈德拉毛王，全名伊利阿兹·亚卢特，娶萨巴公主；后为妻兄所俘，押往马里卜
+acdb481d	Zoscales	佐斯卡勒斯
+86a52aab	King of Aksum; the Periplus of the Erythraean Sea says that he was miserly but versed in Greek	阿克苏姆王；《厄立特里亚海航行记》称其吝啬而通晓希腊文
+8dbabdd8	Gadarat	加达拉特
+92383e6d	The first king of Aksum to take an army across the sea to Arabia	首位渡海进军阿拉伯的阿克苏姆王
+3d885f57	Beygat	贝加特
+c4a253c0	Son of Gadarat, who held Zafar for seven months	加达拉特之子，曾据有扎法尔七个月
+f0564a5e	Azeba	阿兹巴
+7f9ee536	King of Aksum, who continued the wars across the strait	阿克苏姆王，继续在海峡对岸用兵
+91f9ca81	Tarekeniwal	塔雷肯尼瓦尔
+3e935715	King of Kush, known only from his pyramid at Meroe. Reliefs on the pylon of its chapel show him triumphing over his enemies	库施王，仅见于麦罗埃的金字塔；塔前礼拜堂的门楼浮雕刻其战胜敌人之状
+8eabb1b5	Teqorideamani	特科里德
+885b0511	King of Kush, who sent envoys to Philae with gold for Isis	库施王，曾遣使至菲莱向伊西斯献金

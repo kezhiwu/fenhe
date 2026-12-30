@@ -1,13 +1,14 @@
 // 新手教程：十三课都布置得出来、没有坏数据；讲稿里点到的词条、城池、人物、势力都确有其物；教学局里别家不动、不生事
-import { describe, expect, it } from 'vitest';
-import { absDay, tickDay } from '../src/engine/clock';
-import { LESSON_IDS, teachGame } from '../src/engine/teach';
-import type { GameState } from '../src/engine/types';
-import { CODEX } from '../src/ui/codex';
-import { groupOf, type SheetId } from '../src/ui/Sheets';
+import { faults } from './invariants';
+import type { GameState } from '../src/engine/core/types';
+import { absDay } from '../src/engine/core/util';
+import { tickDay } from '../src/engine/game/clock';
+import { LESSON_IDS, teachGame } from '../src/engine/game/teach';
+import { CODEX } from '../src/ui/kit/codex';
+import { groupOf, SheetId } from '../src/ui/sheet/list';
 import type { Op, Step } from '../src/ui/teach/kit';
 import { LESSONS } from '../src/ui/teach/lessons';
-import { faults } from './invariants';
+import { describe, expect, it } from 'vitest';
 
 const made = new Map<string, GameState>();
 const lesson = (id: (typeof LESSON_IDS)[number]) => { if (!made.has(id)) made.set(id, teachGame(id)); return structuredClone(made.get(id)!); };

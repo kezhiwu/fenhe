@@ -1,10 +1,10 @@
 // 城市图：处处有图，张张用得上，洛阳、邺、许、秣陵、下邳随局面换图
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { newGame } from '../src/engine/game';
-import { county, turnOf } from '../src/engine/util';
-import { cityArt, cityUrl, PLACE, sceneOf } from '../src/ui/cityart';
-import { CITY_IDS } from '../src/ui/citylist';
+import { county, turnOf } from '../src/engine/core/util';
+import { newGame } from '../src/engine/game/start';
+import { cityArt, cityUrl, PLACE, sceneOf } from '../src/ui/art/cityart';
+import { CITY_IDS } from '../src/ui/art/citylist';
 
 const at = (scenario: string, player: string) => newGame({ player, scenario, seed: 7 });
 
@@ -51,7 +51,7 @@ describe('城市图', () => {
   });
 
   it('事件标题都真有其事', () => {
-    const src = readdirSync('src/engine').filter((f) => f.endsWith('.ts')).map((f) => readFileSync('src/engine/' + f, 'utf8')).join('\n');
+    const src = readdirSync('src/engine', { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.ts')).map((f) => readFileSync('src/engine/' + f, 'utf8')).join('\n');
     expect(Object.keys(PLACE).filter((t) => !src.includes(`'${t}'`))).toEqual([]);
   });
 

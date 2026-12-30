@@ -1,12 +1,12 @@
 // 国之大役：办成了是永久的好处；还能一期一期往下修，一共四期
 import { describe, expect, it } from 'vitest';
-import { setOwner } from '../src/engine/land';
-import { mod } from '../src/engine/mods';
-import { aiWorks, startWork, whyWork, WORK, workCost, workLv, workMods, workTick, WORK_SEATS, WORK_TOP, WORKS } from '../src/engine/works';
-import { seatCount } from '../src/engine/facts';
-import { stale } from '../src/engine/memo';
-import type { GameState } from '../src/engine/types';
 import { fresh } from './fresh';
+import { stale } from '../src/engine/core/memo';
+import type { GameState } from '../src/engine/core/types';
+import { seatCount } from '../src/engine/world/facts';
+import { setOwner } from '../src/engine/world/land';
+import { mod } from '../src/engine/world/mods';
+import { aiWorks, startWork, whyWork, WORK, WORK_SEATS, WORK_TOP, workCost, workLv, workMods, WORKS, workTick } from '../src/engine/econ/works';
 
 /** 地够大、钱够多的曹操 */
 const big = () => {

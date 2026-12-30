@@ -1,0 +1,10 @@
+a351fd08	@skip	功
+aae48841	@skip	事
+c2b548a4	@skip	劫
+127c61ab	@skip	暗
+53e00f75	Verse	诗
+79b63993	@skip	终
+eb7cf7b7	Unlocks	解锁
+b755b683	People	人物
+35235ea1	@skip	史
+778de908	@skip	演

@@ -1,0 +1,97 @@
+4fed5660	VAL	武
+ba49c6d8	To quell disorder is to be called Martial	克定祸乱曰武
+1d56b27a	Wen, the Civil	文
+f04f1338	To set Heaven and Earth in order is to be called Cultured	经纬天地曰文
+8d3e0b3b	To be wise and good and known everywhere is to be called Far-Famed	圣善周闻曰宣
+fca811d4	Bright	明
+c10d9b81	To shine on the four quarters is to be called Bright	照临四方曰明
+bb357862	Cheng, the Accomplished	成
+117ae4a8	To settle the people and found good government is to be called Accomplished	安民立政曰成
+60eef57e	To open new land and subdue the distant is to be called Pillar	辟土服远曰桓
+b2285998	Broadening	襄
+a11cdd1b	To widen the land with virtue is to be called Broadening	辟地有德曰襄
+de467ec7	To love the people and delight in giving is to be called Kind	爱民好与曰惠
+f4f980e1	Jing, the Bright	景
+84817d9c	To do right and act with firmness is to be called Luminous	布义行刚曰景
+187f34bf	To be wise, and known in every place, is to be called Illustrious	圣闻周达曰昭
+8c1c0d9a	Solemn	穆
+e486c35d	To spread virtue and hold to what is right is to be called Solemn	布德执义曰穆
+600460a7	Stern	庄
+cfa0fcb1	To be warlike and not succeed is to be called Stern	武而不遂曰庄
+8c5621e5	Yielding	献
+300884a8	To be quick of mind and wise is to be called Yielding	聪明睿智曰献
+e0403c45	Remembered	怀
+e4e8a4a1	To be kind and die young is to be called Remembered	慈仁短折曰怀
+9a5d2d0a	Pitied	愍
+a8c04179	To meet with calamity while ruling is to be called Pitied	在国逢难曰愍
+02c80fe0	Harsh	厉
+5bfd82f9	To kill the innocent is to be called Harsh	杀戮无辜曰厉
+cb4ed691	Scorching	炀
+0ecfd82e	To cast off ritual and drive men away is to be called Scorching	去礼远众曰炀
+df127f4b	Beginnings	起家
+a47e0946	{0} began without territory and with only a handful of followers.	{0}起于流寓，初无封地，部属仅数人。
+2ad0a1a7	{0} began with {1} cities, a weak power surrounded by stronger ones.	{0}初据{1}城，势力微弱，四面皆为强敌。
+33c354d8	{0} began with {1} cities, a power of middle rank.	{0}初据{1}城，实力居群雄之中。
+98623aba	{0} began with {1} cities and the largest army of the day.	{0}初据{1}城，兵力为一时之冠。
+cbba8159	One ruler governed throughout its {0} years.	前后{0}年，始终由一人主政。
+53c6301a	There was no change of ruler in its {0} years.	前后{0}年，其间未曾易主。
+dde99e34	In the course of {0} years the succession passed to {1}, and the realm endured.	前后{0}年，其后由{1}继位，基业得以延续。
+e7ab4fff	In the course of {0} years it had {1} rulers, the last being {2}.	前后{0}年，历{1}主，末主为{2}。
+cb201023	War	用兵
+a9c22e15	It fought little, only {0} battles in all, and expanded mostly by other means.	用兵较少，前后仅{0}战，扩展多不依赖武力。
+bb57b52e	Of {0} battles it won {1} and was seldom defeated.	大小{0}战，胜{1}战，鲜有败绩。
+c71053cf	Of {0} battles it won {1}, with defeats as well as victories.	大小{0}战，胜{1}战，互有胜负。
+e0c1ada9	Of {0} battles it lost more than it won, but it recovered each time.	大小{0}战，败多胜少，仍屡次重整。
+99c44053	The victory over {1} at {0} greatly raised its standing.	{0}一役击败{1}，声势由此大振。
+c7af8d9d	The defeat at {0} was costly.	{0}之败，伤亡甚众。
+8bd3b570	Its commanders fought well against superior numbers and kept losses low.	用兵能以寡敌众，注重减少伤亡。
+bf99a83a	Its wars were costly in lives and weighed heavily on the people.	历次战事伤亡甚重，民间负担沉重。
+defb1797	It often won by stratagem: night raids, cut supply lines, feigned retreats and fire.	作战多用奇策，常以夜袭、断粮、诱敌、火攻取胜。
+7b94f9b7	In later years it gained whole states by diplomacy, without fighting.	后期多以使节招降他国，不战而得其地。
+44fb82e1	It also won cities by negotiation and did not rely on arms alone.	亦曾以交涉取得城池，不专恃武力。
+1f5ac582	Government	治民
+eda6ecd9	Its government was lenient, its commanderies were at peace, and banditry was rare.	治民宽简，郡县安定，盗贼罕见。
+af28e03b	Its government was neither harsh nor lax. The people were not rich, but there was no unrest.	治民不扰不弛，百姓虽未富足，亦无变乱。
+4595b495	The country was barely settled, taxes and labor service were heavy, and there were complaints.	境内初定而赋役较重，民间时有怨言。
+9d63e0fd	It never won the support of the people, and there were repeated revolts in the rear.	民心始终未附，后方屡有叛乱。
+6bc9415b	In flood, drought and epidemic, relief came first, and tens of thousands were saved.	遇水旱疾疫，先行赈济，存活者以万计。
+f2805fa8	Its great works included {0}. They were costly and long remained in use.	所兴大役有{0}，耗费甚巨，后世沿用。
+ddbc45f5	It put advantage before principle, and the people respected it without affection.	处事重利轻义，百姓敬畏而不亲附。
+1ddd6a4d	It put principle before advantage, and in time it was widely trusted.	处事重义轻利，久而为各方所信。
+649e0269	No rival of the day had so many able men, advisers and generals alike.	所得人才为一时之冠，谋臣武将皆备。
+f72940b7	Many of its officers were among the best of the age, and each was well employed.	左右多为一时之选，各任其职。
+2576febb	It had few talented men but made full use of them.	人才不多，而能各尽其用。
+5947844d	In its later years few capable advisers remained.	晚期人才凋零，可与谋事者甚少。
+36298b6b	It did not tolerate frank advice, and some were punished for giving it.	不能容纳直言，有因进谏而获罪者。
+2d0ee51c	It executed men who had surrendered, which made others reluctant to submit.	曾诛杀降者，远方因此疑惧。
+37be2c59	It treated fallen rulers with courtesy, and more and more submitted.	以礼待亡国之君，归附者日众。
+a06fda24	{0} was known for benevolence, and followers stayed through every hardship.	{0}以仁厚著称，部属虽历患难而不离去。
+fd0a5d8d	Status	名分
+bcccce62	Its assumption of the imperial title met little opposition.	称帝之时，各方多无异议。
+c1ec9f84	When it assumed the imperial title there was dissent, but none dared voice it openly.	称帝之时，海内有异议而未敢公开。
+a23b0b47	It commanded in the name of the Son of Heaven and never claimed the imperial title. Later judgments of its intentions differ.	奉天子以令不臣，始终未称帝，后世对其本意评价不一。
+36ef682b	It held the title of king and never claimed the imperial one. Later judgments of its intentions differ.	位止于王，未曾称帝，后世对其本意评价不一。
+38a3dab6	It held the title of duke with power over a whole region, and went no higher.	爵至公，权倾一方，未再进号。
+4976a34b	It never accepted the title of duke or king and remained a provincial governorship to the end.	始终不受公王之号，以州牧终其事。
+4f9ff393	Its legitimacy was weak and gave its enemies grounds for war.	大义有亏，屡为他方讨伐之名。
+04b0bf4b	Distant Lands	远略
+792ff9ad	Several foreign chiefs submitted to the court, and the frontier was at peace for decades.	四夷君长入朝归附者数部，边郡数十年无战事。
+1895e16c	Some peoples beyond the frontier also accepted its seals of office.	塞外部众亦有受其印绶者。
+55ae4dae	Its envoys crossed the Pamirs to the west and the sea to the east, and embassies from distant lands are on record.	使节西越葱岭，东渡大海，远方遣使来朝者见于史册。
+4ac7c0a3	It sent envoys to distant countries and became known overseas.	曾遣使远国，声名闻于海外。
+5ae6d3c2	The envoys' account of Danzhou is close to legend and is recorded here for reference.	使者所报亶洲之事近于传说，姑录以备考。
+b7d9f79d	The Balance	得失
+35589fe1	The nine provinces were reunited under {0}, and the wars that began with the Yellow Turbans came to an end. What followed lies outside this account.	自黄巾起事以来，至{0}始合九州于一，战事平息。此后之事不在本篇之内。
+abefe31d	Its undertaking was completed with “{0}.” The full course of events is given above.	至「{0}」而大业告成，始末见前录。
+1d12b0da	Holding {0} tenths of the realm, it stopped expanding and spared the people further war.	据有天下十分之{0}，不再扩张，百姓免于战事。
+92fc9167	A treaty divided the realm. It was never unified, but in the decades that followed the fields were tilled again and the garrisons went home.	会盟分疆，虽未一统，其后数十年间农耕得以恢复，戍卒得以还乡。
+03ef25b1	It surrendered its maps and registers. The dynasty ended, and the people were spared.	奉图籍归降，宗庙虽废，百姓得以保全。
+4eb90d5d	{0} rose quickly and fell quickly, losing every city within {1} years.	{0}兴起迅速，败亡亦速，{1}年之间城邑尽失。
+3b34a46c	After {0} years its entire territory was lost.	据地{0}年，终至全部失守。
+ec2c6b35	The realm passed in the end to {0}. {1} did not unify it but kept its own region.	天下终归于{0}。{1}虽未能一统，仍得保有一方。
+22668a76	It lasted longest and expanded farthest but never completed the unification.	享国最久，拓地最广，而终未完成统一。
+c72ed059	It held its borders for decades without contending for the realm, and the country remained at peace.	保境数十年，未争天下，境内得以安定。
+67a1f3cb	The ruler once read the draft history, found past faults plainly recorded, and ordered that nothing be changed. This account draws largely on that draft.	生前曾阅史稿，见有直书己过之处，命勿改动。本篇多据此稿。
+91077909	The state history conceals a good deal, and this account has been checked against other records.	国史多有讳饰，本篇参以别家记载。
+6576acfd	The state history was once burned and its historians were replaced. This account is compiled from private records.	国史曾遭焚毁，史官亦被更换，本篇据民间记载编成。
+92c4eddf	More than half the registered population of the realm was under its rule.	计其户口，过海内之半。

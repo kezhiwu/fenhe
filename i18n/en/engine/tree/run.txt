@@ -1,0 +1,30 @@
+a1693fb6	choosing “{0}”	选择“{0}”
+0679040c	” or “	”或“
+30f4d7cf	 or	或
+75bf97d7	From {0} CE	{0} 年以后
+7c1e534d	Mission passed over: “{0}” ({1})	任务略过：「{0}」（{1}）
+6df2c7b6	Horses	战马
+b195ac78	Learning	学识
+85459037	Not enough {0}	{0}不足
+8b731e09	Needs {0}	须{0}
+861050fd	Required missions or conditions are not yet met	前置任务或条件尚未满足
+fb202eee	Conditions are not yet met	条件尚未达成
+116998ad	Cannot be begun	不可推行
+7aa2bb10	“{0}” is under way	正在推行「{0}」
+a2e9f6a8	Permanent modifier “{0}”: {1}	永久修正「{0}」：{1}
+e264256b	For {0} years, “{1}”: {2}	{0} 年内「{1}」：{2}
+29ebdb1e	Mission failed: “{0}”	任务失败：「{0}」
+974dc83e	Mission completed: “{0}” {1}	任务完成：「{0}」{1}
+1fc1afc5	Continue	继续
+ba5ec839	{0}\nThe time limit has passed and the conditions were not met.	{0}\n期限已到，条件未能满足。
+13a48c99	Accept the consequences	接受后果
+292b8aa2	Noted	知悉
+9acf1805	Mission abandoned: “{0}”	任务中止：「{0}」
+f1fac3a9	“{0}” can no longer be met. The mission is abandoned, and all Coin and Grain spent on it are returned.	“{0}”已无法达成，此项任务中止，所耗钱粮如数退还。
+cf1747c9	The required condition	前置条件
+98fad7cf	Crisis: “{0}”	危机：「{0}」
+aa44b9da	Hold	须坚持
+2cf0512c	To be met	须达成
+017d7760	Time limit: {0} months	期限：{0} 个月
+1cbfb005	Not yet unlocked by a mission	尚未由任务解锁
+18e1e43b	Available again in {0} months	{0} 个月后可再次进行

@@ -1,4 +1,4 @@
-// 大秦和它边墙外各国自己的大事。写法见 engine/abroad/tales.ts。元首被杀、诸将争位另写在 engine/abroad/big.ts。
+// 大秦和它边墙外各国自己的大事。写法见 engine/tales/abroad.ts。元首被杀、诸将争位另写在 engine/tales/abroad_big.ts。
 export const QIN_TALES = `
 daqin:biaoqiang y185 Y187 ?c:perennis ?R:commodus !=perennis | 不列颠军团的代表
 不列颠军团派一千五百名士兵抵达罗马城外，指控近卫长官佩伦尼斯图谋立其子为帝，并以铸有其子头像的钱币为证，请求觐见{王}。

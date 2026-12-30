@@ -1,0 +1,147 @@
+7e58052b	Sold offices and titles, and doted on the eunuchs	卖官鬻爵，宠信宦官
+7dece092	Eldest son of Emperor Ling, deposed five months after his accession	灵帝长子，即位五月而废
+aa6476ad	General-in-Chief, kin of the empress	大将军，外戚
+065f9940	General of Chariots and Cavalry, He Jin's brother	车骑将军，何进之弟
+9f411306	Burned the rebels at Changshe; broke Zhang Liang at Guangzong	长社火攻、广宗破张梁
+1a9684a5	Crushed the Yellow Turbans at Wan	破宛城黄巾
+6062df9c	The great scholar of his age, teacher of Liu Bei and Gongsun Zan	海内大儒，刘备、公孙瓒之师
+765e0351	Inspector of Yu Province, who later plotted Dong Zhuo's death	豫州刺史，后定计诛董卓
+26d87340	Of the Yang clan of Hongnong, four generations of Excellencies	弘农杨氏，四世三公
+fb51e488	Wandered the rivers and seas in exile for more than ten years	流亡江海十余年
+443052e5	Chief of the Ten Regular Attendants	十常侍之首
+f32410c0	One of the Ten Regular Attendants	十常侍
+ec718b42	Colonel of the Upper Army of the Western Garden	西园上军校尉
+1dead03d	Minister of Works, led the campaign in Liang Province	司空，督军讨凉州
+ae348c6c	Held Hanyang to the death	死守汉阳
+b82042a2	Once rebuked Dong Zhuo to his face	曾当面斥责董卓
+cd17e4bc	A colonel; Liu Bei followed him against the Yellow Turbans	校尉，刘备从其讨黄巾
+6b95b5fb	Famed general of Bing Province, Lü Bu's adoptive father	并州名将，吕布义父
+f38c422e	A saying of the time ran, “Among men, Lü Bu; among horses, Red Hare”	时语称“人中有吕布，马中有赤兔”
+b532c685	His Formation Breakers swept all before them	陷阵营所向无前
+1b4c0ad9	Military officer of Bing Province, kind and gentle by nature	并州武猛从事，性仁和
+8ee18cdc	Of the imperial clan; urged replacing inspectors with governors	汉室宗亲，倡议废史立牧
+de2e460d	Of the imperial clan; won over the Wuhuan with kindness and good faith	汉室宗亲，以恩信抚乌桓
+1c78ee13	Later Inspector of Xu Province	后为徐州刺史
+0b5acdaf	Yuan Shao's cousin, General of the Household Rapid as Tigers	袁绍从弟，虎贲中郎将
+b373d7df	Twentieth-generation descendant of Confucius	孔子二十世孙
+a3eae152	Later Inspector of Yan Province	后为兖州刺史
+bf1c4ff1	Liu Dai's brother, later Inspector of Yang Province	刘岱之弟，后为扬州刺史
+597da4a6	Palace Assistant Imperial Clerk, later Governor of Ji Province	御史中丞，后为冀州牧
+7789c415	One of the Eight Providers, famed as a knight-errant	八厨之一，以侠闻
+7b304626	Zhang Miao's brother	张邈之弟
+0e1cb25e	Later Administrator of Dongjun	后为东郡太守
+c2fe542d	Yuan Shao's elder cousin, studious even in his later years	袁绍从兄，长大而好学
+aacee387	Saw Cao Cao's worth early	早识曹操
+4184f62f	Later Administrator of Henei	后为河内太守
+5f455ebb	Known for his talk, said to “breathe life into the withered”	善清谈，时称“嘘枯吹生”
+3a05d9a9	Prince of Chen, a fine crossbowman	陈王，善弩射
+9f80a23c	Master of ceremonies when the lords swore in blood at Suanzao	酸枣登坛歃血的盟主司仪
+5252119b	Spent his family fortune to raise troops for Cao Cao	倾家资助曹操起兵
+29f57092	General of Heaven, who healed with charmed water and preached the Way of Great Peace	天公将军，以符水治病传太平道
+224cd777	General of Earth	地公将军
+8da78e65	General of Men	人公将军
+70f33abf	Yellow Turban chief of Yingchuan	颍川黄巾渠帅
+ae036b34	“Divine Envoy” of the Nanyang Yellow Turbans	南阳黄巾“神上使”
+85a8b9ad	Yellow Turban of Nanyang	南阳黄巾
+c71486ab	Yellow Turban of Runan	汝南黄巾
+94ee66be	Yellow Turban of Dongjun	东郡黄巾
+b3927e1f	In the Romance, he attacks Zhuo and is killed by Guan Yu	据《三国演义》，率军犯涿郡，为关羽所斩
+711a0700	In the Romance, lieutenant to Cheng Yuanzhi, killed by Zhang Fei	据《三国演义》，为程远志副将，死于张飞之手
+2cf931f1	Yellow Turban of Qing Province who once besieged Kong Rong	青州黄巾，曾围孔融
+d105ab67	In the Romance, a Yellow Turban remnant turned mountain bandit	据《三国演义》，为黄巾余党，占山为寇
+a27acff9	In the Romance, he carries Guan Yu's blade	据《三国演义》，为关羽执刀
+387f1e9c	Yellow Turban of Runan and Yingchuan	汝南、颍川黄巾
+24f3b339	In the Romance, known as the “Sky-Cutting Yaksha”	据《三国演义》，号“截天夜叉”
+9c73f925	Yellow Turban of Runan, who later followed Liu Bei	汝南黄巾，后从刘备
+6907e2af	A lesser chief of the Black Mountains	黑山别帅
+fb37ecec	A strongman of Liang Province who later seized the court	凉州豪强，后专擅朝政
+1c8cd51a	Colonel of Dong Zhuo's retinue	董卓部曲校尉
+1572b9f7	Zhang Xiu's uncle	张绣族叔
+e66e5e16	Dong Zhuo's son-in-law	董卓之婿
+10068db9	Dong Zhuo's younger brother	董卓之弟
+894bd6b8	A great man of Liang Province	凉州大人
+eb554931	Beat Cao Cao at the Bian River and Sun Jian at Liangdong	汴水败曹操、梁东败孙坚
+43a7e644	A commander under Dong Zhuo; in the Romance, killed by Guan Yu	董卓都督；《三国演义》记其为关羽所斩
+3778e875	Dong Zhuo's chief strategist, who poisoned the young emperor	董卓谋主，鸩杀少帝
+b1376fa9	From Lü Bu's home commandery; persuaded him to join Dong Zhuo	与吕布同郡，说其归附董卓
+349d8683	Garrisoned Huayin and tended to farming and mulberries	屯华阴，勤农桑
+2db404f1	Lü Bu's lieutenant	吕布部将
+d043b5a6	Leader of the Huangzhong Auxiliary tribesmen	湟中义从胡首领
+cf54fa4c	A Liang Province notable, kidnapped and made a rebel commander	凉州名士，被劫为帅
+70ca6a9e	Of Hanyang; styled himself General Who Unites the Multitudes	汉阳人，自号合众将军
+4768c8cd	King Who Pacifies Han, at the head of the Yellow River	河首平汉王
+301b212d	Commander of the White Wave	白波帅
+e3b72216	Rose from the White Wave Valley of Xihe	起于西河白波谷
+fe6b2e1b	The White Horse General	白马将军
+7e674fe6	Gongsun Zan's cousin	公孙瓒从弟
+a6a9f481	Gongsun Zan's son	公孙瓒之子
+ef6204f7	Later Inspector of Qing Province	后为青州刺史
+62f02246	Cut down by Qu Yi at the Battle of Jieqiao	界桥之战为麴义所斩
+d5dc529b	Gongsun Zan's Chief Clerk	公孙瓒长史
+067ef5b8	Aide to Liu Yu, later served Cao Cao	刘虞从事，后归曹操
+18633108	Lived among the Wuhuan as a youth; trusted by the tribes	少没乌桓，为胡人所信
+55d246e4	Lived in seclusion on Mount Xuwu; knew the old Lulong road	隐居徐无山，熟知卢龙故道
+e9350123	His vanguard broke the White Horse Followers at Jieqiao	以先登死士于界桥破白马义从
+c8f15bab	Han Fu's Chief Clerk	韩馥长史
+e8bbf451	Han Fu's Attendant Officer	韩馥别驾
+7d9d9f80	In the Romance, a leading general of Ji Province, killed by Hua Xiong	据《三国演义》，为冀州上将，死于华雄之手
+5fd599b0	Xun Yu's elder brother	荀彧之兄
+3798ffc8	Later served Wei, known for frank remonstrance	后归曹魏，以直谏闻
+e9b89e49	Later followed Cao Cao	后从曹操
+eda51cf1	An Elai of our time	古之恶来
+df456a11	Commanded the Tiger and Leopard Cavalry	统虎豹骑
+cfcf647d	First proposed the military farms	首倡屯田
+a7727544	Cao Cao's early chief strategist	曹操早期谋主
+39aeb3b6	“Uphold the Son of Heaven to command the disloyal”	奉天子以令不臣
+6d3256ef	Built the military farms with Zao Zhi	与枣祗共建屯田
+6c844f31	Upright and fierce; later followed Lü Bu	刚直烈壮，后从吕布
+e20fd3b1	The Tiger of Jiangdong	江东猛虎
+5492de8a	Sun Jian's youngest brother	孙坚季弟
+00d33522	Sun Jian's nephew	孙坚兄子
+13047ae3	Brother of Sun Jian's wife	孙坚妻弟
+8d4860ae	Wore Sun Jian's red headscarf to lure the enemy away	代孙坚戴赤帻诱敌
+0ce8bbb8	Yuan Shu's great general	袁术大将
+418aaa04	Urged Yuan Shu not to proclaim himself emperor	谏阻袁术称帝
+8d3a35a0	Yuan Shu's Chief Clerk	袁术长史
+bc755699	Later Administrator of Lujiang	后为庐江太守
+e4ff6cdb	Liu Biao's nephew	刘表外甥
+503ec4b8	Liu Yan's old officer, who later rose against Liu Zhang	刘焉旧部，后起兵攻刘璋
+ddce8e5f	A lesser chief of the Five Pecks of Rice	五斗米道别帅
+6e968e26	Wu Yi's kinsman	吴懿族弟
+a33f29f2	Tao Qian's officer	陶谦部将
+3200f100	Chen Deng's father	陈登之父
+90b8a109	Raised great Buddhist shrines	大起浮屠祠
+8234e199	One of the Taishan generals	泰山诸将
+9820d301	Followed Liu Bei in youth; later guarded the northern frontier	少从刘备，后镇北疆
+17f21488	Commander of the White-Plumed Guard	白毦兵统领
+3beadda4	Chanyu of the Southern Xiongnu	南匈奴单于
+badd7ce8	Son of Qiangqu	羌渠之子
+778c3fa3	Son of Tanshihuai	檀石槐之子
+30927f1a	Helian's nephew	和连兄子
+33c899ba	Kuitou's younger brother	魁头之弟
+1144d8f4	A chieftain of the eastern Xianbei	东部鲜卑大人
+773f8763	Wuhuan chieftain of Liaoxi	辽西乌桓大人
+63c92c11	Son of Qiuliju	丘力居之子
+0c758409	Wuhuan chieftain of Shanggu	上谷乌桓大人
+8a4c5022	Wuhuan chieftain of the Liaodong Dependency	辽东属国乌桓大人
+08d91336	Wuhuan chieftain of Youbeiping	右北平乌桓大人
+0cd69a40	In the Romance, younger brother of Meng Huo	据《三国演义》，为孟获之弟
+16decbf7	In the Romance, wife of Meng Huo, skilled with throwing knives	据《三国演义》，为孟获之妻，善飞刀
+2d98d12a	In the Romance, younger brother of Lady Zhurong	据《三国演义》，为祝融之弟
+8a5738eb	In the Romance, ruler of Wuge and commander of the rattan-armored troops	据《三国演义》，为乌戈国主，统藤甲兵
+641ccf09	In the Romance, he drives tigers, leopards and wolves into battle	据《三国演义》，能驱使虎豹豺狼
+d5b802e3	In the Romance, lord of the Bald Dragon Cave, guarded by poisoned springs	据《三国演义》，为秃龙洞主，据守毒泉
+bd90439f	Of a great family of Yizhou Commandery	益州郡大姓
+fbeb8e88	King of the Yi of Yuexi	越巂夷王
+bfc2ad7a	Administrator of Zangke	牂柯太守
+ea97766a	In the Romance, a singing girl in the house of Minister Wang Yun, used to set Dong Zhuo and Lü Bu against each other	据《三国演义》，为司徒王允府中歌伎，以连环计离间董卓、吕布
+8fbda5ce	Cao Cao's eldest son, who gave his horse at Wancheng and died saving his father	曹操长子，宛城让马救父而死
+a9b97282	General of Chariots and Cavalry, who claimed to have the Edict in the Girdle	车骑将军，称受衣带诏
+03f6fc0f	Biography in the Records of the Three Kingdoms	三国志有传
+c56218f0	Mentioned in others' biographies	附于他传
+42f6bce8	Biography in the Book of Later Han or Book of Jin	后汉书/晋书有传
+4cf2b4c9	Scattered mentions in the histories	散见史籍
+17f4ad6d	A figure of the Romance	演义人物
+0ed42337	@skip	最高项 {0} 超过上限 {1}
+6b439224	@skip	19 以上需要正史有传且演义常见
+7214c839	@skip	演义核心人物至少一项 17

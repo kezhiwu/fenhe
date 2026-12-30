@@ -2,19 +2,19 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { TRIBE } from '../src/data/tribes';
-import { DEFS } from '../src/engine/events';
-import { newGame } from '../src/engine/game';
-import { genFace, keepFaces } from '../src/engine/genface';
-import type { Character, GameState } from '../src/engine/types';
-import { turnOf } from '../src/engine/util';
-import { BUST_SHEET, HEAD_ATLAS } from '../src/ui/art';
-import { ART_IDS } from '../src/ui/artlist';
-import { artId } from '../src/ui/portrait';
-import { SCENE_IDS } from '../src/ui/scenelist';
-import { eventScene, SCENE_OF, sceneUrl } from '../src/ui/scenes';
+import type { Character, GameState } from '../src/engine/core/types';
+import { turnOf } from '../src/engine/core/util';
+import { genFace, keepFaces } from '../src/engine/people/genface';
+import { DEFS } from '../src/engine/tales/events';
+import { newGame } from '../src/engine/game/start';
+import { BUST_SHEET, HEAD_ATLAS } from '../src/ui/art/art';
+import { ART_IDS } from '../src/ui/art/artlist';
+import { artId } from '../src/ui/art/portrait';
+import { SCENE_IDS } from '../src/ui/art/scenelist';
+import { eventScene, SCENE_OF, sceneUrl } from '../src/ui/art/scenes';
 
-const read = (d: string) => readdirSync(d).filter((f) => f.endsWith('.ts')).map((f) => readFileSync(`${d}/${f}`, 'utf8')).join('\n');
-const engine = read('src/engine') + read('src/engine/abroad');
+const read = (d: string) => readdirSync(d, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.ts')).map((f) => readFileSync(`${d}/${f}`, 'utf8')).join('\n');
+const engine = read('src/engine');
 const tales = new Set([...read('src/data/abroad/tales').matchAll(/^[a-z0-9,]+:\w+.* \| (.+)$/gm)].map((m) => m[1]));
 const state = (): GameState => newGame({ player: 'cao', scenario: '200', seed: 7 });
 const person = (st: GameState, id: string, o: Partial<Character>): Character => {
@@ -71,7 +71,7 @@ describe('事件场面图', () => {
 describe('无名之辈的立绘', () => {
   it('拼图和头像都在，每张通用立绘都用得上', () => {
     for (const id of ART_IDS) for (const s of [BUST_SHEET, HEAD_ATLAS]) expect(existsSync('public/' + s[id].f.split('?')[0]), id).toBe(true);
-    const code = readFileSync('src/engine/genface.ts', 'utf8');
+    const code = readFileSync('src/engine/people/genface.ts', 'utf8');
     for (const id of ART_IDS.filter((x) => x.startsWith('gen_') && x !== 'gen_gongzhu')) expect(code, id).toContain(`'${id.slice(4).replace(/_[abc]$|^nv_/g, '')}'`);
   });
 

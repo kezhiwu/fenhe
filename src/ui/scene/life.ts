@@ -1,8 +1,8 @@
 // 城池画面里会动的那一层：行人、车马、牛羊、炊烟、水光、云影、鸟、雨雪、夜里的灯。
 // 位置都是时间的函数，不存状态：同一时刻画出来的总是一样。
-import type { BldId } from '../../engine/types';
-import { POS, ROADS, SLOTS, at, cityTile, isSnow, landTile, seeded, smooth, WORLD, type Pt } from './layout';
-import { canvas, pic, type Look, type Plate } from './paint';
+import type { BldId } from '../../engine/core/types';
+import { at, cityTile, isSnow, landTile, POS, type Pt, ROADS, seeded, SLOTS, smooth, WORLD } from './layout';
+import { canvas, type Look, pic, type Plate } from './paint';
 import { LAMPS, SPR } from './tiles.gen';
 
 type Ctx = CanvasRenderingContext2D;
@@ -160,22 +160,22 @@ function ripples() {
 }
 
 /** 一昼夜九十秒：白天长，入夜点灯，天亮熄灯。返回 [夜色几成, 霞光几成] */
-export function hourOf(t: number): [number, number] {
+function hourOf(t: number): [number, number] {
   const p = (t / 90) % 1, ramp = (a: number, b: number) => Math.max(0, Math.min(1, (p - a) / (b - a)));
   const night = ramp(0.56, 0.68) * (1 - ramp(0.9, 0.99));
   const glow = Math.max(0, 1 - Math.abs(p - 0.57) / 0.09) * 0.9 + Math.max(0, 1 - Math.abs(p - 0.97) / 0.05) * 0.5;
   return [night, Math.min(1, glow)];
 }
 
-export interface Shot { g: Ctx; w: number; h: number; cam: Cam; t: number; color: string; foe?: string; plate: Plate; old?: Plate; mix: number; scratch: [HTMLCanvasElement, Ctx]; n: number; burst?: { x: number; y: number; t: number } }
+interface Shot { g: Ctx; w: number; h: number; cam: Cam; t: number; color: string; foe?: string; plate: Plate; old?: Plate; mix: number; scratch: [HTMLCanvasElement, Ctx]; n: number; burst?: { x: number; y: number; t: number } }
 const WX = WORLD.w / 2, HY = WORLD.h / 2;
 export function draw(S: Shot, L: Look, F: Life) {
   const { g, w, h, cam, t } = S, z = cam.z, X = (x: number) => (x - cam.x) * z + w / 2, Y = (y: number) => (y - cam.y) * z + h / 2;
   const [night, dusk] = hourOf(t), seen = (x: number, y: number, r = 0.1) => X(x + r) > 0 && X(x - r) < w && Y(y + r) > 0 && Y(y - r) < h;
-  const plate = (p: Plate, src: HTMLCanvasElement) => g.drawImage(src, X(-WX), Y(-HY), 2 * WX * z, 2 * HY * z), sm = L.month;
+  const plate = (src: HTMLCanvasElement) => g.drawImage(src, X(-WX), Y(-HY), 2 * WX * z, 2 * HY * z), sm = L.month;
   g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
-  if (S.old && S.mix < 1) { plate(S.old, S.old.base); g.globalAlpha = S.mix; }
-  plate(S.plate, S.plate.base); g.globalAlpha = 1;
+  if (S.old && S.mix < 1) { plate(S.old.base); g.globalAlpha = S.mix; }
+  plate(S.plate.base); g.globalAlpha = 1;
 
   // 水光
   if (S.plate.hasWater && !(isSnow(sm) && sm !== 10)) {

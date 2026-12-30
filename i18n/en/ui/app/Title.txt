@@ -1,0 +1,38 @@
+c1ae36a7	Late Han	汉末
+c20a2398	Warlords	群雄
+8c645037	What is long divided must unite; what is long united must divide.	分久必合　合久必分
+1bcd4c43	Recommended for a first game	初次游玩，宜由此开始
+a2cb785e	Resume Campaign	继续棋局
+d159a330	{0} · {1} · Season {2}	{0} · {1} · 第 {2} 季
+c29fa927	New Campaign	新开一局
+c05c55b8	Load Game	读取存档
+b0a089e6	184 — 280 CE · {0}	公元一八四 — 二八〇 · {0}
+abded80c	Easy	易
+0869071c	Normal	中
+ed2da649	Hard	难
+b50036c0	Han China	汉地
+88e5649d	East of the Sea	海东
+e2ca054c	The chiefdoms of Wa have jointly enthroned a queen, whom Kuna does not accept; the states of the Three Han absorb one another; Goguryeo and Buyeo hold the forests of the north.	倭地诸国共立女王，狗奴国不服；三韩诸国相互兼并；高句丽与夫余据守北方山林。
+d74d407d	Wusun and Kangju move with their herds, the thirty-six kingdoms of the Western Regions each hold an oasis, and caravans pass between east and west.	乌孙、康居逐水草而居，西域三十六国各据绿洲，东西商队往来其间。
+88fa49f3	Funan builds ships of eight or nine zhang, Lin-yi has lately broken away from Xianglin county, and the market of Dunxun draws more than ten thousand people a day.	扶南造船长八九丈，林邑新近自象林县自立，顿逊市集每日聚集万余人。
+de285d8c	Kushan power is waning, the Sakas and Satavahanas contend for the Deccan, and the three Tamil kings are constantly at war.	贵霜国势渐衰，塞种与百乘争夺德干，泰米尔三王交战不断。
+510024e3	Western Sea	西海
+962c49b4	Germanic tribes threaten the Roman frontier, a priestly family of Fars is becoming a danger to the Arsacids, and kings on both shores of the Red Sea compete for supremacy.	日耳曼诸部威胁罗马边境，法尔斯的祭司家族渐成安息之患，红海两岸诸王争雄。
+9057b8e1	Commodus reigns and fights beasts in the arena himself; the Senate and the emperor are at odds.	康茂德在位，亲自入竞技场斗兽，元老院与皇帝不和。
+35bb71b6	The rule of Commodus grows more erratic, and the provincial commanders each hold strong armies.	康茂德施政日益失常，诸行省统帅各拥重兵。
+c1532955	Severus has taken Ctesiphon and established the province of Mesopotamia.	塞维鲁攻陷泰西封，设美索不达米亚行省。
+11d02415	Back	返回
+3cb9e23a	Choose a Lord	择主
+3774cdda	{0} commanderies	{0} 郡
+182ac8b4	{0} cities	{0} 城
+471c7b46	Select	选
+e5e7684f	. A general of the court, ennobled for service against the rebels	。朝廷将领，以讨贼立功受封
+c4821fd4	. Under another's protection, holding no city at present	。依附他人，暂无城池
+1778e05a	. The dream:	。志在
+c7e57ca3	Commanderies {0}	郡 {0}
+97ff85f4	Cities {0}	城 {0}
+dad8081a	Troops {0}	兵 {0}
+1c0d5148	Grain {0}	粮 {0}
+20b9aa3a	Coin {0}	钱 {0}
+1f406620	Start {0}	起步 {0}
+2e0376fa	Begin ›	开局 ›

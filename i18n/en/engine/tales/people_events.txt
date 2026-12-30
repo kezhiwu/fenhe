@@ -1,0 +1,49 @@
+f1e452cf	Officers at Odds	部将不和
+4d381295	{0} and {1} have long been at odds and recently quarreled in council, with their followers taking sides.	{0}与{1}素来不和，近日在堂上发生争执，双方部属各有附和。
+8087361a	Mediate	居中调解
+9118b29d	They are reconciled: Loyalty +5 for both, no further resentment	两人和解：忠诚各 +5，不再因此不满
+78cf36a7	Side with {0}	支持{0}
+7db05924	{0} and {1} are reconciled	{0}与{1}和解
+7455341f	A Request for Promotion	功臣请封
+2aac34de	{0} has distinguished service in several campaigns, and the officers have jointly petitioned for a higher rank.	{0}屡立战功，部下诸将联名上表，请求授予更高官爵。
+97a05175	Appoint as general	拜为将军
+3db672bc	Prestige −{0} (half the usual cost)	名望 −{0}（平时为两倍）
+52a2c2bc	Postpone the promotion	暂缓晋升
+231842a6	Appointed general for distinguished service	因战功拜为将军
+a158ffb2	Naming a Regent	托孤
+bd807a05	{0} is advanced in years, and the heir, {1}, is only {2}. The ministers advise naming a trusted officer to assist the succession.	{0}年事已高，储君{1}年方{2}岁。群臣建议及早指定重臣，托付后事。
+738868f4	{0} has been ill of late, and the heir, {1}, is only {2}. The ministers advise naming a trusted officer to assist the succession.	{0}近来多病，储君{1}年方{2}岁。群臣建议及早指定重臣，托付后事。
+3cf997ce	{0} is named regent: lasting Loyalty +30 while assisting {1}	{0}受命辅政：辅佐{1}期间忠诚长期 +30
+d9a6684a	The regent will not defect when the heir succeeds	主公去世、储君继位时，其人不会叛离
+7c83c47e	Name no regent	无须指定
+0960f920	Charged with assisting {0}	受命辅佐{0}
+eebf82f9	Heir	储君
+14daa31d	{0} has been named regent	{0}受命辅政
+72fa195b	The Ruler Falls Ill	主公患病
+af1b377f	{0} has caught a severe chill and is confined to bed. Attendants advise sending for a famous physician.	{0}感染风寒，卧病不起，左右建议延请名医。
+517b08a4	Pay for the best physicians	重金延医
+368391e4	70% chance of full recovery; 30% chance of lasting weakness (Lifespan −2 years)	七成可能痊愈；三成可能留下病根（寿数 −2 年）
+d6820076	Rest without treatment	自行休养
+12ecb78b	Lifespan −2 years	寿数 −2 年
+aee9ae67	{0} has recovered	{0}痊愈
+18413157	{0} has been left weakened	{0}留下病根
+d89daa35	A Young Officer's Studies	青年求学
+0af25c91	{0}, young and studious, asks for several months of leave to study under a well-known scholar.	{0}年少好学，请求前往名士门下学习数月。
+44462e5b	Pay for the studies	资助学费
+12c55c78	{0}: WIT +1, POL +1, Loyalty +5	{0}谋 +1、政 +1，忠诚 +5
+1765b6d6	Refuse because of military duties	军务繁忙，不予批准
+37413f4e	A Full Treasury	府库充盈
+9afec429	Treasury	府库
+837baa60	The treasury holds {0} Coin. The ministers propose three uses: palaces to display authority, an academy to train talent, or repairs to the city defenses.	府库现有钱 {0}。群臣提出三种用途：营建宫室以彰显威仪，兴办太学以培养人才，修缮城防以备战事。
+31918212	Build palaces	营建宫室
+69c2822e	Prestige +{0}, Legitimacy +3	名望 +{0}，大义 +3
+d0e0a719	Found an academy	兴办太学
+eccc34da	WIT +1 for three young characters	三名年轻人物谋 +1
+4a49dc4a	Repair the defenses	修缮城防
+0537a4f6	Walls +1 at the capital and three frontier seats (county towns: level 2 at most)	治所与三处前线郡城城墙 +1（县城最多 2 级）
+1c08db0f	Keep the money for the army	暂不动用，留作军费
+dac020e2	{0} Sends to Ask for a Marriage	{0}遣使求亲
+3abf8b2d	{0} has sent an envoy with gifts to propose a marriage between the two houses.	{0}遣使携礼前来，提议两家联姻。
+51612f3e	Accept	应允
+fdd09ece	Declaring war on it later means breaking the marriage tie (Legitimacy −10)	此后对其宣战须背弃姻亲（大义 −10）
+e279df5b	Marriage alliance with {0}	与{0}联姻

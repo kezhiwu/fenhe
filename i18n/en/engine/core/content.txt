@@ -1,0 +1,199 @@
+0901a01e	River valley	河谷
+47087ed9	Hills	丘陵
+18d6c15a	Mountains	山地
+6684f9b0	Forest	林地
+ecc12944	Marsh	泽地
+fcc9e32a	Lakes and sea	湖海
+40344445	Steppe	草原
+cdbdaa98	Desert	荒漠
+9c386973	Farmland	农田
+58e2d74f	Land clearing and irrigation, which raise grain output	开垦与水利，提高粮产
+1899c5b3	Pasture	牧场
+6b68e1e3	Produces horses for the cavalry	出产马匹，供骑兵使用
+5f5b76e0	Mines and forges	矿冶
+c623ee1d	Produces Iron and Works; archers need Iron	出产铁与工，供弓弩手使用
+3ac7620b	Timber yard	林场
+41ae8298	Produces timber and speeds construction	出产木材，加快建设
+fde7fbf0	Fisheries and salt	渔盐
+92aa8dcf	Fisheries and salt works; yields Coin	渔业与盐场，增加钱收入
+4f026438	Market town	市镇
+8b355f4e	Merchants gather here; yields Coin	商旅聚集，增加钱收入
+4e7dc0ef	Military farm	军屯
+fc836b63	Soldiers who farm; yields Grain and Manpower	兵农合一，出产粮与兵源
+8e1cf725	Per level: defender strength +12%, garrison +1 battalion (county towns at most level 2)	每级守方战力 +12%，守备 +1 营（县城最多 2 级）
+b9dc897f	Barracks	军营
+601950a7	+400 Manpower each season per level; this commandery can raise 1 more battalion a season; new recruits' morale +10	每级每季兵源 +400 人，本郡每季可多征 1 营，新兵士气 +10
+cc95b273	Market	市坊
+53ab6ca8	Per level: Coin +4	每级钱 +4
+b8b0ed94	Per level: Grain +2, population limit +2	每级粮 +2，人口上限 +2
+f7bdbc17	Per level: Learning +2, Support +3	每级学 +2，民心 +3
+4166d87d	Government office	官署
+50ec344d	Support +10; the administrator's bonus is raised by half	民心 +10，太守加成提高五成
+5274e916	Foot	步
+20ad788b	Infantry, balanced in attack and defense	步卒，攻守平均
+c058471d	Horse	骑
+5d2d2edf	Strongest on plains and steppe; weaker in mountains, forest and marsh	于平原与草原冲击力最强，于山林泽地减弱
+a0ec11cd	Bow	弓
+fb5abf2a	Archers and crossbowmen, strongest on the walls	弓弩手，守城最强
+7d20fd01	Agriculture	农政
+e20842de	Warcraft	军略
+f8aa2276	Governance	治术
+42af9d22	Alternating Fields	代田
+fe83e31f	Hold 2 farmlands	拥有 2 处农田
+d1fbf4ab	Hold 5 farmlands	拥有 5 处农田
+54a6e5da	Unlocks military farms	可建军屯
+21118ef4	Reservoirs and Irrigation	陂塘水利
+ebafb3b4	Clear farmland in a river valley	于河谷开垦农田
+6f46a3b0	Household Levy	户调
+82f63fbd	Total Population reaches 60	总人口达到 60
+431af398	Ever-Normal Granaries	常平仓
+7939803f	Build 3 granaries	建成 3 座粮仓
+845871df	State Salt and Iron	盐铁官营
+3f84c5ab	Hold 3 mines	拥有 3 处矿冶
+779a268f	Square-Pallet Chain Pump	翻车
+0be5e78b	Hold 12 farmlands	拥有 12 处农田
+f94de47c	Grain Transport by Water	漕运
+612dd143	Hold 4 fisheries or market towns	拥有 4 处渔盐或市镇
+ac757f12	Restore the Wuzhu Coin	复行五铢
+a67c5463	Coin reaches 1500	钱攒到 1500
+f2cd5f96	Civilian Farms	民屯
+20a00b57	Hold 6 military farms	拥有 6 处军屯
+220329bc	Land Allotment	占田
+24198840	Total Population reaches 300	总人口达到 300
+59e51f47	Assessed Fields	课田
+70c86e88	Drill	练兵
+836ca6d0	Win a battle	赢得一场战斗
+13be14aa	Field 6 battalions of archers	拥有 6 营弓兵
+99ec9bb2	Hold 2 pastures	拥有 2 处牧场
+d40589e9	Siege Engines	攻城器械
+e0ff38a3	Take a walled city	攻下一座有城墙的城
+6ca2a14c	The Direct and the Surprising	奇正
+7021087b	Flank successfully in a battle	一场战斗中包抄成功
+fbf4c5f2	Thunderbolt Carts	霹雳车
+76e15530	Take 10 cities in all	累计攻下 10 座城
+5cf93f23	Sleeved Tube Armor	筒袖铠
+ab8a0673	Iron reaches 60	铁攒到 60
+73b741f0	Repeating Crossbows	连弩
+9d7d4694	Field 15 battalions of archers	拥有 15 营弓兵
+ed43ae22	The Eight Formations	八阵
+4ba02090	Win 20 battles in all	累计胜仗 20
+fc492245	Bright Light Armor	明光铠
+828ace31	Iron reaches 150	铁攒到 150
+d35b649e	Armored Cavalry	具装骑
+41731ae7	Field 20 battalions of cavalry	拥有 20 营骑兵
+799043d1	Martial Instruction	讲武
+b0a70ab4	Recommendation	察举
+620dc3e6	Appoint 2 administrators	任命 2 位太守
+029fe913	Unlocks academies	可建学宫
+eebbeb03	Statutes	律令
+0bd15338	Build a government office	建成一座官署
+c1541545	Relay Posts	驿传
+6c37f93c	Take 3 cities in all	累计攻下 3 座城
+4f84ef62	Education	文教
+835f652e	Build 2 academies	建成 2 座学宫
+415a6e1d	Open a Ducal Office	开府
+ba274c84	Rise to Duke	进位为公
+5ce3e958	Codified Ordinances	科令
+91d7fc60	Average Support across commanderies reaches 60	各郡平均民心达到 60
+ba772144	Rites	礼制
+f7f273cd	Prestige reaches 100	名望达到 100
+95eb02b2	Nine Ranks	九品官人
+78c8d9b7	Have 20 officers in service	麾下人物达到 20 位
+3e847522	Imperial Academy	太学
+c9f45479	Build 6 academies	建成 6 座学宫
+2765cd0d	New Code	新律
+86e972bc	Hold 25 commanderies	据有 25 郡
+2e892157	Pure Conversation	玄学清谈
+7a085e74	Learn 20 ideals	已学 20 条理念
+542db797	The Taishi Code	泰始律令
+03de01a5	Farming and War	农战
+7063fcc3	Farming and war are the foundation; soldiers are drawn from the fields	耕战为本，兵出于农
+331dacc1	Diligent Tilling	力田
+1fad826a	Encourage Farming	劝农
+edd3342a	Household Registers	编户
+2650285e	Plow and Spear	耕战
+05a8b5fc	Merchants	商贾
+2e6c8481	Open the markets and steady the prices	通关市，平物价
+6c9344e8	Border Markets	关市
+63bbb376	Free Trade	通商
+92557ecb	Salt and Iron	盐铁
+1b9ea77e	Price Stabilization	平准
+4bcd44a6	Equitable Transport	均输
+6b418d69	Works	营造
+3e730a9c	Raise city walls, build waterworks	修城郭，兴水利
+cc2ea03f	Office of Works	工官
+43de66ce	Reservoirs	陂塘
+f462a30b	City Walls	城郭
+00835bb7	Granaries	仓廪
+35cacc25	Roads	道路
+48430efc	Conciliation	怀柔
+c940c69c	Peoples of the frontier are managed through markets and marriage ties	羁縻四夷，互市和亲
+832e59b6	Loose Rein	羁縻
+9d8f35ba	Marriage Ties	和亲
+4c3586ef	Border Trade	互市
+67cb6e21	Pacify the Frontier	安边
+7b2aa623	Hu and Han as One Family	胡汉一家
+81e171d2	The Art of War	兵法
+98fd401c	Strike where they are unprepared and appear where they do not expect it	攻其无备，出其不意
+10176a0b	Surprise Attack	奇袭
+89dcf89d	Inspection of Troops	校阅
+96c57dbf	Generalship	将略
+7e93f244	Siege Gear	攻具
+550a5d09	Rich Rewards	重赏
+7cdf550e	Defense	守御
+53a6a0f7	Deep moats, high walls; rested troops await the weary	深沟高垒，以逸待劳
+262a37e2	Deep Moats	深沟
+e1e563e6	High Ramparts	高垒
+fee14c7b	Strong Walls	坚壁
+66a41847	Frontier Garrisons	戍卒
+9846456f	Mounted archery, shock charges and rapid movement	驰射突击，进退迅速
+7ae832e1	Horse Administration	马政
+dcfc80f4	Shock Cavalry	突骑
+0137a889	Light Horse	游骑
+da45fb67	Hu Cavalry	胡骑
+09d7eebe	River Fleets	舟师
+73f0a15f	Towered ships and warships to hold the rivers	楼船斗舰，据守江河
+144cb9e6	Barge Hauling	漕挽
+1e3454f9	War Junks	斗舰
+8b2ccf58	River Stockades	水寨
+f39c41e1	Stratagem	谋略
+46ae49ee	Spies and ambushes; strike at their plans and their alliances	用间设伏，伐谋伐交
+ebeda550	Spies	间谍
+fea3b49e	Double Agents	反间
+3ca87196	Ambush	伏兵
+5e3c1dd8	Sow Discord	离间
+1aeb3f07	Rites and Teaching	礼教
+12c5c5ea	Honor ritual and music; govern with benevolence	崇礼乐，行仁政
+c2ec3710	Filial and Incorrupt	孝廉
+9f1470d5	Ritual and Music	礼乐
+8a0b7a03	Moral Instruction	教化
+b0965901	The Teaching of Names	名教
+892c4665	Benevolent Rule	仁政
+c4e3019f	Employing Talent	用人
+69c56efd	Talent above all; trust from the heart	唯才是举，推心置腹
+e99af15e	Seeking the Worthy	求贤
+6d761b98	Kindness and Trust	恩信
+946cb7bd	Merit Reviews	考课
+281d18cc	Beyond Convention	不拘一格
+f88ba565	Heart to Heart	推心置腹
+6ec64145	Alliances	纵横
+dab9ef28	Vertical and horizontal leagues; befriend the far, strike the near	合纵连横，远交近攻
+586d8217	Envoys	遣使
+a2c20401	Vertical League	合纵
+12d20ca5	Tributaries	宾服
+786e661d	Persuaders	辩士
+fa168f5a	Befriend the Distant	远交
+cd0bf688	Economy	经济
+b28ddc80	Military	军事
+10c045c3	Farm and Hold	屯田固守
+16711813	Waterworks Make the State	水利兴邦
+d88547a9	Trade with All Nations	通商万国
+21551414	Waterways in Every Direction	漕运四通
+edd71010	Iron Horse Through the Line	铁骑突阵
+9065d323	The Direct Begets the Surprising	奇正相生
+665269a9	Walls of Metal, Moats of Fire	金城汤池
+3c25ec84	Virtue and Talent Together	德才兼备
+67063f06	Use Barbarians Against Barbarians	以夷制夷
+58d95828	The King's Grace Reaches Far	王化远播
+e5809b4a	Leagues Vertical and Horizontal	合纵连横
+2369c90f	The Yangtze, Heaven's Moat	长江天堑

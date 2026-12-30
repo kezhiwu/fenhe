@@ -3,7 +3,8 @@
 import type { ComponentChildren } from 'preact';
 import { FAR_MOUNTAINS } from '../../data/lands';
 import { MOUNTAINS, ZHOU_LABELS } from '../../data/world';
-import { chunk, type Geo, P, stripOf, WORLD_H, WORLD_W } from '../geo';
+import { P, WORLD_H, WORLD_W } from '../../engine/world/map';
+import { chunk, type Geo, stripOf } from './geo';
 import { lbl, Seg } from './parts';
 
 const INK = '#2A241E', PAPER = '#EFE7D3';

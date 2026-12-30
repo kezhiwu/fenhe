@@ -1,9 +1,9 @@
 // 十二个外国的脾性与物产：路有多远，拿什么来换，封什么王号，使者回来说些什么。
 // 见闻据《后汉书·西域传》《三国志·乌丸鲜卑东夷传》裴注引《魏略》《梁书·诸夷传》等改写。
-import type { Mods } from '../engine/mods';
 import { VISITS } from './abroad/visits';
+import type { Mods } from '../engine/world/mods';
 
-export interface Realm {
+interface Realm {
   mart: { coin: number; horse?: number; iron?: number; good: string }; // 每季互市所得
   boon: { label: string; mods: Mods }; // 互市期间的好处
   wang?: string; // 册封的王号；不写就是自大之国，不受封

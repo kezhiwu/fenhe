@@ -1,0 +1,12 @@
+a688168f	Rotate the device to landscape	请将设备横置
+830f3fc0	Continue anyway	仍然继续
+0de9c550	Tutorial	新手教程
+09706593	The tutorial has not been played yet. Its thirteen lessons explain the interface, building, people, battle and diplomacy one by one. The first six take about half an hour. The tutorial can be left at any time, and progress is kept.	尚未进行过新手教程。教程共十三课，逐项讲解界面、营建、人物、作战与外交，前六课约半小时，可随时退出，进度保留。
+662b8baf	Open the tutorial	进入教程
+019d5663	Start a campaign	直接开局
+7debf9cb	Settings	设置
+6e33bfad	Battle outcomes	战斗结算
+834fd63c	Chance	随机
+6de9c830	Expected	期望值
+f48be528	Chance: battle results vary at random. Expected: every battle resolves at its average result. Applies to new campaigns.	随机：战斗结果带有随机波动。期望值：按平均结果结算。新开一局后生效。
+5a3ba9eb	Coastlines and great rivers from Natural Earth public data. Chinese text set in AR PL UKai (Arphic Public License); English text in EB Garamond and Cormorant Garamond (SIL Open Font License).	海岸线与大河取自 Natural Earth 公开数据；正文字体为文鼎 PL 中楷（Arphic Public License）；英文字体 EB Garamond、Cormorant Garamond（SIL Open Font License）。

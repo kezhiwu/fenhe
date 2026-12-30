@@ -1,8 +1,7 @@
 // 第四、五课：城池与营建、人物与任用
-import { char, county } from '../../engine/util';
-import type { Lesson, Step, View } from './kit';
-import { find } from './kit';
+import { char, county } from '../../engine/core/util';
 import { choose } from './hand';
+import { find, type Lesson, type Step, type View } from './kit';
 
 const cty = (v: View, id: string) => county(v.st, id);
 const at = (id: string) => (v: View) => !v.ui.sheet && v.ui.sel?.kind === 'county' && v.ui.sel.id === id;

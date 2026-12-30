@@ -1,0 +1,99 @@
+ed1ab8b4	“My own Zhang Liang”	“吾之子房也”
+7eeb8212	Treated as chief of counsel	以谋主相待
+c01ab835	“This is truly my lord”	“真吾主也”
+9990af23	Held three cities alone when Yan Province rose	兖州之乱，独保三城
+c5fad329	Rode in one carriage, and could enter the bedchamber	同车出入，许入卧内
+dbce5ff2	Took the blame, and went to prison in the other's place	代之受过下狱
+c0b861b7	Together since the first banner went up	自起兵便相从
+feb0a174	Gave up the horse at Xingyang and saved a life	荥阳让马救命
+4be486ee	Broke the ranks at Puyang to come to the rescue	濮阳陷阵相救
+4e6ef016	“This is my Fan Kuai!”	“此吾樊哙也”
+b5d5fcbb	Honored for a law that did not bend for the powerful	执法不避权贵而见重
+98d3d1bf	Recommended to Cao Cao	荐之于曹公
+a4d6a867	Uncle and nephew of the Xun house	荀氏叔侄
+73f6dd5a	An old friend from the same commandery, recommended for high office	同郡旧交，荐为重臣
+a59d5b39	Planned together behind the curtain	帷幄同谋
+6ee7a1f0	Saw it the same way	所见略同
+6574b038	Treated as a brother	以兄弟相待
+9cf04459	Fellow townsmen who always respected each other	同乡，素相敬爱
+a0481284	Li Dian's uncle died among Lü Bu's soldiers	李典从父死于吕布军中
+201c0a55	Generals in the same camp	同营为将
+d9afd089	Brothers rivals in talent	兄弟争才名
+8ac091e8	Called to office against his will, and always on his guard	被迫应召，谨慎自守
+c543cfce	Yang Xiu	杨修
+c4de4d90	Friends	相与为友
+4bf6f5be	Ding Yi	丁仪
+a3b21e76	Reported more than once for loose conduct	屡劾其不治行检
+b87898f5	The Heir's Four Friends	太子四友
+7c9fa141	Shared quarters and became close allies	同床眠卧，密相结纳
+cb89f256	Three visits to the thatched cottage	三顾之恩
+e016423c	Good friends when young	少与相善
+7ec6b8ec	Gave the family fortune to help	倾家资相助
+7722edc7	Followed from Xu Province on	自徐州相随
+4fab7539	Followed from Yu Province on	自豫州相随
+ea872ef0	Friends to the death since boyhood	少时刎颈之交
+ae43a5a5	“If only we could have done great things together”	“恨不与君共成大事”
+24b5e123	An old friend from Longzhong	隆中旧友
+77e9c5cc	Crouching Dragon and Young Phoenix	卧龙凤雏
+d539ee91	Cui Zhouping	崔州平
+2e007a78	Sima Hui	司马徽
+41dea5c5	Named him the Crouching Dragon	许为卧龙
+527099ed	Honored as an elder brother	以兄事之
+e2356f52	Talked from day into night at every meeting	每引见谈论，自昼达夜
+e8a6aba3	Different tastes, but duty made them friends	虽好尚不同，以公义相取
+f3b590a6	Planned together to welcome Liu Bei	同谋迎刘
+3ceacba1	Fellow townsmen who came to Shu together	同郡入蜀
+3798679c	“I will not stand in one rank with that old soldier”	“大丈夫终不与老兵同列”
+97e40399	Did not know him, and asked who he could be compared to	不知其人，问谁可比
+3ff96827	“The finest man in Liang Province”	“凉州上士也”
+36fbde63	Equal in fame, and friends	齐名相善
+dafba242	“A vessel for the altars of the state”	“社稷之器”
+b2f66f23	Friends since they wore their hair in tufts	总角之好，骨肉之分
+d0ddcd79	Pointed at a full granary and gave it away	指囷相赠
+1792fae5	Fought it out at Shenting, then untied his bonds and took his hand	神亭酣战，解缚执手
+1f74ff7d	“Zizhang to me is what Guan Zhong was to his duke”	“吾与子布，管仲之任”
+431539d6	Twelve wounds in the ring at Xuancheng	宣城之围，身被十二创
+0da278e3	“Do I want you to become a professor of the classics?”	“孤岂欲卿治经为博士邪”
+a40b3f35	Presumed on his age, and was rude more than once	自恃年长，数陵侮之
+10d1f4c8	“No longer the A Meng I knew in Wu”	“非复吴下阿蒙”
+ff4332ae	Bowed to his mother in the hall, and parted friends	升堂拜母，结友而别
+f087efd1	Shielded him with his own body in the field	战场以身蔽之
+a5f1c5b0	Swapped caps with his lord and drew off the enemy	易帻代主引敌
+f28e8647	“Ziyu and I are friends in spirit”	“孤与子瑜，可谓神交”
+ee54bfcd	Brothers, each with his own master	亲兄弟，各事其主
+de31d644	Recommended to succeed him	荐以自代
+ac216660	“Treated as a friend, not a servant”	“待以交友之礼”
+ef6b50c4	Called him young and careless	毁其年少粗疏
+9d934d3f	“My own mind exactly”	“此吾心也”
+f8752a4b	Spoke plainly, and was never heeded	直言屡不见用
+69d1aa9e	Named together as the great generals of Hebei	并称河北名将
+7d7b0593	Good friends when young	少时相善
+5f571c9d	Friends who run to each other in trouble	奔走之友
+fa14fba2	Threw his family in prison	收其家属下狱
+d7d3fc50	Knew he would not be used, and grew only more loyal	知其不用而愈忠
+bedc48be	Welcomed him as master of Yan Province	迎为兖州之主
+5ce7a256	Broke with him over the death of Bian Rang	因边让之死而绝
+72d1301e	Once trusted him with wife and children	曾以家小相托
+b21c0489	Together since Mount Tai	泰山相从
+330b8f59	At odds at first, great admirers in the end	初不睦，终相推重
+1a53a3ad	Closest counselor	心腹谋主
+f17c155a	The grudge of the thrown halberd	掷戟之怨
+4c579e97	Plotted together to kill Dong Zhuo	同谋诛卓
+73320b47	Rose together from Liang	同起西凉
+0b4b1bed	Sworn brothers who then went to war	结为异姓兄弟，又复相攻
+f5761543	Together since childhood	自幼相从
+f8f4e58b	The doubt of the blotted letter	抹书之疑
+117b350f	Uncle and nephew	叔侄
+44145117	Honors him as a grandson would	执子孙礼
+5b87fd17	Disaster at Wancheng	宛城之变
+6a9000af	Dian Man	典满
+ec5ab33a	Killed the other's father	杀父之仇
+6bb79370	Knew each other when young	少年旧识
+cfa1d173	“I could not keep the province whole, and I have failed its orphans”	“不能全州，愧负孤弱”
+332031d0	Kept him as an ordinary man	以凡人畜之
+e7241ba4	Su Fei	苏飞
+d60ab194	Recommended him again and again, then let him go	数荐而后纵之
+cd90f86e	Honest and blunt in counsel	忠言直谏
+05139bd8	Thought him not worth following	以为不足与有为
+7a37bba6	A general who would sooner lose his head	断头将军
+981c456d	Husband and wife in one battle line	夫妻同阵

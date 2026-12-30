@@ -1,5 +1,5 @@
 """任务树卡片上的小图：把 src/data/trees/*.ts 里用到的图（@e:… @c:… @r:… @i:… @p:… @u:… @x:…）裁成 264×152，
-每 100 张拼成一张 public/thumbs/t<n>.webp（10 列），并更新 src/ui/thumblist.ts。原来的次序不动，新图接在后面。
+每 100 张拼成一张 public/thumbs/t<n>.webp（10 列），并更新 src/ui/art/thumblist.ts。原来的次序不动，新图接在后面。
 用法：python3 scripts/thumb-atlas.py        只补新的（老的几张大图里没有变动就不重写）
       python3 scripts/thumb-atlas.py --all  全部重做"""
 import os, re, sys
@@ -9,12 +9,12 @@ from PIL import Image, ImageChops, ImageEnhance, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 PUB = ROOT + 'public/'
-LIST = ROOT + 'src/ui/thumblist.ts'
+LIST = ROOT + 'src/ui/art/thumblist.ts'
 W, H, COLS, PER = 264, 152, 10, 100
 PAPER = (240, 230, 208)
 DIR = {'e': 'events/', 'c': 'cities/', 'r': 'regions/', 'i': 'ui/', 'x': 'thumbs/'}
-ART = re.findall(r'"([a-z0-9_]+)"', open(ROOT + 'src/ui/artlist.ts').read().split('ART_IDS')[1])
-UNITS = re.findall(r"'([a-z0-9_]+)'", open(ROOT + 'src/ui/unitlist.ts').read())
+ART = re.findall(r'"([a-z0-9_]+)"', open(ROOT + 'src/ui/art/artlist.ts').read().split('ART_IDS')[1])
+UNITS = re.findall(r"'([a-z0-9_]+)'", open(ROOT + 'src/ui/art/unitlist.ts').read())
 
 
 def fit(im, w, h, fy=0.4):

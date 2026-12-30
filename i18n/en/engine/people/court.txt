@@ -1,0 +1,47 @@
+6b029b91	Already sworn brothers	已经结义
+30e99f71	Already a blood relative	已为血亲
+91df0e86	Loyalty must reach {0}	忠诚要到 {0}
+8568ef77	At most {0} sworn brothers	结义最多 {0} 人
+d61e199a	Swear Brotherhood	焚香结义
+0230e3ad	Swore brotherhood with {0}	与{0}焚香结义
+08b6d767	{0} and {1} have sworn brotherhood, to live and die as one	{0}与{1}焚香结义，誓同生死
+20936504	Already related by marriage	已是姻亲
+5037572a	Same clan; marriage forbidden	同宗不婚
+e58970ee	Her marriage is arranged under Marriage	女子的婚事须在议婚中办理
+c1e96bda	Already has three wives	已有三位妻室
+389a1770	Given a daughter of the clan in marriage	以宗室女相许
+2df31e9b	Joined by marriage to the house of {0}	与{0}家联姻
+7150583e	{0} gives a woman of the clan in marriage to {1}; the houses are joined	{0}以宗女妻{1}，结为姻亲
+4ea2ad6a	Already an adopted son	已是义子
+4b311925	Their father still lives	生父尚在
+ae9a6326	Older than {0}	年过 {0}
+3ddf3434	Adopt as son	收为义子
+162a5163	Took {0} as foster father	拜{0}为义父
+5521ec75	{0} adopts {1} as a son	{0}收{1}为义子
+4c6b882f	Past {0}; no longer able to study	年过 {0}，不能再受教
+2316d790	Can study again in {0} seasons	{0} 季后可再学
+cf0d245d	Abilities are at their limit	能力已达上限
+d2a71abd	WIT +1	谋 +1
+4951da4b	CMD +1	统 +1
+e1aef05a	POL +1	政 +1
+b7cd56da	Learned “Cunning Plans”	学成“奇谋”
+2db20772	{0} turns humbly to the books: {1}	{0}折节读书，{1}
+26ceed4f	Exile {0}	放逐{0}
+e06f5660	was sent into exile	曾遭放逐
+e998c798	{0} has been banished and is now at {1}	{0}被放逐，流落{1}
+95c1de65	the common folk	民间
+b0965eba	Not enough Legitimacy	大义不足
+a6eab61e	Grant {0} death	赐死{0}
+719ecb66	Ordered to die	被赐死
+7361a9ed	A feast can be held again in {0} seasons	{0} 季后可再次宴饮
+bbdbdb17	{0} has held a feast for the court, and Loyalty rises	{0}宴饮群臣，忠诚上升
+0091333c	{0} surrenders to {1}	{0}归降{1}
+bc501331	Went over to the enemy	降敌
+e3dc556a	{0} refuses to surrender	{0}不肯投降
+80b6ede0	spared my life	不杀之恩
+eeba094b	{0} releases {1}	{0}释放了{1}
+caabd5e2	Beheaded	被斩
+7625dfa7	Willing to form a marriage alliance	愿意联姻
+e37615b6	Willingness {0}, needs {1}	意愿 {0}，需 {1}
+456640a9	{1} of {0} has married {2}, and the two houses are now allied by marriage	{0}{1}娶{2}，两家结为姻亲
+2c7d7e60	{0} has escaped custody and returned to {1}	{0}趁守卫松懈，逃归{1}

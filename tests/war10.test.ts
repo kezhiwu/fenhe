@@ -1,15 +1,17 @@
 // v1.0 战争三件套：粮道补给、远行（v2.0 取代方面军）、议和条款与威胁
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { neighbors } from '../src/engine/map';
-import { demandAt, supplyMap, supplyTick } from '../src/engine/supply';
-import { marchOrders, route, setDest } from '../src/engine/march';
-import { applyTerms, demandTerms, termCost, termsAcceptance, termsFrom } from '../src/engine/peace';
-import { canDeclare, declareWar, peaceWill } from '../src/engine/diplo';
-import { atWar, countiesOf, county, rel, size } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
-import { stale } from '../src/engine/memo';
-import { dropMods } from '../src/engine/mods';
+import { season } from './help';
+import { moveArmy } from '../src/engine/core/armies';
+import { dropMods, stale } from '../src/engine/core/memo';
+import { drain } from '../src/engine/core/steps';
+import type { GameState } from '../src/engine/core/types';
+import { atWar, countiesOf, county, rel, size } from '../src/engine/core/util';
+import { neighbors } from '../src/engine/world/map';
+import { demandAt, supplyMap, supplyWork } from '../src/engine/econ/supply';
+import { canDeclare, declareWar, peaceWill } from '../src/engine/realm/diplo';
+import { applyTerms, demandTerms, termCost, termsAcceptance, termsFrom } from '../src/engine/realm/peace';
+import { nextLegs, route, setDest } from '../src/engine/war/march';
+import { newGame } from '../src/engine/game/start';
 
 const fresh = (player = 'cao', scenario = '200') => { const st = newGame({ player, scenario, seed: 3 }); st.pending = []; return st; };
 
@@ -32,7 +34,7 @@ describe('粮道补给', () => {
     const cap = supplyMap(st, 'cao').get(a.loc)!.cap;
     a.inf += cap * 2; // 远超供养
     const n0 = size(a), m0 = a.morale;
-    supplyTick(st);
+    drain(supplyWork(st));
     expect(a.supply!).toBeLessThan(0.6);
     expect(size(a)).toBeLessThan(n0);
     expect(a.morale).toBeLessThan(m0);
@@ -41,8 +43,8 @@ describe('粮道补给', () => {
     const st = fresh();
     const a = st.armies.find((x) => x.fac === 'cao')!;
     const foreign = countiesOf(st, 'liubiao')[0];
-    a.loc = foreign.id;
-    supplyTick(st);
+    moveArmy(st, a, foreign.id);
+    drain(supplyWork(st));
     expect(county(st, a.loc).owner).toBe('cao');
   });
 });
@@ -55,7 +57,7 @@ describe('远行', () => {
     const far = countiesOf(st, 'yuan').map((c) => ({ id: c.id, p: route(st, a, c.id) })).filter((x) => x.p && x.p.length >= 3 && x.p.every((id) => county(st, id).owner === 'yuan')).sort((x, y) => y.p!.length - x.p!.length)[0];
     expect(far).toBeTruthy();
     setDest(st, a.id, far.id);
-    for (let i = 0; i < far.p!.length + 1; i++) { st.pending = []; st = endTurn(st); }
+    for (let i = 0; i < far.p!.length + 1; i++) { st.pending = []; st = season(st); }
     const b = st.armies.find((x) => x.id === a.id)!;
     expect(b.loc).toBe(far.id);
     expect(b.dest).toBeUndefined();
@@ -67,12 +69,12 @@ describe('远行', () => {
     expect(a.dest).toBe(st.facs.cao.capital);
     // 挪到敌城边上，兵力减到很少：停下
     const hostile = st.counties.find((c) => c.owner === 'cao' && neighbors(c.id).some((n) => county(st, n).owner === 'yuan'))!;
-    a.loc = neighbors(hostile.id).find((n) => county(st, n).owner === 'yuan')!;
-    a.dest = hostile.id; a.inf = 0.5; a.cav = 0; a.arc = 0; a.morale = 90;
-    marchOrders(st, 'yuan');
+    moveArmy(st, a, neighbors(hostile.id).find((n) => county(st, n).owner === 'yuan')!);
+    a.dest = hostile.id; a.order = { k: 'hold' }; a.inf = 0.5; a.cav = 0; a.arc = 0; a.morale = 90;
+    nextLegs(st, 'yuan');
     expect(a.order.k).toBe('hold'); expect(a.halt).toBe('weak');
     a.inf = 60; st.facs.cao.buffs = []; dropMods(st.facs.cao); // 只看行军：对面的永久修正先撤掉
-    marchOrders(st, 'yuan');
+    nextLegs(st, 'yuan');
     expect(a.order).toEqual({ k: 'attack', to: hostile.id });
   });
 });
@@ -122,7 +124,7 @@ describe('整局不崩', () => {
   it('184、190、200 各跑 40 季，补给、威胁数值合法', () => {
     for (const sc of ['184', '190', '200']) {
       let st: GameState = newGame({ player: 'cao', scenario: sc, seed: 11, aiAll: true });
-      for (let i = 0; i < 40 && !st.over; i++) st = endTurn(st, { aiAll: true });
+      for (let i = 0; i < 40 && !st.over; i++) st = season(st, { aiAll: true });
       for (const a of st.armies) { expect(Number.isFinite(a.supply ?? 1)).toBe(true); expect(size(a)).toBeGreaterThan(0); }
       for (const F of Object.values(st.facs)) expect(Number.isFinite(F.threat ?? 0)).toBe(true);
       for (const a of st.armies) expect(demandAt(st, a.fac, a.loc)).toBeGreaterThan(0);

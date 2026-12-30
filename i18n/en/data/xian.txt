@@ -1,0 +1,142 @@
+2f177094	The natural fortress of Chenggao, eastern gate of Luoyang	成皋天险，洛阳东门
+5ed99d4b	Here Cao Cao built ramparts to hold off Yuan Shao	曹操筑垒拒袁绍于此
+f26d6469	Southern Xiongnu clans live among the Han	南匈奴部众杂居
+3a236c35	The Pu crossing	蒲津渡口
+580e11b7	Eastern gate of Guanzhong	关中东门
+4ec0e2e2	Southern gate of Guanzhong, leading to Nanyang	关中南门，通南阳
+180ea69e	Site of Dong Zhuo's Mei Stronghold; the Wuzhang Plains lie to the south	董卓郿坞旧址，五丈原在其南
+cbe7d6c0	Commands the Chencang road	扼陈仓道
+3dbf0f35	Ancestral home of the Xun, Guo, Zhong and Chen clans	荀、郭、钟、陈诸名族故里
+6ee31312	Where Liu Bei and Liu Pi gathered their followers	刘备与刘辟聚众之地
+512b5a24	Ancestral home of the Cao and Xiahou clans	曹氏、夏侯氏故里
+f591655f	Suanzao County, by the Yanjin crossing	酸枣县，延津渡口
+f91f212e	The White Horse Ford, where Yan Liang besieged Liu Yan	白马津，颜良围刘延于此
+c008bc37	A crossing on the north bank of the Yellow River, where Yuan troops camp	大河北岸渡口，袁军屯兵
+d875bcf8	Court of the Southern Xiongnu chanyu	南匈奴单于庭
+c51b3ca2	Mount Baideng lies to the east	白登山在其东
+02e7b7f1	Ancestral seat of the Mi clan	糜氏世居于此
+95b9605c	A pass through the Yan Mountains	燕山要隘
+12aeea2f	The old Baitan road to Liucheng	白檀故道，通柳城
+ed1a7bc2	Where Gongsun Du rose	公孙度起家之地
+d5216f8e	The Liaodong Dependency, held by Supuyan of the Wuhuan	辽东属国，乌桓苏仆延所据
+23a2481e	Wasteland south of Tunyou	屯有以南荒地
+a7e2d184	Northern gate of Guanzhong	关中北门
+6a65d0eb	Song Jian styles himself King Who Pacifies Han	宋建自号河首平汉王
+1aba327d	Mouth of the Long Mountains road	陇山道口
+7c2a0422	The Qishan fort, which every road out of Longyou must pass	祁山堡，出陇右必经
+fa83940b	A garrison town on the shore of Lake Juyan	居延海畔的屯城
+ae30fea3	West through the Yang and Yumen passes lie the Western Regions	西出阳关、玉门即西域
+e1a4a451	Mount Dingjun lies to the south	定军山在其南
+696da827	Held by the powerful Shen clan	申氏豪族所据
+44e71c29	The Baishui Pass lies to the north	白水关在其北
+7b5e25b8	The sword-gate of Jiange	剑门天险
+e2f01387	Home of the Cong people	賨人聚居
+133c4f81	Rich in salt and iron	盐铁之利
+c44b243d	Home of the great families of Nanzhong	南中大姓聚居
+9f875679	Liu Biao's northern border, where Liu Bei once camped	刘表北境，刘备曾屯驻于此
+0c016d9d	Changban lies to the north	长坂在其北
+e2a112fa	Eastern mouth of the Three Gorges	三峡东口
+cdd8f416	South bank of the Yangtze, facing Wulin	大江南岸，对岸乌林
+46ffdf26	The Wuxi Man roam here	五溪蛮出没
+d187cda2	Mouth of the You River	油江口
+4aa16842	Newly built by Liu Fu, Inspector of Yang Province	扬州刺史刘馥新筑
+3b9112d1	Where Lake Chao flows into the Yangtze	巢湖入江之口
+55fc6cf4	Later renamed Jianye	后改名建业
+9dd09821	At the foot of Beigu Hill	北固山下
+253ef0ba	Guards where Pengli meets the Yangtze	扼彭蠡入江处
+636e1a7e	Zhao Tuo's old seat	赵佗旧治
+67339e15	Zhang Jue's stronghold, where Huangfu Song broke Zhang Liang	张角据守之地，皇甫嵩破张梁于此
+e2ec7157	Held by Zhang Bao, later broken by Huangfu Song	张宝据守，后为皇甫嵩所破
+3b2e5db5	For his service against the Yellow Turbans, Liu Bei was made Commandant of Anxi	刘备讨黄巾有功，除安喜尉
+7db4de6c	Where Gongsun Zan built his towers and shut himself in	公孙瓒筑楼自守之地
+03bc0fde	Liu Bei once served as Magistrate of Gaotang	刘备曾任高唐令
+a4b04542	Seat of Yan Province, where Xun Yu and Cheng Yu held off Lü Bu	兖州治所，荀彧、程昱在此拒吕布
+e0fe4d0c	Here Huangfu Song captured Bu Ji	皇甫嵩擒卜己于此
+2d4999ea	Here Huangfu Song broke Bo Cai with fire	皇甫嵩火攻破波才于此
+9842c8d8	Where Peng Tuo of the Runan Yellow Turbans rose	汝南黄巾彭脱起事之地
+1b028d81	Pei County, where Liu Bei made camp	沛县，刘备屯驻之地
+6583155c	Yuan Shu's camp, from which Sun Jian marched north against Dong Zhuo	袁术屯驻，孙坚自此北伐董卓
+b4236733	Liu Biao rode alone into Yicheng and lured in the clan bandits	刘表单骑入宜城，招诱宗贼
+883ba2aa	Here Sun Ce crossed the Yangtze	孙策自此渡江
+eed54dea	Southern Xiongnu clans scattered across these lands	南匈奴分部散居于此
+044adeb1	On the shore of Erhai, home of the Kunming peoples	洱海之滨，昆明诸种杂居
+7a20478c	Joseon	朝鲜
+c020db20	One of the four Han commanderies, nominally under Gongsun Du	汉四郡之一，公孙度遥领
+1c6530f8	Lufu	禄福
+7bab4e0e	Cut off from the Central Plains, the commanderies of Hexi are held by local strongmen	河西诸郡与中原隔绝，豪强自守
+e51d09ce	Dunhuang	敦煌
+cc04b517	Gateway to the Western Regions	通西域的门户
+4f358433	Yinping	阴平
+a200a760	Yinping Road	阴平道
+43966e10	The Guanghan Dependency, home of Di tribes, with a path to Jiangyou	广汉属国，氐人杂居，有小路通江油
+f0a687fd	Rinan	日南
+9c4fa996	Xijuan	西卷
+42714f66	Its southern march of Xianglin has been seized by Qu Lian as Linyi	南境象林已被区连据为林邑
+ccc22559	Liucheng	柳城
+3aa76df0	Seat at Yangle; Tadun of the Wuhuan holds Liucheng	郡治阳乐，乌桓蹋顿据柳城
+7951c89c	Eastern Xianbei	东部鲜卑
+c4b13139	The tribes of Suli and Mijia	素利、弥加诸部
+02156096	Central Xianbei	中部鲜卑
+2c691c56	Kebineng's tribe grows stronger	轲比能部渐强
+5e3dd079	Western Xianbei	西部鲜卑
+b1c4d385	The tribes of Budugen	步度根诸部
+02e2a08b	Hexi Xianbei	河西鲜卑
+82265f5d	An ancient kingdom of the northeast, allied to Han	附汉的东北古国
+902bf7e1	Bogo and Yiimo, father and son, rule in turn	伯固、伊夷模父子相继
+85db7b6f	Shaodang Qiang	烧当羌
+ae74c170	Yak Qiang	牦牛羌
+2473cea4	Fa Qiang	发羌
+606121b7	Beihe Qiang	卑禾羌
+b6b0b8a1	By the Western Sea	西海之滨
+9724c0db	Canlang Qiang	参狼羌
+f2483a21	The Yang clan have long been kings of the Di	杨氏世为氐王
+c83059ed	Zuodu Yi	筰都夷
+c70c2042	Gouding	句町
+bf71e489	Shamoke's people	沙摩柯所部
+6f9d6c86	Clan bands in the hills of Danyang and Poyang	丹阳、鄱阳山中的宗部
+8dfc9366	Minyue and Shanyue	闽越山越
+7d4faa5e	The Yue	越人
+fc1495cf	Wuhu Man	乌浒蛮
+d72771ba	Linjun Man	廪君蛮
+85e64376	Yiwu	伊吾
+db97890a	Where Han posted a Yihe commandant to farm	汉置宜禾都尉屯田之地
+f27a205a	Pulei	蒲类
+48b35175	A nomad kingdom on Lake Pulei	蒲类海畔的游牧之国
+170386c9	Nearer Jushi	车师前部
+5258b8a7	Jiaohe; the Wuji Colonel holds the Gaochang fort nearby	交河城，戊己校尉屯高昌壁于其旁
+052eac61	A walled kingdom near the lakeshore	近海之滨的城郭之国
+35b36a6a	Loulan	楼兰
+1f769a7d	Where the Chief Clerk of the Western Regions farms	西域长史屯田之地
+d390e46f	Great kingdom of the southern road	西域南道大国
+5f48623b	Qiemo	且末
+8ab0c566	A small kingdom of the southern road	南道小国
+92e7fc1f	Mount Danhan	弹汗山
+50f41ee7	The Xianbei royal court founded by Tanshihuai	檀石槐所立鲜卑王庭
+d2dfa9dd	Old Xiongnu lands, taken by the Xianbei after the northern chanyu fled west	匈奴故地，北单于西遁后鲜卑据之
+4930dea1	The Henan Lands	河南地
+670c9f97	Pastures of the Ordos loop, shared by Xiongnu, Qiang and Hu	匈奴、羌胡杂居的河套草场
+dbaa05d6	Shanggu Wuhuan	上谷乌桓
+f70467f7	Nanlou's people	难楼所部
+860b47c5	Youbeiping Wuhuan	右北平乌桓
+45e5422a	Wuyan's people	乌延所部
+269f2233	Liaoxi Wuhuan	辽西乌桓
+6e6342ca	The people of Qiuliju and Tadun	丘力居、蹋顿所部
+2459e490	Liaodong Dependency Wuhuan	辽东属国乌桓
+00b7b0c2	Supuyan's people	苏仆延所部
+fc911a04	Yilou	挹娄
+34835720	Heirs of the Sushen, fine archers with arrows of hu-wood and stone tips	肃慎之后，善射，楛矢石砮
+4404cf95	Eastern Okjeo	东沃沮
+fc0d80b2	Subjects of Goguryeo	臣属高句丽
+04cf19e3	Yemaek	濊貊
+fb244026	Kunming Yi	昆明夷
+e7c03af6	A great people of the southwest who move with their herds	随畜迁徙的西南大种
+9bbbfbae	Sou	叟
+d34bb3b9	A great people between Yuexi and Yizhou	越巂、益州之间的大种
+5e3657c0	Yelang	夜郎
+80932b57	The old kingdom of Zangke	牂柯故国
+0c0edbac	Pu	濮
+7541a0c8	The Hundred Pu south of Zangke	牂柯以南的百濮
+76843c0c	Huangzhong Auxiliaries	湟中义从胡
+abf18f28	Remnant Yuezhi, who once guarded the frontier for Han	月氏余种，曾为汉守边
+2c3fc038	Kuaiji Shanyue	会稽山越
+61a4500e	Clan bands in the hills of Kuaiji and Linhai	会稽、临海山中的宗部

@@ -1,4 +1,4 @@
-// 海东、西域、草原各国自己的大事。写法见 engine/abroad/tales.ts。
+// 海东、西域、草原各国自己的大事。写法见 engine/tales/abroad.ts。
 export const DONG_TALES = `
 wo:nandi ?R:beimihu y185 | 男弟佐治
 据《魏志》记载，女王年长不嫁，以婢女千人自侍，很少露面，由其弟佐理国政，仅一名男子出入传辞。诸国使者难以分辨何为女王本意。

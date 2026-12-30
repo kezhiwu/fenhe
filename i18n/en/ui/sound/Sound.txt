@@ -1,0 +1,7 @@
+afb3c40c	Music	音乐
+505e64c2	Effects	音效
+e45f8e6b	Muted (tap to restore)	已静音（点此恢复）
+685898f4	Mute all	全部静音
+3bbc5cef	Music and sound are synthesized in real time: guqin and xiao in peacetime, war drums and pipa in wartime. On iPhone, the silent switch mutes them.	音乐与音效均为实时合成：和平时为古琴与箫，交战时为战鼓与琵琶。iPhone 开启静音键后无声。
+616c3312	Sound on	打开声音
+afdbd1dd	Mute	静音

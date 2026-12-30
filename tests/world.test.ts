@@ -1,17 +1,20 @@
 // 天下全图：左右循环、远近比例、外国势力、旧存档补地方
 import { describe, expect, it } from 'vitest';
+import { season } from './help';
 import { REGIONS } from '../src/data/abroad/nations';
 import { NEAR_LANDS } from '../src/data/lands';
 import { SCENARIOS } from '../src/data/scenarios';
 import { ABROAD, FAR_SITE, SITES } from '../src/data/sites';
 import { isFar, TRIBE_DEFS } from '../src/data/tribes';
-import { allyAcceptance, canDeclare } from '../src/engine/diplo';
-import { endTurn, newGame, widenWorld } from '../src/engine/game';
-import { crossing, neighbors, P, WORLD_H, WORLD_W } from '../src/engine/map';
-import { armiesOf, countiesOf, county, rel, size } from '../src/engine/util';
-import { stripOf } from '../src/ui/geo';
-import { setOwner } from '../src/engine/land';
-import { apart } from '../src/engine/facts';
+import { armiesOf, keepArmies, moveArmy } from '../src/engine/core/armies';
+import { countiesOf, county, rel, size } from '../src/engine/core/util';
+import { apart } from '../src/engine/world/facts';
+import { setOwner } from '../src/engine/world/land';
+import { crossing, neighbors, P, WORLD_H, WORLD_W } from '../src/engine/world/map';
+import { allyAcceptance, canDeclare } from '../src/engine/realm/diplo';
+import { newGame } from '../src/engine/game/start';
+import { widenWorld } from '../src/engine/game/upgrade';
+import { stripOf } from '../src/ui/map/geo';
 
 const far = TRIBE_DEFS.filter((d) => d.far);
 
@@ -65,7 +68,7 @@ describe('外国势力', () => {
   it('电脑自己走 30 季：海外各自攻伐，不侵入汉地，也不会一家独大', () => {
     let st = newGame({ player: 'cao', scenario: '200', seed: 4 });
     const n0 = Object.fromEntries(far.map((d) => [d.id, countiesOf(st, d.id).length]));
-    for (let i = 0; i < 30 && !st.over; i++) { st.pending = []; st = endTurn(st, { aiAll: true }); }
+    for (let i = 0; i < 30 && !st.over; i++) { st.pending = []; st = season(st, { aiAll: true }); }
     for (const d of far) if (st.facs[d.id]?.alive) expect(countiesOf(st, d.id).filter((c) => c.kind === 'seat' && !ABROAD.has(c.id)), d.name).toEqual([]);
     const left = far.filter((d) => n0[d.id] && st.facs[d.id]?.alive);
     expect(left.length).toBeGreaterThan(far.filter((d) => n0[d.id]).length * 0.6);
@@ -81,7 +84,7 @@ describe('旧存档', () => {
     const added = new Set(TRIBE_DEFS.filter((d) => d.sphere && now.facs[d.id]?.alive && d.sites.every((s) => sea.has(s))).map((d) => d.id));
     const old = JSON.parse(JSON.stringify(now)) as typeof now;
     old.counties = old.counties.filter((c) => !sea.has(c.id));
-    old.armies = old.armies.filter((a) => !added.has(a.fac));
+    keepArmies(old, (a) => !added.has(a.fac));
     old.chars = old.chars.filter((c) => !added.has(c.fac) && !(c.hint && added.has(c.hint)));
     for (const id of added) delete old.facs[id];
     const before = old.counties.map((c) => [c.id, c.owner, c.pop].join());
@@ -90,7 +93,7 @@ describe('旧存档', () => {
     expect(old.counties.filter((c) => !sea.has(c.id)).map((c) => [c.id, c.owner, c.pop].join())).toEqual(before);
     for (const id of added) { expect(old.facs[id]?.alive, id).toBe(true); expect(countiesOf(old, id).length, id).toBe(countiesOf(now, id).length); expect(old.chars.some((c) => c.id === old.facs[id].ruler), id).toBe(true); }
     let st = old;
-    for (let i = 0; i < 3; i++) { st.pending = []; st = endTurn(st, { aiAll: true }); }
+    for (let i = 0; i < 3; i++) { st.pending = []; st = season(st, { aiAll: true }); }
     expect(st.counties.length).toBe(SITES.length);
     widenWorld(st);
     expect(st.counties.length).toBe(SITES.length);
@@ -101,14 +104,14 @@ describe('旧存档', () => {
     const roman = new Set(countiesOf(old, 'daqin').map((c) => c.id)), keep = new Set([...roman].slice(0, 3));
     old.counties = old.counties.filter((c) => !roman.has(c.id) || keep.has(c.id));
     old.counties.push({ ...structuredClone(county(old, 'daqin')), id: 'haixi_old', name: '海西' });
-    armiesOf(old, 'daqin')[0].loc = 'haixi_old'; armiesOf(old, 'cao')[0].loc = 'haixi_old';
+    moveArmy(old, armiesOf(old, 'daqin')[0], 'haixi_old'); moveArmy(old, armiesOf(old, 'cao')[0], 'haixi_old');
     widenWorld(old);
     const ids = new Set(SITES.map((s) => s.id));
     expect(old.counties.map((c) => c.id)).toEqual(SITES.map((s) => s.id));
     expect(old.armies.every((a) => ids.has(a.loc))).toBe(true);
     expect(countiesOf(old, 'daqin').length).toBe(roman.size);
     expect(new Set(old.chars.map((c) => c.id)).size).toBe(old.chars.length);
-    expect(endTurn(old).turn).toBe(old.turn + 1);
+    expect(season(old).turn).toBe(old.turn + 1);
   });
   it('外国的 id 都在名册里', () => { for (const d of TRIBE_DEFS) expect(isFar(d.id)).toBe(!!d.far); });
 });

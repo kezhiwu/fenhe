@@ -1,0 +1,101 @@
+94bdc0d8	died of illness	病逝
+bf95dd76	, aged {0}	，年{0}
+40b504ad	Killed {0}	杀害{0}
+cb5d1301	sworn brother	结义兄弟
+d73a31e0	beloved son	爱子
+45201f09	late father	先父
+f1916d4c	Brothers	兄弟
+14ee9ca6	{0} has sworn revenge on {3} for the death of {1} {2}	{0}因{1}{2}死于{3}之手，立誓复仇
+bf89fa23	Blood Feud	血仇
+2cf5e466	{0} {1} was killed by {2}, and {3} has sworn revenge.	{0}{1}死于{2}之手，{3}立誓复仇。
+c98a9c6d	Swear revenge	立誓复仇
+8d60ba4b	“Revenge” is a valid cause for war on {0}, at no cost in Legitimacy	对{0}宣战具有“复仇”理由，不损大义
+921ffe54	Morale falls more slowly in a war of revenge	复仇之战中全军士气不易下降
+b3cb351f	{0} has come of age and entered service	{0}成年，开始出仕
+88631ee1	{0} comes to offer service	{0}前来投效
+b93c376d	The notable {0} is out of office and may be summoned	名士{0}在野，可以征辟
+d47b7319	The Han emperor has died, and the line of Han is ended	汉帝驾崩，汉祚遂绝
+d5756478	young kinsman	宗族子弟
+b9f26767	distant kinsman	宗族远支
+68ed256b	Child Ruler	幼主
+b7b25cb5	Raised by the court to guide the young lord {0}	受众臣推举，辅佐幼主{0}
+2dc5a736	{0} is chosen as regent	{0}受推辅政
+18e859aa	{0} {1}, and the tribe has chosen a new chief	{0}{1}，部众另立新主
+4863aa02	{0} {1}; {2} {3}has succeeded	{0}{1}，{2}{3}继位
+f904b847	was chosen by the officers and	由众人推举
+213d13d4	is {0} years old and governs with a regent	年方{0}岁，由重臣辅政
+ee200ee7	has taken charge	主持大局
+b35d989d	{0} has succeeded under the late ruler's will and {1}.	依遗命，{0}继位，{1}。
+968b5483	{0} has succeeded as {1} and {2}.	{0}以{1}身份继位，{2}。
+310c28d3	daughter	女儿
+bd657d70	son	子嗣
+08bf5f63	{0}, a kinsman, has succeeded and {1}.	{0}以宗亲身份继位，{1}。
+454e97f9	There was no heir. The generals have chosen {0}, who {1}.	无嗣可立，众将推举{0}继位，{1}。
+ca63e894	Carry on the great enterprise	继承大业
+24870efe	Legitimacy −{0}	大义 −{0}
+c07704dc	{0}Officers' Loyalty −{1}	{0}部下忠诚 −{1}
+1af387ee	Prestige −15,	名望 −15，
+eb6f1a83	{0} {1} without an heir, and the officers of {2} have submitted to {3}	{0}{1}，无嗣可立，{2}旧部奉印绶归附{3}
+b67f21e0	{0} Submits	{0}来归
+337c693a	{0} {1}, leaving no heir. After consultation the officers have come to submit with the seal and registers. {2}	{0}{1}，无人继嗣。其部属商议后，奉印绶图籍前来归附。{2}
+6d8cf806	The cities beyond the capital are held by their own commanders, who have not submitted.	治所以外的城池由守将自行据守，尚未归附。
+4d2c96b1	Accept and provide for the officers	接受归附，安置旧部
+716cc10d	The land, troops and officers of {0} pass to us	{0}的地盘、兵马、人物并入本方
+81c1d3da	Gain the capital commandery of {0} and its officers	接收{0}治所所在的郡及其旧部
+af0cfc41	The other cities are without a master and can be won over or taken	其余城池成为无主之地，可招抚或攻取
+9dc7e08d	Wei	魏
+27bfa7e7	Wu	吴
+6611f0dc	Zhong	仲
+2af4fe2b	Jin	晋
+fabe1eff	Qin	秦
+ac47b2d3	Qi	齐
+1f285a2d	Lu	鲁
+3705a680	Chu	楚
+192afa9d	Yue	越
+f9db3599	Song	宋
+61f80c38	Zheng	郑
+692f3608	@skip	东西南北上
+7b8a6beb	New	新
+da80d33b	@skip	王李张刘陈杨赵黄周吴徐孙胡朱高林何郭马罗梁宋郑谢韩唐冯于董萧程曹袁邓许傅沈曾彭吕苏卢蒋蔡贾丁魏薛叶阎余潘杜戴夏钟汪田任姜范方石姚谭廖邹熊金陆郝孔白崔康毛邱秦江史顾侯邵孟龙万段雷钱汤尹黎易常武乔贺赖龚文
+88a52e51	@skip	纂
+3185910e	@skip	綝
+0b606a5d	@skip	颙
+ed183b2b	Kinsmen	宗亲
+e686fb45	Recommended by the commandery	郡中举荐
+68a3e282	The commandery recommends {0} (CMD {1} VAL {2} WIT {3} POL {4})	郡中举荐{0}（统{1} 武{2} 谋{3} 政{4}）
+efc671b7	Hold {0} places of the Great Design (now {1})	大业之地据有 {0} 处（现 {1}）
+1f37dfbc	Prestige {0} (now {1})	名望 {0}（现 {1}）
+ef50d253	Legitimacy {0} (now {1})	大义 {0}（现 {1}）
+f0a82d12	Hold {0} commanderies (now {1})	据有 {0} 个郡（现 {1}）
+337ea6ed	Legitimacy {0}{1} (now {2})	大义 {0}{1}（现 {2}）
+8452e83b	 (without an edict of the Son of Heaven, {0} more)	（无天子诏命，另需 {0}）
+ef24bb49	The Han emperor is held by another power: claiming the title will bring war from all sides (Legitimacy −{0}, Favor −25 with all)	汉帝仍在他方：称帝将遭各方讨伐（大义 −{0}，各方好感 −25）
+95dffb51	{1}, ruler of {0}, has taken the title of {2}	{0}之主{1}进称{2}
+354cc59d	The Han emperor has abdicated; {0} has taken the throne and named the dynasty {1}	汉帝禅位，{0}即皇帝位，国号{1}
+6ecd15a4	{0} has assumed the imperial title and named the dynasty {1}; no other power recognizes it	{0}自行称帝，国号{1}，各方均不承认
+4aa199d6	{0} has taken the imperial throne and named the dynasty {1}	{0}即皇帝位，国号{1}
+ff073860	{0} has been raised to {2} of {1}	{0}进位{1}{2}
+e207acfa	The Son of Heaven has fallen into the hands of {0}	天子落入{0}之手
+56fdbe34	{0} has broken with {1} and declared independence	{0}背弃{1}，举兵自立
+e38d82e6	Already has an overlord	已有宗主
+4a331d33	We are ourselves a vassal	本方亦为附庸
+e7c31937	Player	玩家
+97c36d69	We are too small a power	本方势力过小
+9682f5bc	Already styled duke or king, and unwilling to submit	已称公称王，不愿归附
+b9f396b3	{0} has imperial ambitions and is unwilling to submit	{0}志在天下，不愿归附
+18997e32	Requires War Score 20 (now {0}) or six times their strength	战争分须达 20（现 {0}），或兵力为对方 6 倍
+88095968	With our army at the gates, they are willing to submit	兵临寨前，愿意归降
+76bf51b9	Requires twice their strength	兵力须为对方 2 倍
+c4e112ee	Requires Prestige {0} (now {1})	名望须达 {0}（现 {1}）
+fb58a8a7	Requires Favor 30 (now {0})	好感须达 30（现 {0}）
+dc831de0	Ready to honor our calendar and take our seal	愿奉正朔，受印绶
+4826f7ba	Requires {0} times their territory (now less than {1} times)	疆域须为对方 {0} 倍（现不足 {1} 倍）
+97a8aa26	Requires War Score 20 (now {0})	战争分须达 20（现 {0}）
+373042ae	With our army at the walls, they are willing to submit	兵临城下，愿意归降
+3e23fb6c	Willing to submit	愿意归附
+f49c00bc	{0} submits to {1}	{0}归附{1}
+530695db	Not our vassal	并非本方附庸
+cbb5f30b	Can be annexed after {0} seasons as a vassal ({1} more to go)	归附满 {0} 季方可吞并（尚差 {1} 季）
+e51b1eeb	Requires Favor {0} (now {1})	好感须达 {0}（现 {1}）
+c3c264b2	Not enough Prestige ({0})	名望不足 {0}
+51968f79	{0} annexes {1}	{0}吞并了{1}

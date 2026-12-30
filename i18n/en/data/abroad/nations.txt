@@ -1,0 +1,189 @@
+bb2c6ade	Italia	意大利
+03dfcb75	Gaul	高卢
+8c308373	Britannia	不列颠
+b332b9e3	Hispania	西班牙
+0d764b06	The Danube	多瑙
+a7284acc	Greece	希腊
+b121bcba	Asia Minor	小亚细亚
+6038c86d	Syria	叙利亚
+4a9524a5	Egypt	埃及
+dafb9d50	Wa	倭国
+3e746de5	The Queen's Country	女王国
+750b030a	King of Wa	倭王
+9b116ffb	Grandee of Wa	倭国大夫
+8bf64bfa	Wa was in turmoil, and its lands fought one another for years. They then agreed to make a woman their ruler, whose name was Himiko	倭国乱，相攻伐历年，乃共立一女子为王，名曰卑弥呼
+e35461d0	King of Ito	伊都国王
+fb06e5f3	Semoku of Ito	伊都泄谟觚
+d9587dd1	It has always had kings, and Han envoys stay here on their journeys. It controls the ships for the crossing and the supply of iron	世有王，汉使往来常驻于此，掌握渡海船只与铁料
+8316c1a9	Mimi of Toma	投马弥弥
+5aa6e18a	Miminari	弥弥那利
+fe22828c	More than fifty thousand households command the inland sea, and clay cylinders are set up on their burial mounds	五万余户，据有内海水道，坟丘上立有陶筒
+f8f71305	King of Kuna	狗奴国王
+899a7873	Officer of Kuna	狗奴国官
+6ecb45d7	A man is king here and does not obey the queen. More iron arrowheads are made here than in any other land	有男子为王，不属女王，铁镞产量居诸国之首
+99ea97c1	Priest of Izumo	出云祝
+a86e22a8	A land on the Sea of Japan known for its rites, bronze swords, bronze bells and curved jewels	位于日本海沿岸，以祭祀与铜剑、铜铎、勾玉著称
+277f02fa	Han Sinji	韩中臣智
+eadcf65e	Chosen king of Jin by the fifty-odd lands of Mahan. The title ranks above all the Three Han, but the king has few troops	马韩五十余国共推为辰王，名分居三韩之上，兵力有限
+9536610e	Baekje	百济
+1b83995e	King of Baekje	百济王
+3f44d962	Good Leader of Baekje	百济率善
+0749729b	A branch of Buyeo with its walls beside the Han River, Lelang to the north and Saro to the east	夫余别种，据汉水筑城，北有乐浪，东有斯卢
+6452d46d	Saro	斯卢国
+58d982ab	Seorabeol	徐罗伐
+b263a4d1	Isageum	尼师今
+4cd76688	Grandee of Saro	斯卢大阿餐
+77481e60	Three houses share the kingship. Small lands lie on every side, and Wa ships raid the coast	三姓相继为王，四面有诸小国与倭船侵扰
+b7c6eefa	Garak	驾洛国
+0f279ef3	King of Garak	驾洛国王
+4817b167	Chief of the Nine of Garak	驾洛九干
+59452a56	Byeonhan produces iron, which is used for every purchase in the markets as coin is used in China	弁韩出铁，诸市买皆用铁，如中国用钱
+ec774e51	Wusun	乌孙
+19522795	Kunmi of the Wusun	乌孙昆弥
+31a5315a	Wusun Xihou	乌孙翕侯
+dc77b77c	The people follow their herds after grass and water and are rich in horses. The house of Han has twice sent a princess here in marriage	随畜逐水草，国多马，汉室曾两嫁公主
+24ab0062	Aksu	姑墨
+8620abdf	Dayuan	大宛
+95035e82	Fergana	费尔干纳
+76cfb889	King of Dayuan	大宛王
+0a83735b	Noble of Dayuan	大宛贵人
+84202caa	It has more than seventy walled towns and breeds the horses that sweat blood. The people are fond of wine and skilled in trade	城郭七十余，出汗血马，嗜酒，人善贾
+9eb02a92	Kashgar	疏勒
+9c534591	Kangju	康居
+f8a9c77a	One of the Five Lesser Kings of Kangju	康居五小王
+a809d751	King of Kangju	康居王
+0e6531fe	Lesser King of Kangju	康居小王
+3ba12db3	A nomadic country with eighty or ninety thousand archers. Sogdia is subject to it, and five lesser kings govern the cities	行国，控弦者八九万，粟弋属之，五小王分治诸城
+fe3eb2c7	Yancai	奄蔡
+b5ab7c7d	Alania	阿兰
+8f7c3cee	King of Yancai	阿兰聊王
+2ad20d8a	Lesser King of Yancai	奄蔡小王
+7eab9f5b	It lies by the great sea. The people follow grass and water, and often cross the Caucasus to raid Armenia	临大泽，逐水草而居，常越高加索侵掠亚美尼亚
+14d69b7d	Dingling	丁零
+cecb3714	Dingling Chieftain	丁零大人
+5d17eac8	Dingling Captain	丁零小帅
+bfc3a4fc	They live south of the Northern Sea, travel in high-wheeled carts after grass and water, and trade in fine furs	居北海之南，乘高轮车，逐水草，出名鼠皮
+b3b94b27	Jiankun	坚昆
+5ca8a648	Chief of the Jiankun	坚昆大人
+4894094f	Captain of the Jiankun	坚昆小帅
+63d3b1f4	They live along the Kem and hunt deer on skis in winter; the land yields iron	居剑水流域，冬月踏木马逐鹿，地出铁
+c8618e68	Champa	占婆
+d0bab79a	King of Linyi	林邑王
+99bd82c4	General of Linyi	林邑将
+f6c50c0d	Once Xianglin County in the Han commandery of Rinan; it broke away in the last years of the Han	本汉日南郡象林县，汉末自立为国
+513a3da3	King of Funan	扶南王
+4717e69a	General of Funan	扶南将
+81d8bfd7	It lies south of Rinan on a great bay of the western sea. Great ships come and go, and taxes are paid in gold, silver, pearls and incense	在日南之南，海西大湾中，乘大舶往来，贡赋以金银珠香
+c1c9f21a	King of Dunsun	顿逊王
+934c4685	Lesser King of Dunsun	顿逊小王
+65db74fc	The city is ten li from the sea and has five kings. In the east it trades with Jiaozhou, in the west with India and Parthia, and every kind of rare goods is found here	城去海十里，有五王，东界通交州，西界接天竺安息，珍物宝货无所不有
+11abdf8b	Lesser Lord of Shan	掸国小君
+15c00099	It lies beyond the Yongchang frontier, once presented musicians and conjurers to the Han court, and has a road southwest to Daqin	永昌徼外，曾献乐及幻人，西南通大秦
+72eb6a4e	Pyu	骠国
+2b9aee5d	Lord of a Pyu City	骠国城主
+f96d8175	In the valley of the Irrawaddy. The Account of the Strange Lands of the Southwest says that ruler and subject observe the proper rites	居伊洛瓦底江谷地，《西南异方志》称其俗有君臣之礼
+b169ec57	King of Kushan	贵霜王
+7c212e3a	Kushan Xihou	贵霜翕侯
+e48f6fbc	The Han still use the old name, the Great Yuezhi. It conquered Puda, Jibin and India and became the richest country of all	汉本其故号，言大月氏云，灭濮达、罽宾、天竺，最为富盛
+516ad300	Yaudheya Warrior	约德亚武士
+360b47bd	A country of warriors without a king, held down by the Kushans for a hundred years	不设国王的武士之国，受贵霜压制已有百年
+f4724a03	King of Kaushambi	憍赏弥王
+ea77d1ca	Lesser King of Kaushambi	憍赏弥小王
+67145d30	The kings of the Magha house hold the Yamuna, between the Kushans and central India	摩伽家诸王据阎牟那河，处于贵霜与中天竺之间
+75158133	Magadha	摩揭陀
+ab7d4151	Lesser King of India	天竺小王
+83ed2b62	They fight on elephants and follow the way of the Buddha, hold the old capital on the Ganges, and exchange envoys with Funan	乘象而战，修浮图道，据恒河旧都，与扶南通使
+2fa2ff4e	Western Satraps	西总督国
+6d830dc6	Great Satrap	大总督
+4a88cadc	Shaka Satrap	塞种总督
+ddbad91b	The great satraps of the Shakas, whose coins bear the date and the father's name. They have fought Andhra for a hundred years	塞人的大总督，钱币刻有年份与父名，与案达罗交战百年
+ffa6a4f6	Satavahana	百乘
+5dca8152	King of the Satavahanas	百乘王
+676e232c	Governor in Andhra	案达罗长官
+6ce8f49a	The Satavahana house has held the Deccan for four hundred years	百乘王室据有德干，传承四百年
+916ded2e	Chola King	朱罗王
+56eb7210	Chola Chief	朱罗酋
+14a88f09	Its banner is a tiger. It holds both banks of the Kaveri, with its capital at Uraiyur	以虎为旗，据高韦里河两岸，都乌赖尤尔
+38fc9d66	Pandya King	潘地亚王
+cd07bdf7	Pandya Chief	潘地亚酋
+179eba39	Its banner is a fish. It holds the southern end of the peninsula, with its capital at Madurai	以鱼为旗，据半岛南端，都马杜赖
+5f4c8e18	King of the Cheras	哲罗王
+9a5e7a16	Chera Chief	哲罗酋
+96403c2a	Its banner is a bow. It holds the west coast and the hills, with its capital at Vanji	以弓为旗，据西海岸与山地，都梵吉
+1cd9b192	King of the Lion Country	师子国王
+68e69318	General of the Lion Country	师子国将
+77315f10	A great island in the sea with a mild climate, where grain can be sown in any season	海中大岛，气候和适，五谷随时可种
+7871a46e	King of Parthia	安息王
+3628aefd	General of Parthia	安息将
+a8982471	It is several thousand li across, with several hundred small cities. Seven great houses each command their own troops, and the king is the first among them	地方数千里，小城数百，七大家族各领其兵，国王居其首
+661f2241	Mesopotamia	美索不达米亚
+616e052c	Osrhoene	奥斯若恩
+93e3682a	King of Persis	法尔斯王
+53f7c259	Commander in Persis	法尔斯城主
+37ea29ed	The homeland of Cyrus and Darius. A priestly family that keeps the sacred fire has designs on the throne	居鲁士与大流士的故土，掌管圣火的祭司家族图谋王位
+847d3a43	King of Elymais	埃利迈斯王
+47c3e9d6	General of Elymais	埃利迈斯将
+739fcd88	A kingdom founded by descendants of the Elamites and subject to Parthia	埃兰人后裔建立的王国，臣属安息
+c6f22c78	King of the Arabs	阿拉伯人之王
+397c17ac	General of Hatra	哈特拉将
+67e6a9b0	A round city in the desert with a double wall, defended with naphtha and mounted archers	沙漠中的圆城，有双重城墙，以石脑油与弓骑守御
+5c0696bd	King of Armenia	亚美尼亚王
+57dc7a8e	Prince of Armenia	亚美尼亚侯
+7cffac11	The king comes from the royal house of Parthia and is crowned by Rome	国王出自安息王室，由罗马加冕
+ef2b4976	King of Iberia	伊比利亚王
+3dfd0f09	General of Iberia	伊比利亚将
+4b794178	It holds the passes of the Caucasus and is by turns at peace and at war with the Alans	据守高加索山口，与阿兰人时和时战
+e273d844	King of Sakastan	乌弋王
+a79373cd	General of Sakastan	乌弋将
+237712db	It is so remote that Han envoys seldom reach it. Its coins show a man's head on one side and a horseman on the other	绝远，汉使希至；钱币一面为人头，一面为骑马者
+389c6719	Daqin	大秦
+89fb8206	Rome	罗马
+cdd3bfbd	King of Daqin	大秦王
+eca461b7	General of Daqin	大秦将
+70c2465d	It is several thousand li across and has more than four hundred cities. The people are tall and well built, like those of China, and so it is called Daqin	地方数千里，有四百余城，人民皆长大平正，有类中国，故谓之大秦
+aa35c7ae	Bosporus	博斯普鲁斯
+4c4c29bf	King of Osrhoene	奥斯若恩王
+ffa98e70	General of Osrhoene	奥斯若恩将
+ac7238e3	An Arab royal house at Edessa, between Rome and Parthia	埃德萨的阿拉伯王室，处于罗马与安息之间
+a14df922	Marcomanni	马科曼尼
+d80883bc	King of the Marcomanni	马科曼尼王
+fd89240d	Chief of the Marcomanni	马科曼尼酋
+bedc4fbf	A strong neighbor north of the Danube that fought Marcus Aurelius for fourteen years	多瑙河北岸的强邻，曾与马可·奥勒留交战十四年
+a3930203	The Germans	日耳曼诸部
+182cb752	Suebi	苏维汇
+88b86fa7	King of the Suebi	苏维汇王
+02f6d71f	German Chief	日耳曼酋
+8e918649	Several dozen tribes in the forests east of the Rhine are gradually forming leagues	莱茵河以东林地的数十部落，正逐渐结为联盟
+b594d54b	Goths	哥特
+224806b3	King of the Goths	哥特王
+03c928cd	Gothic Chief	哥特酋
+84fff7b6	A people from across the Baltic, now moving south with their wagons	自波罗的海渡海而来的部族，正乘车南迁
+d3d2214f	Sarmatia	萨尔马提亚
+07156dd1	Iazyges	雅济吉斯
+c5aa6be0	King of the Iazyges	雅济吉斯王
+ac63f0b7	Sarmatian Chief	萨尔马提亚酋
+dd2be8c9	A people of horsemen who live on both sides of Rome's Danube provinces	骑兵之民，分居罗马多瑙诸省两侧
+30c83a67	King of the Bosporus	博斯普鲁斯王
+7318c46b	General of the Bosporus	博斯普鲁斯将
+dde0d7de	A Greek kingdom on both sides of the strait. Its king is styled friend of Caesar and friend of the Romans	海峡两岸的希腊王国，国王自称恺撒之友、罗马人之友
+448b55fa	King of Saba	萨巴王
+aa82ca1b	Chief of Saba	萨巴部长
+3751305a	The first great power of South Arabia and, by tradition, the land of the Queen of Sheba	南阿拉伯最早称雄之国，相传为示巴女王故土
+1c2001c8	King of Himyar	希木叶尔王
+24e88779	Chief of Himyar	希木叶尔部长
+56c2edfe	It holds the highlands and the mouth of the Red Sea. Its ruler is styled King of Saba and Dhu Raydan	据有高地与红海口，自称萨巴与赖丹之王
+5fbdee40	King of Hadramawt	哈德拉毛王
+eb87e70d	Chief of Hadramawt	哈德拉毛部长
+edc96ba2	The land of frankincense, which supplies most of what is burned in the temples of Rome	乳香产地，罗马神庙所用多出于此
+9382f0e8	King of Aksum	阿克苏姆王
+e36d7665	General of Aksum	阿克苏姆将
+4bed156e	A rising power on the west shore of the Red Sea, with a highland capital and a seaport	红海西岸的新兴强国，据高原而有海港
+96a7057d	King of Kush	库施王
+a921d496	General of Kush	库施将
+70072385	Famed for its archers; it has more pyramids than Egypt	以弓手著称，国中金字塔多于埃及
+5fc7d172	Severus's Army	塞维鲁军
+df8b3d2b	Niger's Army	尼格尔军
+3ca01b70	Albinus's Army	阿尔比努斯军
+d0bd8da9	Roman General	罗马将军
+40bc0b6f	Roman Legate	罗马副将
+6da5de05	An emperor proclaimed by the legions who claims to be the rightful ruler of Rome	由军团拥立的皇帝，自居罗马正统

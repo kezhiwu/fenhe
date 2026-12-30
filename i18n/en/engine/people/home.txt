@@ -1,0 +1,162 @@
+4b8c923e	self	自己
+cfd45f5d	@skip	长次三四五六七八九
+e192c566	young	幼
+26bc8496	daughter	女
+219e08c9	a son	子
+6fad24c0	elder sister	姊
+28f89497	younger sister	妹
+1b60f62f	elder brother	兄
+276330ed	younger brother	弟
+d03d5316	Adopted son	义子
+f6f43bfb	a subordinate	部下
+44b42c4b	Living among the Southern Xiongnu, unable to return	流落南匈奴，未能归汉
+728c0abd	{0}'s lady	{0}夫人
+a5fb4131	Lady {0}	{0}氏
+287871fd	Lady {0}{1}	{0}{1}氏
+cdee9339	{0}'s wife	{0}之妻
+f3659881	A great family	名门
+c7e57b04	The gentry are better disposed, and notables are easier to recruit	士族亲附，更易征辟名士
+b6d6aaf6	The consort's family grows in influence	外戚势力增长
+a32de58f	An officer's family	部将之家
+8bd65ae2	Higher Loyalty from her father and brothers	其父兄忠诚提高
+c3e030a2	Other officers may be displeased	其他将领可能不满
+5c32f15a	A lord's family	诸侯之家
+456683d9	A firm bond between the two houses	两家结好，关系稳固
+e4d91978	She remains attached to her own family	其仍亲近娘家
+89a86374	A foreign people	外族
+52219cf7	Brings horses, and troops are easier to borrow later	带来马匹，日后更易借兵
+0e6b34f3	Some senior ministers object	部分老臣反对
+97636990	Our own family	本家
+648927d6	A mark of special favor from the ruler	以骨肉相许，示以恩遇
+0b9e47a6	She joins her husband's family	成婚后归于夫家
+136a0f21	@skip	宏安平靖康和泰肃嘉昭彦纂翊震恪质谦隆奋规整充辅弼统基绪
+8d285c39	{0}'s {1}	{0}之{1}
+7a0aca3d	A Xiongnu princess	匈奴居次
+4700102e	{0} King's {1}	{0}王{1}
+f6696373	The royal house of {0}	{0}王家
+73bded9c	The {0} king's {1}	{0}王之{1}
+01b1160e	a daughter of the clan	族中宗女
+6fc7ec92	a daughter of the {0} clan	{0}宗女
+86d5ffd1	a girl of the {0} clan	{0}族女
+37647345	a girl of the clan	族女
+7de8177c	the house of	家
+b64b8b6f	In service	帐下
+8d4da8fb	Lord of {0}	{0}之主
+c2523719	Son of {0}	{0}之子
+bd9628cc	Modest gifts	薄礼
+36fdbd84	A pair of geese and a few bolts of silk	雁一对，帛数匹
+bc54bd9e	The usual gifts	常礼
+8acf4dd1	Bolts of silk and a pair of deerskins	束帛与鹿皮一对
+0a6c0b04	Rich gifts	厚聘
+5c18d419	A hundred catties of gold and twelve horses	黄金百斤，马十二匹
+5b525559	Recently refused; can be proposed again in {0} seasons	近期遭到拒绝，{0} 季后可再次提出
+22893ac4	The matchmaker has set out; awaiting a reply	媒人已经出发，等候答复
+26704006	Already negotiating with this family for someone else	正在为他人与此家议婚
+ba66a25f	{0} already has a principal wife	{0}已有正室
+517404f5	Already has four wives	妻妾已达四人
+986cbc42	Standing of the family	门第
+ea924443	The lord's Prestige	主公名望
+d84dbe58	The Gentry Won Over	士族归心
+ecaefedf	The gentry disapprove	士族不满
+b1c6f6d8	One of our own officers	本方部属
+51dec348	{0}'s Loyalty	{0}的忠诚
+f5c36d9f	The ruler decides	由主公决定
+053f055c	No one to give consent	无人可作决定
+8cf70d22	At war with {0}	正与{0}交战
+f706974b	The two houses are at peace	两家相安
+d80a384f	Ties	交情
+a083a499	Old grudges	旧怨
+e099cf3a	Allied	同盟
+5a0bdccd	A common enemy	有共同的敌人
+68371b12	Our forces are stronger	本方兵力较强
+a5811180	Our forces are weaker	本方兵力较弱
+16a94a22	Already related by marriage	已为姻亲
+8115f459	Not of the ruler's own family	并非主公骨肉
+c257b5d4	Only a secondary wife's place	只许侧室
+75eb619f	The ages do not match	年纪不当
+f0cab277	Known for learning	以才学闻名
+2053b3b9	A person of rare ability	才能出众
+eec74cd8	Keeps house: {0}	持家：{0}
+46b5b3d8	Scholar-Gentry Favor +{0}	士族好感 +{0}
+06855281	{0} enters our service	{0}出仕本方
+e11bfb38	The family gains influence through the marriage	成为外戚之家，影响力提高
+c7e4b94c	{0}: Loyalty +15, and higher for good	{0}忠诚 +15，长期更高
+13512bbb	{0}: Loyalty +12, now kin to {1}	{0}忠诚 +12，与{1}结为姻亲
+9d0b636c	{0} and {1} are kin by marriage	{0}与{1}结为姻亲
+3d78027e	Suspicious or vain officers may be displeased	性情多忌或好名的将领可能不满
+5de943d0	Kin by marriage to {0}: Favor +{1}	与{0}结为姻亲，好感 +{1}
+12c07972	Horses +{0}	得马 {0}
+6aacebb8	Scholar-Gentry Favor −6	士族好感 −6
+a935630a	{0} marries away from home	{0}远嫁他方
+7c97023d	War with her family later: Legitimacy −10 and a loss of Friendship with her	日后与其娘家开战，大义 −10，夫人交情下降
+18fad6d5	A secondary wife in her husband's house	在夫家为侧室
+cb3fa076	Her sons rank after those of the principal wife	其子为庶出，继承次序在嫡子之后
+92d1d46a	{0} may be displeased	{0}可能不满
+2b737288	Circumstances have changed; the match is called off and half the gifts are returned	人事有变，婚事取消，聘礼退还一半
+895c1271	{0} marries {1}	{0}与{1}成婚
+32f612a9	Accepted only as a secondary wife	仅应允为侧室
+7b436c1e	{0} asks for {1}{2}{3}, and is refused	{0}求{1}{2}{3}，未成
+bf088e29	weds	配
+d021afad	takes to wife	娶
+5f10843c	{0} has politely declined	{0}婉言谢绝
+71f2858d	Daughter of the Clan	宗女
+d22716cf	{0}, a royal kinswoman	宗女{0}
+82a51526	A son of the house of {0}, married to {1}	{0}子弟，{1}之婿
+61278eae	Kin by marriage	结为姻亲
+75c16d6f	A match between two houses	两家联姻
+8f8f9ce6	Given a relative of the ruler in marriage	以亲族相许
+1c30f609	Arranged the marriage	促成婚事
+de3ccd5a	Favors in-laws	偏宠姻亲
+12e155d1	Rose through marriage ties	借姻亲得势
+7f218e27	takes	纳
+10caea14	as principal wife	为妻
+0eb9525e	as secondary wife	为侧室
+244777e5	, and is now kin to {0}	，与{0}结为姻亲
+6178b11f	Newly married	新婚
+6f57492e	Arrived later but ranks higher	后至而位居其上
+f165251b	{0} marries into the house of {1}	{0}归于{1}
+c8c0555d	@skip	自
+7b6b4f21	{0} has been sent home	{0}被遣归
+37834970	@skip	宏
+3dfa9ea3	@skip	安
+3c9abaf9	@skip	平
+2ee03519	@skip	靖
+56cd27c7	@skip	康
+9a3eb340	@skip	和
+f2c66a02	@skip	泰
+0d07013e	@skip	肃
+d52864dd	@skip	彦
+21f3be9f	@skip	翊
+b41ec586	@skip	震
+05bab563	@skip	恪
+941c2a5a	@skip	质
+a7a55cf6	@skip	谦
+01ce5228	@skip	隆
+e4394b50	@skip	奋
+c3debf5e	@skip	规
+6be2ed78	@skip	整
+890d9c70	@skip	充
+a29e4dd0	@skip	浚
+4e0716c2	@skip	辅
+d4842593	@skip	弼
+f4e55e5c	@skip	基
+e79cd527	@skip	绪
+89a3637f	Yan	延
+ef551ec7	Heng	衡
+4f69065f	Hui	恢
+46e8c9fd	Xun	勋
+2b07a92b	{0}'s {1}{2}	{0}之{1}{2}
+1bb9ed85	, born to {0}	，{0}所出
+8f6cf85e	{0} has a {1}{2}	{0}得{1}{2}
+72c27191	A child together	生儿育女
+bf0228ca	Husband	夫君
+28b6b9e3	{0} has died	{0}故去
+d4bf51aa	{0} keeps the house	{0}持家
+e9b975d3	{0}, mother of the house	{0}在堂
+51935f1e	{0} marries {1}	{0}娶{1}
+387ae5ac	Head of a household already	已为一家之主
+030e065b	No wish to serve	其人无意出仕
+09356c2d	Allowed to take part in government	获准参与军政
+5761e6eb	Takes part in government	参与军政
+78216181	{0} now takes part in government, over the objections of some senior ministers	{0}开始参与军政，部分老臣反对
+ef6895b9	Removed from public duties	被解除军政职务

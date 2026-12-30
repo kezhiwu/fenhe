@@ -1,0 +1,23 @@
+aaaf4cd7	@skip	两
+501367f9	@skip	百
+e0d763a9	@skip	零
+225363ce	@skip	全体人物 人物 众人 部下 五部 诸部 各部 诸加 大加 贵族 部众 诸王 诸侯 诸国 元老 总督 诸大人 酋长 祭司
+0017868f	@skip	不认得：{0}
+c1c51a97	Ours	本方
+a38b54e9	@skip	不认得的兵：{0}
+c4720616	{0} leaves office.	{0}去职。
+fd8a104e	The right to make war at will	征伐自专
+2f22083f	@skip	没有这处奇观：{0}
+9e6ddbae	@skip	没有这项方略：{0}
+ad4c9609	@skip	没有这种写法：{0}
+6f14c264	@skip	年
+87c84f46	@skip	不认得的地方：{0}
+b85d964e	A rival court	他方
+f221bdfb	@skip	不认得的人：{0}
+2f75191f	@skip	没有这一支兵：{0}
+8af638ba	Actions	行动
+9e96dd08	@skip	解锁什么要写代号
+ec394dda	No rival holds the Emperor	献帝未为他方控制
+6dc60974	The realm is at peace	境内无战事
+bd503557	Subject to no other realm	未依附他国
+8c592c59	@skip	没有这种条件：{0}

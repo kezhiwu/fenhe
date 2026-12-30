@@ -1,0 +1,56 @@
+e76102b4	Gallic Empire	高卢帝国
+67abc4e8	The New Year's Eve Plot	除夕之谋
+9b8c6d1a	Commodus planned to enter his consulship on New Year's Day dressed as a gladiator. Angered when Marcia pleaded against it, he wrote her name and that of the prefect Laetus on a list of those to be put to death. According to Herodian, a small boy of the palace carried the tablet off, and it came into Marcia's hands.	康茂德拟于元旦身着角斗士服就任执政官，因玛尔基娅极力劝阻而发怒，将玛尔基娅与近卫长官拉埃图斯等人列入处决名单。据赫罗狄安记载，名单被宫中幼童取出，落入玛尔基娅之手。
+41c77102	Poison him, then have Narcissus strangle him	先行下毒，再命纳尔奇苏斯将其扼死
+9e90965e	Commodus dies; Pertinax takes the throne	康茂德死，佩蒂纳克斯即位
+e61dd463	Legitimacy +6, Prestige −10	大义 +6，名望 −10
+cf5d7a25	The Praetorians receive no bounty and are resentful	近卫军未得赏金，心怀不满
+a355576d	Commodus recovers the list first	康茂德先行取回名单
+7b1a2d18	Marcia and Laetus die	玛尔基娅、拉埃图斯死
+0b1e052e	Commodus keeps the throne	康茂德仍在位
+4f8b8a9b	Legitimacy −20, everyone's Loyalty −12, Support everywhere −6	大义 −20，众人忠诚 −12，各地民心 −6
+255fe10a	Marcia burns the list and says nothing	玛尔基娅焚毁名单，不作声张
+5bb1de40	Legitimacy −10, everyone's Loyalty −4	大义 −10，众人忠诚 −4
+a780c18e	was strangled in his bath	在浴室中被勒死
+044f69fd	A New Emperor in Rome	罗马更换元首
+e8204ae6	The Roman emperor was killed by members of his own household on New Year's Eve. That same night the Senate declared him a public enemy and chose a general of sixty-six in his place.	罗马皇帝于除夕夜遭近臣杀害，元老院当夜宣布其为国家公敌，另立六十六岁的老将为帝。
+d9050843	died in the palace	死于宫中
+feb34d85	The Year of the Five Emperors	一年五帝
+4d03824e	On March 28 some three hundred Praetorians broke into the palace on the Palatine and killed Pertinax, then auctioned the throne in their camp. Julianus won it with an offer of twenty-five thousand sesterces a man and reigned for only sixty-six days.\nWhen the news reached the frontiers, the legions of three regions each proclaimed their own commander emperor. One of the three must be chosen.	三月二十八日，约三百名近卫军冲入帕拉丁山皇宫，杀死佩蒂纳克斯，随后在营中拍卖帝位。尤利安努斯以每人二万五千塞斯特斯的出价取得帝位，在位仅六十六天。\n消息传至边境，三地军团分别拥立各自的统帅称帝，须从中择定一方。
+5130e9ad	Severus: the Danube legions, nearest to Rome	塞维鲁：多瑙军团，距罗马最近
+cdbf5ee4	Holds Italy, the Danube, Greece and Africa	据意大利、多瑙、希腊、阿非利加
+403f0671	War with Niger; Albinus stays quiet for now	与尼格尔开战，与阿尔比努斯暂时相安
+28891c6f	Niger: the Syrian legions, holding the rich East	尼格尔：叙利亚军团，据有富庶的东方
+598fe1fd	Holds Asia Minor, Syria and Egypt; the capital moves to Antioch	据小亚细亚、叙利亚、埃及，迁都安条克
+44b7e8d2	War with Severus; Albinus stays quiet for now	与塞维鲁开战，与阿尔比努斯暂时相安
+4d5ff3d1	Albinus: the British legions, favored by the Senate	阿尔比努斯：不列颠军团，受元老院拥护
+7a2f192e	Holds Gaul, Spain and Britain; the capital moves to Lugdunum	据高卢、西班牙、不列颠，迁都卢格杜努姆
+6c3370e3	War with Niger; Severus stays quiet for now	与尼格尔开战，与塞维鲁暂时相安
+4627def6	Pay the bounty in time, and the guards disperse	及时发放赏金，近卫军散去
+ddda5dcb	Coin −500	钱 −500
+3ab9a995	Pertinax survives, and the empire is not divided	佩蒂纳克斯得以保全，帝国未分裂
+c771d13f	Legitimacy −5, everyone's Loyalty −6	大义 −5，众人忠诚 −6
+35eb3f2d	was killed by the Praetorians	死于近卫军之手
+cd4fb86f	reigned sixty-six days and died in the palace	在位六十六天，死于宫中
+e67d073e	The generals of {0} fight for the throne; {1} each hold a corner	{0}诸将争位，{1}各据一方
+f5478aba	Rome in Three	罗马三分
+2dde6802	The Praetorians of Rome killed the emperor and sold the throne to the highest bidder. Three frontier armies have each proclaimed their own commander, and civil war has broken out.	罗马近卫军杀死皇帝，将帝位售予出价最高者。边境三支军团各自拥立统帅称帝，罗马爆发内战。
+55b74333	The Empire in Three Pieces	帝国三分
+05cdeef5	The Rhine legions recovered a haul of plunder, and Postumus shared it out among the soldiers. When the court ordered it to be handed over, they proclaimed Postumus emperor, and Gaul, Spain and Britain followed. Meanwhile the lord of Palmyra has pursued the Persians across the Euphrates, and one eastern city after another has gone over to him.\nThe empire is still one in name, but in fact it is divided among three powers.	莱茵军团截获一批被掠的财物，波斯图穆斯将其分给士兵。朝廷下令上缴，军团遂拥立波斯图穆斯为帝，高卢、西班牙与不列颠相继响应。同时，帕尔米拉城主率军追击波斯人，渡过幼发拉底河，东方诸城纷纷归附。\n帝国名义上仍为一体，实际已分为三方。
+2a9c60ae	Let them govern themselves and hold Italy	准许各方自治，专守意大利
+e2ad193d	Gaul, Spain and Britain break away as the Gallic Empire and are at war with us	高卢、西班牙、不列颠自立为高卢帝国，与本国开战
+288326b3	Syria goes to Palmyra, at peace for now	叙利亚归帕尔米拉，暂时相安
+be7749da	Everyone's Loyalty +4	众人忠诚 +4
+959e81c8	Name the lord of Palmyra Restorer of the Whole East	封帕尔米拉城主为“全东方的整顿者”
+724b9cd0	The East remains under our rule; gain an army of armored cavalry	东方仍归统辖，获得一支铁甲骑兵
+7c44eba4	The Gallic Empire breaks away and is at war with us	高卢帝国自立，与本国开战
+f0eb2252	Coin −300	钱 −300
+83bc869a	Let the soldiers keep the plunder and withdraw the order	财物归士兵所有，撤回诏令
+f58519cd	Gaul does not rebel; legitimacy −8	高卢未叛，大义 −8
+d7c66e39	Give both sides rich gifts and titles	对两方均厚赐财物与名号
+c7cd51a7	Coin −900, Legitimacy −5	钱 −900，大义 −5
+8cb950de	The empire is not divided	帝国未分裂
+14f2a90e	{0} falls to pieces: {1} set up on their own	{0}四分五裂：{1}各立门户
+3f8a5d90	restless provinces	诸省人心浮动
+7bed4f91	Rome Divided Again	罗马再度分裂
+143a5a23	After the Roman emperor was taken by the Persian king, a general in Gaul founded an empire of his own, and Palmyra in the east guards the frontier with its own army. Rome is still one in name but in fact divided among three powers.	罗马皇帝为波斯王所俘后，高卢将领另立帝国，东方的帕尔米拉自行率军守边。罗马名义上仍为一体，实际已分为三方。

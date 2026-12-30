@@ -1,0 +1,29 @@
+0222dc68	bushels	斛
+6763b86e	Grain	粮
+db4be618	Coin	钱
+4912771a	men	人
+81331ac1	Manpower	兵源
+16e7ee64	troops	兵
+2c87a2d6	horses	匹
+7c7a06f0	Learning	学
+5738f5c7	Prestige	名望
+6b17f151	Legitimacy	大义
+a26028c0	Works	工
+1e7b07e7	souls	口
+258f526b	Population	人口
+09cfc22e	@skip	{0}万{1}
+b9bcd0ac	@skip	千
+7ba1e31b	@skip	{0}万
+25249cbb	@skip	{0}亿{1}
+0d3bc6b0	@skip	万
+ffb3bafc	Certain	必成
+5997e30a	Odds under 1 in 10	胜算不足一成
+bf8efdde	Odds {0} in 10	胜算{0}成
+c3d29ded	@skip	〇一二三四五六七八九十
+865fb2a1	{0} in 10	{0}成
+3dd1f87d	foot	步卒
+0c8e596e	archers	弓弩手
+98658cc1	@skip	〇一二三四五六七八九
+aa107f05	@skip	十
+635c243b	@skip	{0}亿
+14a70275	@skip	{0}亿{1}千万

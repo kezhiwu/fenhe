@@ -1,0 +1,26 @@
+7d2dca83	Click	点击
+580912fd	Tap	点按
+f4121511	Double-click	双击
+d8b1e3aa	Hover	悬停
+f7a4172c	Hold	长按
+70b20820	Choose	选择
+4f738f87	Drag	拖动
+06de746a	Scroll	滚轮
+21f772c4	Pinch	双指
+e8850440	Type	输入
+db1bcb22	Lesson {0}	第{0}课
+33246f6a	Complete	完成
+abd9a901	About {0} min	约{0}分钟
+2084016d	The lesson is set in You Province in the spring of 184, the first year of Zhongping. The ownership of cities and relations between neighbors have been arranged for teaching and differ from history. Saved campaigns are not affected.	教学局据中平元年（184 年）春的幽州布置，城池归属与四邻关系另有安排，与史实不同，亦不影响正式存档。
+46456ef4	Back to title	返回标题
+cb8b39aa	Next: {0}	下一课：{0}
+3137bc89	Time is advancing and will pause when this is done.	时间推进中，办妥后自动暂停。
+5d581564	Fold	收起
+e99b48a2	Completed	已完成
+042b61b6	The marked place is not available at the moment. Skip this step or restart the lesson.	标示的位置暂时不可用，可跳过此步或重做本课。
+75ef1241	Back	上一步
+a3f7210a	Working	正在操作
+9436d823	Demonstrate	代为操作
+40e9fe56	Skip this step	跳过此步
+5d83cfa9	Finish lesson	完成本课
+ea0ef2ae	Next	下一步

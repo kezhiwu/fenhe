@@ -8,8 +8,8 @@ export type Sphere = 'han' | 'hai' | 'xi' | 'nan' | 'zhu' | 'west';
 export type CultId = 'rome' | 'pers' | 'kush' | 'ind' | 'tam' | 'wa' | 'kor' | 'nan' | 'nomad' | 'ger' | 'arab' | 'xi';
 
 /** [id, 史书译名或通行译名, 当地叫法（同前就写 ''）, 经, 纬, 人口, 注] */
-export type CityRow = [id: string, name: string, local: string, lon: number, lat: number, pop: number, note?: string];
-export interface Prov { zhou: string; name: string; tribal?: boolean; rows: CityRow[] }
+type CityRow = [id: string, name: string, local: string, lon: number, lat: number, pop: number, note?: string];
+interface Prov { zhou: string; name: string; tribal?: boolean; rows: CityRow[] }
 export const P = (zhou: string, name: string, ...rows: CityRow[]): Prov => ({ zhou, name, rows });
 /** 部落之地：没有城郭，各是一处 */
 export const T = (zhou: string, ...rows: CityRow[]): Prov => ({ zhou, name: '', tribal: true, rows });

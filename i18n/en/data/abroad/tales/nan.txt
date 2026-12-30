@@ -1,0 +1,219 @@
+4bbbf2fd	The Rising at Xianglin	象林起兵
+5045ba94	{0}, the son of a county clerk in Xianglin, rose against the exactions of its officials, killed the magistrate and seized the town. The followers now ask what title their leader will take and how the government is to be arranged.	{0}原为象林县功曹之子，因官吏盘剥日甚，起兵杀死县令，占据县城。部众请求确定名号与官制。
+13dd804e	Take the title of king	自称国王
+b81d5e6f	Self-proclaimed King	自立为王
+c9ceb1a4	Adopt the Han system of offices and records	沿用汉制，设官立牍
+63baf286	Burn the county's tax registers in public	当众焚毁县中账册
+d80ad870	The Rinan Border	日南边界
+c513e00d	The bronze pillars set up by the Han are half buried in sand. In Rinan and Jiuzhen officials change often and taxes are heavy, and people are coming by boat to seek refuge.	汉朝所立铜柱多为流沙掩埋。日南、九真守令更替频繁，征敛苛重，当地民众陆续乘船前来投奔。
+0ecc1f79	Take in the refugees	收留来投民众
+38c63af1	Send boats to scout the commandery towns	派船侦察郡城
+dc9270e4	Known Routes	熟悉路径
+00ca3353	Restore the pillars and keep the old border	修复铜柱，维持旧界
+3af719d7	The Rise of Fan Man	范蔓受推举
+e9834488	After King Pan Kuang died, his son Pan Pan left the affairs of state to the general Fan Man and himself died three years later. Fan Man is brave and capable, and the people now call for the general to be king. Fan Man wants to build great ships and conquer the countries of the coast.	先王盘况去世后，其子盘盘将国事委于大将范蔓，在位三年而死。范蔓勇健有谋略，国人共推其为王。范蔓主张建造大船，征服沿海诸国。
+0bc4ac8a	Make Fan Man king	奉范蔓为王
+0a5d8129	Rule of Fan Man	范蔓治国
+54aca59e	Crown a descendant of Pan Kuang and keep Fan Man as general	另立盘况子孙，以范蔓为大将
+0c87c8d3	General Fan Man	大将范蔓
+b2292083	Give Fan Man a fleet but not the throne	授以船队，不予王位
+69fe4686	Ocean Fleet	远洋船队
+d6b9e120	Willow Leaf and Huntian	柳叶与混填
+59ee1cdc	According to tradition Funan was once ruled by a queen named Willow Leaf. Huntian, a foreigner who had dreamed that a god gave him a bow, came by ship and shot an arrow through the queen's vessel. Willow Leaf surrendered, and the two married and ruled together.	相传扶南旧时由女王柳叶统治。外国人混填梦见神明赐弓，乘船而来，以箭射穿女王之船。柳叶率众归降，二人成婚，共治其国。
+83649b42	Reenact the story every year	每年举行仪式重演此事
+109f7c50	Call up women warriors from the towns	征召各邑善战女子
+242dda3c	Record it on stone in Indian script	以天竺文字刻石记述
+5f9364c6	Suwu's Mission to India	苏物出使天竺
+099aab73	Suwu sailed from the mouth of Takkola, followed the great gulf to the northwest and went seven thousand li upriver to reach India, returning after four years. The king there has sent back four Yuezhi horses and envoys of his own.	苏物自投拘利口出海，沿大湾西北行，再溯江七千里抵达天竺，往返历时四年。天竺王以月氏马四匹回赠，并遣使者随行。
+066791e3	Question Suwu in detail and record the answers	详细询问并作记录
+3c2f8da1	Breed the horses and build large ships	繁育马匹，建造大船
+0b31e97c	Sea Route to India	通往天竺的海路
+fe813dd2	Reward Suwu with the revenue of a town	赏赐一城租税
+84fe44f6	The Coup of Fan Zhan	范旃夺位
+33459a9a	{0} fell ill on campaign against Gold's Edge and ordered the crown prince, Jinsheng, to take command. A nephew, Fan Zhan, has two thousand men and has summoned the prince in the king's name, planning to seize the throne.	{0}征讨金邻国途中患病，命太子金生代领大军。外甥范旃率兵二千，假传王命召见金生，图谋夺位。
+50078481	Fan Zhan takes the throne	范旃夺得王位
+1088a7d7	Jinsheng sees through the plot and strikes first	金生识破其谋，先行起兵
+ebeebb48	Rebellion Suppressed	肃清内乱
+85cb425c	{0} recovers and resumes command	{0}病愈，重掌大军
+4ca72c3e	The country has five kings, who oversee the eastern port, the western port, the mountain road, the making of wine and the bird burials, in which flocks of birds are called to feed on the dying so that their souls may rise to heaven. The five are of equal rank, and decisions are hard to reach.	国中有五王，分掌东港、西港、山路、酿酒与鸟葬。依当地习俗，临终者请群鸟食其肉，以使灵魂升天。五王地位相当，遇事难以决断。
+b6de3864	Let the five preside by turns	由五王轮流主政
+e87b672f	Choose a high king	推举一位大王
+9310fa1e	One High King	五王归一
+6af19925	Let the keeper of the bird burials preside	由掌管鸟葬者主政
+aeba4f7c	The Portage Route	过岭商路
+d9af972c	Ships from the west spend an extra month rounding the strait and often meet pirates. An Indian merchant proposes unloading on one side of the peninsula, carrying the goods over the hills and loading them again on the other side, a journey of about ten days.	西方商船绕行海峡需多费一月，且常遇海盗。一名天竺商人建议在半岛一侧卸货，由陆路越岭，在另一侧重新装船，全程约十日。
+d8fa7926	Build a road fit for ox carts	修筑可行牛车的道路
+185c035e	Portage Road	过岭道路
+628ba261	Tax the porters	对挑夫征税
+002ec482	Set up a market on the pass	在岭上设立市场
+16acf5e8	Market on the Pass	岭上市场
+6e6a254b	Conjurers from Daqin	海西幻人
+1c8f87db	Several conjurers say that they come from west of the sea, that is, Daqin. They breathe fire, take their own limbs apart, exchange the heads of oxen and horses, and juggle. The Book of the Later Han records that the Shan once presented such conjurers to the Han court.	数名幻人自称来自海西，即大秦，能吐火、自解肢体、易牛马之头，又善抛弄弹丸。据《后汉书》记载，掸国曾将此类幻人献于汉廷。
+a45563e7	Send them home by sea	派船送其归国
+50ec1bcb	Route to the Western Sea	海西航路
+d969ed60	Present them to the court at Luoyang	献于洛阳朝廷
+f9fdfd99	Performance at the New Year Court	元会献艺
+5412b691	Learn their arts	学习其技艺
+b299eddd	The Yongchang Road	永昌商道
+9ea3d1e1	A pack train has come from Yongchang with cloth and bamboo canes from Shu. The merchants say that the officials do not know of this road and that it would be cut if troops were sent.	一支马帮携蜀布与竹杖自永昌而来。据其所称，此路不为官府所知，一旦官府派兵，商路便会中断。
+94ff1669	Protect them and keep the road secret	予以保护，不予声张
+01fd98b8	Road to Shendu	身毒道
+247ce15f	Set up a toll post	在路口设卡收税
+923d0e94	Keep one of their coppersmiths	招留其中的铜匠
+0ecd43bc	The Round City	圆形都城
+1ee03a74	The Pyu build their capital in a circle. The elders say that it stands for the wheel of the sun and the power of the king; the builders add that a round wall takes fewer bricks. Funds are at hand to extend the city.	骠国都城依圆形修筑。长老称此形象征日轮与王权，工匠则指出圆形城墙较为省砖。现有余资可用于扩建。
+3f9c84a7	Add a second ring of walls	加筑一重城墙
+b7f7bc7b	Double Walls	双重城墙
+3e123f71	Build a stupa beside every gate	在各城门旁建塔
+57a693d6	Use the spare bricks for canals	以余砖修筑水渠
+93d9e859	Brick-lined Canals	砖砌水渠
+1a6c367d	The Music of the Pyu	骠国乐
+06709db9	The musicians of the Pyu play the jade conch, the phoenix-headed harp and the bronze drum. A neighbor to the north has asked for thirty-five of them to come and perform.	骠国乐工善奏玉螺、凤首箜篌与铜鼓。北方邻国遣使，请求派三十五名乐工前往演奏。
+6e227aa3	Send them	应允派遣
+d430c0d1	Pyu Music in the North	骠乐北传
+4146dc69	Invite the neighbors to come and listen	邀请对方前来聆听
+7ee6ed4b	Refuse and reserve the music for the gods	拒绝，仅供祭神演奏
+37f974b5	The Gods on the Coins	诸神钱币
+0db58c5c	During the reign of {0} more than thirty gods of Greece, Iran and India have appeared on the coins. The mint asks which deity to use on the new issue.	{0}在位期间，钱币上先后铸有希腊、伊朗与天竺诸神三十余种。铸币官请示新币应采用的神像。
+13190b68	Add another god	再增一位神
+3d1ff32e	All Gods Honored	诸神并奉
+fda84114	Use a single god from now on	今后仅铸一神
+afd0e333	Show the king riding an elephant	铸国王骑象之像
+84ef0257	An Embassy to the East	遣使中原
+6a8634ed	{0} has learned that the Han lands are divided among several powers. Ministers hold that whichever side wins will need horses and allies, and they propose an embassy. The snow on the Onion Range does not melt until the fourth month.	{0}得知汉地分裂为数方。大臣认为无论何方取胜，均需马匹与盟友，建议遣使结好。葱岭积雪须至四月方消。
+d6fc97d0	Send an embassy with gifts	备礼遣使
+9bef7bc2	Relations with the East	通使中原
+6288b905	Take Kashgar first and negotiate later	先取疏勒，再行交涉
+2debb3e6	Concentrate on the land of the five rivers	专注于五河之地
+26eaf5dd	The Sasanians Replace Parthia	萨珊代安息
+c4f08ab8	Merchants from Merv report that Parthia has fallen. The new king honors the sacred fire, calls himself “King of Kings of Iran” and claims the Kushan lands as well.	木鹿城商人报告，安息已亡，新王尊奉圣火，自称“伊朗的万王之王”，并声称贵霜亦应归其统治。
+ddd44f31	Gather the yabghus and station the army east of Merv	集合诸翕侯，屯兵木鹿以东
+c9a4a1fd	Guard against the Sasanians	防备萨珊
+6183f085	Send gifts and draw out the talks	送礼，拖延交涉
+7f2b7152	Borrow war elephants from India	向天竺借调战象
+1803a8ec	The Great Assembly	部众大会
+2514ffa4	By the republican custom of the Yaudheyas, any member of the clans may speak in the assembly. A farmer complains that the cavalry pulled down a cowshed for firewood and asks for compensation.	依约德亚共和旧制，部众均可在大会发言。一名农人控诉其牛棚被骑兵拆作柴薪，要求赔偿。
+1a76a197	Pay double and make it law	加倍赔偿，并定为法令
+7244eeaa	Have the cavalry rebuild it	命骑兵自行修复
+b760b5f5	Discuss it after the war	战后再议
+3cb74903	The Kushan Tax Collector	贵霜征税
+308e148c	A Kushan tax collector has come to demand a fifth more than last year. The Yaudheyas already strike coins of their own, reading “Victory to the Yaudheyas.”	贵霜税官前来，要求在去年税额之上加征两成。约德亚人此时已自行铸钱，铭文为“约德亚人胜利”。
+bc75acd8	Refuse and declare war	拒绝，并宣布开战
+da13c42b	Pay in full and prepare for war in secret	照数缴纳，暗中备战
+5e72adce	Secret Preparations	暗中备战
+6e3aa016	Refuse, citing a poor harvest	以歉收为由拒绝
+d6a80169	The Sandalwood Image	檀木佛像
+c05a8d63	The temple houses a sandalwood image of the Buddha, said to have been made for King Udayana. The monks say that it walks at night, and more and more pilgrims are coming.	寺中供奉一尊檀木佛像，相传为优填王所造。僧人称佛像夜间自行走动，前来朝拜者日益增多。
+c1ebd603	Repair the temple and endow the image	整修佛寺，供养佛像
+70366cf7	Have it watched at night	派人夜间查验
+6a3fbc4b	Charge the pilgrims for offerings	向香客收取香火钱
+33117fc6	The Pillar of Ashoka	阿育王石柱
+19de20d4	A pillar of Ashoka stands in the city. Ancient edicts cover its lower half, and there is still blank space. The scribes suggest adding the achievements of {0}.	城中立有阿育王石柱，下半部刻有古代诏文，尚有空白之处。书吏建议加刻{0}的功业。
+107570a5	Carve half now and leave room for later deeds	先刻一半，余处留待后功
+8ecb998f	Room for Later Deeds	留待后功
+81967e27	Record wells dug and trees planted for the people	记载凿井植树等惠民之事
+f5b86503	Add nothing	不作增刻
+21a9da9e	The Envoy from Funan	扶南来使
+763045a4	An envoy from Funan has arrived after a journey of more than a year. {0} has allowed the envoy to travel through the country and plans to send two men, Chen and Song, back with four Yuezhi horses.	扶南使者历时一年余抵达。{0}准许其游历国中，并拟派陈、宋二人携月氏马四匹随其回国。
+92c8a0cd	Give horses and books	赠马，并赠典籍
+820c02ab	Give only the horses	仅赠马匹
+5a033bae	Ask for a trade in pepper	请求开展胡椒贸易
+47045a9f	The Edicts of Ashoka	阿育王铭文
+a57919ad	No one can any longer read all of the old writing on the pillar outside Pataliputra. An old monk can make out one passage, in which Ashoka expresses remorse for the conquest of Kalinga.	华氏城外的石柱刻有古文，已无人能够通读。一名老比丘仅能辨认其中一段，记述阿育王征服羯陵伽后的悔意。
+d0c019f7	Have scholars decipher the full text	延请学者考释全文
+a69c7fad	Set up a new pillar beside it	另立新柱
+3e66d6e7	Follow its teaching and wage no war for three years	遵其遗训，三年不出兵
+3e7d602c	Arms Laid Down	止息干戈
+70dca205	The Rival Great Satraps	大总督之争
+c5e3e6e5	An uncle and a nephew are contending for the office of great satrap, each striking coins in his own name and withdrawing those of the other. Ishvaradatta, a commander on the coast, has also struck coins, dated “year one.”	叔侄二人争夺大总督之位，各以己名铸钱，并收缴对方钱币。沿海将领自在授亦自行铸钱，题为“元年”。
+659f9892	Let the two rule by turns under a treaty	叔侄轮流执政，订立盟约
+f65bd618	Deal with Ishvaradatta first	先讨平自在授
+593b7be3	Let each side strike its own coins	任由各方铸钱
+deb3c78f	The Sudarshana Dam	妙见湖大堤
+f99cd2a6	A storm has broken the great dam of Lake Sudarshana, and the lake has run dry. Most ministers think that it cannot be repaired. An inscription records that King Rudradaman once restored it from his own treasury without taxing the people.	暴雨冲毁妙见湖大堤，湖水流尽，大臣多认为无法修复。据铭文记载，楼陀罗陀曼王曾以自己的府库修复此堤，未向民众加征。
+2c8ebd22	Repair it from the royal treasury	以府库出资修复
+8e30cf36	Sudarshana Dam	妙见湖堤
+72795bce	Repair it with conscripted labor	征发民役修复
+27b17a15	Abandon it and switch to dry crops	放弃修复，改种旱作
+0e31f3d5	Kinship with the Satavahanas	百乘姻亲
+ebd5a10f	The Satavahana king is related to our house by marriage. The late king defeated the Satavahanas twice and spared their king both times. They have now invaded again.	百乘王与本族有姻亲关系，先王曾两度战胜对方，均予释放。如今百乘再度出兵来犯。
+93f98a60	Defeat him and release him again	再次战胜后予以释放
+ac4ddf2c	Disregard the tie and counterattack	不念姻亲，出兵反攻
+6c593c31	Write to propose peace	致书议和
+3852fc96	Nagarjuna's Letter	龙树致书
+635e8583	Nagarjuna has written to {0} on the duties of a king, advising hospitals, rest houses and water for travelers, and even food beside the anthills. The letter ends by saying that a king who cannot rule by the Dharma would do better to enter the order.	龙树致书{0}，论述为政之道，建议设立医院，修建驿亭，供给行人饮水，并在蚁穴之旁施放食物。信末称，若不能依法治理国家，则不如出家。
+2e19ad81	Carry out all of its advice	依其建议全面施行
+353f0b63	Begin with hospitals and rest houses	先设医院与驿亭
+02bc24ae	Write back to ask how it is to be paid for	复信询问经费来源
+6c07a6a2	The Two-masted Ship	双桅海船
+9ee085d5	The shipwrights propose a two-masted ship with a raised stern and room for drinking water for three hundred people, for the voyage to the Land of Gold.	船匠建议建造双桅海船，船尾加高，底舱可储三百人所需淡水，用于前往金地的航线。
+64291df5	Build ten	建造十艘
+09548e0b	Two-masted Ships	双桅大船
+a4d39265	Build one as a trial	试造一艘
+bf40f7e2	Put the ship on the coinage	以船形铸于钱币
+8fe41b41	The Abhira General	阿毗罗将军
+d8ef9862	The Abhira general has held Nashik for ten years. Inscriptions in the caves name the general beside {0}, and this year's dispatches are dated by the general's own regnal years.	阿毗罗将军驻守纳西克十年，在石窟铭文中与{0}并称，今年的军报改用自己的年号。
+12b06581	Recall the general to the capital with rich rewards	召回都城，厚加赏赐
+97019a8f	Arrange a royal marriage for the general's son	与其子联姻
+1e43eb46	Send troops to take over the post	派兵接管防务
+41816e02	The Chola Civil War	朱罗内争
+ae142433	Two members of the Chola house are fighting for the throne, and one has besieged the other in a city. The poet Kovur has gone between the armies to urge peace, saying that both belong to one house and that whichever loses, the Cholas lose.	朱罗王族内部争位，一方将另一方围困于城中。诗人科武尔前往阵前劝和，指出双方同出一族，无论何方落败，均为朱罗之损失。
+43bd6b46	Open the gates and make peace	开城和解
+8659b611	Accept mediation, provided that the city is handed over	接受调停，但须交出城池
+0f68c6de	Clan Reunited	宗族归附
+6fb466bb	Reject mediation and continue the siege	拒绝调停，继续围城
+501ecaf2	The Dam of Karikala	卡里卡拉石坝
+f6639869	The stone dam built by King Karikala has stood for more than a hundred years and is still sound. The water officers propose raising it to irrigate more land downstream, but the Cheras upstream will object.	卡里卡拉王所筑石坝已使用百余年，仍然完好。水利官建议加高，以增加下游灌溉面积，但上游的哲罗国将会反对。
+f42a4b93	A cubit higher	加高一肘
+b342cb89	Raised Dam	石坝加高
+be145f36	Agree to share the water with the neighbors	与邻国立约分水
+011a3e86	Leave it as it is and clear the silt	维持现状，清理淤泥
+c9a1b4bf	The Seven Allies	七方联军来犯
+94cbf9e8	The Chera and Chola kings and five chiefs have invaded together, thinking {0} too young to resist. {1} has sworn that unless the allies are defeated and their war drums taken, the poet Mangudi may never again sing of this land.	哲罗、朱罗两王与五位诸侯联兵进犯，以{0}年少为可欺。{1}立誓，若不能战胜联军并夺其战鼓，愿诗人曼古迪不再歌咏其国。
+df862711	March out and pursue them into their own land	出城迎击，追入敌境
+2e18d9f8	The Young King's Oath	少年之誓
+f1b13c08	Hold the city	据城固守
+6bf5ee04	Defense of Madurai	坚守马杜赖
+190371b7	Win over three of them with gifts of pearls	以珍珠分化其中三方
+b3662067	Kannagi's Appeal	康纳吉申冤
+e3229d95	Kannagi has come into the palace and accused {0} of putting her husband to death by mistake. Her anklet is filled with rubies, while the one the queen lost held pearls, which proves her husband's innocence. The story is told in the epic Silappatikaram.	康纳吉闯入王宫，指控{0}误杀其夫。其脚镯内藏红宝石，而王后遗失的脚镯内藏珍珠，足以证明其夫无罪。此事见于史诗《脚镯记》。
+c4b2ad96	{0} admits the error in public	{0}当众认错
+c97c2497	Bury the husband with honor and build a temple	厚葬死者，立庙祭祀
+5ab173fe	Blame the goldsmith and have him executed	归罪于金匠，将其处死
+4c832a5a	The Pearl Divers	采珠人
+e02e65af	Pearls are gathered mostly by convicts, who dive holding stones with ropes around their waists. Ninety went down this year, and four died. The sea officer reports that this year's pearls are of fine quality.	采珠多由罪犯承担，以绳系腰，抱石潜水。今年下海九十人，死四人。据海事官报告，本年所产珍珠品质上佳。
+e2e00bf4	Pardon the convicts and hire divers instead	赦免罪犯，改为雇工采珠
+2ac5a7b1	Fine Pearls	上等珍珠
+450134f0	Continue as before	照常采珠
+acccfc21	Close the fishery for a year	休采一年
+0bc0d8f3	Oyster Beds Recovering	珠蚌休养
+db8912a3	A Stone from the Himalaya	雪山之石
+e29511aa	The Silappatikaram relates that the Chera king Senguttuvan, on hearing the story of Kannagi, decided to carve her image from a stone of the Himalaya. Ministers estimate that the journey there and back will take more than two years.	据《脚镯记》记载，哲罗王森古图万听闻康纳吉事迹后，决定以雪山之石为其刻像。大臣估计往返需时两年有余。
+6acf7115	Lead an army north to fetch the stone	亲自率军北上取石
+9bf845c5	Use local stone	采用本地石料
+d1dd5dc5	Have the poem written down first	先将歌辞写成书册
+cb9c942a	The Kadambu Pirates	卡丹布海盗
+8e276942	Pirates hold an island and worship a kadambu tree there as their guardian. Four ships from the west have been taken this year.	海盗盘踞岛上，奉一棵卡丹布树为护佑之神。今年有四艘西方商船遭劫。
+8a8b950f	Cross the sea, defeat them and make a war drum of the tree	渡海征讨，砍树制鼓
+17f506bb	Pirates Suppressed	海盗平定
+abe5f6b5	Take them into service as pilots	予以收编，令其领航
+bd6df36e	Pirates in Our Service	海盗归顺
+bfd9a354	Have merchant ships sail in convoy	令商船结队航行
+8b4633b3	Merchant Convoys	商船结队
+a2b728ea	The Vetulya Scriptures	方广经典之争
+291dabcc	Monks from across the strait have brought scriptures of the Vetulya school. The Great Monastery calls them false and wants them burned; the Abhayagiri monastery wants to keep and study them. Both ask {0} to decide.	对岸比丘携来方广经典。大寺斥其为伪经，主张焚毁；无畏山寺主张保留研读。双方均请{0}裁决。
+6dde72ee	Have a learned minister examine the texts	命大臣查验经文
+d4b5f7d5	Burn them, as the Great Monastery asks	依大寺之议焚毁
+d2fe49f7	Keep them, as the Abhayagiri asks	依无畏山寺之议保留
+a217e036	Gruel in a Year of Famine	荒年施粥
+ed7683bf	In an earlier famine, when the monasteries closed their doors, the queen gave out gruel by the roadside. The granaries are now nearly empty again.	国中旧有大饥之年，寺院闭门，王后在路旁施粥赈济。如今粮仓再度告急。
+10db3d59	Give out gruel as before	依旧例施粥
+7297f404	Open the reservoirs and save the seedlings first	开放水库，优先保苗
+c68d1325	Reservoir Irrigation	水库灌溉
+922c38ab	Buy rice from across the strait	向对岸购粮
+25eb6643	The Captives across the Strait	被掳之民
+d0d61bbe	According to a tradition of the island, a Chola king once carried off twelve thousand people to build embankments. Their descendants still live across the strait.	据岛上传说，朱罗王曾掳走一万二千人，用于修筑河堤，其后裔至今居于对岸。
+ea3b65b2	Send troops to bring them home	出兵接其归国
+5d6d03c6	Trade and intermarry, and let the matter rest	通商通婚，不再追究
+c55642a6	Ties across the Strait	两岸通好
+01fc244c	Record it on a stone	立碑记载

@@ -19,6 +19,22 @@ const G = new Map(files.map((f) => {
 }));
 const name = (f: string) => relative(ROOT, f), layer = (f: string) => name(f).split('/')[0];
 
+/** 文件夹的上下次序：只许引用自己这一格和更下面的（前面的）。新开文件夹要先在这里排上 */
+const ORDER: Record<string, string[]> = {
+  engine: ['core', 'world', 'econ', 'people', 'realm', 'war', 'tree', 'tales', 'ai', 'game'],
+  ui: ['art', 'kit', 'sound', 'state', 'map', 'scene', 'panel', 'sheet', 'tree', 'window', 'teach', 'app'],
+};
+it('文件夹分上下层，下层不引用上层', () => {
+  const bad: string[] = [];
+  for (const f of files) {
+    const [top, dir] = name(f).split('/'), L = ORDER[top];
+    if (!L) continue;
+    if (!L.includes(dir)) { bad.push(`${name(f)}：不在任何一层里`); continue; }
+    for (const t of G.get(f)!) { const [t0, d] = name(t).split('/'); if (t0 === top && L.indexOf(d) > L.indexOf(dir)) bad.push(`${name(f)} → ${name(t)}`); }
+  }
+  expect(bad).toEqual([]);
+});
+
 it('规则层和史料层不引用界面', () => {
   const bad = files.filter((f) => ['engine', 'data'].includes(layer(f))).flatMap((f) => G.get(f)!.filter((t) => layer(t) === 'ui').map((t) => `${name(f)} → ${name(t)}`));
   expect(bad).toEqual([]);
@@ -53,5 +69,5 @@ it('每个模块都有人用（语言切换曾经写着却没放进设置）', (
 });
 
 it('开始界面的设置和局内菜单都能换语言', () => {
-  for (const f of ['ui/App.tsx', 'ui/Game.tsx']) expect(readFileSync(join(ROOT, f), 'utf8'), f).toContain('<LangCtl />');
+  for (const f of ['ui/app/App.tsx', 'ui/app/Pause.tsx']) expect(readFileSync(join(ROOT, f), 'utf8'), f).toContain('<LangCtl />');
 });

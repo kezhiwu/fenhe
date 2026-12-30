@@ -1,7 +1,7 @@
 {
   "name": "fenhe",
   "private": true,
-  "version": "3.0.1",
+  "version": "3.2.0",
   "description": "Fenhe 《分合》 — a single-player grand strategy game of the late Han and Three Kingdoms, designed for iPhone. Portfolio project.",
   "author": "Kezhi Wu",
   "license": "UNLICENSED",
@@ -10,7 +10,10 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "test": "vitest run",
-    "sim": "vite-node scripts/batch.ts"
+    "sim": "vite-node scripts/sim.ts",
+    "check": "tsc --noEmit && vitest run tests/layers.test.ts",
+    "golden": "vite-node scripts/dev/golden.ts",
+    "bench": "vite-node scripts/dev/bench.ts"
   },
   "dependencies": {
     "@capacitor/core": "^9.2.0",

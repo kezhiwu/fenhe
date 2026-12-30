@@ -1,0 +1,66 @@
+520b46a5	East	东
+2f64b5a6	West	西
+e6ac67fb	South	南
+48c14622	North	北
+37016fba	Already {0}	正在{0}
+06b47497	The army must rest for {0} more seasons	大军尚需休整 {0} 季
+00288032	The realm is too small to raise a great army	疆域过小，兵力不足以大举出征
+e0b55f45	The two do not share a border	两方不接壤，无法出兵
+54881590	Not enough Manpower	兵源不足
+e961e347	marching south	南征
+e6b5dc19	The Northern Campaign	北伐
+78761229	marching west	西讨
+6b2e2a97	grand host {0}{1}	统大军{0}{1}
+266243eb	A Great Campaign	大举出征
+6bf65197	{0} has launched {1} battalions against {3} in {4} columns from {5} ({2})	{0}发兵{1}营{2}{3}，分{4}路出{5}
+ffe99ee0	one two three four	一二三四
+da1f520c	several	数
+6b8dd0ca	{0} has drawn on years of savings to send a great army against {2} ({1}), advancing from {3}. {4}It is far larger than any earlier campaign.	{0}动用多年积蓄，发大军{1}{2}，分兵自{3}进发。{4}此次出征规模远超以往。
+2bf8a2b3	{0} commands the center.	{0}统领中军。
+263d868a	the enemy	敌国
+9416aaee	Prestige +20, Legitimacy +5	名望 +20，大义 +5
+c4fa94cf	Prestige +5, War weariness +6	名望 +5，厌战 +6
+c07200a1	Prestige −15, Legitimacy −4, War weariness +14	名望 −15，大义 −4，厌战 +14
+7e17214b	Loyalty −5 for all officers, Support −4 everywhere	部下忠诚 −5，各地民心 −4
+d40908fb	{0} is no more.	{0}已不复存在。
+a51b3157	{0} cities were taken.	攻取{0}城。
+fdafb1fd	{0} cities were taken and {1} lost, a roughly even result.	攻取{0}城，失去{1}城，得失大致相当。
+9b6a3248	{0} cities were taken and {1} lost, a poor return for the cost.	攻取{0}城，失去{1}城，得不偿失。
+ba321933	No city was taken.	未能攻取任何城邑。
+b30c5a96	{0}{1} calls the army home: {2}	{0}{1}收兵：{2}
+23b4d194	{0} Recalls the Army	{0}收兵
+73a4dee9	After {0} in the field the army has returned. {1}{2}	出征{0}后，大军班师。{1}{2}
+563a1928	two years	两年
+e287096a	a few seasons	数季
+071b38ab	People along the road brought food and wine for the troops.	沿途百姓携酒食慰劳。
+495bd3b3	The officers want to continue the war. The officials in charge of supplies do not agree.	将士主张继续用兵，主管钱粮的官员未表赞同。
+235fcc8d	The treasury is empty and losses are heavy. The court has begun to look for those responsible, and neighboring states are watching.	府库空虚，伤亡甚众。朝中开始追究责任，邻国亦在观望。
+31d4e8ae	Rewards for Merit	论功行赏
+7bed9754	Rest for now	暂时休整
+f2f4333b	{0}{1} calls the army home	{0}{1}收兵
+85c1d760	{0}{1}{2}, and now the army goes home. {3}{4}	{0}{1}{2}，至此收兵。{3}{4}
+079b7abd	Complaints are growing at home, and several frontier commanders refuse to answer a summons.	国内怨言增多，数处边将拒不应召。
+e55f2dc4	{0} has taken the opportunity to attack in support of {1}	{0}乘势出兵，与{1}相呼应
+7baaf66e	was deposed by {0}	为{0}所废
+b39c8ff0	deposed {0} and took the realm	废{0}，自掌其国
+788ef888	the old ruler	旧主
+64466d29	{0} has deposed {1} and taken power in {2}	{0}废黜{1}，自掌{2}
+3b34a0dd	its lord	其主
+19abb46f	{0} Seizes the Realm	{0}夺国
+f42f32ea	{0} reigned but could not control the ministers. {1} first secured the palace guard and the army and has now taken the seal. {2}	{0}在位而不能节制其臣。{1}先后控制宫禁与兵权，最终夺取印绶。{2}
+14f43e6a	{0} has raised troops at {1} against the usurper.	{0}据{1}起兵讨伐。
+fc60201f	No one at court has openly objected.	朝中无人公开反对。
+47807fba	{0} holds {1} and splits the realm with {2}	{0}据{1}，与{2}分国而治
+ddb52664	{0}, Two Lords	{0}二主
+844cceb0	{0} Breaks Away at {1}	{0}据{1}自立
+358f8815	{0} holds the capital, while {1} has received the homage of the officials at {2}. Each side uses its own era name and denies the other's claim.	{0}据守都城，{1}在{2}接受百官朝贺，双方各用年号，互不承认。
+600793e0	the new lord	新主
+1df3714c	{0} has long commanded at {1}, with grain and troops of its own, and in recent years had stopped answering letters from the capital. Now it has declared independence. {2} has lost {3} cities.	{0}久镇{1}，粮草兵员均可自给，近年不再回应都城文书，最终自立。{2}失去{3}城。
+6c83cf06	The old house of {0}	{0}旧族
+b437c1ce	{0} restores {2} at {1}	{0}据{1}复{2}
+29195326	rises	起
+f895657e	{0} Rises Again	{0}复起
+2db4d5b0	{0} has held {1} for years, but the people remained attached to their old state. {2} entered the city by night and has restored {3}, and officials of several nearby cities have joined.	{0}占据{1}已久，当地旧民仍念故国。{2}夜间入城，复立{3}，附近数城守吏随之归附。
+25e7620f	Through the Open Door	乘虚而入
+e07c88e3	{0} has taken advantage of the distraction of {1} to attack {2}	{0}乘{1}无暇应对，发兵攻取{2}
+3029fdce	its border cities	其边境城邑

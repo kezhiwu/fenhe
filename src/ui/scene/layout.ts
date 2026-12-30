@@ -1,8 +1,8 @@
 // 城池画面的布局：一座城居中，六块地围着，城边散着几座官署粮仓。
 // 坐标以“一块地的宽”为 1，城心为原点；贴图里的位置写成 (u, v)，都是 0–1。
-import { TRIBE } from '../../data/tribes';
 import { FAR_SITE } from '../../data/sites';
-import type { BldId, County, Terrain } from '../../engine/types';
+import { TRIBE } from '../../data/tribes';
+import type { BldId, County, Terrain } from '../../engine/core/types';
 import { AT } from './tiles.gen';
 
 export type Pt = readonly [number, number];

@@ -1,0 +1,13 @@
+e310b9ee	Administrator {0}	太守{0}
+71cdf828	Whole commandery united	全郡归一
+34d783d6	A benevolent ruler	主公仁德
+2cbc68d0	War weariness	厌战
+bd541104	Short of grain	缺粮
+c330dd75	Works	大役
+0a94fc23	Overextended	疆域过广
+f6ebeff0	Newly joined	新附
+0f5daff6	Not our homeland	非故地
+e060b741	Pacifying the newly joined	安抚新附
+11e5f91e	{0} plots worked	耕作 {0} 块地
+8187d46b	Idle hands {0}	闲民 {0}
+50f624b3	Buildings	建筑

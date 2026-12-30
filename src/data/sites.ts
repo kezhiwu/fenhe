@@ -1,11 +1,11 @@
 // 把郡治、县城关隘、边地部族合成一张“地点”表：地图上每个可占领的格子都是一个地点。
-import { COUNTIES } from './world';
-import { NEAR_LANDS } from './lands';
+import { type Sphere, ZHOU_SPHERE } from './abroad/kit';
 import { REGIONS } from './abroad/nations';
-import { ZHOU_SPHERE, type Sphere } from './abroad/kit';
+import { NEAR_LANDS } from './lands';
+import { COUNTIES } from './world';
 import { JUN_FIX, NEW_JUN, TRIBES, XIAN } from './xian';
 
-export type SiteKind = 'seat' | 'xian' | 'pass' | 'fort' | 'tribe';
+type SiteKind = 'seat' | 'xian' | 'pass' | 'fort' | 'tribe';
 export interface Site {
   id: string; name: string; jun: string; junName: string; zhou: string; owner: string;
   lon: number; lat: number; pop: number; seat: string; kind: SiteKind; note?: string;
@@ -50,7 +50,7 @@ export const SITE_BY_ID = new Map(SITES.map((s) => [s.id, s]));
 /** 一处地方属于哪一片天下（没写的是汉地） */
 export const SITE_SPHERE: Record<string, Sphere> = Object.fromEntries(SITES.filter((s) => ABROAD.has(s.id)).map((s) => [s.id, ZHOU_SPHERE[s.zhou]]));
 /** 每个郡下面的地点（郡治在前） */
-export const JUN_SITES = new Map<string, string[]>();
+const JUN_SITES = new Map<string, string[]>();
 for (const s of SITES) {
   const l = JUN_SITES.get(s.jun) ?? [];
   if (s.kind === 'seat' || s.kind === 'tribe') l.unshift(s.id); else l.push(s.id);

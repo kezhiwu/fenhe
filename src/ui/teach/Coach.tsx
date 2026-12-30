@@ -1,21 +1,20 @@
 // 引路人：一张步骤卡、一个指示框。每一步先指给人看点哪里，点对了自己往下走；走偏了指回来；随时可以退一步、跳过、请它代点。
-import { useEffect, useRef, useState } from 'preact/hooks';
-import { absDay } from '../../engine/clock';
-import type { LessonId } from '../../engine/teach';
-import type { GameState } from '../../engine/types';
-import { hz } from '../../engine/units';
 import { EN } from '../../i18n/lang';
 import { tr } from '../../i18n/tr';
-import { sfx } from '../audio';
-import { LIVE } from '../clock';
-import { I } from '../icons';
-import type { ActFn } from '../Panels';
-import { markGuide } from '../Prefs';
-import { dropTips, Rich } from '../tip';
+import type { GameState } from '../../engine/core/types';
+import { hz } from '../../engine/core/units';
+import { absDay } from '../../engine/core/util';
+import type { LessonId } from '../../engine/game/teach';
+import { I } from '../kit/icons';
+import { dropTips, Rich } from '../kit/tip';
+import { sfx } from '../sound/audio';
+import { markGuide } from '../state/Prefs';
+import { ActFn, LIVE } from '../state/live';
 import { bring, press } from './hand';
 import { find, type Hint, type Op, stageOf, type Step, type TeachDo, type TeachUI, type View, wayTo } from './kit';
 import { LESSON, LESSONS } from './lessons';
 import { markLesson } from './progress';
+import { useEffect, useRef, useState } from 'preact/hooks';
 
 const W = 844, H = 390, BEAT = 120; // 舞台大小；多久看一眼（毫秒）
 interface Box { l: number; t: number; w: number; h: number }
@@ -30,7 +29,7 @@ if (typeof document !== 'undefined') document.addEventListener('pointerdown', (e
 const wording = (s: string) => (!touch ? s : EN ? tr(s).replace(/([Cc])lick(ing|ed)?/g, (_m, c: string, e = '') => (c === 'C' ? 'Tap' : 'tap') + (e && 'p' + e)) : s.replace(/点击/g, '点按'));
 /** 英文题目一律首字母大写，虚词除外；同一个词在按钮上怎么写不受影响 */
 const heading = (s: string) => (!EN ? s : tr(s).split(' ').map((w, i) => (i && /^(a|an|the|of|to|and|or|for|in|on|at|by|from|with|as)$/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' '));
-export const say = (op: Op | undefined) => (op === undefined ? '' : typeof op === 'string' ? wording(op) : op[touch ? 1 : 0]);
+const say = (op: Op | undefined) => (op === undefined ? '' : typeof op === 'string' ? wording(op) : op[touch ? 1 : 0]);
 
 /** 元素占的地方；一个词折成两行时，取长的那一截 */
 const rectOf = (el: Element): DOMRect => { const rs = [...el.getClientRects()]; return rs.length > 1 && getComputedStyle(el).display === 'inline' ? rs.reduce((a, b) => (b.width > a.width ? b : a)) : el.getBoundingClientRect(); };

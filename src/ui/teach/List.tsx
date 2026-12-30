@@ -1,7 +1,7 @@
 // 课目表：标题画面和教程当中都能打开。学过的打勾，可以从任一课开始
-import type { LessonId } from '../../engine/teach';
-import { hz } from '../../engine/units';
-import { I } from '../icons';
+import { hz } from '../../engine/core/units';
+import type { LessonId } from '../../engine/game/teach';
+import { I } from '../kit/icons';
 import { LESSONS } from './lessons';
 import { lessonsDone } from './progress';
 

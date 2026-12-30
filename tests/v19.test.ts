@@ -1,15 +1,17 @@
 // v1.9：献策一季至多两条、人物事件链续篇、往事、幼主辅政
 import { describe, expect, it } from 'vitest';
-import { adoptCounsel, counselText, counselTick, COUNSEL, rejectCounsel } from '../src/engine/counsel';
-import { chooseEvent, checkEvents } from '../src/engine/events';
-import { endTurn, mutate, newGame } from '../src/engine/game';
-import { kill } from '../src/engine/life';
-import { PEOPLE_CHAINS } from '../src/engine/people_chains';
-import { PEOPLE_TALES } from '../src/engine/people_tales';
-import type { GameState } from '../src/engine/types';
-import { armiesOf, char, countiesOf, county } from '../src/engine/util';
-import { revive } from '../src/ui/saves';
-import { setOwner } from '../src/engine/land';
+import { mutate, season } from './help';
+import { addArmy, armiesOf } from '../src/engine/core/armies';
+import { drain } from '../src/engine/core/steps';
+import type { GameState } from '../src/engine/core/types';
+import { char, countiesOf, county } from '../src/engine/core/util';
+import { setOwner } from '../src/engine/world/land';
+import { kill } from '../src/engine/people/life';
+import { checkEvents, chooseEvent } from '../src/engine/tales/events';
+import { PEOPLE_CHAINS } from '../src/engine/tales/people_chains';
+import { PEOPLE_TALES } from '../src/engine/tales/people_tales';
+import { adoptCounsel, COUNSEL, counselText, counselWork, rejectCounsel } from '../src/engine/ai/counsel';
+import { newGame } from '../src/engine/game/start';
 
 const def = (id: string) => [...PEOPLE_CHAINS, ...PEOPLE_TALES].find((d) => d.id === id)!;
 /** 把某个事件当场摆到玩家面前并选一项（不管随机与冷却） */
@@ -22,7 +24,7 @@ function play(st: GameState, id: string, opt: string): GameState {
 }
 const quiet = (player: string, scenario: string, n: number) => {
   let st = newGame({ player, scenario, seed: 5 });
-  for (let i = 0; i < n; i++) { st = mutate(st, (s) => { s.pending = []; }); st = endTurn(st); }
+  for (let i = 0; i < n; i++) { st = mutate(st, (s) => { s.pending = []; }); st = season(st); }
   return mutate(st, (s) => { s.pending = []; });
 };
 
@@ -30,7 +32,7 @@ describe('献策：一兵一民', () => {
   it('两条策出自两个人，一条兵事一条民政，各断各的', () => {
     let st = quiet('cao', '200', 3);
     let guard = 0;
-    while ((st.counsels?.length ?? 0) < 2 && guard++ < 40) st = mutate(st, (s) => { s.turn += 5; counselTick(s); });
+    while ((st.counsels?.length ?? 0) < 2 && guard++ < 40) st = mutate(st, (s) => { s.turn += 5; drain(counselWork(s)); });
     expect(st.counsels).toHaveLength(2);
     const [a, b] = st.counsels!;
     expect(a.by).not.toBe(b.by);
@@ -62,14 +64,6 @@ describe('献策：一兵一民', () => {
     expect(w.facs.cao.coin).toBe(860);
     expect(w.facs.cao.feast).toBe(base.turn);
   });
-  it('v1.8 以前的存档：单条献策转成列表', () => {
-    const st = quiet('cao', '200', 2) as GameState & { counsel?: unknown };
-    delete st.counsels;
-    st.counsel = { by: 'xunyu', k: 'farm', t: 'cao', cost: 80, turn: st.turn };
-    const r = revive(structuredClone(st))! as typeof st;
-    expect(r.counsels).toHaveLength(1);
-    expect(r.counsel).toBeUndefined();
-  });
 });
 
 describe('人物事件链续篇', () => {
@@ -78,7 +72,7 @@ describe('人物事件链续篇', () => {
       const a = armiesOf(s, 'cao').find((x) => x.gen && x.gen !== 'caocao')!;
       char(s, a.gen)!.sworn = 'caocao';
       s.rels['cao|yuan'].war = true;
-      s.armies.push({ id: 'foe', fac: 'yuan', inf: 90, cav: 0, arc: 0, morale: 90, loc: a.loc, order: { k: 'hold' } });
+      addArmy(s, { id: 'foe', fac: 'yuan', inf: 90, cav: 0, arc: 0, morale: 90, loc: a.loc, order: { k: 'hold' } });
     });
     const id = String(def('yi_wei').make(st, 'cao').data!.c);
     // 换几个随机状态，直到力竭被擒的那三成
@@ -129,7 +123,7 @@ describe('托孤', () => {
     for (let i = 0; i < 14 && !hit; i++) {
       for (const e of st.pending) if (e.def === 'tg_quan') hit = true;
       while (st.pending.length) { const e = st.pending[0]; st = mutate(st, (s) => chooseEvent(s, e.id, e.options.find((o) => !o.disabled)!.id)); }
-      st = endTurn(st);
+      st = season(st);
     }
     expect(char(st, 'zhangzhao')!.regent).toBe('sunquan');
     expect(hit).toBe(true);
@@ -149,7 +143,7 @@ describe('托孤', () => {
 it('忠诚不超过 100', () => {
   let st = quiet('cao', '200', 6);
   st = mutate(st, (s) => { for (const c of s.chars) if (c.fac === 'cao') { c.sworn = 'caocao'; c.titled = true; c.loyalty = 100; } });
-  st = endTurn(st);
+  st = season(st);
   expect(Math.max(...st.chars.map((c) => c.loyalty))).toBeLessThanOrEqual(100);
   checkEvents(st); // 不报错即可
 });

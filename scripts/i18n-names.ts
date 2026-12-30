@@ -2,11 +2,11 @@
 // 用法：npx vite-node scripts/i18n-names.ts
 import { writeFileSync } from 'node:fs';
 import { pinyin } from 'pinyin-pro';
-import { CHARS, COUNTIES, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES, WILDS, ZHOU_LABELS } from '../src/data/world';
 import { NEW_CHARS } from '../src/data/people';
 import { EARLY_CHARS } from '../src/data/people_early';
+import { CHARS, COUNTIES, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES, WILDS, ZHOU_LABELS } from '../src/data/world';
 import { XIAN } from '../src/data/xian';
-import { DOUBLE_SURNAMES } from '../src/engine/estdata';
+import { DOUBLE_SURNAMES } from '../src/engine/core/estdata';
 
 // 多音字、约定俗成的读法
 const FIX: Record<string, string> = {

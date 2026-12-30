@@ -1,0 +1,76 @@
+8f49e6ef	Strategist	军师
+3167d80c	Chief Clerk	长史
+d04cf329	Counselor	谋士
+d7bc07e1	{0} Loyalty −{1}	{0}忠诚 −{1}
+f6e6cb2b	After repeated refusals, {0} will offer no counsel for several seasons	连续未获采纳，{0}数季内不再献策
+d03fbddf	{0} Loyalty +{1}	{0}忠诚 +{1}
+58d3037e	Not enough Coin	钱不足
+e7b68599	Not enough Prestige	名望不足
+bc89ad23	{0} is thinly held and close to our army. The proposal is to march at once and take it before enemy relief arrives.	{0}守备空虚，距本军甚近。建议立即出兵，在敌方援军到达之前攻取。
+d9e0987c	Standing order: take {1} within {0} seasons, for Prestige +10 and {2} Loyalty +6 more; if the time runs out, Prestige −5	立下军令：{0} 季内攻下{1}，名望 +10，{2}忠诚再 +6；逾期名望 −5
+8d362071	Nearby armies' morale +10	邻近诸军士气 +10
+42fa69e4	{0} is given little to do under {1}. The proposal is to send an envoy with gold and silk and win {2} over.	{0}在{1}不受重用。建议遣使携金帛前往游说，招{2}来归。
+9a37566a	Coin −{0}	钱 −{0}
+6e49e5e8	{0} in 10: {1} Loyalty −25; below 20, the officer may come over	胜算{0}成：{1}忠诚 −25，低于 20 时可能来投
+0dfce1c3	{0} is also at war with {1}. The proposal is to send an envoy with rich gifts and form an alliance for mutual support.	{0}与本方同与{1}为敌。建议遣使厚赠，结为同盟，相互支援。
+d3ede591	Coin −{0}, {1} Favor +25	钱 −{0}，{1}好感 +25
+98279e9d	If their Favor is high enough, the alliance is concluded at once	好感足够时立即结盟
+95c79b57	Years of war have exhausted the troops, and {0} is also inclined to stop fighting. The proposal is to make peace for now and recover.	连年征战，士卒疲敝，{0}亦有意罢兵。建议暂且议和，休养生息。
+4a069705	Make peace with {0}: no land ceded, no indemnity paid	与{0}议和，不割地不赔款
+14eea70f	The people of {0} are restless, and disorder is possible. The proposal is to send an official to calm them and remit one year of taxes and labor.	{0}民心浮动，有生乱之虞。建议遣官抚慰，并免除一年赋役。
+e7c6d5d6	{0} Support +20	{0}民心 +20
+d1290ef5	The granaries are low, and the army has no reserve of grain. The proposal is to encourage farming and extend the military farms.	仓储不足，军中缺乏储备。建议劝课农桑，扩大屯田。
+5831efb0	Grain +15% (8 seasons)	粮 +15%（8 季）
+4914035f	Academy	学宫
+73a3f055	Granary	粮仓
+05c6f347	Walls	城墙
+f7413b48	The treasury is well stocked, and the capital still has no {0}. The proposal is to build one now.	府库尚丰，治所尚无{0}。建议即行营造。
+c532a228	Begin a {0} at the capital with half the work already done (the full cost is paid)	于治所兴建{0}，开工即完成一半工程（建造费照付）
+253894d7	The armies have long been on garrison duty, and their training has slackened. The proposal is to hold a review and restate the regulations.	诸军久戍，训练渐疏。建议择日校阅，重申军令。
+86fbe6ff	All armies' morale +15	各军士气 +15
+32c35dea	New recruits' morale +10 (8 seasons)	新兵士气 +10（8 季）
+6517abfa	After years of war many able-bodied men are under arms and fields lie untilled. The proposal is to lighten labor service and taxes and let the people recover.	连年用兵，丁壮多在军中，田地荒芜。建议减轻徭役与赋税，与民休息。
+2510a382	War weariness −6; every commandery Support +3, population growth +20% (6 seasons)	厌战 −6，各郡民心 +3、人口增长 +20%（6 季）
+fa29c54a	The treasury is empty, and spending exceeds income. The proposal is to cut costs and suspend labor projects.	府库空虚，入不敷出。建议节省开支，暂停工役。
+6d42d1f3	Upkeep −10%, build speed −15% (6 seasons)	军饷 −10%、建设速度 −15%（6 季）
+9144a6a4	The borders are quiet, which makes expansion possible. {0} has few troops and little popular support, and {1} juts into our land; holding it would secure the frontier. The proposal is to announce a claim first and march later.	四境无事，可图进取。{0}兵力较弱、民心不附，{1}与本方疆界相错，取之则边境可固。建议先宣告其地归属，再行出兵。
+f763d1ba	Gain the just cause “Claim on their land”: declaring war on {0} will cost no Legitimacy	获得名义“宣称其地”：日后向{0}宣战不损大义
+5ef9c2d5	Cost of raising troops −15% (8 seasons)	征兵花钱 −15%（8 季）
+e1467122	The treasury is full. The proposal is to spend on waterworks and roads for the benefit of the people.	府库充盈，存钱甚多。建议兴修水利、修治道路，以利民生。
+b1453028	Every commandery Support +4, population growth +20%, Coin +10% (12 seasons)	各郡民心 +4、人口增长 +20%、钱 +10%（12 季）
+7e340ca5	The officers are scattered among their posts and have not met for a long time. The proposal is to hold a banquet, review their services and strengthen their ties with the ruler.	群臣各守其职，久未会聚。建议设宴款待，论功叙旧，以固上下之情。
+26026fa9	Coin −{0} (half the usual cost)	钱 −{0}（平时的一半）
+7f657297	Feast the court: everyone's Loyalty +{0}	宴请群臣，众人忠诚 +{0}
+d51f9f02	The army of {0} is at the border, and {1} is weakly held and in danger of falling. The proposal is to call up the able-bodied, repair the walls and store grain.	{0}大军压境，{1}守备薄弱，有失守之危。建议征发丁壮，缮城积粟。
+62b659fe	Coin −{0}, Manpower −{1}	钱 −{0}，兵源 −{1}
+031132fb	{0} gains {1} battalions, Support +5	{0}增兵 {1} 营，民心 +5
+6fb9875a	{0} is strong and would be a useful ally. The proposal is to offer a daughter of the clan in marriage.	{0}势强，可引为外援。建议以宗女许婚，结为姻亲。
+782795a1	Bound by marriage with {0}; Favor rises greatly	与{0}结为姻亲，好感大增
+528edf66	{0} has long been without an administrator. {1} has a talent for government and holds no post, and is proposed for the office.	{0}太守出缺已久，政务无人主持。{1}有治民之才，现无职务，建议出任。
+ee302c85	{0} becomes Administrator of {1}, Loyalty +5	{0}出任{1}太守，忠诚 +5
+728ccb80	{0} Support +5	{0}民心 +5
+e05ca811	{0} has served long and well away from the capital and has lately been heard to complain. The proposal is to send generous gifts and a message of appreciation.	{0}久任在外，劳苦有功，近来颇有怨言。建议遣使厚赐，加以抚慰。
+4423a8a0	Coin −{0} (usually Coin {1})	钱 −{0}（平时要钱 {1}）
+088a2ea0	{0} lives in seclusion at {1} and has the talent to govern. The proposer is an old acquaintance and offers to carry the invitation.	{0}隐居于{1}，有治世之才。献策者与之有旧，愿代为致意。
+dfa6b15a	his home village	乡里
+aefc40e4	Prestige −{0}, Coin −{1} (only half the usual cost to summon)	名望 −{0}，钱 −{1}（征辟只花一半）
+f86a5432	{0} joins us, Loyalty 60	{0}来投，忠诚 60
+f380d794	On {0}'s advice, an order is issued to take {1}	采纳{0}之策，立军令攻取{1}
+7be4d95e	{0} has sent agents to turn {1}, with success	{0}遣人离间{1}，已见成效
+9542b824	{0} has sent agents to turn {1}, without success	{0}遣人离间{1}，未见成效
+a6ea298d	Rich gifts were sent to {0}, but no alliance was made	遣使厚赠{0}，结好未成
+f9f64a2e	Encourage Farming and Sericulture	劝课农桑
+c90907fd	Review of the Armies	校阅诸军
+bbc6f857	Lighter Levies	宽徭薄赋
+10bfa9b0	Living Within Our Means	量入为出
+023c1c8b	Ready the Army	整军经武
+d6477017	On {0}'s advice, {1} is declared to be ancestral land	采纳{0}之策，宣称{1}本为本方故土
+f0fc9798	Channels and Roads	开渠修路
+44cdb684	Rich gifts were sent to {0}, but the match was not made	遣使厚赠{0}，结亲未成
+d8a42d6b	{0} and {1} are now allied by marriage	{0}与{1}联姻，结为姻亲
+b4195767	Vouched for by {0}, became Administrator of {1}	经{0}保举，出任{1}太守
+e9ce4fef	Entered service on the recommendation of {0}	经{0}引荐出仕
+260b6b36	On {1}'s recommendation, {0} answers {2}'s summons	{0}经{1}引荐，应{2}征辟
+d36768bb	{0}'s advice has been refused again and again, and no more is offered	{0}屡次献策未获采纳，不再进言
+ecd8bad7	Following {0}'s plan, {1} is taken: the standing order is fulfilled	依{0}之策攻下{1}，军令完成
+ea92bf20	The order to take {0} has expired without success	攻取{0}的军令逾期未成

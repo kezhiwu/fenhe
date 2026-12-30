@@ -1,12 +1,12 @@
 // 海外诸国：谁占着哪些地方，开局谁做主，有多少兵马钱粮。
 // 一片天下里总有几家对手：倭有狗奴、出云，三韩分四家，罗马边上是日耳曼与安息，天竺七八国并立。
-import type { TribeDef } from '../tribes';
 import { EAST } from './east';
 import { INDIA } from './india';
 import { IRAN } from './iran';
 import type { Region } from './kit';
 import { ROME } from './rome';
 import { STEPPE } from './steppe';
+import type { TribeDef } from '../tribes';
 
 export const REGIONS: Region[] = [EAST, STEPPE, INDIA, IRAN, ROME];
 /** 某几个行省的全部城 */
@@ -276,7 +276,7 @@ export const NATIONS: TribeDef[] = [
     note: '以弓手著称，国中金字塔多于埃及', want: ['wudan', 'berenice', 'aksum'],
     start: { ruler: { 184: 'amanitenmemide', 190: 'amanitenmemide', 200: 'amanitenmemide' }, r: [110, 100, 5, 8, 2, 11, 40], armies: [['amanitenmemide', 'meroe', 2, 0.5, 2.5]] },
   },
-  // ———————— 半路才有的：一九三年罗马诸将争位（engine/abroad/big.ts 里拉起来，开局没有）————————
+  // ———————— 半路才有的：一九三年罗马诸将争位（engine/tales/abroad_big.ts 里拉起来，开局没有）————————
   ...([['rm_sev', '塞维鲁军', '#A8683C', 'daqin', 'severus'], ['rm_nig', '尼格尔军', '#B8963C', 'angu', 'niger'], ['rm_alb', '阿尔比努斯军', '#7C8CA8', 'daqin_n', 'albinus']] as const).map(([id, name, color, capital]): TribeDef => ({
     id, of: 'daqin', name, kind: 'qin', cult: 'rome', sphere: 'west', color, capital, sites: [], chief: '罗马将军', minor: '罗马副将', temper: 0, far: true, rank: 2, foes: ['daqin', 'rm_sev', 'rm_nig', 'rm_alb'].filter((x) => x !== id),
     note: '由军团拥立的皇帝，自居罗马正统', want: ROMAN,

@@ -1,0 +1,37 @@
+929a0014	The tribe is led by its own chiefs and takes no orders.	部众由酋豪统领，不奉号令。
+fced69d3	The city has no master, and its garrison keeps the gates shut.	此城无主，守卒闭门自保。
+8222102f	Recall the envoy	召回使者
+57092306	Send Overtures	遣使招抚
+3929b6d2	The envoy has left and will report at season's end	使者已出发，季末回报
+794a655b	Horses {0}	马 {0}
+3e0a152c	Iron {0}	铁 {0}
+8ac29e99	Open a Market	开关互市
+c055239d	They sell {0}	所产：{0}
+ad9b356d	{0} each season	每季 {0}
+e5d20ab8	Close the Market	罢市
+8f4184c0	Can lend {0} men for eight seasons	可借{0}人，为期八季
+091d17c5	Turn Them on {0}	煽其攻{0}
+47170e2e	Incite a Raid	煽其犯边
+613d85a5	Holds a title from {0}	受{0}册封
+f705e0c0	The Land of Silk. It produces silk, lacquer and iron, has many walled cities, and is torn by civil war.	丝国。出产丝绸、漆器与铁，城郭相望，正处于战乱。
+f23910a6	By way of {0}{1}{2}	取道{0}{1}{2}
+3c7906b3	; {0} seasons there and back	，往返{0}季
+c545a2de	, through the lands of {0}	，途经{0}之境
+92540171	{0} is on the way home, now at	{0}已在归途，现至
+fcac024c	{0} is on the way there, now at	{0}正往其国，现至
+8355eabb	; back in {0} seasons	，还有{0}季
+65cae945	Wits {0} Gov {1} · {2}	谋{0} 政{1} · {2}
+708e29d1	Send an Envoy	遣使通好
+a851f78a	Send Another Envoy	再遣使节
+28ad421a	{0} seasons there and back	往返{0}季
+10acad89	Take Leave	辞行
+7bc58244	Return the city and leave with one's own troops	归还城池，率本部兵马离去
+f937b536	Stand Alone	据城自立
+92e8afbf	Within reach: {0}	可取{0}
+60ae4476	Seek Shelter	投奔
+e06d3dda	Submit with the city and take on the host's assignments	携城归附，承担差事
+4264be7f	Borrow {0} for quarters	借{0}屯驻
+212a4b5e	Envoy on the road	使者在途
+eeb34035	Bribe and Demand	重赂招降
+764f18bd	{0}; decided at season's end	{0}，季末判定
+be1dd6b7	On success, {0} surrenders outright: its land, troops and officers all pass to our side.	成功则{0}举国归降，疆域、兵马与人物均归本方。

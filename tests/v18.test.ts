@@ -1,9 +1,10 @@
 // v1.8.1：曹操入主东郡、兖州——地盘要落到曹操手里，不能被袁绍等邻居先接走
 import { describe, expect, it } from 'vitest';
-import { endTurn, newGame } from '../src/engine/game';
-import { HISTORY190 } from '../src/engine/history190';
-import { char, countiesOf, county, rel, turnOf } from '../src/engine/util';
-import type { GameEvent, GameState } from '../src/engine/types';
+import { season } from './help';
+import type { GameEvent, GameState } from '../src/engine/core/types';
+import { char, countiesOf, county, rel, turnOf } from '../src/engine/core/util';
+import { HISTORY190 } from '../src/engine/tales/history190';
+import { newGame } from '../src/engine/game/start';
 
 const fire = (st: GameState, id: string, opt: string) => HISTORY190.find((d) => d.id === id)!.apply(st, 'cao', opt, {} as GameEvent);
 
@@ -40,7 +41,7 @@ describe('曹操起家', () => {
   it('184 年开局到天下分裂时，桥瑁、刘岱、鲍信都还在，东郡有主', () => {
     for (const seed of [1001, 7]) {
       let st = newGame({ player: 'liubei', scenario: '184', seed, aiAll: true });
-      while (!st.over && !st.fired.includes('hj_liebu')) st = endTurn(st, { aiAll: true });
+      while (!st.over && !st.fired.includes('hj_liebu')) st = season(st, { aiAll: true });
       expect(st.over, String(seed)).toBeUndefined();
       for (const id of ['qiaomao', 'liudai', 'baoxin']) expect(char(st, id)!.status, `${seed} ${id}`).toBe('active');
       expect(county(st, 'dongjun').owner, String(seed)).not.toBe('none');

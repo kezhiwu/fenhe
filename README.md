@@ -15,9 +15,9 @@
 |---|---|
 | **What** | Single-player grand strategy; a historical fantasy played against the computer, not a history simulator |
 | **Platform** | Web build laid out for an iPhone in landscape (844 × 390 pt); the same code is meant for Mac, Android and Windows |
-| **Status** | Playable prototype v3.1: three scenarios, start to finish, and a tutorial of thirteen lessons, in Chinese and English |
-| **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,646 interface and content strings |
-| **Timeline** | Concept from 20 November 2026; built 14–16 and 21–25 December 2026, in sixteen phases and more than 40 playable builds |
+| **Status** | Playable prototype v3.2: three scenarios, start to finish, and a tutorial of thirteen lessons, in Chinese and English |
+| **Scale** | 525 places · 82 playable realms · 82 mission trees with 3,769 missions · 760 named characters · 595 scripted events · 14,641 interface and content strings |
+| **Timeline** | Concept from 20 November 2026; built 14–16, 21–25 and 29–30 December 2026, in seventeen phases and more than 40 playable builds |
 | **My role** | Designer of the game, its systems and its interface, and lead on the writing; I wrote the requirements and accepted every build |
 | **Code** | TypeScript, Preact, SVG and Canvas, written with an AI coding assistant from my specifications |
 
@@ -191,7 +191,7 @@ This is a prototype with known limits:
 - It has been tested by playing, by simulation and by automated interface runs, but not yet in structured play-tests with new players.
 - The tutorial teaches what each page does, not how to win. Its positions are prepared for each lesson, and checks in them always succeed.
 - Two of the 201 event paintings are not true to the period (the distant ships at the Red Cliffs, the chair and hats at the Bronze Bird Terrace), and two portraits are waiting to be redrawn.
-- Saves live in the browser (IndexedDB): the running game, five automatic seasonal saves and three manual slots.
+- Saves live in the browser (IndexedDB): the running game, five automatic seasonal saves and three manual slots. If the running game cannot be read, the newest readable automatic save is opened and the player is told.
 - It runs in a browser. An iPhone project (Capacitor) exists but has not yet been confirmed on a device, so it is not in this repository.
 
 Next: the iPhone build. Under consideration: play-tests with people who have never seen the game.
@@ -205,16 +205,16 @@ Next: the iPhone build. Under consideration: play-tests with people who have nev
 | City scenes | **Canvas 2D** | One still background painted per season, with only the moving parts redrawn |
 | Build | **Vite 8**, `vite-plugin-singlefile` | One HTML file (2.4 MB compressed) plus pictures and fonts loaded when needed; runs from static files |
 | Map | **Natural Earth** coastlines and rivers (public domain), **d3-delaunay** Voronoi cells for 525 places | Real geography at one scale, with generated territory shapes |
-| Saves | **IndexedDB** in the browser, files on iPhone | Large saves without freezing the screen; a new file is written before the old one is replaced |
+| Saves | **IndexedDB** in the browser, files on iPhone | Large saves are copied and compressed in small pieces, so the screen does not freeze; a new file is written before the old one is replaced |
 | Sound | **Web Audio API**, everything synthesized live (Karplus–Strong plucked strings, flute, bells, gongs, drums), pentatonic generative music | No audio files to license or download |
-| Tests | **Vitest** (829 tests), batch simulations of whole games | Rules and balance checked automatically |
+| Tests | **Vitest** (867 tests), batch simulations of whole games | Rules and balance checked automatically |
 | Interface checks | **Playwright** with headless Chromium | Plays through the interface, takes screenshots, clicks at random, finds untranslated text |
-| Languages | Extraction with the TypeScript compiler API, translation by the assistant under my rules for terms, a template matcher at run time | 14,646 strings; English needs no change to the engine |
+| Languages | Extraction with the TypeScript compiler API, translation by the assistant under my rules for terms, a template matcher at run time | 14,641 strings; English needs no change to the engine |
 | Pictures | Python, **OpenCV** (face-centered portrait crops), Pillow (sprite sheets, trimming, color keying), fontTools (font subsetting) | A repeatable pipeline |
 
 ## Architecture
 
-Four layers: data, engine, languages and interface. The data and the engine never refer to the interface, and no modules refer to each other in a circle; `tests/layers.test.ts` fails if either rule is broken.
+Four blocks: data, engine, languages and interface. The data and the engine never refer to the interface. Inside the engine and the interface the folders stand in a fixed order, and a folder may refer only to itself and to the folders before it. No modules refer to each other in a circle, and none is left unused. `tests/layers.test.ts` fails if any of these rules is broken.
 
 ```
 src/
@@ -226,31 +226,42 @@ src/
               trees/    82 mission trees, one file each, in a small notation of their own
               tales/    everyday events, written as plain text
   engine/     The rules, in pure TypeScript without a DOM; runs from the command line
-              time      clock.ts (one day), pace.ts (when an event may appear), game.ts, memo.ts
-              war       march.ts, supply.ts, war.ts, tactics.ts, tale.ts (battle accounts), fog.ts
-              land      econ.ts, estates.ts (clans, edicts), trade.ts, tend.ts, works.ts, ideas.ts
-              people    life.ts, family.ts, home.ts, office.ts, ties.ts, deeds.ts, counsel.ts
-              others    diplo.ts, peace.ts, tribe.ts, foreign.ts, guest.ts, ai.ts, level.ts
+              core/     types, constants, random numbers, caches, cutting long work into slices
+              world/    the map, who holds what, fog of war, modifiers, read-only queries
+              econ/     buildings, ledgers, supply, trade, technology, ideas, state works
+              people/   births and deaths, offices, households, friendships, clans
+              realm/    diplomacy, peace terms, frontier peoples, envoys, the closing age
+              war/      marching, sieges, battles, battle plans, recruiting
               tree/     the interpreter for mission trees
-              abroad/   the interpreter for overseas events
-              history*.ts, *_tales.ts, *_events.ts    scripted events
-              closing.ts, verdict.ts, annals.ts       the ending and the historians' verdict
-              teach.ts                                the prepared position of each tutorial lesson
+              tales/    scripted events, and pace.ts, which decides when each may appear
+              ai/       the computer players and the advisers
+              game/     the start, the day, the end of a season, old saves, tutorial positions
   i18n/       tr.ts (run-time translator), dom.ts (applies English to the page), catalogs
-  ui/         map/ (camera, ground, towns, units), scene/ (living cities on canvas),
-              tree/ (mission trees), teach/ (the thirteen lessons), one sheet per page, EventCard,
-              Council, CharCard, Title, Ending, tip.tsx (nested tooltips), codex.ts (138 entries), store.ts and saves.ts,
-              audio.ts (synthesis), frame.ts (the only animation loop)
-i18n/         extracted strings, romanized names, English text
-scripts/      simulation, translation build, font subsetting, picture import, probes/
-tests/        36 test files and their helpers
+  ui/         The interface
+              art/      which picture, and where on its sheet
+              kit/      windows, menus, nested tooltips, the 138 entries, the only animation loop
+              sound/    music and effects, synthesized live
+              state/    the clock, the running game, saves, preferences
+              map/      ground, borders, towns, units, camera
+              scene/    living cities on canvas
+              panel/    cities, commanderies, armies, realms, characters
+              sheet/    one file per page, listed in list.ts
+              tree/     the page of the mission tree
+              window/   events, councils, advisers, reports, the ending
+              teach/    the thirteen lessons
+              app/      the title, the main screen, alerts, open windows
+i18n/         extracted strings, romanized names, English text (one file for each source file)
+scripts/      simulation, translation, font subsetting, picture import; dev/ holds checks and measurements
+tests/        39 test files, their helpers, and a save in the previous format
 ```
 
 Design choices worth noting:
 
-- **Deterministic engine.** Randomness is seeded; the same seed and the same choices replay the same game. The engine never touches the page, which makes batch simulation and tests possible.
-- **One day per step.** The interface, the tests and the simulations all call the same `tickDay`. If a large battle of the player's is due, the step returns the question first; a simulation answers it automatically. A season has 90 days; armies march by distance, sieges assault every ten days, and accounts are settled at the end of each month.
+- **Deterministic engine.** Randomness is seeded; the same seed and the same choices replay the same game. The engine never touches the page, which makes batch simulation and tests possible. It is also how a change to the code is checked: eight reference games are on record, and a change that should not touch the rules has to reproduce them to the letter (`npm run golden`). A save opened in a fresh page also plays on exactly as if the page had never been closed, and a test covers this.
+- **Lists in place of long functions.** What happens in a day, at the end of a season and in the turn of a computer player is written as three lists of named steps (`DAY`, `CLOSING`, `TURN`). A new routine is one more line. If a step fails during play, it is recorded and skipped, and the game goes on.
+- **One day per step, cut into slices.** The interface, the tests and the simulations run the same day. A test finishes it in one go; the interface does a few milliseconds of it in each frame, so a heavy day does not stop the screen. If a large battle of the player's is due, the step returns the question first; a simulation answers it automatically. A season has 90 days; armies march by distance, sieges assault every ten days, and accounts are settled at the end of each month.
 - **Missions as data.** A tree is a text file: volumes, cards, prerequisites, conditions, costs and rewards. One interpreter evaluates it, and the interface, the computer players and the tests all ask that interpreter whether a mission is available. The tests walk every route of every tree to its ending, check prerequisites and exclusive branches against each other, cap the sum of permanent modifiers, and flag text that breaks the writing rules.
+- **Saves that can be upgraded.** The format has a number and a list of upgrade steps, and an older save is brought up one step at a time. A save in the previous format is kept in the tests.
 - **A pacing layer for events.** Rules only place an event in a queue. `pace.ts` decides on which day it may appear.
 - **A display layer for units.** The engine works with compact abstract numbers; `units.ts` turns them into men, bushels and cash, and into "8 in 10". Changing how a number reads never changes a rule.
 - **Translation without a fork.** `tr.ts` translates whole sentences first, then templates (with backtracking where placeholders stand side by side), then splits longer text at sentence boundaries that respect brackets and quotation marks.
@@ -267,7 +278,8 @@ npm run dev                  # development server, open the printed URL
 npm run build                # type-check and build to dist/
 VITE_LANG=en npm run build   # open in English the first time (used for the web version and the download)
 VITE_LANG=auto npm run build # follow the browser's language the first time
-npm test                     # 829 tests, about five minutes
+npm test                     # 867 tests, about three minutes
+npm run check                # types and layer rules only, about ten seconds
 S=200 N=20 npm run sim       # the computer plays every realm: 20 games from 200 CE
 ```
 
@@ -278,14 +290,15 @@ cd dist && python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-Translation workflow: `node scripts/i18n-extract.cjs` extracts the strings again after a change to the text; `node scripts/i18n-build.cjs --report` rebuilds the catalog and lists anything untranslated.
+Translation workflow: after a change to the text, `node scripts/i18n-extract.cjs` extracts the strings again, `node scripts/i18n-sort.cjs` files each one under its source file with the Chinese beside it, and `node scripts/i18n-build.cjs --report` rebuilds the catalog and lists anything untranslated.
 
 ## Quality checks
 
-- **Rule tests** (829 in 36 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
-- **Balance by simulation.** After changes to a system, the computer plays every realm for whole games. Latest check: 21 computer-only games from 200 CE, each run for up to 36 years. Cao Cao’s side ended as the largest power in China in 15 of them, Yuan Shao’s in 5 and Liu Zhang’s in 1; Xu You defected to Cao Cao in 17, and the stores at Wuchao burned in 10. The historical outcome is the most frequent one, but not the only one.
-- **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string. For v3.1 it carried out all 215 steps of the tutorial by following the red frame, with a mouse and by touch, in both languages.
-- **Speed.** Measured on a processor slowed to a quarter of its speed: dragging the map rose from 25 to 49 frames per second, zooming from 6 to 42, and the running calendar from 20 to 40.
+- **Rule tests** (867 in 39 files): map connectivity, reproducibility from a seed, a legal game state after whole games, sieges, battle plans, supply, peace terms, clans, trade, frontier and overseas realms, all 82 mission trees, event pacing, difficulty, saves, the rating rubric, a picture for every place and scene, English for every source string, and the layer rules above.
+- **Balance by simulation.** After changes to a system, the computer plays every realm for whole games. Latest check: 42 computer-only games from 200 CE, each run for up to 36 years. Cao Cao’s side ended as the largest power in China in 36 of them and Yuan Shao’s in 6; Xu You defected to Cao Cao in 30, and the stores at Wuchao burned in 18. The historical outcome is the most frequent one, but not the only one.
+- **Long runs.** For v3.2 a script played another 40 games of several years and searched the state of the game every week for impossible data, such as an office held by the dead. It found none.
+- **Interface runs.** A headless browser opens every sheet in both languages, plays through events and records text in the wrong language. For v3.0 it also clicked at random more than 10,000 times, in several realms and both languages, without an error or an untranslated string. For v3.1 it carried out all 215 steps of the tutorial by following the red frame, with a mouse and by touch, in both languages. For v3.2 the random clicking (about 10,000 clicks) and all thirteen lessons were repeated, again without an error.
+- **Speed.** Measured in a desktop browser with the processor slowed to a quarter of its speed. For v3.0, dragging the map rose from 25 to 49 frames per second and zooming from 6 to 42. For v3.2, in a campaign twelve years old, the calendar rose from 16 to 34 frames per second at its fastest setting and from 29 to 52 at the one below; the longest pause at normal speed fell from 0.39 to 0.08 seconds, and returning to a saved game from 1.5 to 0.7 seconds.
 - **Repository hygiene.** Before each publication the files are scanned for keys, tokens, account details and private files. The public history was started fresh.
 
 ## Repository layout

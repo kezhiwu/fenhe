@@ -1,0 +1,93 @@
+8642a689	{0}. {1}: {2}. Work begins on payment of {3}, and laborers from every commandery assist ({4}% of their Works). See [[wonder|Wonders]].	{0}。{1}：{2}。开工须付 {3}，营造期间各郡民夫协助（其余郡县工力的 {4}%）。见[[wonder|奇观]]。
+5c8b7250	Once restored	修缮后
+5fdb922f	Once complete	建成后
+a18cec13	Tap to view this realm.	点击查看该势力。
+29b258d8	Yields +{0}%, Support +{1}	产出 +{0}%，民心 +{1}
+bf7dc4d0	{0}{1}{2} more, and this will be {3}.	再{0}{1}{2}，便是{3}。
+92e3693f	{0} levels of land and buildings	开垦营建{0}级
+99634cd6	{0} more	添{0}
+41f65135	The highest rank has been reached.	已达最高等第。
+1f787024	 · {0} · seat at {1}	 · {0} · 治{1}
+404e01be	 · under {0} · {1}	 · 属{0} · {1}
+1eb329a2	 · capital	 · 治所
+99c3c384	 · formerly of {0}	 · 原属{0}
+d3598f5c	{0}, room for {1}	{0}，上限 {1}
+91c9ca7a	New households	添丁
+79772eae	At its limit; a granary raises it	已达上限，修建粮仓可提高
+0942a5d6	Too little surplus grain; population has stopped growing	余粮不足，人口停止增长
+7b2bd0c6	{1} more in about {0} months	约{0}个月后增加{1}
+bf2c2afc	{0}, drifting toward {1}	{0}，趋向 {1}
+87be3f5a	{0} men	{0}人
+3ee4a95c	Lie of the land	地势
+07964d4e	Besieged	被围
+77395d29	Siege {0}%, {1}	围城 {0}%，{1}
+52944236	Enter the city	入城
+fc200f70	A full-screen view of the city. Tap a plot to begin work there.	全屏查看此城，点击地块即可动工。
+7a4d63dd	Net each month	每月净得
+50a1de99	After the population has eaten; settled at month's end.	已扣除人口食用，月底结算。
+24aedc36	Monthly	每月
+5455aadd	→ Support +	→ 民心 +
+a91763cb	→ Population +	→ 人口 +
+27ffb75a	The whole commandery is ours	已全郡归一
+806c64f6	Specialty · {0}	特产 · {0}
+9c5fa3ee	Price {0}	行情 {0}
+2fa0ac0f	{0}. Holding a source grants: {1}.	{0}。据有产地即获：{1}。
+a4305b4f	{0} coin a month	{0}钱/月
+5d5cc7ff	 (restoring)	（修缮）
+980bf200	Can feed	可养
+27696763	This land can feed {0} men	此地可养{0}人
+ee521f1f	Local	就地
+28aff6aa	Carried by supply line	粮道转运
+bd84e5ea	From the granary	离粮源
+aa48e42b	{0} stages	{0}程
+7a36d1de	Supply road cut,	粮道被劫，
+5ef1e9ba	Muster here	在此集结
+fb3ff4a6	Opens the Military page, where troops are raised by [[template|formation]] and assembled in this commandery.	打开军务，按[[template|编制]]征兵，于本郡成军。
+40cf28b6	The city is besieged; no muster possible	城被围，不能集结
+ee33681f	{0} men can be raised this season	本季可出{0}人
+c69057a3	{0}, holding it concurrently (POL {1})	{0}兼领（政 {1}）
+6ef00f39	Vacant	空缺
+6a3cd730	Appoint at {0}	往{0}任命
+5989d6a8	{0} POL {1}	{0} 政{1}
+e49ec73e	Output {0}% · Support {1}	产出 {0}% · 民心 {1}
+dc9bcdb0	Masterless land · garrison of {0}	无主之地 · 守备{0}人
+3da00b28	Masterless land	无主之地
+caaa07b4	It can be taken by force without a declaration of war.	派兵攻取即可占领，无需宣战。
+b9d68bc2	Administrator {0} (POL {1})	太守 {0}（政 {1}）
+695b0b5c	Not yet scouted; garrison unknown	斥候未至，驻军不明
+d0e89cc9	Support and output in detail	民心与产出细目
+02d4dff8	Support · {0}	民心·{0}
+53dffbc7	Support, Administrator and rank	民心、太守与等第
+795779dd	The people's rations	百姓口粮
+bb789833	Full	已住满
+3e1d0e63	Not enough spare grain	余粮不足
+ebe66cba	Commandery town	郡城
+7f7e7458	· {0} level {1}	 · {0}{1}级
+2d81436f	· untilled	 · 未开垦
+bb827b37	Three projects already queued	营建已排满三项
+774eaf7f	Hands {0}{1}	用工 {0}{1}
+f666866f	, Coin {0}	，钱 {0}
+9382d6bd	No one to farm it at present	暂无人口耕作
+c35304f6	It yields only once the population grows	人口增加后方有产出
+e7388ac7	Best	最宜
+01b2dbb7	Highest level reached	已达最高级
+9c1c5cf4	Room for {0} more	可多住{0}
+db009629	Support +{0}	民心 +{0}
+7a6a71ce	Garrison +{0}	守兵 +{0}
+499c7baf	Too few people; it will lie unfarmed for now	人口不足，暂无人耕作
+4b676680	Level {0}	{0}级
+ec345d1e	Time	工期
+576d030e	The city's Works are applied daily, and progress is settled at month's end.	每日投入本城之工，月底结算进度。
+f4a585b7	Queued, done in {0}	排队，{0}后成
+d2c8d198	Done in {0}	{0}后成
+9e6769e5	Hurry it: {0}	赶工 {0}
+4f857498	Hurry	赶工
+49533a3a	Pay {0} to finish at once	花钱 {0}，即刻完工
+3799cb9c	Withdraw	撤下
+40975714	Withdraw the project	撤下营造
+db4219d3	The starting cost is refunded; Works already applied are not.	退还开工费用，已投入的工不退还。
+345ca0b0	Entrust	托付
+442a1071	Once a policy is chosen, work begins by itself whenever nothing is under way. It uses only the city's own Works and never the treasury.	选定方针后，无工程时自行开工。仅用本城之工，不动用府库。
+d032e27d	. Tap again to take it back.	。再次点击可收回。
+74377fab	To {0} ›	去{0} ›
+fce7b78f	Some cities stand idle	有城池闲置

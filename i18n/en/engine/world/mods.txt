@@ -1,0 +1,68 @@
+e4e6169d	Building speed	建设速度
+6c6facff	Population limit per commandery	各郡人口上限
+a9743091	Population growth	人口增长
+c87eaac8	Support	民心
+4d0055b1	Support outside our homeland	非故地民心
+f2f6b3e3	Grain per farmland level	农田每级粮
+c9824635	Grain per military farm level	军屯每级粮
+e30ee9fe	Grain from river valley plots	河谷地块粮
+bb639ae1	Coin from mines, fisheries and salt	矿冶渔盐钱
+8c81ce5e	Coin per market level	市镇每级钱
+0699b5e5	Tribal output	部族产出
+d1b6739d	Iron/season	铁/季
+4ad07970	Horses/season	马/季
+d8304f11	Grain lost hauling abroad	境外转运粮耗
+d81c8691	Attack strength	进攻战力
+8b09bbbb	Defense strength	防守战力
+3da6913d	Infantry strength	步兵战力
+1caab9cf	Cavalry strength	骑兵战力
+687dde5d	Archer strength	弓兵战力
+c07446c6	Siege progress	围城进度
+fe662679	Weakens enemy walls	削弱敌方城墙
+f76b7dec	Flanking bonus	包抄加成
+8c3c7143	River-crossing combat	渡河作战
+b7ad128c	Morale recovery/season	士气恢复/季
+4fb1b244	Recruit morale	新兵士气
+36dae7ed	Cost of raising troops	征兵花钱
+997067c8	Troop quota	兵额
+87a4552f	Grain and Coin per commandery taken	每攻取一郡所得钱粮
+b6ff7df5	War weariness growth	厌战增长
+e9bf7949	Prestige/season	名望/季
+707ffa8e	Legitimacy/season	大义/季
+d6bc3507	Officer loyalty	人物忠诚
+dd0b7909	Cost of summoning to office	征辟花费
+af7ab4ab	Diplomatic favor	外交好感
+0494116e	Scheme odds	计策胜算
+ae9bf7bb	Scout range	斥候视野
+b8fb45bf	Ideal cost	理念花费
+188d38f2	Trade routes	商路数
+2eb27b67	Trade route income	商路收益
+45b81047	Storage limit	仓储上限
+1be03ec1	Market town income	市镇收入
+1094cc0d	Irrigation output	水利产量
+2e8350bf	Military farm output	军屯产量
+4a96a0a7	Mine income	矿冶收入
+ff42ac42	Iron output	铁产量
+ba541629	Horse output	战马产量
+ea525c55	Edict cost	政令费用
+3a8a7ed0	Revolt risk	叛乱概率
+6686db17	March speed	行军速度
+64d05529	Mountain strength	山地战力
+a9e5f116	Kinsmen's Loyalty	宗族人物忠诚
+511802d2	Enemy scheme success	敌方计策成功率
+b791b5ec	Losses in bad years	灾年损失
+7df48537	Losses to plague	疫病损失
+45342d74	Succession unrest	继承动荡
+b5b7ce66	Officers joining each year	每年来投人物
+b8c6e2a5	@skip	 万
+a6c5f074	National Bent “{0}”	国本「{0}」
+96237aa4	Statecraft “{0}”	方略「{0}」
+d3460ba8	Ideal “{0}”	理念「{0}」
+217185c3	Pairing “{0}”	组合「{0}」
+1b18f84a	Edict “{0}”{1}	政令「{0}」{1}
+03b5099a	 ({0}% in force)	（推行 {0}%）
+7a6f9dd1	Relic “{0}”{1}	古迹「{0}」{1}
+afb2a320	 (restored)	（已修缮）
+bd19234b	Wonder “{0}”	奇观「{0}」
+21fea271	Goods “{0}”	物产「{0}」
+a3c9e078	Difficulty: {0}	难度「{0}」

@@ -1,0 +1,61 @@
+# v1.7 谋士献策、人物事件链
+=军师献策	The Strategist Advises
+=长史献策	The Chief Clerk Advises
+=谋士献策	A Counselor Advises
+
+# v2.1：后期收尾（大役、招降、收官、后期事件、史评）
+=蜀	Shu
+=巴	Ba
+=代	Dai
+=涿	Zhuo
+=沛	Pei
+
+# 任务奖励写成一行时的说法
+=宣称：{0}	Claim on {0}
+=获得荆州水军四营	Gain 4 battalions of the Jing Province fleet
+
+# 大举出征：四个方向各写一套整句，拼起来的译不顺
+={0}南征	{0} Marches South
+={0}北伐	{0} Marches North
+={0}东征	{0} Marches East
+={0}西讨	{0} Marches West
+=南征收兵	The Southern Campaign Ends
+=北伐收兵	The Northern Campaign Ends
+=东征收兵	The Eastern Campaign Ends
+=西讨收兵	The Western Campaign Ends
+={0}南征收兵	{0} Ends the Southern Campaign
+={0}北伐收兵	{0} Ends the Northern Campaign
+={0}东征收兵	{0} Ends the Eastern Campaign
+={0}西讨收兵	{0} Ends the Western Campaign
+={0}南征收兵：{1}	{0} ends the southern campaign. {1}
+={0}北伐收兵：{1}	{0} ends the northern campaign. {1}
+={0}东征收兵：{1}	{0} ends the eastern campaign. {1}
+={0}西讨收兵：{1}	{0} ends the western campaign. {1}
+={0}南征{1}，至此收兵。{2}	{0} ends its southern campaign against {1}. {2}
+={0}北伐{1}，至此收兵。{2}	{0} ends its northern campaign against {1}. {2}
+={0}东征{1}，至此收兵。{2}	{0} ends its eastern campaign against {1}. {2}
+={0}西讨{1}，至此收兵。{2}	{0} ends its western campaign against {1}. {2}
+={0}动用多年积蓄，发大军南征{1}，分兵自{2}进发。{3}此次出征规模远超以往。	{0} has drawn on years of savings to launch a southern campaign against {1}, advancing from {2}. {3} It is far larger than any earlier campaign.
+={0}动用多年积蓄，发大军北伐{1}，分兵自{2}进发。{3}此次出征规模远超以往。	{0} has drawn on years of savings to launch a northern campaign against {1}, advancing from {2}. {3} It is far larger than any earlier campaign.
+={0}动用多年积蓄，发大军东征{1}，分兵自{2}进发。{3}此次出征规模远超以往。	{0} has drawn on years of savings to launch an eastern campaign against {1}, advancing from {2}. {3} It is far larger than any earlier campaign.
+={0}动用多年积蓄，发大军西讨{1}，分兵自{2}进发。{3}此次出征规模远超以往。	{0} has drawn on years of savings to launch a western campaign against {1}, advancing from {2}. {3} It is far larger than any earlier campaign.
+={0}发兵{1}营南征{2}，分{3}路出{4}	{0} launches a southern campaign against {2}, sending {1} battalions in {3} columns from {4}
+={0}发兵{1}营北伐{2}，分{3}路出{4}	{0} launches a northern campaign against {2}, sending {1} battalions in {3} columns from {4}
+={0}发兵{1}营东征{2}，分{3}路出{4}	{0} launches an eastern campaign against {2}, sending {1} battalions in {3} columns from {4}
+={0}发兵{1}营西讨{2}，分{3}路出{4}	{0} launches a western campaign against {2}, sending {1} battalions in {3} columns from {4}
+=统大军南征{0}	commanded the main army in the southern campaign against {0}
+=统大军北伐{0}	commanded the main army in the northern campaign against {0}
+=统大军东征{0}	commanded the main army in the eastern campaign against {0}
+=统大军西讨{0}	commanded the main army in the western campaign against {0}
+=匈奴单于夫人	the consort of the Xiongnu Chanyu
+=陶商	Tao Shang
+
+# 集团的态度
+={0}拥戴	{0} devoted
+={0}安分	{0} content
+={0}不满	{0} discontented
+={0}怨望	{0} resentful
+
+# 生平：婚嫁
+=纳{0}	takes {0} as a second consort
+=自{0}归于{1}	leaves {0} for the house of {1}

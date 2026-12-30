@@ -1,0 +1,5 @@
+faea8c1d	Details	查看详情
+3851d8b0	Decide later	容后再议
+e0f198c5	Adopt	采纳
+21ec7814	Reject	驳回
+d84c1bb1	Other proposal	查看另一策

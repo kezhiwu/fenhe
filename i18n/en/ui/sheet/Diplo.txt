@@ -1,0 +1,7 @@
+58d18719	Commanderies	郡县
+cbeb1f32	The forces of allies and vassals are exact; those of others are [[fog|scout]] estimates.	盟友与附庸的兵力为实数；他方兵力为[[fog|斥候]]估计值。
+daf4f2dc	Relations	关系
+c9db7be0	Their wars	其战事
+714df490	Warlords	诸侯
+50288c57	Envoy on the way, back in {0} seasons	使者在途，{0} 季后归
+f4b62fa9	No envoy has been sent	未曾通使

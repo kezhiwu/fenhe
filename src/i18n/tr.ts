@@ -26,6 +26,9 @@ function proper(zh: string): boolean {
   for (let k = Math.min(12, zh.length); k > 1; k--) { const s = zh.slice(0, k); if (known(s) || PLACE.has(s) || REALM.has(s)) return true; }
   return false;
 }
+/** 是不是一家势力的名字：各国各部、分家后的东某国、“某人军”；建了号的单字国名、拿地名当国号的，只在后面跟着认得的人名时才算 */
+const isRealm = (zh: string) => REALM.has(zh) || !!partName(zh) || (zh.endsWith('军') && !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)] ?? foreignEn(zh.slice(0, -1)) ?? pinyinName(zh.slice(0, -1))));
+const maybeRealm = (zh: string) => '魏汉吴蜀燕仲晋陈'.includes(zh) || PLACE.has(zh) || !!cat.e[zh + '郡'];
 let PATS: Pat[] | null = null;
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function pats(): Pat[] {
@@ -40,7 +43,8 @@ function pats(): Pat[] {
     const hint = parts.slice().sort((a, b) => b.length - a.length)[0];
     PATS.push({ re, parts, en, hint, spec });
   }
-  PATS.sort((a, b) => b.spec - a.spec || a.parts.length - b.parts.length); // 字面一样长时，空格少的模板更具体
+  const lit = (x: Pat) => x.parts.join('').length;
+  PATS.sort((a, b) => b.spec - a.spec || a.parts.length - b.parts.length || lit(b) - lit(a)); // 汉字一样多时，空少的更具体；再一样，连标点空格都写着的更具体
   return PATS;
 }
 
@@ -73,7 +77,7 @@ function fill(parts: string[], t: string): string[] | null {
 
 const NUM = '〇一二三四五六七八九';
 /** 汉字数目 → 阿拉伯数字（元年 = 1，两 = 2）；不是纯数目返回 null */
-export function cnNum(s: string): number | null {
+function cnNum(s: string): number | null {
   if (s === '元') return 1;
   if (!/^[〇零一二两三四五六七八九十百]+$/.test(s)) return null;
   let total = 0, cur = 0;
@@ -92,13 +96,15 @@ const STEM = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
 const BRANCH = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
 const SEASON: Record<string, string> = { 春: 'Spring', 夏: 'Summer', 秋: 'Autumn', 冬: 'Winter' };
 
+/** 作姓时另有读法的字 */
+const SUR: Record<string, string> = { 乐: 'yue', 单: 'shan', 盖: 'ge' };
 /** 人名、地名兜底：每个字查拼音；复姓连写 */
 function pinyinName(s: string): string | null {
   if (!/^[㐀-鿿]{2,4}$/.test(s) || ![...s].every((c) => cat.c[c])) return null;
   const sur = cat.s.find((x) => s.startsWith(x)) ?? s[0];
   const py = (t: string) => [...t].map((c) => cat.c[c]).join('');
   const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
-  return `${cap(py(sur))} ${cap(py(s.slice(sur.length)))}`;
+  return `${cap(SUR[sur] ?? py(sur))} ${cap(py(s.slice(sur.length)))}`;
 }
 
 function arg(a: string): string {
@@ -190,7 +196,11 @@ function kinPhrase(t: string): string | null {
     for (const n of [1, 2]) { const p = cat.e[x.slice(0, -n)], z = [...x.slice(-n)]; if (p && x.length - n > 1 && (n === 1 || cat.s.includes(x.slice(-n))) && z.every((c) => cat.c[c])) return [p, cap(z.map((c) => cat.c[c]).join(''))]; }
     return null;
   };
-  let m = t.match(/^(.+?)(娶|纳)([㐀-鿿]{3,6})氏(为妻|为侧室)$/);
+  // 只有姓的：马氏。得照姓来读，不然成了“马”这样物产
+  const sur = (x: string) => (x.length === 1 || cat.s.includes(x)) && [...x].every((c) => cat.c[c]) ? cap(SUR[x] ?? [...x].map((c) => cat.c[c]).join('')) : '';
+  let m = t.match(/^(自)?([㐀-鿿]{1,2})氏(?:归于(.+))?$/);
+  if (m && sur(m[2]) && !m[1] === !m[3]) return m[3] ? `leaves the ${sur(m[2])} family for the house of ${trCore(m[3], false)}` : `Lady ${sur(m[2])}`;
+  m = t.match(/^(.+?)(娶|纳)([㐀-鿿]{3,6})氏(为妻|为侧室)$/);
   if (m) { const c = clan(m[3]), a = trCore(m[1], false); if (c && !CJK.test(a)) return m[2] === '娶' ? `${a} marries Lady ${c[1]} of ${c[0]}` : `${a} takes Lady ${c[1]} of ${c[0]} as a second consort`; }
   m = t.match(/^([㐀-鿿]{3,6})氏([㐀-鿿]{2,3})?$/);
   if (m) { const c = clan(m[1]); if (c && !m[2]) return `the ${c[1]} of ${c[0]}`; const n = c && m[2] ? trCore(m[2], false) : ''; if (c && n && !CJK.test(n)) return `${n} of ${c[0]}`; }
@@ -198,16 +208,45 @@ function kinPhrase(t: string): string | null {
   if (m) { const a = known(m[1]) ?? (m[2] === '王家' && REALM.has(m[1]) ? trCore(m[1], false) : ''), n = known(m[3]) ?? pinyinName(m[3]) ?? ''; if (a && n && !CJK.test(a + n)) return m[2] === '王家' ? `${n} of the house of ${a}` : `${n}, ${m[2] === '之女' ? 'daughter' : 'sister'} of ${a}`; }
   m = t.match(/^宗女([㐀-鿿]{2,4})$/);
   const n = m && (known(m[1]) ?? pinyinName(m[1]));
-  return n ? `${n}, a royal kinswoman` : null;
+  if (n) return `${n}, a royal kinswoman`;
+  m = t.match(/^([㐀-鿿·]{2,14})家([㐀-鿿·]{2,8})?$/); // 袁谭军夏侯渊家夏侯氏
+  const pa = m ? known(m[1]) ?? manOf(m[1]) : null, girl = m?.[2] ? trCore(m[2], false) : '';
+  return pa && !CJK.test(girl) ? `${girl ? `${girl} of ` : ''}the family of ${pa}` : null;
 }
 
+/** 一家分成几家时的叫法：东大秦 → Eastern Daqin，小亚细亚大秦 → Daqin of Asia Minor */
+function partName(t: string): string | null {
+  for (let k = 1; k < t.length - 1; k++) {
+    if (!REALM.has(t.slice(k))) continue;
+    const base = (cat.e[t.slice(k)] ?? t.slice(k)).replace(/^The /, ''), at = t.slice(0, k);
+    if (SIDE[at]) return `${SIDE[at]} ${base}`;
+    if (PLACE.has(at) && cat.e[at]) return `${base} of ${cat.e[at]}`;
+  }
+  return null;
+}
+/** 某家的某人：袁绍军文丑 → Wen Chou of Yuan Shao's Host */
+function manOf(t: string): string | null {
+  for (let k = Math.min(12, t.length - 2); k > 0; k--) {
+    const of = t.slice(0, k), name = t.slice(k), who = isRealm(of) ? known(name) ?? pinyinName(name) ?? cat.e[name] : maybeRealm(of) ? known(name) : undefined, r = who ? trCore(of, false) : '';
+    if (who && !CJK.test(r)) return `${who} of ${r.replace(/^The /, 'the ')}`;
+  }
+  return null;
+}
 /** 照模板译：挑出字面字数合要求的，从具体到宽泛挨个试 */
 function byPats(t: string, want: (spec: number) => boolean): string | null {
   for (const p of pats()) {
     if (!want(p.spec) || (p.hint && !t.includes(p.hint)) || !p.re.test(t)) continue;
     const args = fill(p.parts, t);
     if (!args || args.some((a, i) => !a && p.en.includes(`'s {${i}}`))) continue; // “某国王”后面没人名：不能译成 King's
-    return p.en.replace(/\{(\d+)\}/g, (_x, i, off: number) => headCase(midCase(args[+i] ?? '', p.en.slice(0, off)), p.en, off)).replace(/ {2,}/g, ' ').trim();
+    let out = '', at = 0;
+    for (const m of p.en.matchAll(/\{(\d+)\}/g)) {
+      const x = headCase(midCase(args[+m[1]] ?? '', p.en.slice(0, m.index)), p.en, m.index);
+      out += p.en.slice(at, m.index);
+      if (at && at === m.index && /[a-z.!?,;:)”]$/i.test(out) && /^[a-z“(]/i.test(x)) out += ' '; // 中文里两个插值挨着写，英文中间要空一格
+      out += x;
+      at = m.index + m[0].length;
+    }
+    return (out + p.en.slice(at)).replace(/ {2,}/g, ' ').trim();
   }
   return null;
 }
@@ -251,6 +290,8 @@ function trRaw(s: string): string | null {
   if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return `${PUNCT_EN[m[1]]} ${/^[A-Z][a-z]+(,| [a-z])/.test(r) && !proper(m[2]) ? r.charAt(0).toLowerCase() + r.slice(1) : r}`; }
   // 某国人 → of Rome
   if (t.length > 1 && t.endsWith('人') && REALM.has(t.slice(0, -1))) { const r = trCore(t.slice(0, -1), false); if (!CJK.test(r)) return `Of ${r.replace(/^The /, 'the ')}`; }
+  const man = manOf(t);
+  if (man) return man;
   // 月日：七月二十四 → 7th month, day 24
   m = t.match(/^(正|[二三四五六七八九十]|十一|十二|腊|冬)月初?([一二三四五六七八九十]{1,3})$/);
   if (m) { const mo = m[1] === '正' ? 1 : m[1] === '冬' ? 11 : m[1] === '腊' ? 12 : cnNum(m[1])!; return `${mo}${['', 'st', 'nd', 'rd'][mo] ?? 'th'} month, day ${cnNum(m[2])}`; }
@@ -277,8 +318,8 @@ function trRaw(s: string): string | null {
   // 模板：字面只有两三个字的（{0}王{1}、{0}之子）太宽，放到“某人，何许人也”和名字清单后面再试
   const byPat = byPats(t, (n) => n > 3);
   if (byPat !== null) return byPat;
-  // 东某国、西某国：一家分成两家时的叫法
-  if (/^[东西南北]/.test(t) && REALM.has(t.slice(1))) return `${SIDE[t[0]]} ${(cat.e[t.slice(1)] ?? t).replace(/^The /, '')}`;
+  const part = partName(t);
+  if (part) return part;
   // 并列的条件：“甲，且乙”“甲，或乙”
   m = t.match(/^([\s\S]+?)，([且或])([\s\S]+)$/);
   if (m) { const a = trCore(m[1], false), b = trCore(m[3], false); if (!CJK.test(a + b)) return `${a}, ${m[2] === '且' ? 'and' : 'or'} ${proper(m[3]) ? b : b.charAt(0).toLowerCase() + b.slice(1)}`; }
@@ -290,6 +331,8 @@ function trRaw(s: string): string | null {
   if (list.length > 1 && list.every((x) => x && !CJK.test(x))) return list.map((x) => x.replace(/^The /, 'the ')).join(', ');
   const loose = byPats(t, (n) => n < 4);
   if (loose !== null) return loose;
+  // 表里的那一条带着句号，这里没带
+  if (!/[。！？；，、：]$/.test(t)) { const r = cat.e[t + '。'] ?? byPats(t + '。', (n) => n > 2); if (r && !CJK.test(r)) return r.replace(/\.$/, ''); }
   // 前缀：+ 永久：
   m = t.match(/^(\+\s*|永久[：:]\s*)([\s\S]+)$/);
   if (m) { const r = trCore(m[2], false); if (!CJK.test(r)) return (m[1].startsWith('永久') ? 'Permanent: ' : m[1]) + r; }
@@ -332,7 +375,7 @@ function trRaw(s: string): string | null {
   const sents = sentDP(t);
   if (sents !== null) return sents;
   // “地名 + 营建”：河南尹矿冶、邺城墙二级 → Henan mines and forges
-  for (let k = Math.min(8, t.length - 2); k > 0; k--) {
+  for (let k = Math.min(14, t.length - 2); k > 0; k--) {
     if (!PLACE.has(t.slice(0, k))) continue;
     const w = t.slice(k).match(/^(.+?)(?:([一二三四五六七八九十]+)级)?$/), what = w && cat.e[w[1]];
     const at = what ? trCore(t.slice(0, k), false) : '';

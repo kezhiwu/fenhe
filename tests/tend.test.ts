@@ -1,13 +1,14 @@
 // 种田：修成后多得多少、还要几天、城的等第、托付太守
 import { describe, expect, it } from 'vitest';
-import { newGame } from '../src/engine/game';
-import { runDays, startClock, tickDay } from '../src/engine/clock';
-import { countyOut, enqueue, rush } from '../src/engine/econ';
-import { gainOf, gainText, headway, idleCities, queueDays, rankBuilds, tendCities } from '../src/engine/tend';
-import { devOf, nextTier, tierOf, TIERS } from '../src/engine/tier';
-import { countiesOf, county } from '../src/engine/util';
+import { countiesOf, county } from '../src/engine/core/util';
+import { enqueue, rush } from '../src/engine/econ/build';
+import { gainOf, gainText, headway, idleCities, queueDays, rankBuilds, tendCities } from '../src/engine/econ/tend';
+import { devOf, nextTier, tierOf, TIERS } from '../src/engine/econ/tier';
+import { countyOut } from '../src/engine/econ/yields';
+import { runDays, tickDay } from '../src/engine/game/clock';
+import { newGame } from '../src/engine/game/start';
 
-const start = () => { const st = newGame({ player: 'cao', scenario: '200', mode: 'expected', seed: 3 }); st.pending = []; startClock(st); return st; };
+const start = () => { const st = newGame({ player: 'cao', scenario: '200', mode: 'expected', seed: 3 }); st.pending = []; return st; };
 
 describe('种田', () => {
   it('卡片上写的“每月多多少”，修成后真的就多这么多', () => {

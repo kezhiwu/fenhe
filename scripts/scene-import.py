@@ -1,4 +1,4 @@
-# 导入事件场面图：把原图缩成 public/events/<事件代号>.webp（宽 1440），并更新清单 src/ui/scenelist.ts
+# 导入事件场面图：把原图缩成 public/events/<事件代号>.webp（宽 1440），并更新清单 src/ui/art/scenelist.ts
 # 用法：python3 scripts/scene-import.py <原图文件夹>   文件名 ev_<代号>.<webp|png|jpg>
 import sys, os, glob, re, json
 from concurrent.futures import ThreadPoolExecutor

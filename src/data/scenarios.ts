@@ -1,8 +1,8 @@
 // 剧本：开局年份、各家地盘、人物归属、开局军团与外交。
 // 地盘以郡为单位按当年史实排定（县城默认随郡，可单独改），史书没写明归属的郡交给“无主”（汉官自守或豪强据守）。
-import { ALLIES, ARMIES, FACTIONS, OPINION, SUBJECTS, WARS, type FactionDef } from './world';
-import { SITES, type Site } from './sites';
+import { type Site, SITES } from './sites';
 import { withTribes } from './tribes';
+import { ALLIES, ARMIES, type FactionDef, FACTIONS, OPINION, SUBJECTS, WARS } from './world';
 
 export interface FacSpec extends FactionDef {
   court?: boolean; // 汉室朝廷：只讨伐叛逆，不吞并附庸

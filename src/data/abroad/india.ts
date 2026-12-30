@@ -1,6 +1,6 @@
 // 贵霜与天竺诸国。汉译名取自《后汉书·西域传》《魏略》《水经注》《大唐西域记》；
 // 诸王年代据钱币和碑铭的通行排法，桑伽姆诗里的泰米尔诸王只有大致世代。
-import { P, T, type Region } from './kit';
+import { P, type Region, T } from './kit';
 
 export const INDIA: Region = {
   provs: [

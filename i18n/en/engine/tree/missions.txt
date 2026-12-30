@@ -1,0 +1,69 @@
+792debc0	Send envoys through the counties to urge the people to the plow.	遣使巡行郡县，督民耕种。
+f64f45e3	Drill the soldiers, repair the weapons.	简练士卒，修缮器械。
+bda229fc	Summon the Worthy	招贤纳士
+1040d07c	Build a terrace for the talented, and leave a seat waiting.	筑台招贤，虚席以待。
+8e968a89	Build Waterworks	兴修水利
+9acb30bc	Cut canals and bring the water, turning salt flats into good fields.	开渠引水，变斥卤为良田。
+83e863fe	A Place to Stand	立足之地
+ec8bf212	A secure base must be held before any advance.	据有稳固的根据之地，方可图谋进取。
+dda6bb1c	A Base of Our Own	根据之地
+eb26dae4	Found Schools	立学校官
+cda20067	Establish teaching posts in every commandery, with masters of the classics to teach.	郡国皆立学官，选明经者教授。
+a7c81227	Walls and Granaries	缮城积谷
+14023376	Distant campaigns can be planned only once the granaries are full.	仓廪充实之后，方可规划远略。
+4a4995ef	High Walls, Deep Granaries	高筑墙广积粮
+e3a710ef	The Kingly Way	王道
+1e929692	Allegiance is won through virtuous rule. Excludes “The Way of Force.”	以德行使四方归服。与“霸道”互斥。
+efac4b0e	The Way of Force	霸道
+673e4461	Allegiance is won through military power. Excludes “The Kingly Way.”	以兵威使四方归服。与“王道”互斥。
+e85c45a8	A Hundred Thousand Under Arms	养兵十万
+586a5c2e	Trained troops and ample grain prepare the realm for campaigns in every direction.	精兵足食，为出兵四方作准备。
+2b302b49	The Way of Keeping Armies	养兵之道
+45e22207	A Realm of One's Own	割据一方
+889b82da	Spanning provinces and linking commanderies, a power in the land.	跨州连郡，一方之雄。
+c9117374	Befriend the Far, Strike the Near	远交近攻
+df82f5ba	Make friends far away to master enemies close at hand.	结好远方，以制近敌。
+5d904038	Lord of a Province	一州之主
+0d14d14b	A whole province, firmly in hand.	一州之地，尽在掌握。
+98fd2909	Found a Duchy	开国称公
+f55686a4	Found a state with its altars, open a ducal office with a full court.	建国立社稷，开府置百官。
+8e52d4f9	Founding the State	开国
+5a17e8a3	Where the Son of Heaven is, there legitimacy lies.	天子所在，即大义所在。
+e8d7dfb3	The Son of Heaven at Our Side	天子在侧
+0e953e0f	The Lords Come to Court	诸侯来朝
+19086ed8	The lords bring tribute and call themselves our subjects.	诸侯奉贡称臣。
+e52508cb	One Third of the Realm	三分天下有其一
+8dcdffa2	Hold a third of the realm, enough to contend for the rest.	据天下三分之一，可与争衡。
+bca3ed50	One of Three	三分有其一
+77f8c39b	Face South as King	南面称王
+8f5bf6e7	Receive the Nine Bestowments and take the title of king.	加九锡，建王号。
+5b04e50b	The Kingly Enterprise	王业
+c5793d6d	Receive the Mandate of Heaven	承天受命
+5dca6eb9	Accept the abdication, ascend the altar, proclaim a new reign.	受禅登坛，改元建号。
+3a87fb25	The Mandate	天命
+7fb93316	All Within the Seas as One	混一宇内
+9234bfc2	The four seas one family, and all under Heaven give their hearts.	四海一家，天下归心。
+98a011ea	The Nine Provinces in Hand	囊括九州
+4cbf8451	Embrace all within the realm, gather in the four seas, and swallow the eight wildernesses.	包举宇内，囊括四海，并吞八荒。
+eaa12f0b	Revise the Statutes	修订律令
+eb0ce968	Cut away the tangle and fix a new code of eighteen chapters, so that all under Heaven has law to follow.	删繁就简，定新律十八篇，天下有法可依。
+e0b42a92	Ten Thousand Nations at Court	万国来朝
+f0eb2c37	The barbarians of the four quarters submit, and far kingdoms come through many interpreters.	四夷宾服，远国重译而至。
+0e845004	Lay Down Arms, Take Up Letters	偃武修文
+fc632845	The realm grows settled: the horses are sent back to the south of Mount Hua, the oxen set loose in the Peach Grove wilds.	天下渐定，归马于华山之阳，放牛于桃林之野。
+cb7ed62e	The Feng and Shan at Mount Tai	封禅泰山
+c9d45db7	Climb Mount Tai and raise an altar to Heaven; descend to Liangfu and sacrifice to Earth. Announce the work complete to Heaven and Earth.	登泰山，筑坛祭天；降禅梁父，祭地。告成功于天地。
+5c8cfb00	Feng and Shan	封禅
+b0ccd7a0	Great Peace under Heaven	天下大治
+b8fd710c	When the granaries are full, people know propriety; when food and clothing suffice, they know honor and shame.	仓廪实而知礼节，衣食足而知荣辱。
+51a9f52b	For {0} seasons: {1}	{0} 季内：{1}
+2b5d34f9	Permanent: {0}	永久：{0}
+e6f8e0fb	Officers join: {0}	人物来投：{0}
+74a0426c	{0} notables out of office come to join us	在野名士{0}人来投
+5627d22e	Elite troops: {0} ({1})	精兵：{0}（{1}）
+2f12e6d8	{0} battalions of foot	{0}营步卒
+e9092e22	{0} battalions of archers	{0}营弓弩手
+010fffc1	{0} battalions of cavalry	{0}营骑
+aee03572	Claim on {0} commanderies: {1}{2} (a just cause for war; once taken, they count as homeland)	宣称 {0} 郡：{1}{2}（宣战有名，攻下即为故地）
+9f856c09	Claim on {0}; overtures there succeed more easily for two years	宣称{0}，两年内当地招抚更易成功
+4ab4b865	Support everywhere {0}{1}	各郡民心 {0}{1}

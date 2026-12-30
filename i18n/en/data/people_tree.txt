@@ -1,0 +1,99 @@
+3912a3b1	Hua Tuo	华佗
+8c37bb83	Versed in the arts of long life and in medicine; he gave a numbing powder in wine before opening the belly or back	通晓养性之术，精于方药，先饮以酒服麻沸散，再破腹背
+b4822f49	Cao Chong	曹冲
+a52c1d0f	Weighed an elephant by the waterline it left on a boat	置象于船，刻其水痕，称物以校之
+ed7c15b3	Liu Ba	刘巴
+2dbe7a9e	Of Zhengyang in Lingling. He cast hundred-cash coins and leveled prices, and the treasuries were full within months.	零陵烝阳人，铸直百钱、平诸物价，数月而府库充实
+bdcdf182	Huo Jun	霍峻
+758c689a	Of Zhijiang in Nanjun. With a few hundred men he held Jiameng for a year and routed more than ten thousand.	南郡枝江人，以数百人守葭萌一年，击破万余之众
+68386561	Li Hui	李恢
+66b07268	Of Yuyuan in Jianning. Area Commander of Laixiang, with the greatest share of merit in the southern campaign.	建宁俞元人，任庲降都督，平南之役军功居多
+c192349c	Ma Zhong	马忠
+cdc138a6	Of Langzhong in Baxi. He governed the south for many years with authority and kindness, and the tribes feared and loved him.	巴西阆中人，镇南中多年，威恩并立，蛮夷畏而爱之
+b26cefd4	Zhang Yi	张翼
+fcc69824	Of Wuyang in Qianwei. Area Commander of Laixiang and later Senior General Who Guards the South.	犍为武阳人，历任庲降都督、镇南大将军
+73225f0c	Wang Lian	王连
+8fbd4933	Of Nanyang. As Colonel of the Salt Office he greatly raised the revenue from salt and iron.	南阳人，任司盐校尉，盐铁之利大增
+1158e89e	Xiang Chong	向宠
+3c04d7f9	Of Yicheng in Xiangyang. His camp alone came through Yiling intact, and he later commanded the palace guard.	襄阳宜城人，夷陵之败独其营完整，后典宿卫兵
+d4702858	Qin Mi	秦宓
+21b630a2	Of Mianzhu in Guanghan. He answered the Wu envoy Zhang Wen with ready wit.	广汉绵竹人，以才辩应对吴使张温
+52c7059f	Zhang Bao	张苞
+03660b97	Eldest son of Zhang Fei. He died young; in the Romance he follows the eastern and northern campaigns.	张飞长子，早夭；演义中随军东征北伐
+866ac0ef	Gu Yong	顾雍
+1d6d0a1c	Of Wu County in Wujun. He learned the zither and calligraphy from Cai Yong and was Chancellor for nineteen years.	吴郡吴县人，从蔡邕学琴书，为相十九年
+922ce624	Kan Ze	阚泽
+c2366cc4	Of Shanyin in Kuaiji. Poor and fond of learning, he copied books for hire to pay for paper and brushes.	会稽山阴人，家贫好学，为人佣书以供纸笔
+db565387	He Qi	贺齐
+0efaa0ff	Of Shanyin in Kuaiji. He put down the hill peoples and founded Xindu Commandery.	会稽山阴人，讨平山越诸部，拓置新都郡
+f9c0887f	Dong Xi	董袭
+5fc21ae7	Of Yuyao in Kuaiji. In double armor he cut the cables of Huang Zu's warships.	会稽余姚人，身被重铠，断黄祖蒙冲大绁
+fad10349	Chen Wu	陈武
+7749f010	Of Songzi in Lujiang. Kind and generous, he fell in battle at Hefei.	庐江松滋人，仁厚好施，战殁于合肥
+5ae20523	Kang Tai	康泰
+245a0fd2	Gentleman of the Household of Wu. He went as envoy to Funan and wrote “Foreign Countries in the Time of Wu.”	吴中郎，奉使扶南，归撰《吴时外国传》
+1ac14506	Kang Senghui	康僧会
+e6f533db	His family came from Kangju and settled in Jiaozhi. In 247 he went to Jianye to teach the Way.	其先康居人，移居交趾，赤乌十年至建业弘法
+a5b89b5e	Wang Xiu	王修
+f4d8a7c9	Of Yingling in Beihai. He twice went to Kong Rong's rescue, and he asked for Yuan Tan's body and buried it.	北海营陵人，两赴孔融之难，收葬袁谭之尸
+a89a7e37	Dong Zhao	董昭
+48c842f9	Of Dingtao in Jiyin. He first served Yuan Shao and later advised Cao Cao to receive the Emperor at Xu.	济阴定陶人，初仕袁绍，后劝曹操迎天子都许
+9d5e4a4a	Gao Rou	高柔
+df6aa115	Of Yu in Chenliu, a cousin of Gao Gan. He had charge of the law for twenty-three years.	陈留圉人，高干从弟，掌刑狱二十三年
+4be08486	Han Meng	韩猛
+874ce58f	An officer of Yuan Shao who brought up the grain, “keen and careless of the enemy.”	袁绍部将，押运粮草，“锐而轻敌”
+1419da2a	Guan Ning	管宁
+1f236986	Of Zhuxu in Beihai; lived in Liaodong for over thirty years in a hut against the hill, teaching the classics	北海朱虚人，避地辽东三十余年，因山为庐，讲诗书、陈俎豆
+b4ef3983	Bing Yuan	邴原
+7fc5e946	Of Zhuxu in Beihai; took refuge in Liaodong with Guan Ning and later served Cao Cao as chief clerk to his heir	北海朱虚人，与管宁俱避地辽东，后归曹操为五官将长史
+de402db0	Xu Jing	许靖
+883bdcf1	Of Pingyu in Runan; he and his cousin Xu Shao were known for judging men. Took refuge in Jiao and later became Grand Tutor in Shu	汝南平舆人，与从弟许劭并有人伦臧否之称，避地交州，后入蜀为太傅
+c896f37e	Cheng Bing	程秉
+d0337b49	Of Nandun in Runan; studied with Zheng Xuan, took refuge in Jiao, knew the Five Classics, and later tutored the heir of Wu	汝南南顿人，逮事郑玄，避乱交州，博通五经，后为吴太子太傅
+4831c7ec	Xue Zong	薛综
+5c2e7517	Of Zhuyi in Pei; studied with Liu Xi in Jiao, quick in debate, and later junior tutor to the heir of Wu	沛郡竹邑人，避地交州从刘熙学，才辩敏捷，后为吴太子少傅
+f027cb81	Zhang Zheng	张政
+93963151	Border clerk of Daifang; carried the edict and yellow banner to Wa and spoke by proclamation to Himiko and Iyo	带方郡塞曹掾史，赍诏书、黄幢使倭，以檄告喻卑弥呼与壹与
+6a1886f0	Samuel of Nehardea	撒母耳
+f3f39894	Head of the school at Nehardea, learned in the stars and in medicine; held that the law of the kingdom is law	尼哈迪亚学堂之长，通天文、医术，尝言国法即法
+259f9eb1	Grandee of Wa; went twice to Wei and was made a general of the household, then saw Zhang Zheng home with pearls and brocade	倭大夫，两度诣魏，拜率善中郎将，又送张政等还，献白珠、杂锦
+abfe4f39	Xieguini	泄归泥
+cbb0f109	Son of Fuluohan; he fell to Kebineng when his father died, went back to Budugen, and was made King Who Turned to Right	扶罗韩之子，父死属轲比能，后归步度根，受封归义王
+a7c471e6	Tuoba Liwei	拓跋力微
+791be196	Founder of the house of Tuoba; he took over the Moluhui people, moved to Shengle in Dingxiang, and made peace with Wei by marriage	拓跋氏之始祖，并没鹿回部之众，迁于定襄之盛乐，与魏和亲
+642e0a12	Amgoka	安归迦
+22133ea6	King of Shanshan. The Kharosthi documents call him Great King and King of Kings; he reigned over thirty years and later used the Chinese title of Palace Attendant	鄯善王，佉卢文书中号大王、王中之王，在位三十余年，后称侍中
+21a3e96d	Somjaka	索阇伽
+925691ee	Governor of Jingjue; many of the royal letters found at Niya are addressed to him	精绝州长，尼雅所出王书多致此人
+39b6ea7c	Long An	龙安
+803f3433	King of Yanqi; sent a son to serve at the Jin court, and was once shamed by Bai Shan, king of Kucha	焉耆王，遣子入侍于晋，尝为龟兹王白山所辱
+18974c42	Long Hui	龙会
+1eab981c	Son of Long An, a man of courage and cunning; he struck down Bai Shan of Kucha, and “east of the Pamirs all obeyed him”	龙安之子，有胆气筹略，袭灭龟兹王白山，“葱岭以东莫不率服”
+f7fb53b8	Bai Shan	白山
+4889c3c3	King of Kucha; the “Book of Jin” says that he once shamed Long An, king of Yanqi	龟兹王，《晋书》载其尝辱焉耆王龙安
+6c84fc3f	Bo Yan	帛延
+28dcb83b	Monk of Kucha; translated scriptures at the White Horse Temple in Luoyang under Wei	龟兹沙门，曹魏时至洛阳白马寺译经
+da5da200	Lanyu	蓝庾
+3b3446ad	King of Dayuan, invested by an envoy of Emperor Wu of Jin; after him his son Mozhi sent blood-sweating horses	大宛王，晋武帝遣使拜之，卒后其子摩之立，贡汗血马
+fd89f561	Nabi	那鼻
+30904466	Of the royal house of Kangju; as king he sent the Jin court a sealed letter and good horses	康居王族，晋泰始中为王，遣使上封事并献善马
+aeca5241	Kang Zhi	康植
+5e620ad1	A marquis of the Hu in Liang Province, from Kangju; in 227 he went with Zhi Fu and others to take orders from Shu Han	凉州胡侯，康居人，建兴五年与支富等诣汉受节度
+c488d3b1	Zhu Shixing	朱士行
+8d35a5ea	Of Yingchuan; the first Han monk to go west for the Law, he copied out ninety chapters of scripture in Khotan	颍川人，汉地沙门西行求法之始，于于阗写得梵书九十章
+da46ac92	Furutan	弗如檀
+f3a9eb63	Disciple of Zhu Shixing; carried the scripture his master had copied from Khotan to Luoyang	汉言法饶，朱士行弟子，送梵书《放光经》至洛阳
+13298817	Erchan	儿禅
+5ad2afa5	A Dingling chief who went with Kebineng to You Province in 231 to offer fine horses	丁零大人，太和五年与轲比能同诣幽州贡名马
+ba50a49e	Miru	密友
+d0c4a2e3	A man of the Eastern District. In the war at Hwando he raised a band of the doomed to cover the retreat and fell wounded; the king let him rest upon his knee	东部人，丸都之役募死士断后，力战负伤，王枕之以股
+49599448	Nyuyu	纽由
+5818b442	A man of the Eastern District who hid a blade in a food vessel and killed a Wei commander under a feigned surrender	东部人，藏刀于食器，诈降行刺魏将
+4e9eb996	Eulbul	乙弗
+6be3f4a6	A royal grandson who labored for hire and peddled salt in exile, and later took the throne as King Micheon	王孙，出亡时佣作贩盐，即位为美川王
+f675c1c9	Damdeok	谈德
+be101d7a	Styled the Great King of Yeongnak; his stele says that his “might reached the four seas”	号永乐太王，碑文称其“武威振被四海”
+97379d8f	Philostratus	斐洛斯特拉图斯
+8a0a7f33	An Athenian sophist who wrote the Life of Apollonius at Julia Domna's command	雅典智者，奉多姆娜之命撰写《阿波罗尼奥斯传》
+862a699f	Tetricus	泰特里库斯
+37aad59d	Emperor in Gaul, who surrendered near Châlons and later held office in Italy	高卢皇帝，于沙隆归降，后任意大利行省官职

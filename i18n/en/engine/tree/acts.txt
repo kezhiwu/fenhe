@@ -1,0 +1,15 @@
+e000c004	{0} comes to serve.	{0}前来任职。
+f0c3c285	{0} could not come; Prestige +50.	{0}未能前来，名望 +50。
+2b0aa76f	answered the call	应召而来
+102bb1a3	Of humble birth	寒门
+6b13b498	{0} leaves {1} and comes to serve.	{0}离开{1}，前来任职。
+2e046d24	@skip	主力
+3db8f05d	Revolt breaks out in {0}; it breaks away from {1}	{0}发生叛乱，脱离{1}
+6caedaff	{0} moves the capital to {1}	{0}迁都{1}
+c9a6bbea	{0} names the realm {1}	{0}定国号为{1}
+cc2e6ac7	{0} is no longer living; the succession is unsettled.	{0}已不在世，储位未定。
+053f1357	{0} could not take the throne.	{0}未能继位。
+c1170df5	{0} sets up on their own at {1}.	{0}据{1}自立。
+7df7da89	{0} departs.	{0}离去。
+a414b9fd	{0} is not within the realm; {1} could not be begun.	{0}不在境内，{1}未能动工。
+692580a3	That place	该地

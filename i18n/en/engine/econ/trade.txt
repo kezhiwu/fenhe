@@ -1,0 +1,30 @@
+2b1cc4f1	No such place	无此地
+adc9bb9c	The start is not ours	起点不在本方
+bb354727	The start needs a market	起点要有市坊
+6b274bb1	Start and end are the same	起止相同
+1efb0748	The destination has no master	终点无主
+5daa08f7	Passes and forts do not trade	关隘营垒不通商
+9fc24ffa	At war	正在交战
+81e93d79	Relations are too poor	关系太差
+f25e67f4	Farther than {0} stages	路程超过 {0} 程
+9c48f7ce	All route slots in use ({0})	商路已满（{0} 条）
+9ecd1d31	This route is already open	该商路已开通
+a7dbcd5e	A route already runs here	已有商路通往此地
+e8be488f	This market has no free route (one per level)	此地市坊的商路已满（每级一条）
+c43bd6d3	Trade route opened: {0} → {1}	开通商路：{0} → {1}
+8262e59d	Goods	物产
+7bdbbe59	Trade routes	商路
+bd7b8bbd	Foreign merchants	外邦商旅
+59663a75	Trade route cut: {0} → {1} ({2})	商路中断：{0} → {1}（{2}）
+13cf3d91	Not here	不在此地
+4fb0ec0d	Restored	已修缮
+192c7692	Completed	已建成
+26782b61	Already built by {0}	已由{0}建成
+24fb8a84	another	他人
+7cfa9197	Can be built after {0}	{0} 年后可建
+7cb585ef	Requires an emperor	要先称帝
+0615a75c	Not enough Coin (need {0})	钱不足（需 {0}）
+240886bb	Restore {0}	修缮{0}
+b4d2a335	{0} restores {1}	{0}修缮{1}
+26f51e76	{0} completes {1}	{0}建成{1}
+d1bc9042	{1} has completed {0} first; {2} Coin refunded	{0}已由{1}率先建成，退还 {2} 钱

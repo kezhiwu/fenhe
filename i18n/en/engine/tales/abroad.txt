@@ -1,0 +1,16 @@
+618f4fcc	Not enough Iron	铁不足
+e3ef9393	the capital	都城
+7c545277	{0}: unknown {1}	{0}：不认得 {1}
+0a02f34f	{0}: incomplete	{0}：写得不全
+dee96bbe	Unknown realm: {0}	不认得的国家：{0}
+198beb3d	not {0}	不是{0}
+bef5b3a1	King of Armenia, son of King Vologases of Parthia	亚美尼亚王，安息王沃洛加西斯之子
+1806f87f	@skip	史书不载
+5a2e7f6f	{0} · {1} CE	{0} · 公元 {1} 年
+081b6756	{0}. {1}.\nRuler: {2}. {3}\nNational goal: {4}. There are {5} places to be won, and holding {6} of them completes the goal.	{0}。{1}。\n国主：{2}。{3}\n国策目标：{4}。大业之地共有 {5} 处，据有 {6} 处即告完成。
+d0b7bb52	Neighbors: {0}.	邻国：{0}。
+2fbb7fc6	Win over the people	安抚民心
+94099a66	Support +6 in every commandery, Legitimacy +4	各郡民心 +6，大义 +4
+5cd09fd0	Coin +80, Grain +80	钱 +80，粮 +80
+088deae1	Train the army	整军练兵
+7d2accc8	Manpower +3, Iron +4, Morale of all armies +10	兵源 +3，铁 +4，全军士气 +10

@@ -1,0 +1,72 @@
+c9dec179	Chigu	赤谷
+26fc7fb6	Seat of the Great Kunmi of the Wusun, who follow grass and water with their herds	乌孙大昆弥治所，随畜逐水草
+1a4b456b	Ili	伊列
+b21b6913	The northern pastures of the Wusun	乌孙北境的草场
+ced4e2d6	Eastern Wusun	乌孙东部
+ed4e73ef	Pastures of the Lesser Kunmi	小昆弥的牧地
+61253721	West of the Warm Lake	热海西
+2be534d4	The valleys that Wusun and Kangju fight over	乌孙与康居相争的河谷
+7e2d6ba4	Wutanzili	乌贪訾离
+4a477dbe	A small land west of Beiting	北庭之西的小国
+3bb4683a	Beitian	卑阗
+e882ed63	Where the King of Kangju passes the winter	康居王冬所居
+54668a60	Yueyueni	乐越匿地
+32aeccc0	The king of Kangju's summer quarters, Fannei, are north of here	康居王夏地蕃内在其北
+093f73a5	Yan	严国
+5a9cf2a7	North of Yancai, subject to Kangju; pays its tribute in pelts	在奄蔡北，属康居，出鼠皮以输之
+83d21aaf	Sogdia	粟特
+1419ae7b	Sogdia	粟弋
+919d0202	Marakanda	马拉坎达
+444aedc8	Subject to Kangju; shrewd traders, with fine horses, cattle, sheep, grapes and every fruit	属康居，善商贾，出名马、牛羊、葡萄众果
+a08c6bdc	Suxie	苏薤
+8fffa193	Seat of one of the five lesser kings	五小王之一所治
+db05598f	Ji	罽城
+a1718aa9	Yuni	窳匿
+e1c8017a	Aojian	奥鞬
+7386f13e	Seat of one of the five lesser kings, on the lower Oxus	五小王之一所治，在妫水下流
+dab9c1ed	By a great marsh without a shore; now called Alanliao, the land of the Alans	临大泽无涯，改名阿兰聊
+8848dbd9	North of the passes of the Caucasus; its horsemen are often hired to fight in the south	高加索山口以北，常受雇南下参战
+3d5f99dc	The Don Steppe	顿河草原
+2d941a84	Winter pasture of the Alans	阿兰人的冬牧场
+ee256a23	Guishan	贵山城
+fdd4db8c	Seat of the King of Dayuan; home of the horses that sweat blood, of grapes and lucerne	大宛王治，出汗血马、葡萄、苜蓿
+a6bc7001	Ershi	贰师城
+417d1465	Where Dayuan hid its finest horses; Emperor Wu sent Li Guangli to fetch them	大宛藏善马之城，武帝使李广利往取
+dbe68ae6	Yucheng	郁成
+9fd9cba4	Dayuan's eastern edge, where Han envoys were once waylaid and killed	大宛东边，尝遮杀汉使
+5b9d96d0	Xiuxun	休循
+75428c11	A small land in the passes west of the Pamirs	葱岭西的山口小国
+295528b8	North of the Gobi	漠北
+5f02004f	South of the Northern Sea, north of Xiongnu and Xianbei	北海之南，匈奴、鲜卑之北
+621f29d1	Hude	呼得
+4d9a894c	Northwest of the Wusun, northeast of Kangju; ten thousand bows, good horses, sable	在乌孙西北、康居东北，胜兵万余，出好马，有貂
+03c92df7	Northwest of Kangju; thirty thousand bows, following their herds	在康居西北，胜兵三万，随畜牧
+c04e6362	Hunyu	浑窳
+71f43182	A small land west of the Dingling, which once obeyed Modu	丁零之西的小国，冒顿所服
+46fdd12b	Copper, iron and orpiment. Belongs to Kucha	出铜、铁、雌黄，属龟兹
+31140f44	Wensu	温宿
+7d62cfe8	Its soil and goods are like those of Shanshan and the rest. Belongs to Kucha	土地物类所有与鄯善诸国同，属龟兹
+b5c9e0c6	Kucha	龟兹
+fa2ae579	Seat at Yan city; skilled in casting iron, the great state of the northern road	治延城，能铸冶，北道大国
+c4beee90	Wulei	乌垒
+0e6dbd8a	The old seat of the Han Protector, in the middle of the Western Regions	西汉都护旧治，于西域为中
+8d71d9cf	Khotan	于阗
+dadbc340	Seat at the Western City; rich in jade, the great state of the southern road	治西城，多玉石，南道大国
+00f82566	Keriya	扜弥
+3da3a3af	Also called Jumi; Ronglu, Qule and Pishan answer to Khotan	亦名拘弥，戎卢、渠勒、皮山皆属于阗
+b6dccef2	Pishan	皮山
+279e7071	It lies ten thousand and fifty li from Chang'an on the road to Jibin and Wuyi Shanli	去长安万五十里，当罽宾、乌弋山离道
+a58a8af9	Jingjue	精绝
+6d1a6359	A narrow strip of land where wooden tablets in Kharosthi script were later found	地形狭隘，后世曾出土佉卢文木简
+8c2d76f9	At the mouth of the Pamir road; Ban Chao held it for seventeen years	当葱岭道口，班超镇之十七年
+3a456404	Yarkand	莎车
+49f0fd1d	Once cock of the southern road, now under Kashgar	昔为南道之雄，今属疏勒
+4470eea5	Puli	蒲犁
+1ba65021	They borrow their fields from Yarkand. The stone city stands on the Pamirs	寄田莎车，石头城在葱岭上
+ee3388d1	The Greater Kunmi. The histories do not give his name	大昆弥；名字史书不载
+a0713df7	The Lesser Kunmi	小昆弥
+44ac8ae4	Wusun has two Kunmis, a greater and a lesser, and each would like to swallow the other. The histories do not give his name	乌孙分大小两昆弥，常有兼并之心；名字史书不载
+22591b29	His name is not recorded in the histories	名字史书不载
+889021da	King of Suxie	苏薤王
+d37dad32	One of the five lesser kings of Kangju. The histories do not give his name	康居五小王之一；名字史书不载
+c248fcc9	Red hair and green eyes; those with black eyes say they are descended from Li Ling. The histories do not give his name	赤发绿瞳，黑瞳者自称李陵之后；名字史书不载

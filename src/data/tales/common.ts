@@ -1,4 +1,4 @@
-// 寻常事：哪家都会遇上的小事，什么年份都来得，由 engine/pace.ts 匀在整局里。写法见 engine/common_tales.ts。
+// 寻常事：哪家都会遇上的小事，什么年份都来得，由 engine/tales/pace.ts 匀在整局里。写法见 engine/tales/common_tales.ts。
 
 /** 谁都会碰到的 */
 const ANY = `

@@ -1,0 +1,14 @@
+03825aed	Southeast of Linhai across the water; the hill Yi who live here answer to no one	在临海东南，众山夷所居，不奉号令
+9d8a0f6a	Made a commandery by Emperor Wu, given up under Emperor Yuan; yields bright pearls and broad cloth	武帝置郡，元帝罢弃，出明珠、广幅布
+6707fa92	Qiang Lands	羌中
+26e42145	West of the Fa Qiang	发羌以西
+7faff01a	Shifting Sands	流沙
+dbf45aab	Great Desert	大漠
+f77be57f	Wuji	勿吉
+f6c88042	Danzhou	亶洲
+4bdf6f23	Land of the Naked	裸国
+b188c5e3	Sea	海
+55c883b6	Onion Range	葱岭
+815e19ad	Northern Mountains	北山
+0f6dfdd5	Southern Mountains	南山
+fb9971ff	Hanging Passes	悬度

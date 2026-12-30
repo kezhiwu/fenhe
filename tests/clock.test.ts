@@ -1,17 +1,21 @@
 import { describe, expect, it } from 'vitest';
-import { newGame } from '../src/engine/game';
-import { absDay, DAYS, dueEvent, legDays, runDays, startClock, tickDay } from '../src/engine/clock';
-import { applyEconomy, enqueue } from '../src/engine/econ';
-import { setDest } from '../src/engine/march';
-import { neighbors } from '../src/engine/map';
-import { atWar, county, rel, size } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
-
 import { fresh } from './fresh';
-import { atGate, canEnter, onRoad, stormToday, XUN } from '../src/engine/field';
-const game = (player = 'cao', scenario = '200') => { const st = fresh({ player, scenario, seed: 11, mode: 'expected' }); startClock(st); return st; };
+import { keepArmies } from '../src/engine/core/armies';
+import type { GameState } from '../src/engine/core/types';
+import { absDay, atWar, county, DAYS, rel, size } from '../src/engine/core/util';
+import { atGate, canEnter, onRoad, stormToday, XUN } from '../src/engine/world/field';
+import { neighbors } from '../src/engine/world/map';
+import { enqueue } from '../src/engine/econ/build';
+import { applyEconomy } from '../src/engine/econ/econ';
+import { setDest } from '../src/engine/war/march';
+import { legDays } from '../src/engine/war/road';
+import { dueEvent } from '../src/engine/tales/pace';
+import { runDays, tickDay } from '../src/engine/game/clock';
+import { newGame } from '../src/engine/game/start';
+
+const game = (player = 'cao', scenario = '200') => { const st = fresh({ player, scenario, seed: 11, mode: 'expected' }); return st; };
 /** 只留玩家和一家敌人能动，别的都按兵不动 */
-const quiet = (st: GameState) => { for (const f of Object.keys(st.facs)) if (f !== st.player) st.armies = st.armies.filter((a) => a.fac !== f || a.order.k !== 'attack'); return st; };
+const quiet = (st: GameState) => { for (const f of Object.keys(st.facs)) if (f !== st.player) keepArmies(st, (a) => a.fac !== f || a.order.k !== 'attack'); return st; };
 
 describe('日历制', () => {
   it('九十天过完正好翻一季，日子归零', () => {
@@ -91,7 +95,6 @@ describe('日历制', () => {
     let hit = 0;
     for (const player of ['cao', 'yuan']) {
       const st = newGame({ player, scenario: '200', seed: 5 });
-      startClock(st);
       for (let i = 0; i < 360 && !st.over; i++) {
         st.pending = [];
         for (const a of st.armies) if (a.fac === player && a.order.k === 'hold' && !a.leg && a.morale > 60 && size(a) > 5) { const to = neighbors(a.loc).find((n) => canEnter(st, a, n) === 'attack'); if (to) a.order = { k: 'attack', to }; }

@@ -1,0 +1,102 @@
+87705d4b	Chanyu of the Xiongnu	匈奴单于
+60c83418	Xiongnu Gudu Marquis	匈奴骨都侯
+05e22222	Wuhuan Chieftain	乌桓大人
+4aef37b9	Wuhuan Captain	乌桓小帅
+0a89af2e	Xianbei Captain	鲜卑小帅
+5a9c47e6	Great Chief of Nanzhong	南中大帅
+230d3387	Nanzhong Cave Lord	南中洞主
+a1c702d5	Sou, Pu and Kunming peoples, scattered through the valleys of Nanzhong	叟、濮、昆明诸种，散居南中山谷
+a14fa2d5	Great Chief of the Five Streams	五溪大帅
+a703564f	Five Streams Captain	五溪小帅
+900f3a6b	The people of the five streams of Wuling, whose king is Shamoke	雄、樠、辰、酉、武五溪之民，奉沙摩柯为王
+380e93b4	Shanyue Clan Chief	山越宗帅
+0a5a01d9	Shanyue Captain	山越小帅
+406e73b2	Clans of the deep hills of Danyang, Poyang and Kuaiji, who forge their own arms and pay no king's tax	丹阳、鄱阳、会稽深山里的宗部，自铸甲兵，不纳王租
+e2e920c3	Di of Wudu	武都氐
+fecf1272	Di King of Baiqing	百顷氐王
+c16b5d35	Di Captain	氐中小帅
+37b44588	The Yang clan have long held the hundred-qing height of Chouchi; they herd, they weave, and they marry with Han folk	杨氏世居仇池百顷，羊马织布，能与汉人通婚姻
+741f5198	Western Qiang	西羌
+65ce1743	Great Chief of the Qiang	羌中大豪
+b7959a4b	Qiang Chief	羌豪
+6834eea5	The Shaodang, Shenlang and Maoniu Qiang, who live by herding and by turns submit and rebel	烧当、参狼、牦牛诸种，以畜牧为生，时附时叛
+9ea76929	Wuhu	乌浒
+b95e554b	Great Chief of the Wuhu	乌浒大帅
+6d55a793	Wuhu Captain	乌浒小帅
+d938bc83	Hill people between Yulin and Hepu, who hunt with poisoned arrows	郁林、合浦之间的峒民，以毒矢射鸟兽
+2280e99d	Goguryeo Daega	高句丽大加
+99caf313	The Maek people, dwelling along their mountain valleys and bred to war; Okjeo and Dongye answer to them	貊人之国，依山谷而居，习战斗，沃沮、东濊皆属之
+e6fb3fad	Buyeo Daega	夫余大加
+1e979eb1	The broadest plains of the eastern peoples, known for fine horses, red jade and sable; allied with Han for generations	东夷之域最平敞，出名马、赤玉、貂狖，世代附汉
+211af9d4	Shanshan	鄯善
+ce86584f	Shanshan Marquis of State	鄯善辅国侯
+1cc535ff	The great state on the southern road of the Western Regions, with Qiemo, Xiaoyuan and Jingjue beneath it	西域南道大国，且末、小宛、精绝皆并属之
+a8461f25	Jushi	车师
+3af24bf0	Jushi Commandant	车师都尉
+5fb80518	Holds Jiaohe and Lai, the throat of the northern road; Han and Xiongnu fought over it for two hundred years	据交河、赖城，扼西域北道，汉与匈奴争之二百年
+624e1610	Yanqi	焉耆
+ea226fe4	Yanqi General of the Left	焉耆左将
+e2fe4687	Ringed by great mountains, rich in fish, salt and reeds; Yuli and Weixu answer to it	四面有大山，有鱼盐蒲苇之利，尉犁、危须皆属之
+ffa714f6	Kuchean General of the Left	龟兹左将
+9bef4877	The great state of the northern road, ruled by the Bai line and skilled in iron; Gumo, Wensu and Weitou answer to it	北道大国，白氏世为王，能铸冶，姑墨、温宿、尉头皆属之
+43438fa5	Khotanese Marquis of State	于阗辅国侯
+4c6319a7	The great state of the southern road, rich in jade; it broke Jumi, and Ronglu, Qule and Pishan answer to it	南道大国，多玉石，攻破拘弥，戎卢、渠勒、皮山皆属之
+e05b4414	Kashgari Commandant	疏勒都尉
+0c512400	At the mouth of the Pamir road, with Yuezhi, Dayuan and Kangju to the west; Yarkand and Zhenzhong answer to it	当葱岭道口，西去大月氏、大宛、康居，莎车、桢中皆属之
+6622893f	Shamoke	沙摩柯
+b9f67cd9	King of the Wuxi Man, called “the barbarian king Shamoke” in the Records; in the Romance he wields an iron-thorned mace and kills Gan Ning with an arrow	五溪蛮王，《三国志》称“胡王沙摩柯”；《三国演义》载其使铁蒺藜骨朵，射杀甘宁
+e2fea690	Zu Lang	祖郎
+b18c29f7	A clan chief of Danyang who once surrounded Sun Ce and nearly killed him; later captured and made an officer of Sun Ce's household	丹阳宗帅，曾围攻孙策，几致其死；后为孙策所擒，署门下贼曹
+b7b69183	Fei Zhan	费栈
+a6c465f3	A Shanyue chief of Danyang who took Cao Cao's seal and stirred the hills to rise from within; broken by Lu Xun	丹阳山越帅，受曹操印绶，扇动山越为内应，为陆逊所破
+baaba7a8	Jin Qi	金奇
+17813a1c	Chief of She county, camped with ten thousand households on Mount Anle; broken by He Qi	歙县帅，率万户屯安勒山，为贺齐所破
+69023051	Mao Gan	毛甘
+d30796e1	Chief of She county, camped with ten thousand households on Mount Wuliao; later surrendered to He Qi	歙县帅，率万户屯乌聊山，后降于贺齐
+006bcfa4	Pan Lin	潘临
+b196211f	A bandit chief of the Kuaiji hills, a plague for many years until Lu Xun put him down	会稽山贼大帅，为患多年，为陆逊所平
+e96e7661	Peng Qi	彭绮
+84a7e425	A great chief of Poyang who styled himself general and overran county after county with tens of thousands of men	鄱阳大帅，自称将军，攻没诸县，众数万人
+3efa2e51	Yang Ju	杨驹
+875df16e	A chief of the Di, bold and full of plans, who first moved his people to Chouchi and its hundred qing of level summit	氐人大帅，勇健多计略，始迁仇池，其上百顷
+81b770a4	Yang Qianwan	杨千万
+32b6b9a5	Di King of Baiqing, with ten thousand tents; he followed Ma Chao against Longshang and fled to Shu when they lost	百顷氐王，有部落万余，从马超攻陇上，败后入蜀
+014b9cdf	Agui	阿贵
+e6c865e8	Di King of Xingguo, with ten thousand tents; he followed Ma Chao and was destroyed by Xiahou Yuan	兴国氐王，有部落万余，从马超，为夏侯渊所灭
+604fd702	Dou Mao	窦茂
+8dcd179b	Di King of Hechi, who trusted in his crags and would not submit; Cao Cao stormed him on the road to Zhang Lu	河池氐王，恃险不服，曹操西征张鲁时攻屠之
+59f9b6ca	Cheliji	彻里吉
+41baa5a0	King of the Western Qiang (from the Romance)	西羌国王（据《三国演义》）
+84f8efa8	Yadan	雅丹
+6bb82b95	Chancellor of the Western Qiang and chief adviser to Cheliji (from the Romance)	西羌丞相，彻里吉的谋主（据《三国演义》）
+5f38941c	Yueji	越吉
+63b66abe	Marshal of the Western Qiang, who wields an iron hammer and commands the iron carts (from the Romance)	西羌元帅，使铁锤，统铁车兵（据《三国演义》）
+a5d27307	Midang	迷当
+cb2b82de	A great chief among the Qiang who often rose in answer to Jiang Wei	羌中大豪，数与姜维相应
+f00e23ab	Baekgo	伯固
+dbc36c8a	King Sindae of Goguryeo	高句丽新大王
+71b67d5b	Nammu	男武
+23980559	King Gogukcheon of Goguryeo; he led his finest horse to break the troops of Liaodong, and raised Eul Paso to chief minister	高句丽故国川王，亲率精骑破辽东兵，举乙巴素为相
+121f929a	Balgi	拔奇
+51f892f1	Nammu's younger brother, passed over for the throne though he was the elder; in his anger he fled to the Gongsun of Liaodong	男武之弟，长而不得立，怨而奔辽东公孙氏
+12ceb4c1	Yeonu	延优
+fdbdf5ce	King Sansang of Goguryeo, called Iimo in the Records; he moved the capital to Hwando	高句丽山上王，《三国志》作伊夷模，徙都丸都
+2f29193c	Eul Paso	乙巴素
+9dcf7735	Raised from the fields by King Gogukcheon to be chief minister; under him government grew clear	出于田间，故国川王举为国相，政教大明
+dd3c4136	Wigung	位宫
+da0b2616	King Dongcheon of Goguryeo, born with his eyes open; a fine rider and archer who raided Xi'anping again and again, until Guanqiu Jian broke him	高句丽东川王，生而能视，善射猎，数寇西安平，为毌丘俭所破
+bae77467	Wigutae	尉仇台
+d2e2fd49	King of Buyeo, who leaned on Liaodong; Gongsun Du gave him a daughter of his house	夫余王，附于辽东，公孙度以宗女妻之
+284b47d5	Ganwigeo	简位居
+f382c004	King of Buyeo after Wigutae	夫余王，尉仇台之后
+be7eb146	Maryeo	麻余
+cbadffcf	A natural son of Ganwigeo, raised to the throne by the chiefs together	简位居庶子，诸加共立为王
+f36979fa	Yiduoza	壹多杂
+099439d7	King of Rear Jushi, seated at Lai; Wei named him Palace Attendant and Grand Commandant	车师后部王，治于赖城；魏赐其守魏侍中，号大都尉
+78829304	Of the Bai line; his name is not recorded in the histories	白氏；名字史书不载
+d5fb8a44	An Guo	安国
+bb754ec9	King of Khotan; in 175 he fell on Jumi, broke it, and killed its king	于阗王，熹平四年攻拘弥，大破之，杀其王
+40190f56	Shan Xi	山习
+e0fb434e	King of Khotan, who sent fine horses to Wei	于阗王，遣使献名马于魏
+6c7f322e	Hede	和得
+d4ebd8a8	In 168 he shot the King of Kashgar on a hunt and took his throne; thirty thousand men from Liang besieged Zhenzhong for forty days and could not take it	建宁元年于猎中射杀疏勒王，自立为王；凉州发兵三万攻桢中城，四十余日不能下

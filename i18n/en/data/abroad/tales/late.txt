@@ -1,0 +1,461 @@
+03f8268a	The Guard and Alexander	近卫军与亚历山大
+dee40b99	The emperor worships the sun god of Emesa. The god's black stone has been brought to Rome, and senators are required to attend its rites, to the displeasure of the Guard and the Senate. The emperor's cousin Alexander, thirteen years old and well educated, has the support of the Praetorians.	皇帝尊奉埃米萨的太阳神，将黑石神像迎入罗马，并要求元老参加祭祀，近卫军与元老院均有不满。其表弟亚历山大年十三岁，受过良好教育，近卫军倾向于拥立他。
+296f6059	Raise Alexander to the throne	拥立亚历山大
+c17d203a	His mother Julia Mamaea moves into the palace and takes part in government	其母尤利娅·玛麦娅随之入宫，参与朝政
+c6c7651c	Reward the Guard; {0} remains on the throne	厚赏近卫军，{0}继续在位
+fb496714	Put the jurist Ulpian in charge of the government	由法学家乌尔比安主持政务
+d457af3b	Government by Jurists	法学家主政
+22a56edb	The Persian Embassy	波斯使团
+509b61cf	The king of Persia has sent four hundred envoys, chosen for their height, richly dressed and armed with bows. They demand that Rome give up Syria and all of Asia, on the ground that these lands belonged to the empire of Cyrus. According to Herodian, the embassy was meant to intimidate.	波斯王遣四百名使者来见，皆选身材高大者，衣饰华贵，携带弓箭。使者要求罗马退出叙利亚与整个亚细亚，理由是这些地区曾属居鲁士所建的帝国。据赫罗狄安记载，此举意在示威。
+32c94a9c	Confiscate their goods and settle them as farmers in Phrygia	没收其财物，遣往弗里吉亚务农
+ebdfad90	Advance on Ctesiphon in three columns	分三路进攻泰西封
+25bb3968	Eastern Expeditionary Army	东征军团
+eac56bab	Advance in Three Columns	三路东征
+bf8fb75f	Send the envoys back with gifts and ask that the border be kept	礼送使团，请求维持边界
+f2c378d5	Mutiny on the Rhine	莱茵军兵变
+647fc92e	The emperor intends to buy peace from the Germans, which the army regards as weakness. The newly raised Pannonian troops have proclaimed their Thracian commander Maximinus emperor and are marching on the imperial tent. The emperor and his mother are both in the camp.	皇帝打算以金钱换取日耳曼人退兵，军中视为示弱。新募的潘诺尼亚士兵拥立色雷斯出身的将领马克西米努斯，向皇帝营帐进发。皇帝与其母均在军中。
+dc240880	Maximinus takes the throne	马克西米努斯即位
+7802ed70	Soldier Emperor	军人皇帝
+c96b6e57	Promise double pay and calm the army	许以双倍军饷，安抚军队
+f884d261	Break camp and march against the Germans	拔营出征日耳曼
+35183ba6	Across the Rhine	渡过莱茵
+38081079	The Year of the Six Emperors	六帝之年
+f61cfae1	Landowners in Africa killed a tax official and proclaimed the governor Gordian, a man of about eighty, who fell together with his son some twenty days later. The Senate then chose Pupienus and Balbinus as emperors and made Gordian's thirteen-year-old grandson Caesar. Maximinus has marched on Italy and is besieging Aquileia without success, and his army is short of food.	阿非利加的地主杀死税吏，拥立年约八十的总督戈尔迪安，其父子二十余日后败亡。元老院另立普皮恩努斯与巴尔比努斯，以年十三岁的戈尔迪安之孙为恺撒。马克西米努斯回师意大利，围攻阿奎莱亚，久攻不下，军中缺粮。
+f70fbc89	Maximinus is killed by the troops, and power passes in the end to Philip	马克西米努斯死于兵变，菲利普取得政权
+c9133809	Maximinus takes Aquileia	马克西米努斯攻下阿奎莱亚
+3e6e8bd7	Iron Rule	铁腕统治
+aedfcfec	The Senate pays off both armies and chooses Philip	元老院出资遣散两军，推举菲利普
+b1563a70	The Millennium of Rome	罗马建城千年
+5abc6bb9	By Varro's reckoning, Rome is a thousand years old this year. Secular games are planned, and thirty-two elephants, ten elk, sixty lions, ten giraffes and a rhinoceros have been gathered. Treasury officials point out that the cost would cover half a year's pay for the Danube legions.	按瓦罗的推算，今年为罗马建城一千年。官府拟举办百年大祭与竞技，已备有象三十二头、麋鹿十头、狮六十头、长颈鹿十头与犀牛一头。财政官员指出，所需费用可供多瑙军团半年军饷。
+d6dab99a	Hold the games on the full scale	按全部规模举办
+10cb0fa1	Hold them on a smaller scale	缩减规模举办
+b9ad3d84	Give the money to the legions	费用改拨军团
+8bbc6e0f	The Danube Legions Proclaim Decius	多瑙军团拥立德西乌斯
+a05edc04	The Danube legions mutinied, and the senator Decius was sent to restore order, after advising the emperor to choose someone else. On arrival the troops forced the title of emperor on him. Decius has written to Rome promising to lay it down on his return.	多瑙军团哗变，元老德西乌斯奉命前往安抚，行前曾劝皇帝另派他人。到任后，军队强行拥立德西乌斯为皇帝。德西乌斯致信罗马，表示返回后即放弃帝号。
+b5da10d4	The letter is not believed, and Decius takes the throne by force	书信未获信任，德西乌斯率军夺取帝位
+d040c4a5	Danube Legions	多瑙军团
+d7a9c03c	Accept the explanation and make him co-emperor	接受其说明，立为共治者
+e4fd198b	Joint Emperors	两帝共治
+d8f5db89	Send someone else, with a donative for the troops	改派他人前往，并发放赏金
+d4fccf27	The Battle of Abritus	阿布里图斯之战
+6aa58a0c	The Goths have sacked Philippopolis and are withdrawing north with captives and plunder. Decius has caught up with them at Abritus, where his son has been killed by an arrow. The Goths are drawn up in three divisions, the third behind a marsh.	哥特人攻破菲利普波利斯，携俘虏与财物北返。德西乌斯率军追至阿布里图斯，其子在交战中中箭身亡。哥特人分为三队，第三队部署于沼泽之后。
+8f6e7e0f	Order the attack	下令进攻
+e8197d78	The emperor is killed in the marsh, and his body is never found	皇帝战死于沼泽之中，遗体未能寻获
+e1933630	Halt and wait for the water to go down	停止追击，等待水退
+a457d95a	Holding Position	持重不进
+275ca060	Let them leave with their captives and pay a yearly subsidy	准其携俘离去，每年给予岁金
+e3cf28b3	The Plague of Cyprian	居普良瘟疫
+9bd5e9dd	A plague has come from Ethiopia through Egypt and is spreading across the empire. Its victims suffer from red eyes, vomiting and gangrene. According to Bishop Dionysius, Alexandria now has fewer people between fourteen and eighty than it once had between forty and seventy.	疫病自埃塞俄比亚传入埃及，随后蔓延全国，患者目赤、呕泻、肢体坏疽。据主教狄奥尼修斯记载，亚历山大城中十四岁至八十岁的人数，已不及往年四十岁至七十岁的人数。
+50fa7b8b	Open the public granaries and pay for burials	开放公仓，出资安葬死者
+65eba7d9	Order sacrifices to the gods throughout the empire and punish those who refuse	命全国向诸神献祭，拒绝者治罪
+6142b0ea	Allow the churches to care for the sick	准许教会照料病人
+bc22bc7b	Valerian and Gallienus	瓦勒良父子共治
+11a8cf50	Persia is attacking in the east, and the Rhine and Danube frontiers are under threat at the same time. The senator Valerian, now about sixty, proposes that the empire be divided, with himself ruling the east and his son Gallienus the west.	波斯人进攻东方，莱茵与多瑙防线同时告急。元老瓦勒良年约六十，主张帝国分地治理，由自己统治东方，其子加里恩努斯统治西方。
+a8ea5726	Divide the empire in this way	按此分治
+7be886bc	Joint Rule of Father and Son	父子共治
+1b8cfb81	Choose Gallienus alone and have him form a cavalry corps	仅立加里恩努斯，由其组建骑兵
+e6a81d61	Mobile Cavalry	机动骑兵
+f9e83ef5	{0} continues to rule alone	{0}继续独自统治
+49e4fc9b	The Siege of Edessa	埃德萨之围
+a4fb76b3	Valerian has marched to relieve Edessa, but plague has broken out in the army and greatly reduced its strength. Shapur of Persia proposes that the two rulers meet in person, each with only a few attendants.	瓦勒良率军救援埃德萨，军中瘟疫流行，兵力大减。波斯王沙普尔提议两位君主当面会谈，双方仅带少数随员。
+8e6ea803	Attend in person, and be taken prisoner	亲自赴会，为波斯所俘
+20c885cb	Send a representative and withdraw the army by night	派代表会谈，大军连夜后撤
+6ca496d5	Army Preserved	保全主力
+23e266b3	Refuse the meeting and give battle	拒绝会谈，出营决战
+33bd2925	Battle of Edessa	埃德萨会战
+c89452b6	Aurelian, Commander of Cavalry	骑兵统帅奥勒良
+2a7416b4	Aurelian rose from the ranks and is known for strict discipline; the soldiers' nickname for him is “Hand on Hilt.” Gaul and Palmyra have broken away, dividing the empire into three, and the Danube legions want Aurelian as emperor.	奥勒良出身行伍，治军极严，士兵称之为“手按剑柄”。此时高卢与帕尔米拉先后自立，帝国一分为三，多瑙军团主张拥立奥勒良。
+90012986	Proclaim Aurelian emperor	拥立奥勒良
+07bd8fb5	Armored Cavalry	铁甲骑兵
+0108672e	Restorer of the World	世界光复者
+73098ec4	Appoint him commander in the east	任命为东方统帅
+aa0cde5f	Commander in the East	东方统帅
+7b533a28	Give him no high command	不予重用
+aff63603	The Aurelian Wall	奥勒良城墙
+3e426574	Rome has built no new walls in the centuries since the Servian Wall. The Germans have lately reached deep into Italy, and Aurelian has ordered a wall about nineteen kilometers long around the city. The work falls to the city guilds, and houses, tombs and aqueducts along the line are built into it.	罗马自塞维安城墙以来，数百年未筑新墙。日耳曼人近年深入意大利，奥勒良下令环城修筑全长约十九公里的城墙，由城中行会承担工程，沿线的房屋、陵墓与水渠均并入墙体。
+e4cdc185	Build the whole circuit	全线修筑
+b52c376b	Build only the gates and towers	仅修筑城门与塔楼
+5aec83cc	Gates and Towers	城门与塔楼
+600137bd	Cancel the work and strengthen the Danube instead	停止工程，经费用于多瑙河防线
+15d6d0f5	The Lands of Cyrus	居鲁士故土
+6add645a	{0} claims the inheritance of Cyrus and Darius and has had a map of the old empire drawn. The priest Tansar points out that about half of it now consists of Roman provinces.	{0}宣称继承居鲁士与大流士的帝国，命人绘制旧时疆域图。祭司坦萨尔指出，图中约有一半地区现属罗马行省。
+9ee9d3b3	Demand their return, and go to war if refused	遣使索要，被拒即出兵
+89409a28	Take Nisibis and Carrhae first	先取尼西比斯与卡雷
+c4ac0029	Press no claim for now and leave it to the next generation	暂不提出要求，留待后继者
+bf4cf602	The Traitor in Hatra	哈特拉的内应
+74030bff	Hatra is strongly fortified and held out against both Trajan and Severus. According to Arab historians, the daughter of its ruler secretly offered Shapur during the siege to open a gate, on condition of marriage.	哈特拉城防坚固，曾先后击退图拉真与塞维鲁的进攻。据阿拉伯史家记载，城主之女在围城期间暗通沙普尔，愿意打开城门，条件是与其成婚。
+dddbb119	Accept and enter the city by night	接受条件，夜间入城
+765fead3	Enter the city, then execute her for betraying her father	入城之后，以叛父之罪将其处死
+4750d960	Send her back and continue the siege	将其送还，继续攻城
+241920b1	Siege Corps	攻城营
+d29ff746	The Crowning of Shapur	沙普尔受冠
+27e5516a	Ardashir is now old and plans to crown Shapur as co-ruler during his own lifetime, with coins bearing the portraits of father and son together.	阿尔达希尔年事已高，拟在生前为沙普尔加冕，立为共治者，并在钱币上同铸父子肖像。
+3ff0f546	Crown him at once and strike the coins	立即加冕，同铸钱币
+3c284403	Two Generations of Rule	两代共治
+abbd4811	Wait another year	推迟一年
+7f1b537a	The Heir in Training	储君习政
+fcfb082b	First obtain the consent of the seven great houses	先征得七大家族同意
+7ba390df	The Audience of Mani	摩尼觐见
+708b6d9a	Mani has been received by Shapur and has presented the Shabuhragan, which explains the world by the two principles of light and darkness. Mani claims to be the last prophet, after Zoroaster, the Buddha and Jesus. The high priest Kartir objects.	摩尼觐见沙普尔，进呈所著《沙普拉甘》，以光明与黑暗二元解释世界，自称继琐罗亚斯德、佛陀与耶稣之后的最后一位先知。大祭司卡尔提尔表示反对。
+b7c326d7	Allow him to preach throughout the realm and travel with the court	准许在全国传教，并随驾同行
+6c970448	Religion of Light	光明之教
+5cec3d6d	Hear him out but forbid preaching	听取其说，不准传教
+f3244e3d	Execute him, as the high priest advises	依大祭司之议将其处死
+f4e49cb1	The Peace of Misiche	米西赫和约
+354b0d5c	The Romans have been defeated at Misiche. Their emperor died about the time of the battle, and accounts of the cause differ. The new emperor is anxious to return home and offers five hundred thousand denarii for peace.	罗马军在米西赫战败，皇帝死于此役前后，死因诸说不一。新即位的皇帝急于回国，遣使求和，愿付赎金五十万第纳尔。
+2da75459	Take the money and rename Misiche “Victorious Is Shapur”	接受赔款，将米西赫改名为“沙普尔必胜”
+aa17d3c0	Take the money and require Rome to leave Armenia	接受赔款，并要求罗马退出亚美尼亚
+0c18a0f2	Refuse and march into Syria	拒绝议和，进军叙利亚
+77922eb2	The Surprise of Antioch	突袭安条克
+d97bec7a	According to Ammianus, the people of Antioch were at the theater when the Persians arrived and noticed nothing until archers had occupied the heights above.	据阿米阿努斯记载，波斯军抵达安条克时，城中居民正在剧场观剧，直到弓箭手占据附近山顶才有所察觉。
+86ced20e	Take the city before it can prepare	趁其不备，夺取全城
+33b4578b	Carry off only the craftsmen and performers	仅迁走工匠与伶人
+bd4da792	Make a show of force and withdraw	展示兵力后撤军
+2e111742	The Captives' Dam	俘虏筑坝
+4de9abb1	The Roman prisoners include many craftsmen and engineers. {0} plans a dam on the Karun that will also serve as a bridge, for irrigation and traffic. Later legend says that the captive Roman emperor took part in the work.	罗马战俘中有大量工匠与工程兵。{0}计划在卡伦河上修建一座兼作桥梁的水坝，用于灌溉与通行。据后世传说，被俘的罗马皇帝亦参与此项工程。
+3c597332	Build the dam and a new city	修筑水坝，并建新城
+fb310df3	Caesar's Dam	凯撒坝
+b7819920	Settle them at Gundeshapur to teach and practice medicine	安置于冈迪沙普尔，从事教学与医疗
+a93ff674	Gundeshapur	冈迪沙普尔
+fe707631	Enroll the best fighters in the army	选拔善战者编入军队
+58ded32b	Captive Regiment	降军
+0e250266	The Inscription of Kartir	卡尔提尔铭文
+12453396	The high priest Kartir asks to carve an inscription beside the reliefs of former kings. It would record the founding of sacred fires in every province and the suppression of Jews, Buddhists, Brahmans, Christians and Manichaeans.	大祭司卡尔提尔请求在先王的石壁浮雕旁刻写铭文，记述在各省设立圣火，以及取缔犹太人、沙门、婆罗门、基督徒与摩尼教徒的经过。
+26da57c4	Allow it and support the suppression	准许刻写，并支持取缔异教
+6c90b3ed	One Sacred Fire	圣火独尊
+d13782ef	Allow it, but forbid expulsions	准许刻写，但不得驱逐异教徒
+9f6c82a6	Refuse the request	拒绝其请求
+da5e2a78	The Kushanshah	贵霜沙
+1f50a8bd	The commander of Lanshi offers to submit and asks whether the coinage will be changed. {0} agrees to keep the Kushan design, with the Persian king on the front and Shiva and the bull still on the back.	蓝氏城守将表示愿意归附，并询问钱币式样是否更改。{0}答应保留贵霜旧式，正面铸波斯王像，背面仍铸湿婆与牛。
+dfa57a01	Make a prince Kushanshah and march east	立一位王子为贵霜沙，出兵东方
+86155a45	Eastern Campaign	东征
+3600be49	Win them over with money	出资招抚
+ba2f6fe8	Leave the east as it is	维持东方现状
+82b9caca	The Last Years of the Parthian Kingdom	安息末年
+6db2a9f8	{0} continues to strike coins as king of Parthia, but many provinces no longer use them. Only four of the seven great houses have answered the summons; the other three have sent gifts and apologies.	{0}继续以安息王的名义铸钱，但许多省份已不再使用。七大家族中仅四家应召前来，其余三家送礼致歉。
+e71a7adb	Fight on with the four houses	集合四家之兵再战
+b8f570c8	Army of the Great Houses	诸侯联军
+62362523	Ask the king's kin in Armenia for troops	请求亚美尼亚的同族出兵
+4ca2751d	Armenian Cavalry	亚美尼亚骑兵
+a628e0d1	Withdraw to the mountains	退守山地
+0a6ebd71	Holding the Mountains	据守山地
+ee2745e9	The Last Arsacid King	安息王族仅存者
+840e5aaf	The Arsacids have lost both Ctesiphon and Nisa, and {0} is the only king of the house still reigning. Exiled nobles are arriving and asking for a war of revenge.	安息王族已失去泰西封与尼萨，阿尔萨息家族中在位的国王仅余{0}一人。流亡贵族陆续到来，请求出兵复仇。
+5ee245ef	Go to war with Persia	出兵讨伐波斯
+6a69fbfe	Exiled Knights	流亡骑士
+c980bca2	Take in the exiles but do not go to war	收留流亡者，不出兵
+2224e334	Write to Rome for help	致信罗马请求援助
+3ad4e46b	Roman Arms	罗马军械
+e29ff5c0	The Plot of Anak	阿纳克之谋
+af5f2dc6	Anak came as a refugee, claiming to have quarreled with the king of Persia, and has been allowed to hunt with {0}. Armenian histories record that Anak was in fact sent by the Persian king to carry out an assassination.	阿纳克自称与波斯王结怨，前来投奔，获准随{0}出猎。据亚美尼亚史书记载，其人实受波斯王指使，图谋行刺。
+98ea6d4a	The guards intervene in time	侍卫及时制止
+fe54058e	The king is badly wounded, and the prince is taken to Rome	国王重伤，王子被送往罗马
+800309f1	Prince's Guard	王子卫队
+fc5b2ab0	Warned in advance, the king tightens security	事先得报，加强戒备
+9f20ce39	The Roman Garrison at Hatra	罗马军驻防哈特拉
+acf2e526	Rome has sent a cohort to help defend the city. Hatra once drove off Trajan and Severus; now Roman troops are quartered inside and have set up Latin inscriptions in the temple of the Sun.	罗马派一个大队协助守城。哈特拉曾先后击退图拉真与塞维鲁，如今罗马军驻入城中，并在太阳神庙立拉丁文石碑。
+67f9d4cd	Give them the west gate to defend	交由其防守西门
+0edacc9a	Roman Cohort	罗马大队
+91850f2f	Let them hold the west gate, but keep the keys	准其防守西门，钥匙自行保管
+b2abf925	Ask them to leave	请其撤离
+2531c679	The Siege of Hatra	哈特拉之围
+028b3682	The Persians have besieged the city for nearly a year. Water and arrows are still sufficient. Attendants report that the daughter of {0} has several times signaled to the enemy from the northwest tower and that the keys to the gate have been moved.	波斯军围城将近一年，城中水源与箭矢尚足。侍从报告，{0}之女多次在西北塔楼与城外联络，城门钥匙亦有人动过。
+f1316bbf	Change the locks without comment	更换门锁，不予声张
+d6690a94	Gates Secured	严守城门
+a8bbfeda	Assemble the people and reaffirm the defense	召集军民，重申坚守之志
+3c2e35e6	Holding Alone	坚守孤城
+991a1d27	Send her out to negotiate	命其出城议和
+8a5ff970	Rome Confirms the King of Edessa	罗马册封埃德萨王
+ca615651	The Roman emperor has confirmed the royal house of Edessa on its throne, granted the king consular rank and allowed him to go on striking coins. Edessa lies between Rome and Persia, and both powers want it to take a side.	罗马皇帝承认埃德萨王族的王位，授国王以执政官衔，并准许继续铸钱。埃德萨地处罗马与波斯之间，两国均要求其表明立场。
+3c91f4d2	Pay tribute to both powers	向两国纳贡
+6dd676fb	Repair the walls while the two are at war	趁两国交战，修缮城墙
+3a77120a	Walls of Edessa	埃德萨城墙
+2985b43d	Have the disciples of Bardaisan write a history of the kingdom	命巴尔代桑的门人编修国史
+520d287a	The Raid on Histria	袭击希斯特里亚
+c6a0aeb9	Histria, a Greek city near the mouth of the Danube, has newly repaired walls but few defenders. Rome has had six emperors within a year, and the frontier is poorly guarded.	多瑙河口的希腊城市希斯特里亚城墙新修，守军不多。罗马此时一年之内六帝相继，边防松弛。
+ea29b6c6	Storm the city	攻入城中
+a23678d9	Surround it and demand a yearly payment	围城索取岁金
+3dab31a3	Attack the Carpi first	先进攻卡尔皮人
+bbb9b7e0	Cniva Crosses the Danube	克尼瓦渡河
+827a5bb0	Cniva proposes crossing the Danube in several columns, pushing deep into the Balkans and attacking cities such as Philippopolis. The army can use the roads that the Romans have built.	克尼瓦主张分兵数路渡过多瑙河，深入巴尔干内地，进攻菲利普波利斯等城。沿途可利用罗马人修筑的道路。
+7e1c88f2	Cross in several columns	分兵数路渡河
+b4892c53	Army of the Crossing	渡河大军
+ec9b670e	Cross in one column, plunder and withdraw	一路渡河，掠取财物后撤回
+8c9e59ff	Do not cross this year	今年不渡河
+9c8b7b08	Ambush in the Marsh	沼泽设伏
+f3d9d0c3	The Roman emperor is leading the pursuit in person. Cniva has divided the army into three. The first two divisions are to feign retreat, while the third waits behind a marsh to draw the enemy in.	罗马皇帝亲率大军追击。克尼瓦将部众分为三队，前两队佯败后撤，第三队部署于沼泽之后，准备诱敌深入。
+630d56e6	Lure the enemy into the marsh	诱敌进入沼泽
+3470072d	Battle of the Marsh	沼泽之战
+5949dff5	Warn the enemy of the marsh and use it to make peace	告知对方前有沼泽，借此议和
+61a139ab	Meet them head-on with the first two divisions	以前两队正面迎战
+8881883a	Open Battle	正面对阵
+0b8b05ec	The Goths Cross the Black Sea	哥特人渡黑海
+3dd53217	The people of the northern shore are willing to lend ships and crews. Trapezus has strong walls and a doubled garrison, but according to Zosimus the soldiers neglect their duties and spend their days drinking.	黑海北岸的居民愿意出借船只与水手。特拉布宗城墙坚固，守军亦增加一倍，但据佐西莫斯记载，守军疏于戒备，终日饮酒。
+9b3dfe9d	Scale the walls at night with tree trunks	夜间以树干攀城
+4991441f	Seize only the ships in the harbor	仅夺取港中船只
+0db96a08	Black Sea Raiders	黑海海盗
+d85dc620	Bring back the captured clergy and hear them preach	带回被俘的教士，听其讲道
+0b516aa4	Gothic Christians	哥特基督徒
+561a7d58	The Goths Ask for Ships	哥特人借船
+9a7e3e99	The Goths ask for ships to raid the Roman coasts and promise a tenth of the spoils. The royal house has long guarded the northern shore of the Black Sea for Rome, but the Goths are already encamped outside the city of {0}.	哥特人请求借用船只，渡海劫掠罗马沿岸，许以一成所得。王室历来为罗马守卫黑海北岸，而哥特人的营帐已驻扎于{0}的城外。
+ecb5c5a8	Lend the ships	借给船只
+cdb82296	Lend only the oldest ships	仅借出破旧船只
+d8a82fef	Refuse and scuttle the ships	凿沉船只，拒绝出借
+68c12de2	The Alemannic Confederation	阿勒曼尼联盟
+282201ee	The tribes have met and agreed on a common name, the Alemanni. The historian Asinius Quadratus explains it as “all men,” meaning that the league is made up of many peoples.	诸部会盟，商定以“阿勒曼尼”为共同名号。据史家阿西尼乌斯·夸德拉图斯解释，此名意为“所有的人”，表示联盟由多个部族组成。
+c3b410e2	Cross the frontier wall together	共同越过界墙
+726d1ab3	All Men	所有的人
+2275c4ba	Train cavalry first	先编练骑兵
+2713f209	Forest Cavalry	林地骑兵
+e1de6070	Send men to serve with the Romans and learn their methods	派人加入罗马军队，学习战法
+ecf775b9	Chrocus Turns to Gaul	克罗库斯进兵高卢
+14762a09	According to Gregory of Tours, the mother of the Alemannic king Chrocus advised that whoever cannot build better than earlier men should destroy what they built. Chrocus now proposes to march into Gaul and pull down its cities.	据图尔的格列高利记载，阿勒曼尼王克罗库斯之母认为，若不能建造胜过前人的建筑，便应毁去前人所建。克罗库斯据此主张进兵高卢，摧毁其城市。
+766fc49c	March into Gaul and destroy its cities	进兵高卢，摧毁城市
+cf36537f	Take only plunder and bring home stone columns	仅取财物，运回石柱
+be225995	Stone Hall of the King	石砌王厅
+0b738a73	Rome Abandons the Limes	罗马放弃界墙
+faa9c9a3	Roman troops have left the frontier wall between the Rhine and the upper Danube, and the watchtowers stand empty. The fields and ditches south of the wall are intact, and most of the inhabitants have gone.	罗马军撤离莱茵河与多瑙河上游之间的界墙，哨塔已无人驻守。界墙以南的田地与沟渠保存完好，居民多已离去。
+dc70c787	Move in and farm the land	迁入垦种
+5d380887	Fields South of the Wall	界墙以南的田地
+1423deee	Pull down the towers for their stone	拆除哨塔，取用石料
+8f87fb0a	Demand payment from Rome for staying out	以不迁入为条件，向罗马索款
+2e372a89	The Marriage of Pipa	皮帕联姻
+d913079a	The Roman emperor Gallienus asks for Pipa, the king's daughter, and offers part of Upper Pannonia in return. The Romans have not said whether she would be a wife or a concubine.	罗马皇帝加里恩努斯求娶国王之女皮帕，并愿以上潘诺尼亚部分土地相赠。罗马方面未说明其名分是正妻还是侧室。
+2878127e	Agree, with the grant of land recorded in bronze	应允，土地须以铜牌为凭
+5e806558	Agree, on condition that the emperor comes in person	应允，但须皇帝亲自迎娶
+c336a2dd	Refuse, since her status is unclear	以名分不明为由拒绝
+73eadc40	King of the Great Yuezhi, Friend of Wei	亲魏大月氏王
+837d904f	The envoys have returned after nearly two years with a gold seal from Luoyang reading “King of the Great Yuezhi, Friend of Wei.” Some at court hold that a title granted by a foreign state is beneath the crown. The decision rests with {0}.	使者往返将近两年，自洛阳带回金印，印文为“亲魏大月氏王”。部分朝臣认为受他国册封有损国体，请{0}裁定。
+14ae0c34	Accept the title and make it known to the Persians	接受册封，并告知波斯
+62a6be23	Accept and ask for more silk	接受册封，请求加赐丝绸
+07aced4e	Return the seal, with the gift of a lion	退还金印，回赠狮子一头
+bc6c77b8	The Coins of the Kushanshahs	贵霜沙钱币
+cd961fed	Merchants have brought new coins from Lanshi. The design is still Kushan, with Shiva and the bull on the back, but the king named on them is a Persian. The lands along the Oxus have evidently passed under Persian rule.	商人自蓝氏城带回新铸钱币，式样沿用贵霜旧制，背面仍为湿婆与牛，但王名已改为波斯人。阿姆河一带应已归波斯统治。
+17421385	March to recover the cities on the Oxus	出兵收复阿姆河诸城
+7bc4ac5c	Army of the Yabghus	翕侯联军
+8d0c62ac	Hold the Khyber Pass	防守开伯尔山口
+46849a6d	Defense of the Passes	山口防线
+e7d655b2	Compete by raising the purity of our own gold coins	提高本国金币成色，与之竞争
+3e9c53a9	Full-weight Gold Coins	足色金币
+3b140ee4	The Ganges Lands Break Away	恒河诸地自立
+1420db9c	The governor of Mathura has stopped sending reports. The Yaudheyas strike coins reading “Victory to the Yaudheyas,” and the king of Kaushambi is collecting taxes inside the border. Kushan rule on the Ganges now exists only in name.	秣菟罗总督停止呈送公文，约德亚人自行铸币，铭文为“约德亚人胜利”，憍赏弥国王开始在边界以内征税。贵霜对恒河流域的统治已名存实亡。
+2ff06d23	Give up the Ganges and reorganize what remains	放弃恒河，整顿其余疆土
+c03b52af	Leaner Administration	精简军政
+ffedf5a4	Lead a campaign to the Ganges	亲征恒河
+d18e654e	Ganges Expedition	恒河远征
+69dbfd49	Marry into the royal houses of the Ganges	与恒河诸国联姻
+72113393	The Horse Sacrifice of Chamtamula	商多牟罗的马祭
+4d69c06c	Chamtamula is holding the horse sacrifice, and the horse has passed the hill of Nagarjuna and two of our cities. By custom, stopping the horse is a declaration of war, and letting it pass is recognition of its owner's sovereignty.	商多牟罗举行马祭，放马巡行，经过龙树山与两座隶属本国的城池。依照惯例，阻拦者视为宣战，不加阻拦则视为承认其主权。
+6f0e88fc	Stop the horse	拦截祭马
+992a372f	Horse Sacrifice Defied	拒认马祭
+f852475a	Let it pass and recognize Chamtamula as king in the east	不加阻拦，承认其为东方之主
+36dcea43	Send a mare as a token of goodwill	赠送母马，以示通好
+510f5cd6	The Abhira Inscription	阿毗罗王铭文
+30559728	A new inscription in the caves of Nashik records a gift of medicines for the monks and is dated by the regnal years of “King Ishvarasena.” Ishvarasena has taken the royal title and a calendar of his own without any grant from the crown.	纳西克石窟新刻铭文，记载为僧众捐资购药之事，以“伊湿伐罗犀那王”的在位年号纪年。此人未经册封而自称王号，并自行改元。
+b36fd395	March on Nashik and demand its removal	出兵纳西克，要求撤除铭文
+2bdcc770	Continue the endowment and take no action	照常布施，不予追究
+9b44e6a3	Appoint him great satrap	封为大总督
+0cebe465	The New Era of Ishvaradatta	自在授改元
+7d5422ce	The great satraps have always dated their coins by the Saka era, now in about its 158th year. The coins of Ishvaradatta read “year one” and “year two” instead, a sign that he intends to rule in his own right.	塞种大总督历来在钱币上以塞种纪元纪年，时值第一百五十八年前后。自在授所铸钱币改题“元年”“二年”，不再沿用塞种纪元，显示其有意自立。
+7e38fd3e	Ishvaradatta takes power and keeps the new era	自在授即位，沿用新纪年
+f892db00	Put down Ishvaradatta and restore the old era	讨平自在授，恢复旧纪年
+00c9e529	Let both coinages circulate	准许两种钱币同时流通
+ff2281a8	Dual Coinage	两种钱币
+097483ec	The Abdication of Sanghabodhi	僧伽菩提让位
+6bf1a7a9	Sanghabodhi, a devout Buddhist, refused to have men killed in war and gave up the throne when a kinsman rose in arms. He is now in the forest with a thousand pieces of gold on his head. The Mahavamsa relates that he offered his head to a poor man who had shared a meal with him.	僧伽菩提笃信佛教，不愿因战事杀生，在同族起兵时弃位入林，首级被悬赏千金。据《大史》记载，其人愿将首级赠与一名曾分食于己的贫者。
+f34c85ae	Bury him with honor and support the Sangha	厚葬，并礼敬僧团
+e92031bd	King Sanghabodhi	僧伽菩提王
+7075b8c0	Send men into the forest to bring him back	遣人入林，迎其归来
+ab375156	Withdraw the reward and divide the island between the two	撤销悬赏，两人分治全岛
+dc0fd364	The Kalabhras	卡拉布拉人
+5b35f5d9	A people known as the Kalabhras have come down from the hills into the plains. They recognize neither the land deeds of the Brahmans nor the authority of the old kings. Later writers call the period that followed a dark age.	一支称为卡拉布拉的部众自山地进入平原，不承认婆罗门的土地文书，亦不尊奉旧有王室。后世文献称此后一段时期为“黑暗时代”。
+80a78fe6	Drive them back by force	出兵驱逐
+d9243022	War on the Hill People	讨伐山地部众
+c6468880	Settle them on waste land	拨给荒地安置
+d8220722	New Settlers	新附农户
+fe588ee8	Recruit them as soldiers	招募为兵
+4c8be538	Hill Troops	山地兵
+d2e05cb4	The Embassy of Zhu Ying and Kang Tai	朱应与康泰来使
+08a29d92	Lü Dai, Inspector of Jiao Province, has sent Zhu Ying and Kang Tai to the countries of the southern seas, where they record the terrain, products and customs. They hope that Linyi will send tribute and submit as a vassal.	交州刺史吕岱派朱应、康泰出使海南诸国，沿途记录山川、物产与风俗。使者希望林邑入贡，并奉表称臣。
+b9ae2fbb	Send tribute and submit as a vassal	入贡称臣
+2755194d	Silk and iron are given in return	对方回赠丝绸与铁器
+5bd09ee6	Send tribute, but not as a vassal	入贡，不称臣
+0351964b	Keep the envoys for three years and help them complete their records	留使者三年，协助其完成记录
+8f1b9e3b	The Succession of Pham Hung	范熊继位
+94bf4b12	The line of Qu Lian has no male heir. Pham Hung, a grandson through a daughter, is a strong fighter and archer and on good terms with the king of Funan. Some ministers propose him as king.	区氏一系没有男嗣。区连的外孙范熊勇武善射，又与扶南王交好，部分大臣主张立为国王。
+41130e08	Make Pham Hung king	立范熊为王
+718206be	Sacrifice to his grandfather first, then enthrone him	先祭外祖，再行即位
+a5f46195	Choose another member of the Qu clan	另立区氏族人
+e14c9e54	Retainers of the Qu Clan	区氏旧部
+67eaa2bb	Battle Bay	古战湾
+b07e3735	The northern states are at war with one another, and Rinan is lightly defended. In Jiuzhen a woman named Zhao Yu, later known as Lady Trieu, has risen in revolt and asks Linyi to attack at the same time.	中原诸国交战，无暇南顾，日南守备空虚。九真女子赵妪起兵反抗，遣使约请林邑同时进攻。
+18a5eb54	Agree to attack together	约期同时进攻
+d89ef924	Elephant Corps	象军
+c5e255cc	Attack from Two Sides	南北夹攻
+0518a12d	Advance only as far as Mount Heng	进军至横山为止
+7723548b	Send war elephants but no troops	赠送战象，不出兵
+7b1c164a	Musicians for Wu	扶南献乐人
+fb8d81cb	Fan Zhan plans an embassy to Wu with musicians, glass and aromatic woods. Having seized the throne, he hopes that the embassy will bring recognition abroad and increase trade by sea.	范旃拟遣使赴吴，进献乐人、琉璃与香木。其王位得自篡夺，有意借通使取得外国承认，并扩大海上贸易。
+06da0de7	Send the musicians	进献乐人
+ce886dc3	Sea Trade Route	海上商路
+7c53282c	Trade ivory for iron	以象牙换取铁器
+3ff7eaa6	Send no embassy for now	暂不遣使
+d9bf3782	The Revenge of Fan Chang	范长复仇
+9714b275	When Fan Man died, the infant Fan Chang was hidden among the common people. Now twenty years old, Fan Chang has gathered a band of fighters and plans to kill the usurper Fan Zhan to avenge his father.	范蔓死时，幼子范长尚在襁褓，被藏于民间，现年二十。范长结交国中壮士，图谋刺杀篡位的范旃，为父复仇。
+5d3694c1	The attempt succeeds, and Fan Chang takes the throne	行刺成功，范长取得王位
+f3b02183	The attempt fails, and Fan Chang is killed	行刺失败，范长被杀
+d33ec9eb	Both are killed in turn, and the general Fan Xun takes the throne	两人先后被杀，将军范寻即位
+e8ea308a	The order of the cloth	横幅之令
+df2c5b10	Kang Tai, an envoy from Wu, praises the country but remarks that it is improper for its men to go unclothed. King Fan Xun is considering an order that all men wear a length of cloth around the waist.	吴国使者康泰称赞扶南国土美好，唯认为男子不着衣有失体面。国王范寻考虑下令，命国中男子一律围着横幅。
+4753780b	Issue the edict	颁布此令
+0afcb289	Do not compel it, but exempt weavers from tax	不作强制，免除织布者赋税
+ff45410d	Queen of Wa, Friend of Wei	亲魏倭王
+1755c796	Nashime has returned from Luoyang. The Wei emperor has named the queen “Queen of Wa, Friend of Wei,” with a gold seal and purple ribbon, and has sent brocades, two five-foot swords and a hundred bronze mirrors, with orders that the gifts be shown to her people.	难升米自洛阳返回。魏帝封女王为“亲魏倭王”，授金印紫绶，并赐锦缎、五尺刀二口、铜镜百枚，诏书要求将赐物展示于国中。
+785c7c8e	Distribute the mirrors among the chiefdoms	将铜镜分赐诸国
+b3207d83	Store the mirrors and show only the seal	铜镜入库，仅展示金印
+2e1baa3c	Have craftsmen copy the mirrors	命工匠仿制铜镜
+b6edcf67	Copied Mirrors	仿制镜
+0415f32f	The Yellow Banner	黄幢与檄文
+f95d7ced	Saishi Uetsu went to Daifang Commandery to report the fighting with Kuna. The administrator has sent the officer Zhang Zheng back with an imperial edict, a yellow banner and a proclamation addressed to both sides.	载斯乌越前往带方郡，报告与狗奴国交战的情形。郡守派张政随同返回，带来诏书与黄幢，并作檄文告谕双方。
+1b910f2c	March under the yellow banner	奉黄幢出征
+5231cca8	Proclamation and Yellow Banner	檄文与黄幢
+1ae797d1	Ask Zhang Zheng to mediate in Kuna	请张政前往狗奴国劝和
+0d9a6a93	Place the banner in a shrine	将黄幢供奉于神社
+d90b2fbd	Embassy to Jin	遣使西晋
+e86b22f1	Travelers returning by sea report that Jin has replaced Wei and that the era name is now Taishi. Iyo is considering a new embassy with tribute.	渡海归来者报告，晋已代魏而立，年号泰始。壹与考虑再次遣使入贡。
+8fa884ad	Send twenty envoys with five thousand white pearls	遣使二十人，献白珠五千孔
+37af94a7	Send only a letter	仅致国书
+06599127	The Mediation of Zhang Zheng	张政劝和
+0e6c8db0	The Wei officer Zhang Zheng has arrived in Kuna and read out a proclamation calling for an end to the war with the queen's country. The party numbers only a few men and brings no troops.	魏国官员张政抵达狗奴国，宣读檄文，要求狗奴国与女王国停战。随行人员仅数人，未带军队。
+21e36b35	Receive the envoy courteously and continue the war	礼待使者，继续作战
+9fc91567	Cease fire for a year	停战一年
+1d595f5f	Ask for trade in iron	请求开放铁器贸易
+8c75dba9	The Battle of Sado	沙道之战
+caae494b	A Wa fleet lies off the mouth of the Sado and is preparing to land. Uro has studied the wind and proposes using it to burn the enemy ships.	倭人船队停泊于沙道海口，准备登陆。于老观察风势，提议乘风纵火，焚毁敌船。
+7bc6f9e5	Set fire to the ships with the wind	乘风纵火
+ff0b584e	Ships Burned	焚船
+c54eecd5	Wait until they land, then surround them	待其登陆后围歼
+7a5dd311	Take payment and let them leave	收取财物，准其离去
+fd370af4	Uro's Remark	于老失言
+acd73e0c	At a banquet for an envoy from Wa, Uro joked that the king of Wa would one day be made a salt worker and the queen a kitchen maid. The king of Wa was furious and has sent an army to demand satisfaction.	倭国使者来访，于老在席间戏称，早晚以倭王为盐奴，以王妃为厨婢。倭王闻讯大怒，遣将出兵问罪。
+41a32580	Uro goes to the Wa camp to take responsibility	于老亲赴倭营承担责任
+d3603087	The Wa burn Uro to death	于老被倭人处以火刑
+1c53a00e	Reject the demand and fight	拒绝问罪，出兵迎战
+221c26e7	Apologize and send a hundred shi of salt	赔礼，并赠盐一百石
+a207bde0	The Accession of Michu	味邹即位
+1de5db18	The king of the Seok clan has no son. Michu belongs to the Kim clan, whose founder is said to have been found in a golden box in the Rooster Forest, and is married to a king's daughter. Some at court propose Michu as king.	昔氏之王无子。金氏始祖相传得于鸡林金椟之中，其后裔味邹为王婿，朝中有人主张立为国王。
+88a9d0af	Choose Michu of the Kim clan	立金氏味邹
+0e348bfd	Three Royal Clans	三姓相承
+b4de43aa	Choose a distant kinsman of the Seok clan	立昔氏远支
+223c9f35	Let the Pak, Seok and Kim clans draw lots	由朴、昔、金三姓抽签决定
+7b74d5e0	The Raid on Lelang	袭取乐浪边民
+a915d513	Guanqiu Jian of Wei has attacked Goguryeo together with the troops of Lelang and Daifang, leaving Lelang poorly defended. Goi is considering a raid to carry off people from the border.	魏国毌丘俭与乐浪、带方两郡合兵进攻高句丽，乐浪防备空虚。古尔考虑乘机出兵，掠取边境居民。
+a2feea34	Attack in force and carry off the border people	大举出兵，迁走边民
+42013bff	Send a small party and withdraw before dawn	派小队袭扰，天明前撤回
+441daafc	Guard the border for them and take no one	代为守御，不取一人
+ddccacd0	The administrator writes to express thanks	太守得知后，致书道谢
+db51d4e8	The Offices of Baekje	百济官制
+7199b32b	Goi has created six ministers, the Jwapyeong, and sixteen ranks of office, distinguished by robes of purple, scarlet and blue. A proposed law would make officials who take bribes or steal repay three times the amount and bar them from office for life.	古尔设六佐平分掌政务，定官阶为十六品，以紫、绯、青三色服制区分高下。另拟法令，官员受贿及盗窃者赔偿三倍，终身禁锢。
+bbf2a2b7	Introduce the ranks and the law together	官制与法令同时颁行
+f6af8af8	Six Jwapyeong and Sixteen Ranks	六佐平十六品
+90d3d82f	Introduce the ranks first	先颁官制
+bc2c7085	Introduce the law first	先颁法令
+a068d5c7	The Battle of Giri Camp	崎离营之战
+06f3595a	Officials in Daifang intend to transfer eight chiefdoms of Jinhan to Lelang, and an error in translation has angered the Han. Sinbunhwal has attacked Giri camp, and Gong Zun, Administrator of Daifang, is marching against it.	带方官员拟将辰韩八国划归乐浪，译者转述有误，引起诸韩不满。臣濆沽国进攻崎离营，带方太守弓遵率兵前来。
+463fa81e	Join forces and fight	联合诸韩迎战
+f8967eed	Allied Han Army	诸韩联军
+1d7c6d21	Change the interpreter and negotiate again	更换译者，重新交涉
+1c082295	Keep the eight chiefdoms in return for more tribute in cloth	每年增贡布帛，换取保留八国
+f5ce4bf3	The Attack on Xi'anping	进攻西安平
+c9c3c17c	{0} earlier sent troops to help Wei against Gongsun Yuan. Since Liaodong passed to Wei, relations have cooled. Xi'anping, at the mouth of the Yalu, controls the route between Liaodong and Lelang.	{0}此前曾派兵协助魏国讨伐公孙渊。辽东归魏后，双方关系转冷。西安平位于鸭绿水口，控制辽东与乐浪之间的通道。
+4d3b9711	Take Xi'anping	攻取西安平
+fec89192	Estuary Cut Off	切断海口
+89eec891	Scout the border under cover of a hunt	以出猎为名，侦察边境
+217ebd3e	Send envoys to Luoyang for the New Year	遣使洛阳，朝贺正旦
+9bae91a0	The Fall of Hwando	丸都之役
+db3da683	The minister Deungnae repeatedly urged {0} not to make an enemy of Wei and, when ignored, starved himself to death. Guanqiu Jian has now taken Hwando. His troops have orders not to damage the minister's tomb, and the minister's family has been released.	大臣得来曾多次劝谏{0}不要与魏国为敌，未获采纳，绝食而死。如今毌丘俭攻破丸都，命军士不得毁坏得来之墓，并释放其妻子。
+47256256	Withdraw to Okjeo and leave a rearguard	退往沃沮，留兵断后
+7121eb82	Orderly Retreat	败而不溃
+b36e4fc6	Send Nyuyu to feign surrender and kill an enemy general	命纽由诈降，刺杀敌将
+febf38c6	Sue for peace and honor Deungnae posthumously	遣使求和，追赠得来
+679b3d72	Xuantu Asks for Grain	玄菟太守求粮
+7d4bfddd	Guanqiu Jian is attacking Goguryeo and has sent the Administrator of Xuantu to ask Buyeo for grain. The great envoy Wigeo governs Buyeo. A disloyal uncle and the uncle's son have been put to death and their property confiscated.	毌丘俭进攻高句丽，派玄菟太守前来夫余征求军粮。夫余由大使位居主政，其季父怀有二心，父子已被诛杀，家产没收入官。
+8cdda2a2	Supply the grain and hand over the confiscated property	供给军粮，并献没收的家产
+aec91214	Supply only the grain	仅供给军粮
+6b84b94b	Refuse on the ground that the roads are bad	以道路不便为由拒绝
+2ecb5907	Help from Aksum	求援于阿克苏姆
+55904ffb	Under attack from Saba, the king at Zafar asked Aksum for help. The Aksumite troops who crossed the sea have stayed on and begun to interfere in the collection of taxes.	扎法尔之王受萨巴进攻，曾遣使向阿克苏姆求援。阿克苏姆军队渡海前来，此后长期驻扎，并开始干预当地税收。
+3e135575	Attack Saba together with Aksum	联合阿克苏姆进攻萨巴
+e57f26a7	Allied Troops from Aksum	渡海援军
+a7baec56	Expel the Aksumite troops	驱逐阿克苏姆军队
+25bf2b15	Give them half the taxes	准其分取一半税收
+40c73d73	The Titles of Shammar	沙马尔的王号
+fda6b549	Shammar has ordered an inscription with the title “King of Saba, Dhu Raydan, Hadramawt and Yamnat.” Hadramawt and Yamnat are not yet under his rule.	沙马尔命人刻碑，王号为“萨巴、祖赖丹、哈德拉毛与也门纳特之王”。其中哈德拉毛与也门纳特此时尚未归其统治。
+6356cf16	Carve the full title and march to unite the kingdoms	依此刻碑，出兵统一诸国
+a2ac452f	Himyarite Army	希木叶尔军
+9a7fdc1a	Carve only the lands already held	仅刻已据有之地
+d8af8368	Carve the full title but do not march yet	依此刻碑，暂不出兵
+2d30ee13	The Marib Dam Cracks	马里卜水坝开裂
+a7aa3835	The Marib dam has cracked again. After years of war to the north and south, only half the usual number have answered the call to repair it, and some of the people have begun to move north.	马里卜水坝再次开裂。国中连年与南北两方交战，应召修坝的部众较往年减少一半，部分居民开始北迁。
+83fea191	End the war and repair the dam	停战修坝
+844c3f6c	Dam Repaired	重修水坝
+7ceb726e	Repair it after the war	战后再行修复
+f52d6f60	All Efforts to the War	全力作战
+9f6c9de9	Let the people move north and assist them	准许居民北迁，给予资助
+fcb26c6d	The Siege of Najran	纳季兰之围
+a64e8263	The Aksumite governor at Najran has been besieged by the Sabaeans for a hundred and seventy days. Food in the city is nearly exhausted, and a messenger has been sent across the sea for help.	阿克苏姆驻纳季兰的总督被萨巴军围困一百七十日，城中粮食将尽，遣人渡海求援。
+47dc1871	Send a relief fleet	发船救援
+6a28f087	Overseas Army	渡海军
+4980e4fc	Ask Himyar to send troops	请希木叶尔出兵
+018e3806	Order the garrison to break out and return	命其突围撤回
+8f98a34b	The First Gold Coins of Aksum	阿克苏姆铸造金币
+7434aaf6	According to Manichaean writings there are four great kingdoms in the world: Persia, Rome, Aksum and the land of silk. {0} plans to strike gold coins with the royal name in Greek between two ears of wheat.	据摩尼教文献记载，世界有四大王国：波斯、罗马、阿克苏姆与丝国。{0}拟铸造金币，正面以希腊文书写王名，两侧饰以麦穗。
+3b4ede39	Strike gold coins	铸造金币
+70ecb760	Aksumite Gold Coins	阿克苏姆金币
+99570e34	Strike silver coins with touches of gold	铸造银币，局部贴金
+946c7148	Silver Coins	银币
+ab9aef24	Collect examples of foreign coins first	先收集各国钱币式样
+b39a9ecd	The Offering at Philae	菲莱献金
+21034374	The envoy Pasan has carried ten talents of gold to Philae as an offering to Isis and left an inscription describing the journey. The Blemmyes are increasingly active along the route, and Roman patrols are fewer.	使者帕桑携黄金十塔兰前往菲莱，向伊西斯女神献祭，并刻铭记述行程。沿途布莱米人活动日益频繁，罗马巡逻减少。
+f16e42b7	Continue the offerings under our own escort	继续献金，自行护送
+3fc551d8	Pilgrim Road Guarded	护卫朝圣之路
+03a06f2b	Push the border north while it is poorly guarded	趁防备松弛，向北扩展边界
+95e5aa6b	Hire the Blemmyes as escorts	雇用布莱米人护卫
+e76b9673	Blemmyes	布莱米人
+051e1392	A Neighbor's Revenge	邻国复仇
+69a444e8	The father of a neighboring king was once publicly humiliated here by our late ruler and on his deathbed charged his son with revenge. The son has now arrived before the city with an army.	邻国国王之父早年出使本国时，曾受先王当众羞辱，临终嘱其子复仇。如今其子率军抵达城下。
+b786db43	Sally Out	出城迎战
+330daa74	Defending the Homeland	保卫疆土
+7e253d4b	Open the gates, sue for peace and honor the father	开城请和，祭奠其父
+6c4fec15	Ask the monasteries of both states to mediate	请两国寺院调停
+bad7ad64	The Envoy from Jin	晋使西来
+92510ccd	An envoy from the Central Plains has come for the first time in many years. Jin has replaced Wei and will again appoint officials for the Western Regions and issue new seals to every state.	多年未至的中原使者再次到来，称晋已代魏，将重设西域官员，并为各国更换印绶。
+d080c180	Accept the new seal and send a son to court	接受新印，遣子入侍
+44dd6d0b	Accept the new seal and keep the old one	接受新印，保留旧印
+cd14ef6f	Decline, citing the power of the Xianbei	以鲜卑势盛为由婉拒
+e87704e3	A Memorial and Fine Horses	上封事与献马
+55a54e3b	The Book of Jin records that a king of Kangju sent envoys to Luoyang in the Taishi era with a sealed memorial and fine horses. {0} is deciding on the scale of the embassy.	据《晋书》记载，康居王曾于泰始年间遣使洛阳，上封事，并献善马。{0}正在商议此次遣使的规模。
+935fbb08	Send fine horses and ask for titles and gifts	进献良马，求取封赏
+09cb326a	Send a few horses and trade for iron and silk	少量献马，换取铁器与丝绸
+94c2ecb4	Pasture is short; send no embassy	牧草不足，暂不遣使
+d470a6f9	The Horses That Sweat Blood	汗血马
+8350499f	An envoy from the Central Plains asks whether the blood-sweating horses still exist. A groom has brought out one with spots of blood on its shoulder but explains that they come from insect bites. {0} must decide how to answer.	中原使者询问汗血马是否尚存。养马人展示一匹，肩部确有血点渗出，但据其说明，这是虫咬所致。{0}需决定如何答复。
+66c350ea	Say nothing and sell at a high price	不作说明，高价出售
+c7010116	Explain the cause and add a gift of grapes	如实说明，另赠葡萄
+7c57b36c	Exchange horses for a royal title	以良马换取册封
+7352c84b	Xianbei Migrants from the East	鲜卑部众西迁
+1035ba1b	The Xianbei are at war among themselves, and defeated groups are moving west with their herds and asking for pasture here.	鲜卑内乱，战败部众携牲畜陆续西迁，请求在此放牧。
+fed1eb5b	Grant them pasture and take them in	划给草场，予以收编
+721fc74a	New Herding Subjects	归附牧民
+4fcd0155	Take horses from them and send them on west	收取马匹，令其继续西行
+bafa6458	Send men east to learn more	派人前往东方了解情况
+b8be3aa7	The Goths Move South	哥特人南迁
+d16633e5	The Goths are moving south from the forests with their families. They live mainly by farming and fight on foot with round shields. Their first groups have reached our pastures.	哥特人携家带口自北方森林南下，以农耕为主，惯用圆盾步战。其先头部众已进入本方草场。
+6e27b47d	Lancers	长矛骑兵
+0d9def7d	Cross the river with the Goths against Rome	联合哥特人渡河，进攻罗马
+3b925b1d	Intermarry and teach them to ride	与之联姻，传授骑术
+881f7bee	The Caucasus Passes	高加索山口
+5de1d30e	Persia and Rome have both sent envoys, each offering payment for our cavalry to cross the Caucasus passes and attack the other. One of the passes is held by the Iberians.	波斯与罗马先后遣使前来，请求准许骑兵通过高加索山口进攻对方，并愿支付酬金。山口之一由伊比利亚人把守。
+d2641668	Take payment from both and raid both	收取双方酬金，两面出兵
+d9878804	Take the Persian payment	接受波斯酬金
+f35063a4	Take the Roman payment	接受罗马酬金

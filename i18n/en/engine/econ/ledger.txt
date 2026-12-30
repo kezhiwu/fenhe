@@ -1,0 +1,31 @@
+c993bb52	Surplus grain from the commanderies ({0} harvest ×{1})	各郡余粮上缴（{0}收 ×{1}）
+a7b84be1	Army rations	军粮
+5245a4f0	Over the troop quota ({0}/{1})	超出兵额（{0}/{1}）
+77cfa0b7	Hauling beyond our borders	境外转运
+c42ac7b2	Spoilage (granary limit {0})	存粮腐坏（仓储上限 {0}）
+4146e7d8	Taxes and trade of the commanderies	各郡赋税商旅
+352fb834	Idle Works converted to Coin	闲置之工折钱
+6b7c080b	Border markets	与部族互市
+7589c943	Trade with foreign lands	与外国互市
+5520d3ae	Army pay (military system +{0}%)	军饷（军制增加 {0}%）
+d62d8cf7	Army pay (military system ×{0})	军饷（军制 ×{0}）
+90365b67	Army pay	军饷
+f01130ea	Over the troop quota	超出兵额
+f020ba49	Tribute to {0}	向{0}纳贡
+177b15a0	Vassal tribute	附庸贡赋
+944ba179	Grain from the court	朝廷拨粮
+c7bd5b20	Pay from the court	朝廷军饷
+d8636e46	Administrators' salaries	太守俸禄
+953389a9	State expenses: officials, post roads, haulage ({0}% of taxes)	国用：官吏、驿传、转运（赋税的 {0}%）
+9f39cf01	Great Work: {0}	大役：{0}
+2dfdc6fd	Able-bodied men of the commanderies	各郡丁口
+dca0fa28	Statecraft and ideals	方略理念
+7f27aaa6	Mission modifiers	任务修正
+d1ead48b	Commanderies	各郡
+b7d9c386	Counsel of lord and strategist	主公与军师筹谋
+5f83e7f6	Base	基础
+168b92e4	Statecraft, ideals, missions	方略理念任务
+30042273	Holding the Emperor	挟天子
+742e5dc0	Rank	爵位
+01b608e9	Legitimacy settling back	大义回落
+a17f00eb	Prestige fades (above {0}, {1}% per season)	名望消退（{0} 以上每季 {1}%）

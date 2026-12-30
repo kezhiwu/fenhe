@@ -1,0 +1,105 @@
+0e77e80b	Frontal Assault	正攻
+722a9028	A frontal attack in regular formation.	列阵正面进攻。
+fae4b9f5	The outcome depends on strength alone	依双方实力决定胜负
+44473432	Night Raid	夜袭
+5712350a	Picked men attack the enemy camp by night.	挑选精锐，夜间袭击敌营。
+dbce952b	Own strength +30%, enemy morale −10	本军战力 +30%，敌军士气 −10
+a9c02041	Ambushed: own strength −18%	遭遇埋伏，本军战力 −18%
+052274b7	Long winter night	冬夜长
+1a437364	Enemy exhausted	敌军疲惫
+a4859517	Short summer night	夏夜短
+f8a6a0ca	Cut Supplies	断粮
+e7c277ea	The assault is delayed while light cavalry cuts the enemy's supply line.	暂缓攻城，遣轻骑截断敌军粮道。
+813bf496	Enemy strength −16%, morale −12, siege progress +12%	敌军战力 −16%，士气 −12，围城进度 +12%
+90749011	Troops divided to no effect: own strength −8%	分兵无功，本军战力 −8%
+bc6a109f	Plenty of horse	骑兵多
+4262e7bc	A large force inside consumes grain quickly	城中兵马众多，耗粮较快
+6597aaac	Enemy short of grain	敌军缺粮
+e33790b4	Feigned Retreat	诱敌
+88db9e7a	A feigned retreat to draw the enemy away from the walls.	佯装败退，诱敌离开城墙。
+933e0d11	Bonuses from walls and passes do not apply	城墙与关隘的加成失效
+05124ce1	The feigned retreat becomes a real one: own strength −14%	佯败失控，本军战力 −14%
+fec06039	Only a garrison inside, which will not come out	城中仅有守备，不会出城
+011a12e8	Enemy general is bold and aggressive	敌将勇猛好战
+cfb7be28	Enemy general is proud	敌将骄傲
+e02879d9	Enemy general is skilled in defense and slow to come out	敌将善守，不肯轻出
+7349c667	The enemy has the larger force and is likely to pursue	敌军兵力占优，倾向追击
+65ed7e85	When the wind is favorable, the enemy's camp and stores are set on fire.	待顺风时纵火，焚烧敌军营栅与粮草。
+b30c07e3	Own strength +36%, enemy losses +30%	本军战力 +36%，敌军伤亡 +30%
+5360b67d	The wind turns and the fire spreads back: own strength −16%	风向逆转，火势反及本军，战力 −16%
+b4a04ebf	Summer rain makes a fire unlikely	夏季多雨，难以引火
+d3f1644b	Desert, with nothing to burn	沙漠之地，无可燃之物
+bda45616	Dry season	秋冬干燥
+6486f2de	Thick grass and timber	草木茂密
+93f2f6e2	Enemy camps are joined together	敌军连营而处
+afe82817	Fire ships can be used across the water	隔水作战，可用火船
+a5968ed6	Flooding	水攻
+99fe0a29	The river is dammed and then released against the city.	壅河筑堰，决水灌城。
+48edd1e6	Enemy strength −24%, siege progress +30%; Support −15, Legitimacy −2	敌军战力 −24%，围城进度 +30%；民心 −15，大义 −2
+ce7a9218	The water fails to reach the city: own strength −6%	引水未成，本军战力 −6%
+b80e2472	No river nearby	附近无河可引
+f0f3c74c	The river runs low in winter	冬日水浅
+83a7fbae	High water, summer and autumn	夏秋水涨
+a393ef9a	Hands enough to dig	人手充足
+957120b0	War of Hearts	攻心
+697c1c55	Prisoners are released and letters shot over the wall to weaken the defenders' will.	放还俘虏，射书入城，动摇守军斗志。
+55989dc7	Enemy morale −20, losses on both sides halved, siege progress +15%	敌军士气 −20，双方伤亡减半，围城进度 +15%
+bcdf6579	The appeal fails: own strength −5%	劝降无果，本军战力 −5%
+8a9ffdf5	The townspeople do not support the defenders	城中民心不附
+b4206a9f	Enemy morale is low	敌军士气低落
+f007ad9b	A long siege	围城已久
+ef6aaf53	Own Legitimacy is higher	本方大义较高
+6694fc3a	Enemy general is loyal to the bone	敌将忠义
+be7fe3c8	Hold Fast	坚守
+82904a4c	The defenders hold the walls and refuse battle.	深沟高垒，坚守不出。
+dfbd49ab	Defenders' strength +6%, losses −15%	守军战力 +6%，伤亡 −15%
+548eeee4	The defenders sally out before the enemy has taken up position.	趁敌军立足未稳，出城迎战。
+25bce78e	Defenders' strength +24%; on victory, siege progress falls to zero	守军战力 +24%；获胜则围城进度清零
+bfb50a30	Without the protection of the walls: defenders' strength −20%	失去城墙掩护，守军战力 −20%
+de283813	No field troops in the city	城中无可野战之兵
+82db028b	Enemy tired after a long march	敌军远来疲惫
+a03b3505	Badly outnumbered	寡不敌众
+3586af03	Ambush	设伏
+a764d0bf	Troops hidden in valleys and woods strike when half of the enemy has crossed or passed.	伏兵于山谷林间，待敌军半渡或半过时出击。
+e650f82f	Defenders' strength +34%	守军战力 +34%
+aabd901b	The ambush finds no enemy: defenders' strength −10%	伏兵未遇敌军，守军战力 −10%
+c8d69b59	Only a garrison; no men can be spared for an ambush	城中仅有守备，无兵可设伏
+c41918d2	The country is too open for an ambush	地势平旷，无法设伏
+3dea9dbe	The city is surrounded, and no ambush can be sent out	城已被围，伏兵无法出城
+90cc8fae	Deep hills, thick woods	山深林密
+45826458	Enemy must cross water	敌军须渡水
+e919ff79	Enemy general is bold and often advances too far	敌将勇猛，常冒进
+8706d816	Camp Raid	劫营
+f811add9	Men are let down from the walls at night to raid the enemy's headquarters.	夜间缒城而出，突袭敌军中军。
+5fa5e607	Defenders' strength +12%, enemy strength −12%, enemy morale −15	守军战力 +12%，敌军战力 −12%、士气 −15
+6877c4bb	The camp is on its guard: defenders' strength −15%	敌营已有防备，守军战力 −15%
+3c9d38b2	Only a garrison, which cannot leave the walls	城中仅有守备，无法出城
+086b3ab0	After a long siege the enemy has grown careless	围城已久，敌军懈怠
+e70f8add	Wells are filled, the wheat is cut, and the people outside are moved within the walls.	填井割麦，迁城外百姓入城。
+b3dc687d	Enemy strength −12%, siege progress −10%; local Support −12, population growth reset	敌军战力 −12%，围城进度 −10%；此地民心 −12，人口增长清零
+e998d2d6	The gates are opened and the commander plays the zither on the tower, so that the enemy suspects an ambush.	大开城门，登楼抚琴，使敌军疑有伏兵。
+c539d6cc	The enemy withdraws, and no one is lost	敌军退兵，本军无伤亡
+cb30800b	The ruse is discovered: defenders' strength −45%	计策被识破，守军战力 −45%
+4f021f6f	There are enough men to hold the city	兵力足以守城，无须冒险
+83abedfc	Commander's Wit is below 14	主将谋略不足 14
+fe1fe7a7	This ruse has been used before and no longer works	此计已用过，不再有效
+c7a20e05	Enemy general is suspicious	敌将多疑
+20d6e22e	Enemy general is a schemer and easily suspicious	敌将善用奇谋，易生疑虑
+247b6ae6	Enemy general is bold and not easily deterred	敌将勇猛，不为所动
+4f9f00b8	Commander's valor	主将的武勇
+d389eef3	Commander's leadership	主将的统率
+e5f098a6	Wits of commander and strategist	主将、军师的谋略
+30c65786	Eloquence of commander and strategist	主将、军师的口才
+a4284a0a	Base odds	基础胜算
+2164c5f8	A specialty of {0}	{0}擅长此法
+5cef56a6	{0} is a master of stratagem	{0}善用奇谋
+b3506038	{0} handles cavalry well	{0}善用骑兵
+5715b2fb	Used recently; the enemy is prepared	此法近期已用，敌军有备
+b859f6cd	Likely enemy response	敌方可能的应对
+f6a99ee3	Attacker's {0} worked	攻方{0}得手
+7e7f74ca	The attacker's feigned retreat succeeded	攻方诱敌成功
+17f94753	Attacker's {0} failed	攻方{0}不成
+17ed578e	Defender's Hold Fast	守方坚守
+9dd2f75a	The defender scorched the earth	守方坚壁清野
+30ee0938	Defender's {0} worked	守方{0}得手
+cb00535d	Defender's {0} failed	守方{0}不成

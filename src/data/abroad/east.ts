@@ -1,6 +1,6 @@
 // 海东与南海。倭与三韩据《三国志·东夷传》《后汉书》；百济、斯卢、狗邪、高句丽诸王据《三国史记》《驾洛国记》；
 // 倭人诸国的位置众说不一，这里取一说，注里写明。扶南等据《梁书·诸夷传》《太平御览》引康泰、万震。
-import { P, T, type Region } from './kit';
+import { P, type Region, T } from './kit';
 
 export const EAST: Region = {
   provs: [

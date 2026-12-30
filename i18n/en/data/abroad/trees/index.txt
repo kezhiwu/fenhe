@@ -1,0 +1,22 @@
+0e7e44c2	Securing the Throne	巩固王位
+77f1d538	Throne Secured	王位巩固
+1687c8cf	A new ruler must first secure the support of kin and followers.	立国之初，须先取得宗族与部众的拥戴。
+93be92f3	Filling the Treasury	充实府库
+e774d8fd	Full Treasury	府库充实
+4841548a	Taxes and customs are reorganized to build up funds for later policies.	整顿赋税与关市，为此后的政令积蓄财力。
+e30a4e0d	New Fields and Full Stores	垦田积粮
+1f396568	More land is brought under the plow to feed the people and the army.	扩大耕地，供给军民口粮。
+772a7685	First Victories	初战告捷
+8e4d116c	Success in battle establishes the standing and Morale of the army.	以战绩确立军队的威望与士气。
+0079aba0	Opening Trade Routes	开辟商路
+a25d4a5f	Trade with neighboring states supplies goods not produced at home.	与邻邦通市，换取本地不产的货物。
+9e0f39ce	Recruiting Talent	延揽人才
+9bb72a52	People versed in government and war are brought into the court.	招致通晓政务与军事之人，充实朝堂。
+349596fc	Expanding the Borders	开拓疆土
+a10c54bb	Expansion provides new sources of Manpower and taxes.	向外拓展疆域，扩大兵源与赋税来源。
+a32d257e	Embassies Abroad	遣使远方
+35eba60f	Envoys are sent to establish relations with distant states.	派遣使者与远方诸国建立往来。
+1970b331	Written Institutions	订立制度
+293bfe44	Written institutions give officials a consistent basis for government.	制定成文制度，使官吏施政有所依循。
+54a893a3	A Higher Title	进称尊号
+5efdd4d2	With its power established, the realm takes a higher title to mark its rank among its neighbors.	国势已成，进称更高的位号，以示与邻国的尊卑。

@@ -1,5 +1,5 @@
 // 查坏数据：数字失常、指向不存在的人和城、死人当主公、钱粮为负……长局跑完应当一条也没有
-import type { GameState } from '../src/engine/types';
+import type { GameState } from '../src/engine/core/types';
 
 export function faults(st: GameState): string[] {
   const bad: string[] = [];

@@ -1,0 +1,5 @@
+ad0fa5d9	Waste settlement	荒邑
+4ef81360	Small town	小邑
+acfcfe6f	Prosperous town	丰邑
+43ffd00c	Great town	大邑
+7ec11581	Famous city	名都

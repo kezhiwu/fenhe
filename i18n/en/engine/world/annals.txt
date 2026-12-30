@@ -1,0 +1,16 @@
+0bacedfe	Emperor	帝
+8c649eb0	The Former Lord	先主
+f330ce60	{0}: the great work is done	{0}之役告成
+c98453bb	Rises to the rank of {0}	进位为{0}
+af67c2e9	{0} dies; {1} succeeds	{0}薨，{1}嗣位
+647923f8	Destroys {0}	灭{0}
+8388d300	{0} is swallowed by {1}	{0}为{1}所并
+749cfbaa	{0} surrenders with all its people	{0}举众来降
+92353bdc	Holds {0} commanderies of the realm	据有天下{0}郡
+0fca09e8	Welcomes the Son of Heaven and honors his calendar	迎天子，奉其正朔
+9be3c467	The Son of Heaven falls into the hands of {0}	天子为{0}所得
+86481992	Great battle with {0} at {1}: victory	与{0}大战于{1}，破之
+81a266c2	Great battle with {0} at {1}: defeat	与{0}大战于{1}，败绩
+f4a079da	The capital falls; the seat moves to {0}	治所失守，徙治{0}
+39bf78b0	Issues a proclamation to all under Heaven, calling on every side to submit	传檄天下，招谕四方
+d105738b	{0}, {1}	{0} 年{1}

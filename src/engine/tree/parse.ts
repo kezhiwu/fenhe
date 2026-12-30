@@ -1,7 +1,7 @@
 // 任务树的文字 → model.ts 的结构。写法见 docs/任务树写法.md。
-import type { StatKey } from '../../data/offices';
-import type { ModKey, Mods } from '../mods';
-import type { FacId } from '../types';
+import type { OfficeDef, StatKey } from '../../data/offices';
+import type { FacId } from '../core/types';
+import type { ModKey, Mods } from '../world/mods';
 import type { Act, Item, Kind, Need, Node, Tree } from './model';
 import { goalCode, verb } from './verbs';
 import { condOf, deed, modSeg, typed } from './words';
@@ -13,6 +13,21 @@ const cut = (s: string) => s.split('|').map((x) => x.trim());
 const money = (s: string) => { const m = /^([\d,]+) (万|亿)$/.exec(s)!; return Number(m[1].replace(/,/g, '')) * (m[2] === '亿' ? 10000 : 1); };
 /** 各项任务默认要几个月 */
 const TIME: Partial<Record<Kind, number>> = { 政: 3, 岔: 3, 终: 4, 诗: 1, 事: 1, 暗: 1 };
+
+/** 「粮食产量 +5%，学识产出 +5%」 */
+function modsIn(s: string): Mods {
+  const m: Mods = {};
+  for (const x of s.split('，')) { const q = modSeg(x); if (!q) throw new Error(`没有这种修正：${x}`); m[q.k as ModKey] = (m[q.k] ?? 0) + q.v; }
+  return m;
+}
+const BY: Record<string, StatKey> = { 统率: 'lead', 武力: 'war', 智略: 'wit', 政务: 'pol' };
+/** O 官名 | 看哪样本事 | 修正 | 说明 */
+function postLine(l: string): OfficeDef {
+  const [name, by, m, note] = cut(l.slice(2));
+  return { id: `t_${name}`, name, by: BY[by], mods: modsIn(m), note };
+}
+/** 只读任务书开头写官职的那几行 */
+export const postsIn = (src: string): OfficeDef[] => src.slice(0, src.indexOf('\n== ')).split('\n').map((l) => l.trim()).filter((l) => l.startsWith('O ')).map(postLine);
 
 export function parseTree(src: string, f: FacId): Tree {
   const T: Tree = { id: f, name: '', seal: '', title: '', about: '', color: '', cols: 6, vols: [], nodes: [], by: {}, meters: [], deeds: [], posts: [], routes: [], notes: [], from: {}, starts: {}, takes: [], olds: {} };
@@ -47,7 +62,7 @@ export function parseTree(src: string, f: FacId): Tree {
     const r = condOf(body, T);
     return { text: body, expr: r.expr, goal: r.goal && { text: body, test: r.goal.test, prog: r.goal.prog, unit: r.goal.unit, fail: r.goal.fail, land: r.goal.land }, bad: r.bad };
   };
-  const mods = (s: string): Mods => { const m: Mods = {}; for (const x of s.split('，')) { const q = modSeg(x); if (!q) oops(`没有这种修正：${x}`); else m[q.k as ModKey] = (m[q.k] ?? 0) + q.v; } return m; };
+  const mods = (s: string): Mods => { try { return modsIn(s); } catch (e) { return oops((e as Error).message); } };
 
   for (const raw of src.split('\n')) {
     const l = raw.trim();
@@ -78,8 +93,7 @@ export function parseTree(src: string, f: FacId): Tree {
       T.deeds.push({ id, name, text, costs: c ? c.split('；').map((x, i) => item(x, `c${i}`)) : [], gains: g.split('；').map((x, i) => item(x, `g${i}`)), years: Number(years), locked: lock === '锁' });
       continue;
     }
-    // O 官名 | 看哪样本事 | 修正 | 说明
-    if (l.startsWith('O ')) { const [name, by, m, note] = cut(l.slice(2)); T.posts.push({ id: `t_${name}`, name, by: ({ 统率: 'lead', 武力: 'war', 智略: 'wit', 政务: 'pol' } as Record<string, StatKey>)[by], mods: mods(m), note }); continue; }
+    if (l.startsWith('O ')) { T.posts.push(postLine(l)); continue; }
     if (l.startsWith('S ')) { const [seal, name, text] = cut(l.slice(2)); T.keep = { seal, name, text }; continue; }
     if (l.startsWith('== ')) { const [no, name, years, line] = cut(l.slice(3)); T.vols.push({ no, name, years, line }); n = null; continue; }
     const h = HEAD.exec(l);

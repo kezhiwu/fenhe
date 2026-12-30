@@ -1,0 +1,10 @@
+8d4b9099	Tap to read the historian's verdict	点击查看史官评语
+da2b5c0d	{0}.	群臣议谥：{0}。
+e7b9b607	{0} · {1} · {2} seasons · {3} of {4} commanderies	{0} · {1} · 共 {2} 季 · 终据 {3} / {4} 郡
+ea7751ac	Territory by Year	历年疆域
+c5c9c206	Annals	大事记
+c0249a64	This campaign was begun in an earlier version, and no annals were kept.	本局开始于旧版本，无历年记录。
+fff4f6b0	View the map	查看地图
+b214f928	Back to the main menu	回到主菜单
+7222f32d	Too few years to draw a chart.	年数不足，无法绘图。
+5a53a6fa	The height shows the number of commanderies. Press and hold any year to see what each realm held.	纵轴为郡数。按住任一年份可查看当年各方疆域。

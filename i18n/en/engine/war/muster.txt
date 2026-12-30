@@ -1,0 +1,7 @@
+8e4615a0	The formation is empty	编制为空
+50ddbab6	The muster point must be one of our counties not under siege	集结地须为本方未被围的郡县
+de1a14e7	Only {0} more battalions can be raised realm-wide this season (1 per commandery, +1 with Barracks)	本季全境仅可再征 {0} 营（每郡每季 1 营，军营加 1）
+5a671d76	Not enough Manpower (needs {0})	兵源不足（需 {0}）
+da8054c8	Not enough Iron (need {0})	铁不足（需 {0}）
+4a595e1d	Not enough Horses (need {0})	马不足（需 {0}）
+113d4fe3	At full strength	已满编

@@ -1,0 +1,11 @@
+48bf6011	Balanced	均衡
+44ecd948	Whatever is most lacking first	优先补足当前所缺
+a5700fef	Farming	重农
+698c671c	Fields and granaries first	优先开垦农田、修建粮仓
+5f49537e	Trade	重商
+5a34161a	Market towns, fisheries and salt first	优先兴建市镇、渔盐
+321a947c	War	备战
+d425bd6e	Walls, camps, iron and horses first	优先筑城、扎营、冶铁、养马
+1fb75269	Learning	兴学
+6879649e	Academy and offices first	优先兴建学宫、官署
+92d885d9	{0} more a month	每月多{0}

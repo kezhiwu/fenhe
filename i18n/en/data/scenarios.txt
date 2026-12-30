@@ -1,0 +1,63 @@
+0a566f2f	The Yellow Turban Rebellion	黄巾之乱
+71fea439	Zhongping 1 (184)	中平元年（184）
+1062fd6f	Zhang Jue’s Way of Great Peace has several hundred thousand followers; thirty-six divisions rise on one day and eight provinces answer. He Jin is named General-in-Chief, and Huangfu Song, Zhu Jun and Lu Zhi lead the armies. Liu Bei, Cao Cao and Sun Jian join the campaign.	张角以太平道聚众数十万，三十六方同日而起，八州皆应。朝廷以何进为大将军，皇甫嵩、朱儁、卢植分兵征讨。涿郡刘备、骑都尉曹操、下邳丞孙坚各引兵从征。
+da137be8	The House of Han	汉室
+6c1b749e	Where the realm's legitimacy rests, though eunuchs rule and offices are for sale	天下名义之所归，然宦官专权、卖官鬻爵
+bf41e96c	Yellow Turbans	黄巾
+5c74af4b	The Blue Heaven is dead; the Yellow Heaven shall rise	苍天已死，黄天当立
+f4659990	Volunteers of Zhuo, sworn brothers with Guan and Zhang, marching to war	涿郡义勇，与关张结义从征
+e3982bc5	Cavalry Commandant, ordered against the Yingchuan Yellow Turbans	骑都尉，奉诏讨颍川黄巾
+a89cc93a	Major under Zhu Jun, leading the crack troops of the Huai and Si	佐军司马，率淮泗精兵从朱儁
+f55c2013	Administrator of Hedong, a Liang Province veteran with the Xiliang army behind him	河东太守，凉州宿将，拥西凉兵
+c1cc7ed7	Chief Clerk of the Liaodong Dependency, a fine mounted archer	辽东属国长史，善骑射
+4fa44066	The followers of Boling and Changshan answer the Yellow Turbans and gather in the Black Mountains	博陵、常山之众应黄巾，聚于黑山
+82c798bc	Southern Xiongnu	南匈奴
+8e7c9e6d	Chanyu Qiangqu, a vassal of Han	羌渠单于，称臣于汉
+e3a077c7	Wuhuan	乌桓
+79e2a097	Qiuliju and the chiefs of four tribes	丘力居等四部大人
+fa170c61	Since Tanshihuai's death, the tribes drift apart	檀石槐死后诸部渐散
+274e138d	The Coalition Against Dong Zhuo	群雄讨董
+00e13496	Chuping 1 (190)	初平元年（190）
+4297b396	Dong Zhuo has entered Luoyang, deposed the young emperor, enthroned Emperor Xian and taken control of the court. The provinces east of the passes rise together under Yuan Shao, with camps at Suanzao, Henei and Luyang. Dong Zhuo moves the Emperor west to Chang'an and burns the palaces of Luoyang.	董卓入洛阳，废少帝、立献帝，专擅朝政。关东州郡同时起兵，推袁绍为盟主，屯于酸枣、河内、鲁阳。董卓挟天子西迁长安，焚毁洛阳宫室。
+6369614e	Holds the Emperor and Sili, with the crack cavalry of Xiliang	挟天子，据司隶，拥西凉精骑
+2370d7f1	Leader of the eastern coalition, Administrator of Bohai	关东盟主，渤海太守
+264ac874	Acting General of Vigorous Might, who spent his fortune to raise troops at Chenliu	行奋武将军，散家财于陈留起兵
+82cd47fc	Administrator of Changsha, marching north against Dong Zhuo	长沙太守，北上讨董
+5660a915	Magistrate of Gaotang, close as a brother to Guan and Zhang	高唐令，与关张恩若兄弟
+401d4292	General of the Rear, master of Nanyang and its million households	后将军，据南阳户口百万
+9763e449	His White Horse Followers awe the steppe	白马义从，威震塞外
+811d7a37	Rode alone into Jing Province and put fifty-five clan bandits to death	单骑入荆州，诛宗贼五十五人
+402b8615	Governor of Yi Province, nursing secret ambitions	益州牧，阴图异计
+9eb25070	Inspector of Xu Province, whose people prosper	徐州刺史，百姓殷盛
+9af537ee	Governor of Ji Province, with a million in arms and grain for ten years	冀州牧，带甲百万，谷支十年
+50897b85	Governor of You Province, gentle in rule; Hu and Han alike love him	幽州牧，宽政爱民，胡汉归心
+508043ef	Warlord of Liang Province, feared by Qiang and Hu	凉州军阀，羌胡畏服
+6a3edf1a	Rebel commander of Liang Province, holding Jincheng	凉州叛帅，据金城
+f3d4cdeb	Administrator of Liaodong, now styled Marquis of Liaodong	辽东太守，自立为辽东侯
+7000cc7f	Inspector of Yu Province	豫州刺史
+5f0f6e12	Inspector of Yan Province	兖州刺史
+97a85b2f	Administrator of Chenliu; his brother Zhang Chao holds Guangling	陈留太守，其弟张超守广陵
+77135e1d	Administrator of Henei, camped at the Heyang crossing	河内太守，屯河阳津
+76a90016	Administrator of Dongjun, who forged a letter from the Excellencies to rouse the provinces	东郡太守，矫三公书传檄州郡
+2b36e2dc	Administrator of Shanyang	山阳太守
+e03501ef	Chancellor of Jibei	济北相
+87a50aa6	Prince of Chen	陈王
+425b1f49	Liu Chong, Prince of Chen, with thousands of strong crossbows	陈王刘宠，强弩数千
+0112baa7	Chancellor of Beihai, founder of schools and patron of Confucian learning	北海相，立学校、表儒术
+3b9defaa	Qing Province Yellow Turbans	青州黄巾
+ebdfb421	The remnant Yellow Turbans of Qing and Xu rise again	青、徐黄巾余众复起
+8d825495	Bandit chief of the Black Mountains, said to lead a million	黑山贼帅，众号百万
+446ec1c4	White Wave	白波
+0cbfa6a5	Yellow Turban remnants risen in the White Wave Valley of Xihe	黄巾余党起于西河白波谷
+420dc8e7	King Who Pacifies Han, ruling Fuhan as his own	河首平汉王，割据枹罕
+5ca42c6a	Administrator of Jiaozhi; the Shi clan have lived in Jiao Province for generations	交趾太守，士氏世居交州
+2e65b759	Chanyu Yufuluo, rejected by his own people and living in Han lands	於夫罗单于，国人不纳，留居汉地
+1392815c	The tribes of Qiuliju	丘力居诸部
+84b0768e	The tribes of Kuitou and Budugen	魁头、步度根诸部
+62a99b4f	The Battle of Guandu	官渡之战
+4b1f44e4	Jian'an 5 (200)	建安五年（200）
+d50cd19b	Yuan Shao, master of four provinces, marches south with a hundred thousand troops. Cao Cao controls the Emperor but is short of men and grain, and holds the line at Guandu. Sun Ce has just secured Jiangdong, Liu Biao keeps to Jing Province, and Liu Bei is sheltering in Runan.	袁绍据四州之地，带甲十万南下；曹操挟天子以令诸侯，兵少粮缺，屯官渡相持。孙策新定江东，刘表坐保荆州，刘备寄身汝南。
+62fda41e	The tribes of Budugen and Kebineng	步度根、轲比能诸部
+74684b19	Southern Man	南蛮
+ad9dd396	Meng Huo, chieftain of Nanzhong, respected by Yi and Han alike	南中豪帅孟获，夷汉并服
+fba6b02f	King Who Pacifies Han, ruling Fuhan as his own for thirty years	河首平汉王，割据枹罕三十余年

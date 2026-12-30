@@ -1,4 +1,4 @@
-# 导入兵种图：缩成 288×288 一格，6 列拼成 public/unit/u<n>.webp（每张 36 格），并更新清单 src/ui/unitlist.ts
+# 导入兵种图：缩成 288×288 一格，6 列拼成 public/unit/u<n>.webp（每张 36 格），并更新清单 src/ui/art/unitlist.ts
 # 用法：python3 scripts/unit-import.py <原图文件夹>   文件名 unit_<代号>.<webp|png|jpg>；缩好的单张存在 art/unit/，下次只补新的也能拼
 import sys, os, glob, re, json
 from PIL import Image

@@ -1,7 +1,7 @@
 // 各国的国本：一国天生的长处与短处，从头到尾都在。win 是大业告成时史书上的一句话。
-import type { Mods } from '../../engine/mods';
+import type { Mods } from '../../engine/world/mods';
 
-export interface Trait { name: string; text: string; mods: Mods; dream: string; win: string }
+interface Trait { name: string; text: string; mods: Mods; dream: string; win: string }
 const t = (name: string, text: string, mods: Mods, dream: string, win: string): Trait => ({ name, text, mods, dream, win });
 
 export const TRAITS: Record<string, Trait> = {

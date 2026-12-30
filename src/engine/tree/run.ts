@@ -1,23 +1,24 @@
 // 任务树怎么走：哪一项锁着、哪一项能推行、推行到几成、危机守没守住、做成以后落下什么。
 // 一家只有一套（index.ts 的 treeOf）。政令一次推行一项；目标达成即成；事件到时候送到案前；危机到期定成败。
 // 这里不引用 events.ts、pace.ts（那边要引用这边）：要送到案前的事放进 st.pending，由 clock.ts 排日子。
-import { end } from '../closing';
-import { claim } from '../evkit';
-import { seats } from '../facts';
-import { cname } from '../goals';
-import { hash } from '../map';
-import { addBuff, dropMods, mod, type ModKey, type Mods } from '../mods';
-import type { FacId, GameEvent, GameState } from '../types';
-import { absDay, allied, county, DAYS, log, yearOf } from '../util';
+import { dropMods } from '../core/memo';
+import type { FacId, GameEvent, GameState } from '../core/types';
+import { absDay, allied, county, DAYS, log, yearOf } from '../core/util';
+import { claim } from '../world/evkit';
+import { seats } from '../world/facts';
+import { cname } from '../world/goals';
+import { hash } from '../world/map';
+import { addBuff, mod, type ModKey, type Mods } from '../world/mods';
+import { end } from '../realm/closing';
 import { wise } from './acts';
-import { treeOf } from './index';
+import { treeOf } from '.';
 import type { Deed, Item, Meter, Need, Node, Tree, TreeState } from './model';
 
 export const MONTH = 30;
 /** 跑局测试时，这一家的任务由外头代为推行 */
-export const HAND = { f: '' };
+const HAND = { f: '' };
 /** 电脑诸侯得的永久修正打几折：它们不必操心别的，全额会越滚越大 */
-export const AI_SHARE = 0.6;
+const AI_SHARE = 0.6;
 
 // ———————— 起步 ————————
 const blank = (T: Tree): TreeState => ({ id: T.id, done: {}, at: {}, order: [], m: Object.fromEntries(T.meters.map((x) => [x.id, x.start])), run: null, due: {}, risk: {}, later: [], acts: {} });
@@ -55,28 +56,38 @@ export interface View { T: Tree; S: TreeState; st: GameState; f: FacId; flags: S
 export interface Line { text: string; ok: boolean; kind: 'node' | 'pick' | 'year' | 'goal' | 'tree'; prog?: [number, number]; unit?: string }
 
 /** 完成一项时实际生效的条目。opt 是选了第几项；危机没守住记为 −2，略过记为 −3 */
-export const given = (n: Node, opt: number): Item[] => (opt === -3 ? [] : [...(opt !== -2 ? n.gains : []), ...(opt >= 0 ? n.opts[opt]?.items ?? [] : []), ...(!n.crisis || opt === -2 ? n.costs : [])]);
-export function flagsOf(T: Tree, S: TreeState): Set<string> {
+const given = (n: Node, opt: number): Item[] => (opt === -3 ? [] : [...(opt !== -2 ? n.gains : []), ...(opt >= 0 ? n.opts[opt]?.items ?? [] : []), ...(!n.crisis || opt === -2 ? n.costs : [])]);
+/** 走过的路上攒下的记号。做成一项才会多几个，做没做新的看 order 长没长 */
+const FLAGS = new WeakMap<TreeState, { n: number; out: Set<string> }>();
+function flagsOf(T: Tree, S: TreeState): Set<string> {
+  const hit = FLAGS.get(S);
+  if (hit?.n === S.order.length) return hit.out;
   const out = new Set<string>();
+  FLAGS.set(S, { n: S.order.length, out });
   for (const id of S.order) { const n = T.by[id], o = S.done[id]; if (!n) continue; if (o === -3) for (const k of n.skipFlags) out.add(k); for (const it of given(n, o)) for (const k of it.flags) out.add(k); if (o >= 0) for (const k of n.opts[o]?.flags ?? []) out.add(k); }
   return out;
 }
-/** 条件式：& 是都要，/ 是有一样就行；face>=50 看属性，@a1 或 a1 看做过没有，其余是记号 */
-function holds(v: Pick<View, 'S' | 'flags'>, expr: string): boolean {
-  return expr.split('/').some((any) => any.split('&').every((t0) => {
+/** 条件式里的一项。k：num 比属性的数，done 看哪一项做过没有，flag 看有没有这个记号 */
+interface Term { no: boolean; k: 'num' | 'done' | 'flag'; id: string; op: string; n: number }
+const TERMS = new Map<string, Term[][]>();
+/** 条件式：& 是都要，/ 是有一样就行；face>=50 看属性，@a1 或 a1 看做过没有，其余是记号。同一个式子只拆一次 */
+function termsOf(expr: string): Term[][] {
+  let L = TERMS.get(expr);
+  if (!L) TERMS.set(expr, (L = expr.split('/').map((any) => any.split('&').map((t0): Term => {
     const no = t0[0] === '!', t = no ? t0.slice(1) : t0, m = /^([a-z]+)(>=|<=|<|>)(\d+)$/.exec(t);
-    let ok: boolean;
-    if (m) { const x = v.S.m[m[1]] ?? 0, k = Number(m[3]); ok = m[2] === '>=' ? x >= k : m[2] === '<=' ? x <= k : m[2] === '<' ? x < k : x > k; }
-    else if (t[0] === '@') ok = did(v.S, t.slice(1));
-    else if (/^[a-z]\d+$/.test(t)) ok = did(v.S, t);
-    else ok = v.flags.has(t);
-    return no ? !ok : ok;
-  }));
+    if (m) return { no, k: 'num', id: m[1], op: m[2], n: Number(m[3]) };
+    if (t[0] === '@') return { no, k: 'done', id: t.slice(1), op: '', n: 0 };
+    return { no, k: /^[a-z]\d+$/.test(t) ? 'done' : 'flag', id: t, op: '', n: 0 };
+  }))));
+  return L;
 }
+const cmp = (x: number, op: string, n: number) => (op === '>=' ? x >= n : op === '<=' ? x <= n : op === '<' ? x < n : x > n);
+const holds = (v: Pick<View, 'S' | 'flags'>, expr: string): boolean =>
+  termsOf(expr).some((all) => all.every((t) => t.no !== (t.k === 'num' ? cmp(v.S.m[t.id] ?? 0, t.op, t.n) : t.k === 'done' ? did(v.S, t.id) : v.flags.has(t.id))));
 /** 做成过（危机没守住的不算） */
 export const did = (S: TreeState, id: string) => (S.done[id] ?? -2) >= -1;
 const seen = (S: TreeState, id: string) => id in S.done;
-export const testNeed = (v: View, c: Need) => (c.expr || c.goal ? (!!c.expr && holds(v, c.expr)) || !!c.goal?.test(v.st, v.f) : true);
+const testNeed = (v: View, c: Need) => (c.expr || c.goal ? (!!c.expr && holds(v, c.expr)) || !!c.goal?.test(v.st, v.f) : true);
 /** 这样属性眼下有没有 */
 export const meterOn = (S: TreeState, m: Meter) => !m.at || did(S, m.at);
 
@@ -93,9 +104,9 @@ function lostOnes(T: Tree, S: TreeState, flags: Set<string>, st: GameState, f: F
     const n = T.by[id];
     if (!n) return true;
     const gone = (k: string) => !flags.has(k) && (T.from[k] ?? []).every((s) => seen(S, s.id) || lost(s.id));
-    const never = (t: string) => (/[<>]/.test(t) || t[0] === '!' ? false : t[0] === '@' ? lost(t.slice(1)) : /^[a-z]\d+$/.test(t) ? lost(t) : gone(t));
+    const never = (t: Term) => !t.no && t.k !== 'num' && (t.k === 'done' ? lost(t.id) : gone(t.id));
     const x = n.excl.some((e) => seen(S, e)) || n.req.some((g) => g.every((r) => !did(S, r) && (seen(S, r) ? !passed(T, S, r) : lost(r)))) || n.flags.some(gone)
-      || n.conds.some((c) => (c.expr || c.goal?.fail) && (!c.expr || c.expr.split('/').every((any) => any.split('&').some(never))) && (!c.goal || !!c.goal.fail?.(st, f)));
+      || n.conds.some((c) => (c.expr || c.goal?.fail) && (!c.expr || termsOf(c.expr).every((all) => all.some(never))) && (!c.goal || !!c.goal.fail?.(st, f)));
     got.set(id, x);
     return x;
   };
@@ -120,6 +131,8 @@ export function linesOf(v: View, n: Node): Line[] {
   }
   return out;
 }
+/** 前置、记号、年份都齐了：轮得到这一项（条件够不够另说） */
+const due = (T: Tree, S: TreeState, flags: Set<string>, y: number, n: Node) => n.req.every((g) => g.some((x) => passed(T, S, x))) && n.flags.every((k) => flags.has(k)) && (n.from === undefined || y >= n.from);
 export function view(st: GameState, f: FacId): View {
   const S = treeState(st, f), T = treeOf(f), flags = flagsOf(T, S), v: View = { T, S, st, f, flags, status: {}, way: new Set() }, lost = lostOnes(T, S, flags, st, f), y = yearOf(st.turn);
   for (const n of T.nodes) {
@@ -128,8 +141,7 @@ export function view(st: GameState, f: FacId): View {
     if (S.run?.id === id) { v.status[id] = 'run'; continue; }
     if (S.risk[id]) { v.status[id] = 'risk'; continue; }
     if (lost(id)) { v.status[id] = 'out'; continue; }
-    const way = n.req.every((g) => g.some((x) => passed(T, S, x))) && n.flags.every((k) => flags.has(k)) && (n.from === undefined || y >= n.from);
-    if (!way) { v.status[id] = 'locked'; continue; }
+    if (!due(T, S, flags, y, n)) { v.status[id] = 'locked'; continue; }
     v.way.add(id);
     if (n.crisis) { v.status[id] = 'open'; continue; } // 危机的条件是期内要守住的，不是开头的门槛
     v.status[id] = n.conds.every((c) => testNeed(v, c)) ? 'open' : n.kind === '功' ? 'aim' : 'locked';
@@ -154,7 +166,7 @@ function pass(st: GameState, f: FacId, v: View): boolean {
 export const slotted = (n: Node) => !n.crisis && (n.kind === '政' || n.kind === '岔' || n.kind === '诗' || n.kind === '终' || ((n.kind === '事' || n.kind === '暗') && (n.coin > 0 || n.grain > 0 || n.time >= 3)));
 const short: Record<string, string> = { coin: '钱', grain: '粮', manpower: '兵源', horse: '战马', iron: '铁', prestige: '名望', legit: '大义', sci: '学识' };
 /** 付不付得起；付不起的说缺什么 */
-export function lackOf(st: GameState, f: FacId, items: Item[]): string | null {
+function lackOf(st: GameState, f: FacId, items: Item[]): string | null {
   const F = st.facs[f], sum: Record<string, number> = {};
   for (const it of items) for (const [k, n] of it.pay ?? []) sum[k] = (sum[k] ?? 0) + n;
   for (const [k, n] of Object.entries(sum)) if ((F[k as 'coin'] ?? 0) < n) return `${short[k]}不足`;
@@ -223,7 +235,7 @@ function settle(st: GameState, f: FacId, n: Node, opt: number, way: Way): string
   return note;
 }
 /** 属性高低带来的影响：每离 50 十点算一份 */
-export function meterMods(st: GameState, f: FacId) {
+function meterMods(st: GameState, f: FacId) {
   const F = st.facs[f], T = treeOf(f), S = F.tree;
   if (!S) return;
   for (const m of T.meters) {
@@ -237,10 +249,10 @@ export function meterMods(st: GameState, f: FacId) {
 const ask = (st: GameState, n: Node, e: Omit<GameEvent, 'id' | 'def'>, soon = true) => st.pending.push({ id: 't' + st.nextId++, def: 'tree', soon, ...e, data: { node: n.id, img: n.img ?? '', kind: n.kind, src: n.src ?? '', ...e.data } });
 const words = (L: Item[]) => L.map(lineOf);
 /** 一条奖励写成一行字 */
-export const lineOf = (it: Item) => (it.type === '永久' ? `永久修正「${it.name}」：${it.text}` : it.type === '限时' ? `${it.turns! / 4} 年内「${it.name}」：${it.text}` : it.type ? `${it.type}：${it.text}` : it.text);
+const lineOf = (it: Item) => (it.type === '永久' ? `永久修正「${it.name}」：${it.text}` : it.type === '限时' ? `${it.turns! / 4} 年内「${it.name}」：${it.text}` : it.type ? `${it.type}：${it.text}` : it.text);
 
 /** 做成了：玩家要看到一扇窗，说清得了什么。auto：由电脑代为拿主意（跑局时玩家那一家也归电脑） */
-export function finish(st: GameState, f: FacId, n: Node, opt: number, auto = false) {
+function finish(st: GameState, f: FacId, n: Node, opt: number, auto = false) {
   const me = f === st.player && !auto, way: Way = me ? 'full' : 'ai', T = treeOf(f);
   unask(st, f, n.id);
   const note = settle(st, f, n, opt, way);
@@ -266,17 +278,19 @@ function drop(st: GameState, f: FacId) {
 /** 推行着的这一项还做不做得成 */
 const dead = (v: View, n?: Node) => !n || n.excl.some((e) => seen(v.S, e)) || n.conds.some((c) => !!c.goal?.fail?.(v.st, v.f));
 /** 条件眼下不够：停着等，够了接着走 */
-export const heldUp = (v: View, n: Node) => n.conds.filter((c) => !testNeed(v, c));
+const heldUp = (v: View, n: Node) => n.conds.filter((c) => !testNeed(v, c));
 
 // ———————— 日子 ————————
-export interface TreeBeat { moved: boolean; ready: string[] }
+/** 有正在推行的、正熬着的、埋下待发的，才要一天天看着 */
+const busy = (S: TreeState) => !!S.run || S.later.length > 0 || Object.keys(S.risk).length > 0;
+interface TreeBeat { moved: boolean; ready: string[] }
 /** 往前走 step 天。玩家每天一次，电脑十天一次，按季走的局一季一次 */
-export function treeDay(st: GameState, f: FacId, step = 1, auto = false): TreeBeat {
+function treeDay(st: GameState, f: FacId, step = 1, auto = false): TreeBeat {
   const out: TreeBeat = { moved: false, ready: [] }, F = st.facs[f];
   if (!F?.alive || F.court) return out;
   const S = treeState(st, f), T = treeOf(f), now = absDay(st), me = f === st.player && !auto;
   talents(st, f, now, step);
-  if (!me && !S.run && !S.later.length) return out;
+  if (!me && !busy(S)) return out;
   for (const l of S.later.filter((x) => x.at <= now)) { // 早先埋下的，到了日子
     const n = T.by[l.node], it = n && [...n.gains, ...n.costs, ...n.opts.flatMap((o) => o.items), ...n.onset].find((x) => x.key === l.key), x = it?.late?.[l.i], note: string[] = [], before = JSON.stringify([F.prestige, F.legit, F.coin, F.sci, F.buffs.length]);
     if (x) for (const a of x.acts) a(st, f, n, note);
@@ -303,12 +317,12 @@ export function treeDay(st: GameState, f: FacId, step = 1, auto = false): TreeBe
     } else if (!heldUp(v, n).length) { S.run.days += step; if (S.run.days >= S.run.need) { finish(st, f, n, S.run.opt, auto); out.moved = true; } }
   }
   if (!me) return out;
-  v = view(st, f);
+  if (out.moved) v = view(st, f);
   for (const n of T.nodes) {
     if (v.status[n.id] !== 'open') continue;
     if (n.kind === '功') { finish(st, f, n, -1); out.moved = true; continue; }
     if (slotted(n)) continue;
-    const due = (S.due[n.id] ??= Math.max(calm(st, n), now + Math.max(n.crisis ? 1 : 0, n.time) * MONTH - (n.crisis ? 20 : 0)));
+    const due = dueOf(st, S, n);
     if (due < 0 || now < due) continue;
     if (n.crisis) begin(st, f, n); else if (n.opts.length) { S.due[n.id] = -1; choice(st, v, n); } else finish(st, f, n, -1);
     out.moved = true;
@@ -331,17 +345,20 @@ export function treeTick(st: GameState, day: number, aiAll = false): TreeBeat {
   for (const F of Object.values(st.facs)) {
     if (!F.alive) continue;
     if (F.id === HAND.f || (F.id === st.player && !aiAll)) mine = treeDay(st, F.id);
-    else if (!st.tutorial && F.tree && (F.tree.run || F.tree.later.length) && day % 10 === Math.floor(hash(F.id) * 10)) treeDay(st, F.id, 10, true);
+    else if (!st.tutorial && F.tree && busy(F.tree) && day % 10 === Math.floor(hash(F.id) * 10)) treeDay(st, F.id, 10, true);
   }
   return mine;
 }
+/** 轮到这一项的那天就定下哪天送到案前 */
+const dueOf = (st: GameState, S: TreeState, n: Node) => (S.due[n.id] ??= Math.max(calm(st, n), absDay(st) + Math.max(n.crisis ? 1 : 0, n.time) * MONTH - (n.crisis ? 20 : 0)));
 /** 开局头八个月容人喘口气：不是史书定在今年的危机，挪到其后 */
 const calm = (st: GameState, n: Node) => (n.crisis && (parseInt(n.year ?? '') || (n.from ?? 0)) < yearOf(st.t0) ? (st.t0 - 1) * DAYS + 8 * MONTH : 0);
-/** 危机来了 */
-function begin(st: GameState, f: FacId, n: Node) {
+/** 危机来了。auto：电脑诸侯一样要熬满期限，只是不另加开头那几样折损 */
+function begin(st: GameState, f: FacId, n: Node, auto = false) {
   const S = st.facs[f].tree!, now = absDay(st), months = Number(st.flags[`term_${f}_${n.id}`] ?? n.term!.months), note: string[] = [];
   delete S.due[n.id];
   S.risk[n.id] = { from: now, till: now + months * MONTH, seats: seats(st, f) };
+  if (auto) return;
   land(st, f, n, n.onset, 'full', note);
   meterMods(st, f);
   log(st, `危机：「${n.name}」`);
@@ -359,7 +376,7 @@ export function answer(st: GameState, ev: GameEvent, opt: string) {
   if (n && !seen(v.S, n.id)) finish(st, f, n, Number(opt));
 }
 /** 刚刚凑齐前置、还没提醒过的，只说要玩家动手推行的 */
-export function ready(st: GameState, f: FacId): string[] {
+function ready(st: GameState, f: FacId): string[] {
   const v = view(st, f), open = v.T.nodes.filter((n) => v.status[n.id] === 'open' && slotted(n)).map((n) => n.id), was = v.S.told;
   v.S.told = open;
   aims(st, v);
@@ -396,7 +413,7 @@ export function doDeed(st: GameState, f: FacId, id: string): string[] {
 }
 
 // ———————— 电脑诸侯 ————————
-/** 一季拿一次主意：沿史实那条路走，不抢在史书的年份前头，架空的不走 */
+/** 一季拿一次主意：沿史实那条路走，不抢在史书的年份前头，架空的不走。事情哪天到、危机熬多久，和玩家守一样的日子 */
 export function aiTree(st: GameState, f: FacId) {
   const F = st.facs[f];
   if (F.court || !F.alive || HAND.f === f || (F.rebel && yearOf(st.turn) < 186)) return; // 起事头两年各方自战，照史书走
@@ -406,8 +423,8 @@ export function aiTree(st: GameState, f: FacId) {
   const fit = (n: Node) => n.kind !== '终' && (n.src !== '想' || n.id in picks || !!T.plain) && !n.hidden && !(n.kind === '岔' && T.routes.length > 0 && !(n.id in picks)) && !(n.src !== '想' && n.year && y < Number(n.year) - 1);
   const opt = (n: Node) => { if (!n.opts.length) return -1; const k = (picks[n.id] ?? 1) - 1; return !n.opts[k]?.need || testNeed(v, n.opts[k].need!) ? k : Math.max(0, n.opts.findIndex((o) => !o.need || testNeed(v, o.need))); };
   for (const n of T.nodes) {
-    if (v.status[n.id] !== 'open' || !fit(n) || slotted(n)) continue;
-    finish(st, f, n, n.crisis ? (n.conds.every((c) => testNeed(v, c)) ? -1 : -2) : opt(n), true);
+    if (v.status[n.id] !== 'open' || !fit(n) || slotted(n) || (n.kind !== '功' && absDay(st) < dueOf(st, v.S, n))) continue;
+    if (n.crisis) begin(st, f, n, true); else finish(st, f, n, opt(n), true);
     v = view(st, f);
   }
   if (v.S.run) return;
@@ -437,6 +454,16 @@ export function closes(v: View, id: string): string[] {
 }
 /** 眼下要玩家动手推行的那几项 */
 export const waiting = (v: View) => v.T.nodes.filter((n) => v.status[n.id] === 'open' && slotted(n));
+/** 同一个问题，不必把整棵树的状态都算出来：没轮到的先略过，剩下的几项才细看条件。提醒图标随时要问 */
+export function waitingNow(st: GameState, f: FacId): Node[] {
+  const S = treeState(st, f), T = treeOf(f), flags = flagsOf(T, S), y = yearOf(st.turn), v: View = { T, S, st, f, flags, status: {}, way: new Set() };
+  const L = T.nodes.filter((n) => slotted(n) && !seen(S, n.id) && S.run?.id !== n.id && !S.risk[n.id] && due(T, S, flags, y, n) && n.conds.every((c) => testNeed(v, c)));
+  if (!L.length) return L;
+  const lost = lostOnes(T, S, flags, st, f);
+  return L.filter((n) => !lost(n.id));
+}
+/** 正在期内的危机 */
+export const atRisk = (st: GameState, f: FacId): Node[] => { const T = treeOf(f); return Object.keys(treeState(st, f).risk).map((id) => T.by[id]).filter(Boolean); };
 /** 永久修正合计 */
 export function permSum(v: View): [ModKey, number][] {
   const sum = new Map<ModKey, number>();

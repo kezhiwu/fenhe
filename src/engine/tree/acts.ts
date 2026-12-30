@@ -1,23 +1,24 @@
 // 任务的效果落到天下时怎么做：增兵、来人、迁都、改号、立嗣、离析……words.ts 把文字读成这里的动作。
-import { SITES, SITE_BY_ID } from '../../data/sites';
 import { CORPS } from '../../data/corps';
-import { crown } from '../abroad/parse';
-import { TECH } from '../content';
-import { moveChar } from '../evkit';
-import { spawnArmy, transfer } from '../factions';
-import { NAMES } from '../goals';
-import { setOwner } from '../land';
-import { revolt } from '../late_tales';
-import { breakFree, debut, genChar, promote } from '../life';
-import { giveChar } from '../missions';
-import { dropMods } from '../mods';
-import { refreshName } from '../names';
-import { isKin } from '../posts';
-import { outsider, realmy } from '../spheres';
-import { finishWonder, wonderAt } from '../trade';
-import { WONDER } from '../tradedata';
-import type { Army, BldId, County, FacId, GameState, UnitType } from '../types';
-import { armiesOf, char, countiesOf, county, facName, log, rand, scaleArmy, size, yearOf } from '../util';
+import { SITE_BY_ID, SITES } from '../../data/sites';
+import { armiesOf } from '../core/armies';
+import { TECH } from '../core/content';
+import { dropMods } from '../core/memo';
+import { refreshName } from '../core/names';
+import { WONDER } from '../core/tradedata';
+import type { Army, BldId, County, FacId, GameState, UnitType } from '../core/types';
+import { char, countiesOf, county, facName, log, rand, scaleArmy, size, yearOf } from '../core/util';
+import { moveChar } from '../world/evkit';
+import { NAMES } from '../world/goals';
+import { setOwner } from '../world/land';
+import { outsider, realmy } from '../world/spheres';
+import { join } from '../world/staff';
+import { finishWonder, wonderAt } from '../econ/trade';
+import { breakFree, debut, genChar, promote } from '../people/life';
+import { isKin } from '../people/posts';
+import { revolt, spawnArmy, transfer } from '../realm/factions';
+import { giveChar } from './missions';
+import { crown } from './reward';
 
 export const cap = (v: number, hi = 100) => Math.max(0, Math.min(hi, v));
 export const homeOf = (st: GameState, f: FacId) => { const F = st.facs[f]; return county(st, F.capital)?.owner === f ? F.capital : countiesOf(st, f)[0]?.id; };
@@ -39,7 +40,7 @@ function fetch(st: GameState, f: FacId, id: string): string | null {
   if (c?.status === 'home') { // 女子受聘任职，与旧家就此分开
     if (c.fac === f) { c.status = 'active'; return c.name; }
     if (O?.alive && O.ruler === c.spouse) return null;
-    c.fac = f; c.status = 'active'; c.spouse = undefined; c.rank = undefined; c.loc = undefined; c.loyalty = 70;
+    c.spouse = undefined; c.rank = undefined; join(st, c, f, 70);
     return c.name;
   }
   if (!c || c.status !== 'active' || c.fac === f || !O?.alive) { if (c?.status === 'captive' && c.captor === f) { moveChar(st, id, f); c.loyalty = 65; return c.name; } return giveChar(st, f, id); }
@@ -60,7 +61,7 @@ export function wise(st: GameState, f: FacId, n: number, note: string[]) {
   for (let i = 0; i < n; i++) {
     let c = st.chars.filter((x) => x.status === 'free' && !outsider(f, x)).sort((a, b) => b.pol + b.wit + b.lead - a.pol - a.wit - a.lead)[0];
     if (!c) { c = genChar(st, f, { age: 26 + ((st.turn * 7 + i * 5) % 14) }); c.wit = Math.min(18, c.wit + 3); c.pol = Math.min(18, c.pol + 3); c.note = realmy(f) ? '应召而来' : '寒门'; }
-    c.fac = f; c.status = 'active'; c.loyalty = 70; c.loc = undefined;
+    join(st, c, f, 70);
     note.push(`${c.name}前来任职。`);
   }
 }
@@ -106,7 +107,7 @@ export function setHeir(st: GameState, f: FacId, id: string, note: string[]) {
   const c = char(st, id);
   if (!c || c.status === 'dead') { note.push(`${NAMES[id] ?? id}已不在世，储位未定。`); return; }
   if (c.status === 'unborn' && yearOf(st.turn) >= c.born) debut(st, c);
-  if (c.fac !== f) { c.fac = f; if (c.status === 'free') c.status = 'active'; }
+  if (c.fac !== f) { if (c.status === 'free' || c.status === 'active') join(st, c, f); else c.fac = f; }
   st.facs[f].heir = id;
 }
 export function takeThrone(st: GameState, f: FacId, id: string, note: string[]) {
@@ -115,7 +116,7 @@ export function takeThrone(st: GameState, f: FacId, id: string, note: string[]) 
   crown(st, f, id);
 }
 /** 某人率部自立 */
-export function leave(st: GameState, f: FacId, id: string, n: number, note: string[]) {
+export function splitOff(st: GameState, f: FacId, id: string, n: number, note: string[]) {
   const c = char(st, id);
   if (!c || c.status !== 'active' || c.fac !== f || st.facs[f].ruler === id) return;
   const x = revolt(st, f, id, n);

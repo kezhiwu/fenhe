@@ -1,0 +1,6 @@
+03601610	At Ease	从容
+a9412e15	Our Grain, Coin and Manpower +20%, stronger city defense, fewer attacks by others; 70% of the realm wins	本方粮、钱、兵源 +20%，守城更强，他方较少来犯；据有天下七成即可获胜
+8889c2ca	Even Odds	寻常
+ab5a29a5	Equal conditions for every realm; 85% of the realm wins	各方条件相同；据有天下八成半即可获胜
+5aeb2600	Uphill	艰难
+a8da96ed	Other realms draw 15% more Grain, Coin and Manpower, fight better and exploit weakness more often; 90% of the realm wins	他方粮、钱、兵源 +15%，战力更强，且更常乘虚来犯；据有天下九成方可获胜

@@ -1,0 +1,48 @@
+0b762330	Dig the Grain Canals	凿漕渠
+59b6d8e6	Canals are opened and dredged so that grain from every province can be moved by water.	疏通沟渠，浚治淤塞，使诸州粮谷可由水路转运。
+2f87f28d	Great Military Farms	大兴屯田
+1cb5bf58	Refugees are recruited, given oxen and settled on allotted land, to farm it and to guard it.	招募流亡，给予耕牛，分土定居，且田且守。
+576e2d54	Ever-Level Granaries	立平籴仓
+92ca65cb	Grain is bought and stored in good years and sold in bad ones, which keeps prices stable.	丰年籴而藏之，凶年粜而出之，使谷价有常。
+a13132c9	Recast the Wuzhu Coin	重铸五铢
+38fb719d	Since Dong Zhuo debased the coinage, most trade has been carried on in grain and cloth. The mints are reopened and coins put back into use.	董卓坏五铢钱后，民间多以谷帛交易。重开铸局，恢复钱币流通。
+267553a9	Requires a place that produces copper	治下须有产铜之地
+7a981fc9	Highways and Plank Roads	修驰道栈阁
+71041d0d	Roads are leveled, galleries are built along the cliffs, and post stations are set within sight of one another. An urgent message travels a thousand li in ten days.	平治道路，架阁悬崖，邮亭相望，急报一旬可达千里。
+042b45b3	Mend the Long Wall	缮塞垣
+eacd5266	Gaps in the Long Wall are repaired, and watchtowers and beacons are set up to guard against raids from the north.	修补长城，列置亭障，严设烽火，以防塞外南侵。
+7a395edb	Must hold a border commandery in Bing, You or Liang Province	须据有并、幽、凉三州中的边郡
+c5920fc9	Build the Towered Fleet	大造楼船
+d7d80299	Timber is felled upstream and hulls are joined into great ships to create a fleet.	于上游伐木，连舫为舰，建立水师。
+d687863f	Must hold a waterside commandery in Jing, Yang, Yi, Xu or Jiao Province	须据有荆、扬、益、徐、交五州中的临水之郡
+836f3f09	Carve the Stone Classics	刊石经
+de464be3	The text of the Five Classics is settled and carved in ancient, seal and clerical script outside the gate of the Academy, for scholars to check their copies.	正定五经，以古文、篆、隶三体刻石，立于学宫门外，供学者校正。
+fcfe1e1c	The Grand Review	大阅讲武
+8a13eacf	Drills are held outside the city in all four seasons. The troops learn the signals, the old and weak are discharged, and the regulations are restated.	四时讲武于郊，明旗鼓之节，汰老弱，申军令。
+76ed8ebd	Build an Imperial Capital	营建都城
+c18bae46	The ancestral temple, the altars of soil and grain, the front hall, the arsenal and the Great Granary are built to give the capital its proper form.	立宗庙社稷，营建前殿、武库与太仓，以成都城规制。
+41fb7594	Requires the rank of king	须先进位为王
+8f868a15	Compile the State History	修国史
+ee58ae99	The Eastern Lodge is opened, surviving writings are collected, and scholars compile the records of the reign.	开东观，聚遗文，使著作之臣撰次本朝行事。
+349d905a	Map the Realm	制舆图
+1f2587ba	Maps are drawn by six principles: scale, bearing, distance, height, slope and bend. The commanderies, mountains and rivers of the realm are mapped accordingly.	制图之体有六：分率、准望、道里、高下、方邪、迂直。依此绘制天下郡县与山川。
+0f961826	The highest stage has been reached	已达最高期数
+4e9991ab	Under way	正在兴办
+b82224a2	Only one great work may be carried out at a time	同一时间只能兴办一项大役
+41003548	A vassal may not undertake great works	附庸不得自行兴役
+dd9c1fa1	Requires {0} commanderies	须据有 {0} 郡
+adb1ae1e	Not before {0}	须至 {0} 年
+cac79821	The treasury cannot pay for the first season	府库不足以支付首季工费
+9a8f1d27	{0} begins stage {2} of {1}	{0}续修{1}，开始第{2}期工程
+f42c5b88	{0} begins a great work: {1}	{0}兴大役：{1}
+2a4d3592	{0} abandons a great work: {1}	{0}罢{1}之役
+ae1a2e23	For lack of coin and grain, work on {0} has stopped	钱粮不继，{0}停工
+19a79290	{0} (stage {1})	{0}{1}期
+c43436c4	{0} completes stage {2} of a great work: {1}	{0}{1}第{2}期告成
+fa541911	{0} completes a great work: {1}	{0}{1}之役告成
+6b1567bc	A Great Work Is Done	大役告成
+6dbaf2e6	Stage {1} of {0} has been completed after several years of work. {2}	{0}第{1}期历时数年，至此告成。{2}
+83a151d1	{0} has been completed after several years of work. {1}	{0}历时数年，至此告成。{1}
+c185d38b	Carve the merit in stone	勒石纪功
+6889aaa0	Prestige +10	名望 +10
+73333264	The effects are permanent	效果永久有效

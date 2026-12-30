@@ -1,9 +1,9 @@
 // 第八到十课：外交与邻邦；任务、方略与理念；工商与朝堂
-import { auxOf } from '../../engine/facts';
-import { polOf } from '../../engine/estates';
-import { tripTo } from '../../engine/foreign';
-import { routesOf } from '../../engine/trade';
-import { county, rel } from '../../engine/util';
+import { rel } from '../../engine/core/util';
+import { auxOf } from '../../engine/world/facts';
+import { routesOf } from '../../engine/econ/trade';
+import { polOf } from '../../engine/people/estates';
+import { tripTo } from '../../engine/realm/foreign';
 import { find, type Lesson, type Step, type View } from './kit';
 
 const row = (f: string) => `tr[data-fac="${f}"] .cname`;

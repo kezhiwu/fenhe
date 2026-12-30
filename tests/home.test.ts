@@ -1,16 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { absDay, startClock, tickDay } from '../src/engine/clock';
-import { DEEDS, deedOdds, deedsFor, startDeed, type DeedId } from '../src/engine/deeds';
-import { chooseEvent, DEFS } from '../src/engine/events';
-import { newGame } from '../src/engine/game';
-import { babyNames, bear, candidates, comeOfAge, homeTick, kidsOf, myKin, propose, serve, single, suitOdds, homeFall, suitTick, wed, whyServe } from '../src/engine/home';
-import { kill } from '../src/engine/life';
-import { bothFeel, circle, feel, liking, owe, secretOf, temperOf, view, weight } from '../src/engine/ties';
-import type { GameState } from '../src/engine/types';
-import { ageOf, char, rel, surnameOf } from '../src/engine/util';
-import { isF, mainWife, wivesOf, heirCandidates } from '../src/engine/family';
+import { moveArmy } from '../src/engine/core/armies';
+import { drain } from '../src/engine/core/steps';
+import type { GameState } from '../src/engine/core/types';
+import { absDay, ageOf, char, rel, surnameOf } from '../src/engine/core/util';
+import { heirCandidates, isF, mainWife, wivesOf } from '../src/engine/world/family';
+import { type DeedId, deedOdds, DEEDS, deedsFor, startDeed } from '../src/engine/people/deeds';
+import { babyNames, bear, candidates, comeOfAge, homeFall, homeWork, kidsOf, myKin, propose, serve, single, suitOdds, suitTick, wed, whyServe } from '../src/engine/people/home';
+import { kill } from '../src/engine/people/life';
+import { bothFeel, circle, feel, liking, owe, secretOf, temperOf, view, weight } from '../src/engine/people/ties';
+import { chooseEvent, DEFS } from '../src/engine/tales/events';
+import { tickDay } from '../src/engine/game/clock';
+import { newGame } from '../src/engine/game/start';
 
-const fresh = (player = 'cao', scenario = '200', seed = 5) => { const st = newGame({ player, scenario, seed }); st.pending = []; startClock(st); return st; };
+const fresh = (player = 'cao', scenario = '200', seed = 5) => { const st = newGame({ player, scenario, seed }); st.pending = []; return st; };
 const R = (st: GameState) => char(st, st.facs[st.player].ruler)!;
 
 describe('家室', () => {
@@ -77,7 +79,7 @@ describe('家室', () => {
     kill(st, fa, '病逝');
     expect(st.facs.cao.ruler).toBe(g.id);
     expect(st.facs.cao.alive).toBe(true);
-    homeTick(st);
+    drain(homeWork(st));
     expect(candidates(st, 'cao', g.id).every((c) => !isF(c.ch))).toBe(true); // 女主择婿
   });
 });
@@ -152,7 +154,7 @@ describe('交情与来往', () => {
       homeFall(st, 'yuan', 'cao'); for (const c of st.chars) if (st.flags[`fell_${c.id}`] !== undefined && c.sex === 'f') { c.spouse = undefined; }
       feel(st, char(st, 'xunyou')!, char(st, 'zhanghe')!, 45, '旧友', true); feel(st, char(st, 'zhanghe')!, char(st, 'xunyou')!, 45, '旧友', true); char(st, 'zhanghe')!.loyalty = 40;
       // 主公领兵在外，都城被围
-      { const a = st.armies.find((x) => x.fac === 'cao')!, cap = st.facs.cao.capital; a.gen = 'caocao'; a.loc = st.counties.find((c) => c.owner === 'cao' && c.id !== cap)!.id; st.counties.find((c) => c.id === cap)!.siege = { by: 'yuan', p: 0.6 }; }
+      { const a = st.armies.find((x) => x.fac === 'cao')!, cap = st.facs.cao.capital; a.gen = 'caocao'; moveArmy(st, a, st.counties.find((c) => c.owner === 'cao' && c.id !== cap)!.id); st.counties.find((c) => c.id === cap)!.siege = { by: 'yuan', p: 0.6 }; }
       st.report = { turn: st.turn, notes: [], facs: {}, battles: [{ d: 0.5, att: { fac: 'cao' }, def: { fac: 'yuan' } }] } as never;
       for (const d of defs) for (let k = 0; k < 80; k++) {
         st.rngState = seed * 1000003 + k * 7919;

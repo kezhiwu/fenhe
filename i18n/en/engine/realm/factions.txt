@@ -1,0 +1,6 @@
+c535dde9	{0} rises	{0}兴起
+a7731886	Chancellor of {0}	{0}国相
+876a65a8	Administrator of {0}	{0}太守
+9dc40e33	Magistrate of {0}	{0}县令
+c54d385c	Constable of {0}	{0}县尉
+609bf521	Army of {0}	{0}军

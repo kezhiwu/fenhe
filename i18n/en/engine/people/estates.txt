@@ -1,0 +1,71 @@
+b35f68d9	The ruler's own background	主公出身
+39b2a76e	A suspicious ruler	主公多疑
+bb367d76	{0} in office	{0} 人任职
+e7147a4c	No one in office	朝中无人任职
+0c35b92d	Greater influence, greater demands	势力扩大，要求随之增加
+0b5f6cf1	Excessive influence	势力过大
+232566a3	Serving the Son of Heaven	奉天子
+b6e5abaa	Heavy military service	兵役繁重
+ed7c31e4	A time for arms	用武之时
+b71b5b6c	A long peace	长期无战事
+a145dc02	The succession is settled	储位已定
+650c58a5	The succession is unsettled	储位未定
+95096fd9	Titles granted	封爵
+f2cfa91d	Famine	饥馑
+f2612e74	Restrained	受抑
+3d36670e	No such group	无此集团
+9312674d	Can reward again in {0} seasons	{0} 季后可再赏
+87846525	No further favors are needed	无须再加恩赏
+e2ad0991	{0}: {1} Favor +{2}	{0}：{1}好感 +{2}
+c4d7625e	Can ask again in {0} seasons	{0} 季后可再求
+1d1a884a	Not enough Favor (need {0} or more)	好感不足（要 {0} 以上）
+b4da93eb	Learning +{0}{1}	学 +{0}{1}
+17b155d2	, and {0} answers the summons	，{0}应辟出仕
+55b35a80	Coin +{0}, Grain +{1}	钱 +{0}，粮 +{1}
+2aecaa75	{1} battalions of foot raised at {0}	{0}组建步军 {1} 营
+ac8bc6c3	{0}: {1}; {2} Favor −{3}	{0}：{1}；{2}好感 −{3}
+9bf2393c	Restrained ({0} seasons left)	受抑中（还有 {0} 季）
+866bb26f	Not enough Legitimacy ({0})	大义不足 {0}
+b8b3e4cd	Restrain {0}: Influence −40% ({1} seasons), Favor −{2}	抑制{0}：影响力 −40%（{1} 季），好感 −{2}
+0dcfc222	{0}: concessions made; {1} Favor +40	{0}：让步安抚，{1}好感 +40
+bc4403cc	{0} have resigned and left	{0}辞官离去
+f2d5614a	Notables refuse to serve	名士不愿出仕
+14c9671e	The great families of {0} wall themselves up	{0}大姓据坞自守
+9294e50f	The great families refuse to pay, and the treasury loses 30%	大姓抗租，府库收入损失三成
+15555c3d	{0} takes his troops over to {1}	{0}带兵投奔{1}
+68893755	{0} has left with the troops	{0}率部离散
+96bb9476	Morale −15 across the army	全军士气 −15
+7e34eabc	Legitimacy −10, Prestige −15; the kinsmen grow estranged	大义 −10，名望 −15，宗亲离心
+04488c12	Believers rise in {0}	{0}信众起事
+f0e06c83	Manpower −20%	兵源 −20%
+4726c551	No such edict	无此政令
+618ab91c	In force	现行
+895738fe	Available after {0}	{0} 年后可行
+f9c298a5	The new policy has only begun and should not be changed for {0} seasons	新政初行，{0} 季内不宜再改
+6a31637f	Edict enacted: “{0}”	推行政令「{0}」
+7ae18126	Grain −{0}	粮 −{0}
+9b6b7097	{0} ({1} Favor {2}, Influence {3}%)	{0}（{1}好感 {2}，影响力 {3}%）
+724c8dc4	{0}, with soothing words	{0}，好言抚慰
+8e3d28d4	{0} Favor +40	{0}好感 +40
+79cb71ee	Ignore the matter	不予处理
+6b453b9c	{0} Favor +20 (some of their anger vented)	{0}好感 +20（怨气稍泄）
+050a965a	Military Farms at Xu	屯田许下
+e8b32bf1	Years of war have left grain scarce and the armies undersupplied. Zao Zhi, Inspector of the Feathered Forest, and Han Hao, Commandant of Cavalry, propose settling refugees on state farms. The government would provide oxen and seed and take a share of the harvest for the army.	连年战乱，粮食匮乏，各军补给不足。羽林监枣祗、骑都尉韩浩建议招募流民屯田，由官府提供耕牛种子，按收成分租，以供军用。
+53ece383	Agree and appoint agricultural officers	采纳，设置典农官
+469e8c16	Introduce the Military Farm System (no cost, full effect after 4 seasons): Grain +12%, Grain +1 per level of military farms	推行「屯田制」（无须花费，4 季后完全生效）：粮 +12%，军屯每级粮 +1
+b01b7a0a	Magnates' Favor −10; Military Families and Daoist Sects +5	豪强好感 −10，将门、道门好感 +5
+8e0b07a2	Do not introduce it for now	暂不施行
+6a38e96c	Carry on as before	照旧
+fafa1494	The Edict on Seeking Talent	求贤令
+4ead64e5	An edict is proposed that would appoint men for ability alone, whatever their birth or conduct: “Help me to bring to light the obscure and the lowly. Promote talent above all, and I shall employ it.”	拟颁布求贤令，不论出身品行，唯以才能取士：「二三子其佐我明扬仄陋，唯才是举，吾得而用之。」
+18c87845	Introduce Talent Above All (no cost): recruitment cost −30%, Learning +5%	推行「唯才是举」（无须花费）：征辟花费 −30%，学 +5%
+1a20488c	Scholar-Gentry Favor −15, Military Families +8, Local Magnates +5	士族好感 −15，将门 +8，豪强 +5
+82dfaa50	Keep the old system of recommendation	沿用察举旧制
+969f585b	Scholar-Gentry Favor +5	士族好感 +5
+1f2750c5	Nine Ranks	九品
+75582ee1	Chen Qun of the Secretariat proposes appointing rectifiers in every province and commandery to grade men in nine ranks by family and merit, for the Ministry of Personnel to use in making appointments. The great families are strongly in favor.	尚书陈群建议，在各州郡设中正官，按家世才德将士人分为九等，由吏部据以授官。名门大族普遍支持。
+9d3eb71d	Approve and appoint the rectifiers	批准，设立九品中正
+9fff6750	Introduce the Nine Ranks (no cost): Support +3, Legitimacy +0.15 per season	推行「九品官人」（无须花费）：民心 +3，大义 +0.15/季
+fe3b0a1c	Scholar-Gentry Favor +25, Influence ×1.4; Magnates −8, Military Families −5	士族好感 +25、影响力 ×1.4，豪强 −8，将门 −5
+63da3337	Refuse, as it would entrench the great families	以助长门阀为由拒绝
+90477d52	Scholar-Gentry Favor −10	士族好感 −10

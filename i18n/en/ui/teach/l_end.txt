@@ -1,0 +1,86 @@
+67e0e130	The Household Page	家室页
+4d726477	Open “Household” in the “People” group.	打开「人」一组中的「家室」。
+3a73eebb	The [[home|Household]] page lists the ruler's spouses, children, brothers and sisters, and any marriages and dealings in progress.	[[home|家室]]页列出主公的配偶、子女与兄弟姊妹，以及正在办理的婚事与往来。
+a3a60167	The Ruler and the Principal Wife	主公与正室
+fd8097fa	The principal wife runs the household. Skill in finance adds Coin and Grain, Wit helps schemes, and a martial spirit steadies the troops. The bonus is noted below the name.	正室主持家务：长于理财者增加钱粮，有谋略者有助计策，尚武者稳定军心。所带来的加成注明于其名下。
+2e316b1a	Children inherit abilities and [[temper|temper]] from their parents. From the age of six a tutor can be chosen here, whose strength shapes the child's growth. At sixteen or seventeen they enter service and can be named [[heir|heir]].	子女的能力与[[temper|性情]]承自父母。满六岁可在此择师，师傅的专长决定其成长；十六七岁出仕，可立为[[heir|储君]]。
+84edac67	Finding a Match for an Officer	为部下做媒
+dbaa4404	Click “Find a match” beside Guan Yu.	点击「关羽」之后的「做媒」。
+06aca145	For the ruler's own marriage, “Marriage talks” or “A New Wife” is below the ruler's name. For unmarried officers, the ruler acts as matchmaker. Marriage strengthens their [[tie|ties]] to the ruler.	主公自己的婚事点击其名下的「议婚」或「纳室」，未婚部下则由主公做媒。成婚后其[[tie|交情]]上升。
+13368efb	Choosing a Candidate	选择人选
+56d0e045	Click the marked candidate.	点击标出的人选。
+32edd533	The origin, temper, abilities and chances of each candidate are listed on the left. Candidates come from great families, officers' families, lords' families, foreign peoples or the ruler's own family, each with advantages and costs.	左侧列出人选的出身、性情、能力与把握。出身分名门、部将之家、诸侯之家、外族与本家，各有得失。
+3b67cc20	Standing and Betrothal Gifts	名分与聘礼
+aee26380	Click the last of the betrothal gifts.	点击最后一项聘礼。
+eddf8d9b	A bride becomes principal wife or second wife, and there is only one principal wife. The richer the gifts, the better the chances.	名分分正室与侧室，正室只有一位。聘礼越厚，把握越大。
+b07095d2	Gains and Costs	收益与代价
+6c09fc20	The gains and costs of the [[match|match]] are listed here. Below are the chances and each reason that raises or lowers them.	此处列出这桩[[match|婚事]]的收益与代价。其下为把握，以及提高或降低把握的各项缘由。
+3955abfc	Click “Send the go-between.”	点击「遣媒」。
+bedcd7d6	The gifts are paid in advance. The ruler's own family answers in six days, a foreign people in fifty. After a refusal, a year must pass before the next proposal.	聘礼预付。本家六日即有回音，外族则需五十日。未成，则一年后方可再议。
+f005b606	Waiting for an Answer	等候回音
+f20a4812	Click “Advance” and wait for the go-between to report.	点击「推进」，直至媒人回报。
+e3d6c7e0	Marriages being arranged are listed on the Household page and in “Overview,” with the days remaining.	办理中的婚事列于家室页与「大纲」，注明剩余日数。
+f8b59915	The Marriage Is Made	婚事已成
+de7402f1	The result comes as a notice and is added to the recent events. Spouses and kin are listed on the “Person” page of the full card, and [[tie|ties]] with both families on the “Ties” page.	结果以通知示出，并载入近事。配偶与亲族列于人物名帖的「其人」一页，与双方家族的[[tie|交情]]列于「交情」一页。
+21f5b91f	Waiting for an Event	等待事件
+d2151612	Click “Advance” and wait for an event.	点击「推进」，直至事件发生。
+fd72b3a0	[[events|Events]] depend on where people are, whether they are alive, and who is at war. Those with a known date in history come on time, and the rest are spread evenly over the game.	[[events|事件]]依人物所在、存亡与各方交战情况触发。有明确年月的史事按期发生，其余均匀分布于整局。
+d4bae209	The Event Window	事件窗
+cab3f9e8	When an event occurs, time stops and a window opens in the middle of the map. It can be dragged aside by its heading.	事件发生时，时间停止，窗口于地图中央弹出。按住窗口题头可将其拖开。
+f7f9e3b7	The Consequences	各项后果
+6af25737	The consequences are listed below each option. Options that cannot be chosen are gray, with the reason given.	各选项下方列出其后果。不可选者为灰色，并注明原因。
+75d615db	See the map first	先看地图
+207061d6	Click the “—” at the upper right of the window.	点击窗口右上角的「—」。
+f3407720	The window can be folded away before a decision, so that the map and the pages can be consulted.	裁定之前可收起窗口，查看地图与各页。
+c753c38b	Opening It Again	重新打开
+5fcbaa47	Click “Pending events.”	点击「待决事件」。
+58be336b	Time cannot advance until the event is decided. The alert at the upper left also reopens it.	事件裁定之前，时间不能推进。点击左上角的提醒，亦可重新打开。
+412a8937	Decide	裁定
+ce7196c5	Click the first option.	点击第一项。
+5a9d07a6	The consequences take effect at once. Some events have a sequel, months or years later.	选项的后果即时生效。部分事件引出后续，数月或数年后再至。
+9ca1b54e	Click the marked icon at the upper left.	点击左上角标出的图标。
+5c8b5155	The [[advisor|Strategist]] advises on war and the [[steward|Chief Clerk]] on civil affairs, with one piece of [[counsel|counsel]] each a season at most. This icon appears when counsel awaits a decision.	[[advisor|军师]]议军事，[[steward|长史]]议民政，每季各至多[[counsel|献策]]一项。有策待裁定时，左上角出现此图标。
+eec2eef5	Adopting or Rejecting	采纳或驳回
+c8ac1975	Click “Adopt.”	点击「采纳」。
+27b3ace1	Adopting it gives the adviser Loyalty +4, and rejecting it Loyalty −4. Counsel left unanswered at the end of the season lapses without penalty. Adopting a plan of attack issues a [[decree|standing order]] to take the target within six seasons.	采纳，则献策者忠诚 +4；驳回，则忠诚 −4。季末仍未答复者作废，并无惩罚。采纳攻取之策，即立下[[decree|军令]]，六季内须攻下目标。
+12531335	The Position in This Lesson	本课局面
+f6861abb	In this lesson the realm already holds You, Ji and Bing Provinces, more than twenty commanderies, to show what the later game offers.	本课假定本方已据有幽、冀、并三州，共二十余郡，用以说明后期的各项功能。
+4cc97c66	The Works Page	大役页
+db060cc1	Open “Works” in the “Realm” group.	打开「政」一组中的「大役」。
+8065f359	A realm of fifteen commanderies can undertake [[works|Great Works]], such as digging the grain canals, casting wuzhu coins, mending the Long Wall or compiling the state history.	据有十五郡后可兴办[[works|国之大役]]，如凿漕渠、铸五铢、缮塞垣、修国史。
+f5341f6d	Beginning a Great Work	兴办大役
+8ddaf4dc	Click the marked button.	点击标出的按钮。
+274d96c2	Only one can be under way at a time. Coin and Grain are paid season by season, and work stops when they run out. Support falls everywhere during construction. The effect is permanent once finished, and further stages can follow.	同时限办一项。钱粮分季支付，不足则停工。施工期间各郡民心下降，建成后效果永久，并可逐期续修。
+6569607f	Rushing and Abandoning	缓办与急办
+c937a2a7	“Rush it” halves the time and doubles the cost each season. “Abandon it” gives no refund of what has been paid.	「急办」使工期减半，每季花费加倍。「罢役」则已付钱粮不予退还。
+cbedd87a	The Decisions Page	决议页
+600f79a3	Switch to “Decisions.”	切换到「决议」。
+e0f28756	The page brings together the closing of the book, rank, the heir, the Son of Heaven, vassals and moving the capital.	决议页汇集收官、爵位、储君、天子、附庸与迁都诸事。
+77373cfc	Click “Rise in rank.”	点击「进位」。
+770844fb	With 18, 26 and 32 commanderies and enough Prestige and Legitimacy, the ruler can become [[rank|Duke, King and Emperor]] in turn. Each step raises Coin, Manpower and Support, and the realm takes a [[names|dynastic name]].	据有 18、26、32 郡，且名望与大义足够，可依次进位为[[rank|公、王、帝]]。每进一级，钱、兵源与民心皆有提高，势力亦改用[[names|国号]]。
+56d34677	When the ruler dies, the [[heir|heir]] succeeds. A child, brother or adopted son can be named, and otherwise the eldest follows. When there is no one, the officers choose a successor, and Legitimacy falls by 250. An aging ruler can name a senior minister as [[regent|regent]] to support a young heir.	主公去世，由[[heir|储君]]继位。可册立子弟或义子，未立则按长幼。无人可继，则由众将推举，大义 −250。主公年高时可[[regent|托孤]]于重臣，使其辅佐幼主。
+e64a3d29	Whoever holds the commandery where the Han emperor resides holds the [[emperor|Son of Heaven]]. Legitimacy and Prestige grow a little each season, and wars may be declared to uphold the Son of Heaven against the disloyal.	据有汉帝所在之郡，即挟[[emperor|天子]]：大义与名望每季略增，宣战可用「奉天子讨不臣」之名。
+63d1814a	A weak neighboring realm marked “Willing” can be urged to submit as a [[vassal|vassal]]. Vassals pay tribute each season and join their overlord's wars, and can be [[annex|annexed]] once Favor is high enough.	相邻的弱小势力标有「愿意」者，可劝其归附，成为[[vassal|附庸]]。附庸每季纳贡，随同参战，好感足够时可[[annex|吞并]]。
+2c5e49c3	[[move_capital|Moving the capital]] costs 200 Prestige and gives the new [[capital|capital]] Walls +1. A capital is best kept in the interior, away from the front.	[[move_capital|迁都]]花费名望 200，新[[capital|治所]]城墙 +1。治所宜设于腹地，以远离前线。
+89f116db	Victory and Closing the Book	胜负与收官
+0a384805	Holding most of the commanderies [[unify|unifies the realm]]; the share required depends on the difficulty. Once the outcome is settled, the game can be [[closing|closed]] early, and the historians write a verdict.	据有天下多数郡县即[[unify|一统天下]]，所需比例依难度而定。形势已定时亦可提前[[closing|收官]]，由史官撰写评语。
+e17f5574	A campaign does not end when every city is lost but troops remain. The realm can take shelter with another as a [[guest|guest army]] and carry out its tasks, or seize a city of its own. After a long stay it can also [[usurp|supplant the host]].	城池尽失而兵马尚存时，战役并未结束：可投奔他方，充任[[guest|客军]]，承担差事；亦可自行夺取城邑。寄居日久，还可[[usurp|反客为主]]。
+4ee506ba	Every function can be looked up in the [[season|Annals]] at any time.	各项功能均可随时在[[season|典籍]]中查阅。
+065c3afe	Opening the Menu	打开菜单
+9167fdf9	Click the menu at the upper right.	点击右上角的菜单。
+28a6947a	The menu holds saved games, the Annals, and settings for language, difficulty and sound.	菜单中有存档、典籍、语言、难度与声音等设置。
+e000e672	A campaign is saved automatically every season, and the last five seasons are kept. There are also three slots for saving by hand, which can be loaded from the menu or the title screen. “Back one season” undoes a season.	正式战役每季自动存档，保留最近五季；另有三个手动存档位，可在菜单或开始界面读取。「回到上季」可撤回一季。
+d4f60cf7	Language, difficulty, volume and the conditions that stop time can be changed at any moment. The three difficulties are At Ease, Even Odds and Uphill. At Ease suits a first game.	语言、难度、音量与停表条件均可随时更改。难度分从容、寻常、艰难三档，初次游玩宜选从容。
+ce654a53	Closing the Menu	合上菜单
+5dafcfb6	A new game begins with the choice of scenario, realm and difficulty. The scenarios open in [[start184|184]], [[start190|190]] and [[start200|200]]. Every realm has a mission tree of its own.	开始新局时，依次选定剧本、势力与难度。剧本有[[start184|中平元年]]、[[start190|初平元年]]、[[start200|建安五年]]三种，各势力均有各自的任务书。
+7f61285f	Household and Marriage	家室与婚姻
+72d5bb16	Principal wife, children and heir	正室、子女与储君
+1836d044	Marriage talks: candidates, standing and gifts	议婚：人选、名分与聘礼
+56a8f2af	Events and Counsel	事件与献策
+4f5bc20b	The event window and its consequences	事件窗与各项后果
+2ee2f2fd	Folding away, reopening and deciding	收起、重新打开与裁定
+23e02cb3	Adopting or rejecting counsel	采纳或驳回献策
+98a73e59	The Late Game and Saving	后期与存档
+29d66cf9	Rank, heir, the Son of Heaven, vassals and moving the capital	爵位、储君、天子、附庸与迁都
+b2873836	Victory, closing the book and losing every city	胜负、收官与失去据点
+d02edfc5	Saved games and settings	存档与设置

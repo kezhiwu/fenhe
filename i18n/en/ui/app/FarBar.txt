@@ -1,0 +1,10 @@
+5f5a61e5	{0} to {1}	{0}往{1}
+8e5ad83f	This army	此军
+15a9ebcc	, about {0} days; {1} and others must be taken, {2} cities in all	，约{0}日，须破{1}等{2}城
+8696c721	, about {0} days; {1} must be taken on the way	，约{0}日，须破{1}
+ce1d2bd8	, about {0} days, through friendly land all the way	，约{0}日，沿途均为本方或盟友地界
+986b2ca2	March	出发
+a8fe4172	All armies here	同城各军同往
+9f3ec467	Sets out together with the {0} other armies stationed here.	与同驻的{0}军一并出发。
+e4e4f516	View the place	看此地
+1e25ed1f	Call off	作罢

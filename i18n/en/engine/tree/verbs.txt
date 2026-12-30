@@ -1,0 +1,16 @@
+246df84a	{0} receives the Son of Heaven	{0}奉迎天子
+9f778266	{0} handed over to {1}.	{0}移交{1}。
+5b3ddf03	{0} marries {1}.	{0}迎娶{1}。
+d08e67a8	{0} submits with all its people.	{0}举众归附。
+e0aaba68	{0} comes under our rule.	{0}归入治下。
+da786a0c	{0} comes to serve us.	{0}来投。
+11ad7b88	We are now allied with {0}.	与{0}结盟。
+a136b4d6	is murdered	遇害
+95817692	Liu Bei's old followers are now at war with our side.	刘备旧部与本方为敌。
+9df3c3c8	Guan Yu and Zhang Fei have raised his old followers in arms.	关羽、张飞率旧部起兵。
+9ffd158d	War with {0}.	与{0}开战。
+e1c944d1	{0} marches against us.	{0}出兵来攻。
+f8cdd509	{0} accepts the title.	{0}接受称号。
+b10d9101	{0} is named heir.	{0}立为继承人。
+f9e97a94	@skip	代号有误：{0}（{1}）
+fd905f3a	@skip	不认得的地点：{0}

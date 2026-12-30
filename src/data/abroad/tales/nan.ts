@@ -1,4 +1,4 @@
-// 南海、天竺各国自己的大事。写法见 engine/abroad/tales.ts。
+// 南海、天竺各国自己的大事。写法见 engine/tales/abroad.ts。
 export const NAN_TALES = `
 linyi:gongcao ?R:oulian | 象林起兵
 {王}原为象林县功曹之子，因官吏盘剥日甚，起兵杀死县令，占据县城。部众请求确定名号与官制。

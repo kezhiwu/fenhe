@@ -1,0 +1,47 @@
+28c8beb9	assaulting {0}, {1}	正攻{0}，{1}
+d3b736f6	Turning back to {0}, {1} days out	折返{0}，{1}日可至
+bdb32119	Hold fast	固守
+7a56c6a9	Attack	进攻
+59446786	Move	移往
+25165e0b	, {0} days left	，余{0}日
+0dd6485a	 (lord)	（主公）
+6a3c876a	Out of	发自
+b218a814	Stationed	驻
+26df2f2f	CMD {0} · VAL {1}	统 {0} · 武 {1}
+6b977010	This land feeds {0} men; {1} are stationed	此地可养{0}人，驻{1}人
+8213e6ae	Orders:	军令：
+ef6c8da9	Hold fast instead	改为固守
+aee14bcb	 Tribal troops on loan	所借番兵
+91c042dd	, home in {0} seasons	，余{0}季归部
+a23ff36a	, their term is up	，期满待归
+21bd01a7	On the march to	远行往
+c4c06267	· about {0} days	 · 约{0}日
+0e3e8026	, {0} cities must fall	，须破{0}城
+3976139f	Tap a distant city on the map to send this army there.	点击地图上的远处城池，可命此军前往。
+e716c60d	Attack {0}	攻{0}
+bbdf535b	Own strength	本军战力
+a3f45cc0	Defenders' strength	守军战力
+27a12025	Move to {0}	移往{0}
+2cb8d248	Masterless ·	无主 · 
+209548dd	Far stronger than the enemy	本军兵力远胜
+0452b1b2	Advantage ours	本军占优
+1d5580f9	Evenly matched	势均力敌
+6aa48b94	Advantage theirs	敌军占优
+b1258661	{0} CMD {1} VAL {2}	{0} 统{1} 武{2}
+ba8f4f68	Merge	合兵
+c467bcb0	Absorb {0} armies here	并同郡{0}军
+3f74e4aa	Merges our other armies in this commandery into this one.	将同郡的本方军团并入此军。
+9befc95f	Split	分兵
+251966e5	Split off half	分出一半
+ccabca8d	Too few troops	兵力太少
+9ec669da	Splits off half the troops as a new army.	分出一半兵马，另成一军。
+a04a6ff8	Send Them Home	放还番兵
+3477f8bb	Dismiss	遣散
+0a8733bc	Manpower +{0}	兵源 +{0}
+3ca269be	Disbands this army; half the soldiers return to [[manpower|Manpower]].	解散此军，一半兵员退回[[manpower|兵源]]。
+7a3bf42a	Refill	补满
+fa52589d	Refill to “{0}”	按「{0}」补满
+52ba2303	Draw {0} men from across the realm	自全境征{0}人补入
+a7c16b67	{0} {1} men	{0} {1}人
+f3a265de	{0}Defensive strength here about {1}	{0}守此地战力约 {1}
+43147e94	Enemy ·	敌军 · 

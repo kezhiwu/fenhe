@@ -1,14 +1,15 @@
-// 城：城徽、城名、围城进度、奇观、特产、商路，以及势力的大字名号。
+// 城：城徽、城名、奇观、特产、商路，以及势力的大字名号。围城的进度天天在变，画在 Over.tsx。
 import { useMemo } from 'preact/hooks';
 import { FAR_SITE } from '../../data/sites';
-import { routeRaided } from '../../engine/trade';
-import { GOODS, WONDER } from '../../engine/tradedata';
-import type { County, GameState } from '../../engine/types';
-import { county } from '../../engine/util';
-import { type Chunk, chunk, f1, P } from '../geo';
-import { IconPath } from '../icons';
-import { layoutRealms } from '../realm';
+import { GOODS, WONDER } from '../../engine/core/tradedata';
+import type { County, GameState } from '../../engine/core/types';
+import { county } from '../../engine/core/util';
+import { P } from '../../engine/world/map';
+import { routeRaided } from '../../engine/econ/trade';
+import { IconPath } from '../kit/icons';
+import { type Chunk, chunk, f1 } from './geo';
 import { lbl, Seg } from './parts';
+import { layoutRealms } from './realm';
 
 const shortName = (n: string) => n === '河南尹' ? '河南' : n.length > 2 && n.endsWith('郡') ? n.slice(0, -1) : n;
 const INK = '#1E1A16', LIGHT = '#F4ECDA';
@@ -27,16 +28,15 @@ function Badge({ c, cap }: { c: County; cap: boolean }) {
 
 function TownStrip({ st, sg }: { st: GameState; sg: Chunk<County> }) {
   const me = st.player, isCap = (c: County) => st.facs[c.owner]?.capital === c.id;
-  const key = sg.it.map((c) => `${c.name}${c.owner === me ? 'm' : ''}${isCap(c) ? 'c' : ''}${c.blds.walls ? 'w' : ''}${c.siege && c.siege.p > 0 ? c.siege.p.toFixed(2) : ''}`).join();
+  const key = sg.it.map((c) => `${c.name}${c.owner === me ? 'm' : ''}${isCap(c) ? 'c' : ''}${c.blds.walls ? 'w' : ''}`).join();
   return useMemo(() => (
     <Seg x0={sg.x0} x1={sg.x1}>
       {sg.it.map((c) => {
-        const [x, y] = P(c.lon, c.lat), cap = isCap(c), sg = c.siege && c.siege.p > 0 ? c.siege.p : 0;
+        const [x, y] = P(c.lon, c.lat), cap = isCap(c);
         const cls = c.kind === 'tribe' ? 'm-tribe m-lod-mid' : c.kind === 'seat' || cap ? 'm-county m-lod-mid' : 'm-county m-xian m-lod-near';
         return (
           <g key={c.id} data-town={c.id} style={lbl(x, y, FAR_SITE.has(c.id) ? 1.6 : 1)}>
             <Badge c={c} cap={cap} />
-            {sg > 0 && <circle r="4.6" fill="none" stroke="#A8322A" stroke-width="1.4" stroke-dasharray={`${(sg * 28.9).toFixed(1)} 30`} transform="rotate(-90)" />}
             <text class={cls + (c.owner === me ? ' mine' : '')} y={c.kind === 'seat' ? 8.5 : 7.2} text-anchor="middle">{shortName(c.name)}</text>
           </g>
         );

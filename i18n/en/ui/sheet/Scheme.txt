@@ -1,0 +1,8 @@
+cea9cd63	{0} (stores {1})	{0}（存粮 {1}）
+c3941b11	{0} ({1}, Loyalty {2})	{0}（{1}，忠诚 {2}）
+1cfddd6c	{0} (Support {1})	{0}（民心 {1}）
+1ec9fba0	Scheme this season:	本季施计：
+3f74bc53	No scheme laid this season	本季尚未施计
+e8e9c5e7	Mastermind {0} (WIT {1})	主谋 {0}（谋 {1}）
+56062277	There is no target for schemes at present.	当前无可施计的对象。
+e6950f82	No target available	无可选目标

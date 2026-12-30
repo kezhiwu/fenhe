@@ -1,0 +1,122 @@
+f20fe6c6	Opening Gongsun Zan's Host	打开公孙瓒军
+3ce6733c	Click “Gongsun Zan's Host” in the table.	在表中点击「公孙瓒军」。
+893d566b	Gongsun Zan holds Yijing and Youbeiping, which border the player's realm. [[opinion|Favor]] runs from −100 to 100. Gifts, marriages, trade and common enemies raise it. War and broken alliances lower it.	公孙瓒据易京、右北平，与本方接壤。[[opinion|好感]]自 −100 至 100：赠礼、联姻、通商与共同之敌使其上升，交战与背盟使其下降。
+5b818f46	Click “Send gifts.”	点击「赠礼」。
+9c3685ec	“Ally” is not available yet, and its tooltip shows how much Favor is missing. One [[gift|gift]] costs 600,000 cash and gives Favor +15.	「结盟」暂不可用，其提示框注明尚缺的好感。[[gift|赠礼]]一次用钱 60 万，好感 +15。
+114adc77	Click “Ally.”	点击「结盟」。
+bda90929	[[ally|Allies]] can be asked to march, and each side draws supply on the other's land. Breaking an alliance costs Prestige and Favor.	[[ally|盟友]]可应请出兵，彼此可于对方地界取得补给。断盟则损失名望与好感。
+bd91dfb9	Beyond the Alliance	盟约之外
+e75f34c0	Allies can be [[calltoarms|asked to march]] against an enemy. “Marriage alliance” joins two families as [[kin|in-laws]]. “Urge them to submit” can make a weak realm a [[vassal|vassal]], which pays tribute each season and can be [[annex|annexed]] when Favor is high enough.	盟友可应请对本方之敌[[calltoarms|出兵]]。「联姻」使两家结为[[kin|姻亲]]。「劝其归附」可使弱小势力成为[[vassal|附庸]]，每季纳贡，好感足够时可[[annex|吞并]]。
+eef5d050	Unclaimed Cities	无主之城
+591b9d9d	Click Dai on the map.	点击地图上的代郡。
+2ae1b314	Dai has no owner, and its garrison keeps the gates shut. Such a city can be attacked, or won over by [[woo|overtures]].	代郡无主，守卒闭门自保。此类城池可出兵攻取，亦可遣使[[woo|招抚]]。
+996abaa8	Click “Send Overtures.”	点击「遣使招抚」。
+ec7c5a3f	Overtures cost Prestige and Coin and are resolved at the end of the season. Prestige, Legitimacy and troops on the border raise the odds, and the city's garrison lowers them. One envoy can be sent each season.	花费名望与钱，季末判定。名望、大义与边境驻军提高胜算，城中守备降低胜算。每季限派一位使者。
+e8e91696	Opening the Wuhuan	打开乌桓
+0c979395	Click “Wuhuan” under “Tribes.”	在「部族」一栏点击「乌桓」。
+9d2c82bc	The peoples of the steppe and the hills are [[tribe|tribes]]. Each has its own chief, and none sets out to seize commanderies. Friendly tribes trade and lend troops. Resentful ones raid the border in autumn and winter.	塞外与山地诸族为[[tribe|部族]]，各有首领，不主动争夺郡县。亲附者可互市、借兵，怨望者于秋冬犯边。
+fa17f698	Click “Open a Market.”	点击「开关互市」。
+998ce2ac	[[mart|Border trade]] benefits both sides each season. The Hu and the Qiang bring Horses, the Shanyue Iron, and the Western Regions Coin. While it lasts, Favor rises and the tribe does not raid.	[[mart|互市]]使双方每季获益：胡羌出马，山越出铁，西域多财货。互市期间好感上升，对方不犯边。
+af752954	Click “Borrow Troops.”	点击「借兵」。
+f5ecebd1	[[borrow|Borrowed troops]] serve for two years in a battalion of their own and do not merge with other armies. At the end of the term they can be sent home with rewards or kept on at higher pay.	[[borrow|借兵]]为期两年，番兵自成一营，不与本部合并。期满可厚赏遣归，或加饷续留。
+0d942d95	To [[incite|incite]] a tribe is to set it on a neighbor at war with the player's realm. Success depends on the tribe's Favor toward both sides and on the Strategist's Wit. Enemies can do the same.	[[incite|煽动]]使部族进攻与本方交战的邻国。成败取决于部族对双方的好感与军师之谋。敌方亦可施行。
+038b2bd6	Opening Wa	打开倭国
+df106dbe	Click “Wa” under “Foreign realms.”	在「外国」一栏点击「倭国」。
+5c8ecab4	Wa, Linyi, Kushan, Parthia and Rome are among the [[foreign|foreign realms]]. Without a common border or a past exchange of envoys, no dealings are possible.	倭国、林邑、贵霜、安息、大秦等为[[foreign|外国]]。疆界不相接且未曾通使者，无法往来。
+6becabfb	Click “Send an Envoy.”	点击「遣使通好」。
+ea2c6363	An [[envoy|embassy]] travels stage by stage and takes several seasons there and back. Distance, sea crossings and enemy territory all add to the risk. [[mart|Trade]] and the [[fief|granting of titles]] become possible only after envoys have been exchanged.	[[envoy|使团]]逐站行进，往返需时数季。路程越远，渡海与途经敌境越多，归途风险越高。通使之后方可[[mart|通商]]与[[fief|册封]]。
+2fe2203e	Choosing the Envoy	选定使者
+b5c30177	Click the first person listed.	点击列出的第一人。
+dc741ca8	Only people without a post can be sent, and greater Wit and Politics give better odds. When no one is available, the interpreter goes. An envoy cannot command troops or hold office during the journey.	无职务的人物方可出使，谋略与政事较高者胜算较高；无人可派时，由译长前往。出使期间不得领兵或任官。
+31ffa15f	To the End of the Season	推进至季末
+12df9676	Click “Advance” and wait for the end of the season.	点击「推进」，直至季末。
+445bf1c4	Overtures are resolved at the end of the season. The embassy and the borrowed troops are both shown on the map.	招抚于季末判定。使团与借来之兵均显示于地图。
+b897e99a	Dai Comes Over	代郡归附
+21821e01	Dai has come over. [[order|Support]] is low in a city won by overtures, so [[relief|relief]] and an Administrator are advisable. Overtures do not add to [[threat|Threat]].	代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不累积[[threat|威胁]]。
+1239c67f	Click “{0}.”	点击「{0}」。
+3881407a	Click the arrow above the details to go back to the overview.	点击详情上方的箭头，返回总览。
+7acaec2f	Click “Overview.”	点击「总览」。
+a39931cd	The Mission Tree	任务书
+3998d020	Each realm has its own tree of [[mission|missions]], built on recorded history, which gives direction to a campaign. Rewards are mainly permanent claims and permanent modifiers.	每个势力各有一套[[mission|任务]]，以史事为骨架，为经营提供方向。奖励以永久宣称与永久修正为主。
+1391db8a	Volumes	分卷
+2e4a433e	Missions are arranged in volumes. Clicking the name of a volume jumps to it. Dragging moves the view, and the wheel or two fingers zoom it. “Whole volume” at the lower left fits the volume to the screen.	任务分卷排列，点击卷名即跳至该卷。拖动可移动画面，滚轮或双指可缩放；左下角的「全卷」将本卷收入画面。
+ec20beb2	Reading a Mission	查看任务
+71521dd9	Click “The Peach Garden Oath.”	点击「桃园结义」。
+79977415	The kind of mission is at the upper left of the card, and small seals show the kinds of reward. The state is at the bottom: ready to begin, conditions unmet, or waiting for an earlier mission.	卡片左上角为任务类型，小印为奖励类别，底部为状态：可推行、条件未达成、未解锁。
+b19fb2fe	Mission Details	任务详情
+89f1b25f	The Oath of the Peach Garden	桃园结义
+4c99e48c	The historical basis, time, cost, prerequisites, conditions and rewards are listed on the right. A permanent modifier lasts to the end of the game. A permanent claim gives just cause to take the land.	右侧列出史实依据、所需时间、花费、前置任务、完成条件与奖励。永久修正终局有效；永久宣称使该地可名正言顺地攻取。
+4ed4801b	Begin mission	推行任务
+2b502c72	Click “Begin mission.”	点击「推行任务」。
+4bca1a66	Only one mission can be in progress at a time. If its conditions lapse, progress stops. If it is abandoned, half the cost is refunded.	同一时间只能推行一项。推行期间条件不足，则进度停止；中止推行，则退还半数花费。
+b1b12923	A Locked Mission	未解锁的任务
+aa037296	Click “Against the Yellow Turbans.”	点击「讨伐黄巾」。
+04f7c151	A mission with a lock is not open yet. Every prerequisite must be completed first.	带锁的任务尚未解锁。前置任务全部完成之后，方可着手。
+03193eb4	Items in Red	红字条目
+9722d372	Against the Yellow Turbans	讨伐黄巾
+5c90cec6	Requirements that are not met are in red. A goal completes itself once its conditions are met. A crisis must be resolved within a time limit. Missions joined by “or” are [[excl|mutually exclusive]], and only one of them can be completed.	未满足的各条以红字标明。目标任务在条件达成后自动完成；危机任务须于限期内达成；以「或」相连者为[[excl|互斥任务]]，只能完成一项。
+c122e175	Overview	总览
+f9c84269	The overview has three pages, “Now,” “Summary” and “Gains,” which list the mission in progress, the endings, and the claims and modifiers gained.	总览分为「进行」「概要」「所得」三页，列出推行中的任务、结局，以及已得的宣称与修正。
+ad0e1fe8	Two Kinds of Ending	两种结局
+af2e8e8a	Click “Summary.”	点击「概要」。
+1a0a8fc3	A [[ending|route ending]] grants a permanent modifier, and the game goes on. A final ending, once completed, ends the game in victory.	[[ending|路线结局]]给予一项永久修正，游戏继续进行；最终结局完成后，游戏以胜利告终。
+46f9f854	Closing the Mission Tree	关闭任务书
+6d525baa	The mission in progress moves on with the date. There is no need to stay on this page.	推行中的任务随日期推进，无须停留在此页。
+d98098b1	Waiting for Completion	等待完成
+fffc5c62	Click “Advance” and wait until the mission is completed.	点击「推进」，直至任务完成。
+2f036203	“The Peach Garden Oath” takes one month.	「桃园结义」所需时间为一个月。
+765b7fbf	Mission completed	任务完成
+09eda5ad	Click “Noted.”	点击「知悉」。
+69ed093b	This window appears when a mission is completed and lists what has been gained. Rewards take effect at once. Permanent modifiers can be found on the “Gains” page.	任务完成后弹出此窗，列明所得。奖励即时生效，永久修正可在「所得」页中查看。
+670d6e5c	The Statecraft Page	方略页
+57a1f123	[[tech|Statecraft]] has three branches, Agriculture, Warcraft and Governance, with twelve levels each. Every level corresponds to a year.	[[tech|方略]]分农政、军略、治术三支，各十二级，每级对应一个年份。
+003e2cfa	Choosing a Reform	选定方略
+8bdd2f48	Click the marked item.	点击标出的一项。
+d050b9b1	Research uses [[sci|Learning]], which comes from academies and from cities entrusted with “Learning.” Studying ahead of the year costs more, and behind it less.	研究消耗[[sci|学]]。各城学宫与「兴学」之策增加学的产出。提前于年份研究，费用上升；落后于年份，费用下降。
+74518336	The effect, the makeup of the cost and the condition for [[boost|inspiration]] are listed below. Meeting the condition cuts the cost by 30%.	下方列出该项效果、费用构成与[[boost|鼓舞]]条件。达成鼓舞条件，费用 −30%。
+411bf604	The Ideals Page	理念页
+6e84012f	Switch to “Ideals.”	切换到「理念」。
+4bdcd8fc	A slot for an [[idea|ideal]] opens each time enough reforms have been completed. A game has eight slots in all.	方略达到一定项数，开放一个[[idea|理念]]槽，全局共八槽。
+65d5432f	Filling a Slot	理念入槽
+b8ae363a	Click the marked “Slot it.”	点击标出的「入槽」。
+df2d8239	Each slot holds one set of ideals, for the economy, the military or governance. Mastering certain pairs of sets brings a [[combo|pairing bonus]].	每槽放置一组理念，分经济、军事、治术三类。特定两组均学成后，另有[[combo|组合奖励]]。
+79d1c58c	Studying an Ideal	学习理念
+5eb12117	Click the button that begins with “Study.”	点击「学」字开头的按钮。
+45213d39	Each set has five ideals, studied one by one with Learning. Completing all five brings the bonus of the set. When a set is removed, everything learned in it is lost.	每组五条，以学逐条学习，全部学成后获得组奖励。撤下一组时，已学内容作废。
+59e8c446	The Commerce Page	工商页
+38bbbbce	Open “Commerce” in the “Realm” group.	打开「政」一组中的「工商」。
+59eb6f16	The page lists the prices of goods, trade routes and wonders. The line at the top breaks down trade revenue.	工商页列出物产行情、商路与奇观。最上方一行为工商岁入的构成。
+b113f083	Salt, iron, horses, silk and copper are the five [[goods|goods]]. Holding one source brings a bonus, each source yields income every season, and prices move with supply and demand. Goods already held are shown darker.	盐、铁、马、丝、铜为五种[[goods|物产]]。据有一处产地即获加成，产地每季另有收入，价格随供需浮动。加深的一格为本方已有产地者。
+8ab4ea03	Opening a Trade Route	开设商路
+199fa2e5	Click the marked “Open.”	点击标出的「开通」。
+3819a606	Places with a market can open a [[route|trade route]] to other places of the realm or to realms that are not at war with it. The income depends on the distance and on the markets and Population at both ends. War breaks a route off, and enemy troops at the border halt it for the season.	有市坊的郡县可开设[[route|商路]]，通往本方或未交战的他方。收益取决于路程、两端市坊与人口。开战即中断，敌军压境的季度停运。
+90052300	[[wonder|Wonders]] are of two kinds. Relics exist from the start and can be restored once. Works require the right year and possession of the city. Only one of each can exist, and it passes to whoever takes the city.	[[wonder|奇观]]分为两类：古迹开局即存在，可修缮一次；营造须达到年份并据有该城，天下仅有一座，城破则归新主。
+72ad7cf5	The Court Page	朝堂页
+dbe52b8b	Switch to “Court.”	切换到「朝堂」。
+79ed77b8	The page lists the five groups of the [[estates|great clans]] and the five kinds of edict.	朝堂页列出[[estates|世家豪族]]五个集团与五类政令。
+9865e3dc	Influence and Favor	影响与好感
+36f3df3c	[[clout|Influence]] is a group's weight at court. At [[estate_app|Favor]] 30 or more a group is devoted and brings bonuses. At −30 or below it is discontented and brings penalties. At −60 or below it is resentful and causes trouble.	[[clout|影响]]为该集团在朝中的分量。[[estate_app|好感]] 30 以上为拥戴，提供加成；−30 以下为不满，带来减益；−60 以下为怨望，将引发事端。
+9acde40a	Rewarding a Group	赏赐
+2ac45e9c	The Kin and Consorts have negative Favor, so a reward is advisable. Each group can be rewarded once in four seasons.	宗亲外戚好感为负，宜加恩赏。每个集团四季可受赏一次。
+d9cf638e	Leaning On and Restraining	借重与抑制
+ba8003b0	Leaning on a group brings an immediate gain and lowers its Favor. Restraining it costs Legitimacy and lowers its Influence.	借重某一集团，可即时获得收益，其好感下降；抑制则损失大义，使其影响力降低。
+70f81ab4	[[policy|Edicts]] are of five kinds, Land, Appointments, Revenue, Military and Moral Instruction, with one of each in force. The likes and dislikes of the groups are listed below.	[[policy|政令]]分田制、选官、财赋、兵制、教化五类，每类施行一项。各集团对政令的好恶列于其下。
+a16bd093	Enacting an Edict	推行政令
+7c622869	Click “Enact” below “Light Taxes, Light Labor.”	点击「轻徭薄赋」之下的「推行」。
+12fae2b6	An edict costs Coin and takes full effect after four seasons. The same kind cannot be changed again for twelve seasons.	推行须花钱，四季后完全生效，同类政令十二季内不得再改。
+b9508625	Each season, Favor moves toward a target value. Hovering over the “Favor” line, or holding it, shows everything that makes up the target.	集团好感每季向目标值变动。在「好感」一行停留或长按，可查看构成目标值的各项原因。
+4eabc692	Diplomacy and Neighbors	外交与邻邦
+d41f339c	Favor, gifts and alliances	好感、赠礼与结盟
+8b863188	Winning over cities without an owner	招抚无主之城
+eb599896	Tribes: border trade, borrowed troops, incitement	部族：互市、借兵、煽动
+e5993263	Foreign realms: sending envoys	外国：遣使通好
+5a82842c	Missions, Statecraft and Ideals	任务、方略与理念
+0683e01e	The mission tree and the two kinds of ending	任务书与两种结局
+c2e4344e	Carrying out missions and their rewards	推行任务与领受奖励
+fa4bfaa8	Research and inspiration	研究方略与鼓舞
+70b9f839	Ideal slots and sets	理念槽与理念组
+d6d6c5c3	Commerce and Court	工商与朝堂
+c0341f74	Goods, trade routes and wonders	物产、商路与奇观
+0b8571b0	Influence and Favor of the five groups	五个集团的影响与好感
+4d16f1c9	Rewarding, leaning on and restraining groups	赏赐、借重与抑制
+fada4514	Five kinds of edict	五类政令

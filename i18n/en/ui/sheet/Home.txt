@@ -1,0 +1,30 @@
+df144b7e	{0} days to go	还有{0}日
+e5ee3054	Asking for {1}{2} for {0} ({3})	为{0}求{1}{2}（{3}）
+c388d11c	Father {0}	父{0}
+dbbbae08	Mother {0}, living	母{0}在堂
+da0e0db4	Principal wife	正室
+f5d3dd69	Husband	夫婿
+24664070	From {0}	出自{0}
+8c42a660	Take office	出仕
+fb190de3	Ask her to serve	请其出仕
+f0e95064	She may lead armies, govern and serve as strategist. Senior ministers will object: Legitimacy −3, Scholar-Gentry Favor −5.	可任主将、太守或军师。朝中老臣将有异议：大义 −3，士族好感 −5。
+404bc5d1	Come home	归家
+2431aa15	No consort yet	尚无夫婿
+4828661d	No principal wife yet	尚无正室
+ba05c2ab	Not yet married. A husband who runs the household well benefits the treasury, Support and morale.	尚未成婚。夫婿主持家务，可增益府库、民心与军心。
+36965c80	Not yet married. A principal wife who runs the household well benefits the treasury, Support and morale.	尚未娶妻。正室主持家务，可增益府库、民心与军心。
+2f0ae974	{0} children	子女 {0} 人
+c0c131ab	Child of {0}	{0}所出
+f94740c7	Married to {0}	配{0}
+e0d251f1	In {0}	在{0}
+9edc4b6d	{0}'s tutor	{0}的师傅
+2af58c35	While being taught, the child improves most in the tutor's best ability and takes on some of the tutor's temperament, until coming of age.	受教期间，师傅最擅长的能力增长较快，性情亦受其影响，至成年为止。
+f7c1085a	Studies under {0}	从{0}学
+9a2dd48b	Still in swaddling	尚在襁褓
+d3e6952e	Let her take office	准其出仕
+e36288b7	Name as heir	立储
+a4ca6f02	No children yet	尚无子女
+984c9c02	Unmarried officers	未婚部下
+ecc6e858	Arrange marriages for officers	为部下议婚
+ab8300b8	A marriage is arranged for an unmarried officer: Regard rises, and rises further if a woman of the ruler's clan is given.	为未婚部下议婚，成婚后交情上升；许以本家宗女则上升更多。
+92ccde14	Go-between on the road	媒人在途

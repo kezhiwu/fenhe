@@ -1,0 +1,8 @@
+27e4026a	level	级
+7619e37b	Built this month: {0}	本月{0}落成
+0393f674	{0} works finished this month: {1}{2}	本月落成{0}处：{1}{2}
+3d3e17a1	 and others	等
+7e421895	{0} finishes {1}	{0}落成{1}
+78f2a391	{0} finishes {1} and more	{0}等{1}处落成
+0c777e3c	{0} grows into a {1}: yields +{2}%, Support +{3}	{0}升为{1}，产出 +{2}%，民心 +{3}
+823a0767	“{0}” has been completed; the next statecraft can be chosen	方略「{0}」研究完成，可选择下一项

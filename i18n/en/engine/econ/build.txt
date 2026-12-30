@@ -1,0 +1,6 @@
+e764a276	Already queued	已在队列
+e055e70e	At maximum level	已满级
+9ea38104	Requires statecraft “{0}”	需方略「{0}」
+37054671	Already has {0}	已有{0}
+d4188092	Another improvement is already queued	营建队列中已有其他改良
+701dbc5b	The markets of {0} have grown; it is now a {1}	{0}市井渐盛，升为{1}

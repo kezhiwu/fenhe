@@ -1,9 +1,9 @@
 // 教程的零件：一步长什么样、看得见的局面、在舞台上找东西、怎样从眼下这一页走到该去的那一页。
-import { absDay } from '../../engine/clock';
-import type { LessonId } from '../../engine/teach';
-import type { Faction, GameState } from '../../engine/types';
-import type { MapMode, Sel } from '../MapView';
-import { groupOf, type SheetId } from '../Sheets';
+import { armyById } from '../../engine/core/armies';
+import type { Faction, GameState } from '../../engine/core/types';
+import type { LessonId } from '../../engine/game/teach';
+import type { MapMode, Sel } from '../map/parts';
+import { groupOf, SheetId } from '../sheet/list';
 
 /** 界面此刻停在哪里，由 Game.tsx 每次重画时交过来 */
 export interface TeachUI {
@@ -32,8 +32,8 @@ export interface View {
 export type Op = string | [string, string];
 export type Gesture = 'tap' | 'dbl' | 'hover' | 'pick' | 'drag' | 'zoom' | 'type';
 /** 在哪里做：地图、什么都没选中、事件窗、军议、战况、某城、某郡、某将的军团、某势力、某一页、某人的名帖…… */
-export type Place = 'map' | 'bare' | 'help' | 'menu' | 'report' | 'event' | 'counsel' | 'war' | 'scroll' | 'any' | `city:${string}` | `jun:${string}` | `army:${string}` | `fac:${string}` | `sheet:${SheetId}` | `who:${string}` | `wed:${string}`;
-export type At = string | string[] | ((v: View) => string | string[] | null);
+type Place = 'map' | 'bare' | 'help' | 'menu' | 'report' | 'event' | 'counsel' | 'war' | 'scroll' | 'any' | `city:${string}` | `jun:${string}` | `army:${string}` | `fac:${string}` | `sheet:${SheetId}` | `who:${string}` | `wed:${string}`;
+type At = string | string[] | ((v: View) => string | string[] | null);
 
 export interface Step {
   t: string; // 题目
@@ -57,12 +57,11 @@ export interface Lesson { id: LessonId; name: string; sub: string[]; min: number
 /** 走偏了时的指引：先点哪里，才能回到该去的地方 */
 export interface Hint { at: string | string[]; op: Op; g?: Gesture; look?: string }
 
-export const day0 = (st: GameState) => absDay(st);
 
 // —— 在舞台上找东西 ——
 export const stageOf = () => document.querySelector('.stage') as HTMLElement | null;
 /** 看得见：有大小、没藏起来、有一部分在舞台里面 */
-export function seen(el: Element): boolean {
+function seen(el: Element): boolean {
   const r = el.getBoundingClientRect();
   if (r.width < 2 || r.height < 2) return false;
   const s = stageOf()?.getBoundingClientRect();
@@ -120,7 +119,7 @@ export function wayTo(to: Place | undefined, v: View): Hint | null {
   if (kind === 'city') return u.sel?.kind === 'county' && u.sel.id === id ? null : u.sel?.kind === 'army' ? { at: '.side .x', op: CLOSE } : { at: `[data-town="${id}"]`, op: '在地图上点击标出的城池。', look: id };
   if (kind === 'jun') return u.sel?.kind === 'jun' && u.sel.id === id ? null : u.sel?.kind === 'army' ? { at: '.side .x', op: CLOSE } : { at: `[data-town="${id}"]`, op: '双击地图上标出的城池。', g: 'dbl', look: id };
   if (kind === 'army') {
-    const cur = u.sel?.kind === 'army' ? v.st.armies.find((a) => a.id === u.sel!.id) : undefined, goal = v.st.armies.find((a) => a.gen === id);
+    const cur = u.sel?.kind === 'army' ? armyById(v.st, u.sel!.id) : undefined, goal = v.st.armies.find((a) => a.gen === id);
     if (cur && cur === goal) return null;
     if (cur && goal && cur.loc === goal.loc) return { at: `.herearmies [data-lead="${id}"]`, op: '同城另有军团，点击标出的一支。' };
     return { at: `[data-gen~="${id}"]`, op: '在地图上点击标出的军旗。', look: goal?.loc };

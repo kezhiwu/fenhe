@@ -1,7 +1,0 @@
-71f2858d	Daughter of the Clan
-6920d9f8	View the painting
-213d13d4	is {0} years old and governs with a regent
-ee200ee7	has taken charge
-b35d989d	{0} has succeeded under the late ruler's will and {1}.
-08bf5f63	{0}, a kinsman, has succeeded and {1}.
-454e97f9	There was no heir. The generals have chosen {0}, who {1}.

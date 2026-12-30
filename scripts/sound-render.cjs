@@ -1,4 +1,4 @@
-// 离线渲染配乐/音效并量电平：先 npx esbuild src/ui/audio.ts --bundle --format=iife --global-name=Snd --outfile=/tmp/snd/snd.js，再 node scripts/sound-render.cjs peace:30 war:30 turn:3
+// 离线渲染配乐/音效并量电平：先 npx esbuild src/ui/sound/audio.ts --bundle --format=iife --global-name=Snd --outfile=/tmp/snd/snd.js，再 node scripts/sound-render.cjs peace:30 war:30 turn:3
 const { chromium } = require('/opt/node22/lib/node_modules/playwright');
 const fs = require('fs');
 (async () => {

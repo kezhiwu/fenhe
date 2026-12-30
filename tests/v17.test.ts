@@ -1,10 +1,11 @@
 // v1.7：谋士献策、人物事件链、冷门史实放宽、电脑方面军
 import { describe, expect, it } from 'vitest';
-import { endTurn, mutate, newGame } from '../src/engine/game';
-import { adoptCounsel, counselText, rejectCounsel, COUNSEL } from '../src/engine/counsel';
-import { chooseEvent } from '../src/engine/events';
-import { char } from '../src/engine/util';
-import type { GameState } from '../src/engine/types';
+import { mutate, season } from './help';
+import type { GameState } from '../src/engine/core/types';
+import { char } from '../src/engine/core/util';
+import { chooseEvent } from '../src/engine/tales/events';
+import { adoptCounsel, COUNSEL, counselText, rejectCounsel } from '../src/engine/ai/counsel';
+import { newGame } from '../src/engine/game/start';
 
 /** 玩家一方按固定办法应付：事件轮流选，献策单季采纳、双季驳回 */
 function playAs(player: string, scenario: string, seed: number, turns: number) {
@@ -25,7 +26,7 @@ function playAs(player: string, scenario: string, seed: number, turns: number) {
       st = mutate(st, i % 2 || counselText(st)!.why ? (s) => rejectCounsel(s) : (s) => adoptCounsel(s));
       expect(st.counsels?.length ?? 0).toBe(n0 - 1);
     }
-    st = endTurn(st);
+    st = season(st);
   }
   return { st, seen };
 }
@@ -38,9 +39,9 @@ describe('谋士献策', () => {
   });
   it('采纳加忠诚，接连驳回三次就心灰', () => {
     let st = newGame({ player: 'cao', scenario: '200', seed: 3 });
-    for (let i = 0; i < 3; i++) st = endTurn(st);
+    for (let i = 0; i < 3; i++) st = season(st);
     let guard = 0;
-    while (!st.counsels && guard++ < 6) st = endTurn(st);
+    while (!st.counsels && guard++ < 6) st = season(st);
     expect(st.counsels).toBeTruthy();
     const by = st.counsels![0].by;
     const l0 = char(st, by)!.loyalty;

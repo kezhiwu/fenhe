@@ -1,15 +1,15 @@
 // 事件的节奏：散在整月里，从开局匀到终局；攻城各有各的日子；消息不刷屏
 import { describe, expect, it } from 'vitest';
-import { COMMON_EVENTS } from '../src/engine/common_tales';
-import { dueEvent, runDays, startClock, tickDay } from '../src/engine/clock';
-import { chooseEvent, DEFS, whose } from '../src/engine/events';
-import { nextStorm, stormToday, XUN } from '../src/engine/field';
-import { idle, paceOf, queue } from '../src/engine/pace';
-import type { GameEvent, GameState } from '../src/engine/types';
-import { absDay, DAYS, ifLucky, turnOf } from '../src/engine/util';
 import { fresh } from './fresh';
+import type { GameEvent, GameState } from '../src/engine/core/types';
+import { absDay, DAYS, ifLucky, turnOf } from '../src/engine/core/util';
+import { nextStorm, stormToday, XUN } from '../src/engine/world/field';
+import { COMMON_EVENTS } from '../src/engine/tales/common_tales';
+import { chooseEvent, DEFS, whose } from '../src/engine/tales/events';
+import { dueEvent, idle, paceOf, queue } from '../src/engine/tales/pace';
+import { runDays, tickDay } from '../src/engine/game/clock';
 
-const game = (player: string, scenario: string) => { const st = fresh({ player, scenario, seed: 3 }); startClock(st); return st; };
+const game = (player: string, scenario: string) => { const st = fresh({ player, scenario, seed: 3 }); return st; };
 /** 玩几年，每件事一到就选头一项；返回每件事到的日子。任务裁定以后当场给出的结果，与那一件算作一回 */
 function play(st: GameState, years: number) {
   const at: { day: number; id: string }[] = [];

@@ -1,0 +1,40 @@
+80952257	Coin and Manpower +5%, Support +2, officers' Loyalty +3	钱、兵源 +5%，民心 +2，部下忠诚 +3
+26d3f3d7	Coin and Manpower a further +5%, Support +2, Loyalty +3	钱、兵源再 +5%，民心 +2，忠诚 +3
+4e7e4052	One step higher, and a new reign title	再进一级，并改元
+5793e099	Great Design ·	大业 ·
+57ce0903	{0} places make up the Great Design. Hold {1} of them, rise to {2}, and it is done.	志在必得之地共 {0} 处，据有 {1} 处、位至{2}，大业即成。
+6fe2314c	Still lacking: {0}	还缺：{0}
+8ccc4152	Title · {0}	位号 · {0}
+ccfe735a	Rank · {0}	爵位 · {0}
+b6720cff	Rise to {0}{1}	进位为{0}{1}
+4eba8384	Rise in rank	进位
+ff5c4bea	Prestige −{0}	名望 −{0}
+e0dd34f5	A vassal of {0} may not rise in rank	依附于{0}，不得进位
+883c47d2	The throne is already ascended	已登大位
+1180039d	Our lord {0}, aged {1}{2}	主公{0}，年{1}{2}
+f090918b	, advanced in years	，春秋已高
+a484ea89	Successor: {0}	嗣位者：{0}
+34437e13	{0} (age {1}{2})	{0}（{1} 岁{2}）
+543d6699	, formally named	，已册立
+ce37af97	, by seniority	，按长幼
+ab054806	None; the generals elect a successor when the ruler dies	无人；主公去世后由众将推举
+f8fd8f4a	Name	立
+4cded2fb	Name {0} heir	立{0}为储
+7b2479cb	Age {0} CMD {1} POL {2}	{0}岁 统{1} 政{2}
+3eb3d991	No sons or brothers in service yet	尚无出仕的子弟兄弟
+e6f38742	Children: {0}	膝下：{0}
+4ae43c12	Our lord has sworn to avenge	主公誓报
+5769e0b6	.	之仇。
+c9226a88	The Han line is ended.	汉祚已绝。
+b6228d7e	The Han emperor is under our control ({0}).	汉帝在本方控制下（{0}）。
+d08649e7	The Han emperor is under the control of {0} ({1}).	汉帝在{0}控制下（{1}）。
+92c89af0	The Han emperor's whereabouts are unknown.	汉帝下落不明。
+1813aa78	View {0}	查看{0}
+72b2f32b	A vassal of {0}.	依附于{0}。
+20f3792a	 commanderies)	郡）
+d8062881	Urge {0} to submit	劝{0}归附
+5c366af8	Willing	愿意
+5f3cea40	There are no independent minor realms nearby.	相邻地区无独立小势力。
+80b79fce	Capital: {0}	治所：{0}
+0b96abc4	Move capital to {0}	迁都{0}
+00217f9d	{0} souls	{0}口

@@ -1,0 +1,16 @@
+7e601fd1	Held captive by {0}	羁押于{0}
+609cddc9	Living in retreat at {0}	隐居{0}
+f1d0d390	Living in the country	居于乡里
+99b5f662	General · {0}	主将 · {0}
+9ad6d6ae	Envoy to {0}	奉使{0}
+f466e376	Commandery seat	郡治
+67fa410e	County town	县城
+72807650	Tribal camp	部落
+c95bd56a	Truce {0} seasons	停战{0}季
+bebe6bdd	Favor {0}	好感 {0}
+99beba6d	next assault in {0} days	{0}日后再攻
+17214aeb	assault today	今日攻城
+2dde7e93	No Works available	无可用之工
+820034a4	{0} days	{0}日
+7c71c841	~{0} mo	约{0}个月
+5715774d	under one in ten	不足一成

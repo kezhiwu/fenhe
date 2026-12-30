@@ -1,0 +1,77 @@
+35ff991b	Vengeance	复仇
+f0c49849	Reclaiming lost lands	收复故地
+12d4a30f	Aiding an ally	援助盟友
+39866b31	Claim on their land	宣称其地
+cc5af129	Upholding the Son of Heaven against the disloyal	奉天子以讨不臣
+fda8c18e	Punishing a usurper	讨伐僭逆
+3ebb4e80	to punish their raids	惩其犯边
+a5e9c671	Punishing rebels	讨伐逆贼
+5f6b88be	Invalid target	无效目标
+5b2ffc3e	Already at war	已在交战
+27ad0a7b	Too distant for armies to reach	相距过远，兵马无法抵达
+877c0644	A vassal of {0} cannot declare war on its own (independence is declared under Decisions)	依附于{0}期间不能自行宣战（可在决议中自立）
+de697177	Both are vassals of the same overlord	双方为同一宗主的附庸
+a45ac529	An ally; the alliance must be dissolved first	对方为盟友，须先解除同盟
+1e1efefb	{0} seasons left on the truce	停战协议尚余 {0} 季
+0cf8b199	{0} is a hostage with {1}; war is impossible	{0}在{1}为质，不能宣战
+387c02f0	the hostage	质子
+3d1ef632	Not enough Legitimacy to go to war without cause	大义不足，不能无名兴兵
+872a5f51	{0} betrays its in-laws: Legitimacy −10	{0}背弃姻亲，大义 −10
+a29da39f	{0} goes to war while holding a hostage and loses the trust of other lords: Legitimacy −10	{0}扣留质子而兴兵，失信于诸侯，大义 −10
+2121bb73	{0} declares war on {1}{2}	{0}向{1}宣战{2}
+d9f919e9	 (without just cause, Legitimacy −	（师出无名，大义 −
+bcf630ff	{0} honors its pact and joins the war against {1}	{0}应盟约，对{1}参战
+a099b4d5	The court does not deal with rebels	朝廷不与叛逆往来
+e9ce7ddb	Willing to lay down arms	愿意罢兵
+4550e7c4	Believes it has the advantage and refuses peace	自认占优，拒绝罢兵
+ccad7394	Still wants to fight	还想再打
+23461621	{0} and {1} make peace	{0}与{1}议和
+b6bbef30	Too far apart to aid each other	相距过远，无法相互救援
+9b1552e4	A vassal cannot make alliances of its own	附庸不能另行结盟
+ce77e683	Willing to ally	愿结盟好
+99cb6308	Not enough Favor (needs {0}, now {1})	好感不足（需 {0}，现 {1}）
+2f7892aa	{0} and {1} form an alliance	{0}与{1}结盟
+90f27ccc	{0} and {1} break their alliance	{0}与{1}断盟
+c3fa7c6a	Conditions not met	条件不符
+bcdf74c7	They are allied with our enemy	对方与敌人有盟约
+3389e1ca	The ally will not march (willingness {0}, needs 45)	盟友不愿出兵（意愿 {0}，需 45）
+8d31297e	At the request of {1}, {0} marches against {2}	{0}应{1}之请，对{2}出兵
+f6555ce7	March	出兵
+5e4793ac	Personal inclination	个人倾向
+de37b4ca	Lord's legitimacy	主公大义
+98515959	Kin	宗族
+650bd1bd	Promoted	已加官
+5b2d4660	Entrusted with an orphan heir	受托孤之重
+39122562	Friendship with the lord	与主公的交情
+6cc457f2	Grudge against the lord	与主公的嫌隙
+0ea5e34c	At odds with {0}	与{0}不和
+3a85e8c7	Proud (passed over for office)	骄傲（未加官）
+07ee5c4f	Recently rewarded	近期受赏
+5a6d9a2d	Holds high office	身居要职
+b9e085ab	Rich rewards	厚加赏赐
+ced22c6e	Rank and title	加官进爵
+82d541ec	{0} answers {1}'s summons	{0}应{1}征辟
+36edbfd9	Raid the Granaries	劫粮
+50186011	Burns 30% of an enemy's grain stores and cuts the supply line of its armies for two seasons	焚毁交战敌国三成存粮，并截断其大军的粮道两季
+24058e98	Rumors	流言
+4650d600	Enemy commandery Support −25	敌郡民心 −25
+61d55cb4	An enemy officer's Loyalty −25; below 20, the officer may defect to our side	敌方人物忠诚 −25，低于 20 时可能来投
+1a95bc6b	Incite Defection	招降
+b4ce1d0c	An enemy commandery with Support below 30 comes over to our side (its garrison withdraws)	民心低于 30 的敌郡改旗归附（守军撤走）
+c5649fe6	Too distant to attempt	相距过远，无法施行
+9391f823	Only against enemies at war with us	仅可用于交战的敌国
+dc32819c	Invalid target	目标无效
+ebc7726b	Loyal and upright; sowing discord has no effect	其人忠义，离间无效
+18f8acb8	Only commanderies of enemies at war with us can be incited	仅可招降交战敌国的郡
+e08d01b7	That commandery's Support is not below 30	该郡民心不低于 30
+745ac9d5	Must border our lands	须与本方接壤
+a0ab770a	The raid succeeds: {0} loses {1} Grain	劫粮成功：{0}损失粮 {1}
+9837a065	, and {0}'s supply line is cut for two seasons	，{0}粮道断绝两季
+c12e3f17	The raid fails	劫粮失败
+bb9ab113	Rumors spread: {0} Support −25	流言传开：{0}民心 −25
+be52aa2c	The rumors fail to spread	流言未能传开
+966718e1	Discord is sown with {0}; Loyalty falls to {1}	离间{0}成功，忠诚降至 {1}
+9905752d	, and {0} comes over to us	，{0}来投
+9aa39947	The attempt to turn {0} fails	离间{0}失败
+fe02b609	{0} changes banners and joins us	{0}易帜归附
+ea362567	The attempt to win over {0} fails	招降{0}失败

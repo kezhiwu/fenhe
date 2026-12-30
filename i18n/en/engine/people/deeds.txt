@@ -1,0 +1,198 @@
+ad4f0ab2	Visit	登门
+943cd4cd	Call at the person's home and get better acquainted	登门拜访，增进了解
+b13848fd	The friendship deepens, and the person's temper becomes known	交情加深，并得知其性情
+1c6167d8	Drink Together	对酌
+82b58b35	Drink together and talk in private	设酒对饮，私下交谈
+9e881e58	The friendship deepens; the guest may let a secret slip	交情加深；对方可能酒后失言，泄露隐情
+3f532dba	The talk turns to quarreling, and the friendship suffers slightly	言语失和，交情略减
+85c512e3	Hunt Together	同猎
+c16a5be3	Ride out hunting together	同往郊外射猎
+0405c8e9	The friendship deepens greatly, above all with warriors	交情大幅加深，对武将尤为有效
+34f78762	Someone may fall and be injured	可能坠马受伤
+ecbdd99d	Give a Gift	送礼
+3f8f7fce	Choose a gift to suit the person's taste	按对方喜好选赠礼物
+f762d4fb	The effect doubles if the gift suits	合其喜好时效果加倍
+7f7b14ec	The upright may refuse it	刚直之人可能拒收
+60643e41	Ask for Teaching	求教
+c8a3ef40	Study the person's special skill as a pupil	以弟子之礼请教其专长
+0cd2236c	The friendship deepens, and the ruler may improve the corresponding skill	交情加深；主公的相应能力可能提高
+df9eb237	Make Peace	劝和
+1073694a	Hold a banquet to reconcile two officers who are at odds	设宴调解两名不和的部下
+dca00646	They are reconciled and can serve together without penalty	两人和解，此后共事不受影响
+6f914a1b	The attempt fails, and both resent the ruler	调解不成，两人对主公不满
+74999f47	Call In a Favor	求还人情
+98b8ad78	Ask for an old favor to be repaid	要求对方偿还旧日人情
+7d7d2596	The request is always granted, and the debt is settled	对方必定应允，人情就此抵消
+709bc4e7	Investigate	打探
+ec15b090	Bribe members of the household to learn its secrets	收买其门下宾客，打探隐情
+5d137187	The person's temper becomes known, and any offense gives leverage	得知其性情；若有过失，可取得把柄
+141d1036	Discovery causes resentment	被其察觉，引起怨恨
+24b76d0e	Use a forged letter to make the lord suspicious	伪造书信，使其君主产生疑忌
+a12b5988	Lord and officer fall out, and Loyalty drops sharply	君臣失和，其忠诚大幅下降
+67cbfd21	If exposed, relations between the two factions worsen	事情败露，双方关系恶化
+d3199c80	Entice	招诱
+e96ffb25	Offer high office to win the person over	许以高位，劝其改投本方
+63b9cae3	The person joins us	对方加入本方
+05f93856	Coerce	要挟
+700f856b	Use the leverage to force compliance	以所握把柄相胁迫
+9d4663f6	Loyalty rises sharply, but the person bears a grudge	忠诚大幅提高，但怀恨在心
+517e170e	Expose	揭发
+0ef4a623	Publish the evidence and punish the offense	公布其罪证，依法处置
+38848ff0	Dismissal without loss of Legitimacy; the Loyalty of the other officers rises	免去其职务，大义不受损；其余部下忠诚提高
+e570a921	Conceal	遮掩
+407f6c42	Destroy the evidence in the person's presence and take no action	当面销毁罪证，不予追究
+18479f72	The person owes a favor	对方欠下一份人情
+d142ad71	gold and silk	金帛
+2028a010	a fine horse	名马
+50630b7d	books	书卷
+995e1d11	a sword	宝剑
+6039917c	a brocade robe	锦袍
+b6c93839	@skip	统
+c102a2e1	WIT	谋
+c937af97	POL	政
+d5e06b01	Already under way in secret: “{0}”	正在暗中进行“{0}”
+ae6c58f3	The ruler is occupied with “{0}”	主公正在进行“{0}”
+e03cec5c	Not enough Horses	马不足
+d33710ce	Too distant; no contact yet	相距过远，尚未通使
+60de9b9d	Already done this season; available again next season	本季已进行过，下一季方可再次进行
+0456e64c	Tried recently; available again in {0} seasons	近期已尝试，{0} 季后可再次进行
+ba4e5aae	Courteous treatment	以礼相待
+a54c2b21	Temper: {0}	性情{0}
+82200b9f	Temper unknown	性情未知
+32123227	A career soldier	武将出身
+e387baf9	Unskilled with bow and horse	不擅弓马
+c1fb3cfb	The ruler's Wit	主公的谋略
+0969b9d1	Existing friendship	以往的交情
+5def2379	Existing ill feeling	以往的嫌隙
+6b90cfb4	Gifts cannot be sent in wartime	两方交战，无法送礼
+28adc225	A courteous gift	以礼相赠
+bda183fd	Is fond of {0}	喜爱{0}
+cb857582	Not at odds with any colleague	并无不和的同僚
+d0dd51c6	The ruler hosts in person	主公亲自设宴
+49ba449d	The ruler's standing	主公的声望
+d6587d68	The old grudge between them	两人的旧怨
+5c52665f	Their regard for the ruler	两人对主公的态度
+d501e346	A suspicious temper	性情多忌
+15135abc	An old favor owed	旧日人情
+a31566ac	They are our vassal	对方为本方附庸
+5f22feb6	The trait “Loyal and Righteous” rules this out	具有“忠义”特质，不会改投
+37bc2f16	Sworn brother of the lord	与其君主为结义兄弟
+5916abd8	Work through agents	派人办理
+bbad161b	Wit of {0}	{0}的谋略
+92eecf04	The target's Wit	对方的谋略
+71cdb45d	The target's Loyalty ({0})	对方忠诚（{0}）
+e21aa55b	Regard for the ruler	对主公的态度
+b614c3ca	{0} serves with us	{0}在本方任职
+012dcaee	Our Prestige is higher	本方名望较高
+1a1a41a7	Our Prestige is lower	本方名望较低
+a4b1b138	Values honor	性情重义
+a09bf986	We hold leverage	本方握有其把柄
+5772cf95	A favor is owed	对方欠下人情
+c9728187	Leverage in hand	握有把柄
+fff2ba3c	The road is long	路途遥远
+08ae43f6	Called but found no one at home	登门未遇
+d92800e1	{0} called on {1} but found no one at home	{0}登门拜访{1}，未能相遇
+ac2fd5a7	The friendship grows slightly	交情略增
+e488115d	The ruler called in person	主公登门拜访
+3a34c274	{0} calls in person	{0}亲自登门拜访
+338bb9e5	{0} called on {1}; {2}	{0}登门拜访{1}，{2}
+97d01f6b	they said little and understood each other	两人寡言而相得
+59a9cfc0	they talked until nightfall	两人畅谈至夜
+b26f0d6c	the conversation went well	相谈甚欢
+ecb37ee8	The friendship deepens; temper: {0}	交情加深，得知其性情{0}
+65f6471f	Quarreled over wine	酒后言语失和
+a9ad974d	{0} and {1} drank together and quarreled	{0}与{1}对饮，言语失和
+4a933faa	The friendship cools a little	交情略减
+fa1e9e58	Enjoyed drinking together	对饮甚欢
+871ae93c	{0} drank too much and let a secret slip: {1}	{0}酒后失言，泄露隐情：{1}
+d8d10af1	Leverage gained	取得把柄
+7c3e08c7	{0} and {1} drank and talked late into the night	{0}与{1}对饮至夜，交谈融洽
+c23a991f	The friendship deepens	交情加深
+e22116f0	Injured while hunting	射猎时受伤
+c761904d	{0} fell from a horse while hunting and was injured	{0}射猎时坠马受伤
+9e87ea7c	The friendship suffers slightly, and life expectancy may fall	交情略减，寿命可能缩短
+6c0dd358	Saved while hunting	射猎时相救
+c8765c91	A life saved while hunting	射猎时的救命之恩
+f468a996	Saved {0} after a fall while hunting	射猎时救护坠马的{0}
+cc2204b3	{0} fell from a horse while hunting and was saved by {1}	{0}射猎时坠马，{1}及时救护，使其脱险
+7525f7c9	The ruler now owes a favor	主公欠下一份人情
+346aeaf9	Rode out hunting together	同往射猎
+b9b1914e	{0} and {1} hunted for three days with good results	{0}与{1}出猎三日，收获颇丰
+5058459d	The friendship deepens greatly	交情大幅加深
+a749e253	Slighted by a gift of money	以财物相轻
+ed873437	The gift did not suit	礼物不合心意
+9916ae88	{0} returned the gift of {1}, declining private presents	{0}退回{1}，表示不受私赠
+47726d0b	{0} accepted the gift of {1} without enthusiasm	{0}收下{1}，反应冷淡
+8ab40933	An upright person who dislikes such gifts	其人刚直，厌恶馈赠
+3a11f972	Received {0}	获赠{0}
+4d818d0c	{0} gave {2} {1}{3}	{0}以{1}赠{2}{3}
+7a6521a7	, a welcome choice	，甚合其意
+af6f3fe6	The gift suited, and the friendship deepened greatly	合其喜好，交情大幅加深
+ec7183ee	Asked for advice	虚心请教
+eb57e717	{0} consulted {1} but learned nothing	{0}向{1}请教，未有所得
+23c73915	Asked to be taught	以礼求教
+288a36ae	{0} studied with {1} for several days and learned much	{0}向{1}请教数日，颇有所得
+f54865df	Ruler: {0} +1	主公{0} +1
+23c5c684	{0} consulted {1}, as a pupil would, on {2}	{0}以弟子之礼向{1}请教{2}
+0ea08866	strategy	兵机
+d6c4bd7c	archery and riding	弓马
+b0743b55	the command of troops	行阵
+cafc0796	Pressed to make peace	勉强调解
+2f1c8203	{0} tried to reconcile {1} and {2} without success	{0}为{1}与{2}调解，未能成功
+3ebc76ba	Both are dissatisfied	两人均有不满
+5e2de733	Reconciled by the ruler	经主公调解而和好
+a06d591c	Settled an old quarrel	调解旧怨
+f85df57a	Reconciled with {0} by the ruler	经主公调解，与{0}和好
+61a2d544	{0} and {1} were reconciled at the banquet	{0}与{1}在席间和解
+07ea435e	They can now serve together without penalty	此后共事不受影响
+0381f3db	Repaid an old favor	偿还旧日人情
+5855e2fe	{0} agreed to the request in return for an old favor ({1})	{0}应允所请，以报旧日人情（{1}）
+5110632a	Loyalty +25	忠诚 +25
+7bb6153b	{0} has joined us in return for an old favor	{0}为报旧恩前来投奔
+1faf5be0	Joins us at no cost	加入本方，无须花费
+ec4231a7	{0} has withdrawn in return for an old favor	{0}为报旧恩撤兵
+6d2dff66	Truce for six seasons	两方停战六季
+0f28e44a	{0} has sent a friendly embassy in return for an old favor	{0}为报旧恩遣使修好
+ae3b21b0	Favor +35	好感 +35
+d861af97	{0} has secretly sent money in return for an old favor	{0}为报旧恩，暗中资助钱款
+8c8b7597	Coin received	获得钱款
+86d9130f	Had my affairs investigated	遣人打探隐私
+fd9678fe	The agents sent to watch {0} were discovered	打探{0}的人员行迹败露
+0276bbaa	The target knows and resents it	对方已经知情，心生怨恨
+b9dc58ea	The household of {0} was discreet, and nothing was learned	{0}门下守口严密，未有所获
+2bd1ab2d	Confirmed against {0}: {1}. {2}	查实{0}{1}：{2}
+d835b385	Several weeks of inquiry found nothing against {0}	查访{0}数旬，未发现过失
+5b2f6f45	Temper: {0}; no leverage	性情{0}，无把柄
+cba4c4d7	The plan to estrange {0} was exposed when the letter reached {1}	离间{0}的计划败露，书信为{1}所得
+a6acb5da	Favor with {0} −15	与{0}好感 −15
+adc9e86c	{0} read the letter and took no notice	{0}阅信后未予理会
+70a0887e	Suspicion caused by rumors	因流言而相互猜疑
+194f87f4	{0} suspects {1} of disloyalty, and {2} is uneasy	{0}怀疑{1}不忠，{2}因此不安
+005564fb	{0}: Loyalty −24	{0}忠诚 −24
+ba35cba0	Refused an outside offer	拒绝外人招诱
+bce554e7	{0} had the messenger arrested and sent to {1}	{0}将来使押送{1}处
+c70b617a	Favor with {0} −18	与{0}好感 −18
+5b1e9038	{0} declined the offer, and it was never made public	{0}谢绝邀请，事情未曾泄露
+0481120c	Offered high office	以高位相召
+01a58970	Enticed {0} away	招诱部下{0}
+25090a25	Left {0} for {1}	弃{0}而归{1}
+78769b69	{0} has left {1} and joined us	{0}离开{1}前来投奔
+d42047fc	Joins us	加入本方
+a545df43	Coerced with a secret	以把柄相胁迫
+7e2aac4d	{0} secretly handed over money to keep the matter quiet	{0}秘密交出钱款，请求不予公开
+14192d9a	Coin received; Loyalty to the present lord falls	获得钱款；其对现任君主的忠诚下降
+da65d612	{0} has submitted	{0}表示服从
+6795333a	Loyalty +35, lasting +12; bears a grudge	忠诚 +35，长期 +12；怀恨在心
+73c8717b	Exposed: {0}	{0}事发
+4617b93a	Charges against {0} have become public in {2}: {1}	{0}{1}之事在{2}公开
+1eef0052	{0}: Loyalty −35	{0}忠诚 −35
+b88b1857	Humiliated in public	当众受辱
+1eb62700	Dismissed from office. Charge: {0}	{0}事发，被免职
+1d6e3d7e	{0} was dismissed in open court. Charge: {1}	{0}因{1}被当堂免职
+40d33ece	Legitimacy +3, Loyalty +2 for the other officers	大义 +3，其余部下忠诚 +2
+eb345405	Destroyed the evidence and took no action	销毁罪证，不予追究
+78fc3980	A past offense forgiven	昔日不予追究之恩
+8f249858	{0} destroyed the evidence and took no action	{0}销毁其罪证，不予追究
+5de3f8f4	{0} destroyed the evidence in front of {1}, who bowed in thanks and left	{0}当面销毁罪证，{1}拜谢而去
+73966087	Friendship +35{0}; a favor is owed	交情 +35{0}；对方欠下一份人情
+02170b0d	, Loyalty +15	，忠诚 +15

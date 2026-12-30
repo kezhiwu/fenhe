@@ -1,0 +1,224 @@
+6594fd60	Sorcery	鬼道
+76b1dbb6	The queen rules by divination, and the many lands obey without war	女王以占卜治国，诸国不经征战亦奉其命
+f82f7bac	Unite the hundred lands of Wa under one ruler	统一倭地百余国，共奉一王
+b79a52ba	The hundred lands of Wa now serve one ruler, and seventy or eighty years of war are at an end.	倭地百余国共奉一王，延续七八十年的战乱至此平息。
+f3a8a3ec	Port of the Crossing	渡海之津
+7490301d	Han envoys, iron ingots and bronze mirrors all come ashore here	汉使、铁铤与铜镜均由此上岸
+d3d8f3f1	Hold the chief port of the crossing and go on to unite Wa	掌握渡海要港，进而统一倭地
+34b0fe03	Iron and mirrors pass through Ito to all of Wa, and the many lands come here to receive their titles.	铁与镜经伊都流通倭地，诸国均至此受封。
+5b6c1473	The Inland Sea	内海水道
+b6fbe60e	It commands the route through the Inland Sea, and every ship passes through its waters	扼守内海航路，往来船只均经其境
+1287de56	Control the Inland Sea from Yamato in the east to Tsukushi in the west	控制内海，东至大和，西至筑紫
+9e40daf2	The whole of the Inland Sea belongs to Toma.	内海全境归于投马。
+09f77e97	Iron Arrowheads	铁镞
+9405caf0	Well supplied with iron arrowheads, and led in war by the king in person	多备铁镞，国王亲自统军
+e7c6ce4d	Replace the queen and become king of Wa	取代女王，成为倭王
+48847053	The king of Kuna has replaced the queen and rules Wa.	狗奴国王取代女王，统治倭地。
+ff0fe232	Eight Million Gods	八百万神
+8aa207c1	The gods of all the lands are said to gather at Izumo every autumn	相传每年秋季，诸国之神聚于出云
+ebe4ba49	Bring every land to worship at Izumo	使诸国均至出云祭祀
+972df3ff	The kings of every land worship at Izumo and acknowledge it as their overlord.	诸国之王均至出云祭祀，奉其为共主。
+f8204e32	The Name of King of Jin	辰王之名
+864c1e9b	The other lands honor the title and accept its mediation	诸国奉其名号，遇事听其调停
+45777e2c	Turn an elective kingship into true rule over the Three Han	由诸国共推之王成为三韩之主
+c37990bc	The seventy-eight lands of the Three Han are united under the king of Jin.	三韩七十八国统一于辰王之下。
+98ffeb67	A Branch of Buyeo	夫余别种
+8a10c0e6	A people of northern horsemen who hold the good fields along the Han River	出自北方骑马之民，据有汉水两岸良田
+d1257223	Take Mahan in the south and Daifang in the north	南取马韩，北收带方
+aca8dea5	From the Han River to the southern sea, all use the calendar of Baekje.	自汉水至南海，均奉百济正朔。
+54239786	The Six Districts	六部
+8c73ea0c	The royal city has six districts, each with its own chief; strong in defense	王京分为六部，各有首领，善于守御
+92c27538	Absorb Jinhan and Byeonhan into one country	兼并辰韩与弁韩，成为一国
+f6673e2e	Saro has grown from a small land into the master of the Three Han.	斯卢由小国发展为三韩之主。
+b30e3a15	The Land of Iron and Sea	铁海之国
+344a800a	It lives by ironworking and shipping; the Han, the Ye and the Wa all come for its iron	冶铁与海运并重，韩、濊、倭皆来取铁
+f5c8d872	Control the Three Han through the iron trade	以铁利控制三韩
+a06f297f	All the iron of the Three Han comes from Guya, and every land obeys it.	三韩之铁均出自狗邪，诸国均从其号令。
+71791009	Mountain Forts	山城
+e9a95aa8	They live along the valleys; against a strong enemy they clear the fields and withdraw to mountain forts	依山谷而居，遇强敌则清野，退守山城
+2e176207	Leave the valleys, take Liaodong and win Lelang	出山谷，取辽东，收乐浪
+6a6fde65	Everything from the Liao River to the Han River belongs to Goguryeo.	自辽水至汉水，均归高句丽所有。
+c94355e5	The Old Country of Dongmyeong	东明旧邦
+91a1be75	Known for its horses and well supplied with grain; the great clans each lead one of the four roads	以良马著称，粮食充足，诸加分领四出道
+9920fcd1	Restore the Four Roads and reach the sea	恢复四出道，疆域直达海滨
+48229798	The territory of Buyeo reaches from the Sungari to the sea.	夫余疆域自松花江直达海滨。
+19750439	Heavenly Horses of the Far West	西极天马
+26fe1036	A hundred and eighty thousand archers; the richest own four or five thousand horses each	控弦之士十八万，富人有马四五千匹
+576e64c2	Recover both banks of the Ili and bring in the cities of the Western Regions	恢复伊犁河两岸，收服西域诸城
+2e0746cb	The Kunmi has set up court at Chigu again, and the Thirty-Six Kingdoms send horses in tribute.	昆弥重立王庭于赤谷，西域三十六国均来献马。
+d8e971da	It breeds the finest horses known, which have more than once brought war upon it	所产之马为天下最优，亦屡次招致战祸
+7b5e67ac	Keep the horses and control the trade routes on both sides of the Onion Range	保有良马，控制葱岭东西商路
+a3166022	Dayuan holds the trade routes on both sides of the Onion Range as far west as Merv.	大宛据有葱岭东西商路，西至木鹿。
+e335e7c1	A Country on the Move	行国
+8b51b909	The court winters at Yueyueni and summers at Fannei, moving with the seasons	冬居乐越匿地，夏居蕃内，随季节迁徙
+eb4c1ebb	Unite the cities of Sogdia with the tribes of the steppe	统一粟特诸城与草原诸部
+dbce8dba	From the Syr Darya to the Aral Sea, every caravan pays its taxes to Kangju.	自锡尔河至咸海，商队均向康居纳税。
+b5ea973e	Man and horse wear heavy armor and charge with a long lance held in both hands	人马俱披重甲，双手持长矛冲锋
+84843b74	Hold the land from the Aral Sea to the Black Sea	据有自咸海至黑海之地
+e5931991	The Alans hold the land from the Aral Sea to the Black Sea.	阿兰人据有自咸海至黑海之地。
+282a1b0c	High-wheeled Carts	高轮车
+07b8dc3f	Whole clans travel in carts with very tall wheels	车轮高大，举族乘车迁徙
+745c3a1b	Drive out the Xiongnu and Xianbei and hold the land south of the Northern Sea	逐出匈奴与鲜卑，据有北海以南
+0d15d1f4	The Dingling hold the land from the Northern Sea south to the plains of Chile.	丁零据有北海以南至敕勒川之地。
+7631d229	Red Hair, Green Eyes	赤发绿瞳
+6a345317	Skilled ironworkers whose blades are sharp	善于冶铁，所铸刀剑锋利
+6cb648d9	Unite the valley of the Kem	统一剑水流域
+d199cf44	The whole valley of the Kem belongs to the Jiankun.	剑水流域均归坚昆所有。
+b1779b71	The Loulan Road	楼兰道
+00a1d671	It controls water and camels and deals with both the Han and the Xiongnu	掌握水源与驼队，周旋于汉与匈奴之间
+5a581c09	Unite the kingdoms of the southern road	统一南道诸国
+ab5675dd	All the kingdoms of the southern road are under Shanshan.	南道诸国均归鄯善统辖。
+ef4b2fe4	A Country with Two Masters	两属之国
+fc8fda78	The Han and the Xiongnu contended for it for two hundred years, and it dealt with both	汉与匈奴争夺二百年，该国依违两者之间
+1035f694	End its double allegiance and stand alone	摆脱两属地位，自立一方
+e6df5495	Jushi is no longer subject to any other power and holds the northern road in its own right.	车师不再臣属他国，独立据有北道。
+a0a4d3aa	Mountains on Four Sides	四面大山
+ffe7110a	The roads are steep and easily held, and there is fish, salt and reed enough	道险易守，渔盐蒲苇自足
+dec8d29c	Control the key points of the northern road	控制北道要冲
+2d3f6afb	Yanqi controls the northern road, and no one passes without its leave.	焉耆控制北道要冲，往来均须经其许可。
+332b09e3	The Land of the Forge	冶铸之国
+a9d1f62e	Much of the iron used in the Western Regions comes from Kucha, which is also famed for its music	西域诸国用铁多取自龟兹，乐舞亦负盛名
+e8fa19e3	Become the leader of the kingdoms of the northern road	成为北道诸国之长
+b922e476	The kingdoms of the northern road acknowledge Kucha as their leader, and there are a thousand stupas and temples in the city.	北道诸国均奉龟兹为长，城中塔庙千所。
+c49d8819	The River of Jade	玉河
+da16cae0	Jade is found in the river, and the temples support many monks	河中产玉，国中佛寺供养僧众
+f4e47747	Unite the southern road east and west of Khotan	统一于阗东西的南道诸国
+5bbd23e5	From Loulan to Yarkand, the kingdoms of the southern road belong to Khotan.	自楼兰至莎车，南道诸国均归于阗。
+b72470cd	The Gate of the Pamirs	葱岭道口
+992a22f9	The roads to the west meet here, and there is a regular market	地当西行诸路之会，有市列
+3e112276	Control the passes on both sides of the Onion Range	控制葱岭东西诸路口
+35b75e10	Kashgar controls the passes on both sides of the Onion Range.	葱岭东西诸路口均归疏勒控制。
+91c9fe3e	The Old Ground of Xianglin	象林故地
+60d1de8c	It often takes advantage of disorder in the Han lands to raid the commanderies to the north	常乘汉地动乱北上，侵掠郡县
+cf39da17	Take Rinan and Jiuzhen in the north and hold Funan in check in the south	北取日南、九真，南制扶南
+2533cc3d	The territory of Linyi reaches Jiuzhen in the north, and Funan is held in check in the south.	林邑疆界北至九真，南制扶南。
+6e8da783	Great Ships of the Swelling Sea	涨海大舶
+34c7f6fb	Ships eighty or ninety feet long carry six or seven hundred people across the Swelling Sea	船长八九丈，载六七百人，航行涨海
+68a2b981	Take Qudukun, Takkola and Dunxun, and win five or six thousand li of land	攻取屈都昆、九稚、典孙，开地五六千里
+171732ac	All the countries south of the Swelling Sea acknowledge the Great King of Funan.	涨海以南诸国均奉扶南大王之号。
+c696c0e6	Both Ends of the Strait	海峡两头
+b5cd2f22	Ships from east and west exchange cargoes here, and more than ten thousand people come to market every day	东西商船在此换货，日有万余人
+2171a59d	Control both ends of the strait	控制海峡两端
+54eacf57	Goods from east and west all pay duty at Dunxun.	东西商货均须在顿逊纳税。
+174c9343	Conjurers and Music	幻人与乐
+c49960e9	It deals with other countries through its musicians and conjurers	以乐舞与幻术交通诸国
+7480f233	Open the trade road from Yongchang to the sea	贯通永昌至海口的商路
+02309eee	The whole trade road from Yongchang to the sea belongs to the Shan.	自永昌至海口的商路均归掸国所有。
+dd326c16	Brick Cities	砖城
+437115cc	They build round brick cities, dig canals for their rice fields and do not favor war	筑圆形砖城，开渠种稻，不尚征伐
+f3791568	Unite the valley of the Irrawaddy	统一伊洛瓦底江流域
+0905c58c	The whole valley of the Irrawaddy belongs to the Pyu, and stupas line its banks.	伊洛瓦底江流域均归骠国，沿岸佛塔林立。
+dfd0def2	Meeting Place of Peoples	四海之会
+b2172af8	It draws on Greek, Iranian and Indian custom and has the horses of the steppe	兼采希腊、伊朗与天竺之制，据有草原良马
+28135eca	Restore the borders of Kanishka, from Pataliputra in the east to Merv in the west	恢复迦腻色伽的疆域，东至华氏城，西至木鹿
+b3dc56cf	The old realm of Kanishka has been restored in full, and the gold coins again bear the title King of Kings.	迦腻色伽的旧疆已全部恢复，金币重铸“万王之王”之号。
+c1633099	A Republic of Warriors	武人共和
+0a3a9b3b	An assembly of warriors decides affairs of state. The coins read “Victory to the Yaudheya host”	由武士大会议决国事，钱币铭文为“约德亚部众得胜”
+d03c07f7	Drive the Kushans out of the Five Rivers	将贵霜逐出五河之地
+aab58ebd	The land of the Five Rivers is no longer ruled by foreign kings.	五河之地不再受外来之王统治。
+00fad0f7	The Mouth of the Yamuna	阎牟那河口
+c775d187	It lies where two holy rivers meet, with a large population and plenty of grain	地处两条圣河交汇之处，人口与粮食充足
+bc6e688a	Unite the middle Ganges	统一恒河中游
+23ae22dc	The countries of the middle Ganges are united under Kaushambi.	恒河中游诸国统一于憍赏弥。
+012d5101	The Old Capital of Magadha	摩揭陀旧都
+2aae5f83	Pataliputra was the capital of the Mauryas, and the pillars of Ashoka still stand	华氏城为孔雀王朝旧都，阿育王石柱尚存
+9b3a3be2	Be a wheel-turning king once more and unite the Five Indias	重现转轮王之业，统一五印度
+a102b8ac	The Five Indias are united, and their ruler is honored as a wheel-turning king.	五印度归于一统，君主获尊为转轮王。
+f7744fa5	Coins and Inscriptions	钱币与碑铭
+7e2b951c	The Shakas are good archers and write their inscriptions in Sanskrit	塞人善射，碑铭用天竺雅语
+a3ff23ae	Expand from Ujjain to the Godavari	自优禅尼拓地至戈达瓦里河
+0da2b4f7	The Shakas hold everything from Ujjain to the Godavari, and their silver is current all along the west coast.	自优禅尼至戈达瓦里河均归塞种，西海岸通用其银币。
+8056e991	Lords of the Southern Road	南路之主
+e3e1a2da	The kings place their mothers' family names before their own and claim that their horses drink from three seas	国王名冠母姓，自称战马饮三海之水
+ec4045e4	Unite the Deccan and reach the three seas	统一德干，疆域达于三海
+ff88e224	The Deccan is united, and its borders reach the three seas.	德干归于一统，疆域达于三海。
+6de3a74b	The Dam on the Kaveri	高韦里之坝
+639f1f6c	The stone dam of King Karikala waters the fields, and rice is harvested twice a year	卡里卡拉王所筑石坝引水灌溉，稻作一年两熟
+4f5f7d83	Unite the three kingdoms of the south	统一南方三国
+57f8c192	The three kingdoms of the south are united under the Cholas.	南方三国统一于朱罗。
+75f4c737	Pearls and Poets	珍珠与诗会
+66afd1a0	Korkai has its pearls, and Madurai its academy of poets	科尔凯产珍珠，马杜赖有诗人之会
+9f405b39	Defeat two kings and five chiefs and lead the south	击败两王五侯，称雄南方
+83ef66fe	The Pandyas have defeated two kings and five chiefs, and poets have written songs in praise of the victory.	潘地亚击败两王五侯，诗人作颂以记其功。
+22a223bb	The Pepper Coast	胡椒之岸
+1a1d49fa	At the port of Muziris pepper is exchanged for Roman gold	穆吉里斯港以胡椒交换罗马黄金
+fb3513ca	Unite the pepper coast and the interior	统一胡椒海岸与内陆
+a88be804	The pepper coast and the interior belong to the Cheras. The epic relates that a Chera king carved the sign of the bow on a rock of the Himalaya.	胡椒海岸与内陆均归哲罗。据史诗所述，哲罗王曾刻弓徽于雪山之石。
+4e12af77	The Great Stupa and the Tanks	大塔与水库
+092b6f3d	Reservoirs are linked across the island, and its history is kept by the monks	岛上水库相连，史书由僧团编修
+c01ec218	Guard the island and its relics and win land across the strait	守护海岛与佛教圣物，进取对岸
+30f885c7	Both sides of the strait belong to the Lion Country.	海峡两岸均归师子国。
+9ec1258d	The Parthian Shot	回马箭
+be2767d3	Horsemen feign retreat and turn in the saddle to shoot at their pursuers	骑兵佯退，回身射击追兵
+5fdfa8fe	Drive Rome from the lands east of the Euphrates	将罗马逐出幼发拉底河以东
+f00b1163	The vassal kings come to Ctesiphon once more, and both banks of the Euphrates belong to the King of Kings.	诸王重至泰西封朝见，幼发拉底河两岸均归万王之王。
+32096b8b	The Sacred Fire	圣火
+09239288	The people honor the sacred fire and mean to restore the old Persian empire	国人尊奉圣火，以恢复波斯旧业为志
+cf6331b1	Replace Parthia and rebuild the Persian Empire	取代安息，重建波斯帝国
+ef545f88	The sacred fire burns from Istakhr to Ctesiphon, and the Persian Empire has been rebuilt.	自伊斯塔赫尔至泰西封均奉圣火，波斯帝国重新建立。
+45fc4715	Silver from the Mountains	山中银币
+4130083f	It holds the hills of the Zagros and strikes its own silver coins	据守扎格罗斯山区，自行铸造银币
+6517690f	Rebuild a kingdom with its capital at Susa	重建以苏萨为都的王国
+fdea177e	Susa is a royal capital once more.	苏萨重新成为一国之都。
+a59178cf	The City of the Sun	太阳之城
+dad61bb6	It stands in a waterless desert, and Trajan once failed to take it	地处沙漠，城外缺水，图拉真曾来攻而未能攻克
+6f1d3b69	Become overlord of the desert tribes	成为沙漠诸部的共主
+b0d7fc36	The desert tribes acknowledge Hatra as their overlord, and neither empire ventures to attack it.	沙漠诸部共奉哈特拉为主，两大帝国均不敢来犯。
+29840b5d	Between Two Emperors	两帝之间
+34defcf7	A high country with difficult roads that deals with both Rome and Parthia	地处高山，道路险阻，周旋于罗马与安息之间
+01fa4002	Restore the borders of Tigranes the Great, from the Caspian to the Black Sea	恢复提格兰大帝的疆域，自里海至黑海
+73e3f3c3	Armenia has recovered the borders of Tigranes the Great.	亚美尼亚恢复提格兰大帝时的疆域。
+2c181153	It controls the passes that lead from the steppe to the south	控制草原通往南方的山口
+87ec2ed8	Hold every pass between the Black Sea and the Caspian	控制黑海与里海之间的全部山口
+9bed6844	Every pass between the Black Sea and the Caspian belongs to Iberia.	黑海与里海之间的山口均归伊比利亚。
+4c1c8e6e	Sistan	锡斯坦
+4916a6f6	The hereditary lands of the house of Suren on the eastern border of Parthia	苏伦家族世袭的封地，位于安息东境
+f3400ea4	Raise the house of Suren above the king of Parthia	使苏伦家族凌驾于安息王之上
+73e4ea7e	Everything from the Helmand to the Indian Ocean belongs to the house of Suren.	自赫尔曼德河至印度洋均归苏伦家族。
+545da82c	Legions and Roads	军团与大道
+9987b3d6	Roads reach every province; the legions are excellent soldiers but constant in their demands for money	道路通达各行省，军团精锐而索赏无度
+dce22dd4	Hold the frontiers and restore the empire of Trajan	守住边墙，恢复图拉真时的疆域
+b0fe7423	Rome has recovered the empire of Trajan, and the doors of the temple of Janus are closed.	罗马恢复图拉真时的疆域，雅努斯神庙之门关闭。
+baf2c145	Both powers court its favor, and several languages are spoken at its court	两国竞相拉拢，宫廷通行多种语言
+665f6670	Remain independent between two empires and expand	在两大帝国之间保持独立并扩张疆土
+ffb3179e	Edessa is no longer subject to any empire.	埃德萨不再臣属于任何帝国。
+b2ab004e	The Grain Ships of the Strait	海峡粮船
+b3e5c080	Greek cities and Sarmatian horsemen side by side, living by the export of grain	希腊城市与萨尔马提亚骑兵并存，以输出粮食为业
+956a617a	Unite the north shore of the Black Sea	统一黑海北岸
+fe5c7fcc	The north shore of the Black Sea is united, and all its grain is shipped from Panticapaeum.	黑海北岸归于一统，粮食均由潘提卡佩翁输出。
+4e59215d	Across the River	河对岸
+2946fe21	Long years of war with Rome have taught them its methods	长期与罗马交战，熟习其战法
+9d9b7d42	Cross the Danube and take the provinces along it	渡过多瑙河，夺取沿岸行省
+dd972b65	Both banks of the Danube belong to the Marcomanni.	多瑙河两岸均归马科曼尼人。
+398a757b	The Many Tribes	诸部
+b850ced4	The tribes are many and independent of one another, and are hard to subdue	部落众多，互不统属，难以尽服
+7c92f388	Unite the tribes on both banks of the Rhine	统一莱茵河两岸诸部
+b303b8a0	The tribes on both banks of the Rhine are united.	莱茵河两岸诸部归于一统。
+0668921c	The Road South	南下的大路
+8f9e8e3c	The whole people is on the move, and young and old travel with the army	举族迁徙，老幼随军同行
+c7565030	Reach the Black Sea coast and found a kingdom	抵达黑海沿岸，建立王国
+03b3ae0c	The Goths have founded a kingdom on the Black Sea coast.	哥特人于黑海沿岸建立王国。
+6691583a	Iron Riders of the Plain	平原铁骑
+0eac7941	The cavalry wear scale armor of horn and carry dragon-headed standards	骑兵披角质鳞甲，持龙首军旗
+361cc587	Hold the land from the Hungarian plain to the Don	据有匈牙利平原至顿河之地
+2545b947	The Sarmatians hold the land from the Hungarian plain to the Don.	萨尔马提亚人据有匈牙利平原至顿河之地。
+a9f3e35b	The Dam at Marib	马里卜大坝
+76f1c9c9	The great dam stores the mountain floods and waters the gardens on both banks	大坝蓄积山洪，灌溉两岸田园
+e00d88b4	Reunite South Arabia	重新统一南阿拉伯
+ee865322	Saba has reunited South Arabia, and the dam at Marib is in good repair.	萨巴重新统一南阿拉伯，马里卜大坝修缮完好。
+6d31b289	Mountains and Harbors	高山与海港
+7d78483a	It has castles in the highlands and taxes sea trade at the port of Muza	筑城堡于高地，在穆扎港向海商征税
+d9c89b47	Unite Saba, Dhu Raydan and Hadramawt	统一萨巴、赖丹与哈德拉毛
+a72387d1	The kingdoms of South Arabia are united under Himyar.	南阿拉伯诸国统一于希木叶尔。
+13654a3d	The Valley of Frankincense	乳香之谷
+fd17be0c	It produces the greater part of the world's frankincense	所产乳香占天下大半
+b112689d	Control the whole of the incense road	控制香料之路全程
+572e84fe	The whole of the incense road belongs to Hadramawt, and all goods pay their taxes at Shabwa.	香料之路全程均归哈德拉毛，商货均在沙卜瓦纳税。
+80542ad5	Ivory on the Red Sea	红海的象牙
+e98574b7	Ivory and rhinoceros horn are shipped from Adulis, and great stelae are raised in the country	阿杜利斯港输出象牙与犀角，国中竖立巨碑
+d8a62980	Cross the Red Sea and hold both its shores	渡过红海，据有两岸
+69524cc2	Both shores of the Red Sea belong to Aksum.	红海两岸均归阿克苏姆。
+2c25374f	The Iron of Meroe	麦罗埃的铁
+a2e823be	There are many iron furnaces at Meroe, and queens may also lead armies	麦罗埃多冶铁炉，女王亦可统军
+257862d6	Advance north along the Nile and recover Egypt	沿尼罗河北进，收复埃及
+6bac657d	The whole of the Nile is ruled by the pharaohs of Kush once more.	尼罗河全境重归库施法老。

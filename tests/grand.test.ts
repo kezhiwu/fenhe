@@ -1,17 +1,19 @@
 // 大局：倾国出征、内乱、旧国复起，以及玩家碰上的几件事
 import { describe, expect, it } from 'vitest';
+import { fresh } from './fresh';
+import { season } from './help';
 import { registerHouse } from '../src/data/houses';
 import { TRIBE } from '../src/data/tribes';
-import { chooseEvent } from '../src/engine/events';
-import { endTurn, widenWorld } from '../src/engine/game';
-import { CAMPAIGN, campaignCost, claimant, grandTick, launch, rise, risings, sunder, usurp, whyCampaign } from '../src/engine/grand';
-import { GRAND_TALES } from '../src/engine/grand_tales';
-import { genChar } from '../src/engine/life';
-import { grandOf, realmy } from '../src/engine/spheres';
-import type { GameState } from '../src/engine/types';
-import { armiesOf, atWar, char, countiesOf, county, enemiesOf, size } from '../src/engine/util';
-import { fresh } from './fresh';
-import { borders } from '../src/engine/facts';
+import { armiesOf } from '../src/engine/core/armies';
+import type { GameState } from '../src/engine/core/types';
+import { atWar, char, countiesOf, county, enemiesOf, size } from '../src/engine/core/util';
+import { borders } from '../src/engine/world/facts';
+import { grandOf, realmy } from '../src/engine/world/spheres';
+import { genChar } from '../src/engine/people/life';
+import { CAMPAIGN, campaignCost, claimant, grandTick, launch, rise, risings, sunder, usurp, whyCampaign } from '../src/engine/realm/grand';
+import { chooseEvent } from '../src/engine/tales/events';
+import { GRAND_TALES } from '../src/engine/tales/grand_tales';
+import { widenWorld } from '../src/engine/game/upgrade';
 
 const open = (player: string, scenario: string) => { const st = fresh({ player, scenario, seed: 7 }); st.pending = []; return st; };
 const sane = (st: GameState) => {
@@ -23,7 +25,7 @@ const sane = (st: GameState) => {
   for (const c of st.counties) if (c.owner !== 'none') expect(st.facs[c.owner]?.alive, c.id).toBe(true);
 };
 const rich = (st: GameState, f: string) => Object.assign(st.facs[f], { coin: 9000, grain: 9000, manpower: 60, legit: 80, horse: 30 });
-const next = (st: GameState, k = 1) => { for (let i = 0; i < k; i++) { st = endTurn(st, { aiAll: true }); if (st.over) st.over = undefined; } return st; };
+const next = (st: GameState, k = 1) => { for (let i = 0; i < k; i++) { st = season(st, { aiAll: true }); if (st.over) st.over = undefined; } return st; };
 
 describe('倾国出征', () => {
   it('付得起、接壤才能出；花的钱粮兵源如数扣掉，点起的营数如数到边上', () => {

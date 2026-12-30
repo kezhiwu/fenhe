@@ -1,0 +1,2 @@
+6920d9f8	View the painting	看全图
+6c14bd7f	Close	关闭

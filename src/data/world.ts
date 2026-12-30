@@ -1,7 +1,7 @@
 // 公元 200 年（建安五年）的州郡与诸侯。经纬度是郡治的大致位置，归属按当年大势简化，
 // 人口是游戏单位（约十万口为 1），按东汉永和五年户口数折算后再计入战乱损耗，属于游戏假设。
 
-export type CountyRow = [id: string, name: string, zhou: string, owner: string, lon: number, lat: number, pop: number, seat: string, note?: string];
+type CountyRow = [id: string, name: string, zhou: string, owner: string, lon: number, lat: number, pop: number, seat: string, note?: string];
 
 export const COUNTIES: CountyRow[] = [
   // 司隶
@@ -163,7 +163,7 @@ export const OPINION: [string, string, number][] = [
 
 // —— 人物 ——
 // 统、武、谋、政 1 到 20，是本作自己的粗略评定。loyMod 是个人倾向（加到忠诚目标上）。
-export type CharRow = [id: string, name: string, side: string, lead: number, war: number, wit: number, pol: number, loyalty: number, loyMod: number, note?: string];
+type CharRow = [id: string, name: string, side: string, lead: number, war: number, wit: number, pol: number, loyalty: number, loyMod: number, note?: string];
 export const CHARS: CharRow[] = [
   ['caocao', '曹操', 'cao', 18, 13, 18, 17, 100, 0, '主公'],
   ['xunyu', '荀彧', 'cao', 6, 3, 18, 20, 75, 20, '坐镇许都'],

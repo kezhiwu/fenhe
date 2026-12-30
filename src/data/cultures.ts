@@ -1,7 +1,7 @@
 // 各国的国风：位号、官名、朝中各派、政令、兵种、方略的当地叫法，纪年和常用人名。
 // 只换名目和说法，骨子里的规矩和汉地一样；每国自己的长处写在 abroad/traits.ts。
 import type { CultId } from './abroad/kit';
-import type { EstId } from '../engine/estdata';
+import type { EstId } from '../engine/core/estdata';
 
 export interface Cult {
   /** 位号，从低到高四级 */
@@ -107,7 +107,7 @@ export const CULTS: Record<CultId, Cult> = {
   tam: {
     rank: ['酋长', '王', '大王', '三国之主'],
     words: { 主公: '国王', 大义: '美名', 太守: '酋长', 诸侯: '诸王', 军师: '诗人', 长史: '港务官', 郡治: '首府', 郡县: '各乡', 郡中举荐: '乡社举荐', 郡: '乡' },
-    era: (y, t, t0) => `王在位第 ${Math.floor((t - t0) / 4) + 1} 年`,
+    era: (_y, t, t0) => `王在位第 ${Math.floor((t - t0) / 4) + 1} 年`,
     est: {
       shizu: ['诗人', '桑迦诗人，以诗作颂扬或讥讽君主，影响其声望。'],
       haoqiang: ['水田主与船商', '掌握坎坝蓄水与港口胡椒贸易的地主和船商。'],
@@ -187,7 +187,7 @@ export const CULTS: Record<CultId, Cult> = {
   nomad: {
     rank: ['大人', '小王', '大王', '诸部共主'],
     words: { 主公: '大王', 大义: '天福', 太守: '翕侯', 诸侯: '诸部', 军师: '老萨满', 长史: '译长', 郡治: '王帐', 郡县: '草场与城邑', 郡中举荐: '部中推举', 郡: '部' },
-    era: (y, t, t0) => `草青第 ${Math.floor((t - t0) / 4) + 1} 回`,
+    era: (_y, t, t0) => `草青第 ${Math.floor((t - t0) / 4) + 1} 回`,
     est: {
       shizu: ['译长与胡商', '通晓多种语言的译长与商人，掌理账目与往来消息。'],
       haoqiang: ['诸部小王', '各有草场与牲畜，冬季聚居，春季分牧。'],
@@ -207,7 +207,7 @@ export const CULTS: Record<CultId, Cult> = {
   ger: {
     rank: ['酋长', '公', '国王', '诸部共主'],
     words: { 主公: '首领', 大义: '血统', 太守: '头人', 诸侯: '诸部', 军师: '白发长老', 长史: '管粮人', 郡治: '王厅', 郡县: '各部村落', 郡中举荐: '部众大会推举', 郡: '部' },
-    era: (y, t, t0) => `第 ${Math.floor((t - t0) / 4) + 1} 个冬天`,
+    era: (_y, t, t0) => `第 ${Math.floor((t - t0) / 4) + 1} 个冬天`,
     est: {
       shizu: ['长老', '主持部众大会，熟知旧例，意见最受重视。'],
       haoqiang: ['自由民', '各有田地与兵器，大会上以敲击兵器表示赞同。'],

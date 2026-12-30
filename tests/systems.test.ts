@@ -1,20 +1,20 @@
 // v0.6 新系统：方略价钱、理念、任务书、征兵编制、战争迷雾
 import { describe, expect, it } from 'vitest';
-import { newGame, endTurn } from '../src/engine/game';
-import { COMBOS, IDEA_GROUPS, SLOT_AT, TECHS } from '../src/engine/content';
-import { techCost, techGap } from '../src/engine/econ';
-import { buyIdea, ideaCost, pickGroup, slotsOpen } from '../src/engine/ideas';
-import { MISSIONS, rewardLines } from '../src/engine/missions';
-import { mod, modsOf } from '../src/engine/mods';
-import { casusBelli } from '../src/engine/diplo';
-import { startNode, treeState, view, whyStart } from '../src/engine/tree/run';
-import { treeOf } from '../src/engine/tree';
-import { muster, planMuster } from '../src/engine/muster';
-import { visibleSet } from '../src/engine/fog';
-import { SITE_BY_ID } from '../src/data/sites';
-import { countiesOf, turnOf } from '../src/engine/util';
-import { buildChars } from '../src/engine/game';
+import { season } from './help';
 import { scenarioById } from '../src/data/scenarios';
+import { SITE_BY_ID } from '../src/data/sites';
+import { COMBOS, IDEA_GROUPS, SLOT_AT, TECHS } from '../src/engine/core/content';
+import { countiesOf, turnOf } from '../src/engine/core/util';
+import { visibleSet } from '../src/engine/world/fog';
+import { mod, modsOf } from '../src/engine/world/mods';
+import { buyIdea, ideaCost, pickGroup, slotsOpen } from '../src/engine/econ/ideas';
+import { techCost, techGap } from '../src/engine/econ/tech';
+import { casusBelli } from '../src/engine/realm/diplo';
+import { muster, planMuster } from '../src/engine/war/muster';
+import { treeOf } from '../src/engine/tree';
+import { MISSIONS, rewardLines } from '../src/engine/tree/missions';
+import { startNode, treeState, view, whyStart } from '../src/engine/tree/run';
+import { buildChars, newGame } from '../src/engine/game/start';
 
 describe('方略', () => {
   it('三支各十二级，年份从 184 排到 266', () => {
@@ -52,8 +52,8 @@ describe('理念', () => {
     expect(slotsOpen(F)).toBe(SLOT_AT.filter((n) => F.techs.length >= n).length);
     F.techs = TECHS.map((t) => t.id); // 全部方略
     expect(slotsOpen(F)).toBe(8);
-    expect(pickGroup(st, F, 'bingfa')).toBe(true);
-    expect(pickGroup(st, F, 'qishe')).toBe(true);
+    expect(pickGroup(F, 'bingfa')).toBe(true);
+    expect(pickGroup(F, 'qishe')).toBe(true);
     F.sci = 1e6;
     const before = F.sci;
     expect(buyIdea(st, F, 'bingfa')).toBe(true);
@@ -88,7 +88,7 @@ describe('任务书', () => {
     expect(treeOf('songjian').plain).toBe(true);
     expect(startNode(st, 'songjian', 'g_nong')).toBe(true);
     const v = view(st, 'songjian'); expect(whyStart(v, v.T.by.g_bing)).toBe('正在推行「劝课农桑」');
-    for (let i = 0; i < 6 && !('g_nong' in treeState(st, 'songjian').done); i++) { st = endTurn(st); st.pending = []; }
+    for (let i = 0; i < 6 && !('g_nong' in treeState(st, 'songjian').done); i++) { st = season(st); st.pending = []; }
     expect(treeState(st, 'songjian').done.g_nong).toBe(-1);
     expect(mod(st, st.facs.songjian, 'grain')).toBeGreaterThan(0.1);
   });
@@ -126,7 +126,7 @@ describe('征兵编制与迷雾', () => {
   });
   it('电脑跑几年，会研究、选理念、推行任务', () => {
     let st = newGame({ player: 'cao', scenario: '190', seed: 6, aiAll: true });
-    for (let i = 0; i < 40 && !st.over; i++) st = endTurn(st, { aiAll: true });
+    for (let i = 0; i < 40 && !st.over; i++) st = season(st, { aiAll: true });
     const big = Object.values(st.facs).filter((f) => f.alive && !f.court).sort((a, b) => countiesOf(st, b.id).length - countiesOf(st, a.id).length)[0];
     expect(big.techs.length).toBeGreaterThan(5);
     expect(treeState(st, big.id).order.length).toBeGreaterThan(1);

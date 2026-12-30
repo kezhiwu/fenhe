@@ -1,10 +1,10 @@
 // 塞外与山中的部族：各有酋长、兵马和脾气的势力，不再是没有主人的空地。
 // 首领取自《三国志》《后汉书》《魏略》《三国史记》与《三国演义》；史书没留下名字的，只写称号，不另编名字。
+import type { CultId, Sphere } from './abroad/kit';
+import { NATIONS, REGIONS } from './abroad/nations';
 import type { EarlyRow } from './people_early';
 import { TREE_FAR } from './people_tree';
 import type { ArmyRow, FacSpec, Scenario } from './scenarios';
-import type { CultId, Sphere } from './abroad/kit';
-import { NATIONS, REGIONS } from './abroad/nations';
 
 /** 部族的底色：骑射之民、山蛮、山越、羌、氐、东夷、西域城郭；倭、南海诸国、天竺与贵霜、安息与大秦 */
 export type TribeKind = 'qi' | 'man' | 'yue' | 'qiang' | 'di' | 'dong' | 'xi' | 'wo' | 'nan' | 'zhu' | 'qin';

@@ -1,12 +1,12 @@
 // 任务树的英文。中文写在 data/trees/，英文写在 i18n/en/trees/<国>.txt，scripts/tree-en.cjs 把它们对齐，
 // 压成 trees.gen.json：一棵树一列，次序就是 treeWords 列出来的次序。只有单写的文字要译，现成的说法（“赋税收入 +5%”）走模板。
-import type { Item, Need, Tree } from '../engine/tree/model';
-import { treeOf } from '../engine/tree';
-import EN_TREES from './trees.gen.json';
 import { learn } from './tr';
+import { treeOf } from '../engine/tree';
+import type { Item, Need, Tree } from '../engine/tree/model';
+import EN_TREES from './trees.gen.json';
 
 /** 英文稿里的一行：开头的记号，属于哪一项，有哪几段字 */
-export interface Row { mark: string; at: string; zh: string[] }
+interface Row { mark: string; at: string; zh: string[] }
 const said = (it: Item) => [...(it.name ? [it.name] : []), ...(it.own ? [it.text] : [])];
 const own = (c?: Need) => (c?.own ? [c.text] : []);
 export function treeWords(T: Tree): Row[] {

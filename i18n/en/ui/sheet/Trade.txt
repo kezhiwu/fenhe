@@ -1,0 +1,34 @@
+6431bc8c	Trade Revenue	工商岁入
+76a7ce55	No trade income yet	尚无工商收入
+c6eaff0b	Coin/season	钱/季
+aee0a051	Goods and Prices	物产行情
+8135c501	Prices follow supply and demand: the more concentrated the sources and the greater the demand, the higher the price.	价格随供需变动：产地越集中、需求越多，价格越高。
+8e4b902c	Price	行情
+acbe9c2b	Now {0}, usually {1}	现价 {0}，常价 {1}
+5ab64f75	Sources	产地
+10545f99	 sites · ours	处 · 本方
+f51a5649	Markets total level {0}; reach up to {1} stages	市坊共 {0} 级，最远 {1}程
+df639f47	{0} stages{1}	{0}程{1}
+c7927287	 · within our borders	 · 境内
+7daf3c88	Carrying {0}	运去{0}
+da092280	Enemy at the border; the road is closed this season	敌军压境，本季不通
+0b0ef926	Close this route	撤去商路
+acec5142	No trade routes yet.	尚无商路。
+68045b16	Routes that can be opened	可开商路
+54ab80bf	 · {0} earns {1}	 · {0}，彼得 {1}
+a2094955	Open	开通
+83b79a4c	Open trade route	开通商路
+ebce13f9	No route can be opened at present.	当前无可开设的商路。
+f73370f6	A market must be built first.	须先修建市坊。
+3f507d5a	Wonders and Relics	奇观与古迹
+b756c2c9	Relic	古迹
+7b1a72ac	Under construction	营造中
+d8a4ad7c	Not built	未建
+b4395cb2	the seat of an emperor	称帝者的治所
+59958000	 · after {0}	· {0} 年后
+b83b05b8	 · at {0}	· 在{0}
+3931cdd4	Now:	现有：
+65d3176f	Once restored:	修缮后：
+7f7b8a57	Restore	修缮
+daabf251	Works {0}; pay {1} to begin	工 {0}，开工先付 {1}
+f221cbdf	This city's building queue is full	此城营建已排满

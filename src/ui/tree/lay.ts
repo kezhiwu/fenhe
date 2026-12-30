@@ -3,9 +3,9 @@ import type { Tree } from '../../engine/tree/model';
 
 /** 卡片宽高、格距、左边留给卷名的地方、每卷顶上留的空 */
 export const W = 122, H = 110, PX = 136, PY = 144, LEFT = 74, ROOM = 30;
-export interface Edge { from: string; to: string; any: boolean; secret: boolean; /** 隔得太远，平时不画，选中时才画 */ far: boolean; d: string }
-export interface Fork { a: string; b: string; x1: number; x2: number; y: number }
-export interface Box { w: number; h: number; at: Record<string, { x: number; y: number }>; bands: { top: number; h: number; x: number; x0: number; x1: number }[]; edges: Edge[]; forks: Fork[] }
+interface Edge { from: string; to: string; any: boolean; secret: boolean; /** 隔得太远，平时不画，选中时才画 */ far: boolean; d: string }
+interface Fork { a: string; b: string; x1: number; x2: number; y: number }
+interface Box { w: number; h: number; at: Record<string, { x: number; y: number }>; bands: { top: number; h: number; x: number; x0: number; x1: number }[]; edges: Edge[]; forks: Fork[] }
 
 const got = new WeakMap<Tree, Box>();
 type Pt = [number, number];

@@ -1,0 +1,10 @@
+66034a37	It already has a master	已有其主
+8b9889ed	Must border our territory	须与本方疆域相接
+c2573863	Popular support in the province	州中民望所归
+36df6d27	Troops on the border	陈兵境上
+4945980c	The same commandery has already come over	同郡已附
+96037f89	A gift for calming the people	善于安民
+b3593e94	City garrison	城中守备
+8455ff68	A people beyond the pale	化外之民
+444f3820	The people of {0} have opened the gates and submitted to {1}	{0}士民开城归附{1}
+0b372a0b	Overtures to {0} have failed; the city refused the envoy	招抚{0}未成，城中拒绝来使
