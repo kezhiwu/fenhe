@@ -5,7 +5,7 @@ import { addArmy, armiesOf, dropArmy, giveArmy, keepArmies, moveArmy } from '../
 import { TECHS } from '../core/content';
 import { initName } from '../core/names';
 import type { Army, Character, FacId, Faction, GameState } from '../core/types';
-import { char, countiesOf, county, log, rel, size, yearOf } from '../core/util';
+import { char, countiesOf, county, log, rel, size, startWar, yearOf } from '../core/util';
 import { moveChar } from '../world/evkit';
 import { canResearch, DEFAULT_TEMPLATES } from '../world/facts';
 import { setOwner } from '../world/land';
@@ -107,7 +107,7 @@ export function raise(st: GameState, spec: FacSpec, o: RaiseOpts): boolean {
     spawnArmy(st, f, county(st, loc).owner === f ? loc : F.capital, inf, cav, arc, g, spec.rebel ? 65 : 75);
   }
   if (o.overlord && st.facs[o.overlord]?.alive) { F.overlord = o.overlord; F.vassalSince = st.turn; rel(st, spec.id, o.overlord).opinion = 30; }
-  for (const e of o.wars ?? []) if (st.facs[e]?.alive && e !== spec.id) { const r = rel(st, spec.id, e); r.war = true; r.since = st.turn; r.score = 0; r.opinion = Math.min(r.opinion, -50); }
+  for (const e of o.wars ?? []) if (st.facs[e]?.alive && e !== spec.id) { const r = startWar(st, spec.id, e, { by: spec.id }); r.opinion = Math.min(r.opinion, -50); }
   for (const e of o.allies ?? []) if (st.facs[e]?.alive && e !== spec.id) { const r = rel(st, spec.id, e); r.ally = true; r.opinion = Math.max(r.opinion, 50); }
   log(st, `${F.name}兴起`);
   return true;

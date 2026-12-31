@@ -7,11 +7,12 @@ import { total } from '../../engine/world/facts';
 import { qName } from '../../engine/econ/build';
 import { trade } from '../../engine/econ/grain';
 import { ledger } from '../../engine/econ/ledger';
-import { countyOut } from '../../engine/econ/yields';
+import { netOut } from '../../engine/econ/yields';
 import { Act } from '../kit/common';
 import { I, RES_COLOR, RES_ICON, RES_NAME } from '../kit/icons';
 import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
+import { HoldMark, SettleBox } from '../panel/Hold';
 import { useState } from 'preact/hooks';
 
 const YQ = { grain: 'grain', coin: 'coin', manpower: 'manpower', sci: 'sci' } as const;
@@ -35,6 +36,7 @@ export function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCoun
           );
         })}
       </div>
+      <SettleBox st={st} act={act} />
       <div class="acts2">
         <Act icon="trade" label="粜" cost={<><I n="grain" s={10} />{q('grain', RULES.sellGrain)} → <I n="coin" s={10} />{q('coin', RULES.sellCoin)}</>} why={F.grain < RULES.sellGrain ? '存粮不足' : null} tip="trade_grain" onClick={() => act((s) => { trade(s, me, 'sell'); })} />
         <Act icon="trade" label="籴" cost={<><I n="coin" s={10} />{q('coin', RULES.buyCoin)} → <I n="grain" s={10} />{q('grain', RULES.sellGrain)}</>} why={F.coin < RULES.buyCoin ? '钱不足' : null} tip="trade_grain" onClick={() => act((s) => { trade(s, me, 'buy'); })} />
@@ -44,13 +46,13 @@ export function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCoun
         <thead><tr><td>郡县</td><td {...tip('pop')}><I n="pop" s={11} />人口</td><td {...tip('order')}><I n="order" s={11} />民心</td><td {...tip({ h: '余粮', b: '扣除人口食用后每月所余之粮，见[[grain|粮]]。' })}><I n="grain" s={11} />余粮</td><td {...tip('prod')}><I n="prod" s={11} />工</td><td {...tip('coin')}><I n="coin" s={11} />钱</td><td {...tip('sci')}><I n="sci" s={11} />学</td><td {...tip('governor')}>太守</td><td {...tip('build')}>营建</td></tr></thead>
         <tbody>
           {cs.map((c) => {
-            const o = countyOut(st, c);
+            const o = netOut(st, c);
             return (
               <tr key={c.id} class="clickrow" onClick={() => onCounty(c.id)}>
-                <td class="cname">{c.name}</td>
+                <td class="cname">{c.name}<HoldMark st={st} c={c} /></td>
                 <td>{q('pop', c.pop)}</td>
                 <td><span class={c.order < 35 ? 'bad' : ''}>{Math.round(c.order)}</span></td>
-                <td class={o.surplus < 0 ? 'bad' : ''}>{dqm('grain', o.surplus)}</td>
+                <td class={o.F < 0 ? 'bad' : ''}>{dqm('grain', o.F)}</td>
                 <td>{qm('prod', o.P)}</td><td>{qm('coin', o.C)}</td><td>{qm('sci', o.S)}</td>
                 <td>{char(st, c.governor)?.name ?? <span class="muted">空缺</span>}</td>
                 <td>{c.queue.length ? `${qName(c.queue[0].target, c)} ${Math.round((c.queue[0].done / c.queue[0].cost) * 100)}%` : <span class="idle">闲置 · 安排营建</span>}</td>

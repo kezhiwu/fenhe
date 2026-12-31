@@ -12,14 +12,18 @@ import { Realms, Towns } from './Towns';
 import { Units } from './Units';
 import { PAD_X, PAD_Y, useCamera } from './camera';
 import { geo, paperTexture } from './geo';
-import type { MapMode, Sel } from './parts';
+import { Figures, Zones } from './Figures';
+import { calm } from './modes';
+import type { Sel } from './parts';
 import { Defs, Fades, PlaceNames, Scenery, Sea } from './scenery';
+import type { Survey } from './survey';
 
-export type { MapMode, Sel };
+export type { Sel };
 
 export function MapView(p: {
   st: GameState;
-  mode: MapMode;
+  S: Survey; // 照哪一种图式画
+  only: number | null; // 只看图例里的哪一格
   sel: Sel;
   targets: Map<string, 'move' | 'attack'>;
   path: string[] | null; // 选中军团的远行路线（含起点）
@@ -52,19 +56,20 @@ export function MapView(p: {
   const hit = (sel: string, e: Event) => (e.target as Element).closest<HTMLElement | SVGElement>(sel)?.dataset;
 
   return (
-    <div class={'mapwrap' + (p.live ? ' live' : '')} ref={cam.wrap} onPointerDown={cam.onDown} onPointerMove={cam.onMove} onPointerUp={cam.onUp} onPointerCancel={cam.onUp}>
+    <div class={'mapwrap' + (p.live ? ' live' : '') + (p.sel?.kind === 'army' ? '' : calm(p.S.mode) ? ' calm' : p.S.mode !== 'owner' ? ' tinted' : '') + (p.S.look.zone ? ' zoned' : '')} ref={cam.wrap} onPointerDown={cam.onDown} onPointerMove={cam.onMove} onPointerUp={cam.onUp} onPointerCancel={cam.onUp}>
       <svg class="map" ref={cam.ground} style={box} onClick={cam.tap((e) => { const id = hit('[data-id]', e)?.id; if (id) p.onCounty(id); else p.onBlank(); })}>
         {still.defs}
         <g>
           {still.sea}
-          <Ground st={st} G={G} mode={p.mode} />
+          <Ground st={st} G={G} S={p.S} only={p.only} />
           <Marks st={st} G={G} targets={p.targets} fac={fac} />
           {still.land}
           {still.paper}
           <Picked st={st} G={G} sel={p.sel} />
           {still.names}
-          <Realms st={st} />
-          <Towns st={st} trade={p.mode === 'trade'} />
+          {p.S.look.zone ? <Zones st={st} S={p.S} /> : <Realms st={st} S={p.S} />}
+          <Towns st={st} trade={p.S.mode === 'trade'} />
+          <Figures st={st} S={p.S} only={p.only} />
           {still.fades}
         </g>
       </svg>

@@ -1,5 +1,5 @@
 58d18719	Commanderies	郡县
-cbeb1f32	The forces of allies and vassals are exact; those of others are [[fog|scout]] estimates.	盟友与附庸的兵力为实数；他方兵力为[[fog|斥候]]估计值。
+85cfa2ee	The forces of allies, vassals and realms with a deep [[spy|network]] of ours are exact; those of others are [[fog|scout]] estimates.	盟友、附庸与[[spy|眼线]]已深之方，兵力为实数；其余为[[fog|斥候]]估计值。
 daf4f2dc	Relations	关系
 c9db7be0	Their wars	其战事
 714df490	Warlords	诸侯

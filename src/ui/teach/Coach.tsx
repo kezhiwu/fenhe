@@ -1,7 +1,7 @@
 // 引路人：一张步骤卡、一个指示框。每一步先指给人看点哪里，点对了自己往下走；走偏了指回来；随时可以退一步、跳过、请它代点。
 import { EN } from '../../i18n/lang';
 import { tr } from '../../i18n/tr';
-import type { GameState } from '../../engine/core/types';
+import type { GameState, Teach } from '../../engine/core/types';
 import { hz } from '../../engine/core/units';
 import { absDay } from '../../engine/core/util';
 import type { LessonId } from '../../engine/game/teach';
@@ -18,6 +18,9 @@ import { markLesson } from './progress';
 import { useEffect, useRef, useState } from 'preact/hooks';
 
 const BEAT = 120; // 多久看一眼（毫秒）
+type By = 'auto' | 'next' | 'skip' | 'back';
+/** 「下一步」与「跳过此步」在同一个位置：刚翻过页的一小会儿（毫秒）里不认，免得手快把新的一步也翻过去 */
+const CALM: Record<By, number> = { auto: 700, next: 400, skip: 250, back: 0 };
 interface Box { l: number; t: number; w: number; h: number }
 interface Look { ring: Box | null; hint: Hint | null; going: boolean; ok: boolean; idle: boolean; lost: boolean; x: number; y: number }
 const NONE: Look = { ring: null, hint: null, going: false, ok: false, idle: false, lost: false, x: 64, y: 44 };
@@ -49,6 +52,8 @@ function spot(w: number, h: number, avoid: [Box, number][], cur: [number, number
   for (const y of ys) for (const x of xs) { const c = cost(x, y) + (y === ys[1] ? 260 : 0); if (c < low - 1) { low = c; best = [x, y]; } }
   return best;
 }
+/** 这一步做过了：往回翻，又不是当时跳过的 */
+const done = (t: Teach) => t.i < t.top && !t.left?.includes(t.i);
 const list = (x: string | string[] | null | undefined) => (x ? (Array.isArray(x) ? x : [x]) : []);
 
 export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st: GameState; act: ActFn; ui: TeachUI; go: TeachDo; hide: boolean; onList: () => void; onLesson: (id: LessonId) => void; onQuit: () => void }) {
@@ -56,11 +61,20 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
   const [look, setLook] = useState<Look>(NONE);
   const [mini, setMini] = useState(false), [demo, setDemo] = useState(false);
   const card = useRef<HTMLDivElement>(null);
-  const R = useRef({ i: -9, day: 0, m: undefined as unknown, ok: 0, was: false, t0: 0, looked: 0, lostAt: 0, brought: 0, hand: 0, held: false, px: -1, py: -1, cover: 0, hits: [] as Element[], el: null as Element | null, hint: null as Hint | null, look: NONE, at: null as [number, number] | null, ui, step, T, act, go }).current;
+  const R = useRef({ i: -9, day: 0, m: undefined as unknown, ok: 0, was: false, t0: 0, looked: 0, lostAt: 0, brought: 0, hand: 0, held: false, px: -1, py: -1, cover: 0, hits: [] as Element[], el: null as Element | null, hint: null as Hint | null, look: NONE, at: null as [number, number] | null, by: 'next' as By, ui, step, T, act, go }).current;
   Object.assign(R, { ui, step, T, act, go });
 
   const view = (): View => { const s = LIVE.st ?? st; return { st: s, F: s.facs[s.player], ui: R.ui, $: find, day: absDay(s) - R.day, m: R.m, hit: (q) => R.hits.some((e) => e.closest(q)) }; };
-  const turn = (i: number) => { setDemo(false); R.act((s) => { const t = s.tutorial!; t.i = Math.max(-1, Math.min(n, i)); t.top = Math.max(t.top, t.i); }); sfx('page'); };
+  const turn = (i: number, by: By = 'next') => {
+    setDemo(false); R.by = by;
+    R.act((s) => {
+      const t = s.tutorial!, at = t.i, left = t.left ?? [];
+      t.left = by === 'back' ? left : by === 'skip' ? [...left.filter((x) => x !== at), at] : left.filter((x) => x !== at);
+      t.i = Math.max(-1, Math.min(n, i)); t.top = Math.max(t.top, t.i);
+    });
+    sfx('page');
+  };
+  const on = (by: By) => { if (R.i === T.i && performance.now() - R.t0 >= CALM[R.by]) turn(T.i + 1, by); };
 
   const beat = () => {
     const now = performance.now(), s = R.step;
@@ -69,12 +83,12 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
       Object.assign(R, { i: R.T.i, day: absDay(LIVE.st ?? st), ok: 0, was: false, t0: now, looked: 0, lostAt: 0, brought: 0, m: undefined, at: null, hits: [] });
       if (s) { const v = view(); R.m = s.mark?.(v); R.was = !!s.done?.(view()); if (R.was) R.ok = now; if (s.look) R.go.look(s.look); }
     }
-    const old = R.T.i < R.T.top; // 往回翻看做过的
+    const old = done(R.T); // 往回翻看做过的
     const v = view();
     let hint: Hint | null = null, sel: string[] = [];
     if (s) {
       if (!old && !R.ok && s.done?.(v)) { R.ok = now; sfx('learn'); if (s.run === true) R.go.halt(); setDemo(false); }
-      if (!old && R.ok && !R.was && !s.keep && now - R.ok > 850) { turn(R.T.i + 1); return; }
+      if (!old && R.ok && !R.was && !s.keep && now - R.ok > 850) { turn(R.T.i + 1, 'auto'); return; }
       hint = s.op && !old && !R.ok ? wayTo(s.in, v) ?? s.way?.(v) ?? null : null;
       sel = list(hint ? hint.at : typeof s.at === 'function' ? s.at(v) : s.at);
     }
@@ -98,7 +112,9 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
     for (const t of stageOf()?.querySelectorAll('.toast') ?? []) { const b = want && ring && !t.contains(el) ? boxOf(t) : null; t.classList.toggle('thin', !!(b && ring && cross(ring, b) > 0)); }
     const going = want && !!s?.run && !hint && R.ui.run; // 日子正走着，等它办成
     if (going) ring = null;
-    R.lostAt = sel.length && !el && want ? R.lostAt || now : 0;
+    // 要点的地方不在，或者是灰的，或者前面该办的没办：等一会儿还这样，就说明白
+    const gray = !!el?.matches(':disabled') && (hint ? hint.g : s?.g) !== 'hover', lack = !!s?.lack?.(v);
+    R.lostAt = want && ((sel.length && (!el || gray)) || lack) ? R.lostAt || now : 0;
     R.el = el; R.hint = hint;
     // 卡片让开指示框、提示框和要用的地方
     const c = card.current;
@@ -130,7 +146,7 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
     if (!demo) return;
     let k = 0;
     const t = setInterval(() => {
-      if (!R.step || R.ok || ++k > 60) { setDemo(false); return; }
+      if (!R.step || R.ok || R.look.lost || ++k > 60) { setDemo(false); return; }
       const v = view();
       if (R.step.auto && !R.hint) R.step.auto(v, R.el);
       else if (R.step.run && !R.hint) { if (!R.ui.run) { const b = find('.ck-go'); if (b) press(b); } }
@@ -183,7 +199,7 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
       </div>
     );
   }
-  const s = step!, old = T.i < T.top, wait = !!s.op && !old && !look.ok, op = look.going ? '时间推进中，办妥后自动暂停。' : say(look.hint?.op ?? s.op), gk = (look.hint ? look.hint.g : s.g) ?? 'tap', g = GEST[gk][touch ? 1 : 0];
+  const s = step!, old = done(T), wait = !!s.op && !old && !look.ok, op = look.going ? '时间推进中，办妥后自动暂停。' : say(look.hint?.op ?? s.op), gk = (look.hint ? look.hint.g : s.g) ?? 'tap', g = GEST[gk][touch ? 1 : 0];
   return (
     <>
       {look.ring && <div class={'tut-ring' + (wait ? ' go' : '') + (R.el?.closest('.tip') ? ' over' : '')} data-step={T.i} data-g={gk} data-way={look.hint ? 1 : undefined} style={{ left: `${look.ring.l}px`, top: `${look.ring.t}px`, width: `${look.ring.w}px`, height: `${look.ring.h}px` }}>{wait && <em class={look.ring.t + look.ring.h > 360 ? 'up' : ''}>{g}</em>}</div>}
@@ -192,12 +208,12 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
           <div class="coach-h"><img src="ui/guide.webp" alt="" draggable={false} /><div><small>{L.name} · {T.i + 1}/{n}</small><b>{heading(s.t)}</b></div>
             <button onClick={onList} aria-label="课目表"><I n="menu" s={13} /></button><button onClick={() => setMini(true)} aria-label="收起"><I n="min" s={13} /></button></div>
           <div class="coach-b"><Rich text={wording(s.b)} /></div>
-          {(s.op || look.lost) && <div class={'coach-op' + (old || look.ok ? ' done' : '')}><i>{old || look.ok ? '✓' : '▸'}</i><span>{old || look.ok ? '已完成' : look.lost ? s.skip ?? '标示的位置暂时不可用，可跳过此步或重做本课。' : op}</span></div>}
+          {(s.op || look.lost) && <div class={'coach-op' + (old || look.ok ? ' done' : '')}><i>{old || look.ok ? '✓' : '▸'}</i><span>{old || look.ok ? '已完成' : look.lost ? s.skip ?? '此步暂时无法进行。前面如有跳过的步骤，可点击「上一步」退回补办，亦可跳过此步。' : op}</span></div>}
           <div class="coach-a">
-            <button class="mini ghost" disabled={T.i === 0} onClick={() => turn(T.i - 1)}>上一步</button>
+            <button class="mini ghost" disabled={T.i === 0} onClick={() => turn(T.i - 1, 'back')}>上一步</button>
             {wait && <button class={'mini ghost' + (look.idle ? ' hot' : '')} disabled={demo} onClick={() => setDemo(true)}>{demo ? '正在操作' : '代为操作'}</button>}
             <span class="sp" />
-            {wait ? <button class="mini ghost" data-step="skip" onClick={() => turn(T.i + 1)}>跳过此步</button> : <button class="mini on" data-step="next" onClick={() => turn(T.i + 1)}>{T.i === n - 1 ? '完成本课' : '下一步'}</button>}
+            {wait ? <button class="mini ghost" data-step="skip" onClick={() => on('skip')}>跳过此步</button> : <button class="mini on" data-step="next" onClick={() => on('next')}>{T.i === n - 1 ? '完成本课' : '下一步'}</button>}
           </div>
         </div>
       )}

@@ -1,11 +1,13 @@
 // 账本：一家一季的钱粮、兵源、铁马、学识、名望各进多少出多少；兵额、仓储、军饷的算法。
 import { isFar, strange } from '../../data/tribes';
 import { armiesOf } from '../core/armies';
-import { RULES as R } from '../core/rules';
+import { HOLD, RULES as R } from '../core/rules';
 import type { FacId, FacReport, Faction, GameState } from '../core/types';
 import { q } from '../core/units';
 import { atWar as atWarF, char, countiesOf, county, rk, size, yearOf } from '../core/util';
 import { isTribe, martOf, martsOf } from '../world/facts';
+import { holdOf, takeOf, tameFame } from '../world/hold';
+import { subsOf, taxRate } from '../world/liege';
 import { mod, modsOf } from '../world/mods';
 import { tradeLedger } from './trade';
 import { stateShare, WORK, workGoing, workPay } from './works';
@@ -14,7 +16,7 @@ import { countyOut } from './yields';
 /** 兵额：能养得起的兵力上限，超出部分军粮军饷加倍（参考 P 社的部队上限） */
 export function forceLimit(st: GameState, fid: FacId): number {
   let n = 10;
-  for (const c of countiesOf(st, fid)) n += (c.kind === 'seat' ? 2.5 : c.kind === 'tribe' ? 1 : 0.5) + c.pop * 0.15;
+  for (const c of countiesOf(st, fid)) n += ((c.kind === 'seat' ? 2.5 : c.kind === 'tribe' ? 1 : 0.5) + c.pop * 0.15) * takeOf(st, c);
   const F = st.facs[fid];
   if (F) n *= 1 + 0.05 * F.rank + mod(st, F, 'forceLimit');
   return n;
@@ -29,17 +31,20 @@ export function granaryCap(st: GameState, fid: FacId): number {
   return Math.round((400 + 25 * n + 80 * lv) * (1 + mod(st, st.facs[fid], 'store')));
 }
 const SEASON_HARVEST = [0.9, 1.0, 1.3, 0.8];
+/** 附庸每季向宗主纳多少钱 */
+export const tributeOf = (st: GameState, s: FacId): number => { const k = taxRate(st, s); return k ? countiesOf(st, s).reduce((a, c) => a + countyOut(st, c).C * takeOf(st, c) * k, 0) : 0; };
 /** 一家一季的账：各样进出一条条列开。预览和结算共用这一份 */
 export function ledger(st: GameState, fid: FacId): FacReport {
   const f = st.facs[fid];
   const rep: FacReport = { grain: [], coin: [], manpower: [], iron: [], horse: [], sci: [], prestige: [], legit: [] };
   const cs = countiesOf(st, fid);
-  let gIn = 0, cIn = 0, mIn = 0, iIn = 0, hIn = 0, sIn = 0, idle = 0;
+  let gIn = 0, cIn = 0, mIn = 0, iIn = 0, hIn = 0, sIn = 0, idle = 0, rush = 0;
   for (const c of cs) {
-    const o = countyOut(st, c);
-    if (o.surplus > 0) gIn += o.surplus * R.grainTax;
-    cIn += o.C; mIn += o.man; iIn += o.iron; hIn += o.horse; sIn += o.S;
-    if (!c.queue.length) idle += o.P * 0.5;
+    const o = countyOut(st, c), k = takeOf(st, c); // 占据的、没编户的，只收得到几成
+    if (o.surplus > 0) gIn += o.surplus * R.grainTax * k;
+    cIn += o.C * k; mIn += o.man * k; iIn += o.iron * k; hIn += o.horse * k; sIn += o.S * k;
+    if (!c.queue.length) idle += o.P * 0.5 * k;
+    if (f.settle === 2 && holdOf(st, c) === 'new') rush += o.C * HOLD.rush;
   }
   const season = SEASON_HARVEST[(st.turn - 1) % 4];
   rep.grain.push({ label: `各郡余粮上缴（${['春', '夏', '秋', '冬'][(st.turn - 1) % 4]}收 ×${season}）`, v: gIn * season });
@@ -72,12 +77,9 @@ export function ledger(st: GameState, fid: FacId): FacReport {
   if (batt > fl) rep.coin.push({ label: '超出兵额', v: -(batt - fl) * R.coinPerBatt * us.k });
   const govs = cs.filter((c) => c.governor && (c.kind === 'seat' || c.kind === 'tribe')).length;
   // 附庸纳贡
-  if (f.overlord && st.facs[f.overlord]?.alive) rep.coin.push({ label: `向${st.facs[f.overlord].name}纳贡`, v: -cIn * R.tributeRate });
-  let trib = 0;
-  for (const S of Object.values(st.facs)) {
-    if (!S.alive || S.overlord !== fid) continue;
-    for (const c of countiesOf(st, S.id)) trib += countyOut(st, c).C * R.tributeRate;
-  }
+  const dues = f.overlord && st.facs[f.overlord]?.alive ? taxRate(st, fid) : 0;
+  if (dues) rep.coin.push({ label: `向${st.facs[f.overlord!].name}纳贡`, v: -cIn * dues });
+  const trib = subsOf(st, fid).reduce((s, x) => s + tributeOf(st, x), 0);
   if (trib) rep.coin.push({ label: '附庸贡赋', v: trib * (1 + mod(st, f, 'tribute')) });
   // 朝廷给讨贼的将领发粮饷：地少兵多的，按兵马补给大半
   const O = f.overlord ? st.facs[f.overlord] : undefined;
@@ -91,6 +93,7 @@ export function ledger(st: GameState, fid: FacId): FacReport {
   if (govs) rep.coin.push({ label: '太守俸禄', v: -govs * R.govSalary });
   const share = isTribe(fid) && !isFar(fid) ? 0 : stateShare(f, cs.length);
   if (share > 0) rep.coin.push({ label: `国用：官吏、驿传、转运（赋税的 ${Math.round(share * 100)}%）`, v: -cIn * share });
+  if (rush) rep.coin.push({ label: '急办编户', v: -rush });
   const wp = workGoing(f) ? workPay(f) : null;
   if (wp) { rep.coin.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.coin }); rep.grain.push({ label: `大役：${WORK[f.work!.id].name}`, v: -wp.grain }); }
   rep.manpower.push({ label: '各郡丁口', v: mIn });
@@ -114,6 +117,8 @@ export function ledger(st: GameState, fid: FacId): FacReport {
   if (st.flags.emperor === fid) { rep.legit.push({ label: '挟天子', v: 0.6 }); rep.prestige.push({ label: '挟天子', v: 0.3 }); }
   if (f.rank) rep.prestige.push({ label: '爵位', v: 0.25 * f.rank });
   if (f.legit > 60) rep.legit.push({ label: '大义回落', v: -(f.legit - 60) * 0.05 });
+  const reg = tameFame(st, fid);
+  if (reg) rep.prestige.push({ label: '编户', v: -reg });
   const pc = prestigeCap(f);
   if (f.prestige > pc) rep.prestige.push({ label: `名望消退（${pc} 以上每季 ${PRESTIGE_FADE * 100}%）`, v: -(f.prestige - pc) * PRESTIGE_FADE });
   return rep;

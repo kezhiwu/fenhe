@@ -2,7 +2,7 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useLayoutEffect, useMemo, useRef } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
-import { IMPS, TERRAIN } from '../../engine/core/content';
+import { IMPS } from '../../engine/core/content';
 import type { County, GameState } from '../../engine/core/types';
 import { impMax } from '../../engine/econ/build';
 import { headway } from '../../engine/econ/tend';
@@ -10,6 +10,7 @@ import { tierOf, TIERS } from '../../engine/econ/tier';
 import { useEsc } from '../kit/esc';
 import { addStep, wake } from '../kit/frame';
 import { I, IconPath } from '../kit/icons';
+import { landName } from '../kit/words';
 import { BIG, POS, type Pt, smooth, styleOf, WORLD } from './layout';
 import { type Cam, centerOf, draw, forget, type Life, populate } from './life';
 import { canvas, filesOf, load, type Look, lookOf, paint, type Plate } from './paint';
@@ -164,7 +165,7 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
           return (
             <g key={i} data-tile={i} class={'fm-t' + (sel === i ? ' sel' : '') + (i && !worked.includes(i) ? ' off' : '')} transform={`translate(${x} ${y})`} onClick={() => tap(i)}>
               <polygon class="fm-hit" points={i ? DIAMOND : WALL} />
-              {big && i > 0 && <text class="fm-nm" transform={`translate(0 ${ty}) scale(${u})`} text-anchor="middle">{t.imp && t.lvl > 0 ? IMPS[t.imp].name : TERRAIN[t.t].name}</text>}
+              {big && i > 0 && <text class="fm-nm" transform={`translate(0 ${ty}) scale(${u})`} text-anchor="middle">{t.imp && t.lvl > 0 ? IMPS[t.imp].name : landName(t.t)}</text>}
               {i > 0 && t.imp && t.lvl > 0 && <g class="fm-lv" transform={`translate(${!big && i === 6 ? -0.36 : 0} ${big ? ty + 0.033 : 0.21}) scale(${u})`}>{Array.from({ length: max }, (_, k) => <rect key={k} x={(k - (max - 1) / 2) * 8 - 2.4} y="-2.4" width="4.8" height="4.8" transform={`rotate(45 ${(k - (max - 1) / 2) * 8} 0)`} fill={k < t.lvl ? '#A8322A' : '#F4ECDA'} stroke="#2A231B" stroke-width=".8" />)}</g>}
               {mk && <g class={'fm-mk ' + mk.k} transform={`translate(${i ? 0 : 0.02} ${i ? (!big && y < -0.3 ? -0.1 : -0.19) : -0.36}) scale(${u * (mk.k === 'can' ? 1.15 : 1.25)})`}>
                 <circle r={mk.k === 'can' ? 5.6 : 7.6} />

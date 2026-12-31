@@ -17,6 +17,7 @@ f020ba49	Tribute to {0}	向{0}纳贡
 c7bd5b20	Pay from the court	朝廷军饷
 d8636e46	Administrators' salaries	太守俸禄
 953389a9	State expenses: officials, post roads, haulage ({0}% of taxes)	国用：官吏、驿传、转运（赋税的 {0}%）
+9ee1b7d9	Rushed registration	急办编户
 9f39cf01	Great Work: {0}	大役：{0}
 2dfdc6fd	Able-bodied men of the commanderies	各郡丁口
 dca0fa28	Statecraft and ideals	方略理念

@@ -14,6 +14,8 @@ const version = (st: GameState): Ver => { let v = VER.get(st.counties); if (!v) 
 export const stale = (st: GameState) => { version(st).all++; };
 /** 城池易主：两本账都不作数 */
 export const landMoved = (st: GameState) => { const v = version(st); v.all++; v.land++; };
+/** 城池易过几回主：画图的拿它看疆界变没变 */
+export const landVer = (st: GameState) => version(st).land;
 
 /** 一天的账做到一半停下来画画面时，界面来查的数另记一本，不和规则那本混；0 是没停，每停一回换一个号 */
 let pause = 0, pauses = 0;

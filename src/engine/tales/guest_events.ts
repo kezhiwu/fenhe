@@ -1,7 +1,7 @@
 // 客军的故事：无家可归时投谁、主人派来的差事、主人身边的谗言，以及别人来投时收不收。
 import { armiesOf } from '../core/armies';
 import type { Character, FacId, GameState } from '../core/types';
-import { atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, wandering } from '../core/util';
+import { atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, stopWar, wandering } from '../core/util';
 import { active, alive, claim, type EventDef, hurtPct } from '../world/evkit';
 import { neighbors } from '../world/map';
 import { outsider } from '../world/spheres';
@@ -168,7 +168,7 @@ export const GUEST_EVENTS: EventDef[] = [
           const e = enemiesOf(st, h)[0];
           const wit = Math.max(best(st, f, 'wit')?.wit ?? 0, best(st, f, 'pol')?.pol ?? 0);
           if (e && !st.facs[e].rebel && rand(st) < 0.4 + (wit - 14) * 0.03) {
-            for (const [a, b] of [[h, e], [f, e]] as const) { const r = rel(st, a, b); r.war = false; r.score = 0; r.truce = 6; }
+            for (const [a, b] of [[h, e], [f, e]] as const) { const r = rel(st, a, b); stopWar(r); r.truce = 6; }
             F.prestige += 6; addTrust(st, f, 6); log(st, `${F.name}居中斡旋，${H.name}与${facName(st, e)}停战`);
           } else addTrust(st, f, -8);
         }

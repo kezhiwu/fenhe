@@ -1,0 +1,53 @@
+21c91188	A Vassal Near Revolt	藩属将叛
+c4f609d4	{0} has lately been raising its walls and laying in grain, and its tribute is overdue. The frontier commanders report that {1} has fixed a day with the troops to break away. {2}	{0}近来增修城垣，广积粮草，贡使逾期未至。边境守将报称，{1}已与部众约定日期，准备脱离本方。{2}
+3f3dc816	Envoys pass often between it and {0}, who may rise at the same time.	{0}与其使者往来频繁，或将一同起兵。
+7b5891b1	Send rich gifts and an envoy to reassure them	厚加赏赐，遣使慰抚
+b67d3987	{0}: Disaffection −{1}, Favor +15	{0}离心 −{1}，好感 +15
+f188f2df	Demand {0} as a hostage	令其遣{0}入质
+18984fc3	Demand a son as a hostage	令其遣子入质
+f8beffe8	{0}: {1} is held as a hostage for six years, Disaffection −{2}	{0}把握：{1}入质六年，离心 −{2}
+cdb785a7	If refused, it rises at once	若不从命，随即举兵
+d8f528a9	Its ruler has no son or brother to send	其主无子弟可遣
+0d677c67	Strike before it is ready	先行出兵，攻其无备
+5852ac07	War with {0}, before the other vassals can respond	与{0}开战，其余附庸不及响应
+46287160	Morale of all armies +8, attack Strength +10% for two years	全军士气 +8，两年内进攻战力 +10%
+19b90d43	Strengthen the guard and wait	加强戒备，静观其变
+20a65512	Support +2 in every city	各城民心 +2
+8dd710ac	{0} may rise at any time	{0}可能随时举兵
+9243b30c	A Hostage at Court	质子入朝
+f19632b8	{0} has sent a young kinsman to court with the envoy and paid the tribute that was overdue.	{0}遣子弟随使者入朝，并补缴逾期之贡赋。
+450e56d7	{0}: Disaffection −{1}	{0}离心 −{1}
+09f99d33	A Vassal Asks for Investiture	藩属请封
+d91df785	The former ruler of {0} has died, and {1} now leads its people. An envoy has come to announce the mourning and to ask for investiture, on the old terms of tribute and service in war. Old and new officers there are not yet at one, and many are watching to see how our side will respond.	{0}旧主去世，{1}继领其众，遣使告哀，请本方予以册封，并请依旧例从征纳贡。其国中新旧未协，部属多在观望本方的态度。
+18fa53f1	the heir	嗣子
+932a80f7	Grant investiture by custom and send condolences	依例册封，遣使吊祭
+e0b522eb	{0}: Disaffection −12, Favor +12	{0}离心 −12，好感 +12
+0c5dd94a	Send officials to share in its government	遣官入其国，协理政务
+2f2659dd	{0}: Disaffection +10	{0}离心 +10
+97722fb2	Absorption +20%	归并进度 +20%
+b34e3304	Counts as two more years of vassalage	归附年限增计两年
+dca00c3f	Take the border city of {0}, then grant investiture	收其边城{0}，然后册封
+95f99438	Take a border city, then grant investiture	收其边城，然后册封
+8c9b8046	{0}: Disaffection +20, Favor −25	{0}离心 +20，好感 −25
+3e504a23	Legitimacy −4, neighbors slightly more wary	大义 −4，四邻戒心略增
+a3b72c74	No city of theirs borders our land	无与本方相接之城可收
+d55b4d7f	A Foreign Vassal Seeks Help	他国藩属求援
+9fbced76	An envoy of {0} has come to our capital by night, in plain clothes, with a letter in the ruler's own hand. It says that {1} levies troops without limit and that resentment has long been building. If our side will stand behind them, they will rise when the time comes and resist {1} together with us.	{0}之使者改换行装，夜入本方治所，呈上其主手书。书中称，{1}征发无度，国中久有怨言；若本方肯为后援，来日举兵，愿与本方共拒之。
+d77cfb08	Promise backing and send coin and grain	许以外援，资以钱粮
+3c70f76d	Coin −{0}, {1} Favor +15	钱 −{0}，{1}好感 +15
+25ab1cce	On the day it rises, we go to war with {0}	其举兵自立之日，本方对{0}开战
+3afc56fe	The promise may leak out	约定可能外泄
+e359462d	Decline politely	婉言辞谢
+3b4b29cf	{0} Favor −5	{0}好感 −5
+f01de727	Send the letter on to its overlord	以其书告知其宗主
+b4b20f60	{0}: Favor −40, Disaffection +10	{0}好感 −40，离心 +10
+389a1e0f	The Promise Falls Through	前约未成
+9437c27d	The position of {0} has changed, and no agreement could be made.	{0}之处境已有变化，约定未能成立。
+eb43ede1	A Secret Envoy	密使来约
+6a60982a	A secret envoy from {0} says that its ruler cannot long exist side by side with {1}, and offers to help our side break free. On the day we rise, {2} would send troops at the same time and attack {3}.	{0}密使来见，称其主与{1}势难并立，愿资助本方自立。双方约定，本方举兵之日，{2}同时出兵，攻{3}之境。
+037656b8	Accept the help and make a secret pact	受其资助，订立密约
+06082cb8	On the day we rise, {0} sends troops to help	本方举兵自立之日，{0}出兵相助
+1d37a724	Give no answer yet	暂不表态
+bf9072b7	Seize the envoy and hand him to our overlord	执其使者，送交宗主
+09131177	Our tribute is lowered to Light	本方贡赋改为减免
+65eb5dbc	{0} Favor −40	{0}好感 −40

@@ -2,10 +2,11 @@
 import type { OfficeDef } from '../../data/offices';
 import { RIVALS } from '../../data/people';
 import { armyById, dropArmy, giveArmy, moveArmy } from '../core/armies';
-import { CLAN_ALIAS, type EstId, ORIGIN, surnameOf } from '../core/estdata';
+import { type EstId, ORIGIN } from '../core/estdata';
 import { dropMods } from '../core/memo';
 import type { Character, FacId, GameState } from '../core/types';
 import { char, countiesOf, county, facName, idleOf, log, size, topBy } from '../core/util';
+import { isKin } from '../world/family';
 import { holderOf, OFFICE, officesSet } from '../world/office';
 import { join, relieve } from '../world/staff';
 import { feudsOf } from './ties';
@@ -97,14 +98,6 @@ export function rivalPenalty(st: GameState, ch: Character): { who: string; v: nu
     if (low) return { who: x.name, v: -8 };
   }
   return null;
-}
-export function isKin(st: GameState, ch: Character, rulerId: string): boolean {
-  const R0 = char(st, rulerId);
-  if (!R0 || R0.id === ch.id) return false;
-  if (ch.father === R0.id || R0.father === ch.id || (!!ch.father && ch.father === R0.father)) return true;
-  if (ch.inlaw === R0.id || ch.adopted === R0.id) return true;
-  const a = surnameOf(ch.name), b = surnameOf(R0.name);
-  return a === b || !!CLAN_ALIAS[b]?.includes(a);
 }
 /** 人物属于哪个集团：道门、主公宗亲姻亲、史有明文的出身，其余按文武才具推断 */
 export function estateOf(st: GameState, ch: Character): EstId {

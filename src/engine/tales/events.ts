@@ -4,7 +4,8 @@ import { addArmy, armiesOf, giveArmy, moveArmy } from '../core/armies';
 import { dropMods } from '../core/memo';
 import { armyName, refreshName } from '../core/names';
 import type { FacId, GameEvent, GameState, PeaceTerm } from '../core/types';
-import { absDay, allied, atWar, char, countiesOf, county, elapsed, enemiesOf, facName, log, rand, rel, rk, turnOf as T, tale } from '../core/util';
+import { hz } from '../core/units';
+import { absDay, allied, atWar, char, countiesOf, county, elapsed, enemiesOf, facName, log, rand, rel, scoreOf, startWar, stopWar, turnOf as T, tale } from '../core/util';
 import { note, tally, weigh, weighAfter } from '../world/annals';
 import { active, addMod, alive, calamK, type EventDef, hurt, hurtPct, largest, owns } from '../world/evkit';
 import { setOwner } from '../world/land';
@@ -18,7 +19,8 @@ import { defect } from '../people/posts';
 import { tidy } from '../people/tidy';
 import { unifyEnd } from '../realm/closing';
 import { allyAcceptance, makeAlliance, peaceWill } from '../realm/diplo';
-import { applyTerms, demandTerms, offerTerms, termText } from '../realm/peace';
+import { applyTerms, demandTerms, offerTerms, returns, termText, truceFor } from '../realm/peace';
+import { placeNames } from '../realm/settle';
 import { treeOf } from '../tree';
 import { answer } from '../tree/run';
 import { HOOK } from '../tree/verbs';
@@ -34,6 +36,7 @@ import { HISTORY190 } from './history190';
 import { HISTORY191 } from './history191';
 import { HISTORY194 } from './history194';
 import { LATE_TALES } from './late_tales';
+import { LIEGE_TALES } from './liege_tales';
 import { NET_TALES } from './net_tales';
 import { PEOPLE_CHAINS } from './people_chains';
 import { PEOPLE_EVENTS } from './people_events';
@@ -440,15 +443,15 @@ const BASE: EventDef[] = [
   {
     id: 'peace_offer', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => rand(st) < 0.35 && enemiesOf(st, f).some((e) => scoreOfSafe(st, e, f) < 0 && !!offerTerms(st, e, f)),
+    when: (st, f) => rand(st) < 0.35 && enemiesOf(st, f).some((e) => scoreOf(st, e, f) < 0 && !!offerTerms(st, e, f)),
     make: (st, f) => {
-      const e = enemiesOf(st, f).find((x) => scoreOfSafe(st, x, f) < 0 && !!offerTerms(st, x, f))!;
+      const e = enemiesOf(st, f).find((x) => scoreOf(st, x, f) < 0 && !!offerTerms(st, x, f))!;
       const terms = offerTerms(st, e, f)!;
       const lines = terms.map((t) => termText(st, t, f));
       return {
         title: `${facName(st, e)}遣使请和`, portrait: rulerName(st, e), data: { e, terms: JSON.stringify(terms) },
         body: `${facName(st, e)}战事不利，遣使请和，条件如下：${lines.join('；')}。`,
-        options: [{ id: 'yes', label: '接受', effects: [...lines, `与${facName(st, e)}停战 8 季`] }, { id: 'no', label: '拒绝', effects: ['继续交战，亦可在势力面板中自拟和约'] }],
+        options: [{ id: 'yes', label: '接受', effects: [...lines, ...peaceNotes(st, f, e, terms)] }, { id: 'no', label: '拒绝', effects: ['继续交战，亦可在势力面板中自拟和约'] }],
       };
     },
     apply: (st, f, opt, ev) => {
@@ -461,15 +464,15 @@ const BASE: EventDef[] = [
   {
     id: 'peace_demand', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => rand(st) < 0.25 && enemiesOf(st, f).some((e) => scoreOfSafe(st, e, f) >= 20 && !!demandOf(st, e, f)),
+    when: (st, f) => rand(st) < 0.25 && enemiesOf(st, f).some((e) => scoreOf(st, e, f) >= 20 && !!demandOf(st, e, f)),
     make: (st, f) => {
-      const e = enemiesOf(st, f).find((x) => scoreOfSafe(st, x, f) >= 20 && !!demandOf(st, x, f))!;
+      const e = enemiesOf(st, f).find((x) => scoreOf(st, x, f) >= 20 && !!demandOf(st, x, f))!;
       const terms = demandOf(st, e, f)!;
       const lines = terms.map((t) => termText(st, t, e));
       return {
         title: `${facName(st, e)}索地求和`, portrait: rulerName(st, e), data: { e, terms: JSON.stringify(terms) },
         body: `${facName(st, e)}战事占优，遣使提出条件：${lines.join('；')}。接受即可停战，拒绝则继续交战。`,
-        options: [{ id: 'yes', label: '接受条件', effects: [...lines, `与${facName(st, e)}停战 8 季`] }, { id: 'no', label: '拒绝并斩杀来使', effects: ['继续交战'] }],
+        options: [{ id: 'yes', label: '接受条件', effects: [...lines, ...peaceNotes(st, f, e, terms)] }, { id: 'no', label: '拒绝并斩杀来使', effects: ['继续交战'] }],
       };
     },
     apply: (st, f, opt, ev) => {
@@ -494,14 +497,8 @@ const BASE: EventDef[] = [
     apply: (st, f, opt, ev) => { const o = String(ev.data!.o); if (opt === 'yes') makeAlliance(st, f, o); else rel(st, f, o).opinion -= 10; },
   },
 ];
-export const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...GUEST_EVENTS, ...TRIBE_TALES, ...FOREIGN_TALES, ...LATE_TALES, ...GRAND_TALES, ...NET_TALES, ...STRAIN_TALES, ...ERA_TALES, ...PEOPLE_EVENTS, ...COMMON_EVENTS, ...PEOPLE_CHAINS, ...PEOPLE_TALES, ...PEOPLE_HOME, ...ESTATE_EVENTS, ...ABROAD_TALES];
+export const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...GUEST_EVENTS, ...TRIBE_TALES, ...FOREIGN_TALES, ...LATE_TALES, ...GRAND_TALES, ...NET_TALES, ...STRAIN_TALES, ...LIEGE_TALES, ...ERA_TALES, ...PEOPLE_EVENTS, ...COMMON_EVENTS, ...PEOPLE_CHAINS, ...PEOPLE_TALES, ...PEOPLE_HOME, ...ESTATE_EVENTS, ...ABROAD_TALES];
 const COMMON = new Set(COMMON_EVENTS);
-function scoreOfSafe(st: GameState, a: FacId, b: FacId) {
-  const k = rk(a, b);
-  const r = st.rels[k];
-  return r ? (a < b ? r.score : -r.score) : 0;
-}
-
 /** 袁氏分裂：失意的一方据青州自立 */
 function split(st: GameState, who: string) {
   const ch = char(st, who)!;
@@ -529,12 +526,10 @@ function split(st: GameState, who: string) {
   for (const o of Object.keys(st.facs)) {
     if (o === 'yuan2') continue;
     const r0 = st.rels[o < 'yuan' ? `${o}|yuan` : `yuan|${o}`];
-    const r = rel(st, 'yuan2', o);
-    if (r0?.war && o !== 'yuan') { r.war = true; r.since = st.turn; }
+    if (r0?.war && o !== 'yuan') startWar(st, 'yuan2', o, { by: o });
   }
-  const ry = rel(st, 'yuan', 'yuan2');
-  ry.war = true; ry.since = st.turn; ry.opinion = -80;
-  if (atWar(st, 'cao', 'yuan2')) { rel(st, 'cao', 'yuan2').war = false; rel(st, 'cao', 'yuan2').truce = 4; }
+  startWar(st, 'yuan', 'yuan2', { by: 'yuan' }).opinion = -80;
+  if (atWar(st, 'cao', 'yuan2')) { stopWar(rel(st, 'cao', 'yuan2')); rel(st, 'cao', 'yuan2').truce = 4; }
   rel(st, 'cao', 'yuan2').opinion = 30;
   st.flags.split = true;
   log(st, `${ch.name}据青州自立，与${F.name}交战`);
@@ -637,6 +632,11 @@ export function chooseEvent(st: GameState, evId: string, opt: string) {
   if (!d.repeat || d.id.startsWith('lt_')) note(st, 'ev', ev.title, ev.options.find((o) => o.id === opt)?.label);
 }
 
+/** 和约之外的几句：没写进去的占据之地各归旧主，停战几季 */
+function peaceNotes(st: GameState, f: FacId, e: FacId, terms: PeaceTerm[]): string[] {
+  const { back, home } = returns(st, f, e, terms);
+  return [...(back.length ? [`归还所占${placeNames(st, back)}`] : []), ...(home.length ? [`收回${placeNames(st, home)}`] : []), `与${facName(st, e)}停战${hz(truceFor(st, f, e, terms))}季`];
+}
 /** 电脑占优时向玩家要的价：够它罢兵、再多要两成 */
 function demandOf(st: GameState, e: FacId, player: FacId) {
   const need = Math.max(8, -peaceWill(st, e, player));

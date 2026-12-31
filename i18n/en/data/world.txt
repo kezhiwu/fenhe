@@ -50,6 +50,8 @@ f050a925	The Shi clan of Jiao Province, far from the Central Plains	交州士氏
 6b4dad03	Chanyu Tadun, bound to the Yuan by marriage	蹋顿单于，与袁氏和亲
 b5aa657b	Of the imperial clan, sheltering in Runan and waiting to rise again	汉室宗亲，寄身汝南，伺机再起
 57ffb7d9	Chanyu Huchuquan, wavering between Yuan and Cao	呼厨泉单于，依违于袁曹之间
+9af8dab6	Cleansing the ruler's side	清君侧
+cc5af129	Upholding the Son of Heaven against the disloyal	奉天子以讨不臣
 70368eaf	Lord	主公
 061e8569	Holds Xu	坐镇许都
 2d0ff26e	Surrendered along with Zhang Xiu	随张绣来降

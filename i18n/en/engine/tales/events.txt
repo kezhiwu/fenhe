@@ -165,7 +165,6 @@ b93abe80	{0} leaves{1}	{0}离去{1}
 9a20db3b	{0} Sues for Peace	{0}遣使请和
 922c3d9d	{0} has fared badly in the war and has sent an envoy to ask for peace on these terms: {1}.	{0}战事不利，遣使请和，条件如下：{1}。
 1b698a3b	Accept	接受
-6093d7eb	Truce with {0} for 8 seasons	与{0}停战 8 季
 03e210a6	Refuse	拒绝
 3af66d89	The war goes on; terms can also be proposed from the faction panel	继续交战，亦可在势力面板中自拟和约
 61f9482c	{0} Demands Land for Peace	{0}索地求和
@@ -184,3 +183,6 @@ ff7fceae	Fight on	继续交战
 06778246	Killed at Wuchao	死于乌巢之战
 6f55438b	Cao Cao raids Wuchao by night and burns the Yuan army's grain	曹操夜袭乌巢，焚毁袁军粮草
 abee9ada	Cao Cao's night raid on Wuchao fails	曹军夜袭乌巢，未能得手
+0fb03b4d	Return {0}	归还所占{0}
+ca8d07c3	Recover {0}	收回{0}
+ca5c362d	Truce with {0} for {1} seasons	与{0}停战{1}季

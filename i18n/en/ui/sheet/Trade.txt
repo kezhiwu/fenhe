@@ -3,7 +3,6 @@
 c6eaff0b	Coin/season	钱/季
 aee0a051	Goods and Prices	物产行情
 8135c501	Prices follow supply and demand: the more concentrated the sources and the greater the demand, the higher the price.	价格随供需变动：产地越集中、需求越多，价格越高。
-8e4b902c	Price	行情
 acbe9c2b	Now {0}, usually {1}	现价 {0}，常价 {1}
 5ab64f75	Sources	产地
 10545f99	 sites · ours	处 · 本方

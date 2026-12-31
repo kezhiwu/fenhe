@@ -75,6 +75,8 @@ function perMonth(k: Qty, v: number): number {
   const step = m >= 1000 ? 100 : m >= 100 ? 10 : 1;
   return (Math.round(a / step) * step) / UNIT[k].k;
 }
+/** 每季的点数折成每月的实数（几个钱、几斛粮），地图上分档用 */
+export const monthly = (k: Qty, v: number) => perMonth(k, v) * UNIT[k].k;
 /** 带正负号的每月增减 */
 export const dqm = (k: Qty, v: number, unit = false) => dq(k, perMonth(k, v), unit);
 export const qm = (k: Qty, v: number, unit = false) => q(k, perMonth(k, v), unit);

@@ -4,6 +4,7 @@ import { RULES as R } from '../core/rules';
 import { WONDER } from '../core/tradedata';
 import type { BldId, BuildTarget, County, GameState, ImpId } from '../core/types';
 import { log } from '../core/util';
+import { whyNoWorks } from '../world/hold';
 import { tierOf, TIERS } from './tier';
 import { finishWonder, WONDER_RUSH, wonderName, wonderOptions } from './trade';
 import { countyOut } from './yields';
@@ -40,7 +41,7 @@ export function buildOptions(st: GameState, c: County, tile: number): BuildOpt[]
   });
 }
 export function enqueue(st: GameState, c: County, target: BuildTarget): boolean {
-  if (c.queue.length >= R.queueMax) return false;
+  if (c.queue.length >= R.queueMax || whyNoWorks(st, c)) return false;
   const tile = target.kind === 'imp' ? target.tile : 0;
   const opt = buildOptions(st, c, tile).find((o) => JSON.stringify(o.target) === JSON.stringify(target));
   if (!opt || !opt.ok) return false;

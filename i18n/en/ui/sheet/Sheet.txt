@@ -1,2 +1,3 @@
 2aa64bbe	Guide	初见
 4f55ee1e	Details	详情
+92e04735	Map: {0}	地图：{0}

@@ -7,7 +7,6 @@ ad157a65	Muster point	集结地
 3544e416	 (front line)	（前线）
 8ed62978	Hold for now	暂不派
 37afbfb8	Cost	花费
-c84a9d44	Can raise this season	本季可征
 21897591	 · drawn from the {0} nearest places, mustering at {1}	 · 就近{0}处征集，于{1}成军
 af07de73	Raise “{0}”	征召「{0}」
 5bd57562	Refill to this formation	按此编制补满

@@ -11,6 +11,7 @@ import { countiesOf, county, rel, size } from '../src/engine/core/util';
 import { apart } from '../src/engine/world/facts';
 import { setOwner } from '../src/engine/world/land';
 import { crossing, neighbors, P, WORLD_H, WORLD_W } from '../src/engine/world/map';
+import { aimsOf } from '../src/engine/world/spheres';
 import { allyAcceptance, canDeclare } from '../src/engine/realm/diplo';
 import { newGame } from '../src/engine/game/start';
 import { widenWorld } from '../src/engine/game/upgrade';
@@ -65,11 +66,11 @@ describe('外国势力', () => {
     setOwner(st, county(st, 'mahan'), 'cao'); setOwner(st, county(st, 'bianhan'), 'cao');
     expect(apart(st, 'cao', 'wo')).toBe(false);
   });
-  it('电脑自己走 30 季：海外各自攻伐，不侵入汉地，也不会一家独大', () => {
+  it('电脑自己走 30 季：海外各自攻伐，汉地只取本就志在必得的几处（林邑之于日南、九真），也不会一家独大', () => {
     let st = newGame({ player: 'cao', scenario: '200', seed: 4 });
     const n0 = Object.fromEntries(far.map((d) => [d.id, countiesOf(st, d.id).length]));
     for (let i = 0; i < 30 && !st.over; i++) { st.pending = []; st = season(st, { aiAll: true }); }
-    for (const d of far) if (st.facs[d.id]?.alive) expect(countiesOf(st, d.id).filter((c) => c.kind === 'seat' && !ABROAD.has(c.id)), d.name).toEqual([]);
+    for (const d of far) if (st.facs[d.id]?.alive) expect(countiesOf(st, d.id).filter((c) => c.kind === 'seat' && !ABROAD.has(c.id) && !aimsOf(d.id).has(c.id)).map((c) => c.name), d.name).toEqual([]);
     const left = far.filter((d) => n0[d.id] && st.facs[d.id]?.alive);
     expect(left.length).toBeGreaterThan(far.filter((d) => n0[d.id]).length * 0.6);
     expect(far.some((d) => st.facs[d.id]?.alive && n0[d.id] !== countiesOf(st, d.id).length)).toBe(true);

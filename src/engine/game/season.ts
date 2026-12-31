@@ -10,14 +10,18 @@ import { tradeTick } from '../econ/trade';
 import { courtTick } from '../people/court';
 import { estateWork } from '../people/estates';
 import { homeWork } from '../people/home';
-import { emperorTick, vassalTick } from '../people/life';
+import { emperorTick } from '../people/life';
 import { campLife } from '../people/people_home';
 import { tidy } from '../people/tidy';
 import { fadeTies } from '../people/ties';
 import { charsWork, diploTick } from '../realm/diplo';
 import { foreignTick } from '../realm/foreign';
 import { guestTick } from '../realm/guest';
+import { vassalTick } from '../realm/liege';
 import { hostageTick } from '../realm/peace';
+import { rivalTick } from '../realm/rival';
+import { settleTick } from '../realm/settle';
+import { spyTick } from '../realm/spy';
 import { strainTick } from '../realm/strain';
 import { tribeWork } from '../realm/tribe';
 import { corpsTick } from '../war/corps';
@@ -26,7 +30,7 @@ import { counselWork } from '../ai/counsel';
 import { checkOver } from './over';
 
 interface Closing { st: GameState; battles: BattleReport[]; aiAll: boolean; facs: NonNullable<GameState['report']>['facs']; turn: number }
-/** 季末要办的事，按先后。life：生事的几样（戒心、越狱、龃龉、犯边、添丁），教学局里只算账、不生事 */
+/** 季末要办的事，按先后。life：生事的几样（戒心、细作、宿敌、民变、越狱、龃龉、犯边、添丁），教学局里只算账、不生事 */
 const CLOSING: (Step<Closing> & { life?: true })[] = [
   { name: 'wuchao', run: ({ st }) => { resolveWuchao(st); stale(st); } },
   { name: 'money', *run({ st, facs }) {
@@ -36,6 +40,9 @@ const CLOSING: (Step<Closing> & { life?: true })[] = [
   { name: 'diplo', run: ({ st }) => diploTick(st) },
   { name: 'trade', run: ({ st }) => tradeTick(st) },
   { name: 'wary', life: true, run: ({ st }) => { waryTick(st); hostageTick(st); } },
+  { name: 'spies', life: true, run: ({ st }) => spyTick(st) },
+  { name: 'rivals', life: true, run: ({ st, battles }) => rivalTick(st, battles) },
+  { name: 'settle', life: true, run: ({ st, aiAll }) => settleTick(st, aiAll) },
   { name: 'strain', life: true, run: ({ st }) => strainTick(st) },
   { name: 'estates', run: ({ st }) => estateWork(st) },
   { name: 'chars', run: ({ st }) => charsWork(st) },

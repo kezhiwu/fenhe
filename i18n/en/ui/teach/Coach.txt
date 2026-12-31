@@ -16,7 +16,7 @@ abd9a901	About {0} min	约{0}分钟
 cb8b39aa	Next: {0}	下一课：{0}
 3137bc89	Time is advancing and will pause when this is done.	时间推进中，办妥后自动暂停。
 e99b48a2	Completed	已完成
-042b61b6	The marked place is not available at the moment. Skip this step or restart the lesson.	标示的位置暂时不可用，可跳过此步或重做本课。
+a308ab5b	This step cannot be carried out at present. If an earlier step was skipped, “Back” returns to it. This step can also be skipped.	此步暂时无法进行。前面如有跳过的步骤，可点击「上一步」退回补办，亦可跳过此步。
 75ef1241	Back	上一步
 a3f7210a	Working	正在操作
 9436d823	Demonstrate	代为操作

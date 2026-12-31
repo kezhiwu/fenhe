@@ -4,19 +4,27 @@ import { EN } from '../../i18n/lang';
 import { learnTree } from '../../i18n/trees';
 import { armiesOf } from '../../engine/core/armies';
 import { EST, EST_IDS, TIER_NAME, tierOf } from '../../engine/core/estdata';
+import { HOLD } from '../../engine/core/rules';
 import type { Faction, GameState } from '../../engine/core/types';
 import { dq, hz, men, odds, q, sgn } from '../../engine/core/units';
-import { ageOf, char, countiesOf, county, facName, size } from '../../engine/core/util';
-import { rankTitle, total } from '../../engine/world/facts';
+import { ageOf, atWar, char, countiesOf, county, facName, junSites, size } from '../../engine/core/util';
+import { power, rankTitle, total } from '../../engine/world/facts';
 import { heirCandidates } from '../../engine/world/family';
 import { neighbors } from '../../engine/world/map';
+import { glutDrag, glutOf } from '../../engine/world/hold';
+import { bondOf, strayOf, strays, subsOf } from '../../engine/world/liege';
 import { netOn, netWith, waryOf, warySet, whyNotJoin } from '../../engine/world/wary';
 import { slotsOpen } from '../../engine/econ/ideas';
 import { ledger } from '../../engine/econ/ledger';
 import { idleCities } from '../../engine/econ/tend';
 import { whyWork, workCost, WORKS } from '../../engine/econ/works';
 import { canRankUp } from '../../engine/people/life';
+import { causes } from '../../engine/realm/cause';
 import { closings } from '../../engine/realm/closing';
+import { merging, mergeStall } from '../../engine/realm/liege';
+import { rivalPicks } from '../../engine/realm/rival';
+import { brewing } from '../../engine/realm/settle';
+import { forgeables, whyForge } from '../../engine/realm/spy';
 import { STRAIN, strainOf } from '../../engine/realm/strain';
 import { whyWoo, wooOdds } from '../../engine/realm/woo';
 import { atRisk, monthsLeft, treeState, waitingNow } from '../../engine/tree/run';
@@ -50,6 +58,19 @@ const RULES: Rule[] = [
   /* 内忧 */ (st, F) => {
     const v = F.strain ?? 0;
     return v >= STRAIN.heed - 5 ? { icon: 'order', tone: v >= 65 ? 'bad' : 'warn', h: `内忧 ${Math.round(v)}`, b: '[[strain|内忧]]过深，边远郡县将截留赋税，外镇将领可能据地自立。可于决议中[[feng|分封]]一方。', rows: strainOf(st, F.id).parts.map((p) => [p.label, sgn(p.v)]), to: { to: 'sheet', id: 'decide' } } : null;
+  },
+  /* 附庸离心，或归并停顿 */ (st, F) => {
+    const L = strayers(st, F.id), brew = L.find((s) => bondOf(st, s)?.brew !== undefined), x = brew ?? L[0], stuck = merging(st, F.id).map((s) => ({ s, why: mergeStall(st, F.id, s) })).filter((y) => y.why);
+    if (x) return { icon: 'county', tone: brew ? 'bad' : 'warn', h: brew ? `${facName(st, x)}已有反状` : L.length > 1 ? `${hz(L.length)}家附庸离心` : `${facName(st, x)}离心`, b: '[[stray|离心]]满 50 的附庸不随本方出兵，贡赋减半，并可能举兵自立。可减轻[[dues|贡赋]]或遣使抚慰。', rows: L.slice(0, 8).map((s) => [facName(st, s), `离心 ${Math.round(strayOf(st, s))}`]), n: L.length, to: { to: 'fac', id: x } };
+    return stuck.length ? { icon: 'merge', tone: 'warn', h: `归并${facName(st, stuck[0].s)}一事停顿`, b: '见[[annex|归并]]。', rows: stuck.map((y) => [facName(st, y.s), y.why!]), n: stuck.length, to: { to: 'fac', id: stuck[0].s } } : null;
+  },
+  /* 民变将起 */ (st, F) => {
+    const L = brewing(st, F.id).sort((a, b) => (b.riot ?? 0) - (a.riot ?? 0));
+    return L.length ? { icon: 'war', tone: 'bad', h: `${L.map((c) => c.name).slice(0, 3).join('、')}将生民变`, b: '满 100 即起事。增派驻军、赈济百姓、任命太守均可平息。见[[riot|民变]]。', rows: L.slice(0, 8).map((c) => [c.name, `民变 ${Math.round(c.riot!)}`]), n: L.length, to: { to: 'city', id: L[0].id } } : null;
+  },
+  /* 未治之地过多 */ (st, F) => {
+    const g = glutOf(st, F.id);
+    return g.k > HOLD.ease ? { icon: 'county', tone: 'warn', h: '未治之地过多', b: '官吏不敷分派，各地民心下降，内忧上升。编户完成之前，宜暂缓取地。见[[glut|未治之地]]。', rows: [['未治之地', `${Math.round(g.k * 100)}%`], ['各地民心', `−${glutDrag(g.k)}`]], to: { to: 'sheet', id: 'realm' } } : null;
   },
   /* 献策 */ (st) => (st.counsels ?? []).flatMap((_, i): Alert[] => {
     const cs = counselText(st, i);
@@ -99,6 +120,19 @@ const RULES: Rule[] = [
   },
   /* 客居 */ (st, F) => F.guest ? { icon: 'hall', tone: 'info', h: `客居${facName(st, F.guest.host)}`, b: `宾主之谊 ${Math.round(F.guest.trust)}。点击查看可否辞行、自立或反客为主。`, to: { to: 'fac', id: F.guest.host } } : null,
   /* 可进位 */ (st, F) => canRankUp(st, F.id) ? { icon: 'prestige', tone: 'info', h: `可进位为${rankTitle(F.id, F.rank + 1)}`, b: '见[[rank|爵位]]。', to: { to: 'sheet', id: 'decide' } } : null,
+  /* 眼线够深，可以造作名目：对方手里还没有本方能宣称的地方时才提醒 */ (st, F) => {
+    const L = Object.keys(F.ring ?? {}).filter((o) => !atWar(st, F.id, o) && !whyForge(st, F.id, o) && !causes(st, F.id, o).some((x) => x.k === 'jun')).map((o) => ({ o, x: forgeables(st, F.id, o)[0] }));
+    return L.length ? { icon: 'ledger', tone: 'info', h: `可宣称${L[0].x.name}`, b: '眼线已足，可[[forge|造作名目]]，以为[[cb|出师之名]]。', rows: L.map(({ o, x }) => [facName(st, o), x.name]), n: L.length, to: { to: 'fac', id: L[0].o } } : null;
+  },
+  /* 名目将满 */ (st, F) => {
+    const L = Object.entries(F.forged ?? {}).map(([j, till]) => ({ c: junSites(st, j).find((c) => c.owner !== F.id), n: till - st.turn })).filter((x) => x.c && x.n > 0 && x.n <= 6).sort((a, b) => a.n - b.n);
+    return L.length ? { icon: 'hourglass', tone: 'warn', h: `宣称${L[0].c!.junName}的名目将满`, b: '[[forge|造作]]的名目十年有效，逾期须重新造作。', rows: L.map((x) => [x.c!.junName, `余${hz(x.n)}季`]), n: L.length, to: { to: 'city', id: L[0].c!.id } } : null;
+  },
+  /* 尚无宿敌 */ (st, F) => {
+    if (F.rivals?.length || F.overlord || F.court) return null;
+    const L = rivalPicks(st, F.id).slice(0, 6), mine = power(st, F.id);
+    return L.length ? { icon: 'star', tone: 'info', h: '尚未认定宿敌', b: '可认定至多三家[[rival|宿敌]]。压过宿敌可得[[vigor|声势]]，但双方好感难以恢复。', rows: L.map((o) => [facName(st, o), `军力为本方 ${Math.round((power(st, o) / Math.max(1, mine)) * 100)}%`]), to: { to: 'sheet', id: 'diplo' } } : null;
+  },
   /* 可兴大役 */ (st, F) => {
     const L = F.work ? [] : WORKS.filter((W) => !whyWork(st, F.id, W) && F.coin > workCost(st, F.id, W).coin * 0.7);
     return L.length ? { icon: 'wonder', tone: 'info', h: '府库充盈，可兴大役', rows: L.slice(0, 6).map((W) => [W.name, q('coin', workCost(st, F.id, W).coin)]), b: '见[[works|国之大役]]。', to: { to: 'sheet', id: 'works' } } : null;
@@ -122,6 +156,8 @@ const RULES: Rule[] = [
   },
 ];
 
+/** 离心已深的附庸，最深的在前 */
+const strayers = (st: GameState, f: string) => subsOf(st, f).filter((s) => strays(st, s)).sort((a, b) => strayOf(st, b) - strayOf(st, a));
 /** 照眼下的进出，存粮支不过五季 */
 export const grainShort = (F: Faction, net: number) => net < 0 && F.grain + net * 5 < 0;
 /** 英文界面：任务的名字先译好 */

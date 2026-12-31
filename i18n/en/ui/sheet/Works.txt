@@ -1,11 +1,8 @@
 d2fcea8f	{0}, stage {1}	{0}第{1}期
 4d3cf3d3	{0} seasons to go	还需{0}季
 eb7e6bd1	Coin or Grain has run out; work is suspended	钱粮不足，工程暂停
-de4c3303	Per season	每季
 051d660e	Support −{0} in every commandery	各郡民心 −{0}
-4c48a9c8	Take it slowly	缓办
 717e6bd7	Avoids the farming season; the cost is unchanged.	避开农时，花费不变。
-53f22ac0	Rush it	急办
 6dfbe5e0	Halves the time and doubles the cost each season; Support falls further.	工期减半，每季花费加倍，民心下降更多。
 820e354a	Abandon it	罢役
 9af7e334	What has been paid is not refunded; Support is no longer affected.	已支付的钱粮不退还，民心不再受影响。
@@ -13,7 +10,6 @@ de4c3303	Per season	每季
 3e96f0a7	Only one can be under way at a time. Coin and Grain are paid season by season, and work stops when they run short. The effect of a finished work is permanent, and further stages can be added.	同时限办一项。钱粮分季支付，不足则停工；建成后效果永久，并可逐期续修。
 6ab46a26	Stage {0} done	已修{0}期
 28887d8c	Achieved	已成
-d8858431	{0} seasons	{0}季
 f2e84899	{0} seasons	工期{0}季
 50afb503	When finished: {0}	修成后：{0}
 7303c724	Go further	再修一期

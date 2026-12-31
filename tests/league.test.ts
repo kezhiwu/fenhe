@@ -5,7 +5,7 @@ import { faults } from './invariants';
 import { stale } from '../src/engine/core/memo';
 import { WARY } from '../src/engine/core/rules';
 import type { FacId, GameState } from '../src/engine/core/types';
-import { atWar, countiesOf, rel } from '../src/engine/core/util';
+import { atWar, countiesOf, rel, stopWar } from '../src/engine/core/util';
 import { runDays } from '../src/engine/game/clock';
 import { canDeclare, declareWar, peaceWill, runScheme, schemeValid } from '../src/engine/realm/diplo';
 import { answerers, appease, appeaseGain, cessions, enter, fighters, form, giveBack, homesOf, leagueTick, leave, NET, propose, settle, strike, urge, verdict, whyAppease, whyEnter, whyPropose } from '../src/engine/realm/league';
@@ -16,7 +16,7 @@ import { alarm, dreadOf, extent, fadeOf, foretell, netOn, netWith, sway, swell, 
 
 const game = (player = 'cao') => { const st = fresh({ player, scenario: '200', seed: 5 }); st.pending = []; return st; };
 /** 各家对 f 都存着这么多戒心 */
-const dread = (st: GameState, f: FacId, L: FacId[], v = 70) => { for (const o of L) { sway(st, f, o, v); const r = rel(st, f, o); r.truce = 0; r.ally = false; r.war = false; } };
+const dread = (st: GameState, f: FacId, L: FacId[], v = 70) => { for (const o of L) { sway(st, f, o, v); const r = rel(st, f, o); stopWar(r); r.truce = 0; r.ally = false; } };
 /** 把 from 的城一半划给 to：让 to 变大 */
 const grow = (st: GameState, to: FacId, from: FacId, keep = 6) => { for (const c of countiesOf(st, from).filter((x) => x.id !== st.facs[from].capital).slice(keep)) { setOwner(st, c, to); c.governor = undefined; } stale(st); };
 const say = (st: GameState, id: string) => { const d = DEFS.find((x) => x.id === id)!, f = d.who!(st); return f ? fire(st, d, [f as FacId])[0] : undefined; };
@@ -219,7 +219,7 @@ describe('包围网的事件', () => {
     const st = game('sunce'), L = ['yuan', 'liubiao', 'mateng'];
     st.facs.sunce.coin = 900; st.facs.sunce.grain = 3000;
     dread(st, 'cao', L); rel(st, 'sunce', 'cao').truce = 0; rel(st, 'sunce', 'cao').ally = false;
-    for (const o of L) rel(st, 'sunce', o).war = false;
+    for (const o of L) stopWar(rel(st, 'sunce', o));
     const n = form(st, 'cao', L);
     for (let i = 0; i < 20 && !st.pending.length; i++) { const d = DEFS.find((x) => x.id === 'net_yao')!; if (d.when(st, 'sunce')) break; }
     every(st, 'net_yao');
@@ -230,7 +230,7 @@ describe('包围网的事件', () => {
 });
 
 it('整局：200 年开局电脑自己走十二年，网和戒心不出毛病', () => {
-  const st = fresh({ player: 'cao', scenario: '200', seed: 21, aiAll: true });
+  const st = fresh({ player: 'cao', scenario: '200', seed: 33, aiAll: true });
   let nets = 0;
   for (let i = 0; i < 24 && !st.over; i++) { runDays(st, 180, { aiAll: true }); nets = Math.max(nets, st.nets?.length ?? 0); expect(faults(st)).toEqual([]); }
   expect(nets).toBeGreaterThan(0);

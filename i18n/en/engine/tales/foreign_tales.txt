@@ -97,7 +97,6 @@ dc11052d	Send troops against him	发兵征讨
 a0a37f7f	Recognize him and grant a seal	予以承认，授予印绶
 9b197ab9	Relations with Linyi open; Favor +30	与林邑通使，好感 +30
 8a059572	Support −10 in Rinan	日南民心 −10
-e854022c	Prestige −3	名望 −3
 95db1328	A Merchant from Daqin	大秦商人
 a6c445ba	Qin Lun	秦论
 ce9cc6ab	A merchant of Daqin named Qin Lun has arrived by ship at Jiaozhi and been sent on by the governor. He brings glass, coral and carpets woven with gold thread, speaks enough Chinese to answer questions, and can describe the sea route.	大秦商人秦论乘船抵达交趾，由太守遣人护送前来。其人携有琉璃、珊瑚与织成金缕罽，能以汉语应对，并能说明海路。

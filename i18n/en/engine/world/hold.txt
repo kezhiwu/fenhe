@@ -1,0 +1,10 @@
+a59a1cc5	Occupied land; no recruitment until a treaty is made	占据之地，和约未定，不能征兵
+cfdf55e5	Not yet registered; no recruitment	尚未编户，不能征兵
+54b39b0f	Occupied land; no construction or settlement until a treaty is made	占据之地，和约未定，不能营建与募民
+53f22ac0	Rush it	急办
+4c48a9c8	Take it slowly	缓办
+6ee8580c	Claimed land	宣称之地
+bf2a915e	Low Support	民心不附
+25f3433d	Common to all realms	各家皆有
+52d61d51	Governed land	已治之地
+92c0585b	Chief Clerk {0}	长史{0}

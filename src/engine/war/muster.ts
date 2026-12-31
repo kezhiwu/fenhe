@@ -3,6 +3,7 @@ import { addArmy } from '../core/armies';
 import type { Army, County, FacId, GameState, Template, UnitType } from '../core/types';
 import { char, countiesOf, county, size } from '../core/util';
 import { recruitCost, recruitLimit } from '../world/field';
+import { whyNoLevy } from '../world/hold';
 import { mod } from '../world/mods';
 import { setGeneral } from '../people/posts';
 
@@ -19,7 +20,7 @@ export function musterPoint(st: GameState, f: FacId): string | undefined {
 }
 /** 本季各郡还能征几营 */
 function capacity(st: GameState, f: FacId): { c: County; n: number }[] {
-  return countiesOf(st, f).filter((c) => !(c.siege && c.siege.p > 0)).map((c) => ({ c, n: Math.max(0, recruitLimit(c) - (c.rec ?? 0)) })).filter((x) => x.n > 0);
+  return countiesOf(st, f).filter((c) => !(c.siege && c.siege.p > 0) && !whyNoLevy(st, c)).map((c) => ({ c, n: Math.max(0, recruitLimit(c) - (c.rec ?? 0)) })).filter((x) => x.n > 0);
 }
 interface MusterPlan {
   need: { inf: number; cav: number; arc: number };

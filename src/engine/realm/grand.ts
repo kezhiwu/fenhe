@@ -18,7 +18,8 @@ import { forceLimit } from '../econ/ledger';
 import { ensureEstates } from '../people/estates';
 import { genChar } from '../people/life';
 import { setGeneral } from '../people/posts';
-import { canDeclare, casusBelli, declareWar, makePeace } from './diplo';
+import { casusBelli } from './cause';
+import { canDeclare, chiefHolds, declareWar, makePeace } from './diplo';
 import { enlist, raise, spawnArmy } from './factions';
 import { claimant, fiefs, grant, heading, overmighty, sunder, uneasy, usurp } from './house';
 import { ease, own, STRAIN } from './strain';
@@ -292,8 +293,8 @@ function staleTick(st: GameState) {
   for (const [k, r] of Object.entries(st.rels)) {
     if (!r.war || r.since === undefined) continue;
     const [a, b] = k.split('|'), A = st.facs[a], B = st.facs[b];
-    if (!A?.alive || !B?.alive || a === st.player || b === st.player || A.court || B.court || A.rebel || B.rebel || A.revenge === b || B.revenge === a || A.campaign?.foe === b || B.campaign?.foe === a || jointWar(st, a, b)) continue;
-    const long = st.turn - r.since, flat = Math.abs(r.score) < 8;
+    if (!A?.alive || !B?.alive || a === st.player || b === st.player || A.court || B.court || A.rebel || B.rebel || A.revenge === b || B.revenge === a || A.campaign?.foe === b || B.campaign?.foe === a || jointWar(st, a, b) || chiefHolds(st, a, b)) continue;
+    const long = st.turn - r.since, flat = Math.abs(scoreOf(st, a, b)) < 8;
     if (st.flags[`split_${a}`] && st.flags[`split_${a}`] === st.flags[`split_${b}`] && long < 36) continue;
     if ((flat && long >= 10 && rand(st) < 0.2) || (long >= 28 && Math.abs(scoreOf(st, a, b)) < 25 && rand(st) < 0.12)) { makePeace(st, a, b); rel(st, a, b).truce = Math.min(rel(st, a, b).truce, 5); }
   }

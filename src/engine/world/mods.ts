@@ -6,6 +6,7 @@ import { COMBOS, IDEA_GROUP, IDEA_GROUPS, TECH } from '../core/content';
 import { EST, EST_IDS, POL_RAMP, POLICY, TIER_NAME, tierOf } from '../core/estdata';
 import { levelMods, levelOf } from '../core/level';
 import { dropMods, modCache } from '../core/memo';
+import { LIEGE, RIVAL } from '../core/rules';
 import { GOOD_IDS, type GoodId, GOODS, WONDER } from '../core/tradedata';
 import type { Faction, GameState } from '../core/types';
 import { q, type Qty } from '../core/units';
@@ -84,7 +85,7 @@ export const MOD_INFO = {
 export type ModKey = keyof typeof MOD_INFO;
 export type Mods = Partial<Record<ModKey, number>>;
 export interface Buff { id: string; label: string; mods: Mods; until?: number }
-export interface ModSrc { label: string; kind: 'nation' | 'tech' | 'idea' | 'group' | 'combo' | 'buff' | 'estate' | 'policy' | 'goods' | 'wonder' | 'office' | 'level'; mods: Mods }
+export interface ModSrc { label: string; kind: 'nation' | 'tech' | 'idea' | 'group' | 'combo' | 'buff' | 'vigor' | 'estate' | 'policy' | 'goods' | 'wonder' | 'office' | 'level'; mods: Mods }
 
 /** 任务树里的叫法 → 哪一种加成。per：写着的 1 折合引擎里的几（百分比一律折成小数，不在此列） */
 export const MOD_WORD: Record<string, { k: ModKey; per?: number }> = {
@@ -141,6 +142,10 @@ function buffSources(st: GameState, F: Faction): ModSrc[] {
   return (F.buffs ?? []).filter((b) => b.until === undefined || b.until > st.turn).map((b) => ({ label: b.label, kind: 'buff' as const, mods: b.mods }));
 }
 const scaled = (m: Mods, k: number): Mods => Object.fromEntries((Object.entries(m) as [ModKey, number][]).map(([a, v]) => [a, v * k]));
+/** 声势折成的好处：按成数缩放，过了五十另有几样 */
+export const vigorMods = (v: number): Mods => ({ ...scaled(RIVAL.full, v / 100), ...(v >= RIVAL.high ? RIVAL.more : {}) });
+const vigorSources = (F: Faction): ModSrc[] => ((F.vigor ?? 0) >= 1 ? [{ label: `声势 ${Math.round(F.vigor!)}`, kind: 'vigor', mods: vigorMods(F.vigor!) }] : []);
+const shieldSources = (F: Faction): ModSrc[] => (F.bond?.tax === 'shield' && F.bond.of === F.overlord ? [{ label: '藩屏', kind: 'policy', mods: LIEGE.shield }] : []);
 /** 集团的拥戴加成、不满减益（按影响力缩放），以及现行政令（推行期间按进度生效） */
 function estateSources(st: GameState, F: Faction): ModSrc[] {
   const out: ModSrc[] = [];
@@ -177,7 +182,7 @@ function landSources(st: GameState, F: Faction): ModSrc[] {
 }
 export function modSources(st: GameState, F: Faction): ModSrc[] {
   const lv = levelMods(st, F.id);
-  return [...(lv ? [{ label: `难度「${levelOf(st).name}」`, kind: 'level' as const, mods: lv }] : []), ...staticSources(F), ...officeSources(st, F), ...buffSources(st, F), ...estateSources(st, F), ...landSources(st, F)];
+  return [...(lv ? [{ label: `难度「${levelOf(st).name}」`, kind: 'level' as const, mods: lv }] : []), ...staticSources(F), ...officeSources(st, F), ...buffSources(st, F), ...vigorSources(F), ...shieldSources(F), ...estateSources(st, F), ...landSources(st, F)];
 }
 
 

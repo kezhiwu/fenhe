@@ -14,16 +14,16 @@ import { HISTORY194 } from '../src/engine/tales/history194';
 import { newGame } from '../src/engine/game/start';
 
 const owners = (st: GameState) => Object.fromEntries(st.counties.map((c) => [c.id, c.owner]));
-/** 跑到某季，记每家每季“不靠打也不靠招抚”新得的最多处数（附庸绝嗣、宗主接收的不算） */
+/** 跑到某季，记每家每季“不靠打也不靠招抚”新得的最多处数（附庸绝嗣、宗主接收的不算；罢兵时别家还回来的，本来就是它的，也不算） */
 function giftPeak(scenario: string, player: string, seed: number, turns: number) {
   let st = newGame({ player, scenario, seed, aiAll: true });
   const peak: Record<string, number> = {};
   for (let i = 0; i < turns && !st.over; i++) {
-    const was = owners(st), lord = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.overlord])), caps = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.caps])), alive = new Set(Object.values(st.facs).filter((f) => f.alive).map((f) => f.id));
+    const was = owners(st), due = Object.fromEntries(st.counties.map((c) => [c.id, c.held?.of])), lord = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.overlord])), caps = Object.fromEntries(Object.values(st.facs).map((f) => [f.id, f.caps])), alive = new Set(Object.values(st.facs).filter((f) => f.alive).map((f) => f.id));
     st = season(st, { aiAll: true });
     for (const F of Object.values(st.facs)) {
       if (!F.alive || !alive.has(F.id) || F.court) continue;
-      const got = st.counties.filter((c) => c.owner === F.id && was[c.id] !== F.id && lord[was[c.id]] !== F.id).length - (F.caps - (caps[F.id] ?? 0));
+      const got = st.counties.filter((c) => c.owner === F.id && was[c.id] !== F.id && lord[was[c.id]] !== F.id && due[c.id] !== F.id).length - (F.caps - (caps[F.id] ?? 0));
       peak[F.id] = Math.max(peak[F.id] ?? 0, got);
     }
   }

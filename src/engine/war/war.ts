@@ -4,15 +4,16 @@ import { addArmy, armiesAt, armyById, dropArmy, moveArmy } from '../core/armies'
 import { HILLY, OPEN_TERRAIN, TERRAIN, UNITS } from '../core/content';
 import { RULES as R } from '../core/rules';
 import type { Army, BattleReport, BattleTac, County, FacId, GameState, Ranks, Side, UnitType } from '../core/types';
-import { addScore, allied, char, countiesOf, county, facName, hasTrait, log, rand, scaleArmy, size } from '../core/util';
+import { addScore, allied, char, countiesOf, county, facName, hasTrait, log, rand, rel, scaleArmy, size } from '../core/util';
 import { tally } from '../world/annals';
 import { destined } from '../world/facts';
 import { garrison, onRoad, recruitCost, recruitLimit } from '../world/field';
-import { setOwner } from '../world/land';
+import { whyNoLevy } from '../world/hold';
 import { crossing, neighbors } from '../world/map';
 import { mod, modsOf } from '../world/mods';
+import { inside } from '../world/ring';
+import { confirmAll, take } from '../world/spoils';
 import { seize, strikeOff } from '../world/staff';
-import { alarm } from '../world/wary';
 import { alienAt, supplyBattle } from '../econ/supply';
 import { homeFall } from '../people/home';
 import { kill } from '../people/life';
@@ -149,7 +150,7 @@ export function battleAt(st: GameState, c: County, attackers: Army[], rep: Battl
   // 围城进度
   const prev = c.siege && c.siege.by === attFac ? c.siege.p : 0;
   let p = prev;
-  if (d > 0) p += k * (d * R.advanceRate * (1 + mod(st, fa, 'siege')) + (defenders.length ? 0 : 0.3));
+  if (d > 0) p += k * (d * R.advanceRate * (1 + mod(st, fa, 'siege') + inside(st, attFac, c.owner)) + (defenders.length ? 0 : 0.3));
   else p = Math.max(0, p + k * d * 0.5);
   // 围困：兵力不少于守方（含守备）、又没被打得大败，每季都能推进围城
   if (prev > 0 && A.n >= 1.5 * D.n && d > -0.2 && A.n - lossA >= 1.5) { const s = R.siegeStarve * Math.min(2.5, A.n / Math.max(1, D.n)); p += k * s; mods.push({ label: '围困', v: 1 + s }); }
@@ -222,8 +223,7 @@ function duel(st: GameState, ga: string | undefined, gd: string | undefined, d: 
 }
 
 function capture(st: GameState, c: County, by: FacId, attackers: Army[]) {
-  const old = c.owner;
-  const fo = st.facs[old], fb = st.facs[by];
+  const old = c.owner, fo = st.facs[old], fb = st.facs[by], cap = fo?.capital === c.id;
   // 守军撤退
   for (const a of armiesAt(st, c.id).filter((x) => x.fac !== by && !allied(st, x.fac, by))) {
     const back = neighbors(c.id).map((id) => county(st, id)).filter((n) => n.owner === a.fac || allied(st, a.fac, n.owner))
@@ -231,37 +231,33 @@ function capture(st: GameState, c: County, by: FacId, attackers: Army[]) {
     if (back) { moveArmy(st, a, back.id); a.order = { k: 'hold' }; a.morale = Math.max(0, a.morale - 10); }
     else destroyArmy(st, a, by);
   }
-  setOwner(st, c, by);
+  const { to, how } = take(st, c, by), home = how === 'free' || how === 'friend';
   c.siege = undefined;
   c.queue = [];
-  if (c.governor) c.governor = undefined;
-  c.pop = Math.max(1, c.pop - 1);
+  c.governor = undefined;
+  c.pop = Math.max(1, c.pop - (home ? 0 : 1));
   c.growth = 0;
-  c.order = Math.min(c.order, 35);
-  c.captured = st.turn;
+  if (!home) c.order = Math.min(c.order, 35);
   if (c.blds.walls) c.blds.walls -= 1;
   for (const a of attackers) { moveArmy(st, a, c.id); a.order = { k: 'hold' }; }
   if (fb) {
     fb.caps += 1;
     fb.prestige += c.kind === 'seat' ? 3 : 1;
-    if ((c.blds.walls ?? 0) > 0 || c.id === fo?.capital) { if (!fb.boosts.includes('gongcheng')) fb.boosts.push('gongcheng'); }
+    if ((c.blds.walls ?? 0) > 0 || cap) { if (!fb.boosts.includes('gongcheng')) fb.boosts.push('gongcheng'); }
     const loot = mod(st, fb, 'loot');
-    if (loot && c.kind === 'seat') { fb.grain += loot; fb.coin += loot; }
-    // 攻城略地招来四邻的戒心（讨伐叛军、朝廷行事不算）。要赶在改故土之前记
-    if (old !== by) alarm(st, by, [{ c, from: old }], 'take');
-    // 宣称之地：攻下即视为故地
-    if (fb.claims?.includes(c.jun)) c.core = by;
+    if (loot && c.kind === 'seat' && !home) { fb.grain += loot; fb.coin += loot; }
+    if (how === 'friend') { fb.prestige += 2; const r = rel(st, by, to); r.opinion = Math.min(100, r.opinion + (c.kind === 'seat' ? 15 : 6)); }
   }
-  if (old !== 'none') addScore(st, by, old, R.warScoreCounty);
-  log(st, `${facName(st, by)}攻下${c.name}${old !== 'none' ? `（原属${facName(st, old)}）` : ''}`);
+  const was = old !== 'none' ? `（原属${facName(st, old)}）` : '';
+  log(st, how === 'free' ? `${facName(st, by)}收复${c.name}` : how === 'friend' ? `${facName(st, by)}攻下${c.name}，交还${facName(st, to)}` : how === 'held' ? `${facName(st, by)}占据${c.name}${was}` : `${facName(st, by)}攻下${c.name}${was}`);
   if (fo) {
     const rest = countiesOf(st, old);
-    if (fo.capital === c.id) {
+    if (cap) {
       fo.prestige = Math.max(0, fo.prestige - 10);
       const nc = rest.sort((a, b) => (b.kind === 'seat' ? 5 : 0) + b.pop - (a.kind === 'seat' ? 5 : 0) - a.pop)[0];
       if (nc) { fo.capital = nc.id; log(st, `${fo.name}迁治所于${nc.name}`); }
     }
-    if (!rest.length) { if (canDrift(st, old)) drift(st, old, c.id); else eliminate(st, old, by); }
+    if (!rest.length) { if (canDrift(st, old)) { confirmAll(st, old); drift(st, old, c.id); } else eliminate(st, old, by); }
   }
 }
 
@@ -290,6 +286,8 @@ export function canRecruit(st: GameState, f: FacId, cid: string, u: UnitType): s
   if (!F || c.owner !== f) return '不是本方的郡';
   if ((c.rec ?? 0) >= recruitLimit(c)) return '本郡本季已征满';
   if (c.siege && c.siege.p > 0) return '被围攻中';
+  const no = whyNoLevy(st, c);
+  if (no) return no;
   const k = recruitCost(st, f, u);
   if (F.coin < k.coin) return '钱不足';
   if (F.manpower < k.man) return '兵源不足';

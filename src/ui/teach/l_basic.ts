@@ -33,8 +33,9 @@ const MAP: Step[] = [
   { t: '城池', in: 'map', at: '[data-town="zhuojun"]', look: 'zhuojun', done: (v) => v.ui.sel?.kind === 'county' && v.ui.sel.id === 'zhuojun', op: '点击地图上的涿郡。', b: '红色城徽为势力治所，城楼图形为[[county|郡治]]，圆点为县城，关隘、营垒与部落各有图形。深色城徽表示该城筑有城墙。' },
   { t: '城池面板', in: 'any', at: '.side .x', done: (v) => !v.ui.sel, op: ['点击「×」关闭面板。点击已选中的城池以外的空白处亦可。', '点按「×」关闭面板。'], b: '右侧面板列出该城的人口、民心、守备、产出与营建，第四课详述。' },
   { t: '军旗', at: '[data-gen~="guanyu"]', look: 'zhuojun', b: '旗帜表示一支[[army|军团]]，旗上为主将之姓，旗下为兵数。其他势力的军队仅在本方[[fog|视野]]之内显示。' },
-  { t: '地图模式', in: 'map', at: '.mode-cur', done: (v) => v.ui.modeOpen || v.ui.mode !== 'owner', op: '点击右上角的「势力」。', b: '地图共有八种[[modes|显示模式]]：势力、开发、人口、民心、外交、戒心、补给、商路。' },
-  { t: '外交图', in: 'map', at: '[data-mode="diplo"]', way: (v) => (v.ui.modeOpen ? null : { at: '.mode-cur', op: '点击右上角，展开地图模式。' }), done: (v) => v.ui.mode === 'diplo', op: '选择「外交」。', b: '外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。各模式的图例显示在按钮下方。' },
+  { t: '地图模式', in: 'map', at: '.mode-cur', done: (v) => v.ui.modeOpen || v.ui.mode !== 'owner', op: '点击右上角的「势力」。', b: '地图有多种[[modes|显示模式]]，分疆域、邦交、内政、军务四组，各以颜色与数字呈现一类情形。' },
+  { t: '外交图', in: 'map', at: '[data-mode="diplo"]', way: (v) => (v.ui.modeOpen ? null : { at: '.mode-cur', op: '点击右上角，展开地图模式。' }), done: (v) => v.ui.mode === 'diplo', op: '选择「外交」。', b: '外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。图例列于地图下方。选中他方城池时，改以该方的立场显示。' },
+  { t: '一处的详情', in: 'map', g: 'hover', at: '[data-town="zhuojun"]', look: 'zhuojun', done: () => !!find('.tip.slim'), op: ['将指针停在涿郡之上，稍待片刻。', '长按涿郡约半秒，然后松开。'], b: '提示随模式而变：外交图列出该方的邦交，民心图列出民心的来源。停在军旗之上，则列出主将、兵力与士气。' },
   { t: '恢复势力图', in: 'map', at: '[data-mode="owner"]', way: (v) => (v.ui.modeOpen ? null : { at: '.mode-cur', op: '点击右上角，展开地图模式。' }), done: (v) => v.ui.mode === 'owner', op: '再次展开，选择「势力」。', b: '势力图为默认模式，各色代表各势力的疆域。' },
   { t: '大纲', in: 'map', at: '.tab.left', done: (v) => v.ui.outline, op: '点击屏幕左缘的「大纲」。', b: '大纲列出本方各军团、进行中的往来与婚约、战事及近事记录。' },
   { t: '由大纲前往', in: 'map', at: '.outline-drawer .ol-row', way: (v) => (v.ui.outline ? null : { at: '.tab.left', op: '点击屏幕左缘的「大纲」。' }), done: (v) => v.ui.sel?.kind === 'army', op: '点击大纲中的任一军团。', b: '点击其中一行，地图即移至该处并打开对应面板。' },
@@ -59,7 +60,8 @@ const TIME: Step[] = [
   { t: '返回地图', in: 'any', at: '.sheet-tabs .x', done: (v) => !v.ui.sheet, op: '点击「×」返回地图。', b: '方略的研究见第九课。推进时间之前先查看提醒，可避免遗漏。' },
 ];
 
-const tips = () => stageOf()?.querySelectorAll('.tip').length ?? 0;
+/** 开着几张提示框；地图上指着一处弹出来的不算 */
+const tips = () => stageOf()?.querySelectorAll('.tip:not(.slim)').length ?? 0;
 /** 「钱」的那一张提示框 */
 const coin = () => find('.tip [data-go="upkeep"]')?.closest('.tip');
 /** 提示框收起来了：先把它重新叫出来 */

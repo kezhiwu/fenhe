@@ -1,11 +1,12 @@
 // 事件共用的类型和小工具
 import { armiesOf, giveArmy } from '../core/armies';
+import { HOLD } from '../core/rules';
 import type { Army, FacId, GameEvent, GameState } from '../core/types';
-import { absDay, char, countiesOf, county, heard, rel, scaleArmy, size } from '../core/util';
-import { setOwner } from './land';
+import { absDay, char, countiesOf, county, heard, rel, scaleArmy, size, startWar, stopWar } from '../core/util';
 import { neighbors } from './map';
 import { mod } from './mods';
 import { realmy } from './spheres';
+import { passOn, share } from './spoils';
 import { join, leave, strikeOff } from './staff';
 import { alarm } from './wary';
 
@@ -65,7 +66,7 @@ export function tellWorld(st: GameState, title: string, body: string, portrait?:
   st.news = [...(st.news ?? []).slice(-40), { t: st.turn, d: absDay(st), h: title, b: body, p: portrait, e: effects.length ? effects : undefined }];
 }
 
-/** 宣称某几郡：日后据此宣战不耗大义，打下即是故土 */
+/** 宣称某几郡：日后据此宣战不耗大义，得手后编户快一倍，编完就是故土 */
 export function claim(st: GameState, f: FacId, juns: string[]) {
   const F = st.facs[f];
   if (!F) return;
@@ -80,22 +81,24 @@ export function makeWar(st: GameState, a: FacId, b: FacId) {
   if (!alive(st, a) || !alive(st, b) || a === b) return;
   const r = rel(st, a, b);
   if (r.war) return;
-  r.war = true; r.ally = false; r.truce = 0; r.since = st.turn; r.score = 0; r.opinion = Math.min(r.opinion, -40);
+  startWar(st, a, b, { by: a });
+  r.opinion = Math.min(r.opinion, -40);
   if (st.facs[a].overlord === b) st.facs[a].overlord = undefined;
   if (st.facs[b].overlord === a) st.facs[b].overlord = undefined;
 }
-/** 两家罢兵，停战若干季 */
+/** 两家罢兵，停战若干季。没有和约可循，占着的地方各守现状 */
 export function endWar(st: GameState, a: FacId, b: FacId, truce = 8) {
   if (!alive(st, a) || !alive(st, b) || a === b) return;
   const r = rel(st, a, b);
-  r.war = false; r.score = 0; r.truce = Math.max(r.truce ?? 0, truce);
+  if (r.war) share(st, a, b, () => true);
+  stopWar(r); r.truce = Math.max(r.truce ?? 0, truce);
 }
 /** 一家整个并入另一家（事件用，不写“无嗣”那套说辞） */
 export function mergeInto(st: GameState, from: FacId, to: FacId) {
   const F = st.facs[from], T0 = st.facs[to];
   if (!F?.alive || !T0?.alive || from === to) return;
   alarm(st, to, countiesOf(st, from).map((c) => ({ c, from })), 'yield');
-  for (const c of countiesOf(st, from)) { setOwner(st, c, to); c.queue = []; c.siege = undefined; c.captured = st.turn; c.governor = undefined; }
+  for (const c of countiesOf(st, from)) { passOn(st, c, to); c.captured = st.turn; c.governor = undefined; if (!c.held) c.tame = HOLD.meek; }
   for (const a of st.armies) if (a.fac === from) { giveArmy(st, a, to); a.order = { k: 'hold' }; }
   for (const ch of st.chars) if (ch.fac === from && ch.status === 'active') { ch.fac = to; ch.loyalty = Math.min(ch.loyalty, 70); }
   T0.grain += Math.max(0, F.grain); T0.coin += Math.max(0, F.coin);

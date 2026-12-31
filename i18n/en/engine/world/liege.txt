@@ -1,0 +1,21 @@
+9bf8a508	Its strength against the overlord's	军力与宗主相较
+4418809c	Strength of the other vassals	其余附庸之军力
+5c8bf670	Favor	好感
+49659d7a	Years of vassalage	归附日久
+11417ad1	The overlord's Legitimacy	宗主大义
+3147838d	The overlord's War weariness	宗主厌战
+935e544a	Strain in the overlord's realm	宗主内忧
+e926683f	The overlord's rank	宗主位号
+d8a0526d	A new overlord	宗主新立
+7bf4cdd5	Its hostage at our court	遣子为质
+1a11fcc6	Gratitude for the fief	受封之恩
+c361645a	Its ruler is ambitious	其主有野心
+66564856	Its ruler is loyal	其主忠义
+20abb695	Tribes	部族
+76d9d324	Made a bulwark	立为藩屏
+477d5e32	Tribute lightened	减免贡赋
+562f3894	Tribute raised	加征贡赋
+c531f0c5	Recent events	近来之事
+e129fb37	Dutiful	恭顺
+f1fb22f8	Estranged	疏离
+24e46e4e	Near revolt	将叛

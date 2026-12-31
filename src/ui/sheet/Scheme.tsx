@@ -1,4 +1,4 @@
-// 计策页：挑一计、挑一家，看胜算。
+// 计策页：上面是各处眼线，下面挑一计、挑一家，看胜算。
 import type { GameState, SchemeId } from '../../engine/core/types';
 import { odds, q } from '../../engine/core/units';
 import { atWar, char, county, facName } from '../../engine/core/util';
@@ -6,9 +6,10 @@ import { netOn, waryOf } from '../../engine/world/wary';
 import { schemeChance, SCHEMES, schemeValid } from '../../engine/realm/diplo';
 import { I } from '../kit/icons';
 import { tip } from '../kit/tip';
+import { RingBoard } from '../panel/Spy';
 import { ActFn } from '../state/live';
 
-export function Scheme({ st, act }: { st: GameState; act: ActFn }) {
+export function Scheme({ st, act, onFac }: { st: GameState; act: ActFn; onFac: (f: string) => void }) {
   const me = st.player;
   const F = st.facs[me];
   const enemies = Object.keys(st.facs).filter((f) => atWar(st, me, f) && st.facs[f].alive);
@@ -22,6 +23,7 @@ export function Scheme({ st, act }: { st: GameState; act: ActFn }) {
   const adv = char(st, F.advisor) ?? char(st, F.ruler);
   return (
     <div>
+      <RingBoard st={st} act={act} onFac={onFac} />
       <div class="cur"><I n="scheme" s={15} />{F.scheme ? <>本季施计：<b class="brush">{SCHEMES[F.scheme.id].name}</b> → {st.facs[F.scheme.target]?.name ?? char(st, F.scheme.target)?.name ?? county(st, F.scheme.target)?.name}，{odds(schemeChance(st, me, F.scheme.id, F.scheme.target))} <button class="mini ghost" onClick={() => act((s) => { s.facs[me].scheme = null; })}>作罢</button></> : '本季尚未施计'}<span class="info" {...tip('advisor')}>主谋 {adv?.name}（谋 {adv?.wit}）</span></div>
       {!enemies.length && !net && <div class="info">当前无可施计的对象。</div>}
       <div class="schemes">

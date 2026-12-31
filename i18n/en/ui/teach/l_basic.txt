@@ -22,7 +22,6 @@ fad9374d	Zoomed out, the map shows only the names and borders of the realms. Zoo
 44e0332c	Back to the Capital	返回治所
 26d64a9b	Click the round crosshair button on the right.	点击右侧的圆形准星按钮。
 348416e3	Wherever the map has been moved, this button returns the view to the [[capital|capital]].	无论地图移到何处，此按钮均将画面移回本方[[capital|治所]]。
-173a30ac	Cities	城池
 f12568a6	Click Zhuo on the map.	点击地图上的涿郡。
 7e6c62f0	A red emblem marks the capital of a realm, a gate tower the seat of a [[county|commandery]], and a dot a county town. Passes, camps and tribal settlements have symbols of their own. A dark emblem means that the city has walls.	红色城徽为势力治所，城楼图形为[[county|郡治]]，圆点为县城，关隘、营垒与部落各有图形。深色城徽表示该城筑有城墙。
 e29ed7b0	The City Panel	城池面板
@@ -32,11 +31,15 @@ e29ed7b0	The City Panel	城池面板
 2a49ad06	Banners	军旗
 f50364e7	A banner stands for an [[army|army]]. The general's initial is on it, with the number of troops below. The armies of other realms are shown only within [[fog|sight]] of the player's own lands.	旗帜表示一支[[army|军团]]，旗上为主将之姓，旗下为兵数。其他势力的军队仅在本方[[fog|视野]]之内显示。
 b748f6fd	Click “Realms” at the upper right.	点击右上角的「势力」。
-a3a8ce80	The map has eight [[modes|modes]]: Realms, Development, Population, Support, Diplomacy, Wariness, Supply and Trade routes.	地图共有八种[[modes|显示模式]]：势力、开发、人口、民心、外交、戒心、补给、商路。
+bc816f14	The map has several [[modes|modes]] in four groups: Territory, Relations, Realm and Military. Each shows one matter in colors and figures.	地图有多种[[modes|显示模式]]，分疆域、邦交、内政、军务四组，各以颜色与数字呈现一类情形。
 f0aef2fe	The Diplomacy Map	外交图
 cde7a68b	Click the upper right to open the map modes.	点击右上角，展开地图模式。
 56b0ae42	Choose “Diplomacy.”	选择「外交」。
-bbc34283	The diplomacy map colors each realm by its relation to the player's realm: red for war, green for alliance. The legend of each mode is shown below the button.	外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。各模式的图例显示在按钮下方。
+08b638b1	The diplomacy map colors each realm by its relation to the player's realm: red for war, green for alliance. The legend lies along the bottom of the map. When a city of another realm is selected, the map shows relations as that realm sees them.	外交图以颜色区分各势力与本方的关系：红为交战，绿为同盟。图例列于地图下方。选中他方城池时，改以该方的立场显示。
+f58c3e00	One Place in Detail	一处的详情
+8dab31f6	Rest the pointer on Zhuo for a moment.	将指针停在涿郡之上，稍待片刻。
+d58a0f48	Press and hold Zhuo for about half a second, then release.	长按涿郡约半秒，然后松开。
+09fb20e6	The note changes with the mode: the Diplomacy map lists the realm's relations, the Support map lists what Support comes from. On an army's banner, it gives the general, the troops and their Morale.	提示随模式而变：外交图列出该方的邦交，民心图列出民心的来源。停在军旗之上，则列出主将、兵力与士气。
 c20ae780	Back to the Realm Map	恢复势力图
 0b868699	Open the list again and choose “Realms.”	再次展开，选择「势力」。
 f3c3f19d	The realm map is the default mode. Each color marks the lands of one realm.	势力图为默认模式，各色代表各势力的疆域。

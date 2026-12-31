@@ -52,6 +52,12 @@ describe('i18n 英文', () => {
     }
     expect(bad).toEqual([]);
   });
+  it('部族、外族的名字句中带 the，动词用复数', () => {
+    expect(trForce('乌桓破获鲜卑细作')).toBe('The Wuhuan expose a spy ring of the Xianbei');
+    expect(trForce('南匈奴与曹操军结盟')).toBe("The Southern Xiongnu and Cao Cao's Host form an alliance");
+    expect(trForce('曹操军视南匈奴为宿敌')).toBe("Cao Cao's Host regards the Southern Xiongnu as a rival");
+    expect(trForce('黑山军视袁绍军为宿敌')).toBe("The Black Mountain Army regards Yuan Shao's Host as a rival");
+  });
   it('人名加动作、地名加营建、名字清单', () => {
     knowNames([], [], ['河南尹', '邺城']);
     expect(trForce('曹操病逝')).toBe('Cao Cao dies of illness');

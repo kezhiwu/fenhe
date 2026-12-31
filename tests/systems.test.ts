@@ -9,7 +9,7 @@ import { visibleSet } from '../src/engine/world/fog';
 import { mod, modsOf } from '../src/engine/world/mods';
 import { buyIdea, ideaCost, pickGroup, slotsOpen } from '../src/engine/econ/ideas';
 import { techCost, techGap } from '../src/engine/econ/tech';
-import { casusBelli } from '../src/engine/realm/diplo';
+import { casusBelli } from '../src/engine/realm/cause';
 import { muster, planMuster } from '../src/engine/war/muster';
 import { treeOf } from '../src/engine/tree';
 import { MISSIONS, rewardLines } from '../src/engine/tree/missions';

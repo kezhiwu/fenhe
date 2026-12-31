@@ -2,23 +2,10 @@
 5c8b7250	Once restored	修缮后
 5fdb922f	Once complete	建成后
 a18cec13	Tap to view this realm.	点击查看该势力。
-29b258d8	Yields +{0}%, Support +{1}	产出 +{0}%，民心 +{1}
-bf7dc4d0	{0}{1}{2} more, and this will be {3}.	再{0}{1}{2}，便是{3}。
-92e3693f	{0} levels of land and buildings	开垦营建{0}级
-99634cd6	{0} more	添{0}
-41f65135	The highest rank has been reached.	已达最高等第。
 1f787024	 · {0} · seat at {1}	 · {0} · 治{1}
 404e01be	 · under {0} · {1}	 · 属{0} · {1}
 1eb329a2	 · capital	 · 治所
 99c3c384	 · formerly of {0}	 · 原属{0}
-d3598f5c	{0}, room for {1}	{0}，上限 {1}
-91c9ca7a	New households	添丁
-79772eae	At its limit; a granary raises it	已达上限，修建粮仓可提高
-0942a5d6	Too little surplus grain; population has stopped growing	余粮不足，人口停止增长
-7b2bd0c6	{1} more in about {0} months	约{0}个月后增加{1}
-bf2c2afc	{0}, drifting toward {1}	{0}，趋向 {1}
-87be3f5a	{0} men	{0}人
-3ee4a95c	Lie of the land	地势
 07964d4e	Besieged	被围
 77395d29	Siege {0}%, {1}	围城 {0}%，{1}
 52944236	Enter the city	入城
@@ -29,24 +16,15 @@ fc200f70	A full-screen view of the city. Tap a plot to begin work there.	全屏�
 5455aadd	→ Support +	→ 民心 +
 a91763cb	→ Population +	→ 人口 +
 27ffb75a	The whole commandery is ours	已全郡归一
-806c64f6	Specialty · {0}	特产 · {0}
-9c5fa3ee	Price {0}	行情 {0}
-2fa0ac0f	{0}. Holding a source grants: {1}.	{0}。据有产地即获：{1}。
 a4305b4f	{0} coin a month	{0}钱/月
 5d5cc7ff	 (restoring)	（修缮）
 980bf200	Can feed	可养
-27696763	This land can feed {0} men	此地可养{0}人
-ee521f1f	Local	就地
-28aff6aa	Carried by supply line	粮道转运
-bd84e5ea	From the granary	离粮源
-aa48e42b	{0} stages	{0}程
 7a36d1de	Supply road cut,	粮道被劫，
 5ef1e9ba	Muster here	在此集结
 fb3ff4a6	Opens the Military page, where troops are raised by [[template|formation]] and assembled in this commandery.	打开军务，按[[template|编制]]征兵，于本郡成军。
 40cf28b6	The city is besieged; no muster possible	城被围，不能集结
 ee33681f	{0} men can be raised this season	本季可出{0}人
 c69057a3	{0}, holding it concurrently (POL {1})	{0}兼领（政 {1}）
-6ef00f39	Vacant	空缺
 6a3cd730	Appoint at {0}	往{0}任命
 5989d6a8	{0} POL {1}	{0} 政{1}
 e49ec73e	Output {0}% · Support {1}	产出 {0}% · 民心 {1}
@@ -55,11 +33,11 @@ dc9bcdb0	Masterless land · garrison of {0}	无主之地 · 守备{0}人
 caaa07b4	It can be taken by force without a declaration of war.	派兵攻取即可占领，无需宣战。
 b9d68bc2	Administrator {0} (POL {1})	太守 {0}（政 {1}）
 31e71b50	If this city is taken	攻取此城
-695b0b5c	Not yet scouted; garrison unknown	斥候未至，驻军不明
 d0e89cc9	Support and output in detail	民心与产出细目
 02d4dff8	Support · {0}	民心·{0}
 53dffbc7	Support, Administrator and rank	民心、太守与等第
 795779dd	The people's rations	百姓口粮
+91c9ca7a	New households	添丁
 bb789833	Full	已住满
 3e1d0e63	Not enough spare grain	余粮不足
 ebe66cba	Commandery town	郡城

@@ -1,0 +1,78 @@
+e38d82e6	Already has an overlord	已有宗主
+e7c31937	Player	玩家
+97c36d69	We are too small a power	本方势力过小
+9682f5bc	Already styled duke or king, and unwilling to submit	已称公称王，不愿归附
+b9f396b3	{0} has imperial ambitions and is unwilling to submit	{0}志在天下，不愿归附
+18997e32	Requires War Score 20 (now {0}) or six times their strength	战争分须达 20（现 {0}），或兵力为对方 6 倍
+88095968	With our army at the gates, they are willing to submit	兵临寨前，愿意归降
+76bf51b9	Requires twice their strength	兵力须为对方 2 倍
+fb58a8a7	Requires Favor 30 (now {0})	好感须达 30（现 {0}）
+dc831de0	Ready to honor our calendar and take our seal	愿奉正朔，受印绶
+4826f7ba	Requires {0} times their territory (now less than {1} times)	疆域须为对方 {0} 倍（现不足 {1} 倍）
+97a8aa26	Requires War Score 20 (now {0})	战争分须达 20（现 {0}）
+373042ae	With our army at the walls, they are willing to submit	兵临城下，愿意归降
+3e23fb6c	Willing to submit	愿意归附
+f49c00bc	{0} submits to {1}	{0}归附{1}
+6ebb757f	{0} now follows {1} instead	{0}随之改奉{1}
+6e85a0bb	Bulwark	藩屏
+4ce93d46	Light	减免
+8d047d58	Customary	常例
+f2767fd3	Heavy	加征
+530695db	Not our vassal	并非本方附庸
+f18a6e8e	Already in force	现行即是
+9f839fa7	Being absorbed	正在归并
+e37f1ff0	Tribute was set recently; {0} seasons remain	前次更定未久，{0}季后再议
+2a311baa	{0} makes {1} a bulwark and waives its tribute	{0}以{1}为藩屏，免其贡赋
+cf9f0a23	The tribute of {0} is now {1}	{0}之贡赋改为{1}
+646dc218	Reassured recently; {0} seasons remain	前次抚慰未久，{0}季后再议
+24cf7909	A bulwark cannot be absorbed	已立为藩屏，不能归并
+beaf675e	Must have been a vassal for {0} seasons ({1} to go)	归附满{0}季方可归并（尚差{1}季）
+70d9153f	Disaffection must be below {0} (now {1})	离心须低于 {0}（现 {1}）
+ea9697ef	No more than {0} at a time	同时至多归并{0}家
+a96a228b	Too much Disaffection	离心过深
+8fda736e	Its capital is lost or under siege	治所失陷或被围
+784fa24f	Size of its land	按疆域大小
+53bbeb59	Politics of Chief Clerk {0}	长史{0}之政
+9a316699	Commanderies to be set up	改设郡县
+a25bc213	{0} begins to absorb {1}	{0}着手归并{1}
+e2282a3f	{0} absorbs {1}	{0}归并{1}
+b52a8597	{0} Absorbed	归并{0}
+b65e4253	The registers, treasury and troops of {0} have passed to our state, and its land is now under direct rule.	{0}版籍、府库、兵马尽归本国，其地改由本国直辖。
+23caef5d	{0} cities gained	得{0}城
+acba73f2	Other vassals: Disaffection +{0}, Favor −{1}	其余附庸离心 +{0}，好感 −{1}
+c0de5988	Not a vassal of another realm	对方并非他国附庸
+b790112c	We are not our own master	本方不能自主
+1eed8b8d	We are allied with {0}	本方与{0}有盟约
+2ca5a8c7	Backing already promised	已许其外援
+7ad6fab8	{0} has already promised backing	{0}已许其外援
+7cd11204	Its Disaffection must reach {0} (now {1})	对方离心须达 {0}（现 {1}）
+d7172ebd	Favor must be at least 0 (now {0})	好感须达 0（现 {0}）
+e476f783	No more than {0} vassals can be backed	至多许{0}家外援
+0e50c2e4	{0} secretly promises backing to {1}	{0}暗许{1}外援
+3220f561	It is not its own master	对方不能自主
+8eee192a	{0} has already promised backing	{0}已许外援
+1fd1903e	It is allied with {0}	对方与{0}有盟约
+d5709070	It has no quarrel with {0}	对方与{0}并无嫌隙
+a63a65c6	Favor must reach 10 (now {0})	好感须达 10（现 {0}）
+eed1d5ef	Its forces are too weak for such a promise	对方军力单薄，不敢应允
+3fc5f212	Requires a network of {0} (now {1})	眼线须达 {0}（现 {1}）
+67282e1c	Rumors have been many of late; none will be believed for {0} seasons	近来流言已多，{0}季后方可取信
+4c5ccb87	Rumors spread between {0} and {1}: Disaffection +{2}	{0}与{1}之间流言渐起，离心 +{2}
+56fdbe34	{0} has broken with {1} and declared independence	{0}背弃{1}，举兵自立
+b78b1798	{0} strikes first and marches against {1}	{0}先发制人，出兵讨伐{1}
+4048d7f1	{0} keeps its promise of backing and marches against {1}	{0}践外援之约，对{1}出兵
+10ef2690	{0} also declare independence	{0}同时自立
+bc2880d9	{0} send troops to help	{0}出兵相助
+b5773b23	{0} Rises	{0}举兵自立
+af3956de	{0} no longer accepts our state as overlord. It has expelled our envoys and manned its defenses.	{0}不再奉本国为宗主，驱逐本国使者，发兵拒守。
+dce199d6	War with {0}	与{0}开战
+67898307	Rise and stand alone	举兵自立
+a85776fe	We no longer accept {0} as overlord, and the two realms are at war.	本方不再奉{0}为宗主，两家开战。
+81ca805c	No one else comes to help	并无他方相助
+9444e866	{0} has turned against {1} and sent word of the day it will rise. By the earlier promise, our troops march to its aid.	{0}背弃{1}，遣使告知举兵之期。本方依前约出兵相助。
+a8224fc6	{0} has turned against its overlord, {1}, and holds its own land. {2}	{0}背弃宗主{1}，据地自守。{2}
+1dfaeb52	{0} learns that {1} has secretly promised backing to {2}	{0}查知{1}暗许{2}外援
+e956e693	Foreign Backing Uncovered	查知外援
+27152062	Intercepted letters show that {0} has secretly promised backing to {1} and will send troops on the day it rises.	有司截获往来书信，得知{0}暗许{1}外援，约定其举兵之日出兵相助。
+89414941	Favor −{1} with {0}	与{0}好感 −{1}
+2b3969b8	{0} is repairing its walls and laying in grain, and may have designs of its own	{0}修缮城防，积聚粮草，似有异志

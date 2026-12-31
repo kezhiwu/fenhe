@@ -1,0 +1,13 @@
+35ff991b	Vengeance	复仇
+b07a5994	Joint war of the lords	诸侯共讨
+f7cdc576	Punishing a betrayal	讨其背叛
+f0c49849	Reclaiming lost lands	收复故地
+12d4a30f	Aiding an ally	援助盟友
+39866b31	Claim on their land	宣称其地
+18e54ef9	Humbling a rival	折其威势
+c6028556	Tampering with a vassal	诱其藩属
+fda8c18e	Punishing a usurper	讨伐僭逆
+3ebb4e80	to punish their raids	惩其犯边
+a0270ae5	Defeat their armies	击败其军
+826a5827	Take {0}	攻取{0}
+337780af	Hold {0}	据有{0}

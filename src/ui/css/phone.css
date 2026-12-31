@@ -23,7 +23,6 @@
     & .alert, & .modes2 .mode-cur, & .zoom button:last-child, & .tab.left { touch-action: manipulation; }
     & .alert { width: 34px; height: 34px; }
     & .alert-i { width: 34px; height: 34px; }
-    & .modes2 button { height: 36px; }
     & .zoom button:last-child { width: 36px; height: 36px; }
     & .ck-v { height: 36px; min-width: 38px; }
 
@@ -60,7 +59,7 @@
     & .lg.on .lg-r { break-inside: avoid; }
     & .tbl2 { font-size: 12.5px; }
     & .tbl2 tbody td { height: 36px; }
-    & .tbl2 .cname { font-size: 16px; }
+    & .tbl2 .cname { font-size: 16px; } & .cname .hold-m { display: block; width: max-content; margin: 2px 0 0; }
 
     /* 朝堂：五个集团一家一行：名目、两条、几个人、三个钮 */
     & .estates { grid-template-columns: 1fr; gap: 4px; margin: 0; }
@@ -122,7 +121,8 @@
     & .side .junrow .lbl { min-height: 34px; padding: 1px 10px; }
     & .side-h .x { width: 44px; height: 40px; }
     & .netb-x { min-height: 36px; }
-    & .modes2.open { z-index: 12; }
+    & .netb .btnchip, & .wbox .btnchip { min-height: 32px; padding: 1px 7px; }
+    &:not(:lang(en)) .cname .hold-m.rv-m { display: inline; margin: 0 0 0 5px; }
 
     /* ---------- 小窗：不许高过、宽过屏幕 ---------- */
     & .modal, & .help { max-width: calc(100% - 14px); max-height: calc(100% - 14px); }
@@ -173,6 +173,21 @@
     & .tw-opts .ty.thin { display: none; }
     & .evw-f > .btn { min-height: 38px; }
     & .jw-foot .mini, & .jw-foot .btn { min-height: 38px; }
+
+    /* ---------- 宣战、谈判 ---------- */
+    & :is(.dw, .pl) .vs { min-height: 60px; }
+    & :is(.dw, .pl) .vs-p { width: 54px; }
+    & .pl .vs-m { gap: 2px; } & .pl .vs-m h2 { font-size: 20px !important; }
+    & .dw-b { padding-top: 5px; gap: 5px; } & :is(.jw2, .jw3) > .dw-b { padding-top: 3px; gap: 3px; } & :is(.jw2, .jw3) .dw-sides { row-gap: 3px; padding-top: 4px; } & .jw3 .dw-c { min-height: 36px; padding-block: 2px; } & .jw3 .dw-aim { line-height: 1.3; }
+    & .dw-p { min-height: 30px; } & button.dw-p { min-height: 34px; }
+    & .wars { top: 126px; } & .warchip { height: 32px; }
+    & .pl-tabs button { min-height: 36px; }
+    & .pl-s { height: 134px; padding: 5px 12px 6px; }
+    & .pl .term, & .pl-all { min-height: 34px; }
+    & .pl-r { width: 196px; padding: 6px 12px 4px 11px; }
+    & .pl-r .ledger { margin: 3px 0; font-size: 12px; } & .pl-r .ledger td { padding-block: 1px; }
+    & .pl-c { padding-top: 5px; }
+    & .setb .seg.sm button { min-height: 34px; padding: 0 9px; }
 
     /* 开始、择主 */
     & .ps-top { left: 16px; right: 16px; }

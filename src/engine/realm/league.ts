@@ -8,13 +8,14 @@ import type { County, FacId, GameState, Net } from '../core/types';
 import { allied, alliesOf, atWar, char, countiesOf, county, facName, log, rand, rel, scoreOf } from '../core/util';
 import { makeWar, tell, tellWorld } from '../world/evkit';
 import { borders, power } from '../world/facts';
+import { PROUD, strays } from '../world/liege';
 import { neighbors } from '../world/map';
 import { addBuff } from '../world/mods';
 import { alarm, bound, footing, netOn, netWith, sway, swell, waryOf, warySet, whyNotJoin } from '../world/wary';
-import { makeVassal, PROUD } from '../people/life';
 import { makePeace } from './diplo';
 import { spawnArmy, transfer } from './factions';
 import { captains } from './grand';
+import { makeVassal } from './liege';
 
 export const NET = {
   few: 3, pair: 0.33, // 至少三家；对方已占天下三分之一的，两家也结
@@ -93,7 +94,7 @@ function muster(st: GameState, n: Net, o: FacId) {
 /** 入网的一家对所防的那家开战；对方的盟友随后应战 */
 export function fight(st: GameState, n: Net, o: FacId) {
   if (!atWar(st, o, n.on)) makeWar(st, o, n.on);
-  for (const x of alliesOf(st, n.on)) if (x !== o && !allied(st, x, o) && !atWar(st, x, o) && rel(st, x, o).truce <= 0) makeWar(st, x, o);
+  for (const x of alliesOf(st, n.on)) if (x !== o && !allied(st, x, o) && !atWar(st, x, o) && rel(st, x, o).truce <= 0 && !strays(st, x)) makeWar(st, x, o);
   muster(st, n, o);
 }
 /** 全网动手（玩家在网里的，出不出兵另问） */
@@ -151,7 +152,8 @@ export function settle(st: GameState, n: Net, end: NonNullable<Net['end']>, o: {
   }
   const coin = Math.min(Math.max(0, F?.coin ?? 0), o.coin ?? (end === 'win' ? (F?.income?.coin ?? 0) * 0.5 : 0));
   if (coin > 0 && L.length) { F.coin -= coin; for (const x of L) st.facs[x].coin += coin / L.length; }
-  for (const x of L) makePeace(st, x, f);
+  // 打胜的各家留下占着的地方，挡住了的一方也留下它占着的；相持不下的，各归旧界
+  for (const x of L) makePeace(st, x, f, { keep: (c) => (end === 'win' ? c.owner !== f : end === 'lose' && c.owner === f) });
   for (const x of n.by) sway(st, f, x, -waryOf(st, f, x) * (end === 'lose' ? 0.5 : 0.6));
   if (F?.alive) {
     F.prestige = Math.max(0, F.prestige + (end === 'win' ? -20 : end === 'lose' ? 25 : 0));

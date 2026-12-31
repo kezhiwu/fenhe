@@ -9,6 +9,8 @@ import './ui/css/style.css';
 import './ui/css/tree.css';
 import './ui/css/teach.css';
 import './ui/css/battle.css';
+import './ui/css/war.css';
+import './ui/css/modes.css';
 import './ui/css/edge.css';
 import './ui/css/phone.css';
 import './ui/app/fonts';

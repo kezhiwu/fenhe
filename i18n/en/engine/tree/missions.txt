@@ -64,6 +64,6 @@ e6f8e0fb	Officers join: {0}	人物来投：{0}
 2f12e6d8	{0} battalions of foot	{0}营步卒
 e9092e22	{0} battalions of archers	{0}营弓弩手
 010fffc1	{0} battalions of cavalry	{0}营骑
-aee03572	Claim on {0} commanderies: {1}{2} (a just cause for war; once taken, they count as homeland)	宣称 {0} 郡：{1}{2}（宣战有名，攻下即为故地）
+1d4edf55	Claim on {0} commanderies: {1}{2} (a just cause for war, and registration is twice as fast)	宣称 {0} 郡：{1}{2}（宣战有名，编户快一倍）
 9f856c09	Claim on {0}; overtures there succeed more easily for two years	宣称{0}，两年内当地招抚更易成功
 4ab4b865	Support everywhere {0}{1}	各郡民心 {0}{1}

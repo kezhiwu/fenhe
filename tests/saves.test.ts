@@ -12,7 +12,7 @@ import { type Data, memory, type Store } from '../src/ui/state/store';
 
 const CUR = 'fenhe-rt-cur', META = 'fenhe-rt-saves';
 const st = newGame({ player: 'cao', scenario: '200', mode: 'expected' });
-const olds = ['v6', 'v7'].map((v) => [v, new Uint8Array(readFileSync(new URL(`./old/${v}.json.gz`, import.meta.url)))] as const);
+const olds = ['v6', 'v7', 'v8'].map((v) => [v, new Uint8Array(readFileSync(new URL(`./old/${v}.json.gz`, import.meta.url)))] as const);
 let store: Store, full = false;
 beforeEach(async () => {
   full = false;
@@ -46,7 +46,7 @@ describe('抄写和读回', () => {
 describe('旧存档', () => {
   // 添了地方、改了棋局的结构：SAVE 加一，game/upgrade.ts 的 STEPS 末尾添一步，把上一版的档存一份到 tests/old，再改这里的数
   it('地图和存档版本对得上', () => {
-    expect([SAVE, SITES.length]).toEqual([8, 525]);
+    expect([SAVE, SITES.length]).toEqual([9, 525]);
   });
   it.each(olds)('旧版（%s）的后期存档读得进来，接着走一年，不出毛病', async (_, old) => {
     const g = (await unpack(old))!;

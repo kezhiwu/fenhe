@@ -1,0 +1,14 @@
+37f8a380	From rivals held	宿敌所系
+407f94fc	Each season	每季消长
+1194ed3d	Strength against ours	军力为本方之
+d6b2093e	Rivals for	认定至今
+d8858431	{0} seasons	{0}季
+644d5e98	Strength {0}	军力 {0}
+08ab5d60	Name a Rival	认定宿敌
+51e154f1	{0} as a Rival	以{0}为宿敌
+5823ef0a	No realm qualifies. A rival must have at least 40% of our strength and not be bound to us by treaty.	并无可认作宿敌者。对方须军力达本方四成，且与本方无盟约。
+e1249a87	Regard us as a rival	视本方为宿敌
+8fce4878	Drop Rival	解除宿敌
+0e493e0b	Dropping a rival within {0} years costs {1} Prestige.	认定未满{0}年而解除者，名望 −{1}。
+50ae564b	Name as Rival	认作宿敌
+c2402f66	Favor −{0}	好感 −{0}

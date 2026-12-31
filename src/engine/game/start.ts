@@ -8,7 +8,7 @@ import { CHARS } from '../../data/world';
 import { TERRAIN } from '../core/content';
 import { initName } from '../core/names';
 import { type Character, type County, type FacId, type Faction, type GameState, type ImpId, type Level, SAVE, type Terrain, type Tile } from '../core/types';
-import { rel, turnOf } from '../core/util';
+import { rel, rk, startWar, turnOf } from '../core/util';
 import { terrainAt, tilePos } from '../world/map';
 import { noteBirth } from '../world/wary';
 import { initTrade } from '../econ/trade';
@@ -16,7 +16,9 @@ import { ensureEstates } from '../people/estates';
 import { seedHomes } from '../people/home';
 import { fillOffices, setAdvisor, setGovernor } from '../people/posts';
 import { seedBonds } from '../people/ties';
+import { openAim } from '../realm/cause';
 import { makeFaction } from '../realm/factions';
+import { nameRival } from '../realm/rival';
 import { initTree } from '../tree/run';
 import { checkEvents } from '../tales/events';
 import { startDay } from '../tales/pace';
@@ -168,14 +170,14 @@ export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random
     level: opts.level === 'mid' ? undefined : opts.level,
   };
   for (const [sub, over] of sc.subjects) if (facs[sub] && facs[over]) { facs[sub].overlord = over; facs[sub].vassalSince = t0; }
-  for (const [a, b] of sc.wars) if (facs[a] && facs[b]) { const r = rel(st, a, b); r.war = true; r.opinion = -60; r.since = t0; }
+  for (const [a, b] of sc.wars) if (facs[a] && facs[b]) startWar(st, a, b).opinion = -60;
   for (const [a, b] of sc.allies) if (facs[a] && facs[b]) { const r = rel(st, a, b); r.ally = true; r.opinion = 60; }
   for (const [a, b, v] of sc.opinion) if (facs[a] && facs[b]) rel(st, a, b).opinion = v;
   for (const [a, b, n] of sc.truce ?? []) if (facs[a] && facs[b]) rel(st, a, b).truce = n;
   // 附庸随宗主参战
   for (const [sub, over] of sc.subjects) {
     if (!facs[sub] || !facs[over]) continue;
-    for (const e of Object.keys(facs)) if (e !== sub && rel(st, over, e).war) { const r = rel(st, sub, e); r.war = true; r.since = t0; }
+    for (const e of Object.keys(facs)) if (e !== sub && rel(st, over, e).war) startWar(st, sub, e, { lead: rk(over, e) });
   }
   // 开局任命（200 年按史实，其余由 AI 安排）
   if (sc.id === '200') {
@@ -193,6 +195,8 @@ export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random
   seedHomes(st);
   seedBonds(st);
   for (const f of Object.keys(facs)) initTree(st, f); // 一家一套任务书；剧本开始以前走过的几项算作已完成
+  for (const [a, b, cb] of sc.wars) if (facs[a] && facs[b]) openAim(st, a, b, cb);
+  for (const [a, b] of sc.rivals ?? []) if (facs[a] && facs[b] && (a !== st.player || opts.aiAll)) nameRival(st, a, b, true);
   for (const f of Object.keys(facs)) if (f !== st.player || opts.aiAll) aiTurn(st, f);
   if (!opts.aiAll) fillOffices(st, st.player, 11, 3); // 开局先把合适的人放到位，主公可以再换
   for (const a of st.armies) a.order = { k: 'hold' };

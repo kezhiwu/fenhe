@@ -21,11 +21,12 @@ export interface Scenario {
   /** 郡或单个地点的归属，未列出的用 base */
   own: Record<string, string>;
   base: (s: Site) => string;
-  wars: [string, string][];
+  wars: [string, string, string?][]; // 先动手的一方、对方；写了名目的，目标是对方的治所
   allies: [string, string][];
   subjects: [string, string][];
   opinion: [string, string, number][];
   truce?: [string, string, number][];
+  rivals?: [string, string][]; // 开局的宿敌：认定的一方、对方。玩家那一家由玩家自定
   armies: ArmyRow[];
   /** 人物归属：势力 id，'free:地点' 在野，'dead' 已故 */
   place: Record<string, string>;
@@ -180,8 +181,8 @@ const S190: Scenario = {
   },
   base: () => 'none',
   wars: [
-    ['yuan', 'dong'], ['hanfu', 'dong'], ['cao', 'dong'], ['sunce', 'dong'], ['yuanshu', 'dong'], ['kongzhou', 'dong'], ['liudai', 'dong'],
-    ['zhangmiao', 'dong'], ['wangkuang', 'dong'], ['qiaomao', 'dong'], ['yuanyi', 'dong'], ['baoxin', 'dong'],
+    ['yuan', 'dong', '讨伐逆贼'], ['hanfu', 'dong', '讨伐逆贼'], ['cao', 'dong', '讨伐逆贼'], ['sunce', 'dong', '讨伐逆贼'], ['yuanshu', 'dong', '讨伐逆贼'], ['kongzhou', 'dong', '讨伐逆贼'], ['liudai', 'dong', '讨伐逆贼'],
+    ['zhangmiao', 'dong', '讨伐逆贼'], ['wangkuang', 'dong', '讨伐逆贼'], ['qiaomao', 'dong', '讨伐逆贼'], ['yuanyi', 'dong', '讨伐逆贼'], ['baoxin', 'dong', '讨伐逆贼'],
     ['dong', 'baibo'], ['gongsunzan', 'wuhuan'], ['hanfu', 'zhangyan'], ['kongrong', 'huangjin'], ['taoqian', 'huangjin'],
   ],
   allies: [['yuanshu', 'sunce'], ['yuan', 'xiongnu'], ['liubei', 'gongsunzan']],
@@ -191,6 +192,7 @@ const S190: Scenario = {
     ['cao', 'yuan', 40], ['cao', 'zhangmiao', 50], ['cao', 'baoxin', 60], ['liudai', 'qiaomao', -30], ['yuan', 'hanfu', 10], ['mateng', 'hansui', 30],
   ],
   truce: [],
+  rivals: [['yuan', 'dong'], ['cao', 'dong'], ['sunce', 'dong'], ['dong', 'yuan'], ['yuan', 'yuanshu'], ['yuanshu', 'yuan'], ['gongsunzan', 'liuyu'], ['liuyu', 'gongsunzan'], ['yuanshu', 'liubiao'], ['liubiao', 'yuanshu'], ['taoqian', 'huangjin']],
   armies: [
     ['dong', 'dongzhuo', 'henan', 10, 4, 2], ['dong', 'lvbu', 'hulao', 4, 3, 0], ['dong', 'xurong', 'henan', 4, 1, 1], ['dong', 'huaxiong', 'henan', 3, 1, 0],
     ['dong', 'lijue', 'jingzhao', 3, 2, 0], ['dong', 'guosi', 'pingyi', 2, 2, 0], ['dong', 'niufu', 'hedong', 3, 2, 0], ['dong', 'huangfusong', 'fufeng', 4, 1, 1],
@@ -279,6 +281,7 @@ const S200: Scenario = {
   },
   base: (s) => s.owner,
   wars: WARS, allies: ALLIES, subjects: SUBJECTS, opinion: OPINION,
+  rivals: [['yuan', 'cao'], ['cao', 'yuan'], ['cao', 'liubei'], ['liubei', 'cao'], ['sunce', 'liubiao'], ['liubiao', 'sunce'], ['liuzhang', 'zhanglu'], ['zhanglu', 'liuzhang'], ['mateng', 'hansui'], ['hansui', 'mateng']],
   armies: [...ARMIES, ['xianbei', 'budugen', 'danhan', 0, 3, 0], ['nanman', 'menghuo', 'kunming', 3, 0, 1], ['songjian', 'songjian', 'fuhan', 2, 1, 0]],
   place: {
     dongcheng: 'dead',

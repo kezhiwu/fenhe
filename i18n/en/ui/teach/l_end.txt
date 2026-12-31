@@ -38,7 +38,6 @@ c753c38b	Opening It Again	重新打开
 412a8937	Decide	裁定
 ce7196c5	Click the first option.	点击第一项。
 5a9d07a6	The consequences take effect at once. Some events have a sequel, months or years later.	选项的后果即时生效。部分事件引出后续，数月或数年后再至。
-9ca1b54e	Click the marked icon at the upper left.	点击左上角标出的图标。
 5c8b5155	The [[advisor|Strategist]] advises on war and the [[steward|Chief Clerk]] on civil affairs, with one piece of [[counsel|counsel]] each a season at most. This icon appears when counsel awaits a decision.	[[advisor|军师]]议军事，[[steward|长史]]议民政，每季各至多[[counsel|献策]]一项。有策待裁定时，左上角出现此图标。
 eec2eef5	Adopting or Rejecting	采纳或驳回
 c8ac1975	Click “Adopt.”	点击「采纳」。
@@ -62,7 +61,14 @@ e0f28756	The page brings together the closing of the book, rank, the heir, the S
 e64a3d29	Whoever holds the commandery where the Han emperor resides holds the [[emperor|Son of Heaven]]. Legitimacy and Prestige grow a little each season, and wars may be declared to uphold the Son of Heaven against the disloyal.	据有汉帝所在之郡，即挟[[emperor|天子]]：大义与名望每季略增，宣战可用「奉天子讨不臣」之名。
 d70f8396	Too much land under direct rule, too many recent conquests, and low Support or Legitimacy all build up [[strain|internal strain]]. The causes are listed on the card. Above 45, distant commanderies may withhold taxes. Above 60, frontier generals may break away.	直辖之地过广、新得之地过多、民心与大义偏低，均使国中积成[[strain|内忧]]，各项来由列于卡上。超过 45，边远郡县可能截留赋税；超过 60，外镇将领可能据地自立。
 b9894307	[[feng|Granting]] several distant cities to a kinsman or a senior general as a vassal leaves less land under direct rule and eases internal strain. Six seasons must pass between grants.	将远方数城[[feng|分封]]给宗亲或大将，立为附庸：直辖之地减少，内忧随之减轻。两次分封之间须隔六季。
-63d1814a	A weak neighboring realm marked “Willing” can be urged to submit as a [[vassal|vassal]]. Vassals pay tribute each season and join their overlord's wars, and can be [[annex|annexed]] once Favor is high enough.	相邻的弱小势力标有「愿意」者，可劝其归附，成为[[vassal|附庸]]。附庸每季纳贡，随同参战，好感足够时可[[annex|吞并]]。
+3a91fc8b	Click “Black Mountain Army”.	点击「黑山军」。
+4d0a9542	The Black Mountain Army has accepted our side as overlord. A [[vassal|vassal]] pays tribute each season and joins our wars. Weak neighbors marked “Willing” can also be urged to submit.	黑山军已奉本方为宗主。[[vassal|附庸]]每季纳贡，随同参战。相邻的弱小势力标有「愿意」者，亦可劝其归附。
+536d208a	[[stray|Disaffection]] shows how far a vassal has drifted from its overlord, from 0 to 100. The stronger the vassal, the higher it is; Favor, the overlord's Legitimacy and years of vassalage lower it. At 50 the vassal no longer marches with us and may rise for independence. Other realms can also promise it [[backer|backing]] in secret.	[[stray|离心]]表示附庸疏远宗主的程度，取值 0 至 100。附庸军力越强，离心越高；好感、宗主大义与归附日久使其降低。满 50 则不随本方出兵，并可能举兵自立。他国亦可暗许[[backer|外援]]，助其背离。
+13ad2fac	Setting the Tribute	更定贡赋
+6d946fa4	Click “Light”.	点击「减免」。
+9cdbdbc0	[[dues|Tribute]] has four scales. Light tribute, or making the vassal a bulwark, lowers Disaffection, and heavy tribute raises it. Once set, it cannot be changed again for a year.	[[dues|贡赋]]分四等。减免或立为藩屏，离心下降；加征则上升。更定之后须隔一年方可再改。
+c047b4ed	Reassurance and Absorption	抚慰与归并
+928768b5	“Reassure” spends Prestige to lower Disaffection for a time. A vassal of three years with enough Favor can be [[annex|absorbed]] season by season: the work costs Prestige, and when it is done the land, troops and officers all pass to our side, while the other vassals grow uneasy.	「抚慰」耗用名望，使离心暂降。归附满三年且好感足够者，可逐季[[annex|归并]]：每季耗用名望，办成之后疆土、兵马与人物尽归本方，其余附庸则因此生疑。
 2c5e49c3	[[move_capital|Moving the capital]] costs 200 Prestige and gives the new [[capital|capital]] Walls +1. A capital is best kept in the interior, away from the front.	[[move_capital|迁都]]花费名望 200，新[[capital|治所]]城墙 +1。治所宜设于腹地，以远离前线。
 89f116db	Victory and Closing the Book	胜负与收官
 0a384805	Holding most of the commanderies [[unify|unifies the realm]]; the share required depends on the difficulty. Once the outcome is settled, the game can be [[closing|closed]] early, and the historians write a verdict.	据有天下多数郡县即[[unify|一统天下]]，所需比例依难度而定。形势已定时亦可提前[[closing|收官]]，由史官撰写评语。

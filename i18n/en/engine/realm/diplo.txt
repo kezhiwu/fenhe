@@ -1,12 +1,3 @@
-35ff991b	Vengeance	复仇
-b07a5994	Joint war of the lords	诸侯共讨
-f0c49849	Reclaiming lost lands	收复故地
-12d4a30f	Aiding an ally	援助盟友
-39866b31	Claim on their land	宣称其地
-cc5af129	Upholding the Son of Heaven against the disloyal	奉天子以讨不臣
-fda8c18e	Punishing a usurper	讨伐僭逆
-3ebb4e80	to punish their raids	惩其犯边
-a5e9c671	Punishing rebels	讨伐逆贼
 5f6b88be	Invalid target	无效目标
 5b2ffc3e	Already at war	已在交战
 27ad0a7b	Too distant for armies to reach	相距过远，兵马无法抵达
@@ -16,7 +7,7 @@ a45ac529	An ally; the alliance must be dissolved first	对方为盟友，须先�
 0c322470	Both belong to the coalition against {0}	双方同在防备{0}的包围网中
 1e1efefb	{0} seasons left on the truce	停战协议尚余 {0} 季
 0cf8b199	{0} is a hostage with {1}; war is impossible	{0}在{1}为质，不能宣战
-387c02f0	the hostage	质子
+4bf415e7	A kinsman	所遣子弟
 3d1ef632	Not enough Legitimacy to go to war without cause	大义不足，不能无名兴兵
 872a5f51	{0} betrays its in-laws: Legitimacy −10	{0}背弃姻亲，大义 −10
 a29da39f	{0} goes to war while holding a hostage and loses the trust of other lords: Legitimacy −10	{0}扣留质子而兴兵，失信于诸侯，大义 −10
@@ -24,6 +15,16 @@ a29da39f	{0} goes to war while holding a hostage and loses the trust of other lo
 d9f919e9	 (without just cause, Legitimacy −	（师出无名，大义 −
 2be29b8a	{0} honors the coalition and joins the war against {1}	{0}依包围网之约，对{1}参战
 bcf630ff	{0} honors its alliance and joins the war against {1}	{0}应盟约，对{1}参战
+722d7ea4	Winning the war	战事占优
+d734bcc1	Losing the war	战事不利
+abadca77	A long war	久战
+030c5473	Weaker in arms	兵力不如人
+c870552a	Stronger in arms	兵力占优
+ad42475e	Unwilling to ask first	不愿先开口
+c672eb39	Unwilling to settle for too little	见好就收
+66535bdb	The leaders of the war have made peace	主战者已罢兵
+5bd8deaf	Pledged to a joint war	与各方约定共讨
+d1f30408	The decisive battle is still to come	决战未分胜负
 a099b4d5	The court does not deal with rebels	朝廷不与叛逆往来
 e9ce7ddb	Willing to lay down arms	愿意罢兵
 4550e7c4	Believes it has the advantage and refuses peace	自认占优，拒绝罢兵
@@ -31,6 +32,7 @@ ccad7394	Still wants to fight	还想再打
 23461621	{0} and {1} make peace	{0}与{1}议和
 b6bbef30	Too far apart to aid each other	相距过远，无法相互救援
 9b1552e4	A vassal cannot make alliances of its own	附庸不能另行结盟
+3ba2062f	Rivals cannot be allies	宿敌之间不能结盟
 4fe3ae64	Too wary to form an alliance	戒心过深，不愿结盟
 ce77e683	Willing to ally	愿结盟好
 99cb6308	Not enough Favor (needs {0}, now {1})	好感不足（需 {0}，现 {1}）
@@ -38,9 +40,10 @@ ce77e683	Willing to ally	愿结盟好
 90f27ccc	{0} and {1} break their alliance	{0}与{1}断盟
 c3fa7c6a	Conditions not met	条件不符
 bcdf74c7	They are allied with our enemy	对方与敌人有盟约
+d539b2cf	The vassal is estranged and will not march	附庸离心，不肯出兵
 3389e1ca	The ally will not march (willingness {0}, needs 45)	盟友不愿出兵（意愿 {0}，需 45）
-8d31297e	At the request of {1}, {0} marches against {2}	{0}应{1}之请，对{2}出兵
 f6555ce7	March	出兵
+8d31297e	At the request of {1}, {0} marches against {2}	{0}应{1}之请，对{2}出兵
 5e4793ac	Personal inclination	个人倾向
 de37b4ca	Lord's legitimacy	主公大义
 98515959	Kin	宗族

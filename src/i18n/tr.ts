@@ -31,7 +31,8 @@ function proper(zh: string): boolean {
   return false;
 }
 /** 是不是一家势力的名字：各国各部、分家后的东某国、“某人军”；建了号的单字国名、拿地名当国号的，只在后面跟着认得的人名时才算 */
-const isRealm = (zh: string) => REALM.has(zh) || !!partName(zh) || (zh.length > 1 && zh.endsWith('军') && !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)] ?? foreignEn(zh.slice(0, -1)) ?? pinyinName(zh.slice(0, -1))));
+const host = (zh: string) => zh.length > 2 && zh.endsWith('军') && (REALM.has(zh) || !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)]));
+const isRealm = (zh: string) => REALM.has(zh) || !!partName(zh) || (zh.length > 1 && zh.endsWith('军') && !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)] ?? foreignEn(zh.slice(0, -1)) ?? (host(zh.slice(1)) ? null : pinyinName(zh.slice(0, -1))))); // “向刘璋军宣战”里的“向”不是姓
 const maybeRealm = (zh: string) => '魏汉吴蜀燕仲晋陈'.includes(zh) || PLACE.has(zh) || !!cat.e[zh + '郡'];
 let PATS: Pat[] | null = null;
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -346,7 +347,7 @@ function trRaw(s: string): string | null {
   const cm = t.indexOf('，');
   if (cm > 1 && cm < 14) { const who = known(t.slice(0, cm)); if (who) { const b = trCore(t.slice(cm + 1), false); if (!CJK.test(b)) return `${who}, ${WHO_IS.test(b) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; } }
   // 名字清单：女王国、伊都国、投马国
-  const list = t.includes('、') && !/[，。；：\s]/.test(t) ? t.split('、').map((x) => cat.e[x] ?? known(x) ?? '') : [];
+  const list = t.includes('、') && !/[，。；：\s]/.test(t) ? t.split('、').map((x) => cat.e[x] ?? known(x) ?? (isRealm(x) ? trCore(x, false) : '')) : [];
   if (list.length > 1 && list.every((x) => x && !CJK.test(x))) return andList(list.map((x) => x.replace(/^The /, 'the ')));
   const loose = byPats(t, (n) => n < 4);
   if (loose !== null) return loose;
@@ -445,9 +446,12 @@ const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: 
 
 /** 部落、王国这类名字，句子里要带 the，单用（地图、名单）不带：make peace with Wuhuan → with the Wuhuan */
 const FOLK = '(?:(?:Southern|Northern|Western|Eastern|Central) )?(?:Xiongnu|Xianbei|Qiang)|Wuhuan|Shanyue|(?:Southern|Wuxi) Man|Di of Wudu|(?:\\w+ Province )?Yellow Turbans|(?:White Wave|Black Mountain) Army|Marcomanni|Goths|Suebi|Iazyges|Shan Kingdom|Black Mountains|Han Court|Western Satraps|Wusun|Dingling';
-const FOLK_MID = new RegExp(`\\b(to|against|of|from|with|by|between|on|over|among|and|for|joins?|attacks?|towards?) (${FOLK})(?=$|[.,;:!?)]| \\(| (?:in|to|at|on|and|or|with|who|that|which|for|from|by|is|are|has|have|makes?|opens?|meets?|takes?|took|declares?|against)\\b)`, 'g');
-const FOLK_TOP = new RegExp(`(^|[.!?] )(${FOLK}|(?:King|Queen) of [A-Z][\\w’'-]+)(?= (?:is|are|was|were|has|have|had|will|commands?|sends?|sent|declares?|makes?|shares?|offers?|asks?|proposes?|accepts?|refuses?|takes?|took|ends?|launches|goes|cedes?|joins?|leaves?|holds?|raids?|withdraws?|marches|attacks?|honors?|breaks?|opens?)\\b)`, 'g');
-const folk = (s: string) => s.replace(FOLK_MID, '$1 the $2').replace(FOLK_TOP, '$1The $2');
+const FOLK_MID = new RegExp(`\\b(to|against|of|from|with|by|between|on|over|among|and|for|joins?|attacks?|towards?|regards?|exposes) (${FOLK})(?=$|[.,;:!?)]| \\(| (?:in|to|at|on|as|and|or|with|who|that|which|for|from|by|is|are|has|have|makes?|opens?|meets?|takes?|took|declares?|against|can|may|will)\\b)`, 'g');
+const FOLK_TOP = new RegExp(`(^|[.!?] )(${FOLK}|(?:King|Queen) of [A-Z][\\w’'-]+)(?= (?:is|are|was|were|has|have|had|will|commands?|sends?|sent|declares?|makes?|shares?|offers?|asks?|proposes?|accepts?|refuses?|takes?|took|ends?|launches|goes|cedes?|joins?|leaves?|holds?|raids?|withdraws?|marches|attacks?|honors?|breaks?|opens?|regards?|claims?|lays?|exposes?|and .{2,40} (?:form an|break their) alliance|and .{2,40} make peace)\\b)`, 'g');
+/** 部落之名算复数：The Wusun declares → The Wusun declare */
+const FOLKS = new RegExp(`(^|[.!?] )(The (?:${FOLK.replace(/\|\(\?:White.*?Army/, '').replace(/\|Shan Kingdom.*?Han Court/, '')}|Germans)) (is|was|has|goes|[a-z]+s)\\b`, 'g');
+const AGREE: Record<string, string> = { is: 'are', was: 'were', has: 'have', goes: 'go', launches: 'launch', marches: 'march' };
+const folk = (s: string) => s.replace(FOLK_MID, '$1 the $2').replace(FOLK_TOP, '$1The $2').replace(FOLKS, (m, a: string, who: string, v: string) => (/ss$|^(across|towards|besides)$/.test(v) ? m : `${a}${who} ${AGREE[v] ?? v.slice(0, -1)}`));
 
 /** 英文排印：直的引号、撇号换成弯的 */
 const curl = (s: string) => s.replace(/(^|[\s(“‘/])"/g, '$1“').replace(/"/g, '”').replace(/([\p{L}\p{N}.)%])'/gu, '$1’');

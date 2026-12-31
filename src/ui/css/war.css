@@ -1,0 +1,70 @@
+/* 打仗的收场：宣战窗、谈判桌、战争分的小牌，和占据、编户、民变这几样记号 */
+
+/* ---------- 宣战 ---------- */
+.dw { width: 580px; }
+.dw-b { flex: 0 1 auto; min-height: 60px; overflow-y: auto; padding: 7px 14px 2px; display: flex; flex-direction: column; gap: 7px; font-size: 12.5px; }
+.dw-b > * { flex: none; }
+.dw-h, .pl-h { font: 15px/1.2 var(--brush); color: #4A4038; }
+.dw-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.dw-c { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; min-height: 42px; padding: 4px 9px 3px; text-align: left; border: 1px solid rgba(30,26,22,.45); background: var(--paper3); box-shadow: 2px 2px 0 rgba(30,26,22,.13); }
+.dw-c b { font: 17px/1.15 var(--brush); font-weight: normal; }
+.dw-c small { font-size: 11.5px; line-height: 1.25; color: #4A4038; }
+.dw-c.on { border-color: var(--zhu); box-shadow: 0 0 0 1px var(--zhu), 2px 2px 0 rgba(168,50,42,.25); background: #FFF9EC; }
+.dw-aim { margin: 0; line-height: 1.45; } .dw-aim .ic { vertical-align: -2px; margin-right: 4px; } .dw-list > .dw-aim { grid-column: 2 / -1; align-self: center; padding-left: 6px; }
+.dw-sides { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px 12px; padding: 6px 0 4px; border-top: 1px dashed rgba(30,26,22,.3); }
+.dw-side { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 5px; align-content: flex-start; }
+.dw-side .lbl { font-size: 12px; color: var(--ink2); margin-right: 2px; }
+.dw-p { display: inline-flex; align-items: center; gap: 4px; min-height: 24px; padding: 1px 7px 1px 4px; font-size: 12px; border: 1px solid transparent; }
+.dw-p.btnchip { border: 1px dashed rgba(30,26,22,.5); background: none; } .dw-p.btnchip.on { border-style: solid; border-color: var(--good); background: rgba(79,122,69,.14); } .dw-p.btnchip:disabled { opacity: .45; }
+.dw-vs { flex: 1 0 100%; display: flex; align-items: center; gap: 9px; font-size: 12px; } .dw-vs .nvs { flex: 1; }
+.dw-cost { min-width: 0; display: flex; flex-direction: column; gap: 1px; font-size: 12.5px; line-height: 1.35; } .dw-fore:empty { padding: 0; }
+
+/* ---------- 谈判桌 ---------- */
+.pl { width: 700px; }
+.wsc { display: flex; align-items: center; gap: 7px; }
+.wsc-b { position: relative; width: 150px; height: 10px; border: 1px solid var(--ink); background: rgba(246,239,223,.85); }
+.wsc-b i { position: absolute; top: 0; bottom: 0; background: #4F7A45; } .wsc-b i.neg { background: var(--zhu); }
+.wsc-b b { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1.5px; margin-left: -.75px; background: var(--ink); }
+.wsc strong { font-size: 16px; font-variant-numeric: tabular-nums; }
+.pl-m { flex: 0 1 auto; min-height: 0; display: flex; }
+.pl-l { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.pl-tabs { flex: none; display: flex; border-bottom: 1px solid rgba(30,26,22,.4); padding: 0 10px; }
+.pl-tabs button { position: relative; border: 0; background: none; min-height: 34px; padding: 5px 13px 2px; font: 16px/1 var(--brush); color: #5A5047; }
+.pl-tabs button.on { color: var(--ink); box-shadow: inset 0 -3px 0 var(--zhu); }
+.pl-tabs i { display: inline-block; min-width: 15px; margin-left: 4px; padding: 0 3px; border-radius: 8px; font: 11px/15px var(--serif); text-align: center; background: var(--zhu); color: var(--paper2); }
+.pl-s { flex: 1 1 auto; min-height: 0; height: 218px; overflow-y: auto; padding: 7px 14px 8px; display: flex; flex-direction: column; gap: 5px; }
+.pl-s > * { flex: none; }
+.pl-h { display: flex; align-items: baseline; gap: 8px; } .pl-h small { font: 11px/1 var(--serif); color: var(--ink2); }
+.pl-none { margin: 0 0 3px; font-size: 12px; }
+.pl-lands { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 6px; margin-bottom: 5px; }
+.pl-jun { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 4px; }
+.pl-jun:has(.pl-all) { flex: 0 1 auto; padding: 3px; border: 1px solid rgba(30,26,22,.22); background: rgba(30,26,22,.045); }
+.pl-all { min-width: 62px; min-height: 28px; padding: 2px 8px; border: 1px solid rgba(30,26,22,.5); border-left-width: 4px; background: var(--paper2); font: 14px/1 var(--brush); }
+.pl-all.on { border-color: var(--zhu); color: var(--zhu); }
+.pl .term { min-height: 28px; font-size: 12.5px; }
+.pl-rows { display: flex; flex-direction: column; gap: 6px; }
+.pl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; min-height: 30px; font-size: 12.5px; } .pl-row .lbl { width: 34px; flex: none; color: var(--ink2); }
+.pl-r { flex: none; width: 206px; min-height: 0; overflow-y: auto; padding: 9px 14px 6px 12px; border-left: 1px solid rgba(30,26,22,.3); background: rgba(30,26,22,.035); font-size: 12.5px; }
+.pl-r .ledger { width: 100%; margin: 5px 0 6px; font-size: 12.5px; }
+.pl-v { margin-left: auto; font: 16px/1 var(--serif); font-variant-numeric: tabular-nums; }
+.pl-say { display: block; margin: 5px 0 2px; font-size: 13px; line-height: 1.4; }
+.pl-c { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 3px 13px; padding: 6px 14px 0; border-top: 1px solid rgba(30,26,22,.4); font-size: 12px; }
+.pl-c .ic { vertical-align: -2px; margin-right: 3px; }
+
+/* ---------- 地图右上：正在打的仗 ---------- */
+.wars { position: absolute; top: 120px; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; transition: right .2s; }
+.warchip { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 7px 0 4px; border: 1px solid var(--zhu); background: var(--paper2); touch-action: manipulation; box-shadow: 2px 2px 0 rgba(30,26,22,.32); }
+.warchip b { font-size: 13px; font-variant-numeric: tabular-nums; }
+
+/* ---------- 占据、编户、民变 ---------- */
+.holdrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 3px 7px; font-size: 12px; border-left: 3px solid #C98A2B; background: rgba(201,138,43,.12); }
+.holdrow.held { border-color: var(--zhu); background: repeating-linear-gradient(135deg, rgba(168,50,42,.13) 0 5px, rgba(168,50,42,.05) 5px 10px); }
+.holdrow.own { border-color: #8A7F6A; background: rgba(30,26,22,.05); }
+.holdrow .bar { margin: 0 5px; } .holdrow .mini { margin-left: auto; }
+.hold-m { font: 11px/1.3 var(--serif); font-style: normal; margin-left: 6px; padding: 0 4px; border: 1px solid #C98A2B; color: #80540F; white-space: nowrap; } .hold-m.held { border-color: var(--zhu); color: var(--zhu); }
+.setb { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 13px; margin: 6px 0; padding: 6px 9px; font-size: 12.5px; border: 1px solid rgba(30,26,22,.4); border-left: 4px solid #C98A2B; background: var(--paper3); }
+.setb .sp { flex: 1; } .setb .bar { height: 8px; margin: 0 6px; }
+
+html[lang=en] .dw { width: 700px; } html[lang=en] .pl { width: 760px; }
+html[lang=en] :is(.dw-h, .pl-h) { font: 700 13px/1.2 var(--serif); } html[lang=en] .dw-c b { font: 700 13px/1.2 var(--serif); } html[lang=en] .pl-tabs button { font: 700 13px/1 var(--serif); padding-top: 7px; } html[lang=en] .pl-all { font: 700 12px/1 var(--serif); }
+html[lang=en] .pl-row .lbl { width: 72px; } html[lang=en] .pl-r { width: 236px; }

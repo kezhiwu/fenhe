@@ -1,13 +1,22 @@
 74439f07	Cede land	割地
 3404a10d	Indemnity	赔款
 b36bfb3c	Submit as vassal	称臣
+387c02f0	Hostage	质子
 137900c9	Break alliance	断盟
+a1d41d2c	Formal apology	谢罪
 24a3426e	{0} cedes {1}	{0}割让{1}
 dee3379b	{0} pays {1} Coin	{0}纳钱 {1}
 0626121f	{0} submits to {1}	{0}向{1}称臣
 2f652134	{0} sends {1} as hostage	{0}遣{1}入质
 b1377733	{0} has broken with its allies	{0}与盟友绝交
-bf253627	At most {0} places can be ceded at once	一次最多割让 {0} 处
+e81b615a	{0} sends envoys to apologize	{0}遣使谢罪
+7b88e25f	The court does not submit to a lord	朝廷不向诸侯称臣
+c4c7f3b5	Rebels accept no titles	叛军不受封号
+b2e311ba	A vassal cannot settle its own status	附庸不能自定名分
+ab00fbc7	Requires less than half our strength	兵力须不足对方的一半
+11554c54	{0} decides on war and peace	和战由{0}主持
+f21d934f	At most {0} places not yet occupied can be demanded at one time	尚未占据的地方，一次最多索取 {0} 处
+db7a4d0f	Will not give up all of its land	不肯尽弃其地
 2d13536e	Gains in the field are insufficient (war score {0}, asking {1})	战果不足（战争分 {0}，要价 {1}）
 2d190966	Accepts peace on these terms	愿依此议和
 8980fbff	Wishes to fight on (about {0} more must be conceded)	仍欲继续作战（须再让出约 {0} 分）

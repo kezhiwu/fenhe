@@ -15,8 +15,9 @@ d9e0987c	Standing order: take {1} within {0} seasons, for Prestige +10 and {2} L
 0dfce1c3	{0} is also at war with {1}. The proposal is to send an envoy with rich gifts and form an alliance for mutual support.	{0}与本方同与{1}为敌。建议遣使厚赠，结为同盟，相互支援。
 d3ede591	Coin −{0}, {1} Favor +25	钱 −{0}，{1}好感 +25
 98279e9d	If their Favor is high enough, the alliance is concluded at once	好感足够时立即结盟
-95c79b57	Years of war have exhausted the troops, and {0} is also inclined to stop fighting. The proposal is to make peace for now and recover.	连年征战，士卒疲敝，{0}亦有意罢兵。建议暂且议和，休养生息。
-4a069705	Make peace with {0}: no land ceded, no indemnity paid	与{0}议和，不割地不赔款
+08429a1c	After years of campaigning the troops are worn out, and {0} is also inclined to stop. Peace now would give the realm time to recover.	连年征战，士卒疲敝，{0}亦有意罢兵。建议就此议和，休养生息。
+4bc88afa	No land ceded, no indemnity	不割地，不赔款
+efb45714	Truce with {0}; occupied land not named in a treaty goes back to its owners	与{0}停战，未写入和约的占据之地各归旧主
 14eea70f	The people of {0} are restless, and disorder is possible. The proposal is to send an official to calm them and remit one year of taxes and labor.	{0}民心浮动，有生乱之虞。建议遣官抚慰，并免除一年赋役。
 e7c6d5d6	{0} Support +20	{0}民心 +20
 d1290ef5	The granaries are low, and the army has no reserve of grain. The proposal is to encourage farming and extend the military farms.	仓储不足，军中缺乏储备。建议劝课农桑，扩大屯田。
@@ -34,7 +35,7 @@ c532a228	Begin a {0} at the capital with half the work already done (the full co
 fa29c54a	The treasury is empty, and spending exceeds income. The proposal is to cut costs and suspend labor projects.	府库空虚，入不敷出。建议节省开支，暂停工役。
 6d42d1f3	Upkeep −10%, build speed −15% (6 seasons)	军饷 −10%、建设速度 −15%（6 季）
 9144a6a4	The borders are quiet, which makes expansion possible. {0} has few troops and little popular support, and {1} juts into our land; holding it would secure the frontier. The proposal is to announce a claim first and march later.	四境无事，可图进取。{0}兵力较弱、民心不附，{1}与本方疆界相错，取之则边境可固。建议先宣告其地归属，再行出兵。
-f763d1ba	Gain the just cause “Claim on their land”: declaring war on {0} will cost no Legitimacy	获得名义“宣称其地”：日后向{0}宣战不损大义
+b60a0474	A claim on {0}, good for ten years: declaring war on {1} costs no Legitimacy	宣称{0}，十年有效：向{1}宣战不损大义
 5ef9c2d5	Cost of raising troops −15% (8 seasons)	征兵花钱 −15%（8 季）
 e1467122	The treasury is full. The proposal is to spend on waterworks and roads for the benefit of the people.	府库充盈，存钱甚多。建议兴修水利、修治道路，以利民生。
 b1453028	Every commandery Support +4, population growth +20%, Coin +10% (12 seasons)	各郡民心 +4、人口增长 +20%、钱 +10%（12 季）
@@ -59,6 +60,7 @@ f380d794	On {0}'s advice, an order is issued to take {1}	采纳{0}之策，立�
 7be4d95e	{0} has sent agents to turn {1}, with success	{0}遣人离间{1}，已见成效
 9542b824	{0} has sent agents to turn {1}, without success	{0}遣人离间{1}，未见成效
 a6ea298d	Rich gifts were sent to {0}, but no alliance was made	遣使厚赠{0}，结好未成
+9b19679e	{0} no longer wishes to stop fighting, and the talks fail	{0}已无意罢兵，议和未成
 f9f64a2e	Encourage Farming and Sericulture	劝课农桑
 c90907fd	Review of the Armies	校阅诸军
 bbc6f857	Lighter Levies	宽徭薄赋

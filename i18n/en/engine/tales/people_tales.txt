@@ -74,7 +74,6 @@ d4a017e5	{0} has been imprisoned for frank advice, to the displeasure of the sch
 301b93f8	{0} has sent an envoy, recalling the help it once received in a crisis. Having learned of our war with {1}, it offers assistance.	{0}遣使前来，感念昔日危急时所获救援，得知本方与{1}交战，愿提供协助。
 145f9266	Ask it to join the war	请其共同出兵
 077a6a56	{0} goes to war with {1}	{0}与{1}开战
-3b4b29cf	{0} Favor −5	{0}好感 −5
 e4535d47	Ask it for grain	请其资助军粮
 e93b5261	Decline with thanks	婉谢其意
 2f0bdea5	{0} has gone to war in return for past help, joining {1} against {2}	{0}为报旧恩出兵，协助{1}攻打{2}

@@ -1,0 +1,22 @@
+c746b35e	No just cause: Legitimacy −{0}	师出无名，大义 −{0}
+c8265ede	Betraying in-laws: Legitimacy −{0}	背弃姻亲，大义 −{0}
+f6ed1560	Going to war while holding a hostage: Legitimacy −{0}	扣留质子而兴兵，大义 −{0}
+d47e6386	Covers {0}.	包括{0}。
+2b76157f	Achieved by winning enough battles in the field and at the walls.	野战与攻守的战功足够，即为得手。
+21f41f58	Achieved by holding six tenths of the land around the capital.	据有治所一带的六成以上，即为得手。
+51b658d0	Achieved by holding six tenths of the commandery.	据有该郡的六成以上，即为得手。
+c9c13cf7	 Once achieved, war score +{0} each season.	得手之后，每季战争分 +{0}。
+80382d33	Declare War on {0}	向{0}宣战
+34f201bc	US	我
+1729f61b	FOE	敌
+e21c144b	No just cause; only bordering commanderies can be the goal	师出无名，目标仅限接壤之郡
+530dc22f	No just cause and no shared border; no goal can be named	师出无名，且与对方并不接壤，无可指定之目标
+6bab6f61	, {0} places	，共{0}处
+7a561fbe	Click to choose whether to ask it to join. A realm that is asked and sends troops loses 10 Favor toward us.	点击选定是否请其一同出兵。请出兵者，对本方好感 −10。
+99d2b5e4	Enemy	敌方
+161bd96a	Will join the war as an ally, overlord or vassal.	依盟约或附庸之义，将一同参战。
+e1ad167a	Reckoned from battalions, Morale and commanderies, for every realm taking part on either side.	依营数、士气与郡数折算，计入双方参战各家。
+8097d466	Ours: {0} in 10	本方占{0}成
+9a24acf6	If the goal is taken	取得目标之地
+98e39687	A just cause; no Legitimacy lost	师出有名，大义无损
+9ed38f0a	Not now	暂不宣战

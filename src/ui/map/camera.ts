@@ -6,6 +6,7 @@ import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { WORLD_H, WORLD_W } from '../../engine/world/map';
 import { f1 } from './geo';
 import { STAGE } from '../kit/stage';
+import { dropTips } from '../kit/tip';
 import { rzOf } from './realm';
 
 type Pt = [number, number];
@@ -150,7 +151,7 @@ export function useCamera(o: { home: () => Pt; inset: { l: number; r: number } }
     R.ptrs.set(e.pointerId, pt);
     if (R.ptrs.size === 1) {
       const dx = pt[0] - R.sx, dy = pt[1] - R.sy;
-      if (!R.moved && Math.hypot(dx, dy) > 6) { R.moved = true; grab(e.pointerId); }
+      if (!R.moved && Math.hypot(dx, dy) > 6) { R.moved = true; grab(e.pointerId); dropTips(); } // 图一动，指着某处的提示就对不上了
       if (R.moved) { R.v = { x: R.vx + dx, y: R.vy + dy, z: R.v.z }; move(); }
     } else if (R.ptrs.size === 2) {
       const [[mx, my], d] = mid(), z = fit((R.z0 * d) / R.d0);
@@ -173,7 +174,7 @@ export function useCamera(o: { home: () => Pt; inset: { l: number; r: number } }
     // 先按舞台的大小来，不当场去量（一量，整页就得先排一遍）；真不一样时，这里在画出来以前改过来
     const ro = new ResizeObserver(() => { const { w, h } = R; R.w = el.offsetWidth || w; R.h = el.offsetHeight || h; if (w !== R.w || h !== R.h) { clamp(); bake(); } });
     ro.observe(el);
-    const onWheel = (e: WheelEvent) => { e.preventDefault(); const [px, py] = local(e); zoomAt(px, py, Math.exp(-e.deltaY * 0.0016)); };
+    const onWheel = (e: WheelEvent) => { e.preventDefault(); dropTips(); const [px, py] = local(e); zoomAt(px, py, Math.exp(-e.deltaY * 0.0016)); };
     el.addEventListener('wheel', onWheel, { passive: false });
     return () => { ro.disconnect(); el.removeEventListener('wheel', onWheel); cancelAnimationFrame(R.fly); cancelAnimationFrame(R.frame); clearTimeout(R.settle); };
   }, []);

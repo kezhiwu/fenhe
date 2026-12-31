@@ -143,12 +143,6 @@ small { font-size: max(11px, .84em); }
 .zoom { top: 8px; display: flex; flex-direction: column; border: 1.5px solid var(--ink); background: var(--paper2); box-shadow: 2px 2px 0 rgba(30,26,22,.3); transition: right .2s; }
 .zoom button { border: 0; background: none; width: 30px; height: 28px; padding: 0; display: grid; place-items: center; }
 .zoom button + button { border-top: 1px solid var(--ink); }
-.modes { position: absolute; bottom: 58px; z-index: 3; display: flex; flex-direction: column; border: 1.5px solid var(--ink); background: var(--paper2); box-shadow: 2px 2px 0 rgba(30,26,22,.3); transition: left .2s; }
-.modes button { border: 0; background: none; padding: 2px 5px; height: 30px; display: flex; align-items: center; gap: 3px; font: 12px var(--brush); }
-.modes button + button { border-top: 1px solid var(--ink); }
-.modes button.on { background: var(--ink); color: var(--paper2); }
-.legend { position: absolute; left: 50%; transform: translateX(-50%); bottom: 54px; z-index: 2; display: flex; gap: 8px; font-size: 11px; background: rgba(244,236,218,.88); padding: 1px 6px; border: 1px solid #B9AC8F; pointer-events: none; }
-.legend i { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--ink); margin-right: 2px; vertical-align: -1px; }
 
 /* 提醒 */
 .alerts { position: absolute; top: 46px; display: flex; gap: 4px; z-index: 4; transition: left .2s; max-width: 520px; flex-wrap: wrap; }
@@ -440,14 +434,8 @@ details.why summary { cursor: pointer; color: var(--ink2); }
 .seg button { border: 0; border-radius: 0; background: transparent; padding: 2px 7px; font: inherit; font-size: 12px; color: inherit; }
 .seg button.on { background: #1E1A16; color: #F4ECDA; }
 .mini.on { background: #1E1A16; color: #F4ECDA; }
-.pact { margin: 6px 0; padding: 8px 10px; border: 1px solid var(--ink); background: var(--paper3); }
-.pact .sub-h { margin-top: 0; }
-.pact-col { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin: 7px 0; }
-.pact-col .lbl { flex: 1 0 100%; font-size: 12px; color: var(--ink2); }
-.pact .acts2 { gap: 6px; } .pact .acts2 .mini { flex: 1; min-height: 32px; font-size: 13px; }
 .mini.term small { margin-left: 3px; opacity: .7; }
 .mini.term.on small { opacity: .9; }
-.pact-sum { font-size: 12.5px; margin: 8px 0; padding-top: 7px; border-top: 1px dashed rgba(30,26,22,.35); display: flex; flex-direction: column; gap: 2px; }
 
 /* —— v1.1 朝堂：世家豪族与政令 —— */
 .estates { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: 4px 0; }
@@ -591,15 +579,6 @@ details.why summary { cursor: pointer; color: var(--ink2); }
 .m-unit.foe .flag { stroke-dasharray: 1.6 .8; }
 .m-unit.mine .flag { stroke-width: .7; }
 
-/* 地图模式：右上一个按钮 */
-.modes2 { position: absolute; top: 44px; z-index: 4; display: flex; flex-direction: column; background: var(--paper2); border: 1px solid var(--ink); box-shadow: 2px 2px 0 rgba(30,26,22,.32); transition: right .2s; }
-.modes2 button { border: 0; background: none; height: 32px; padding: 0 10px 0 8px; display: flex; align-items: center; gap: 5px; font: 15px var(--brush); color: var(--ink); }
-.modes2 button + button { border-top: 1px solid rgba(30,26,22,.15); }
-.modes2 .caret { width: 0; height: 0; border: 4px solid transparent; border-top-color: #6A5F52; margin: 4px 0 0 2px; }
-.modes2.open .mode-cur { background: var(--ink); color: var(--paper2); }
-.modes2.open .caret { border-top-color: transparent; border-bottom-color: var(--paper2); margin: -4px 0 0 2px; }
-.modes2 ~ .map-ui { display: none; }
-.legend { bottom: 10px; background: rgba(245,238,221,.9); border: 1px solid rgba(30,26,22,.25); }
 
 /* 提醒：小圆印 */
 .alerts { top: 44px; gap: 5px; }
@@ -697,10 +676,9 @@ html[lang=en] :is(.ch-post, .govrow) select { width: 150px; }
 /* —— 字体规则：毛笔字（马善政）只用于标题、人名、势力名、年号、地图大字；其余正文、数字、按钮一律文楷 —— */
 :root { --serif: 'UKai', 'Kaiti SC', 'STKaiti', 'KaiTi', serif; }
 body { font-family: var(--serif); }
-.modes button, .modes2 button, .tab, .mini.rec b, .bt-s .vs, .junrow .lbl, .tyear, .tpl-edit input, .pol-cat, .m-mtn, .ch-post span, .ps-go { font-family: var(--serif) !important; }
+.tab, .mini.rec b, .bt-s .vs, .junrow .lbl, .tyear, .tpl-edit input, .pol-cat, .m-mtn, .ch-post span, .ps-go { font-family: var(--serif) !important; }
 .ol-h, .lg-h, .sub-h, .tree-b, .tgrid .tree-b, .tpl b { font-family: var(--serif) !important; font-weight: 700 !important; }
 .ch-post span { font-size: 13px; font-weight: 700; }
-.modes2 button { font-size: 13px; }
 .top .res-v { font: 700 14px var(--serif); }
 .top .res-d { font-size: 11px; }
 .cc-st { font: 700 12.5px var(--serif); }
@@ -727,6 +705,10 @@ body { font-family: var(--serif); }
 .tips { position: absolute; inset: 0; pointer-events: none; z-index: 950; }
 .tip { position: absolute; width: 250px; pointer-events: auto; background: #F7F0E0; border: 1px solid var(--ink); border-top: 2px solid var(--zhu); box-shadow: 3px 3px 0 rgba(30,26,22,.22), 0 6px 18px rgba(30,26,22,.18); padding: 6px 9px 7px; font-size: 11.5px; line-height: 1.55; color: var(--ink); max-height: 330px; overflow-y: auto; }
 .tip.pinned { border-top-color: var(--ink); }
+.tip.slim { width: 190px; }
+/* 跟着鼠标在地图上弹的：不挡指针，底下的地方照样指得着 */
+.tip.aloof { pointer-events: none; }
+.tip.aloof .tip-pin { display: none; }
 .tip-h { font: 17px/1.2 var(--brush); margin: 0 30px 3px 0; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 .tip-h small { font: 11px var(--serif); color: var(--ink2); }
 .tip-why { color: var(--zhu); font-weight: 700; }
@@ -902,6 +884,7 @@ html[lang=en] body * { letter-spacing: 0 !important; }
 html[lang=en] .brush:not(.act), html[lang=en] .act.brush .act-n, html[lang=en] .btn.brush, html[lang=en] .mini.brush, html[lang=en] .ch-feast b, html[lang=en] .pol-h b, html[lang=en] .scard > b, html[lang=en] .tn-h, html[lang=en] .dcard > b, html[lang=en] .w-h b, html[lang=en] .is-h, html[lang=en] .combo b, html[lang=en] .est-h b, html[lang=en] .good-h b, html[lang=en] .cur b.brush, html[lang=en] .tpeek b.brush { font-weight: 700 !important; }
 html[lang=en] .mini.brush { font-size: 12.5px; }
 html[lang=en] .tip { width: 270px; font-size: 12px; line-height: 1.45; }
+html[lang=en] .tip.slim { width: 225px; }
 html[lang=en] .tip-h { font-weight: 700; font-size: 17px; }
 html[lang=en] .tip-b { text-align: left; }
 html[lang=en] .ev2-body { text-align: left; hyphens: auto; -webkit-hyphens: auto; line-height: 1.5; font-size: 13.5px; }
@@ -1116,6 +1099,30 @@ html[lang=en] .netb-l { grid-template-columns: repeat(auto-fill, minmax(212px, 1
 .netb-o { display: flex; align-items: center; gap: 4px; border: 0; border-top: 1px dotted var(--ink2); background: none; padding: 5px 0 1px; min-height: 26px; font-size: 11.5px; text-align: left; }
 .netb-o small { color: var(--ink2); margin-left: auto; }
 .dcard .chips { display: flex; flex-wrap: wrap; gap: 3px; }
+.dcard > .mini { align-self: flex-start; }
+.netb-l.lg-l { grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); }
+html[lang=en] .netb-l.lg-l { grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
+
+/* —— 眼线、宿敌 —— */
+.ringl .chips { display: flex; flex-wrap: wrap; gap: 3px; }
+.ringl .chips.envoys, .wbox .chips.envoys { display: grid; margin: 2px 0 0; }
+.ringl .chips.envoys { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.ringl-g { display: flex; flex-direction: column; gap: 4px; }
+.ringl .ringb { background: var(--paper2); flex-flow: row wrap; align-items: center; gap: 4px 10px; }
+.ringl .ringb > .wrow { flex: 1 1 250px; }
+.ringl .ringb > .acts2 { flex: 1 1 370px; flex-wrap: nowrap; }
+.ringl .ringb > .acts2 .act { flex: 1 1 0; min-width: 0; }
+.ringl .ringb > .chips { flex: 1 0 100%; }
+.rg-n { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; cursor: pointer; }
+.rg-to { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 5px; }
+.rg-to .lbl { margin-right: 3px; }
+.chip.faint { opacity: .6; }
+.rv-t { display: inline-flex; align-items: center; gap: 5px; }
+.netb-h .rv-t { color: inherit; margin: 0; }
+.netb-h .rv-v { margin-left: auto; color: inherit; font-variant-numeric: tabular-nums; }
+.netb-x.none { border-style: dashed; background: none; color: var(--ink2); }
+.netb-x.none.on { background: var(--ink); color: var(--paper2); }
+.rvb .chips { display: flex; flex-wrap: wrap; gap: 3px; }
 
 /* —— 战前军议 —— */
 .jy-rec { position: absolute; right: -4px; top: -6px; font: 11px/1 var(--brush); font-style: normal; color: var(--paper2); background: var(--zhu); padding: 2px 3px; border-radius: 2px; }
@@ -1193,6 +1200,8 @@ html[lang=en] .est-2 .mini { font-size: 11px; line-height: 1.1; min-width: 0; }
 .ck-v.on { background: var(--ink); color: var(--paper2); }
 .ck-skip { font-size: 13px; padding: 0 10px; }
 .ck-v:disabled { opacity: .45; }
+.clock.slim .ck-skip { display: none; }
+.clock.slim .ck-v { padding: 0 5px; }
 .ck-go { display: flex; align-items: center; gap: 10px; width: 132px; height: 46px; padding: 0 12px; border: 1px solid var(--ink); background: var(--zhu); color: var(--paper2); box-shadow: inset 0 0 0 3px var(--zhu), inset 0 0 0 4px rgba(244,236,218,.45), 2px 2px 0 rgba(30,26,22,.55); }
 .ck-go span { display: flex; flex-direction: column; align-items: flex-start; }
 .ck-go b { font: 21px/1.05 var(--brush); font-weight: normal; letter-spacing: .1em; white-space: nowrap; }
@@ -1213,9 +1222,9 @@ html[lang=en] .est-2 .mini { font-size: 11px; line-height: 1.1; min-width: 0; }
 .mv.on .mv-d { color: #CDBF9F; }
 
 /* —— 小窗：弹在地图当中，四周地图看得见、拖得动 —— */
-.win-layer { position: absolute; top: 40px; bottom: 4px; z-index: 9; display: grid; place-items: center; pointer-events: none; transition: left .2s, right .2s; }
+.win-layer { position: absolute; top: 40px; bottom: 4px; z-index: 9; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; pointer-events: none; transition: left .2s, right .2s; }
 .win-layer.over { z-index: 12; }
-.win { pointer-events: auto; position: relative; display: flex; flex-direction: column; max-height: calc(100% - 12px); overflow: hidden; background: #F6EFDF; box-shadow: 0 0 0 1px var(--ink), 0 0 0 4px #F6EFDF, 0 0 0 5px rgba(30,26,22,.55), 0 8px 26px rgba(30,20,10,.42); animation: winIn .22s ease-out; }
+.win { pointer-events: auto; position: relative; display: flex; flex-direction: column; max-width: calc(100% - 14px); max-height: calc(100% - 12px); overflow: hidden; background: #F6EFDF; box-shadow: 0 0 0 1px var(--ink), 0 0 0 4px #F6EFDF, 0 0 0 5px rgba(30,26,22,.55), 0 8px 26px rgba(30,20,10,.42); animation: winIn .22s ease-out; }
 @keyframes winIn { from { opacity: 0; transform: translateY(8px) scale(.985); } }
 [data-grip] { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
 [data-grip]:active { cursor: grabbing; }
@@ -1267,7 +1276,7 @@ html[lang=en] .evw .ev2-body { font-size: 13px; line-height: 1.42; } html[lang=e
 .vs-c { flex: none; display: flex; gap: 8px; width: 168px; } .vs-c.r { flex-direction: row-reverse; text-align: right; }
 .vs-p { position: relative; flex: none; width: 66px; background: #E9DFC8; overflow: hidden; }
 .vs-p .portrait-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
-.vs-p i { position: absolute; left: 3px; top: 3px; min-width: 18px; height: 18px; display: grid; place-items: center; font: 12px/1 var(--brush); color: var(--paper2); background: rgba(30,26,22,.78); border-radius: 2px; }
+.vs-p i { position: absolute; left: 3px; bottom: 3px; min-width: 18px; height: 18px; display: grid; place-items: center; font: 12px/1 var(--brush); color: var(--paper2); background: rgba(30,26,22,.78); border-radius: 2px; }
 .vs-c.r .vs-p i { left: auto; right: 3px; } .vs-c.ours .vs-p i { background: var(--zhu); }
 .vs-no { display: grid; place-items: center; height: 100%; font: 40px var(--brush); color: rgba(30,26,22,.3); }
 .vs-t { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; }
@@ -1384,6 +1393,7 @@ html[lang=en] .vs-p i { padding: 0 4px; font-size: 11px; }
 .bds.two .bd, .bds.town .bd { padding: 4px 5px 4px 4px; column-gap: 4px; grid-template-columns: 24px minmax(0, 1fr) auto; }
 .bds.two .bd-i, .bds.town .bd-i { width: 24px; height: 24px; }
 .bds.two .bd-t, .bds.town .bd-t { font-size: 11px; margin-left: -50px; } /* 工期借名字后面的空处，不挤下面那行效果 */
+.bds.two .bd.best, .bds.town .bd.best { padding-top: 7px; } :is(.bds.two, .bds.town) .bd.best .yi { position: absolute; left: 5px; top: -6px; }
 .bds.two .bd-g, .bds.town .bd-g { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bq { display: flex; flex-direction: column; gap: 3px; border: 1px solid #B59E70; border-radius: 3px; background: #F4E8C8; padding: 4px 5px; }
 .bq-i { display: flex; align-items: center; gap: 5px; min-height: 26px; font-size: 12px; }

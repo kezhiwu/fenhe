@@ -41,7 +41,7 @@ describe('内忧', () => {
     const big = vast(), b = strainOf(big, 'cao');
     expect(b.goal).toBeGreaterThan(a.goal + 20);
     expect(b.parts.map((p) => p.label)).toContain('直辖过广');
-    expect(b.parts.map((p) => p.label)).toContain('新附未安');
+    expect(b.parts.map((p) => p.label)).toContain('未治之地');
     for (const f of Object.keys(st.facs).filter((x) => own(st, x) && countiesOf(st, x).length >= STRAIN.least)) expect(heldBy(st, f), f).toBeLessThanOrEqual(roomOf(st, f) + 0.05);
   });
   it('一季至多走五分；难度越高积得越快', () => {

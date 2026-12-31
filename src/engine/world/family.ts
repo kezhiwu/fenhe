@@ -1,4 +1,5 @@
 // 家里人的查问：谁是谁的妻儿、谁能嗣位。只读不写；成亲生子见 home.ts，生死继承见 life.ts。
+import { CLAN_ALIAS, surnameOf } from '../core/estdata';
 import type { Character, FacId, GameState } from '../core/types';
 import { char, yearOf } from '../core/util';
 
@@ -27,6 +28,15 @@ export function heirCandidates(st: GameState, f: FacId, rulerId: string): Charac
   kids.sort(old); adopted.sort(old); brothers.sort(old);
   for (const c of [...sons, ...kids, ...adopted, ...brothers, ...daughters]) if (!out.includes(c)) out.push(c);
   return out;
+}
+/** 是不是这位主公的宗亲：父子兄弟、翁婿、义子，或同出一族 */
+export function isKin(st: GameState, ch: Character, rulerId: string): boolean {
+  const R0 = char(st, rulerId);
+  if (!R0 || R0.id === ch.id) return false;
+  if (ch.father === R0.id || R0.father === ch.id || (!!ch.father && ch.father === R0.father)) return true;
+  if (ch.inlaw === R0.id || ch.adopted === R0.id) return true;
+  const a = surnameOf(ch.name), b = surnameOf(R0.name);
+  return a === b || !!CLAN_ALIAS[b]?.includes(a);
 }
 export const isF = (c: Character | undefined) => c?.sex === 'f';
 export const living = (c: Character | undefined): c is Character => !!c && c.status !== 'dead' && c.status !== 'unborn';

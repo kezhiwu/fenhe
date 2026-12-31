@@ -1,8 +1,6 @@
-6ee8580c	Claimed land	宣称之地
 601960f4	No just cause	师出无名
 7e00d103	In the emperor's name	奉天子之命
 e9700e05	Takes no part	不与其事
-1860b9d2	Too far away	相距过远
 532a073e	Has given a hostage to the other side	有质子在对方手中
 2689a053	Unwilling to take part again	不愿再预其事
 598c9912	In another coalition	已入他网

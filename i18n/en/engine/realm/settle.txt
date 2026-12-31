@@ -1,0 +1,24 @@
+5bbf8136	{0} and others ({1} in all)	{0}等 {1} 处
+2b038782	{0}: registration complete. Taxes and recruitment proceed as usual	{0}编户完成，赋税与兵源照常征收
+81a04268	Support is settled	民心已定
+8e1341f7	Low Support	民心低落
+861f9f82	Newly taken land, not yet won over	新得之地，民心不附
+3d78f22e	Garrison	驻军弹压
+29a3bc47	Revolt in {0}; {1} sends troops and puts it down	{0}民变，{1}发兵平定
+49df92a6	Revolt in {0} Put Down	{0}民变平定
+eb4e956e	The people of {0} gathered in arms and attacked the government offices. The garrison held the gates for some days and then scattered them. The leaders were executed, and those who had been pressed into joining were sent home.	{0}百姓聚众起事，攻打官寺。驻军闭门拒守，数日之后将其击散，为首者伏诛，胁从者遣还乡里。
+ca314c73	Garrison losses of about {0} battalions	驻军折损约 {0} 营
+e45b91fd	{0}: Population −1	{0}人口 −1
+a00025a8	Support recovers	民心回升
+5672ea5c	The people of {0} drive out the officials of {1} and welcome back {2}	{0}百姓驱逐{1}所置官吏，迎还{2}
+0973d783	The people of {0} drive out the officials of {1} and hold the city themselves	{0}百姓驱逐{1}所置官吏，据城自守
+d8eaeeac	Revolt in {0}	{0}民变
+b1f238d1	The garrison of {0} was too weak to keep order. {1}.	{0}驻军不足以弹压，{1}。
+cd271418	The elders of the city opened the gates and welcomed back {0}	城中父老开门迎还{0}
+d7a8e3c5	The rebels hold the city and obey no one	起事者据城自守，不奉号令
+8778e837	{0} returns to {1}	{0}复归{1}
+99a8a077	{0} becomes masterless land	{0}成为无主之地
+e854022c	Prestige −3	名望 −3
+7e7090e9	New land with Support below 40 and a weak garrison is the likeliest to revolt	民心低于 40 又缺少驻军的新得之地最易生变
+d08c1036	The people of {0} could bear the rule of {1} no longer. They drove out its officials and sent envoys to welcome back their former lord.	{0}百姓不堪{1}治理，起事驱逐其官吏，遣使迎还旧主。
+309eceef	{0} returns to us	{0}复归本方

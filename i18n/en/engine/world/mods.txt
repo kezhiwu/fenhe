@@ -59,6 +59,7 @@ a6c5f074	National Bent “{0}”	国本「{0}」
 96237aa4	Statecraft “{0}”	方略「{0}」
 d3460ba8	Ideal “{0}”	理念「{0}」
 217185c3	Pairing “{0}”	组合「{0}」
+6a92ef80	Ascendancy {0}	声势 {0}
 1b18f84a	Edict “{0}”{1}	政令「{0}」{1}
 03b5099a	 ({0}% in force)	（推行 {0}%）
 7a6f9dd1	Relic “{0}”{1}	古迹「{0}」{1}

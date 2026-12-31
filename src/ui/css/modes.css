@@ -1,0 +1,71 @@
+/* 图式：城名底下的数、分四组的菜单、底下的图例。手机的尺寸也在这里，不另放到 phone.css。 */
+
+/* ---------- 图上的数 ---------- */
+.m-num { font: 700 6.6px var(--serif); fill: #1E1A16; paint-order: stroke; stroke: rgba(246,240,226,.95); stroke-width: 2.2px; font-variant-numeric: tabular-nums; }
+.m-num.m-xian { font-size: 5.8px; }
+.m-tag { font-family: var(--serif); font-weight: 700; fill: #1E1A16; paint-order: stroke; stroke: rgba(246,240,226,.9); }
+.map:not([data-lod='far']) .m-far-only { display: none; }
+.m-zone { font: 19px var(--brush); fill: #1E1A16; letter-spacing: .4em; opacity: .5; paint-order: stroke; stroke: rgba(246,240,226,.8); stroke-width: 2.4px; }
+/* 拉到最远：州名放大，只写名字 */
+.map[data-lod='far'] .m-zone { font-size: 42px; letter-spacing: .1em; opacity: .85; stroke-width: 5px; }
+.map[data-lod='far'] .m-zone-n { display: none; }
+/* 州名另写了重的，底下那层淡的收起来 */
+.mapwrap.zoned .m-zhou { display: none; }
+/* 州郡图拉到最远：只看颜色和州名，城徽淡下去，军旗、围城的红圈都收起来 */
+.mapwrap.zoned .map[data-lod='far'] [data-town] { opacity: .3; }
+.mapwrap.zoned .units[data-lod='far'], .mapwrap.zoned .over[data-lod='far'] { visibility: hidden; }
+.m-zone-n { font: 700 9px var(--serif); fill: #1E1A16; opacity: .8; paint-order: stroke; stroke: rgba(246,240,226,.9); stroke-width: 2px; }
+
+/* 看民心、赋税、地形时，军旗和行军的箭头淡下去；别的图式拉到最远，旗帜会盖住颜色，也淡下去 */
+.mapwrap.calm .units, .mapwrap.tinted .units[data-lod='far'] { opacity: .4; }
+.mapwrap.calm .m-arrow { opacity: .3; }
+
+/* ---------- 菜单 ---------- */
+.modes2 { position: absolute; top: 44px; z-index: 4; background: var(--paper2); border: 1px solid var(--ink); box-shadow: 2px 2px 0 rgba(30,26,22,.32); transition: right .2s; }
+.modes2 button { display: flex; align-items: center; gap: 5px; height: 32px; padding: 0 10px 0 8px; border: 0; background: none; font: 13px var(--serif); color: var(--ink); }
+.modes2 .caret { width: 0; height: 0; border: 4px solid transparent; border-top-color: #6A5F52; margin: 4px 0 0 2px; }
+.modes2.open { z-index: 12; }
+.modes2.open .mode-cur { background: var(--ink); color: var(--paper2); }
+.modes2.open .caret { border-top-color: transparent; border-bottom-color: var(--paper2); margin: -4px 0 0 2px; }
+.mode-box { position: absolute; top: calc(100% + 4px); right: 0; display: flex; background: var(--paper2); border: 1px solid var(--ink); box-shadow: 3px 3px 0 rgba(30,26,22,.32); }
+.mode-col { padding: 0 0 4px; }
+.mode-col + .mode-col { border-left: 1px solid rgba(30,26,22,.18); }
+.mode-col h5 { margin: 0; padding: 5px 10px 3px; font: 15px/1.1 var(--brush); font-weight: normal; color: #7A3A2C; border-bottom: 1px solid rgba(30,26,22,.18); }
+.modes2 .mode-col button { width: 100%; height: 30px; padding: 0 9px; border: 0; white-space: nowrap; }
+.modes2 .mode-col button span { flex: 1; text-align: left; }
+.modes2 .mode-col button.on { background: var(--ink); color: var(--paper2); }
+.mode-col kbd { display: none; min-width: 13px; font: 11px/14px var(--serif); text-align: center; color: #8A7E6C; border: 1px solid rgba(30,26,22,.22); margin-left: 6px; }
+.mode-col button.on kbd { color: #CDBF9F; border-color: rgba(244,236,218,.35); }
+
+/* 整页右上角：合上这一页，去看对应的图式 */
+.sheet-tabs > button.to-map:not(.x) { flex: none; min-height: 28px; margin-right: 4px; padding: 0 9px; gap: 5px; font: 13px var(--serif); letter-spacing: 0; color: var(--ink); border: 1px solid rgba(30,26,22,.35); background: var(--paper2); }
+
+/* ---------- 图例 ---------- */
+.legend { position: absolute; bottom: 10px; z-index: 3; display: flex; justify-content: center; pointer-events: none; transition: left .2s, right .2s; }
+.legend > div { display: flex; flex-wrap: wrap; align-items: center; gap: 1px 9px; padding: 3px 8px; font-size: 12px; line-height: 16px; background: rgba(247,240,224,.94); border: 1px solid rgba(30,26,22,.35); box-shadow: 1px 1px 0 rgba(30,26,22,.18); }
+.legend b { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; }
+.legend span { display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
+.legend span.seal { display: inline-block; }
+.legend i { width: 11px; height: 11px; flex: none; border: 1px solid rgba(30,26,22,.65); }
+/* 旬报、消息让出图例那一行 */
+.game:has(.legend) .toasts:not(.up) { bottom: 38px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .mode-col kbd { display: block; }
+  .modes2 .mode-col button:not(.on):hover { background: rgba(30,26,22,.08); }
+  .legend > div { pointer-events: auto; }
+  .legend span:not(.seal) { padding: 0 2px; cursor: default; }
+  .legend span.on { background: rgba(30,26,22,.12); }
+}
+
+@container stage (max-height: 480px) {
+  html .stage {
+    & .modes2 .mode-cur { height: 36px; }
+    & .modes2 .mode-col button { height: 34px; padding: 0 10px; }
+    & .mode-col h5 { padding: 3px 10px 2px; font-size: 14px; }
+    & .sheet-tabs > button.to-map:not(.x) { min-height: 34px; font-size: 13px; padding: 0 9px; }
+    & .legend { bottom: 5px; }
+    & .legend > div { gap: 0 8px; padding: 2px 7px; font-size: 11px; line-height: 15px; }
+    & .legend i { width: 10px; height: 10px; }
+  }
+}

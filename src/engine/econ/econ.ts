@@ -32,7 +32,7 @@ export function applyEconomy(st: GameState, fid: FacId, k = 1, last = true): Fac
   f.iron += total(rep.iron) * k;
   f.horse += total(rep.horse) * k;
   f.sci += total(rep.sci) * k;
-  f.prestige += total(rep.prestige) * k;
+  f.prestige = Math.max(0, f.prestige + total(rep.prestige) * k);
   f.legit = Math.max(0, Math.min(100, f.legit + total(rep.legit) * k));
   const cs = countiesOf(st, fid);
   const popTotal = cs.reduce((s, c) => s + c.pop, 0);

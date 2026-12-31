@@ -25,10 +25,18 @@ export function tip(d: TipData | string | null | undefined, tap = false): Record
   const v = typeof d === 'string' ? 'g:' + d : JSON.stringify(d);
   return tap ? { 'data-tip': v, 'data-tip-tap': '1' } : { 'data-tip': v };
 }
+// 菜单里一排排的按钮再添一条 data-tip-at=".外框"：提示摆在外框边上，不盖住下一个按钮
+
+/** 弹出来时才现算的提示：元素上只写 data-tip="@名字"，内容由登记的函数照元素给。地图上几百块地，不必一块块先写好。
+ *  loose：这样东西太大（一块地），框摆在指针边上，指针停稳了才弹 */
+const FROM: Record<string, { make: (el: Element) => TipData | null; loose: boolean }> = {};
+export const tipFrom = (name: string, make: (el: Element) => TipData | null, loose = false) => { FROM[name] = { make, loose }; };
+const fromOf = (el: Element | null) => { const v = el?.getAttribute('data-tip'); return v?.[0] === '@' ? FROM[v.slice(1)] : undefined; };
 
 function read(el: Element): TipData | null {
   const v = el.getAttribute('data-tip');
   if (!v) return null;
+  if (v[0] === '@') return fromOf(el)?.make(el) ?? null;
   if (v.startsWith('g:')) return { g: v.slice(2) };
   try { return JSON.parse(v) as TipData; } catch { return null; }
 }
@@ -74,15 +82,16 @@ export const dropTips = (tapped = false) => document.dispatchEvent(new CustomEve
 /** 点一下就开释义的词：带虚线的词条；写在按钮里的、典籍里点了要跳转的不算 */
 const isTerm = (a: Element | null) => !!a && a.classList.contains('kw') && !a.hasAttribute('data-jump') && !a.closest('button, a, [role="button"]');
 
-interface Layer { el: Element; d: TipData; l: number; t: number; r: number; b: number; pin: boolean; sticky: boolean }
-const TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
+interface Layer { el: Element; d: TipData; l: number; t: number; r: number; b: number; pin: boolean; sticky: boolean; above?: boolean }
+/** 框宽，要和 style.css 的 .tip 一致。地图上现算的窄一些，少挡些图 */
+const widthOf = (L: Layer) => (fromOf(L.el) ? (EN ? 225 : 190) : EN ? 270 : 250);
 const MAX = 3;
 
 /** 挂在舞台上的提示层 */
 export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
   const [stack, setStack] = useState<Layer[]>([]);
   const ref = useRef<HTMLDivElement>(null);
-  const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, quiet: null as Element | null, tapAt: [-99, -99], wait: null as Element | null, finger: false });
+  const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, quiet: null as Element | null, tapAt: [-99, -99], wait: null as Element | null, finger: false, at: [0, 0], rest: null as Element | null });
   S.current.stack = stack;
   useEsc(() => { for (const x of stack) onClose?.(x.el); setStack([]); }, stack.some((L) => L.pin || L.sticky));
 
@@ -92,12 +101,12 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     const boxes = () => Array.from(ref.current?.querySelectorAll('.tip') ?? []) as HTMLElement[];
     /** 元素在第几层：不在提示里是 0，在第 k 个提示框里是 k+1 */
     const depthOf = (el: Element) => { const bs = boxes(); for (let i = bs.length - 1; i >= 0; i--) if (bs[i].contains(el)) return i + 1; return 0; };
-    /** 锚点在舞台上的四边 */
-    const place = (el: Element): { l: number; t: number; r: number; b: number } | null => {
+    /** 锚点在舞台上的四边；一大块地，照指针落处算，手指的多让开些 */
+    const place = (el: Element): { l: number; t: number; r: number; b: number; above?: boolean } | null => {
       const st = stage(); if (!st) return null;
       const sr = st.getBoundingClientRect(); const k = sr.width / STAGE.w;
-      const r = el.getBoundingClientRect();
-      return { l: (r.left - sr.left) / k, t: (r.top - sr.top) / k, r: (r.right - sr.left) / k, b: (r.bottom - sr.top) / k };
+      const [x, y] = s.at, pad = s.finger ? 26 : 12, loose = fromOf(el)?.loose, r = loose ? { left: x - 8, right: x + 8, top: y - pad, bottom: y + pad + 4 } : (el.closest(el.getAttribute('data-tip-at') ?? '*') ?? el).getBoundingClientRect();
+      return { above: loose && s.finger, l: (r.left - sr.left) / k, t: (r.top - sr.top) / k, r: (r.right - sr.left) / k, b: (r.bottom - sr.top) / k };
     };
     const open = (el: Element, sticky = false) => {
       const d = read(el); if (!d) return;
@@ -115,6 +124,8 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     };
     const anchorOf = (t: EventTarget | null) => (t instanceof Element ? t.closest('[data-tip]') : null);
 
+    /** 在一大块地上：指针停稳才弹 */
+    const settle = (a: Element, e: PointerEvent) => { s.rest = a; s.at = [e.clientX, e.clientY]; clearTimeout(s.openT); s.openT = window.setTimeout(() => { s.rest = null; if (a.isConnected) open(a); }, 450); };
     // —— 鼠标：悬停 ——
     const still = (e: PointerEvent) => Math.hypot(e.clientX - s.tapAt[0], e.clientY - s.tapAt[1]) < 4;
     const over = (e: PointerEvent) => {
@@ -129,6 +140,8 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       if (hot < s.stack.length - 1) s.closeT = window.setTimeout(() => closeFrom(hot + 1), 220);
       clearTimeout(s.openT);
       if (a !== s.quiet) s.quiet = null;
+      s.rest = null;
+      if (fromOf(a)?.loose) { if (!e.buttons && a !== s.quiet && !s.stack.some((L) => L.el === a)) settle(a!, e); return; }
       // 鼠标没动、底下的东西换了（关掉一页、翻到下一步）：先不弹，等它真动了再说
       s.wait = a && d === 0 && still(e) ? a : null;
       if (s.wait) return;
@@ -137,17 +150,19 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     // —— 触屏：长按 ——
     const down = (e: PointerEvent) => {
       if (e.isTrusted) s.finger = e.pointerType !== 'mouse';
-      if (e.pointerType === 'mouse') return;
+      if (e.pointerType === 'mouse') { if (s.rest) { clearTimeout(s.openT); s.rest = null; } return; }
+      if (!e.isPrimary) { clearTimeout(s.pressT); s.pressT = 0; return; } // 两指缩放
       s.swallow = false; // 上一次长按后手指滑开、没触发 click，别把这一次点击吞掉
       const a = anchorOf(e.target);
       clearTimeout(s.pressT);
       if (!a || depthOf(a) > 0) return; // 提示里的词点一下就开，见 click
-      s.pressAt = [e.clientX, e.clientY];
+      s.pressAt = s.at = [e.clientX, e.clientY];
       s.pressT = window.setTimeout(() => { s.swallow = true; open(a, true); }, 430);
     };
     const move = (e: PointerEvent) => {
       if (e.pointerType === 'mouse') {
         if (e.isTrusted) s.finger = false;
+        if (s.rest) { if (e.buttons || !s.rest.contains(e.target as Element)) { clearTimeout(s.openT); s.rest = null; } else settle(s.rest, e); }
         const a = s.wait;
         if (!a || still(e)) return;
         s.wait = null; s.tapAt = [-99, -99];
@@ -220,9 +235,10 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     live.forEach((L, i) => {
       const box = bs?.[i];
       if (!box) return;
-      const { w: W, h: H } = STAGE, h = Math.min(box.offsetHeight, H - 8), above = L.t - 8, below = H - L.b - 8, mid = (L.t + L.b) / 2;
-      let x = Math.max(4, Math.min(W - TW - 4, (L.l + L.r) / 2 - TW / 2)), y = mid > H * 0.55 ? L.t - 4 - h : L.b + 4;
-      if (mid > H * 0.55 ? h > above : h > below) {
+      const { w: W, h: H } = STAGE, TW = widthOf(L), h = Math.min(box.offsetHeight, H - 8), above = L.t - 8, below = H - L.b - 8, mid = (L.t + L.b) / 2;
+      const up = mid > H * 0.55 || (!!L.above && h <= above);
+      let x = Math.max(4, Math.min(W - TW - 4, (L.l + L.r) / 2 - TW / 2)), y = up ? L.t - 4 - h : L.b + 4;
+      if (up ? h > above : h > below) {
         if (h <= above) y = L.t - 4 - h;
         else if (h <= below) y = L.b + 4;
         else {
@@ -238,7 +254,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       {live.map((L, i) => {
         const d = (L.el.isConnected && read(L.el)) || L.d;
         return (
-          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')}>
+          <div key={i} class={'tip' + (fromOf(L.el) ? ' slim' : '') + (fromOf(L.el)?.loose && !L.sticky ? ' aloof' : '') + (L.pin ? ' pinned' : '')}>
             <button class="tip-pin" aria-label="钉住" onClick={() => setStack(stack.map((x) => (x === L ? { ...x, pin: !x.pin } : x)))}>{L.pin ? '钉' : '钉'}</button>
             {(L.pin || L.sticky) && <button class="tip-x" aria-label="关闭" onClick={() => { onClose?.(L.el); setStack(stack.filter((x) => x !== L)); }}>×</button>}
             <TipBody d={d} />

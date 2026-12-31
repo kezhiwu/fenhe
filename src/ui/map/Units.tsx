@@ -138,7 +138,7 @@ export function Units({ st, sel, pops, cam }: { st: GameState; sel: Sel; pops: P
       const on = sel?.kind === 'army' && s.armies.some((a) => a.id === sel.id), mine = s.fac === me;
       const tag = [...s.lab].reduce((w, ch) => w + (ch > '~' ? 6.2 : 3.7), 3), f: Frame = [-9.4, -11.6, Math.max(16.6, tag + 6.2), 19.6];
       return (
-        <div key={s.key} class={'m-pin m-unit' + (mine ? ' mine' : '') + (on ? ' sel' : '') + (!mine && atWar(st, me, s.fac) ? ' foe' : '')} data-aid={s.key} data-i={s.idx} data-gen={s.armies.map((a) => a.gen).join(' ')} style={frame(f)}>
+        <div key={s.key} class={'m-pin m-unit' + (mine ? ' mine' : '') + (on ? ' sel' : '') + (!mine && atWar(st, me, s.fac) ? ' foe' : '')} data-aid={s.key} data-tip="@unit" data-i={s.idx} data-gen={s.armies.map((a) => a.gen).join(' ')} style={frame(f)}>
           <Pic f={f}>
             <ellipse cx="-4.6" cy="6.4" rx="4.2" ry="1.1" fill="#1E1A16" opacity=".18" />
             <path d="M-4.6,6.4V-9.6" stroke="#1E1A16" stroke-width=".85" stroke-linecap="round" />

@@ -1,8 +1,9 @@
 // 招抚：无主之城与塞外部落不必都靠刀兵。遣使带着钱帛印绶上路，季末见分晓：
 // 名望、大义、宣称、州中人心、陈兵境上都管用；城里守备越厚越不肯低头。各家同守一套规矩。
 import { armiesOf } from '../core/armies';
+import { HOLD } from '../core/rules';
 import type { County, FacId, GameState } from '../core/types';
-import { char, countiesOf, county, log, lucky, rand, size } from '../core/util';
+import { char, claimed, countiesOf, county, log, lucky, rand, size } from '../core/util';
 import { anfuOn } from '../world/evkit';
 import { garrison } from '../world/field';
 import { neighbors } from '../world/map';
@@ -36,7 +37,7 @@ export function wooOdds(st: GameState, f: FacId, id: string): { p: number; parts
   const add = (label: string, v: number) => { if (Math.abs(v) >= 0.005) parts.push({ label, v }); };
   add('名望', Math.min(0.25, F.prestige / 400));
   add('大义', Math.max(-0.15, Math.min(0.2, (F.legit - 45) / 150)));
-  if (F.claims.includes(c.jun)) add('宣称其地', 0.12);
+  if (claimed(st, f, c.jun)) add('宣称其地', 0.12);
   if (anfuOn(st, f, c.zhou)) add('州中民望所归', 0.25);
   const near = armiesOf(st, f).filter((a) => neighbors(id).includes(a.loc)).reduce((s, a) => s + size(a), 0);
   add('陈兵境上', Math.min(0.18, near * 0.018));
@@ -62,7 +63,7 @@ export function wooTick(st: GameState, f: FacId) {
   F.prestige -= k.prestige; F.coin -= k.coin;
   if (lucky(st, wooOdds(st, f, id).p)) {
     transfer(st, id, f);
-    c.order = WOO.order;
+    c.order = WOO.order; c.core = 'none'; c.tame = HOLD.meek; // 自愿来附，编户省一半工夫；编完即是故土
     if (c.kind === 'tribe') st.flags[`az_${id}`] = st.turn; // 自愿来附的，不必再议安置
     st.flags[`woon_${f}`] = [...String(st.flags[`woon_${f}`] ?? '').split(',').filter((t) => t && st.turn - Number(t) < 8), st.turn].join(',');
     log(st, `${c.name}士民开城归附${F.name}`);
@@ -85,7 +86,7 @@ export function aiWoo(st: GameState, f: FacId) {
     const { p } = wooOdds(st, f, n);
     if (p < 0.4) continue;
     const c = county(st, n);
-    const v = p * (2 + c.pop * 0.5 + (c.kind === 'seat' ? 2 : 0) + (F.claims.includes(c.jun) ? 1 : 0));
+    const v = p * (2 + c.pop * 0.5 + (c.kind === 'seat' ? 2 : 0) + (claimed(st, f, c.jun) ? 1 : 0));
     if (!best || v > best.v) best = { id: n, v };
   }
   if (best) F.woo = best.id;

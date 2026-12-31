@@ -1,0 +1,34 @@
+77db8b19	A retainer	门客
+fc8f7012	Rebels gather and scatter; no network can take root	叛军聚散无常，无从经营
+e20cc2b2	The seat of the court; no agent can be sent	朝廷所在，不便遣人
+d7d49176	Too distant to reach	相距过远，无法往来
+eddee999	Someone is already at work there	已有人在彼处经营
+1cc6a32c	At most {0} networks at one time	同时至多经营{0}家
+8004bfc1	{0} leaves for {1} to build a network	{0}前往{1}经营眼线
+ac6ef07b	No one in charge	无人主持
+7378e4a8	Groundwork	经营
+422870a5	Wit of the retainer	门客之谋
+2680935b	Wit of {0}	{0}之谋
+c0d15c4d	Their strategist {0}	对方军师{0}
+e681f9f8	Their spy hunter	对方专司缉捕
+09535bfb	Network {0} → {1}	眼线 {0} → {1}
+5440f205	{0}: Favor toward {1} −{2}	{0}对{1}好感 −{2}
+6a10c70e	{0} exposes a spy ring of {1}{2}	{0}破获{1}细作{2}
+f7d4c1a5	; {0}, who ran it, is captured	，主持其事的{0}被擒
+8e5e940c	The Network Is Exposed	细作事泄
+323de1db	The officials of {0} have uncovered our network in its land. {1}, who ran it, has been captured and is held at {2}.	{0}有司破获本方在其境内经营的眼线，主持其事的{1}被擒，羁押于{2}。
+a10ea623	{0} is captured	{0}被俘
+554b9deb	A Spy Ring Uncovered	破获细作
+cd440e1e	Our officials have uncovered a network run by {0} in our land. {1}, who ran it, has been captured and is held at {2} awaiting judgment.	有司破获{0}在境内经营的眼线，主持其事的{1}被擒，羁押于{2}，听候发落。
+b92f63f2	{0} taken captive	俘获{0}
+54edad29	No bordering commandery to claim	无接壤之郡可宣称
+b348d9f2	{0} lays claim to {1}	{0}宣称{1}为其所有
+e07bfe55	{0} Claims {1}	{0}宣称{1}
+b01388e4	{0} has published maps and registers showing that {1} was always its own. For ten years {2} can declare war on us on these grounds without loss of Legitimacy.	{0}刊布图籍，称{1}本为其所有。此后十年，{2}可据此向本方宣战而不损大义。
+d24ca0cc	No city can be stirred up	无可煽动之城
+916f1330	{0}: Unrest +{1}, Support −{2}	{0}民变 +{1}，民心 −{2}
+d492e0ab	Rumors sweep {0}: Support −{1}	{0}流言四起，民心 −{1}
+0ffa0318	Border reports have been too many of late; no one will believe another for {0} seasons	近来边报已多，{0}季后方可取信
+149252e7	No neighbor can be turned against it	四邻无可离间者
+e549a277	Border reports spread that {0} is about to march in force: Wariness of {1} +{2}	边报四传，称{0}将大举用兵，{1}戒心 +{2}
+80d08567	The claim on {0} is ten years old and no longer holds	宣称{0}的名目已满十年，不再有效

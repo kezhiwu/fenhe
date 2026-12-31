@@ -10,7 +10,12 @@ df6dec57	Click “Realm” at the lower left.	点击左下角的「政」。
 c9a84338	Click “People” at the lower left.	点击左下角的「人」。
 98c57352	Click “Plans” at the lower left.	点击左下角的「略」。
 3c5f84af	Click “Pending events” at the lower right to reopen it.	点击右下角的「待决事件」，重新打开。
+22c2147c	Click the marked character card.	点击标出的人物卡。
+5aba6a53	Click the marked “Find a match”.	点击标出的「做媒」。
+9ca1b54e	Click the marked icon at the upper left.	点击左上角标出的图标。
 111c4f8e	Switch to the marked tab.	切换到标出的页签。
+cf43318b	Click “Declare war.”	点击「宣战」。
+cd7e6f5e	Click “Sue for peace.”	点击「议和」。
 368617d3	Click the marked realm in the table.	在表中点击标出的势力。
 1bd2d9ff	Cancel the current march route.	取消当前的远行路线。
 f89ec54a	Fold the list of map modes.	收起地图模式列表。

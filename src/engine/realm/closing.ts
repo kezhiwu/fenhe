@@ -7,10 +7,11 @@ import { atWar, char, countiesOf, facName, log, rand, rel, scoreOf, yearOf } fro
 import { note, tally } from '../world/annals';
 import { alive, mergeInto } from '../world/evkit';
 import { borders, isTribe, power, rankTitle } from '../world/facts';
+import { PROUD } from '../world/liege';
 import { grandHave, grandNeed, grandOf, hanSeat, realmy } from '../world/spheres';
 import { nettedBy, waryOf } from '../world/wary';
 import { popOf } from '../econ/works';
-import { makeVassal, PROUD } from '../people/life';
+import { makeVassal } from './liege';
 
 /** 汉地诸郡一趟数完：共有几郡，各家自己据有几郡 */
 const seatRoll = memoLand((st) => {

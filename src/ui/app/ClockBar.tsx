@@ -33,9 +33,10 @@ export function DateText({ st, ce }: { st: GameState; ce: boolean }) {
 }
 
 /** 右下角的钟：走 / 停、四档速度、跑到下一件事 */
-export function ClockBar({ c, wait, onWait, right, over }: { c: Clock; wait: string | null; onWait?: () => void; right: number; over: boolean }) {
+/** slim：大纲和侧栏都开着，中间只剩一窄条：少一个按钮 */
+export function ClockBar({ c, wait, onWait, right, over, slim }: { c: Clock; wait: string | null; onWait?: () => void; right: number; over: boolean; slim: boolean }) {
   return (
-    <div class={'clock' + (c.run ? ' run' : '')} style={{ right: `${right}px` }}>
+    <div class={'clock' + (c.run ? ' run' : '') + (slim ? ' slim' : '')} style={{ right: `${right}px` }}>
       <div class="ck-row">
         {SPEED_NAME.map((n, i) => (
           <button key={n} class={'ck-v' + (c.v === i && !c.skip ? ' on' : '')} disabled={over} onClick={() => c.setV(i)} {...tip({ h: `${n}速`, b: `${SPEED_HINT[i]}。键盘按 ${i + 1}。` })}>{n}</button>

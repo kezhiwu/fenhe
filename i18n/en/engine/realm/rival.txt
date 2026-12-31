@@ -1,0 +1,15 @@
+dd7d2bfc	The court cannot be named a rival	朝廷不可为敌
+4e72471a	The two are overlord and vassal	两家有主从之分
+9487365f	A host that gathers and scatters is no rival	其众聚散无常，不足为敌
+1860b9d2	Too far away	相距过远
+70936074	Already a rival	已是宿敌
+6be1366e	Bound by alliance or vassalage	两家有盟约或主从之分
+8be4327e	A vassal cannot name rivals of its own	依附他人期间不能自定宿敌
+36b0ad3f	It is a vassal of {0}	对方依附于{0}
+826fda54	Less than 40% of our strength, too weak to be a rival	军力不及本方四成，不足为敌
+3dfe5905	At most {0} rivals can be named	至多认定{0}家宿敌
+ae0125c4	{0} regards {1} as a rival	{0}视{1}为宿敌
+2e61451c	{0} Regards Us as a Rival	{0}视本方为宿敌
+a88358b7	{0} has named our realm a rival. Favor between the two will be hard to mend, no alliance is possible, and {1} can declare war on us without loss of Legitimacy.	{0}认定本方为宿敌。此后两家好感难以恢复，不能结盟，{1}向本方宣战不损大义。
+e786f12f	{0} no longer regards {1} as a rival	{0}不再以{1}为宿敌
+5e2fa114	{0} has declined, and {1} no longer regards it as a rival	{0}势衰，{1}不再以之为宿敌

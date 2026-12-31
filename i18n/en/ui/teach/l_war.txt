@@ -43,7 +43,7 @@ cb31a057	The Fall of Guangyang	攻克广阳
 fcfad763	Wait for Guangyang to fall. If time is paused, click “Advance.”	等待广阳攻克。时间暂停时，点击「推进」。
 fe3e5bb4	“Swift” and “Flying” speed up time. During a siege the city is cut off from supply, and the defenders' Morale declines.	点击「疾」或「飞」可加快时间。围城期间，城中粮道断绝，守军士气渐低。
 5061390f	A Newly Taken City	新得之城
-df679a26	Support is low in a city that has just changed hands and recovers over two years. Troops and relief help to keep it from being turned.	新近易手之城民心偏低，两年之内逐渐恢复。宜留兵驻守，并施赈济，以防策反。
+0527138c	A newly taken city must be entered on the [[tame|household registers]]. Until then its income is reduced, it raises no troops, and its Support is low. A garrison and relief help to prevent a revolt.	新得之城须经[[tame|编户]]，其间收入减少，不能征兵，民心亦低。宜留兵驻守，并施赈济，以防生变。
 0a6dd4e0	Click Shanggu on the map.	点击地图上的上谷。
 2889ea4f	A destination that is not adjacent can also be selected directly. This is a [[march|long march]], and the army goes from city to city until it arrives.	目的地不相邻时，亦可直接点选，称为[[march|远行]]。军团沿途逐城前行，直至抵达。
 9b408275	Click “March.”	点击「出发」。
@@ -57,8 +57,7 @@ f3a4c458	Each place can feed a limited number of troops, from local Grain and fr
 d6226fc5	The army panel also shows the local supply ratio. Below 100%, the army should be divided, or granaries built in commandery seats near the front. Beyond the realm's borders, armies eat half as much again.	军团面板亦注明当地的补给比例，低于 100% 即须分兵就食，或在前线郡治修建粮仓。出境作战时，军粮消耗加半。
 13561c27	Opening Moves	开局次序
 e8cc384c	At the start of a campaign, the alerts at the upper left are best cleared in turn: [[build|works]] in every city, an [[governor|Administrator]] for each and a [[advisor|Strategist]] for the realm, a subject in [[tech|Statecraft]], and one [[mission|mission]] under way. Time can then advance. The same round is repeated each season.	正式开局之初，宜依左上角的提醒逐项办理：各城安排[[build|营建]]，任命[[governor|太守]]与[[advisor|军师]]，选定[[tech|方略]]，推行一项[[mission|任务]]，然后推进日期。此后每季重复一次。
-62531af9	Select Guan Yu's army.	选中关羽所部。
-cd7e6f5e	Click “Sue for peace.”	点击「议和」。
+2a906024	Click “Draft at their limit.”	点击「按对方底线拟定」。
 9e323e9b	The Diplomacy Page	外交页
 91bf0c04	Open “Diplomacy” in the “People” group.	打开「人」一组中的「外交」。
 cfebcd1e	The page lists every known realm with its commanderies, troops, relations and Favor. The strength of other realms is an estimate by [[fog|scouts]].	外交页列出已知的各方势力，注明其郡县、兵力，以及与本方的关系与好感。他方兵力为[[fog|斥候]]估计之数。
@@ -67,12 +66,24 @@ b2c3b3b6	Click “Black Mountain Army” in the table.	在表中点击「黑山�
 598a4f8d	Clicking the name of a realm opens its panel and moves the map to its capital. Clicking the seal at the upper left of a city panel has the same effect.	点击势力名称，即打开其面板，地图同时移至其治所。点击城池面板左上角的印章，效果相同。
 8559c54a	The Balance of Strength	双方强弱
 2a4b20e3	“Balance of strength” compares the two sides. Above 100%, the player's realm has the advantage. The top of the panel lists the other side's cities, troops, treasury and [[exhaustion|war weariness]].	「军力对比」为本方军力与对方之比，高于 100% 即本方占优。面板上方另列其城池、兵力、府库与[[exhaustion|厌战]]。
-4eda021f	A war should have a [[cb|just cause]], such as a claim on the land, the recovery of lost territory, aid to an ally, a [[revenge|blood feud]], or the defense of the Son of Heaven. War without one costs 120 Legitimacy. The player's realm already has a claim on Zhongshan.	宣战宜有[[cb|出师之名]]，如宣称其地、收复故地、援助盟友、报[[revenge|血仇]]、奉天子讨不臣。无名而战，大义 −120。本方对中山郡已有宣称。
-cf43318b	Click “Declare war.”	点击「宣战」。
-e952d4da	After a [[war|declaration]], the other side's allies, overlord and vassals may join the war. Cities without an owner can be attacked without a declaration.	[[war|宣战]]后，对方的盟友、宗主与附庸可能一同参战。攻取无主之城则无须宣战。
+edfbbf14	[[spy|Agents]] build a network in another realm, and it deepens every season. Past 20 it reveals the realm's strength and the whereabouts of its armies; the deeper it is, the faster sieges go and the better the odds of schemes. A retainer already runs one in the Black Mountain Army, with a depth of 45.	[[spy|细作]]在他国经营眼线，逐季加深。深度过 20，可知其兵力与军队所在；越深，围城越快，计策胜算越高。本方在黑山军已有门客经营，深度为 45。
+368a672e	Click “Fabricate a Claim.”	点击「造作名目」。
+ee3d8971	A war should have a [[cb|just cause]], such as the recovery of lost territory, a claim on the land, aid to an ally, a [[revenge|blood feud]], or the defense of the Son of Heaven. War without one costs 120 Legitimacy. Where no cause exists, spies can [[forge|fabricate]] one.	宣战宜有[[cb|出师之名]]，如收复故地、宣称其地、援助盟友、报[[revenge|血仇]]、奉天子讨不臣。无名而战，大义 −120。尚无名目时，可由细作[[forge|造作]]。
+41c3d086	A Claim on Zhongshan	宣称中山
+e3025004	Click “Zhongshan.”	点击「中山」。
+99e0fc21	At a cost of 20 depth, Zhongshan Commandery is claimed as our own for ten years, and the other side's Favor falls. Only commanderies that border our land can be claimed.	耗去深度 20，宣称中山郡为本方所有，十年之内有效，对方好感随之下降。与本方接壤之郡方可宣称。
+842d8be5	Preparing for War	着手宣战
+1000d595	A click opens a window for the cause and the goal. The war does not begin yet.	点击之后先行拟定名目与目标，并不立即开战。
+6a2fb8fc	Cause and Goal	名目与目标
+2ad791d3	Each cause has its own [[aim|war goal]]. Here the cause is a claim, and the goal is to hold Zhongshan Commandery. Once it is achieved, the [[warscore|war score]] grows every season, and the land costs less in the treaty.	每项名目对应一个[[aim|战争目标]]。此处名目为宣称其地，目标为据有中山郡。得手之后，[[warscore|战争分]]逐季增加，议和时索取该地亦较易。
+1d8c47d5	Who Takes Part	参战各方
+4c900653	Allies and vassals can be chosen on our side. The enemy side lists those bound to join by treaty. Below are the balance of strength, the Legitimacy lost, and the Wariness the war would cause.	本方一栏可选定一同出兵的盟友与附庸，敌方一栏列出依盟约参战者。其下为双方军力对比、大义损失，以及此举引起的他方戒心。
+a619f9be	The Declaration	正式宣战
+2d0accb3	Once war is [[war|declared]], either side can attack the other. Cities without an owner can be attacked without a declaration.	[[war|宣战]]之后，双方即可互相攻取。攻取无主之城则无须宣战。
 3d56895a	The Schemes Page	计策页
 c6939481	Open “Schemes” in the “War” group.	打开「军」一组中的「计策」。
 d3b8b6c4	One [[scheme|scheme]] can be carried out each season and is resolved at the end of it. The [[advisor|Strategist]] directs it, and greater Wit gives better [[odds|odds]].	[[scheme|计策]]每季可施行一项，季末判定成败。主谋为[[advisor|军师]]，其「谋」越高，[[odds|胜算]]越大。
+de36e808	The top of the page lists our networks. Agents can be sent to any neighbor; the higher the Wit of the agent, the faster the network grows, and a retainer can be hired instead. A spy hunter holds back the [[spy|spies]] of others in our land and finds them out.	页首列出各处眼线。可遣人往四邻经营，所遣之人谋略越高，增长越快，亦可募门客主持。「专司缉捕」用以压制、查知他方在本方境内的[[spy|细作]]。
 ef694a6a	Four Schemes	四种计策
 3da6a59c	Raid the Granaries burns enemy Grain and cuts supply. Rumors lower Support in an enemy commandery. Sow Discord lowers an enemy officer's Loyalty. Incite Defection brings over a neighboring enemy commandery whose Support is below 30.	劫粮焚毁敌方存粮，并断其粮道；流言降低敌郡民心；离间降低敌将忠诚；招降使民心低于 30 的邻近敌郡改旗归附。
 b8794e28	Spreading Rumors	施行流言
@@ -85,6 +96,7 @@ d066406f	Click Zhongshan on the map.	点击地图上的中山。
 19d852db	The Fall of Zhongshan	攻克中山
 17da1ce5	Click “Advance” and wait until Zhongshan falls.	点击「推进」，直至中山攻克。
 912d737b	Small actions are left to the general, without a war council. This one takes about sixty days. “Swift” or “Flying” speeds it up.	小规模的战斗不召开军议，由主将自行决断。此役约需六十日，点击「疾」或「飞」可加快。
+424af33a	Until a treaty is made, a captured city is [[held|occupied]] land. It yields only 20% of its income, allows neither recruitment nor construction, and still belongs to its owner in name. The map marks it with stripes in the owner's color.	和约议定之前，攻取之城为[[held|占据]]之地：收入仅得两成，不能征兵与营建，名分仍属原主。地图以原主之色标以斜纹。
 6fb7a38f	Results at the End of the Season	季末判定
 32d82964	Schemes, [[woo|overtures]] and personnel matters are resolved at the end of the season. The results are in the season report and among the recent events in “Overview.”	计策、[[woo|招抚]]与人事均于季末判定，结果载于季报与「大纲」的近事之中。
 d01c262e	Back to the Black Mountain Army	再议黑山军
@@ -93,16 +105,28 @@ ecf478f8	War Score and War Weariness	战争分与厌战
 057690bb	The longer a war lasts, the higher the [[exhaustion|war weariness]] of both sides, and the lower their Support and output. Once the aim is achieved, an early peace is advisable.	战争越久，双方[[exhaustion|厌战]]越高，民心与产出随之下降。目的已达时，宜及早议和。
 fda0ecaf	Other Measures	其余举措
 1f87518c	“A Great Campaign” spends reserves to raise new troops and improves Strength for two years, after which its results are judged. A realm with four times the land of another and the stronger army can [[summon|demand its surrender]]. Bribing the ruler's attendants improves the odds.	「大举出征」动用储备征募新军，两年内战力提高，到期依战果论功过。疆域达到对方四倍且兵力占优时，可[[summon|遣使招降]]，使其举国归附；重赂其近臣，胜算更高。
-99282647	The terms of [[peace|peace]] include ceded land, indemnity, vassalage, a [[hostage|hostage]] and a broken alliance. Either side can offer them.	[[peace|和约]]条款有割地、赔款、称臣、[[hostage|质子]]与断盟，双方均可让出。
-7e4c5b48	Drafting the Terms	拟定条款
-2a906024	Click “Draft at their limit.”	点击「按对方底线拟定」。
-3f4f49b6	The figure beside each term is its cost in war score. Demands cannot exceed what has been won. A positive “Will to make peace” means that the other side can still concede. Terms can also be selected one by one.	各条款旁为折算的战争分。所要之数不得超过战果；「罢兵之意」为正，表示对方尚可让步。亦可逐条点选。
+68eea569	The war marker at the upper right of the map shows the current war score. Clicking it also opens peace talks.	地图右上方的战争标记注明当前的战争分，点击标记亦可议和。
+200f291f	Terms	条款
+89ac04ef	A [[peace|treaty]] can include land, an indemnity, vassalage, a [[hostage|hostage]] and the breaking of alliances, on three tabs, and either side can concede them. The figure beside each term is its price in war score, and a click adds or removes it. Occupied land not named in the treaty goes back to its owner.	[[peace|和约]]条款有割地、赔款、称臣、[[hostage|质子]]与断盟，分列三页，双方均可让出。条款旁为折算的战争分，点击即可增减。未写入和约的占据之地一律归还原主。
+00d1c6e5	The Other Side's View	对方的考虑
+280746f1	The right side lists what the other side takes into account, and the total. A positive total means that it can still concede; a negative one means that concessions are needed. Demands also cannot exceed the war score already won.	右侧列出对方的考虑与合计。合计为正，表示对方尚可让步；为负，则须由本方让出。所索之数亦不得超过已有的战争分。
+6799f12d	The Consequences	和约的后果
+3603515b	Below are the length of the truce, the land returned on each side, and the change in [[glut|ungoverned land]]. If too much is taken at once, there are not enough officials to govern it, and Support falls everywhere.	下方列出停战时长、归还与收回之地，以及[[glut|未治之地]]的变化。一次取地过多，官吏不敷治理，各地民心随之下降。
+5574864d	Propose treaty	提出和约
 8a04d8a8	Click “Propose treaty.”	点击「提出和约」。
-33d1abee	The line below the terms says whether the other side will agree. A treaty without terms is a white peace, and each side keeps what it holds.	条款之下注明对方是否应允。不附条款者为白和，双方各守现有之地。
-a00b57d8	Peace brings a [[truce|truce]] of eight seasons, during which neither side can declare war on the other.	议和后[[truce|停战]]八季，期间双方不得再次开战。
+780952c2	The window opens with a treaty drafted at the other side's limit, ready to be proposed. With no terms at all, both sides return to the old borders.	窗口打开时，已按对方底线拟定一份，可直接提出。不附条款者，双方各归旧界。
+eb21c437	Peace brings a [[truce|truce]], during which neither side can declare war on the other. The heavier the terms, the longer it lasts, from six seasons to twelve.	议和后双方[[truce|停战]]，期间不得再次开战。条款越重，停战越久，自六季至十二季不等。
+9f7e09c6	Land named in the treaty now belongs to the player's realm, but it must be entered on the [[tame|household registers]] before it can be governed as usual. Until then it yields 40% of its income and raises no troops. Registration is twice as fast on claimed land, and an [[governor|Administrator]] with high Politics speeds it up.	写入和约之地归属本方，仍须[[tame|编户]]方能照常治理，其间收入仅得四成，不能征兵。宣称之地编户快一倍，[[governor|太守]]政事亦可加快。
+75d8f6f6	The Commanderies Page	郡县页
+25748891	Open “Commanderies” in the “State” group.	打开「政」一组中的「郡县」。
+163c9b7e	The pace of registration is set for the whole realm on the Commanderies page.	编户的缓急，于「郡县」页统一定夺。
+e7364aff	The Pace of Registration	编户之策
+81dd0962	This line shows ungoverned land as a share of what the officials can handle. Rushing is faster but costs more Prestige and some Coin; going slowly does the reverse. Land with Support below 40 and a weak garrison may [[riot|rise in revolt]].	此处注明未治之地占官吏可理之数的比例。急办较快而多费名望与钱，缓办反之。民心低于 40 而驻军不足之地，可能发生[[riot|民变]]。
 3ea6f239	The Wariness of Others	各方的戒心
 2bcae9f4	Taking land makes the neighbors [[wary|wary]]. The nearer they are and the faster the land is taken, the more it rises. The vertical line marks 50, and those past it may form a coalition.	攻取土地会使四邻生出[[wary|戒心]]，相距越近、取地越急，增加越多。竖线标示五十之处，过线者可能结网。
 e1cf8eee	When three realms reach a Wariness of 50, they may form a [[net|coalition]]: an attack on one brings the others to war. Pausing conquest, sending envoys and returning land can all bring members to leave.	戒心满五十者达三家，即可能结成[[net|包围网]]：攻击其中一方，其余一同应战。暂缓取地、遣使解释、归还故土，均可使各方退出。
+66d7b0ee	Each realm can name up to three [[rival|rivals]]. War on a rival costs no Legitimacy, but Favor between the two is hard to mend and no alliance is possible. A rival must have at least 40% of our strength; no neighbor qualifies at present.	每方可认定至多三家[[rival|宿敌]]。向宿敌宣战不损大义，但双方好感难以恢复，不能结盟。对方军力须达本方四成，此时四邻尚无符合者。
+26c78ca9	Declaring war on a rival, defeating it, taking its cities and drawing an apology from it all raise [[vigor|Ascendancy]]. The higher it is, the more Prestige, Morale recovery and Loyalty it brings each season. Past 50 there are further benefits.	向宿敌宣战、战胜、取其城池、使其谢罪，均增加[[vigor|声势]]。声势越高，每季名望、士气恢复与人物忠诚所得越多；过 50 另有加成。
 cd9a6cac	Before Taking a City	动手之前
 e8d7cc78	Close the page and click the upper right to open the map modes.	关闭页面，点击右上角，展开地图模式。
 677f8ff8	The “Wariness” mode colors every realm by how wary it is of the player's realm. The panel of another realm's city also shows whose Wariness would rise if the city were taken.	「戒心」模式以颜色标示各方的戒心。点开他方城池，亦可看到攻取此城将使何方戒心增加。
@@ -112,7 +136,7 @@ e8d7cc78	Close the page and click the upper right to open the map modes.	关闭�
 e1e0b210	A siege by two armies, the war council and the battle report	两路攻城、战前军议与战况
 3ff3c461	Long marches, holding, supply and opening moves	远行、固守、补给与开局次序
 e9b71ae0	Schemes, War and Peace	计策、宣战与议和
-66dea9f4	Just cause, war and demands for surrender	出师之名、宣战与招降
+52b06f6a	Networks, claims and declaring war	眼线、造作名目与宣战
 279af49c	Four schemes and their results	四种计策与季末判定
-5550beb9	War score, war weariness and peace terms	战争分、厌战与和约条款
-63b415c9	Truce, Wariness and coalitions	停战、戒心与包围网
+2b78c2bb	Occupied land, war score and treaty terms	占据之地、战争分与和约条款
+be5cfd67	Truces, registration, Wariness, coalitions and rivals	停战、编户、戒心、包围网与宿敌

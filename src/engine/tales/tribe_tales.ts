@@ -9,8 +9,9 @@ import { active, alive, claim, endWar, type EventDef, facOf, hurtPct, largest, m
 import { auxOf, borders, isTribe, power, TR } from '../world/facts';
 import { neighbors } from '../world/map';
 import { vacate } from '../world/staff';
-import { genChar, kill, makeVassal } from '../people/life';
+import { genChar, kill } from '../people/life';
 import { spawnArmy } from '../realm/factions';
+import { makeVassal } from '../realm/liege';
 import { closeMart, lendable, lendTroops, raided, sendHome, softBorder, whyMart } from '../realm/tribe';
 
 export const chiefOf = (st: GameState, t: FacId) => char(st, st.facs[t]?.ruler)?.name ?? TRIBE[t].chief;

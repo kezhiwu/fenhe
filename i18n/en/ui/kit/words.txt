@@ -3,6 +3,8 @@
 f1d0d390	Living in the country	居于乡里
 99b5f662	General · {0}	主将 · {0}
 9ad6d6ae	Envoy to {0}	奉使{0}
+dfbe9a17	Runs the network in {0}	主持{0}眼线
+ed71ea69	Spy hunter	专司缉捕
 f466e376	Commandery seat	郡治
 67fa410e	County town	县城
 72807650	Tribal camp	部落

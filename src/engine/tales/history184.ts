@@ -6,7 +6,7 @@ import { armiesOf, keepArmies, moveArmy } from '../core/armies';
 import { initName, refreshName } from '../core/names';
 import type { County, FacId, GameState } from '../core/types';
 import { cheng } from '../core/units';
-import { char, countiesOf, county, log, rand, rel, size, turnOf as T, yearOf } from '../core/util';
+import { char, countiesOf, county, log, rand, rel, size, startWar, stopWar, turnOf as T, yearOf } from '../core/util';
 import { active, addMod, alive, anfu, claim, type EventDef, hurtPct, largest, tellWorld as say } from '../world/evkit';
 import { setOwner } from '../world/land';
 import { neighbors } from '../world/map';
@@ -49,12 +49,12 @@ function sendTo(st: GameState, f: FacId, target: string) {
 }
 function makeWar(st: GameState, a: FacId, b: FacId) {
   if (!alive(st, a) || !alive(st, b) || a === b) return;
-  const r = rel(st, a, b);
-  r.war = true; r.ally = false; r.since = st.turn; r.score = 0; r.opinion = Math.min(r.opinion, -50);
+  const r = startWar(st, a, b, { by: a });
+  r.opinion = Math.min(r.opinion, -50);
 }
 function endWar(st: GameState, a: FacId, b: FacId) {
   const r = rel(st, a, b);
-  r.war = false; r.score = 0;
+  stopWar(r);
 }
 const spec = (id: string, over: Partial<FacSpec> = {}): FacSpec => ({ ...S190().facs.find((x) => x.id === id)!, ...over });
 const dist = (a: County, b: County) => Math.hypot(a.lon - b.lon, a.lat - b.lat);
@@ -170,9 +170,9 @@ function partition(st: GameState) {
   // 外交：电脑势力之间按 190 年重来；玩家与各家的关系照旧
   for (const k of Object.keys(st.rels)) {
     const [a, b] = k.split('|');
-    if (keep(a) || keep(b)) { if (st.rels[k].war && st.facs[a]?.overlord === undefined && !(st.facs[a]?.rebel || st.facs[b]?.rebel)) st.rels[k].war = false; continue; }
+    if (keep(a) || keep(b)) { if (st.rels[k].war && st.facs[a]?.overlord === undefined && !(st.facs[a]?.rebel || st.facs[b]?.rebel)) stopWar(st.rels[k]); continue; }
     const r = st.rels[k];
-    r.war = false; r.ally = false; r.score = 0; r.truce = 0; r.opinion = Math.round(r.opinion / 3);
+    stopWar(r); r.ally = false; r.truce = 0; r.opinion = Math.round(r.opinion / 3);
   }
   for (const [a, b] of sc.wars) {
     if (!alive(st, a) || !alive(st, b)) continue;
@@ -313,7 +313,7 @@ export const HISTORY184: EventDef[] = [
         addMod(st, 'han', 'att+', '讨贼', 4);
         for (const a of armiesOf(st, f)) a.morale = Math.min(100, a.morale + 10);
       } else if (opt === 'hill') {
-        const r = rel(st, f, 'zhangyan'); r.ally = true; r.war = false; r.opinion = Math.max(r.opinion, 60);
+        const r = rel(st, f, 'zhangyan'); stopWar(r); r.ally = true; r.opinion = Math.max(r.opinion, 60);
         const a = largest(st, f); if (a) a.inf += 2;
         addBuff(st, F, 'x_taihang', '太行据险', { att: -0.1, def: 0.15, abroad: -0.2 }, 8);
         F.prestige = Math.max(0, F.prestige - 5);

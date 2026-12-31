@@ -405,7 +405,7 @@ bf63a746	Arjuna	阿周
 4267616a	Bhima	毗摩
 852a7d6d	Nara	那罗
 24c5ffec	Gautama	瞿昙
-2eb7182c	varman	跋摩
+2eb7182c	Varman	跋摩
 345afbf8	gupta	笈多
 31205b63	datta	达陀
 ead6bdf6	sena	森那

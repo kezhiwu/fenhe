@@ -5,7 +5,12 @@ import { county } from '../../engine/core/util';
 import { P } from '../../engine/world/map';
 import { f1 } from './geo';
 
-export type MapMode = 'owner' | 'dev' | 'order' | 'pop' | 'diplo' | 'wary' | 'supply' | 'trade';
+/** 图式：各画什么，见 modes.ts */
+export type MapMode =
+  | 'owner' | 'hold' | 'liege' | 'zhou' | 'terrain'
+  | 'diplo' | 'love' | 'wary' | 'might'
+  | 'order' | 'pop' | 'dev' | 'coin' | 'grain' | 'gov' | 'trade'
+  | 'fort' | 'levy' | 'supply' | 'sight';
 /** jun：选中整个郡，id 是郡治 */
 export type Sel = { kind: 'county' | 'jun' | 'army' | 'fac'; id: string } | null;
 

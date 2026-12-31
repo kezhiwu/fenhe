@@ -1,0 +1,43 @@
+0240a9ed	Does not march with its overlord, pays half its tribute, and cannot be absorbed for now	不随宗主出兵，贡赋减半，归并停顿
+24a79447	May rise at any time	随时可能举兵自立
+33eb2629	Pays no tribute and may raise more troops: Troop quota +{0}, Defense strength +{1}, garrisons +{2}. A bulwark cannot be [[annex|absorbed]].	免其贡赋，许其增兵：兵额 +{0}，防守战力 +{1}，城中守备 +{2}。立为藩屏者不能[[annex|归并]]。
+2f9b26d8	Pays {0} of its taxes as tribute each season.	每季以赋税的 {0} 为贡。
+f464bf54	Begin Absorption	着手归并
+de4c3303	Per season	每季
+c52aed4d	About {0} seasons	约{0}季可成
+f57e79e5	Total each season	每季合计
+52bb3a81	Stop the Absorption	中止归并
+66f7ba04	{0}% done	已成 {0}%
+dac6ec07	All progress is lost, and the work would have to begin again.	已办之事尽弃，日后须重新着手。
+07aa55dd	{0}; the absorption has stalled	{0}，归并停顿
+99c56690	about {0} seasons left	约余{0}季
+c1b8e95a	The overlord is no longer obeyed, and war begins at once. Other estranged vassals may rise too, and any realm that has promised backing sends troops.	不再奉其为宗主，两家随即开战。离心过深的其他附庸可能一同自立，许有外援者出兵相助。
+6b6a52a2	Strength against the overlord, with helpers	连同应援，军力为宗主之
+9e445d54	May follow	可能相从
+ee1b3666	Sends troops	出兵相助
+cc222326	Tribute each season	每季纳贡
+e72186b4	Signs of revolt	已有反状
+bacbf757	Reassure	抚慰
+9f1061bb	An envoy is sent with generous courtesies: Disaffection −{0}, Favor +{1}. The drop in Disaffection wears off season by season, and the same vassal can be reassured again after {2} seasons.	遣使存问，厚其礼数：离心 −{0}，好感 +{1}。离心所减逐季淡去，每家须隔{2}季方可再行。
+22f72021	We have promised backing	本方已许外援
+1704c582	Backed by {0}	{0}许以外援
+e3dcb851	Withdraw the Promise	收回前约
+ae09d34b	Favor −15	好感 −15
+57db2449	No more backing is promised, and our side need not march when it rises.	不再许其外援，其举兵之日本方不必出兵。
+e2d619d9	Promise Backing	暗许外援
+a3e62ac7	Coin and Grain are sent, with a promise that our troops will march on the day it rises. Its [[stray|Disaffection]] grows with our strength. If the promise leaks out, Favor with {0} falls by {1}, and it gains a just cause for war.	资以钱粮，约定其举兵自立之日，本方出兵相助。其[[stray|离心]]随本方军力上升。约定外泄，则{0}对本方好感 −{1}，并可以此为名宣战。
+6f43c309	Sow Disaffection	策动离心
+6d041048	Network −{0}	耗眼线 {0}
+273a62d2	Network {0}	眼线 {0}
+f392b9f1	The [[spy|network]] spreads rumors to turn it against its overlord: Disaffection +{0}, wearing off season by season. The same realm can be targeted again after {1} seasons.	借[[spy|眼线]]散布流言，使其疏远宗主：离心 +{0}，其后逐季淡去。同一家须隔{1}季方可再用。
+e69d3442	Our tribute each season	本方向其纳贡，每季
+162c0b9a	{0} secretly backs us	{0}暗许外援
+fe766422	Seek Backing	密结外援
+95979d97	A secret request for help: on the day we rise, the other side sends troops. It must have a quarrel with {0}.	暗中求援于对方，约定本方举兵自立之日，由其出兵相助。对方须与{0}有隙。
+c4c752fe	Vassal of	依附于
+4a01b378	{0} secretly backs us.	{0}暗许外援。
+98dd1745	Absorbed {0}%	归并 {0}%
+eb4b83f3	Click a vassal to set its tribute or reassure it. Those of long standing can be absorbed season by season.	点击其中一家，可更定贡赋、遣使抚慰，归附日久者可逐季归并。
+d8062881	Urge {0} to submit	劝{0}归附
+5c366af8	Willing	愿意
+5f3cea40	There are no independent minor realms nearby.	相邻地区无独立小势力。

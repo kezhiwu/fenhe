@@ -3,17 +3,17 @@ import { TRAITS as NATION } from '../../data/abroad/traits';
 import type { GameState } from '../../engine/core/types';
 import { hz, q } from '../../engine/core/units';
 import { ageOf, char, countiesOf, county, facName } from '../../engine/core/util';
-import { borders, RANK_NAME, rankTitle, seats } from '../../engine/world/facts';
+import { RANK_NAME, rankTitle } from '../../engine/world/facts';
 import { heirCandidates } from '../../engine/world/family';
 import { grandHave, grandOf, realmy } from '../../engine/world/spheres';
-import { annex, annexReqs, breakFree, makeVassal, rankUp, rankUpReqs, stateName, vassalAcceptance } from '../../engine/people/life';
+import { rankUp, rankUpReqs, stateName } from '../../engine/people/life';
 import { unifyNeed } from '../../engine/realm/closing';
-import { Bar, Seal } from '../kit/common';
+import { Bar } from '../kit/common';
 import { I } from '../kit/icons';
 import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
+import { LiegeCard } from '../panel/Liege';
 import { StrainCard } from '../panel/Strain';
-import { foreRows } from '../panel/Wary';
 import { Closings } from './Works';
 import { Fragment } from 'preact';
 
@@ -26,8 +26,6 @@ export function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; ac
   const kin = ruler ? heirCandidates(st, me, ruler.id) : [];
   const sons = st.chars.filter((c) => c.status === 'active' && c.fac === me && ruler && (c.father === ruler.id || c.adopted === ruler.id || (ruler.father && c.father === ruler.father)) && c.id !== ruler.id);
   const kids = ruler ? st.chars.filter((c) => c.status === 'unborn' && c.father === ruler.id && ageOf(st, c) >= 0) : []; // 还没出世的不算
-  const subs = Object.values(st.facs).filter((o) => o.alive && o.overlord === me);
-  const cands = Object.values(st.facs).filter((o) => o.alive && o.id !== me && !o.overlord && borders(st, me, o.id)).map((o) => ({ o, a: vassalAcceptance(st, me, o.id) }));
   const emp = st.flags.emperor;
   const mySeats = countiesOf(st, me).filter((c) => c.kind === 'seat' && c.id !== F.capital).sort((a, b) => b.pop - a.pop);
   const RANK_FX = ['', '钱、兵源 +5%，民心 +2，部下忠诚 +3', '钱、兵源再 +5%，民心 +2，忠诚 +3', '再进一级，并改元'];
@@ -69,13 +67,7 @@ export function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; ac
         <span>{emp === 'gone' ? '汉祚已绝。' : emp === me ? `汉帝在本方控制下（${county(st, String(st.flags.emperorAt ?? 'yingchuan')).name}）。` : emp ? `汉帝在${facName(st, emp)}控制下（${county(st, String(st.flags.emperorAt ?? 'yingchuan')).name}）。` : '汉帝下落不明。'}</span>
         {emp && emp !== 'gone' && emp !== me && <button class="mini" onClick={() => onCounty(String(st.flags.emperorAt ?? 'yingchuan'))}>查看{county(st, String(st.flags.emperorAt ?? 'yingchuan')).name}</button>}
       </div>
-      <div class="dcard" data-dc="vassal">
-        <b {...tip('vassal')}><I n="county" s={14} />附庸</b>
-        {F.overlord && <><span>依附于{facName(st, F.overlord)}。</span><button class="mini" onClick={() => act((s) => breakFree(s, me))} {...tip({ h: '举兵自立', b: '与宗主开战，摆脱附庸身份。' })}>举兵自立</button></>}
-        {subs.map((o) => { const why = annexReqs(st, me, o.id); return <span key={o.id}><a onClick={() => onFac(o.id)}>{o.name}</a>{`（${seats(st, o.id)} 郡）`}<button class="mini brush" disabled={!!why} onClick={() => act((s) => annex(s, me, o.id))} {...tip({ g: 'annex', why: why ? [why] : undefined, rows: foreRows(st, o.id, 'annex') })}>吞并</button></span>; })}
-        {!F.overlord && <div class="chips">{cands.map(({ o, a }) => <button key={o.id} class="chip btnchip" disabled={!a.ok} onClick={() => act((s) => makeVassal(s, me, o.id))} {...tip({ h: `劝${o.name}归附`, why: a.ok ? undefined : [a.why], ok: a.ok ? [a.why] : undefined, rows: foreRows(st, o.id, 'vassal'), g: 'vassal' })}><Seal st={st} f={o.id} s={11} />{`劝${o.name}归附`}<small>{a.ok ? '愿意' : '拒绝'}</small></button>)}</div>}
-        {!F.overlord && !cands.length && <span class="muted">相邻地区无独立小势力。</span>}
-      </div>
+      <LiegeCard st={st} act={act} onFac={onFac} />
       <div class="dcard" data-dc="capital">
         <b {...tip('move_capital')}><I n="home" s={14} />迁都</b>
         <span>治所：{county(st, F.capital).name}</span>

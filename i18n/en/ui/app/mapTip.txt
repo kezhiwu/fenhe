@@ -1,0 +1,62 @@
+89d2c2ac	{0} and others, {1} in all	{0}等{1}家
+c9d4f939	At war	交战
+4899b8d6	Vassals	附庸
+2a52ad14	Overlord	宗主
+cfa42415	Rivals	宿敌
+63897dcc	No wars, alliances or vassals.	与各方均无战事、盟约与附庸。
+5ee008c6	Homeland	故土
+71ab348b	Permanent	永久有效
+119a928c	Administrator	太守
+dc7a6eec	Politics	政事
+cf2e0219	Belongs to	原属
+65d8d0b2	Relations	邦交
+37c18413	Garrison	守备
+2a22f26d	Grade	等第
+711db82d	Governed	已治
+0cc7424c	Our side has no claim on this commandery.	本方对此郡没有宣称。
+bb15bdd4	Disaffection	离心
+9cc9e643	Neither an overlord nor vassals.	既无宗主，亦无附庸。
+2f56464d	Terrain	地形
+3ac470a7	Defender bonus	守方加成
+3ee4a95c	Lie of the land	地势
+b9479772	Battlefield width	战场宽度
+4d5e6927	{0} men a side	每方{0}人
+6f26deb5	Truce, {0} seasons left	停战，余{0}季
+38f81a46	Moving toward	渐趋
+954a3453	No realm is wary.	各方均无戒心。
+a0affd1b	Wariness does not apply. The court, rebels, vassals and the tribes beyond the Wall are all exempt.	不计戒心。朝廷、叛军、附庸与塞外部族均属此类。
+b7f878e7	Wariness	戒心
+15043d66	Balance of strength	军力对比
+ae9a7fc4	Troops	兵力
+173a30ac	Cities	城池
+fcc337b1	No Administrator	太守空缺
+5e2c9865	The commandery seat is not in our hands, so no Administrator can be appointed	郡治不在手中，无法任命太守
+8f7ad950	Specialty	特产
+8e4b902c	Price	行情
+2c2c4b57	This place has no specialty.	此地没有特产。
+36b31c71	Attacker	攻方
+dc16edb3	Siege	围城
+9f346589	Next assault	下次攻城
+86230d52	In {0} days	{0}日后
+574cd4fb	Today	今日
+fe3e21d6	Not our land.	非本方之地。
+1f4bc6c1	Under siege; no troops can be raised	城被围，不能征兵
+c84a9d44	Can raise this season	本季可征
+87be3f5a	{0} men	{0}人
+8ae9e4ef	Limit each season	每季上限
+af5bd2a9	Our supply lines do not reach this place.	本方粮道不及此地。
+ee1c0d24	Troops here	驻军
+3d7fb988	Supply line raided	粮道被劫
+678622ac	Network	眼线
+695b0b5c	Not yet scouted; garrison unknown	斥候未至，驻军不明
+52969aa6	No army is stationed here.	此地无军团驻扎。
+c7b6f122	Masterless land.	无主之地。
+660dafc1	Too far away; no envoys have been exchanged.	相距过远，尚未通使。
+c8909511	{0} armies	{0}支军团
+92bcbf71	Total	合计
+dc89dbfe	Morale	士气
+dd7be3bb	Standing Order	军令
+bdb32119	Hold fast	固守
+8d127ad9	Assaulting {0}	正攻{0}
+7a56c6a9	Attack	进攻
+59446786	Move	移往

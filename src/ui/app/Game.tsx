@@ -11,7 +11,8 @@ import { dueEvent, dueEvents } from '../../engine/tales/pace';
 import type { LessonId } from '../../engine/game/teach';
 import { useEsc } from '../kit/esc';
 import { Help } from '../kit/Help';
-import { tip, TipLayer } from '../kit/tip';
+import { STAGE } from '../kit/stage';
+import { tip, tipFrom, TipLayer } from '../kit/tip';
 import { warm } from '../scene/battle/stage';
 import { sfx, type Sfx } from '../sound/audio';
 import { councilOn } from '../state/Prefs';
@@ -19,21 +20,23 @@ import { type Clock, type Toast, useClock } from '../state/clock';
 import { type ActFn, order } from '../state/live';
 import { autosave, loadSave, loadTeach, onTrouble, prevSeason } from '../state/saves';
 import { MapView } from '../map/MapView';
+import { useSurvey } from '../map/survey';
 import { armyTargets } from '../panel/Army';
 import { GROUPS, SHEET_NAME } from '../sheet/list';
 import { Coach } from '../teach/Coach';
 import { LessonList } from '../teach/List';
 import type { TeachUI } from '../teach/kit';
-import { AlertBar } from './AlertBar';
+import { AlertBar, Wars } from './AlertBar';
 import { ClockBar, Toasts } from './ClockBar';
 import { FarBar } from './FarBar';
-import { MapModes } from './MapModes';
+import { HOT, MapModes } from './MapModes';
 import { Outline } from './Outline';
 import { Pause } from './Pause';
 import { SaveBook } from './SaveBook';
 import { TopBar } from './TopBar';
 import { SidePanel, Windows } from './Windows';
 import { busy, type DeskCtl, useDesk } from './desk';
+import { armyTip, placeTip } from './mapTip';
 import { useMood } from './mood';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 
@@ -106,7 +109,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
     return () => onTrouble(null);
   }, []);
   useEffect(() => { const id = window.setTimeout(warm, 3000); return () => clearTimeout(id); }, []); // 战况要用的小人图集，趁空先载好
-  useKeys(clock, held || !!ev);
+  useKeys(clock, held || !!ev, (k) => { const m = HOT.get(k); if (m) desk.view(m === desk.mode ? 'owner' : m); });
   useMood(st);
   useEffect(() => { if (ev) sfx('event', 1.1); }, [ev?.id]);
 
@@ -119,14 +122,18 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
   if (import.meta.env.DEV) Object.assign(window, { __desk: { desk, clock, st } });
   const live = clock.run && !held && !ev; // 日子正在走
   const shown = !!ev && fold !== ev.id; // 待决事件的窗开着
+  const S = useSurvey(st, desk.mode, sel, live);
+  tipFrom('map', (el) => placeTip(st, S.mode, S.eye, el.getAttribute('data-id')!), true);
+  tipFrom('unit', (el) => armyTip(st, el.getAttribute('data-aid')!));
   return (
     <div class="game">
       <TopBar st={st} desk={desk} live={live} />
-      <MapView st={st} mode={desk.mode} sel={sel} targets={targets} path={mine && path ? [mine.loc, ...path] : null} focus={desk.focus} inset={{ l, r }}
+      <MapView st={st} S={S} only={desk.only} sel={sel} targets={targets} path={mine && path ? [mine.loc, ...path] : null} focus={desk.focus} inset={{ l, r }}
         onCounty={onCounty} onArmy={(id) => desk.pick({ kind: 'army', id })} onBlank={() => desk.pick(null)} pops={clock.pops} live={live} />
       {!farTo && <Toasts c={clock} hide={shown || !!war || !!desk.scroll || desk.counsel !== null} stay={/^(time|home)$/.test(st.tutorial?.id ?? '')} up={!!sel} onGo={(t) => follow(st, desk, t)} />}
       <AlertBar st={st} run={live} left={l + 8} onJump={desk.jump} />
-      <MapModes desk={desk} right={r + 8} />
+      <Wars st={st} right={r + 8} onJump={desk.jump} />
+      <MapModes st={st} desk={desk} S={S} left={l} right={r} quiet={!!farTo || !!sheet} />
       <Outline st={st} desk={desk} />
       <SidePanel st={st} desk={desk} act={act} />
       <div class="groups" style={{ left: `${l + 8}px` }}>
@@ -135,7 +142,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
           return <button key={g.id} data-tut={'grp-' + g.id} data-sfx="page" class={'grp' + (on ? ' on' : '')} onClick={() => desk.page(on ? null : (desk.last[g.id] ?? g.tabs[0]))} {...tip({ h: g.name, b: g.tabs.map((t) => SHEET_NAME[t]).join('、') })}><b>{g.ch}</b><span>{g.name}</span></button>;
         })}
       </div>
-      {!sheet && <ClockBar c={clock} wait={ev ? `${dueEvents(st).length} 件待决` : null} onWait={ev && !shown ? () => set({ fold: '' }) : undefined} right={r + 10} over={!!st.over} />}
+      {!sheet && <ClockBar c={clock} wait={ev ? `${dueEvents(st).length} 件待决` : null} onWait={ev && !shown ? () => set({ fold: '' }) : undefined} right={r + 10} over={!!st.over} slim={STAGE.w - l - r < 290} />}
       {farTo && path && mine && !sheet && !ev && <FarBar st={st} army={mine} to={farTo} path={path} act={act} desk={desk} left={l + 8} right={r + 8} />}
       <Windows st={st} desk={desk} act={act} ev={ev} l={desk.outline ? LEFT : 56} r={r} onCouncil={onCouncil} onBack={prev ? goBack : undefined} onRestart={onRestart} />
       {desk.menu && <Pause st={st} desk={desk} act={act} prev={prev} onBack={goBack} onQuit={onQuit} onRestart={onRestart} onLesson={onLesson} />}
@@ -163,21 +170,22 @@ function follow(st: GameState, desk: DeskCtl, t: Toast) {
 /** 教程眼里的界面：此刻停在哪一页、开着哪扇窗 */
 const teachView = (d: DeskCtl, c: Clock, ev: string | null, far: string | null): TeachUI => ({
   sel: d.sel, sheet: d.sheet, res: d.res, who: d.who, wed: d.wed, menu: d.menu, help: !!d.help, book: d.book, report: d.report,
-  counsel: d.counsel !== null, paper: !!d.paper, war: !!d.war, scroll: !!d.scroll, ev, fold: !!ev && d.fold === ev,
+  counsel: d.counsel !== null, paper: !!d.paper, war: !!d.war, scroll: !!d.scroll, declare: d.declare, parley: d.parley, ev, fold: !!ev && d.fold === ev,
   mode: d.mode, modeOpen: d.modeOpen, outline: d.outline, far, run: c.run, v: c.v, skip: c.skip,
 });
 
-/** 键盘：空格走停，1–4 换速度，N 跑到下一件事 */
-function useKeys(clock: Clock, off: boolean) {
-  const now = useRef({ clock, off });
-  now.current = { clock, off };
+/** 键盘：空格走停，1–4 换速度，N 跑到下一件事，Q 到 P 换图式 */
+function useKeys(clock: Clock, off: boolean, onLetter: (k: string) => void) {
+  const now = useRef({ clock, off, onLetter });
+  now.current = { clock, off, onLetter };
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
-      const { clock: c, off } = now.current;
+      const { clock: c, off, onLetter } = now.current;
       if (off || e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement)?.tagName === 'INPUT') return;
       if (e.code === 'Space') { e.preventDefault(); c.setRun(!c.run); }
       else if (e.key >= '1' && e.key <= '4') c.setV(Number(e.key) - 1);
       else if (e.key === 'n' || e.key === 'N') c.setSkip();
+      else if (e.code.startsWith('Key') && !e.repeat) onLetter(e.code.slice(3));
     };
     // 鼠标、手指点过的按钮不留焦点，免得随后按空格又点它一次；用 Tab 键选中的照旧
     const loose = (e: MouseEvent) => { if (e.detail && document.activeElement instanceof HTMLButtonElement) document.activeElement.blur(); };

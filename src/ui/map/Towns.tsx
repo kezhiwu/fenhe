@@ -10,6 +10,7 @@ import { IconPath } from '../kit/icons';
 import { type Chunk, chunk, f1 } from './geo';
 import { lbl, Seg } from './parts';
 import { layoutRealms } from './realm';
+import { type Survey, tagOf } from './survey';
 
 const shortName = (n: string) => n === '河南尹' ? '河南' : n.length > 2 && n.endsWith('郡') ? n.slice(0, -1) : n;
 const INK = '#1E1A16', LIGHT = '#F4ECDA';
@@ -93,16 +94,19 @@ export function Towns({ st, trade }: { st: GameState; trade: boolean }) {
   </>;
 }
 
-/** 势力名（P 社式的大字国名）：按地盘形状排布，互相不压字，见 realm.ts。地盘不变就不重排 */
-export function Realms({ st }: { st: GameState }) {
+/** 势力名（P 社式的大字国名）：按地盘形状排布，互相不压字，见 realm.ts。地盘不变就不重排。
+ *  拉远了看，好感、戒心这类一家一个的数写在名字底下 */
+export function Realms({ st, S }: { st: GameState; S: Survey }) {
   const key = Object.values(st.facs).map((F) => (F.alive ? F.name : '')).join() + st.counties.map((c) => c.owner).join();
-  return useMemo(() => <>{chunk(layoutRealms(st), (r) => r.x).map((sg) => (
+  const segs = useMemo(() => chunk(layoutRealms(st), (r) => r.x), [key]), tags = segs.map((sg) => sg.it.map((r) => tagOf(st, S, r.fac) ?? ''));
+  return useMemo(() => <>{segs.map((sg, k) => (
     <Seg key={'rl' + sg.k} x0={Math.min(...sg.it.map((r) => r.x - r.w / 2))} x1={Math.max(...sg.it.map((r) => r.x + r.w / 2))}>
-      {sg.it.map((r) => (
+      {sg.it.map((r, i) => (
         <g key={r.id} class={'m-rl ' + r.hide.map((i) => 'rz' + i).join(' ')} transform={`translate(${f1(r.x)} ${f1(r.y)}) rotate(${r.ang.toFixed(1)})`}>
           <text class="m-realm" text-anchor="middle" dy=".36em" x={f1((r.sp * r.fs) / 2)} style={`font-size:${f1(r.fs)}px;letter-spacing:${r.sp.toFixed(2)}em;stroke-width:${f1(Math.max(0.6, r.fs * 0.09))}px`}>{r.name}</text>
+          {tags[k][i] && <text class="m-tag m-far-only" text-anchor="middle" y={f1(r.fs * 1.02)} style={`font-size:${f1(r.fs * 0.56)}px;stroke-width:${f1(Math.max(0.6, r.fs * 0.09))}px`}>{tags[k][i]}</text>}
         </g>
       ))}
     </Seg>
-  ))}</>, [key]);
+  ))}</>, [segs, tags.join()]);
 }

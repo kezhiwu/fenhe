@@ -18,7 +18,7 @@ export const KIND: Record<Kind, { c: string; e: [string, string]; n: string; b: 
   终: { c: '#8A6420', e: ['F', 'Ending'], n: '结局任务', b: '分为路线结局与最终结局两类。' },
 };
 export const TYPE: Record<Exclude<Gift, ''>, { n: string; c: string; ch: string; e: string; b: string }> = {
-  宣称: { n: '永久宣称', c: '#2F6B3A', ch: '宣', e: 'Claim', b: '获得指定郡国的宣称，据此宣战不损大义，且不会过期。' },
+  宣称: { n: '永久宣称', c: '#2F6B3A', ch: '宣', e: 'Claim', b: '获得指定郡国的宣称，据此宣战不损大义，取得后编户快一倍，且不会过期。' },
   永久: { n: '永久修正', c: '#8A6420', ch: '永', e: 'Permanent', b: '永久生效的国家修正。' },
   限时: { n: '限时修正', c: '#35566F', ch: '限', e: 'Timed', b: '在限定年数内生效的国家修正。' },
   解锁: { n: '解锁', c: '#5B4A63', ch: '解', e: 'Unlock', b: '开放兵种、官职、行动、方略或后续任务。' },

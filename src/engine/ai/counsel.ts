@@ -2,7 +2,7 @@
 // 采纳当即见效，献策者忠诚上升；驳回则忠诚下降，接连驳回三次，他会心灰意冷、几季不再开口。
 // 只给玩家；不采纳也不驳回，到季末作罢，不罚。
 import { addArmy, armiesAt } from '../core/armies';
-import { RULES as R } from '../core/rules';
+import { RULES as R, SPY } from '../core/rules';
 import type { Work } from '../core/steps';
 import type { Character, Counsel, CounselKind, FacId, GameState } from '../core/types';
 import { atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, idleOf, log, postsOf, rand, rel, scoreOf, size, tale } from '../core/util';
@@ -13,7 +13,9 @@ import { join } from '../world/staff';
 import { buildOptions, enqueue } from '../econ/build';
 import { COURT, feast, feastCost, kinAcceptance } from '../people/court';
 import { defect, setGovernor } from '../people/posts';
-import { allyAcceptance, casusBelli, makeAlliance, makePeace, peaceAcceptance, schemeChance } from '../realm/diplo';
+import { casusBelli } from '../realm/cause';
+import { allyAcceptance, makeAlliance, peaceAcceptance, schemeChance } from '../realm/diplo';
+import { applyTerms, fairTerms, termText } from '../realm/peace';
 
 export const COUNSEL = {
   adoptLoy: 4, // 采纳：献策者忠诚
@@ -303,8 +305,9 @@ export function counselText(st: GameState, i = 0) {
     say = `${facName(st, c.t)}与本方同与${facName(st, c.x!)}为敌。建议遣使厚赠，结为同盟，相互支援。`;
     adopt = [`钱 −${c.cost}，${facName(st, c.t)}好感 +25`, '好感足够时立即结盟', up];
   } else if (c.k === 'peace') {
-    say = `连年征战，士卒疲敝，${facName(st, c.t)}亦有意罢兵。建议暂且议和，休养生息。`;
-    adopt = [`与${facName(st, c.t)}议和，不割地不赔款`, up];
+    const terms = fairTerms(st, st.player, c.t) ?? [];
+    say = `连年征战，士卒疲敝，${facName(st, c.t)}亦有意罢兵。建议就此议和，休养生息。`;
+    adopt = [...(terms.length ? terms.map((t) => termText(st, t, t.by === c.t ? st.player : c.t)) : ['不割地，不赔款']), `与${facName(st, c.t)}停战，未写入和约的占据之地各归旧主`, up];
   } else if (c.k === 'calm') {
     const n = county(st, c.t).name;
     say = `${n}民心浮动，有生乱之虞。建议遣官抚慰，并免除一年赋役。`;
@@ -328,7 +331,7 @@ export function counselText(st: GameState, i = 0) {
   } else if (c.k === 'strike') {
     const n = county(st, c.t);
     say = `四境无事，可图进取。${facName(st, n.owner)}兵力较弱、民心不附，${n.name}与本方疆界相错，取之则边境可固。建议先宣告其地归属，再行出兵。`;
-    adopt = [`钱 −${c.cost}`, `获得名义“宣称其地”：日后向${facName(st, n.owner)}宣战不损大义`, '征兵花钱 −15%（8 季）', up];
+    adopt = [`钱 −${c.cost}`, `宣称${n.junName}，十年有效：向${facName(st, n.owner)}宣战不损大义`, '征兵花钱 −15%（8 季）', up];
   } else if (c.k === 'works') {
     say = '府库充盈，存钱甚多。建议兴修水利、修治道路，以利民生。';
     adopt = [`钱 −${c.cost}`, '各郡民心 +4、人口增长 +20%、钱 +10%（12 季）', up];
@@ -395,7 +398,8 @@ export function adoptCounsel(st: GameState, i = 0) {
     if (allyAcceptance(st, c.t, f).ok) makeAlliance(st, f, c.t);
     else log(st, `遣使厚赠${facName(st, c.t)}，结好未成`);
   } else if (c.k === 'peace') {
-    if (atWar(st, f, c.t)) makePeace(st, f, c.t);
+    const terms = fairTerms(st, f, c.t);
+    if (terms) applyTerms(st, f, c.t, terms); else log(st, `${facName(st, c.t)}已无意罢兵，议和未成`);
   } else if (c.k === 'calm') {
     const k = county(st, c.t);
     F.coin -= c.cost ?? 0;
@@ -422,7 +426,7 @@ export function adoptCounsel(st: GameState, i = 0) {
   } else if (c.k === 'strike') {
     const k = county(st, c.t);
     F.coin -= c.cost ?? 0;
-    if (!(F.claims ??= []).includes(k.jun)) F.claims.push(k.jun);
+    (F.forged ??= {})[k.jun] = st.turn + SPY.claimFor;
     addBuff(st, F, 'counsel_strike', '整军经武', { recruit: -0.15 }, 8);
     log(st, `采纳${by.name}之策，宣称${k.name}本为本方故土`);
   } else if (c.k === 'works') {

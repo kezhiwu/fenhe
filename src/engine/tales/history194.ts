@@ -10,8 +10,9 @@ import { active, alive, anfu, claim, endWar, type EventDef, hurtPct, inZhou, lar
 import { neighbors } from '../world/map';
 import { addBuff } from '../world/mods';
 import { seize } from '../world/staff';
-import { genChar, kill, makeVassal } from '../people/life';
+import { genChar, kill } from '../people/life';
 import { breakUp, enlist, junOf, raise, spawnArmy, transfer } from '../realm/factions';
+import { makeVassal } from '../realm/liege';
 
 const early = (st: GameState) => st.scenario === '184' || st.scenario === '190';
 const within = (st: GameState, a: number, b: number) => early(st) && st.turn >= a && st.turn <= b;

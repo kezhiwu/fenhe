@@ -3,7 +3,7 @@
 import { TRIBE } from '../../data/tribes';
 import { armyById } from '../core/armies';
 import type { BattleReport, Character, FacId, GameEvent, GameState } from '../core/types';
-import { ageOf, atWar, char, countiesOf, county, elapsed, facName, hasTrait, log, manOf, rand, rel, tale } from '../core/util';
+import { ageOf, atWar, char, countiesOf, county, elapsed, facName, hasTrait, log, manOf, rand, rel, stopWar, tale } from '../core/util';
 import { alive, type EventDef } from '../world/evkit';
 import { apart, borders } from '../world/facts';
 import { isF, mainWife, wivesOf } from '../world/family';
@@ -233,7 +233,7 @@ export const PEOPLE_HOME: EventDef[] = [
       const w = of(st, ev, 'w'), o = String(ev.data!.o), R0 = lordOf(st, f), F = st.facs[f], r = rel(st, f, o);
       if (!w) return;
       st.flags[`hm_qin_${w.id}`] = st.turn;
-      if (opt === 'he') { r.war = false; r.score = 0; r.truce = Math.max(r.truce, 4); for (const a of st.armies) if ((a.fac === f && a.order.k === 'attack' && county(st, a.order.to).owner === o) || (a.fac === o && a.order.k === 'attack' && county(st, a.order.to).owner === f)) a.order = { k: 'hold' }; F.prestige = Math.max(0, F.prestige - 10); const E = F.estates?.jiangmen; if (E) E.app -= 6; feel(st, w, R0, 30, '主公为其停战', true); log(st, `${R0.name}因${w.name}之故，与${facName(st, o)}停战`); }
+      if (opt === 'he') { stopWar(r); r.truce = Math.max(r.truce, 4); for (const a of st.armies) if ((a.fac === f && a.order.k === 'attack' && county(st, a.order.to).owner === o) || (a.fac === o && a.order.k === 'attack' && county(st, a.order.to).owner === f)) a.order = { k: 'hold' }; F.prestige = Math.max(0, F.prestige - 10); const E = F.estates?.jiangmen; if (E) E.app -= 6; feel(st, w, R0, 30, '主公为其停战', true); log(st, `${R0.name}因${w.name}之故，与${facName(st, o)}停战`); }
       else if (opt === 'bao') feel(st, w, R0, 12, '承诺保全家人');
       else if (opt === 'gui') { part(st, w, '因两家交战送归娘家'); r.opinion = Math.min(100, r.opinion + 15); log(st, `${w.name}返回娘家`); }
       else feel(st, w, R0, -25, '不顾其家人安危', true);

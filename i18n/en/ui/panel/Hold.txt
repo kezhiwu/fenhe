@@ -1,0 +1,22 @@
+d6825ede	formerly of {0}	原属{0}
+dd33510d	Taxes, Grain, Learning	赋税、粮、学识
+65bbd530	Recruitment, construction	征兵、营建
+8b468ea2	Not possible	不可
+33c4ddc1	Until a treaty is made, the land still belongs to its owner in name. Places named in the treaty pass to the occupier; the rest go back.	和约议定之前，名分仍属原主。写入和约者归占据一方，其余各归旧主。
+b8327717	{0} done, about {1} seasons left	已办 {0}，约{1}季后完成
+5e239324	{0}, {1} each season	{0}，每季 {1}
+17c72944	At 100, about {0} people rise. If the garrison is smaller than that, {1}.	满 100 即起事，约{0}人。驻军不及此数，则{1}。
+9b956233	the place breaks away	此地脱离治下
+2c7bdc14	the place returns to {0}	此地复归{0}
+f6a92ae0	Registered {0}	编户 {0}
+a1c49b15	Occupied land, owned by {0}	占据之地，原属{0}
+42bb241e	about {0} seasons	约{0}季
+03b80295	As usual	照办
+b455366c	{0}; officials can handle {1}	{0}，官吏可理 {1}
+d3cc6d5a	Support everywhere −{0}	各地民心 −{0}
+f5f112f0	{0} being registered	编户{0}处
+e3e4a329	Speed {0}	进度 {0}
+80b4dedd	Registration is faster everywhere. It costs more Prestige, and Coin in proportion to the taxes of each city.	各地编户加快，名望耗费随之增加，另按各城赋税付钱。
+9017c5bc	Registration is slower everywhere and costs less Prestige.	各地编户放慢，名望耗费随之减少。
+247ea0e6	The usual pace of registration.	编户的寻常办法。
+11c8e564	−{0} each season	每季 −{0}

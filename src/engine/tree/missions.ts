@@ -88,7 +88,7 @@ export function rewardLines(r: Reward): string[] {
   if (r.chars?.length) out.push(`人物来投：${r.chars.map(charName).join('、')}`);
   if (r.free) out.push(`在野名士${'〇一二三四五六七八九十'[Math.min(10, r.free)]}人来投`);
   if (r.army) out.push(`精兵：${r.army.name}（${[r.army.inf && `${r.army.inf}营步卒`, r.army.arc && `${r.army.arc}营弓弩手`, r.army.cav && `${r.army.cav}营骑`].filter(Boolean).join('、')}）`);
-  if (r.claims?.length) out.push(`宣称 ${r.claims.length} 郡：${r.claims.slice(0, 4).map(cname).join('、')}${r.claims.length > 4 ? '等' : ''}（宣战有名，攻下即为故地）`);
+  if (r.claims?.length) out.push(`宣称 ${r.claims.length} 郡：${r.claims.slice(0, 4).map(cname).join('、')}${r.claims.length > 4 ? '等' : ''}（宣战有名，编户快一倍）`);
   if (r.land?.length) out.push(`宣称${r.land.map(cname).join('、')}，两年内当地招抚更易成功`);
   if (r.order) out.push(`各郡民心 ${r.order > 0 ? '+' : '−'}${Math.abs(r.order)}`);
   if (r.text) out.push(r.text);

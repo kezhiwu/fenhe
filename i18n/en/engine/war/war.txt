@@ -21,8 +21,11 @@ f244015f	Encircled	围困
 c37d8935	{0} defeated {2} at {1}; {3} broke out and escaped	{0}于{1}击败{2}，{3}突围走脱
 22e04e5f	{0} slew {2} on the field at {1}	{0}于{1}阵斩{2}
 f26ed6e2	Fell in battle	阵亡
-cc0ff9c7	{0} took {1}{2}	{0}攻下{1}{2}
 b376d6de	 (formerly of {0})	（原属{0}）
+60e3cf29	{0} retakes {1}	{0}收复{1}
+499bc3db	{0} takes {1} and returns it to {2}	{0}攻下{1}，交还{2}
+df831636	{0} occupied {1}{2}	{0}占据{1}{2}
+cc0ff9c7	{0} took {1}{2}	{0}攻下{1}{2}
 d171ef49	{0} moved its seat to {1}	{0}迁治所于{1}
 a70384f5	{0} was defeated and taken by {1}	{0}兵败被{1}所擒
 6ba0a2a0	The house of {0} has fallen	{0}势力覆灭

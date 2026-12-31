@@ -6,9 +6,10 @@ import { atWar, char, county, log, rel } from '../core/util';
 import { nameOf, realmName } from '../world/goals';
 import { addBuff, type Mods } from '../world/mods';
 import { join } from '../world/staff';
-import { breakFree, debut, kill } from '../people/life';
+import { debut, kill } from '../people/life';
 import { declareWar, makePeace } from '../realm/diplo';
 import { transfer } from '../realm/factions';
+import { breakFree } from '../realm/liege';
 import type { Reward } from './missions';
 
 const siteName = (id: string) => SITE_BY_ID.get(id)?.name ?? id;
@@ -47,7 +48,7 @@ export function rewardOf(src: string): Reward {
     else if (tok[1] === ':') {
       const [a, v] = rest.slice(1).split(':');
       if (k === 'W') { lines.push(() => `与${realmName(a)}开战`); fns.push((st, f) => { if (st.facs[a]?.alive && !atWar(st, f, a)) declareWar(st, f, a); }); }
-      else if (k === 'T') { lines.push(() => `与${realmName(a)}停战`); fns.push((st, f) => { if (!st.facs[a]?.alive) return; if (atWar(st, f, a)) makePeace(st, f, a); rel(st, f, a).truce = Math.max(rel(st, f, a).truce, 12); }); }
+      else if (k === 'T') { lines.push(() => `与${realmName(a)}停战`); fns.push((st, f) => { if (!st.facs[a]?.alive) return; if (atWar(st, f, a)) makePeace(st, f, a, { keep: () => true }); rel(st, f, a).truce = Math.max(rel(st, f, a).truce, 12); }); }
       else if (k === 'Q') { lines.push(() => `${realmName(a)}好感 ${signed(Number(v))}`); fns.push((st, f) => { if (st.facs[a]?.alive) { const x = rel(st, f, a); x.opinion = Math.max(-100, Math.min(100, x.opinion + Number(v))); } }); }
       else if (k === 'X') { lines.push(() => `${siteName(a)}脱离治下`); fns.push((st, f) => { const c = county(st, a); if (c.owner === f && c.id !== st.facs[f].capital) { transfer(st, a, 'none'); c.core = 'none'; } }); }
       else if (k === 'Y') { lines.push(() => `${siteName(a)}来归`); fns.push((st, f) => { if (county(st, a).owner === 'none') transfer(st, a, f); }); }

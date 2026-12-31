@@ -9,6 +9,18 @@ d8d967c1	When three realms reach a [[wary|Wariness]] of 50, they may form a [[ne
 c8a69b8b	Leader	盟主
 f13416f7	Internal strain {0}	内忧 {0}
 5a238b6c	[[strain|Internal strain]] is high. Distant commanderies will withhold taxes, and frontier generals may break away. A [[feng|fief]] can be granted under Decisions.	[[strain|内忧]]过深，边远郡县将截留赋税，外镇将领可能据地自立。可于决议中[[feng|分封]]一方。
+e54ef2a4	{0} Shows Signs of Revolt	{0}已有反状
+c4017ce5	{0} Vassals Estranged	{0}家附庸离心
+793936e9	{0} Is Estranged	{0}离心
+b4a8631f	Vassals with [[stray|Disaffection]] of 50 or more do not march with us, pay half their tribute and may rise. Lighter [[dues|tribute]] or an envoy to reassure them will lower it.	[[stray|离心]]满 50 的附庸不随本方出兵，贡赋减半，并可能举兵自立。可减轻[[dues|贡赋]]或遣使抚慰。
+2b6cc1fe	Disaffection {0}	离心 {0}
+e06a5be7	Absorption of {0} Has Stalled	归并{0}一事停顿
+4efbf154	See [[annex|Absorption]].	见[[annex|归并]]。
+5030edfd	{0} near revolt	{0}将生民变
+c394aaae	The people rise at 100. More troops, relief and an able administrator can all calm them. See [[riot|Unrest]].	满 100 即起事。增派驻军、赈济百姓、任命太守均可平息。见[[riot|民变]]。
+6b457ed0	Unrest {0}	民变 {0}
+27251147	There are too few officials to go around: Support falls everywhere and internal strain rises. Further conquest is best delayed until registration is complete. See [[glut|Ungoverned land]].	官吏不敷分派，各地民心下降，内忧上升。编户完成之前，宜暂缓取地。见[[glut|未治之地]]。
+32ae926b	Support everywhere	各地民心
 ed2a458a	{0} Advises	{0}献策
 cc863f91	{0} has submitted a proposal for decision.	{0}提出一项建议，待裁定。
 7783a070	Standing order: take {0}	军令：攻取{0}
@@ -38,6 +50,14 @@ a53d75c7	 and others ({0} in all)	等{0}处
 007c430e	Host's trust {0}. Tap to see whether taking leave, independence or supplanting the host is possible.	宾主之谊 {0}。点击查看可否辞行、自立或反客为主。
 93a8c2de	May rise to {0}	可进位为{0}
 3ef71be7	See [[rank|Rank]].	见[[rank|爵位]]。
+902ba2c5	A claim on {0} is possible	可宣称{0}
+fb1826b2	The network is deep enough to [[forge|fabricate a claim]] and give a war its [[cb|just cause]].	眼线已足，可[[forge|造作名目]]，以为[[cb|出师之名]]。
+4b53c245	The claim on {0} will soon lapse	宣称{0}的名目将满
+ed42ff95	A [[forge|fabricated]] claim holds for ten years and must then be made anew.	[[forge|造作]]的名目十年有效，逾期须重新造作。
+e8801205	{0} seasons left	余{0}季
+1a25779e	No rival named	尚未认定宿敌
+75c7780e	Up to three [[rival|rivals]] can be named. Prevailing over them brings [[vigor|Ascendancy]], but Favor with them is hard to mend.	可认定至多三家[[rival|宿敌]]。压过宿敌可得[[vigor|声势]]，但双方好感难以恢复。
+bcc6cdad	Strength {0}% of ours	军力为本方 {0}%
 980f35a1	The treasury is full: a great work is possible	府库充盈，可兴大役
 8dae4b19	See [[works|Great Works]].	见[[works|国之大役]]。
 2b31afe2	The book may be closed: {0}	可以收官：{0}

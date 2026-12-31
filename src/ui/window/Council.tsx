@@ -1,41 +1,18 @@
 // 战前军议：大仗开打前定打法
 import { useState } from 'preact/hooks';
-import type { ComponentChildren } from 'preact';
 import { EN } from '../../i18n/lang';
-import { initial } from '../../i18n/tr';
 import type { Council } from '../../engine/core/beat';
 import { TERRAIN } from '../../engine/core/content';
-import type { Character, GameState } from '../../engine/core/types';
+import type { GameState } from '../../engine/core/types';
 import { cheng, hz, men, sgn, tx } from '../../engine/core/units';
-import { county, dateOf, facName, SEASONS } from '../../engine/core/util';
+import { county, dateOf, SEASONS } from '../../engine/core/util';
 import { advise, councilCtx, foresee, leanings, odds, TAC, type TacId, tacsOf, TACTICS } from '../../engine/war/tactics';
 import { cityArt, cityUrl } from '../art/cityart';
-import { Portrait } from '../kit/Face';
 import { useFit, Win } from '../kit/Win';
-import { Seal } from '../kit/common';
 import { sfx } from '../sound/audio';
 import { setCouncil } from '../state/Prefs';
 import { monthDay } from '../state/clock';
-
-/** 题头：战地作底，两边主将的半身像分列左右，中间写地名和形势 */
-function Versus({ st, src, title, sub, tools, l, r, children }: { st: GameState; src: string; title: string; sub: ComponentChildren; tools?: ComponentChildren; l: Camp; r: Camp; children?: ComponentChildren }) {
-  const camp = (c: Camp, tag: string, cls: string) => (
-    <div class={'vs-c ' + cls + (c.own ? ' ours' : '')}>
-      <div class="vs-p">{c.gen ? <Portrait st={st} ch={c.gen} /> : <span class="vs-no">{initial(facName(st, c.fac))}</span>}<i>{tag}</i></div>
-      <div class="vs-t"><b>{c.gen?.name ?? '守备'}</b><span><Seal st={st} f={c.fac} s={11} />{`${men(c.n)}人`}</span><small>{c.note}</small></div>
-    </div>
-  );
-  return (
-    <header class="vs" data-grip>
-      <img class="vs-bg" src={src} alt="" draggable={false} onError={(e) => { e.currentTarget.style.display = 'none'; }} />
-      {camp(l, '攻', 'l')}
-      <div class="vs-m"><h2 style={EN ? undefined : { fontSize: `${Math.max(13, Math.min(25, Math.floor(200 / [...title].length)))}px` }}>{title}</h2><small>{sub}</small>{children}</div>
-      {camp(r, '守', 'r')}
-      {tools && <div class="bn-tools">{tools}</div>}
-    </header>
-  );
-}
-interface Camp { gen?: Character; fac: string; n: number; own: boolean; note: ComponentChildren }
+import { Versus } from './Versus';
 
 export function CouncilModal({ st, k, n, of, l, r, onDone }: { st: GameState; l: number; r: number; k: Council; n: number; of: number; onDone: (t: TacId | 'off' | 'auto') => void }) {
   const x = councilCtx(st, k)!;
@@ -55,7 +32,7 @@ export function CouncilModal({ st, k, n, of, l, r, onDone }: { st: GameState; l:
   return (
     <Win cls={'jw jw' + fit} label={`${place.name}军议`} l={l} r={r}>
       <Versus st={st} src={cityUrl(cityArt(st, place))} title={`${place.name}军议`} sub={`${d.era} · ${monthDay(st.turn, st.day)}`}
-        l={{ gen: x.A.gen, fac: x.A.fac, n: x.A.n, own: att, note: `士气 ${Math.round(x.A.morale)}` }} r={{ gen: x.D.gen, fac: x.D.fac, n: x.D.n, own: !att, note: `士气 ${Math.round(x.D.morale)}` }}>
+        l={{ gen: x.A.gen, none: '守备', fac: x.A.fac, n: `${men(x.A.n)}人`, own: att, note: `士气 ${Math.round(x.A.morale)}` }} r={{ gen: x.D.gen, none: '守备', fac: x.D.fac, n: `${men(x.D.n)}人`, own: !att, note: `士气 ${Math.round(x.D.morale)}` }}>
         <p class="vs-f">
           <span>{terr.name}</span><span>{place.blds.walls ? `城墙${hz(place.blds.walls)}级` : '无城墙'}</span><span>{SEASONS[x.season]}</span>
           {x.siege > 0.01 && <span>{`围城 ${Math.round(x.siege * 100)}%`}</span>}

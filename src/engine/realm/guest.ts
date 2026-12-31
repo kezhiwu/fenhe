@@ -3,7 +3,7 @@
 import { strange } from '../../data/tribes';
 import { addArmy, armiesOf, keepArmies, moveArmy } from '../core/armies';
 import type { County, FacId, GameState } from '../core/types';
-import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, wandering } from '../core/util';
+import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, startWar, stopWar, wandering } from '../core/util';
 import { tell } from '../world/evkit';
 import { setOwner } from '../world/land';
 import { neighbors } from '../world/map';
@@ -51,7 +51,7 @@ export function joinHost(st: GameState, me: FacId, host: FacId, lend = true) {
   const site = lend && landless ? lendable(st, host, me) : undefined;
   F.overlord = host; F.vassalSince = st.turn; F.adrift = undefined;
   const r = rel(st, me, host);
-  r.war = false; r.ally = false; r.score = 0; r.opinion = Math.max(r.opinion, 20);
+  stopWar(r); r.ally = false; r.opinion = Math.max(r.opinion, 20);
   F.guest = { host, since: st.turn, site: site?.id, trust: GUEST.trust0, done: 0, next: st.turn + 2 };
   if (site) {
     transfer(st, site.id, me);
@@ -62,7 +62,7 @@ export function joinHost(st: GameState, me: FacId, host: FacId, lend = true) {
   const at = site?.id ?? (landless ? H.capital : undefined);
   if (at) for (const a of armiesOf(st, me)) { moveArmy(st, a, at); a.order = { k: 'hold' }; a.dest = undefined; a.morale = Math.min(100, a.morale + 10); }
   // 主人的仇家便是客人的仇家，客人不再与主人的友邦为敌
-  for (const e of Object.keys(st.facs)) if (e !== host && e !== me && atWar(st, me, e) && (rel(st, host, e).ally || st.facs[e].overlord === host)) rel(st, me, e).war = false;
+  for (const e of Object.keys(st.facs)) if (e !== host && e !== me && atWar(st, me, e) && (rel(st, host, e).ally || st.facs[e].overlord === host)) stopWar(rel(st, me, e));
   log(st, `${F.name}投奔${H.name}${site ? `，屯于${site.name}` : ''}`);
 }
 
@@ -91,7 +91,7 @@ export function standUp(st: GameState, me: FacId): boolean {
   const r = rel(st, me, h);
   r.opinion = Math.min(r.opinion - 50, -30);
   const war = rand(st) < 0.65;
-  if (war) { r.war = true; r.since = st.turn; r.score = 0; r.truce = 0; }
+  if (war) startWar(st, me, h, { by: h });
   log(st, `${F.name}据${county(st, F.capital).name}自立${war ? `，${facName(st, h)}兴兵问罪` : `，${facName(st, h)}暂时无力追讨`}`);
   return war;
 }
@@ -127,8 +127,7 @@ export function usurp(st: GameState, me: FacId): boolean {
   const ok = rand(st) < o.p;
   F.guest = undefined; F.overlord = undefined; st.flags[`kj_in_${me}`] = undefined;
   F.legit = Math.max(0, F.legit - GUEST.usurpLegit);
-  const r = rel(st, me, h);
-  r.war = true; r.since = st.turn; r.score = 0; r.truce = 0; r.opinion = -80;
+  startWar(st, me, h, { by: me }).opinion = -80;
   if (ok) {
     for (const id of o.sites) { transfer(st, id, me); county(st, id).core = h; }
     F.prestige += 15;

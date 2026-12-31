@@ -15,7 +15,7 @@ f6798d4c	Meeting the conditions in time brings a reward; failing to do so brings
 ac22e6c0	A poem is collected on completion.	完成后收录诗作一首。
 9d77e7ce	Ending	结局任务
 cf55e6fa	Either a route ending or the final ending.	分为路线结局与最终结局两类。
-8f778a00	A claim to the named commanderies. War may be declared on this ground without loss of Legitimacy, and the claim never lapses.	获得指定郡国的宣称，据此宣战不损大义，且不会过期。
+f9f2de84	A claim on the named commanderies. War to take them costs no Legitimacy, they enter the registers twice as fast once taken, and the claim never expires.	获得指定郡国的宣称，据此宣战不损大义，取得后编户快一倍，且不会过期。
 0b179f18	Perm.	永
 95df0449	A modifier of the realm that lasts forever.	永久生效的国家修正。
 21bbde31	Timed modifier	限时修正

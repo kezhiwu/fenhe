@@ -2,7 +2,8 @@
 import { FAR_SITE } from '../../data/sites';
 import { EN } from '../../i18n/lang';
 import { armyById } from '../../engine/core/armies';
-import { County, type GameState } from '../../engine/core/types';
+import { TERRAIN } from '../../engine/core/content';
+import { County, type GameState, type Terrain } from '../../engine/core/types';
 import { hz, sgn } from '../../engine/core/units';
 import { allied, atWar, char, county, facName, Post, postOf, rel } from '../../engine/core/util';
 import { nextStorm } from '../../engine/world/field';
@@ -21,6 +22,8 @@ export function postText(st: GameState, id: string, post?: Post) {
   if (p.kind === 'steward') return '长史';
   if (p.kind === 'office') return officeTitle(st, id);
   if (p.kind === 'envoy') return `奉使${facName(st, p.ref!)}`;
+  if (p.kind === 'spy') return `主持${facName(st, p.ref!)}眼线`;
+  if (p.kind === 'guard') return '专司缉捕';
   return '赋闲';
 }
 
@@ -30,6 +33,9 @@ const KIND_NAME: Record<County['kind'], string> = { seat: '郡治', xian: '县�
 
 /** 外国的城邑不叫部族 */
 export const siteKind = (c: County) => (FAR_SITE.has(c.id) ? '国邑' : KIND_NAME[c.kind]);
+
+/** 地形的名字。平原又是青州一郡，英文里是两个词 */
+export const landName = (t: Terrain) => (EN && t === 'plain' ? 'Plains' : TERRAIN[t].name);
 
 // —— 势力 ——
 /** 郡名写全：九江郡、河南尹、沛国；三辅和部族照原名 */

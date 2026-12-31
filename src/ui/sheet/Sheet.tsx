@@ -18,7 +18,9 @@ import { Scheme } from './Scheme';
 import { TechSheet } from './Tech';
 import { TradeSheet } from './Trade';
 import { WorksSheet } from './Works';
-import { groupOf, GUIDE, SheetId, SHEETS } from './list';
+import { groupOf, GUIDE, SHEET_MAP, SheetId, SHEETS } from './list';
+import { MODES } from '../map/modes';
+import type { MapMode } from '../map/parts';
 import { useState } from 'preact/hooks';
 
 /** 头一回打开时的说明。手机上只露最末一句，点「详情」再展开（css/phone.css） */
@@ -41,9 +43,9 @@ function Guide({ id, onHelp, onDone }: { id: SheetId; onHelp: (g: string) => voi
   );
 }
 
-export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy, onHelp, onMatch }: { onMatch: (id: string) => void; id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void; onHelp: (g: string) => void }) {
+export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy, onHelp, onMatch, onMap }: { onMatch: (id: string) => void; onMap: (m: MapMode) => void; id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void; onHelp: (g: string) => void }) {
   const [, bump] = useState(0);
-  const fresh = !st.tutorial && !seenGuides().has(id);
+  const fresh = !st.tutorial && !seenGuides().has(id), m = SHEET_MAP[id];
   useEsc(onClose);
   return (
     <div class="sheet-back" onClick={onClose}>
@@ -52,6 +54,7 @@ export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, 
           <span class="sheet-grp">{groupOf(id).ch}</span>
           {groupOf(id).tabs.map((sid) => { const s = SHEETS.find((x) => x.id === sid)!; return <button key={s.id} data-tut={'sheet-' + s.id} class={s.id === id ? 'on' : ''} onClick={() => onSheet(s.id)} {...tip(s.g)}>{s.name}</button>; })}
           <span class="sheet-sub" />
+          {m && <button class="to-map" onClick={() => onMap(m)} {...tip({ h: `地图：${MODES[m].name}`, b: MODES[m].say })}><I n={MODES[m].icon} s={13} />{`地图：${MODES[m].name}`}</button>}
           <button class="x" onClick={onClose} aria-label="关闭"><I n="close" /></button>
         </div>
         <div class="sheet-body" key={id}>
@@ -64,8 +67,8 @@ export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, 
           {id === 'army' && <MusterSheet st={st} act={act} onArmy={onArmy} />}
           {id === 'tech' && <TechSheet st={st} act={act} />}
           {id === 'idea' && <IdeaSheet st={st} act={act} />}
-          {id === 'diplo' && <Diplo st={st} onFac={onFac} />}
-          {id === 'scheme' && <Scheme st={st} act={act} />}
+          {id === 'diplo' && <Diplo st={st} act={act} onFac={onFac} />}
+          {id === 'scheme' && <Scheme st={st} act={act} onFac={onFac} />}
           {id === 'works' && <WorksSheet st={st} act={act} />}
           {id === 'decide' && <Decide st={st} act={act} onFac={onFac} onCounty={onCounty} onChar={onChar} />}
         </div>

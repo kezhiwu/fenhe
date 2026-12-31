@@ -1,0 +1,78 @@
+ef6805cd	Territory	疆域
+58d7e2a6	Military	军务
+028160c0	{0} or less	{0}以下
+58cbada0	Under {0}	不足{0}
+b78cc930	{0} to {1}	{0}至{1}
+83f7d962	{0} or more	{0}以上
+c4d36288	All alike	不分高下
+f3447891	Realms	势力
+500282c5	Each color is the territory of one realm. Stripes mark occupied land, in the color of its former holder.	各色代表各方疆域。斜纹为占据之地，斜纹之色为原主。
+eee0f5ae	Control	归属
+8a59ec0d	How our land is held: governed, being registered or occupied, and where our homeland and claims lie.	本方各地的名分：已治、编户中、占据，以及故土与宣称之地所在。
+d3fef728	Being registered	编户中
+e6dd40f5	Near revolt	民变将起
+568df016	Homeland held by others	故土在他方
+57e4740b	Unrest {0}	民变{0}
+2b3bdc38	Vassals wear the color of their overlord. Stripes mark the degree of Disaffection, and the figure gives it exactly.	附庸以宗主之色标出，斜纹标明离心的程度，数字为离心。
+60e1376d	Vassal Disaffection	附庸之离心
+68a3d5db	Subjects of the court	朝廷之臣
+d30a799d	Provinces	州郡
+7857dbac	Provinces are told apart by color, and the deeper shade marks commanderies held in full. Beneath each province is the number of commanderies we hold.	各州以颜色区分，深色为本方全郡据有之地。州名之下为本方所据郡数。
+a19dc2fb	Our holdings	本方所据
+dd374e64	Whole commandery	全郡在手
+fcbe86e0	Part of a commandery	据有其中
+a078763d	Held by others	他方之地
+e10151a5	{0}/{1}	{0}/{1}郡
+8660d999	The terrain of each place, with the bonus it gives to defenders.	各地地形，以及守城一方的加成。
+ad9decb8	How the selected realm stands with every other. Stripes mark its claims, and its homeland in other hands.	所选一方与各方的关系。斜纹标明其宣称之地，以及在他方手中的故土。
+dfa12ed8	Relations of {0}	{0}之邦交
+522f8fa8	Favor between the selected realm and every other.	所选一方与各方的好感。
+c0c608d4	Favor with {0}	与{0}之好感
+03766c0b	How wary each realm is of the selected one. Three realms at fifty may form a coalition.	各方对所选一方的戒心。满五十者达三家，即可能结成包围网。
+0ab63fb8	Wariness of {0}	对{0}之戒心
+cb214ab2	Under 25	不足25
+22191906	25 to 50	25至50
+ff6ab61d	50 or more, may join a coalition	满50，可结网
+652c1f5e	In a coalition	已在包围网中
+8bb6be0a	Strength	强弱
+26161288	The armies of each realm measured against the selected one. Red is stronger, green is weaker.	各方军力与所选一方之比。红为强于该方，绿为弱于该方。
+27b7f44f	Strength beside {0}	军力与{0}相较
+bb161600	Support in every place. Red is low, green is high.	各地民心。红为低，绿为高。
+a38f7fbe	Population in every place. The deeper the color, the more people.	各地人口，颜色越深，人口越多。
+eb3774e3	Development	开发
+9f2ae21f	Levels of farmland and building in every place. Together with population, they decide its grade.	各地开垦与营建的总级数。等第依此与人口评定。
+c872b27c	Levels of farmland and building	开垦营建之级数
+423bfeb6	Taxes	赋税
+17afafbf	Coin sent up by each place every month, after Support, Administrators and control are counted.	各地每月上缴的钱，已计入民心、太守与归属。
+5625e0e2	Taxes each month	每月赋税
+90ed2ea2	Surplus grain	余粮
+60ffcaf6	Grain left over in each place every month, after its people have eaten. Stripes mark places that run short.	各地每月余粮，已扣除百姓口粮。斜纹为入不敷出之地。
+6dc2b32e	Surplus grain each month	每月余粮
+8570a43d	Running short	入不敷出
+d75caf41	The Politics of our Administrators. Red marks an empty post.	本方各郡太守的政务能力。红为空缺。
+9fbfab12	Politics of Administrators	太守之政
+f773ab64	15 or more	十五以上
+c3be70b0	10 to 14	十至十四
+345bc244	Under 10	不足十
+6ef00f39	Vacant	空缺
+3a4717b6	Seat in other hands	郡治不在手中
+b177fc30	Specialties of every place, our trade routes and the wonders.	各地特产，以及本方商路与奇观所在。
+c02eca8a	Our trade routes	本方商路
+582bec90	Defenses	城防
+bd61fba8	The garrison of every city. Stripes mark cities under siege.	各城守备兵力。斜纹为正被围攻之城。
+1aef63c8	Under siege	正被围攻
+6c7b3166	Troops that can still be raised in our cities this season.	本方各城本季尚可征募的兵力。
+176dc3cf	None left to raise	已征满
+bf29f0ee	Cannot raise troops	不能征兵
+79a28d68	Supply	补给
+df0d1182	How many men our supply lines can feed in each place. Red stripes mark hungry garrisons, gray stripes a raided supply line.	本方粮道在各地可供养的兵力。红斜纹为驻军缺粮，灰斜纹为粮道被劫。
+c3a5b99e	Men that can be fed	可供养兵力
+48c0c555	Garrison short of grain	驻军缺粮
+05b914e4	Within reach	粮道可及
+46cd1586	Short {0}	缺{0}
+b03104e5	Intelligence	军情
+1e46bd44	Where our side can see armies move. The figure is the reach of our network.	本方可见军情的范围。数字为眼线深浅。
+199f9aee	Our side and friends	本方与友方
+c6b2ee70	Seen by our network	眼线所及
+add551c1	Seen by scouts	斥候所及
+64fe3669	Unseen	未探知

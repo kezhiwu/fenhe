@@ -1,0 +1,40 @@
+9f8d5cc3	Battles	战功
+91b1eac4	[[aim|War goal]] of {0}: {1}{2}. Achieved so far: {3} in 10.	{0}的[[aim|战争目标]]：{1}{2}，已办到{3}成。
+521b3c90	Worth {0} war score	折战争分 {0}
+c19b17d4	Click to choose or drop them all at once.	点击一并选定或取消。
+37cb1210	Treasury empty; nothing to pay	府库空虚，无力赔付
+0b431174	{0} accepts us as overlord	{0}奉本方为宗主
+954ed434	{0} as hostage	{0}入质
+2a4c2ae1	A hostage is already held	已有质子在押
+4b4082ed	No one suitable to send	无可遣之人
+f6d86aae	Break with {0}	与{0}绝交
+015457bf	No allies	并无盟友
+134acb02	Ascendancy of the side receiving it	受谢一方声势
+b5c6ead0	Ascendancy of the side making it	谢罪一方声势
+67f9aa3f	Prestige of the side making it	谢罪一方名望
+305a9021	Peace Talks with {0}	与{0}议和
+4ce8a30c	Season {0} of the war	交战第{0}季
+0fadb94f	Battles {0}, occupation {1}, goal {2}	战功 {0}，占据 {1}，目标 {2}
+cc04db8e	Demand Land	索地
+b1fb1058	Coin and Status	钱与名分
+6fcbf982	We cede	本方让出
+e01428cc	Land under our occupation	已占之地
+fd785df6	None of their land is occupied	尚未占据对方之地
+e204e752	Land not yet taken	未占之地
+8fd23c4b	Places that border our land and have not been taken. At most {0} can be demanded at one time.	对方与本方接壤而未被攻取的郡县，一次至多索取{0}处。
+9dd45ca1	at most {0}	至多{0}处
+7c3d5b5d	No bordering land to demand	无接壤之地可索
+8874e349	Land under their occupation	被占之地
+bdc227cc	None of our land is occupied	并无疆土被占
+c2fef468	Border land	边境之地
+b17f0c70	No bordering land to give	无接壤之地可让
+ebaa8134	Will to Make Peace	罢兵之意
+053de893	A positive total is the war score the other side is still ready to give up. A negative total is what we must concede before it will stop fighting.	各项合计为正，表示对方仍可让步的战争分；为负，表示须由本方让出相应条款，对方方肯罢兵。
+5e68245e	Our demands	本方所索
+126e9e42	Our concessions	本方所让
+de4178c0	Ungoverned land {0}% → {1}%	未治之地 {0}% → {1}%
+8fb6324c	Draft at their limit	按对方底线拟定
+bc371e8e	Fills the treaty up to the most the other side will bear: occupied land first, then bordering land, then an indemnity.	在对方肯让的范围之内，依次取已占之地、接壤之地与赔款。
+84fcd70d	Clear	清空
+27d45ad9	Not now	暂不议和
+d4ff04ac	Return to old borders	各归旧界

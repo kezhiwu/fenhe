@@ -1,5 +1,6 @@
 136089a2	Tribes are won over by other means	部族须以招抚方式处理
 843f0517	The court does not consider calls to surrender	朝廷不受招降
+4a331d33	We are ourselves a vassal	本方亦为附庸
 8339500b	Already our vassal	已为本方附庸
 a9aca282	Their overlord is {0}	有{0}为其宗主
 5d5860bc	Must hold {0} times their land (now {1} against {2})	疆域须是对方的 {0} 倍（现 {1} 对 {2}）
@@ -39,6 +40,7 @@ ccea871b	Evenly matched with {0}; neither can absorb the other	与{0}实力相�
 35c6ae1e	One or two other states of comparable strength	另有一至两国并立
 b6b20fc6	First make peace with {0}	须先与{0}停战
 6bc298bc	No war with the neighboring states	与并立之国没有战事
+c4e112ee	Requires Prestige {0} (now {1})	名望须达 {0}（现 {1}）
 d73ae035	Surrender	归降
 bd7ac4b5	Defeat is certain. We can surrender our maps and registers and spare the people.	败局已定，可奉图籍出降，保全境内百姓。
 094fbfb1	Hold no more than {0} commanderies (now {1})	疆域不过 {0} 郡（现 {1}）

@@ -7,7 +7,7 @@ import type { BattleReport, GameState } from '../../engine/core/types';
 import { dqm, men } from '../../engine/core/units';
 import { absDay, cnNum, countiesOf, county } from '../../engine/core/util';
 import { XUN } from '../../engine/world/field';
-import { countyOut } from '../../engine/econ/yields';
+import { netOut } from '../../engine/econ/yields';
 import { decide } from '../../engine/war/tactics';
 import { outcome } from '../../engine/war/tale';
 import { dueEvent } from '../../engine/tales/pace';
@@ -48,7 +48,7 @@ interface Opts {
 
 /** 月底各城的收成：收得多的十来座，先后浮起来 */
 function harvest(st: GameState): Omit<Pop, 'id' | 'bad'>[] {
-  const L = countiesOf(st, st.player).filter((c) => !c.siege).map((c) => { const o = countyOut(st, c); return { c, F: o.surplus, C: o.C }; });
+  const L = countiesOf(st, st.player).filter((c) => !c.siege).map((c) => { const o = netOut(st, c); return { c, F: o.F, C: o.C }; });
   return L.sort((a, b) => b.F + b.C - a.F - a.C).slice(0, 12).map(({ c, F, C }, i) => (F >= C ? { at: c.id, text: `粮 ${dqm('grain', F)}`, tone: 'crop' as const, wait: i * 90 } : { at: c.id, text: `钱 ${dqm('coin', C)}`, tone: 'coin' as const, wait: i * 90 }));
 }
 

@@ -76,26 +76,3 @@ ef24bb49	The Han emperor is held by another power: claiming the title will bring
 4aa199d6	{0} has taken the imperial throne and named the dynasty {1}	{0}即皇帝位，国号{1}
 ff073860	{0} has been raised to {2} of {1}	{0}进位{1}{2}
 e207acfa	The Son of Heaven has fallen into the hands of {0}	天子落入{0}之手
-56fdbe34	{0} has broken with {1} and declared independence	{0}背弃{1}，举兵自立
-e38d82e6	Already has an overlord	已有宗主
-4a331d33	We are ourselves a vassal	本方亦为附庸
-e7c31937	Player	玩家
-97c36d69	We are too small a power	本方势力过小
-9682f5bc	Already styled duke or king, and unwilling to submit	已称公称王，不愿归附
-b9f396b3	{0} has imperial ambitions and is unwilling to submit	{0}志在天下，不愿归附
-18997e32	Requires War Score 20 (now {0}) or six times their strength	战争分须达 20（现 {0}），或兵力为对方 6 倍
-88095968	With our army at the gates, they are willing to submit	兵临寨前，愿意归降
-76bf51b9	Requires twice their strength	兵力须为对方 2 倍
-c4e112ee	Requires Prestige {0} (now {1})	名望须达 {0}（现 {1}）
-fb58a8a7	Requires Favor 30 (now {0})	好感须达 30（现 {0}）
-dc831de0	Ready to honor our calendar and take our seal	愿奉正朔，受印绶
-4826f7ba	Requires {0} times their territory (now less than {1} times)	疆域须为对方 {0} 倍（现不足 {1} 倍）
-97a8aa26	Requires War Score 20 (now {0})	战争分须达 20（现 {0}）
-373042ae	With our army at the walls, they are willing to submit	兵临城下，愿意归降
-3e23fb6c	Willing to submit	愿意归附
-f49c00bc	{0} submits to {1}	{0}归附{1}
-530695db	Not our vassal	并非本方附庸
-cbb5f30b	Can be annexed after {0} seasons as a vassal ({1} more to go)	归附满 {0} 季方可吞并（尚差 {1} 季）
-e51b1eeb	Requires Favor {0} (now {1})	好感须达 {0}（现 {1}）
-c3c264b2	Not enough Prestige ({0})	名望不足 {0}
-51968f79	{0} annexes {1}	{0}吞并了{1}

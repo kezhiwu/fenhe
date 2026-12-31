@@ -1,4 +1,6 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { faults } from './invariants';
 import { mutate, season } from './help';
 import { SITES } from '../src/data/sites';
 import { addArmy, keepArmies } from '../src/engine/core/armies';
@@ -12,6 +14,7 @@ import { kill } from '../src/engine/people/life';
 import { canDeclare } from '../src/engine/realm/diplo';
 import { tickDay } from '../src/engine/game/clock';
 import { newGame } from '../src/engine/game/start';
+import { unpack } from '../src/ui/state/packing';
 
 const play = (player: string, seed: number, turns = 99): GameState => {
   let st = newGame({ player, seed, aiAll: true });
@@ -75,9 +78,11 @@ describe('整局', () => {
       }
     }, 300000);
   }
-  it('跑满 80 年（到 280 年冬）能正常结束', () => {
-    let st = newGame({ player: 'liubei', seed: 9, aiAll: true });
-    while (!st.over) st = season(st, { aiAll: true });
+  // 从头打满八十年要两分多钟，改从最后六年的一份存档接着走；那一局是 200 年开局、一季没跳走到那里的
+  it('走到 280 年冬能正常结束', async () => {
+    let st = (await unpack(new Uint8Array(readFileSync(new URL('./old/v9end.json.gz', import.meta.url)))))!;
+    expect(RULES.maxTurn - st.turn).toBeGreaterThan(20);
+    while (!st.over) { st = season(st, { aiAll: true }); expect(faults(st)).toEqual([]); }
     expect(st.turn).toBeLessThanOrEqual(RULES.maxTurn + 1);
     expect(st.over.title.length).toBeGreaterThan(0);
   }, 300000);

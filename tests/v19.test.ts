@@ -4,7 +4,7 @@ import { mutate, season } from './help';
 import { addArmy, armiesOf } from '../src/engine/core/armies';
 import { drain } from '../src/engine/core/steps';
 import type { GameState } from '../src/engine/core/types';
-import { char, countiesOf, county } from '../src/engine/core/util';
+import { char, claimed, countiesOf, county } from '../src/engine/core/util';
 import { setOwner } from '../src/engine/world/land';
 import { kill } from '../src/engine/people/life';
 import { checkEvents, chooseEvent } from '../src/engine/tales/events';
@@ -59,7 +59,8 @@ describe('献策：一兵一民', () => {
     expect(county(a, seat.id).governor).toBe('manchong');
     expect(char(a, 'manchong')!.tales!.at(-1)!.x).toContain('荀彧');
     const target = base.counties.find((c) => c.kind === 'seat' && c.owner === 'liubiao')!;
-    expect(go({ by: 'guojia', k: 'strike', t: target.id, cost: 60, turn: base.turn }).facs.cao.claims).toContain(target.jun);
+    const s = go({ by: 'guojia', k: 'strike', t: target.id, cost: 60, turn: base.turn }); // 献策得来的宣称，十年到期
+    expect(s.facs.cao.forged![target.jun]).toBe(s.turn + 40); expect(claimed(s, 'cao', target.jun)).toBe(true);
     const w = go({ by: 'xunyu', k: 'feast', t: 'cao', cost: 40, turn: base.turn });
     expect(w.facs.cao.coin).toBe(860);
     expect(w.facs.cao.feast).toBe(base.turn);

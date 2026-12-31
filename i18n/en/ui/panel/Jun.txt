@@ -4,6 +4,7 @@ e0464db0	{0} people in all	全郡 {0}人
 4196e0b2	No Administrator	无太守
 ca3b23de	Building {0}, done in {1}	修{0}，{1}后成
 db5efd97	Entrusted, {0}	已托付，{0}
+5d37df66	owned by {0}, no treaty yet	原属{0}，和约未定
 ac2ceb96	Idle; tap to assign work	闲置，点击安排营建
 d65b6188	If the whole commandery is taken	攻取全郡
 8b8e7aba	Build everywhere at once	合郡动工
@@ -11,6 +12,7 @@ d65b6188	If the whole commandery is taken	攻取全郡
 1681e1be	{0} cities idle	{0}城闲着
 16f6f0ff	{0} is building {1}	{0}修{1}
 3d5dabcd	The whole commandery is under one realm: yields +10%, Support +5.	全郡归一：产出 +10%，民心 +5。
+657fec20	Every place here is in our hands. The commandery is united once a treaty awards the occupied land to us.	各处均已在本方手中，占据之地写入和约之后即为全郡归一。
 4b8efb76	Taking {0} brings the whole commandery under one realm: yields +10%, Support +5.	再取得{0}即可全郡归一：产出 +10%，民心 +5。
 5e4ed14a	This commandery is split between {0}.	此郡分属{0}。
 6d29aeaf	Not every garrison in the city may have been scouted.	城中驻军可能未全部探明。

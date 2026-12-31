@@ -6,7 +6,7 @@ f20fe6c6	Opening Gongsun Zan's Host	打开公孙瓒军
 114adc77	Click “Ally.”	点击「结盟」。
 bda90929	[[ally|Allies]] can be asked to march, and each side draws supply on the other's land. Breaking an alliance costs Prestige and Favor.	[[ally|盟友]]可应请出兵，彼此可于对方地界取得补给。断盟则损失名望与好感。
 bd91dfb9	Beyond the Alliance	盟约之外
-e75f34c0	Allies can be [[calltoarms|asked to march]] against an enemy. “Marriage alliance” joins two families as [[kin|in-laws]]. “Urge them to submit” can make a weak realm a [[vassal|vassal]], which pays tribute each season and can be [[annex|annexed]] when Favor is high enough.	盟友可应请对本方之敌[[calltoarms|出兵]]。「联姻」使两家结为[[kin|姻亲]]。「劝其归附」可使弱小势力成为[[vassal|附庸]]，每季纳贡，好感足够时可[[annex|吞并]]。
+d35a90e7	Allies can be [[calltoarms|asked to march]] against an enemy. “Marriage alliance” joins two families as [[kin|in-laws]]. “Urge them to submit” can make a weak realm a [[vassal|vassal]], which pays tribute each season and joins our wars.	盟友可应请对本方之敌[[calltoarms|出兵]]。「联姻」使两家结为[[kin|姻亲]]。「劝其归附」可使弱小势力成为[[vassal|附庸]]，每季纳贡，并随本方参战。
 eef5d050	Unclaimed Cities	无主之城
 591b9d9d	Click Dai on the map.	点击地图上的代郡。
 2ae1b314	Dai has no owner, and its garrison keeps the gates shut. Such a city can be attacked, or won over by [[woo|overtures]].	代郡无主，守卒闭门自保。此类城池可出兵攻取，亦可遣使[[woo|招抚]]。

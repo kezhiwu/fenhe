@@ -1,5 +1,4 @@
 d051e2b5	Hold {0} commanderies	据有 {0} 郡
-337780af	Hold {0}	据有{0}
 4247b7bb	Hold {1} of {0}	{0}中据有 {1} 处
 2c65477c	All of {0} under one rule	{0}全境归一
 bd32a8c0	Hold an entire province (at least 3 commanderies)	完整据有一州（至少 3 郡）

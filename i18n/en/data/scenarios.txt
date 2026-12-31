@@ -54,6 +54,7 @@ ebdfb421	The remnant Yellow Turbans of Qing and Xu rise again	青、徐黄巾余
 2e65b759	Chanyu Yufuluo, rejected by his own people and living in Han lands	於夫罗单于，国人不纳，留居汉地
 1392815c	The tribes of Qiuliju	丘力居诸部
 84b0768e	The tribes of Kuitou and Budugen	魁头、步度根诸部
+a5e9c671	Punishing rebels	讨伐逆贼
 62a99b4f	The Battle of Guandu	官渡之战
 4b1f44e4	Jian'an 5 (200)	建安五年（200）
 d50cd19b	Yuan Shao, master of four provinces, marches south with a hundred thousand troops. Cao Cao controls the Emperor but is short of men and grain, and holds the line at Guandu. Sun Ce has just secured Jiangdong, Liu Biao keeps to Jing Province, and Liu Bei is sheltering in Runan.	袁绍据四州之地，带甲十万南下；曹操挟天子以令诸侯，兵少粮缺，屯官渡相持。孙策新定江东，刘表坐保荆州，刘备寄身汝南。

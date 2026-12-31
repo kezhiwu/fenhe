@@ -9,17 +9,19 @@
 import { sphereOf, strange } from '../../data/tribes';
 import { levelOf } from '../core/level';
 import type { County, Era, EraKind, EraNow, FacId, GameState } from '../core/types';
-import { ageOf, atWar, char, countiesOf, county, facName, log, rand, rel, turnOf, yearOf } from '../core/util';
+import { ageOf, atWar, char, countiesOf, county, facName, log, rand, rel, stopWar, turnOf, yearOf } from '../core/util';
 import { claim, makeWar, mergeInto, tellWorld } from '../world/evkit';
 import { borders, isTribe, power, rankTitle, seats } from '../world/facts';
 import { garrison } from '../world/field';
+import { PROUD } from '../world/liege';
 import { neighbors } from '../world/map';
 import { addBuff } from '../world/mods';
 import { extent, netOn, sway, waryOf, whyNotJoin } from '../world/wary';
-import { breakFree, makeVassal, promote, PROUD } from '../people/life';
+import { promote } from '../people/life';
 import { spawnArmy, transfer } from './factions';
 import { claimant, sunder } from './house';
 import { enter, form, NET, netPower, strike } from './league';
+import { breakFree, makeVassal } from './liege';
 import { ease, own } from './strain';
 
 export const ERA = { first: 44, year: 206, gap: 46, vary: 18, omen: 2, small: 6, big: 10 };
@@ -119,7 +121,7 @@ const backers = (st: GameState, side: FacId, other: FacId) => Object.keys(st.fac
 /** 一家出面扶持某一边：得几处边城为谢，与另一边开战 */
 export function sponsor(st: GameState, o: FacId, side: FacId, other: FacId, n: number): string[] {
   const got = cede(st, side, o, n);
-  const r = rel(st, o, side); r.war = false; r.ally = true; r.opinion = Math.max(50, r.opinion);
+  const r = rel(st, o, side); stopWar(r); r.ally = true; r.opinion = Math.max(50, r.opinion);
   st.facs[side].coin += 60; st.facs[side].manpower += 6; // 所助的一方得些军资
   if (!atWar(st, o, other)) makeWar(st, o, other);
   return got;
@@ -179,7 +181,7 @@ const bian: Shift = {
     spawnArmy(st, t, at.id, camps * 0.35, camps * 0.55, camps * 0.1, st.chars.find((c) => c.fac === t && c.status === 'active' && c.id !== T.ruler)?.id, 88);
     addBuff(st, T, 'era_bian', '合众南下', { att: 0.15, siege: 0.3, upkeep: -0.4, moraleRegen: 4 }, 12);
     const got = v === P && n.me ? [] : cede(st, v, t, 4); // 玩家选了哪一条，边城的去留在选的时候已经定了
-    if (peace) { const r = rel(st, t, v); r.war = false; r.truce = Math.max(r.truce, 12); } else makeWar(st, t, v);
+    if (peace) { const r = rel(st, t, v); stopWar(r); r.truce = Math.max(r.truce, 12); } else makeWar(st, t, v);
     log(st, `天下变局：${name}合众南下${got.length ? `，据有${got.join('、')}` : ''}`);
     tellWorld(st, `${name}南下`, `${name}合诸部之众南下，${got.length ? `${facName(st, v)}边境的${got.join('、')}相继为其所据` : `前锋已至${facName(st, v)}边塞`}。${peace ? '双方约定以边墙为界。' : '沿边各郡一律戒严。'}`, lord(st, t)?.name, [], about(st, t, v));
   },
@@ -206,7 +208,7 @@ const fu: Shift = {
     for (const { o, to } of drift(st, L)) {
       if (to === P && n.me === 'que') { st.facs[P].legit = Math.min(100, st.facs[P].legit + 3); continue; }
       const nm = facName(st, o), ends = rel(st, o, to);
-      if (ends.war) { ends.war = false; ends.score = 0; }
+      if (ends.war) stopWar(ends);
       mine ||= to === P;
       if (countiesOf(st, o).length <= 6 && !(to === P && n.me === 'feng')) { mergeInto(st, o, to); done.push(`${nm}举地并入${facName(st, to)}`); } else { makeVassal(st, to, o); done.push(`${nm}奉${facName(st, to)}为宗主`); }
     }

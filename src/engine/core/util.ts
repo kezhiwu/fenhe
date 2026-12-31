@@ -1,6 +1,7 @@
 import { strange } from '../../data/tribes';
-import { memoLand } from './memo';
+import { memo, memoLand } from './memo';
 import { nextRandom } from './rng';
+import { RULES, SCORE } from './rules';
 import type { Army, Character, County, FacId, Faction, GameState, Rel } from './types';
 
 let sure = false;
@@ -39,16 +40,57 @@ export const allied = (st: GameState, a: FacId, b: FacId) => a === b || (a !== '
 export const wandering = (st: GameState, f: FacId) => { const F = st.facs[f]; return !!F?.alive && !F.overlord && !F.court && !byOwner(st).has(f); };
 /** 能不能走进这家的地界：自家、盟友；漂泊之军可向不交战的人家借道 */
 export const canPass = (st: GameState, f: FacId, owner: FacId) => owner !== 'none' && (allied(st, f, owner) || (!atWar(st, f, owner) && wandering(st, f)));
+/** 一处地方的分量：郡治三，县城、关隘、营垒一，部族半 */
+export const worth = (c: County) => (c.kind === 'seat' ? 3 : c.kind === 'tribe' ? 0.5 : 1);
+/** 附庸随宗主进退：两边开战、议和，都按宗主那一家算 */
+export const chiefOf = (st: GameState, f: FacId): FacId => st.facs[f]?.overlord ?? f;
+/** f 对这一郡有没有名分：永久宣称，或造作而未过期的名目 */
+export const claimed = (st: GameState, f: FacId, jun: string): boolean => { const F = st.facs[f]; return !!F && (F.claims.includes(jun) || (F.forged?.[jun] ?? 0) > st.turn); };
+/** 占据之地折成的战争分：占去对方疆土的几成、占了多少地方、是不是连治所也占了。附庸占的、丢的，一并记在宗主账上 */
+const grips = memo((st) => {
+  const all = new Map<FacId, number>(), took = new Map<string, { a: FacId; b: FacId; w: number; cap: boolean }>(), out = new Map<string, number>();
+  for (const c of st.counties) {
+    const of = c.held?.of, b = chiefOf(st, of ?? c.owner), w = worth(c);
+    all.set(b, (all.get(b) ?? 0) + w);
+    if (!of) continue;
+    const a = chiefOf(st, c.owner), k = `${a}>${b}`, x = took.get(k) ?? { a, b, w: 0, cap: false };
+    if (a === b) continue;
+    x.w += w; x.cap ||= !!c.held!.cap && of === b;
+    took.set(k, x);
+  }
+  for (const { a, b, w, cap } of took.values()) {
+    const v = (w / Math.max(1, all.get(b) ?? 1)) * SCORE.share + w + (cap ? SCORE.cap : 0), k = rk(a, b);
+    out.set(k, (out.get(k) ?? 0) + (a < b ? v : -v));
+  }
+  return out;
+});
+/** 战争分的三笔账，从 a 的角度：战功、占据、目标 */
+export function scoreParts(st: GameState, a: FacId, b: FacId): { win: number; hold: number; aim: number } {
+  const r = st.rels[rk(a, b)], A = chiefOf(st, a), B = chiefOf(st, b);
+  return { win: (r?.score ?? 0) * (a < b ? 1 : -1), hold: (grips(st).get(rk(A, B)) ?? 0) * (A < B ? 1 : -1), aim: r?.aim ? (r.aim.by === a ? r.aim.p : -r.aim.p) : 0 };
+}
 /** 战争分，从 a 的角度 */
 export function scoreOf(st: GameState, a: FacId, b: FacId): number {
-  const r = st.rels[rk(a, b)];
-  if (!r) return 0;
-  return a < b ? r.score : -r.score;
+  if (!st.rels[rk(a, b)]?.war) return 0;
+  const p = scoreParts(st, a, b);
+  return Math.max(-100, Math.min(100, p.win + p.hold + p.aim));
 }
+/** 记一笔战功。附庸打的，宗主也有份 */
 export function addScore(st: GameState, a: FacId, b: FacId, v: number) {
-  const r = rel(st, a, b);
-  r.score = Math.max(-100, Math.min(100, r.score + (a < b ? v : -v)));
+  const put = (x: FacId, y: FacId) => { const r = rel(st, x, y); r.score = Math.max(-RULES.warScoreCap, Math.min(RULES.warScoreCap, r.score + (x < y ? v : -v))); };
+  put(a, b);
+  const A = chiefOf(st, a), B = chiefOf(st, b);
+  if ((A !== a || B !== b) && atWar(st, A, B)) put(A, B);
 }
+/** 两家开战，账面从头记起。by 先动手的一方：目标先按“击败其军”记着，正式宣战的在 realm/diplo.ts 另定。随别人参战的只写 lead：主战的是哪两家 */
+export function startWar(st: GameState, a: FacId, b: FacId, o: { by?: FacId; lead?: string } = {}): Rel {
+  const r = rel(st, a, b), plain = !st.facs[a]?.rebel && !st.facs[b]?.rebel; // 讨叛、造反不讲目标
+  r.war = true; r.ally = false; r.truce = 0; r.since = st.turn; r.score = 0; r.bare = undefined; r.lead = o.lead;
+  r.aim = o.by && plain ? { by: o.by, k: 'win', ids: [], p: 0 } : undefined;
+  return r;
+}
+/** 两家的仗停了，账面一并清掉：战功、目标、主战的是谁、谁师出无名。占着的地方归谁，另由 world/spoils.ts 了结 */
+export function stopWar(r: Rel) { r.war = false; r.score = 0; r.aim = undefined; r.lead = undefined; r.bare = undefined; }
 export const enemiesOf = (st: GameState, f: FacId) => Object.keys(st.facs).filter((o) => atWar(st, f, o) && st.facs[o].alive);
 /** 有盟约的、依附于它的、它所依附的（共讨的友军不算） */
 export const alliesOf = (st: GameState, f: FacId) => Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && pact(st, f, o));
@@ -102,7 +144,7 @@ export function joinName(house: string, name: string): string {
 export const manOf = (st: GameState, c: Character, f: FacId = c.fac) => joinName(facName(st, f), c.name);
 
 /** 差事。一人兼着几样时只算最靠前的那样 */
-export interface Post { kind: 'ruler' | 'general' | 'governor' | 'advisor' | 'steward' | 'office' | 'envoy' | 'none'; ref?: string }
+export interface Post { kind: 'ruler' | 'general' | 'governor' | 'advisor' | 'steward' | 'office' | 'envoy' | 'spy' | 'guard' | 'none'; ref?: string }
 export const NO_POST: Post = { kind: 'none' };
 /** 一家之内谁担着什么差事，一趟扫完；赋闲的不在表上。要问一串人时先取这张表，别一个个去问 postOf */
 export function postsOf(st: GameState, f: FacId): Map<string, Post> {
@@ -116,6 +158,8 @@ export function postsOf(st: GameState, f: FacId): Map<string, Post> {
   put(F?.steward, 'steward');
   for (const k in F?.offices ?? {}) put(F!.offices![k], 'office', k);
   for (const t of F?.trips ?? []) put(t.ch, 'envoy', t.to);
+  for (const o in F?.ring) put(F!.ring![o].by, 'spy', o);
+  put(F?.guard, 'guard');
   return out;
 }
 /** 某一个人现在担任的职务 */

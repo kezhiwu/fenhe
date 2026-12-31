@@ -5,6 +5,7 @@ import { dropMods, stale } from '../core/memo';
 import type { Army, BuildTarget, FacId, GameState, Teach } from '../core/types';
 import { absDay, char, countiesOf, county, rel } from '../core/util';
 import { setOwner } from '../world/land';
+import { GUEST } from '../world/ring';
 import { sway } from '../world/wary';
 import { enqueue } from '../econ/build';
 import { rankBuilds } from '../econ/tend';
@@ -77,6 +78,7 @@ function base(): GameState {
   setOwner(st, dai, 'none');
   dai.governor = undefined;
   st.facs.wuhuan.overlord = undefined;
+  st.facs.zhangyan.rebel = undefined; // 黑山军在这一局里算寻常诸侯，占据之地、和约都照常规讲
   const near = new Set(['zhuojun', 'shanggu', 'juyong', 'daijun', 'zhongshan', 'anxi', 'yijing', 'youbeiping', 'guangyang']);
   keepArmies(st, (a) => !near.has(a.loc) && a.fac !== ME && a.fac !== 'gongsunzan');
   troop(st, 'huangjin', 'chengyuanzhi', 'guangyang', 2, 0, 1, 70);
@@ -123,16 +125,16 @@ const DONE: Partial<Record<LessonId, (st: GameState) => void>> = {
     for (const id of ['zhuojun', 'shanggu', 'juyong']) county(st, id).blds.barracks = 1;
     keepArmies(st, (a) => a.loc !== 'guangyang');
     const g = county(st, 'guangyang');
-    setOwner(st, g, ME);
+    setOwner(st, g, ME); g.reg = ME; // 编户已毕
     g.order = 55; g.governor = undefined; g.siege = undefined;
     troop(st, ME, 'guanyu', 'zhuojun', 6, 1, 3);
     troop(st, ME, 'zhangfei', 'guangyang', 2, 4, 0);
   },
-  // 宣战：中山攻克，安喜割让，与黑山军停战八季
+  // 宣战：中山、安喜依和约归本方，编户已毕，与黑山军停战
   foe: (st) => {
     for (const [id, order] of [['zhongshan', 45], ['anxi', 50]] as [string, number][]) {
       const c = county(st, id);
-      setOwner(st, c, ME);
+      setOwner(st, c, ME); c.core = c.reg = ME;
       c.order = order; c.governor = undefined; c.siege = undefined;
     }
     keepArmies(st, (a) => a.loc !== 'zhongshan' && a.loc !== 'anxi');
@@ -146,7 +148,7 @@ const DONE: Partial<Record<LessonId, (st: GameState) => void>> = {
     rel(st, ME, 'gongsunzan').ally = true;
     rel(st, ME, 'wuhuan').mart = st.turn;
     const d = county(st, 'daijun');
-    setOwner(st, d, ME);
+    setOwner(st, d, ME); d.core = d.reg = ME;
     d.order = 45; d.governor = undefined;
   },
   // 任务：桃园结义已成；方略得两项，正研究第三项；理念入一槽
@@ -177,9 +179,10 @@ const PREP: Partial<Record<LessonId, (st: GameState) => void>> = {
     troop(st, 'huangjin', 'chengyuanzhi', 'guangyang', 2, 0, 1, 45);
     purse(st, { coin: 900, grain: 500, manpower: 16, iron: 60, horse: 40 });
   },
-  // 本方宣称中山郡；中山城防残破，野战之军已撤走；黑山军久战疲敝，府库尚有余钱；公孙瓒军的戒心已过五十
+  // 门客在黑山军经营已久，眼线够造作一桩名目；中山城防残破，野战之军已撤走；黑山军久战疲敝，府库尚有余钱；公孙瓒军的戒心已过五十
   foe: (st) => {
-    st.facs[ME].claims = ['zhongshan'];
+    st.facs[ME].claims = [];
+    st.facs[ME].ring = { zhangyan: { n: 45, by: GUEST, at: st.turn - 6 } };
     sway(st, ME, 'gongsunzan', 54); sway(st, ME, 'han', 22);
     county(st, 'zhongshan').blds.walls = 0;
     keepArmies(st, (a) => a.loc !== 'zhongshan');
@@ -213,15 +216,16 @@ const PREP: Partial<Record<LessonId, (st: GameState) => void>> = {
     st.counsels = [{ by: 'chengyu', k: 'farm', t: '', cost: 80, turn: st.turn }];
     purse(st, { coin: 900, grain: 600, manpower: 16 });
   },
-  // 假定本方已尽有幽、冀、并三州的朝廷郡县，用来说明大役、爵位、内忧与收官
+  // 假定本方已尽有幽、冀、并三州的朝廷郡县，黑山军已称臣，用来说明大役、爵位、内忧、附庸与收官
   late: (st) => {
     for (const c of st.counties) {
       if (!['幽州', '冀州', '并州'].includes(c.zhou) || (c.owner !== 'han' && c.owner !== 'none')) continue;
-      setOwner(st, c, ME);
+      setOwner(st, c, ME); c.reg = ME;
       c.order = 65; c.governor = undefined; c.siege = undefined;
     }
     keepArmies(st, (a) => a.fac === ME || county(st, a.loc).owner !== ME);
-    tie(st, ME, 'han', 20);
+    tie(st, ME, 'han', 20); tie(st, ME, 'zhangyan', 45);
+    Object.assign(st.facs.zhangyan, { overlord: ME, vassalSince: st.turn - 14 });
     st.facs[ME].strain = 46;
     purse(st, { coin: 4000, grain: 4000, manpower: 40, prestige: 320, legit: 85 });
   },

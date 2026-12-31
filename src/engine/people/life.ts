@@ -1,28 +1,25 @@
-// 人物的生老病死与登场、主公继承；称公称王称帝、天子；依附（附庸）关系
+// 人物的生老病死与登场、主公继承；称公称王称帝、天子。附庸在 realm/liege.ts
 import type { CultId } from '../../data/abroad/kit';
 import { CULTS } from '../../data/cultures';
 import { WOMEN_KNOWN } from '../../data/ladies';
 import { TRIBE } from '../../data/tribes';
 import { giveArmy, keepArmies } from '../core/armies';
 import { refreshName } from '../core/names';
+import { HOLD } from '../core/rules';
 import type { Character, FacId, Faction, GameState } from '../core/types';
 import { q } from '../core/units';
-import { ageOf, atWar, char, countiesOf, county, DAYS, elapsed, facName, log, rand, rel, scoreOf, surnameOf, tale, yearOf } from '../core/util';
-import { APART, apart, power, RANK_NAME, rankTitle, seats } from '../world/facts';
+import { ageOf, char, countiesOf, county, DAYS, elapsed, facName, log, rand, rel, surnameOf, tale, yearOf } from '../core/util';
+import { RANK_NAME, rankTitle, seats } from '../world/facts';
 import { heirCandidates, isF } from '../world/family';
-import { setOwner } from '../world/land';
 import { hash } from '../world/map';
 import { mod } from '../world/mods';
 import { grandHave, grandOf, outsider, realmy } from '../world/spheres';
+import { passOn } from '../world/spoils';
 import { strikeOff, vacate } from '../world/staff';
-import { alarm } from '../world/wary';
 import { keepFaces } from './genface';
 import { birthsTick, comeOfAge, fatedWeds, schooling } from './home';
 import { birthEvent } from './people_home';
 import { mourn, seedBonds } from './ties';
-
-/** 这些主公志在天下，不会请降为附庸 */
-export const PROUD = new Set(['caocao', 'yuanshao', 'liubei', 'sunce', 'sunquan', 'liubiao', 'liuzhang', 'caopi', 'yuanshang', 'yuantan']);
 
 // —— 人物 ——
 /** 人物死去（病逝、战死、被杀）。主公死了就接着办继承 */
@@ -221,7 +218,7 @@ function absorb(st: GameState, f: FacId, to: FacId, oldName: string, how: string
   const whole = F.overlord === to;
   const home = county(st, F.capital)?.jun;
   const goes = (id: string) => whole || county(st, id).jun === home;
-  for (const c of countiesOf(st, f)) { setOwner(st, c, goes(c.id) ? to : 'none'); c.queue = []; c.siege = undefined; c.captured = st.turn; if (c.owner === 'none') { c.core = 'none'; c.governor = undefined; } }
+  for (const c of countiesOf(st, f)) { passOn(st, c, goes(c.id) ? to : 'none'); c.captured = st.turn; if (c.owner === 'none') { c.core = 'none'; c.governor = undefined; } else if (!c.held) c.tame = HOLD.meek; }
   keepArmies(st, (a) => a.fac !== f || goes(a.loc));
   for (const a of st.armies) if (a.fac === f) { giveArmy(st, a, to); a.order = { k: 'hold' }; a.dest = undefined; }
   for (const ch of st.chars) if (ch.fac === f && ch.status === 'active') { ch.fac = to; ch.loyalty = Math.min(ch.loyalty, 65); }
@@ -392,105 +389,3 @@ export function emperorTick(st: GameState) {
     log(st, `天子落入${facName(st, o)}之手`);
   }
 }
-
-// —— 依附 ——
-/** 每季：附庸随宗主参战；心怀不满又够强的附庸自立 */
-export function vassalTick(st: GameState) {
-  for (const S of Object.values(st.facs)) {
-    if (!S.alive || !S.overlord) continue;
-    const O = st.facs[S.overlord];
-    if (!O?.alive) { S.overlord = undefined; continue; }
-    const r = rel(st, S.id, O.id);
-    r.war = false; r.ally = false;
-    // 随宗主参战
-    for (const e of Object.keys(st.facs)) {
-      if (e === S.id || e === O.id || !st.facs[e].alive) continue;
-      if (atWar(st, O.id, e) && !atWar(st, S.id, e)) { const re = rel(st, S.id, e); re.war = true; re.since = st.turn; re.score = 0; }
-    }
-    // 自立
-    if (S.id !== st.player) {
-      const mine = countiesOf(st, S.id).length, theirs = countiesOf(st, O.id).length;
-      if (r.opinion < -20 && mine > theirs * 0.5 && rand(st) < 0.2) breakFree(st, S.id);
-    }
-  }
-}
-export function breakFree(st: GameState, f: FacId) {
-  const S = st.facs[f];
-  if (!S?.overlord) return;
-  const o = S.overlord;
-  S.overlord = undefined;
-  const r = rel(st, f, o);
-  r.war = true; r.since = st.turn; r.score = 0; r.opinion = -60;
-  log(st, `${S.name}背弃${facName(st, o)}，举兵自立`);
-}
-/** 小势力愿不愿意归附 */
-export function vassalAcceptance(st: GameState, over: FacId, sub: FacId): { ok: boolean; why: string } {
-  const A = st.facs[over], B = st.facs[sub];
-  if (!A?.alive || !B?.alive) return { ok: false, why: '无效' };
-  if (B.overlord) return { ok: false, why: '已有宗主' };
-  if (A.overlord) return { ok: false, why: '本方亦为附庸' };
-  if (sub === st.player) return { ok: false, why: '玩家' };
-  if (apart(st, over, sub)) return { ok: false, why: APART };
-  const ratio = countiesOf(st, over).length / Math.max(1, countiesOf(st, sub).length);
-  const op = rel(st, over, sub).opinion + mod(st, A, 'opinion');
-  const war = atWar(st, over, sub);
-  const need = war ? 3 : 5;
-  if (A.minor) return { ok: false, why: '本方势力过小' };
-  if (B.rank >= 1) return { ok: false, why: '已称公称王，不愿归附' };
-  if (PROUD.has(B.ruler)) return { ok: false, why: `${char(st, B.ruler)?.name ?? ''}志在天下，不愿归附` };
-  if (TRIBE[sub]) {
-    // 部族看的是威望、交情和兵威，不看地盘
-    const k = power(st, over) / Math.max(1, power(st, sub));
-    if (war) {
-      const sc = scoreOf(st, over, sub);
-      if (sc < 20 && k < 6) return { ok: false, why: `战争分须达 20（现 ${Math.round(sc)}），或兵力为对方 6 倍` };
-      return { ok: true, why: '兵临寨前，愿意归降' };
-    }
-    if (k < 2) return { ok: false, why: '兵力须为对方 2 倍' };
-    if (A.prestige < 40) return { ok: false, why: `名望须达 ${q('prestige', 40)}（现 ${q('prestige', A.prestige)}）` };
-    if (op < 30) return { ok: false, why: `好感须达 30（现 ${Math.round(op)}）` };
-    return { ok: true, why: '愿奉正朔，受印绶' };
-  }
-  if (ratio < need) return { ok: false, why: `疆域须为对方 ${need} 倍（现不足 ${Math.max(1, Math.ceil(ratio))} 倍）` };
-  if (war && scoreOf(st, over, sub) < 20 && ratio < 6) return { ok: false, why: `战争分须达 20（现 ${Math.round(scoreOf(st, over, sub))}）` };
-  if (!war && op < 30) return { ok: false, why: `好感须达 30（现 ${Math.round(op)}）` };
-  return { ok: true, why: war ? '兵临城下，愿意归降' : '愿意归附' };
-}
-export function makeVassal(st: GameState, over: FacId, sub: FacId) {
-  const B = st.facs[sub];
-  alarm(st, over, countiesOf(st, sub).map((c) => ({ c, from: sub })), 'vassal');
-  B.overlord = over;
-  B.guest = undefined;
-  B.vassalSince = st.turn;
-  const r = rel(st, over, sub);
-  if (r.war) { r.war = false; r.score = 0; for (const a of st.armies) if ((a.fac === over || a.fac === sub) && a.order.k === 'attack') a.order = { k: 'hold' }; }
-  r.ally = false; r.opinion = Math.max(r.opinion, 20);
-  for (const c of st.counties) if (c.siege && ((c.siege.by === over && c.owner === sub) || (c.siege.by === sub && c.owner === over))) c.siege = undefined;
-  // 附庸退出与宗主盟友之间的战争
-  for (const e of Object.keys(st.facs)) if (atWar(st, sub, e) && (e === over || st.facs[e].overlord === over)) rel(st, sub, e).war = false;
-  log(st, `${B.name}归附${facName(st, over)}`);
-}
-/** 吞并附庸：好感够、归附满 10 季 */
-export function annexReqs(st: GameState, over: FacId, sub: FacId): string | null {
-  const B = st.facs[sub];
-  if (B?.overlord !== over) return '并非本方附庸';
-  // 部族要改设郡县，得更久、更亲
-  const [term, op] = TRIBE[sub] ? [20, 55] : [12, 40];
-  const left = term - (st.turn - (B.vassalSince ?? 0));
-  if (left > 0) return `归附满 ${term} 季方可吞并（尚差 ${left} 季）`;
-  if (rel(st, over, sub).opinion < op) return `好感须达 ${op}（现 ${Math.round(rel(st, over, sub).opinion)}）`;
-  if (st.facs[over].prestige < 30) return `名望不足 ${q('prestige', 30)}`;
-  return null;
-}
-export function annex(st: GameState, over: FacId, sub: FacId) {
-  if (annexReqs(st, over, sub)) return;
-  st.facs[over].prestige -= 30;
-  const B = st.facs[sub];
-  alarm(st, over, countiesOf(st, sub).map((c) => ({ c, from: sub })), 'annex');
-  for (const c of countiesOf(st, sub)) { setOwner(st, c, over); c.queue = []; }
-  for (const a of st.armies) if (a.fac === sub) giveArmy(st, a, over);
-  for (const ch of st.chars) if (ch.fac === sub && ch.status === 'active') { ch.fac = over; ch.loyalty = Math.min(ch.loyalty, 60); }
-  strikeOff(st, sub, { heir: over });
-  log(st, `${facName(st, over)}吞并了${B.name}`);
-}
-

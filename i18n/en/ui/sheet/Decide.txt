@@ -30,11 +30,6 @@ b6228d7e	The Han emperor is under our control ({0}).	汉帝在本方控制下（
 d08649e7	The Han emperor is under the control of {0} ({1}).	汉帝在{0}控制下（{1}）。
 92c89af0	The Han emperor's whereabouts are unknown.	汉帝下落不明。
 1813aa78	View {0}	查看{0}
-72b2f32b	A vassal of {0}.	依附于{0}。
-ec0a180e	({0} commanderies)	（{0} 郡）
-d8062881	Urge {0} to submit	劝{0}归附
-5c366af8	Willing	愿意
-5f3cea40	There are no independent minor realms nearby.	相邻地区无独立小势力。
 80b79fce	Capital: {0}	治所：{0}
 0b96abc4	Move capital to {0}	迁都{0}
 00217f9d	{0} souls	{0}口

@@ -1,8 +1,5 @@
 28c8beb9	assaulting {0}, {1}	正攻{0}，{1}
 d3b736f6	Turning back to {0}, {1} days out	折返{0}，{1}日可至
-bdb32119	Hold fast	固守
-7a56c6a9	Attack	进攻
-59446786	Move	移往
 25165e0b	, {0} days left	，余{0}日
 0dd6485a	 (lord)	（主公）
 6a3c876a	Out of	发自

@@ -2,7 +2,7 @@
 import { NATIONS, ROMAN_PARTS } from '../../data/abroad/nations';
 import { armiesOf, giveArmy } from '../core/armies';
 import type { FacId, GameState } from '../core/types';
-import { char, countiesOf, county, log, rel, yearOf } from '../core/util';
+import { char, countiesOf, county, log, rel, startWar, stopWar, yearOf } from '../core/util';
 import { alive, type EventDef, moveChar, tellWorld } from '../world/evkit';
 import { addBuff } from '../world/mods';
 import { kill } from '../people/life';
@@ -43,7 +43,7 @@ function lineUp(st: GameState, me: Part) {
   // 多瑙河上的军团最能打，史上也是他们赢了；别人要赢，得真有本事
   const S = st.facs[WHO.sev.fac === A || WHO.sev.fac === B ? WHO.sev.fac : 'daqin'];
   if (S?.alive) addBuff(st, S, 'ab_danube', '多瑙军团', { att: 0.1, moraleRegen: 2 }, 24);
-  const war = (a: FacId, b: FacId) => { if (alive(st, a) && alive(st, b)) { const r = rel(st, a, b); r.war = true; r.truce = 0; r.since = st.turn; r.score = 0; r.opinion = -60; } };
+  const war = (a: FacId, b: FacId) => { if (alive(st, a) && alive(st, b)) startWar(st, a, b, { by: a }).opinion = -60; };
   war('daqin', A);
   if (alive(st, B)) { const r = rel(st, 'daqin', B); r.truce = 10; r.opinion = -10; if (alive(st, A)) rel(st, A, B).truce = 8; }
 }
@@ -59,7 +59,7 @@ function eastGoes(st: GameState): boolean {
   if (!id) return false;
   if (ROMANS(st, 'zenobia')) moveChar(st, 'zenobia', id);
   const r = rel(st, 'daqin', id);
-  r.war = false; r.truce = 16; r.score = 0; r.opinion = 10;
+  stopWar(r); r.truce = 16; r.opinion = 10;
   if (alive(st, 'bosi')) rel(st, 'bosi', id).opinion = -50;
   return true;
 }

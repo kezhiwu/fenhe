@@ -4,6 +4,7 @@ import { IMPS } from '../core/content';
 import type { BldId, BuildTarget, Built, County, FacId, GameState } from '../core/types';
 import { dqm, qm } from '../core/units';
 import { atWar, countiesOf, county } from '../core/util';
+import { whyNoWorks } from '../world/hold';
 import { neighbors } from '../world/map';
 import { mod } from '../world/mods';
 import { buildOptions, enqueue } from './build';
@@ -31,6 +32,7 @@ const LEAN: Record<Want, Partial<Record<string, number>>> = {
 const atFront = (st: GameState, c: County) => neighbors(c.id).some((n) => { const o = county(st, n).owner; return o !== c.owner && (o === 'none' || atWar(st, c.owner, o)); });
 /** 给一座城能修的东西排个先后（奇观不在内）。v 是每一分工换来的好处 */
 export function rankBuilds(st: GameState, c: County, want: Want = 'even'): { t: BuildTarget; v: number; cost: number }[] {
+  if (whyNoWorks(st, c)) return [];
   const f = st.facs[c.owner], W = LEAN[want];
   const o = countyOut(st, c);
   const front = atFront(st, c);
@@ -126,6 +128,7 @@ export function gainText(g: Built['gain']): string {
 }
 /** 还有没有可修的。答案和 rankBuilds(st, c).length > 0 一样，只是不必逐样估价 */
 export function canBuild(st: GameState, c: County): boolean {
+  if (whyNoWorks(st, c)) return false;
   for (let i = 1; i < 7; i++) if (buildOptions(st, c, i).some((o) => o.ok && o.target.kind === 'imp')) return true;
   return buildOptions(st, c, 0).some((o) => o.ok && o.target.kind === 'bld' && (o.target.b !== 'walls' || c.id === st.facs[c.owner].capital || atFront(st, c)));
 }

@@ -5,8 +5,9 @@ import { TRIBE } from '../../data/tribes';
 import { addArmy, keepArmies, moveArmy } from '../core/armies';
 import { landMoved } from '../core/memo';
 import { initName } from '../core/names';
+import { RULES } from '../core/rules';
 import { type FacId, type Faction, GameEvent, type GameState, SAVE } from '../core/types';
-import { absDay, char, countiesOf, rel, yearOf } from '../core/util';
+import { absDay, char, countiesOf, startWar, yearOf } from '../core/util';
 import { borders } from '../world/facts';
 import { setOwner } from '../world/land';
 import { sway } from '../world/wary';
@@ -65,7 +66,7 @@ export function widenWorld(st: GameState) {
     for (const [f, g, loc, inf, cav, arc] of sc.armies) if (f === d.id) addArmy(st, { id: 'a' + st.nextId++, fac: f, gen: char(st, g)?.fac === f ? g : undefined, inf, cav, arc, morale: 80, loc, order: { k: 'hold' } });
   }
   for (const [sub, over] of sc.subjects) if (ids.has(sub) && st.facs[over]?.alive) { st.facs[sub].overlord = over; st.facs[sub].vassalSince = st.turn; }
-  for (const [a, b] of sc.wars) if (ids.has(a) && ids.has(b)) { const r = rel(st, a, b); r.war = true; r.since = st.turn; }
+  for (const [a, b] of sc.wars) if (ids.has(a) && ids.has(b)) startWar(st, a, b, { by: a });
   initTrade(st);
 }
 
@@ -84,6 +85,15 @@ const STEPS: [to: number, fix: (st: GameState) => void][] = [
       delete F.threat;
       if (F.alive && t > 5) for (const o of Object.keys(st.facs)) if (borders(st, F.id, o)) sway(st, F.id, o, Math.min(45, t * 0.7));
     }
+  }],
+  [9, (st) => {
+    // 第十七版以前，城一攻下就归了攻下的一家。早先得来的算作编过户的，两年内新得的按年月折算编户办到几成；战争分只留战功
+    for (const c of st.counties) {
+      if (c.owner === 'none' || c.core === c.owner) continue;
+      const t = c.captured === undefined ? 8 : st.turn - c.captured;
+      if (t >= 8) c.reg = c.owner; else c.tame = t / 8;
+    }
+    for (const r of Object.values(st.rels)) r.score = Math.max(-RULES.warScoreCap, Math.min(RULES.warScoreCap, r.score));
   }],
 ];
 /** 最旧读到哪一版：日历制一开始就是 6 */

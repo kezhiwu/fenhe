@@ -35,7 +35,7 @@ export const raidedLately = (st: GameState, t: FacId, f: FacId) => st.turn - Num
 export function restingOpinion(st: GameState, a: FacId, b: FacId, r: Rel): number {
   const p = lordAndTribe(a, b);
   if (r.mart !== undefined) return TR.mart.opinion;
-  if (!p) return TRIBE[a]?.foes?.includes(b) || TRIBE[b]?.foes?.includes(a) ? -25 : 0;
+  if (!p) return st.facs[a]?.overlord === b || st.facs[b]?.overlord === a ? 25 : TRIBE[a]?.foes?.includes(b) || TRIBE[b]?.foes?.includes(a) ? -25 : 0;
   if (st.facs[p[1]]?.overlord === p[0]) return 35;
   if (r.envoy !== undefined) return st.flags[`feng_${p[1]}`] === p[0] ? 45 : TRIBE[p[1]].temper + 12; // 受封的更亲近，通过使的也记得你
   return TRIBE[p[1]].temper;

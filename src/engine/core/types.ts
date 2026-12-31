@@ -45,6 +45,10 @@ export interface County {
   queue: QueueItem[];
   governor?: string;
   captured?: number; // 最近易手的回合
+  held?: Held; // 占据之地：和约没定以前，名分上还是原主的（world/hold.ts）
+  reg?: FacId; // 在哪一家名下编过户。编过户的、本是故土的，照常纳赋征兵
+  tame?: number; // 编户办到几成，0–1
+  riot?: number; // 民变之势，0–100
   siege?: { by: FacId; p: number }; // 被围攻的进度，到 1 城破
   raided?: number; // 粮道被劫，到该回合前不通粮
   terrain: Terrain; // 主要地形，决定阵地宽度
@@ -55,6 +59,9 @@ export interface County {
   wonders?: Record<string, number>; // 奇观、古迹及其等级
   tend?: 'even' | 'grain' | 'coin' | 'war' | 'learn'; // 营建托付给太守，偏重哪一样
 }
+
+/** 占据：of 原主；cap 本是它的治所；up 它自己又是从谁手里占来的 */
+export interface Held { of: FacId; cap?: boolean; up?: FacId }
 
 type Order = { k: 'hold' } | { k: 'move'; to: string } | { k: 'attack'; to: string };
 export interface Template { id: string; name: string; inf: number; cav: number; arc: number }
@@ -137,6 +144,7 @@ export interface Faction {
   policies?: Partial<Record<PolCat, { id: string; at: number }>>; // 现行政令与推行的回合
   calm?: number; // 连续无战事的季数
   income?: { coin: number; grain: number; sci: number };
+  settle?: 0 | 1 | 2; // 编户之策：缓办、照办、急办；不写就是照办
   work?: { id: string; coin: number; grain: number; turns: number; done: number; pace: 1 | 2 }; // 正在兴办的国之大役
   works?: string[]; // 办成的大役
   grade?: Record<string, number>; // 办成以后又往下修的：修到第几期
@@ -148,7 +156,33 @@ export interface Faction {
   campaign?: Campaign; // 正在倾国出征
   camped?: number; // 上次倾国出征收兵的回合
   house?: House; // 从别国分出来的：国名、本土（读档时据此登记）
+  ring?: Record<FacId, Ring>; // 细作：在各国经营的眼线（realm/spy.ts）
+  guard?: string; // 在国中专司缉捕细作的人
+  forged?: Record<string, number>; // 造作的名目：哪一郡、到哪一季失效
+  framed?: number; // 上次有人伪造它将要用兵的边报，在哪一季
+  rivals?: Rival[]; // 认定的宿敌（realm/rival.ts）
+  vigor?: number; // 声势，0–100：压过宿敌得来，平日慢慢淡去
+  bond?: Bond; // 身为附庸，与宗主之间的约（world/liege.ts、realm/liege.ts）
+  broke?: { of: FacId; at: number }; // 背弃了哪家宗主、在哪一季
 }
+
+/** 附庸的贡赋：藩屏免贡，减免，加征；不写就是常例 */
+export type Tax = 'shield' | 'light' | 'fair' | 'heavy';
+/** 附庸与宗主之间的约。of 奉谁为宗主：换了宗主，旧约作废 */
+export interface Bond {
+  of: FacId;
+  tax?: Tax; taxAt?: number; // 贡赋，哪一季定的
+  tilt?: number; soothed?: number; lured?: number; // 一时之感添减的离心；上次抚慰、上次被人策动的季
+  merge?: number; // 归并办到了几成，0–100；没有就是没在办
+  fief?: number; // 本国所封的，在哪一季
+  back?: { f: FacId; at: number; seen?: true }; // 谁暗许了外援；宗主知不知道
+  brew?: number; // 对玩家：哪一季起显出反状
+}
+
+/** 在一国经营的眼线：n 深浅（0–100）；by 主持的人，没有就慢慢散去；at 哪一季起；cold 事泄之后到哪一季才接着长 */
+export interface Ring { n: number; by?: string; at: number; cold?: number }
+/** 宿敌：at 哪一季认定；hit 上次向它开战的季 */
+export interface Rival { f: FacId; at: number; hit?: number }
 
 /** 倾国出征：把府库和兵源押上去，几路大军同打一家，到期见分晓 */
 export interface Campaign { foe: FacId; name: string; goals: string[]; own: number; since: number; until: number; camps: number }
@@ -180,7 +214,9 @@ export interface Rel {
   ally: boolean;
   truce: number; // 停战剩余回合
   opinion: number; // −100 到 100，双向共用
-  score: number; // 战争分，正数对键里排在前面的一方有利
+  score: number; // 战功：野战、攻守的输赢，正数对键里排在前面的一方有利。战争分另加占据和目标两笔，查问用 util.ts 的 scoreOf
+  aim?: Aim; // 这一仗的战争目标
+  lead?: string; // 应别人之约参战的，记着主战的是哪两家（rk 的键）
   since?: number; // 开战回合
   kin?: boolean; // 两家联姻
   hostage?: { by: FacId; ch: string; until: number }; // 质子：by 手里扣着对方的人，对方不能向 by 宣战
@@ -189,6 +225,9 @@ export interface Rel {
   bare?: FacId; // 这一仗是谁师出无名挑起的
   gift?: number; // 上次赠礼的回合
 }
+
+/** 战争目标：by 谁定的；cb 出兵的名目，没有就是师出无名；k 取一郡、取其治所、胜其军；at 哪一郡、哪座治所；ids 指的是哪几处；p 据有目标攒下的战争分，从 by 的角度 */
+export interface Aim { by: FacId; cb?: string; k: 'jun' | 'cap' | 'win'; at?: string; ids: string[]; p: number }
 
 /** 包围网：几家共防一家 */
 export interface Net {
@@ -217,7 +256,8 @@ export type PeaceTerm =
   | { k: 'pay'; by: FacId; coin: number }
   | { k: 'vassal'; by: FacId }
   | { k: 'hostage'; by: FacId; ch: string }
-  | { k: 'unally'; by: FacId };
+  | { k: 'unally'; by: FacId }
+  | { k: 'humble'; by: FacId };
 
 export interface Character {
   id: string;
@@ -376,12 +416,13 @@ export type CounselKind = 'take' | 'strike' | 'guard' | 'lijian' | 'ally' | 'kin
 export interface Counsel { by: string; k: CounselKind; t: string; x?: string; cost?: number; turn: number }
 
 /** 教学局：哪一课、走到第几步（−1 是还没开讲）、最远到过第几步。open 是这一课放开的几样，平时军议不问、任务不走 */
-export interface Teach { id: string; i: number; top: number; open?: ('council' | 'tree')[] }
+/** 教到第几步。left 是跳过没做的几步，退回去还能补 */
+export interface Teach { id: string; i: number; top: number; left?: number[]; open?: ('council' | 'tree')[] }
 
 /** 难度：从容、寻常、艰难（见 level.ts） */
 export type Level = 'easy' | 'mid' | 'hard';
 /** 存档格式的版本。改了 GameState 的结构就加一，并在 game/upgrade.ts 的 STEPS 里写明旧档怎么变过来 */
-export const SAVE = 8;
+export const SAVE = 9;
 export interface GameState {
   version: number; // 存档格式的版本，见 SAVE
   scenario: string; // 剧本 id

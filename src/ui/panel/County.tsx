@@ -1,7 +1,7 @@
 // 右侧栏：一座城。七块地怎么修、排着什么工、谁守着、驻了哪些兵。别家的城也能看，自家的才能动。
 import { FAR_SITE } from '../../data/sites';
 import { armiesAt } from '../../engine/core/armies';
-import { BLDS, IMPS, TERRAIN } from '../../engine/core/content';
+import { BLDS, IMPS } from '../../engine/core/content';
 import { RULES } from '../../engine/core/rules';
 import { GOODS, WONDER } from '../../engine/core/tradedata';
 import type { BldId, BuildTarget, County, GameState } from '../../engine/core/types';
@@ -9,33 +9,32 @@ import { dqm, hz, men, q, sgn, tx } from '../../engine/core/units';
 import { char, county, facName, govOf, junSites, readyOf, size, wholeJun } from '../../engine/core/util';
 import { garrison, recruitLimit } from '../../engine/world/field';
 import { armyVisible, visibleSet } from '../../engine/world/fog';
+import { whyNoLevy, whyNoWorks } from '../../engine/world/hold';
 import { modsText } from '../../engine/world/mods';
 import { type BuildOpt, buildOptions, dequeue, enqueue, impMax, qName, rush, rushCost } from '../../engine/econ/build';
 import { bringSettlers, canRelief, canSettle, relief } from '../../engine/econ/grain';
 import { supplyMap } from '../../engine/econ/supply';
 import { gainOf, headway, idleCities, queueDays, rankBuilds, tendCities, WANT, type Want } from '../../engine/econ/tend';
-import { nextTier, tierOf, TIERS } from '../../engine/econ/tier';
-import { goodIncome, priceOf, WONDER_HELP } from '../../engine/econ/trade';
-import { CENTER_BY_KIND, countyOut, housingOf, orderTarget, tileYield, type YieldPart } from '../../engine/econ/yields';
+import { tierOf, TIERS } from '../../engine/econ/tier';
+import { goodIncome, WONDER_HELP } from '../../engine/econ/trade';
+import { CENTER_BY_KIND, countyOut, housingOf, netOut, orderTarget, tileYield, type YieldPart } from '../../engine/econ/yields';
 import { setGovernor } from '../../engine/people/posts';
-import { siteDef } from '../../engine/war/war';
 import { Choose } from '../kit/Choose';
 import { Act, Bar, Pips, Seal, signed, Y } from '../kit/common';
 import { I } from '../kit/icons';
 import { tip } from '../kit/tip';
-import { junTitle, relText, siteKind, spanOf, stormIn } from '../kit/words';
+import { junTitle, landName, relText, siteKind, spanOf, stormIn } from '../kit/words';
 import { ActFn } from '../state/live';
 import { CityHead } from '../scene/City';
 import { CityScene, CityStage, type Mark } from '../scene/CityScene';
 import { WooBox } from './FacActs';
+import { cartTip, goodTip, guardTip, orderTip, pctUp, popIn, popTip, tierTip } from './citytips';
+import { HoldRow } from './Hold';
 import { Fore } from './Wary';
 import { YieldList } from './yields';
 import { useState } from 'preact/hooks';
 
 const BLD_ICON: Record<BldId, string> = { walls: 'walls', barracks: 'barracks', market: 'market', granary: 'granary', academy: 'academy', office: 'office' };
-
-/** 倍率写成百分比：1.25 → +25% */
-const pctUp = (v: number) => { const p = Math.round((v - 1) * 100); return p === 0 ? '±0' : (p > 0 ? '+' : '−') + Math.abs(p) + '%'; };
 
 function optNote(t: BuildTarget, lvl: number) {
   if (t.kind === 'bld') return BLDS[t.b].note;
@@ -43,12 +42,12 @@ function optNote(t: BuildTarget, lvl: number) {
   return IMPS[t.imp].note;
 }
 
-export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClose, onMuster }: { onJun: () => void; st: GameState; id: string; act: ActFn; onFac: (f: string) => void; onArmy: (id: string) => void; onCounty: (id: string) => void; onClose: () => void; onMuster: (at: string) => void }) {
+export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClose, onMuster, onParley }: { onJun: () => void; st: GameState; id: string; act: ActFn; onFac: (f: string) => void; onArmy: (id: string) => void; onCounty: (id: string) => void; onClose: () => void; onMuster: (at: string) => void; onParley: (f: string) => void }) {
   const c = county(st, id);
   const me = st.player;
   const mine = c.owner === me;
   const detail: YieldPart[] = [], o = countyOut(st, c, detail);
-  const ranked = mine ? rankBuilds(st, c, c.tend) : [];
+  const ranked = mine ? rankBuilds(st, c, c.tend) : [], halt = mine ? whyNoWorks(st, c) : null, noLevy = mine ? whyNoLevy(st, c) : null;
   const tileOf = (t: BuildTarget) => (t.kind === 'imp' ? t.tile : 0);
   const [tile, setTile] = useState<number>(() => (mine && !c.queue.length && ranked[0] ? tileOf(ranked[0].t) : 0));
   const [big, setBig] = useState(false), [inn, setIn] = useState<number | null>(null);
@@ -60,8 +59,7 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
   const fogged = !vis.has(c.id);
   const jun = junSites(st, c.jun);
   const whole = wholeJun(st, c);
-  const sdef = siteDef(c);
-  const yNet = { F: o.surplus, P: o.P, C: o.C, S: o.S, iron: o.iron, horse: o.horse, man: o.man };
+  const yNet = netOut(st, c, o);
   const wonders = Object.entries(c.wonders ?? {}).filter(([w, lv]) => lv > 0 && WONDER[w]);
   // 图上的小圆：哪块在修、哪块能修、哪块最该修
   const marks: Record<number, Mark> = {};
@@ -71,23 +69,22 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
     c.queue.forEach((x, i) => { marks[tileOf(x.target)] = { k: 'busy', p: i ? 0 : headway(st, c) }; });
   }
   const sm = supplyMap(st, me).get(c.id), raided = c.raided && c.raided > st.turn;
-  const need = RULES.growthBase + RULES.growthPerPop * c.pop, room = housingOf(st, c);
-  const perM = o.surplus > 0 ? (o.surplus * (1 - RULES.grainTax)) / 3 : 0, popM = c.pop >= room ? Infinity : perM > 0 ? Math.max(1, Math.ceil((need - c.growth) / perM)) : Infinity;
-  const tier = TIERS[tierOf(c)], nx = nextTier(c);
+  const room = housingOf(st, c), popM = popIn(st, c, o);
   return (
     <div class="side cty">
       <CityHead st={st} c={c}>
         <button class="seal-btn" onClick={() => c.owner !== 'none' && onFac(c.owner)} {...tip({ h: facName(st, c.owner), b: '点击查看该势力。' })}><Seal st={st} f={c.owner} s={22} /></button>
-        <div class="side-t"><b>{c.name}<small class="tier" {...tip({ h: tier.name, s: tier.out ? `产出 +${Math.round(tier.out * 100)}%，民心 +${tier.order}` : '', b: nx ? `再${nx.dev ? `开垦营建${hz(nx.dev)}级` : ''}${nx.dev && nx.pop ? '、' : ''}${nx.pop ? `添${q('pop', nx.pop, true)}` : ''}，便是${nx.name}。` : '已达最高等第。', g: 'tier' })}>{tier.name}</small></b><span>{siteKind(c)}{c.kind === 'tribe' ? ` · ${c.zhou}` : c.kind === 'seat' ? ` · ${c.zhou} · 治${c.seat}` : ` · 属${junTitle(c)} · ${c.zhou}`}{st.facs[c.owner]?.capital === c.id ? ' · 治所' : ''}{c.core !== c.owner && c.core !== 'none' ? ` · 原属${facName(st, c.core)}` : ''}</span></div>
+        <div class="side-t"><b>{c.name}<small class="tier" {...tip(tierTip(c))}>{TIERS[tierOf(c)].name}</small></b><span>{siteKind(c)}{c.kind === 'tribe' ? ` · ${c.zhou}` : c.kind === 'seat' ? ` · ${c.zhou} · 治${c.seat}` : ` · 属${junTitle(c)} · ${c.zhou}`}{st.facs[c.owner]?.capital === c.id ? ' · 治所' : ''}{c.core !== c.owner && c.core !== 'none' ? ` · 原属${facName(st, c.core)}` : ''}</span></div>
         <button class="x" onClick={onClose} aria-label="关闭"><I n="close" /></button>
       </CityHead>
       <div class="side-b">
         <div class="statrow county-s">
-          <Y n="pop" v={`${q('pop', c.pop)}/${q('pop', room)}`} t={{ h: '人口', s: `${q('pop', c.pop, true)}，上限 ${q('pop', room, true)}`, rows: [['添丁', c.pop >= room ? '已达上限，修建粮仓可提高' : o.surplus <= 0 ? '余粮不足，人口停止增长' : `约${hz(popM)}个月后增加${q('pop', 1, true)}`, o.surplus <= 0 ? 'bad' : 'good']], g: 'pop' }} />
-          <span class="y" {...tip({ h: '民心', s: `${Math.round(c.order)}，趋向 ${Math.round(ot.v)}`, rows: ot.parts.map((p) => [p.label, sgn(p.v), p.v < 0 ? 'bad' : 'good']), g: 'order' })}><I n="order" s={12} />{Math.round(c.order)}<Bar v={c.order} w={24} /></span>
-          <Y n="shield" v={men(garrison(st, c))} t={{ h: '守备', s: `${men(garrison(st, c))}人`, rows: sdef > 1 ? [['地势', `+${Math.round((sdef - 1) * 100)}%`, 'good']] : undefined, g: 'garrison' }} />
+          <Y n="pop" v={`${q('pop', c.pop)}/${q('pop', room)}`} t={popTip(st, c, o)} />
+          <span class="y" {...tip(orderTip(st, c))}><I n="order" s={12} />{Math.round(c.order)}<Bar v={c.order} w={24} /></span>
+          <Y n="shield" v={men(garrison(st, c))} t={guardTip(st, c)} />
           {c.siege && c.siege.p > 0 && <span class="y bad" {...tip({ h: '被围', s: `围城 ${Math.round(c.siege.p * 100)}%，${stormIn(st, c.id)}`, g: 'siege' })}><I n="swords" s={12} />{Math.round(c.siege.p * 100)}%</span>}
         </div>
+        <HoldRow st={st} c={c} onParley={onParley} />
         {c.owner === 'none' && <WooBox st={st} c={c} act={act} />}
         <div class="farm-box">
           <CityScene st={st} c={c} sel={tile} worked={o.worked} marks={marks} onSel={setTile} pause={big} />
@@ -103,7 +100,7 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
         )}
         <TileCard st={st} c={c} tile={tile} mine={mine} worked={o.worked} best={!c.queue.length ? ranked[0]?.t : undefined} act={act} />
         {mine && <BuildQueue st={st} c={c} act={act} />}
-        {mine && <TendRow st={st} c={c} act={act} onCounty={onCounty} />}
+        {halt ? <p class="info">{halt}。</p> : mine && <TendRow st={st} c={c} act={act} onCounty={onCounty} />}
         {mine && (
           <div class="acts2">
             <Act brush icon="relief" label="赈济" cost={<><I n="grain" s={10} />{q('grain', RULES.reliefGrain)} → 民心 +{RULES.reliefOrder}</>} why={canRelief(st, c)} tip="relief" onClick={() => act((s) => relief(s, county(s, id)))} />
@@ -118,16 +115,16 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
         )}
         {(c.good || wonders.length > 0 || sm) && (
           <div class="statrow goodsrow">
-            {c.good && <span class="y good-chip" style={{ borderColor: GOODS[c.good].color }} {...tip({ h: `特产 · ${GOODS[c.good].name}`, s: `行情 ${priceOf(st, c.good)}`, b: `${GOODS[c.good].note}。据有产地即获：${modsText(GOODS[c.good].mods)}。`, g: 'goods' })}><I n={GOODS[c.good].icon} s={12} />{GOODS[c.good].name}<small>{dqm('coin', goodIncome(st, c))}钱/月</small></span>}
+            {c.good && <span class="y good-chip" style={{ borderColor: GOODS[c.good].color }} {...tip(goodTip(st, c))}><I n={GOODS[c.good].icon} s={12} />{GOODS[c.good].name}<small>{dqm('coin', goodIncome(st, c))}钱/月</small></span>}
             {wonders.map(([w, lv]) => <span key={w} class="y wonder-chip" {...tip({ h: WONDER[w].name, b: `${WONDER[w].note}。${modsText(WONDER[w].lv[Math.min(lv, WONDER[w].lv.length) - 1])}。`, g: 'wonder' })}><I n="wonder" s={12} />{WONDER[w].name}{WONDER[w].ancient && lv > 1 ? '（修缮）' : ''}</span>)}
-            {sm && <span class={'y' + (raided ? ' bad' : '')} {...tip({ h: '粮道', s: `此地可养${men(sm.cap)}人`, rows: [['就地', men(sm.local) + '人', ''], ['粮道转运', men(sm.cap - sm.local) + '人', ''], ...(sm.hops < 99 ? [['离粮源', `${hz(sm.hops)}程`, ''] as [string, string, '']] : [])], g: 'supply' })}><I n="cart" s={12} />{raided ? '粮道被劫，' : ''}可养{men(sm.cap)}人</span>}
+            {sm && <span class={'y' + (raided ? ' bad' : '')} {...tip(cartTip(st, c))}><I n="cart" s={12} />{raided ? '粮道被劫，' : ''}可养{men(sm.cap)}人</span>}
           </div>
         )}
         {mine && (
           <div class="recruit">
             <span class="lbl" {...tip('muster')}><I n="man" s={12} />征兵</span>
             <button class="mini" disabled={!!(c.siege && c.siege.p > 0)} onClick={() => onMuster(c.id)} {...tip({ h: '在此集结', b: '打开军务，按[[template|编制]]征兵，于本郡成军。', why: c.siege && c.siege.p > 0 ? ['城被围，不能集结'] : undefined })}><I n="barracks" s={13} />在此集结</button>
-            <span class="info">本季可出{men(Math.max(0, recruitLimit(c) - (c.rec ?? 0)))}人</span>
+            <span class="info">{noLevy ?? `本季可出${men(Math.max(0, recruitLimit(c) - (c.rec ?? 0)))}人`}</span>
           </div>
         )}
         {mine && !isSeat && (
@@ -179,8 +176,8 @@ const icon = (t: BuildTarget) => (t.kind === 'bld' ? BLD_ICON[t.b] : t.kind === 
 function TileCard({ st, c, tile, mine, worked, best, act }: { st: GameState; c: County; tile: number; mine: boolean; worked: number[]; best?: BuildTarget; act: ActFn }) {
   const t = c.tiles[tile], opts = buildOptions(st, c, tile), full = c.queue.length >= RULES.queueMax;
   const now = tile === 0 ? CENTER_BY_KIND[c.kind] as Record<string, number> : tileYield(st, c, tile);
-  const title = tile === 0 ? `${c.kind === 'seat' ? '郡城' : c.kind === 'tribe' && !FAR_SITE.has(c.id) ? '部落' : siteKind(c)} · ${c.seat}` : `${TERRAIN[t.t].name}${t.imp ? ` · ${IMPS[t.imp].name}${hz(t.lvl)}级` : ' · 未开垦'}`;
-  const shown = mine ? opts.filter((x) => (tile ? !t.imp || (x.target.kind === 'imp' && x.target.imp === t.imp) : true)) : [];
+  const title = tile === 0 ? `${c.kind === 'seat' ? '郡城' : c.kind === 'tribe' && !FAR_SITE.has(c.id) ? '部落' : siteKind(c)} · ${c.seat}` : `${landName(t.t)}${t.imp ? ` · ${IMPS[t.imp].name}${hz(t.lvl)}级` : ' · 未开垦'}`;
+  const shown = mine && !whyNoWorks(st, c) ? opts.filter((x) => (tile ? !t.imp || (x.target.kind === 'imp' && x.target.imp === t.imp) : true)) : [];
   const first = (x: BuildOpt) => (best && JSON.stringify(best) === JSON.stringify(x.target) ? 0 : x.ok ? 1 : 2);
   const main = shown.filter((x) => x.target.kind !== 'wonder').sort((a, b) => first(a) - first(b)), won = shown.filter((x) => x.target.kind === 'wonder');
   const Card = (op: BuildOpt) => {
@@ -220,7 +217,7 @@ function BuildQueue({ st, c, act }: { st: GameState; c: County; act: ActFn }) {
       {c.queue.map((x, i) => (
         <div key={i} class={'bq-i' + (i ? '' : ' on')}>
           <I n={icon(x.target)} s={15} />
-          <span class="bq-n"><b>{qName(x.target, c)}</b>{x.target.kind === 'imp' && <small>{TERRAIN[c.tiles[x.target.tile].t].name}</small>}</span>
+          <span class="bq-n"><b>{qName(x.target, c)}</b>{x.target.kind === 'imp' && <small>{landName(c.tiles[x.target.tile].t)}</small>}</span>
           <span class="bq-b"><i style={{ width: `${Math.round((i ? 0 : headway(st, c)) * 100)}%` }} /><em {...tip({ h: '工期', b: '每日投入本城之工，月底结算进度。', g: 'build' })}>{i ? `排队，${spanOf(days[i])}后成` : `${spanOf(days[i])}后成`}</em></span>
           {i === 0 && <button class="mini" data-sfx="coin" disabled={F.coin < rc} onClick={() => act((s) => { rush(s, county(s, c.id)); })} {...tip({ h: '赶工', s: `花钱 ${q('coin', rc, true)}，即刻完工`, why: F.coin < rc ? ['钱不足'] : undefined })}>赶工 {q('coin', rc)}</button>}
           <button class="bq-x" onClick={() => act((s) => { dequeue(s, county(s, c.id), i); })} aria-label="撤下" {...tip(x.target.kind === 'wonder' ? { h: '撤下营造', b: '退还开工费用，已投入的工不退还。' } : { h: '撤下' })}><I n="close" s={10} /></button>

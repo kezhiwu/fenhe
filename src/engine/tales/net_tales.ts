@@ -10,9 +10,9 @@ import { borders } from '../world/facts';
 import { neighbors } from '../world/map';
 import { addBuff } from '../world/mods';
 import { alarm, extent, netOn, netWith, sway, waryOf } from '../world/wary';
-import { makeVassal } from '../people/life';
 import { transfer } from '../realm/factions';
 import { backGain, cessions, enter, fight, fighters, giveBack, homesOf, leave, NET, quit, settle, standing, weak, whyEnter } from '../realm/league';
+import { makeVassal } from '../realm/liege';
 import { type Card, cd, fame, free, GR, legit, like, M, mark, notice, rulerOf } from './kit';
 import { clamp, poor } from './tribe_tales';
 

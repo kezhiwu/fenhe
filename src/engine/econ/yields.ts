@@ -4,6 +4,7 @@ import { RULES as R } from '../core/rules';
 import type { County, GameState, Ledger } from '../core/types';
 import { char, govOf, hasTrait, wholeJun } from '../core/util';
 import { seatCount } from '../world/facts';
+import { glutOrder, holdOf, takeOf } from '../world/hold';
 import { mod, Mods, modsOf } from '../world/mods';
 import { tierOf, TIERS } from './tier';
 import { WORK_ORDER, WORK_ORDER_FAST, workGoing } from './works';
@@ -72,15 +73,20 @@ export function orderTarget(st: GameState, c: County): { v: number; parts: Ledge
     const over = Math.min(15, Math.floor(Math.max(0, seatCount(st, f.id) - 20) / 2));
     if (over > 0) parts.push({ label: '疆域过广', v: -over });
   }
-  if (c.captured !== undefined) {
+  const h = holdOf(st, c);
+  if (h === 'held') parts.push({ label: '占据', v: -R.orderHeld });
+  else if (h === 'new') parts.push({ label: '新附', v: -Math.round(R.orderFresh * (1 - (c.tame ?? 0))) });
+  else if (c.captured !== undefined) {
     const k = Math.max(0, 1 - (st.turn - c.captured) / 8);
-    if (k > 0) parts.push({ label: '新附', v: -Math.round(R.orderCaptured * k) });
+    if (k > 0) parts.push({ label: '易主未久', v: -Math.round(R.orderBack * k) });
   }
   if (c.core !== c.owner) {
-    parts.push({ label: '非故地', v: -R.orderNotCore });
-    const nc = Math.min(R.orderNotCore, Math.round(mod(st, f, 'notCore')));
+    const v = h === 'own' ? R.orderReg : R.orderNotCore, nc = Math.min(v, Math.round(mod(st, f, 'notCore')));
+    parts.push({ label: '非故地', v: -v });
     if (nc) parts.push({ label: '安抚新附', v: nc });
   }
+  const glut = f ? glutOrder(st, f.id) : 0;
+  if (glut) parts.push({ label: '未治之地过多', v: -glut });
   const v = Math.max(5, Math.min(100, parts.reduce((s, p) => s + p.v, 0)));
   return { v, parts };
 }
@@ -141,4 +147,9 @@ export function countyOut(st: GameState, c: County, parts?: YieldPart[]): County
     iron: base.iron, horse: base.horse, man: base.man * order * mm,
     worked, spec, mult, food, surplus: F - food, housing: housingOf(st, c),
   };
+}
+/** 每季实得：占据的、没编户的，粮、钱、学识、兵源只收得到几成（takeOf） */
+export function netOut(st: GameState, c: County, o: CountyOut = countyOut(st, c)) {
+  const k = takeOf(st, c);
+  return { F: o.surplus > 0 ? o.surplus * (1 - R.grainTax * (1 - k)) : o.surplus, P: o.P, C: o.C * k, S: o.S * k, iron: o.iron * k, horse: o.horse * k, man: o.man * k };
 }

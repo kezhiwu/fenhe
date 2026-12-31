@@ -2,7 +2,7 @@
 // 每件事都要花日子，明的暗的各只能办一件；成不成看双方的性情、本事和交情，先把几成把握一条条摆出来。
 import { isFar } from '../../data/tribes';
 import type { Character, Deed, FacId, GameState } from '../core/types';
-import { atWar, char, facName, hasTrait, log, lucky, rand, rel, tale } from '../core/util';
+import { atWar, char, facName, hasTrait, log, lucky, rand, rel, stopWar, tale } from '../core/util';
 import { apart } from '../world/facts';
 import { isF } from '../world/family';
 import { relieve } from '../world/staff';
@@ -238,7 +238,7 @@ function resolve(st: GameState, f: FacId, d: Deed): DeedEnd | null {
       if (to.status === 'free') { to.fac = f; to.status = 'active'; to.loyalty = 75; to.loc = undefined; return end(`${n}为报旧恩前来投奔`, '加入本方，无须花费', true); }
       if (other) {
         const r = rel(st, f, other);
-        if (st.facs[other].ruler === to.id) { r.opinion = Math.min(100, r.opinion + 35); if (r.war && r.score !== undefined && rand(st) < 0.5) { r.war = false; r.score = 0; r.truce = 6; return end(`${n}为报旧恩撤兵`, '两方停战六季', true); } return end(`${n}为报旧恩遣使修好`, '好感 +35'); }
+        if (st.facs[other].ruler === to.id) { r.opinion = Math.min(100, r.opinion + 35); if (r.war && r.score !== undefined && rand(st) < 0.5) { stopWar(r); r.truce = 6; return end(`${n}为报旧恩撤兵`, '两方停战六季', true); } return end(`${n}为报旧恩遣使修好`, '好感 +35'); }
         const g = Math.round(st.facs[other].coin * 0.08); st.facs[other].coin -= g; F.coin += g;
         return end(`${n}为报旧恩，暗中资助钱款`, '获得钱款');
       }

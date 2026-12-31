@@ -8,12 +8,12 @@ import { refreshName } from '../core/names';
 import type { Army, Character, County, FacId, GameState } from '../core/types';
 import { ageOf, char, countiesOf, county, hasTrait, log, rand, rel, size, tale } from '../core/util';
 import { claim, moveChar } from '../world/evkit';
+import { isKin } from '../world/family';
 import { neighbors } from '../world/map';
 import { forgetGrand, realmy } from '../world/spheres';
 import { vacate } from '../world/staff';
 import { ensureEstates } from '../people/estates';
 import { genChar } from '../people/life';
-import { isKin } from '../people/posts';
 import { raise, spawnArmy } from './factions';
 
 const batt = (st: GameState, f: FacId) => armiesOf(st, f).reduce((s, a) => s + size(a), 0);
@@ -48,7 +48,9 @@ function brand(st: GameState, f: FacId, who: Character, seat: County, sites: str
       id = `h_${of}_${{ 东: 'e', 西: 'w', 南: 's', 北: 'n' }[dir]}`;
       if (st.facs[id]?.alive || id === f) id += st.turn;
       const base = TRIBE[of]?.name ?? P.name;
-      name = Object.values(st.facs).some((o) => o.alive && o.name === dir + base) ? `${seat.zhou}${base}` : dir + base;
+      // 先按方位称，已有人用的改冠州名、城名；与国名重字的不用（安息安息、倭倭国）
+      const names = [dir, seat.zhou, seat.name].filter((x) => !base.startsWith(x)).map((x) => x + base);
+      name = names.find((n) => !Object.values(st.facs).some((o) => o.alive && o.name === n)) ?? names[0];
       color = tint(st.facs[f].color, dir === '东' || dir === '北' ? 0.35 : -0.35);
     }
     const nat = TRIBE[of]?.native;
@@ -208,6 +210,7 @@ export function grant(st: GameState, f: FacId, p: Fief): FacId | null {
   vacate(st, c.id);
   const id = carve(st, f, c.id, seat, sites, { over: true, share: 0.6, legit: 55, rank: 0, armies: mine, staff: [], camps: Math.max(3, sites.length * 0.7) });
   if (!id) return null;
+  st.facs[id].bond = { of: f, fief: st.turn };
   F.coin -= cost;
   F.legit = Math.min(100, F.legit + (p.kin ? 3 : 1));
   const r = rel(st, f, id); r.opinion = p.kin ? 60 : 50;

@@ -9,14 +9,15 @@ import { WONDER } from '../core/tradedata';
 import type { Army, BldId, County, FacId, GameState, UnitType } from '../core/types';
 import { char, countiesOf, county, facName, log, rand, scaleArmy, size, yearOf } from '../core/util';
 import { moveChar } from '../world/evkit';
+import { isKin } from '../world/family';
 import { NAMES } from '../world/goals';
 import { setOwner } from '../world/land';
 import { outsider, realmy } from '../world/spheres';
 import { join } from '../world/staff';
 import { finishWonder, wonderAt } from '../econ/trade';
-import { breakFree, debut, genChar, promote } from '../people/life';
-import { isKin } from '../people/posts';
+import { debut, genChar, promote } from '../people/life';
 import { revolt, spawnArmy, transfer } from '../realm/factions';
+import { breakFree } from '../realm/liege';
 import { giveChar } from './missions';
 import { crown } from './reward';
 

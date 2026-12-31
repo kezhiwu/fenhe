@@ -4,6 +4,5 @@ ad2e8889	Sell grain	粜
 90e9f10d	Buy grain	籴
 7871bcf5	Auto-build: on	自动营建：开
 49185139	Auto-build: off	自动营建：关
-90ed2ea2	Surplus grain	余粮
 82c13ee8	Grain left each month after the population has eaten; see [[grain|grain]].	扣除人口食用后每月所余之粮，见[[grain|粮]]。
 8de6a65f	Idle · Assign	闲置 · 安排营建

@@ -1,0 +1,40 @@
+0fb1b0ed	In {0}, depth {1}	{0}境内，深度 {1}
+b1c8c60c	Risk of exposure each season	每季事泄之险
+baf1ba2a	Siege speed	围城速度
+a6dc5de2	Its strength and the whereabouts of its armies are known	其兵力与军队所在，皆可得知
+c21ef024	Exposed recently; no growth for {0} seasons	事泄未久，{0}季之内不再增长
+fd6a76ef	Can hold no other post in the meantime, and may be captured if the network is exposed.	经营期间不能兼任他职；一旦事泄，可能被对方擒获。
+0b91a795	A person of no name is hired to run the network, so that no officer is tied up.	募集无名之士主持其事，不占用本方人物。
+9f156218	exposed, no growth for {0} seasons	事泄，{0}季内不再增长
+ddc88e3f	run by a retainer	门客主持
+024ba52a	run by {0}	{0}主持
+1b1b712c	no one in charge, fading each season	无人主持，逐季消散
+03f7b71b	Send Another Agent	另遣细作
+035c3adb	Send an Agent	遣细作
+9b4fb8a0	Stir Up Unrest	煽动民变
+ea6f8cda	Rumors are spread in one city: [[riot|Unrest]] +{0}, Support −{1}. Where Support is below {2}, Unrest goes on building and the people rise at 100. Capitals and cities under siege cannot be chosen.	择其一城散布流言：[[riot|民变]] +{0}，民心 −{1}。民心低于 {2} 之城，民变将继续累积，满 100 即起事。治所与被围之城不在此列。
+e41a3a3b	Forge a Border Report	伪造边报
+aaf93eb4	Word is spread that it is about to march in force, and its neighbors grow [[wary|Wariness]] of it +{0}. {1} seasons must pass before it works against the same realm again.	称其将大举用兵，使与之接壤的各方对其[[wary|戒心]] +{0}。同一方须隔{1}季方可再用。
+d0684731	Recall	召回
+54c0b043	The agent returns and is free for other posts. With no one in charge, the network falls by {0} each season.	主持者归还赋闲，眼线无人经营，每季 −{0}。
+893692df	Claim {0}	宣称{0}
+9a0d76b9	It holds {0} places there: {1}.	对方据有其中{0}处：{1}。
+1f7b41da	{0} places	{0}处
+993f9d76	Stir Up {0}	煽动{0}
+6fc6fc16	Support is low, and Unrest will go on building	民心低落，民变将继续累积
+90870b32	Support still holds, and Unrest will subside season by season	民心尚安，民变将逐季消退
+bd38099a	Networks Abroad	各处眼线
+d6cedfa3	{0} at work, {1} at most	经营{0}家，至多{1}家
+5d192195	None yet, {0} at most	尚未经营，至多{0}家
+d6b57a46	Can be sent to	可遣往
+42f5dceb	An Agent to {0}	遣细作往{0}
+1783731f	An officer hunts the [[spy|spies]] of other realms at home. Their networks grow at half speed and run a far higher risk of exposure, and their depth becomes known.	命一人在国中缉捕他方[[spy|细作]]：他方眼线增长减半，事泄之险大增，并可查知其深浅。
+5e2651d9	Dismiss	撤去
+fea135da	Appoint	委任
+95d6e06c	No officer is free	无赋闲之人可用
+3880ee4b	The higher the Wit, the easier spies are found out.	谋略越高，破获越易。
+6d65b11d	Found at home: {0}	境内查得：{0}
+f9ba939b	depth {0}	深 {0}
+c67b892f	No foreign network found	境内未见他方眼线
+baefa191	No one appointed; foreign networks go unseen	未设专人，他方眼线不明
+32275136	Wit {0}	谋 {0}

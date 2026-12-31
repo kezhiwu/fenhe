@@ -20,6 +20,7 @@ e7c26ea3	An envoy returned only recently; available again in {0} seasons	使者�
 5103f154	Already holds our investiture	已受本方册封
 00c9ef28	No envoys exchanged yet	尚未通使
 8d176c30	Requires control of the Emperor or an imperial title	须奉天子或已称帝
+e51b1eeb	Requires Favor {0} (now {1})	好感须达 {0}（现 {1}）
 e0cd2905	Already invested by {0}; a higher Favor is needed before it will change	已受{0}册封，好感更高时方肯改受
 a1943c36	{0} names {1} {2}	{0}册封{1}为{2}
 2d6fd21f	The embassy to {0} has turned back	出使{0}的使团中途折返

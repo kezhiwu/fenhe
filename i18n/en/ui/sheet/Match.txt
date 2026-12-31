@@ -5,7 +5,6 @@ cf88e969	A match for {0}	为{0}议婚
 e00136ae	Gains	收益
 cb368d14	To lose	代价
 4a4a8152	No family has a suitable match at present. Look again in a year or two; more become available as territory and Prestige grow.	暂无年貌相当的人家。一两年后可再查看，疆域与名望提高后人选增多。
-8b468ea2	Not possible	不可
 70f36307	Temperament {0}: {1}	性情{0}：{1}
 96217bfa	Dowry	嫁妆
 b9f7343c	Bride-price	聘礼

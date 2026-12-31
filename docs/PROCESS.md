@@ -1,6 +1,6 @@
 # How *Fenhe* was made — a design log
 
-I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16, 21–25 and 29–30 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
+I began working out the concept for *Fenhe* (《分合》) on 20 November 2026. The game itself was built on 14–16, 21–25 and 29–31 December 2026, as a conversation between me (Kezhi Wu) and an AI coding assistant (Claude, by Anthropic) working in a cloud development environment. I set the direction, judged every build and decided what came next; the assistant wrote the code, drafted text and ran the checks. This log records each round of that conversation: what I asked for, what was built, what was found, and what I decided.
 
 Quotes are my own messages, translated from Chinese and shortened; many were voice messages, so slips of the transcription have been corrected. The Chinese version of this log is [`PROCESS.zh-CN.md`](PROCESS.zh-CN.md).
 
@@ -64,6 +64,10 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 29–30 Dec | v3.2 | "Improve the architecture of the whole game, as a software architect would … so that later updates are easier" | Code in ordered layers, a calendar that no longer stalls, saves that upgrade themselves, a serious bug in the year 200 removed |
 | 30 Dec | v3.3 | "Think about which direction to take next to improve the game as a whole"; then "if a country conquers too fast, a coalition forms … bring in this idea and improve on it a little" | Wariness and coalitions, strain within large realms, fiefs, great upheavals: a late game that stays open |
 | 30 Dec | v3.4 | "First A, then C and D, side by side" (A: the late game; C: the phone; D: battles to see and hear) | Every page laid out at the real size of a phone, options next to each other, battles played as moving scenes with sound |
+| 31 Dec | v3.5 | "Have another look and strengthen the gameplay … it could move closer to *Europa Universalis IV*"; then, on a card with four packages, "all four, in order" | War goals, land that is occupied before it is owned, treaties priced place by place, registers for new land, unrest |
+| 31 Dec | v3.6 | The second package | Spy networks, fabricated claims, forged reports, rivals and ascendancy |
+| 31 Dec | v3.7 | The third package | Vassals with disaffection, four grades of tribute, absorption over years, foreign backing |
+| 31 Dec | v3.8 | The fourth package | Twenty map modes, with the numbers written on the map and a tooltip for each |
 
 ---
 
@@ -271,6 +275,41 @@ I also named the first idea: *"I remember that Europa Universalis IV has somethi
 - **English, once more.** Before this repository was updated, the English of more than 9,500 sentences from test games was translated again and compared. About a dozen kinds of sentence had been put together in the wrong order, so that "Sun Quan's army marches west" had become "marching west of Sun Quan's Host". They are now translated as whole sentences, and two new tests watch over them.
 - **Checked again.** 905 automated tests; eight reference games that match to the letter, since the rules did not change; about 4,700 random clicks; the text of 503 events measured on a phone; all thirteen lessons in both languages, without an error.
 
+## Phase 20 — Wars with an aim (v3.5, 31 Dec)
+
+On the morning of 31 December I turned from the interface back to the rules: *"Have another look and strengthen the gameplay. It could move closer to the way Europa Universalis IV works."* The assistant compared the two games system by system and grouped what was missing here into four packages: how a war ends and how new land is digested; what two realms can do to each other in times of peace; vassals with a will of their own; and a map that can be read without opening a page. It asked which one should come first. I chose to do all four, in that order. For each package it first read how the original system works, then proposed what to change for this game, and whenever the rules had changed it let the computer play another 20 games.
+
+- **The gap.** A captured city used to pay nine tenths of its taxes in the first season. A treaty was a choice between a few totals, and the way a war ended had nothing to do with the way it began.
+- **A cause and a goal.** Each cause of war names what has to be achieved: hold a commandery, take a capital, or defeat the armies of the enemy. Once the goal is reached, the war score rises every season. If it is still out of reach after a year, the score moves toward the defender.
+- **Occupied is not owned.** Land taken during a war still belongs to its former realm in name. It pays a fifth, raises no troops, and causes no wariness until a treaty hands it over.
+- **A treaty with prices.** Every place has its own price, and whatever is not written into the treaty goes back. The window shows how much the other side is still missing and why, and it can draft the terms the other side would accept.
+- **Registers.** New land has to be entered in the household registers. This takes ten seasons as a rule; until then the land pays four tenths and raises no troops. A realm that takes more than its officials can handle loses support everywhere, and a discontented city without a garrison may rise and return to its former realm.
+- **Measured.** Of the wars between the lords of Han China in the first fifteen years of a game, 48% now ended with terms, against 9% before, and 19% ended with the destruction of one side, against 48%.
+
+## Phase 21 — Spies, claims and rivals (v3.6, 31 Dec)
+
+- **Where a cause comes from.** An agent builds a network in another realm, faster if the agent is clever and slower if the other side has a good adviser. Beyond a depth of 20 the network shows the troops of that realm, and it helps sieges and schemes. It can be spent on a claim to a commandery, on unrest in a city, or on a forged border report that raises the wariness of the neighbors.
+- **What was changed.** The agent is an officer of the realm, who may be caught and then recruited, released or executed by the other side. A retainer can be hired where nobody can be spared. The forged report is an addition of our own, and it ties the spies to the coalitions.
+- **Rivals.** A realm can name up to three rivals. Success against them raises its ascendancy, which adds to prestige, morale and loyalty. The old grudges of the period, such as Yuan Shao against Cao Cao in the year 200, are in place from the start.
+- **A number that was wrong at first.** The first version of the forged report had no limit, and the computer players used it so often that a game saw 3.7 coalitions on average. A report about one realm is now believed only once in two years, and the average came back to 1.6.
+
+## Phase 22 — Vassals with a will of their own (v3.7, 31 Dec)
+
+- **Disaffection.** Every vassal has a measure from 0 to 100, and each reason is listed: its strength beside the overlord, the combined strength of all the vassals, favor, legitimacy, kinship, hostages, and the years it has served. From 50 on, a vassal keeps its troops at home, pays half, and may revolt. The human side follows the sources: Zang Ba and other commanders sent their families to Ye as hostages (*Records of the Three Kingdoms*, book 18).
+- **Tribute in four grades**, from none at all to a quarter of the income. The heavier the grade, the higher the disaffection.
+- **Absorption takes years.** It used to be a single act. It now requires three years of service, takes from two years to more than five, costs prestige every season, stops when the relationship turns bad, and alarms the other vassals.
+- **Foreign backing.** Another realm can promise in secret to join a revolt. The promise may leak, and a promise that has leaked is a cause of war. The player can be on any side of this: the overlord, the backer, or the vassal in search of one.
+- **Measured.** In a game of thirty-six years, vassals now revolt about four times in place of two, and about four of them are absorbed in place of eight. The balance between the large powers hardly changed.
+
+## Phase 23 — A map that can be read (v3.8, 31 Dec)
+
+- **From nine map modes to twenty**, in four groups: territory, diplomacy, home affairs and war. The color gives the grade, and the number behind it is written under the cities. In the modes of diplomacy it stands under the capital of each realm.
+- **The tooltip follows the mode.** Pointing at a place, or holding a finger on it, lists the account behind the color: where support comes from, what a city can feed, what one realm thinks of another. Before this version a player had to open one city after another.
+- **From the position of another realm.** The four modes of diplomacy can be seen as any realm sees them, which shows, for example, whom a neighbor fears.
+- **Colors that hold up.** Each set of colors was measured under simulated color blindness, and the worst grade is also striped.
+- **A warning below the edge.** While taking the pictures for this repository, the assistant found that on a phone the lines on legitimacy and wariness in the declaration of war had to be scrolled into view, above all in English. They now stay in place at the foot of the window.
+- **Checked again.** 983 automated tests; eight reference games that match to the letter, since the rules did not change from version 3.7; every map mode read by mouse and by touch in both languages; all thirteen lessons; about 2,500 random clicks, without an error. With the processor slowed to a quarter of its speed, the map moves as fast as before.
+
 ---
 
 ## Decisions that shaped the game
@@ -302,13 +341,14 @@ I also named the first idea: *"I remember that Europa Universalis IV has somethi
 | Rework the architecture of the whole game | Me | Later updates should be easier, and the game smoother and more stable |
 | The late game first, then the phone and the battles | Me, from four directions the assistant proposed | The measurements showed games decided early and quiet years late |
 | Coalitions against fast conquest, with improvements | Me | To limit how much one realm can take in a short time |
+| Four packages of rules in the direction of *Europa Universalis IV*, each adapted | Me (decision card), from a list the assistant drew up | To strengthen the gameplay: war, peace, vassals and the map were thinner than the other systems |
 | Fantasy over simulation | Me | It is a PvE game; enjoyment comes before strict historical accuracy |
 
 ## Problems we found and how they were solved
 
 - **Stalemate in the paper prototype** → three fronts and Yuan Shao's succession crisis.
 - **Money and grain with nothing to buy** → buildings and policies (v0.2), then clans and edicts, a granary cap, trade, wonders, and rising army pay.
-- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change. In the latest check, 20 computer-only games from 200 CE, Cao Cao's side ended as the largest power in China in 10 and Yuan Shao's in 5, and Xu You defected to Cao Cao in 14.
+- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change. In the latest check, 20 computer-only games from 200 CE, Yuan Shao's side ended as the largest power in China in 15 and Cao Cao's in 5, and Xu You defected to Cao Cao in 16. The course of history is possible and not guaranteed.
 - **Missions completing after they became impossible** → explicit failure conditions.
 - **Faction names like "荀和"** (random names inherited by a dynasty) and anachronistic Warring States titles → historical naming rules.
 - **Map labels overlapping** in crowded periods → a label layout that rotates, shrinks, moves and finally hides labels.
@@ -336,6 +376,13 @@ I also named the first idea: *"I remember that Europa Universalis IV has somethi
 - **An option that could not be pressed**, because it lay outside the window → every window with a choice was opened and measured on three kinds of screen (v3.4).
 - **Two battles in one account**: when armies met twice at the same place in a season, the report mixed the two and could stamp a victory on a retreat → each account now keeps to a single battle (v3.4).
 - **English sentences put together in the wrong order** → whole sentences are translated as whole sentences, and 9,500 lines from test games were compared (v3.4).
+- **A captured city that paid like an old one at once** → occupation, treaties priced place by place, and household registers (v3.5).
+- **Wars that went on until one side was gone** → a goal for every war, a score with three visible parts, and terms the other side can accept (v3.5).
+- **Too many coalitions** after forged border reports → a report about one realm is believed only once in two years (v3.6).
+- **Vassals that could be swallowed in one act** → disaffection, tribute in grades, and absorption over years (v3.7).
+- **A lesson that could not go on**: *Next* and *Skip this step* share one place on the card, so a click that arrived just after the lesson had moved on by itself skipped the following step, and the step after that could not be done → such a click is ignored, a skipped step can be carried out later, and a step that cannot be done says so (v3.8).
+- **A map that showed grades and no numbers** → numbers under the cities and an account for every place (v3.8).
+- **Two realms with nearly the same name**, such as a second Parthia called "Parthia of Parthia" → a realm that splits off is named after a direction, a province or its capital, whichever is still free (v3.8).
 
 ## Numbers
 
@@ -343,12 +390,12 @@ I also named the first idea: *"I remember that Europa Universalis IV has somethi
 - 760 named characters; 3 scenarios (184, 190, 200 CE) that open with 73 to 93 powers on the map; play to 280 CE
 - 82 playable realms: 25 powers of Han China across the three scenarios, 57 beyond the border
 - 82 mission trees: 3,769 missions, 405 endings (243 that let the campaign go on, 162 that close it), 431 crises, 36 hidden missions, 3,213 permanent modifiers, 632 claims
-- 610 scripted events, 261 of them overseas
-- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 5 kinds of great upheaval, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
+- 614 scripted events, 261 of them overseas
+- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 5 kinds of great upheaval, 70 offices and 43 elite troops of foreign realms, 20 map modes in 4 groups, 3 difficulty levels
 - 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
-- 14,434 interface and content strings, all available in English
-- About 70,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
-- 905 automated tests in 42 files; batch simulation of whole games; headless-browser checks in both languages
+- 15,023 interface and content strings, all available in English
+- About 73,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
+- 983 automated tests in 46 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 

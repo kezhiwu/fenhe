@@ -1,0 +1,22 @@
+29b258d8	Yields +{0}%, Support +{1}	产出 +{0}%，民心 +{1}
+41f65135	The highest rank has been reached.	已达最高等第。
+5625e437	Needs {0} levels of farmland and buildings and {1} more to become a {2}.	再开垦营建{0}级、添{1}，便是{2}。
+9f5ba825	Needs {0} levels of farmland and buildings more to become a {1}.	再开垦营建{0}级，便是{1}。
+e7e9969f	Needs {0} more to become a {1}.	再添{0}，便是{1}。
+d3598f5c	{0}, room for {1}	{0}，上限 {1}
+79772eae	At its limit; a granary raises it	已达上限，修建粮仓可提高
+0942a5d6	Too little surplus grain; population has stopped growing	余粮不足，人口停止增长
+7b2bd0c6	{1} more in about {0} months	约{0}个月后增加{1}
+bf2c2afc	{0}, drifting toward {1}	{0}，趋向 {1}
+27696763	This land can feed {0} men	此地可养{0}人
+ee521f1f	Local	就地
+28aff6aa	Carried by supply line	粮道转运
+bd84e5ea	From the granary	离粮源
+aa48e42b	{0} stages	{0}程
+806c64f6	Specialty · {0}	特产 · {0}
+9c5fa3ee	Price {0}	行情 {0}
+2fa0ac0f	{0}. Holding a source grants: {1}.	{0}。据有产地即获：{1}。
+377298d2	Statecraft, ideals and offices	方略、理念与官职
+e844ab87	Occupied Land	占据之地
+404bef38	Being registered	编户未毕
+ed2f01a6	{0}% collected	实收 {0}%

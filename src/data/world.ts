@@ -151,7 +151,7 @@ export const FACTIONS: FactionDef[] = [
 ];
 
 /** 开局的外交：交战、同盟、附庸，其余为和平 */
-export const WARS: [string, string][] = [['cao', 'yuan'], ['cao', 'liubei'], ['sunce', 'liubiao'], ['liuzhang', 'zhanglu'], ['yuan', 'zhangyan']];
+export const WARS: [string, string, string?][] = [['yuan', 'cao', '清君侧'], ['cao', 'liubei', '奉天子以讨不臣'], ['sunce', 'liubiao'], ['liuzhang', 'zhanglu'], ['yuan', 'zhangyan']];
 export const ALLIES: [string, string][] = [['yuan', 'wuhuan'], ['yuan', 'xiongnu'], ['yuan', 'liubei']];
 /** 开局的依附关系：[附庸, 宗主] */
 export const SUBJECTS: [string, string][] = [['zangba', 'cao']];

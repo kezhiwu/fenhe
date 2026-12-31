@@ -3,17 +3,18 @@
 import type { FacSpec } from '../../data/scenarios';
 import { addArmy, armiesAt, armiesOf, armyById, dropArmy, moveArmy } from '../core/armies';
 import type { Army, FacId, GameState } from '../core/types';
-import { allied, atWar, char, countiesOf, county, facName, log, rand, rel, size, turnOf, yearOf } from '../core/util';
+import { allied, atWar, char, countiesOf, county, facName, log, rand, rel, size, startWar, turnOf, yearOf } from '../core/util';
 import { active, addMod, alive, anfu, claim, type EventDef, facOf, hurtPct, largest, owns, ruledBy, tell, tellWorld } from '../world/evkit';
 import { borders, power, seats } from '../world/facts';
 import { heirCandidates } from '../world/family';
 import { setOwner } from '../world/land';
 import { crossing, neighbors } from '../world/map';
 import { leave, relieve, seize } from '../world/staff';
-import { kill, makeVassal, stateName } from '../people/life';
+import { kill, stateName } from '../people/life';
 import { defect, setAdvisor, setGeneral } from '../people/posts';
 import { canDeclare, declareWar, makeAlliance, makePeace } from '../realm/diplo';
 import { junOf, raise, transfer } from '../realm/factions';
+import { makeVassal } from '../realm/liege';
 import { eliminate } from '../war/war';
 
 // —— 小工具 ——
@@ -170,7 +171,7 @@ export const HISTORY: EventDef[] = [
     apply: (st, f, opt) => {
       const F = st.facs[f];
       if (opt === 'wait') { for (const c of countiesOf(st, f)) if (c.zhou === '幽州' || c.zhou === '冀州') c.order = Math.max(0, c.order - 5); return; }
-      if (opt === 'he') { F.coin -= 120; F.horse += 10; if (atWar(st, f, 'wuhuan')) makePeace(st, f, 'wuhuan'); rel(st, f, 'wuhuan').opinion += 40; log(st, `${F.name}与乌桓和亲互市`); return; }
+      if (opt === 'he') { F.coin -= 120; F.horse += 10; if (atWar(st, f, 'wuhuan')) makePeace(st, f, 'wuhuan', { keep: () => true }); rel(st, f, 'wuhuan').opinion += 40; log(st, `${F.name}与乌桓和亲互市`); return; }
       F.grain -= 150;
       const p = 0.65 + (active(st, 'zhangliao', f) ? 0.05 : 0) + (active(st, 'guojia', f) ? 0.05 : 0);
       if (rand(st) < p) {
@@ -283,7 +284,7 @@ export const HISTORY: EventDef[] = [
       const T = String(st.flags.jingSurrender);
       const L = st.facs.liubei;
       if (opt === 'stand') {
-        if (!atWar(st, 'liubei', T)) { const r = rel(st, 'liubei', T); r.war = true; r.ally = false; r.since = st.turn; r.score = 0; }
+        if (!atWar(st, 'liubei', T)) startWar(st, 'liubei', T, { by: T });
         for (const a of armiesOf(st, 'liubei')) a.morale = Math.min(100, a.morale + 15);
         addMod(st, 'liubei', 'def+', '背水死守', 4);
         log(st, '刘备不退，据城固守');
@@ -346,7 +347,7 @@ export const HISTORY: EventDef[] = [
         log(st, `孙刘结盟，共拒${facName(st, T)}`);
       } else {
         const S = st.facs.sunce;
-        if (atWar(st, 'sunce', T)) makePeace(st, 'sunce', T);
+        if (atWar(st, 'sunce', T)) makePeace(st, 'sunce', T, { keep: () => true });
         rel(st, 'sunce', T).opinion += 40;
         S.prestige = Math.max(0, S.prestige - 15); S.legit = Math.max(0, S.legit - 10);
         rel(st, 'sunce', 'liubei').opinion -= 30;
@@ -544,7 +545,7 @@ export const HISTORY: EventDef[] = [
       const ma = facOf(st, 'machao')!;
       if (opt === 'lijian') {
         const hs = facOf(st, 'hansui');
-        if (hs && hs !== ma) { const r = rel(st, ma, hs); r.ally = false; r.war = true; r.since = st.turn; r.opinion = -60; }
+        if (hs && hs !== ma) startWar(st, ma, hs, { by: ma }).opinion = -60;
         else { const hy = char(st, 'hansui'); if (hy && hy.status === 'active' && hy.fac === ma && st.facs[ma].ruler !== 'hansui') hy.loyalty = 5; }
         for (const a of armiesOf(st, ma)) a.morale = Math.max(0, a.morale - 30);
         log(st, '贾诩献计离间马超、韩遂，关中诸将相疑');
@@ -586,7 +587,7 @@ export const HISTORY: EventDef[] = [
       cede(st, 'jianmeng', g);
       spawn(st, g, 'jianmeng', 3, 0, 1, active(st, 'pangtong', g) && G.ruler !== 'pangtong' ? 'pangtong' : undefined);
       makeAlliance(st, g, 'liuzhang');
-      if (alive(st, 'zhanglu') && !atWar(st, g, 'zhanglu')) { const r = rel(st, g, 'zhanglu'); r.war = true; r.since = st.turn; }
+      if (alive(st, 'zhanglu') && !atWar(st, g, 'zhanglu')) startWar(st, g, 'zhanglu', { by: g });
       loyUp(st, 'zhangsong', -30); loyUp(st, 'fazheng', -30);
       st.flags.rushu = st.turn; st.flags.rushuBy = g;
       log(st, `${char(st, G.ruler)?.name}应益州之邀，率军入蜀，屯葭萌`);
@@ -613,8 +614,8 @@ export const HISTORY: EventDef[] = [
         F.grain += 150; F.coin += 100; F.legit = Math.min(100, F.legit + 10); F.prestige += 8; return;
       }
       if (opt !== 'take') { F.legit += 5; rel(st, f, 'liuzhang').opinion += 20; return; }
-      const r = rel(st, f, 'liuzhang');
-      r.ally = false; r.kin = false; r.war = true; r.since = st.turn; r.score = 0; r.opinion = -50;
+      const r = startWar(st, f, 'liuzhang', { by: f });
+      r.kin = false; r.opinion = -50;
       F.legit = Math.max(0, F.legit - 5);
       log(st, `${F.name}与益州反目，进兵成都`);
     },
@@ -1407,8 +1408,8 @@ function simaHeir(st: GameState, f: FacId) {
 /** 白衣渡江：南郡一带归东吴，关羽败走麦城 */
 function baiyi(st: GameState, g: FacId) {
   const S = 'sunce';
-  const r = rel(st, S, g);
-  r.ally = false; r.kin = false; r.war = true; r.since = st.turn; r.score = 0; r.opinion = -60;
+  const r = startWar(st, S, g, { by: S });
+  r.kin = false; r.opinion = -60;
   st.facs[S].legit = Math.max(0, st.facs[S].legit - 5);
   for (const id of ['mifang']) if (active(st, id, g)) defect(st, id, S);
   for (const c of countiesOf(st, g).filter((x) => x.jun === 'nanjun' || x.id === 'gongan')) cede(st, c.id, S);

@@ -5,9 +5,12 @@ e310b9ee	Administrator {0}	太守{0}
 bd541104	Short of grain	缺粮
 c330dd75	Works	大役
 0a94fc23	Overextended	疆域过广
+54f02316	Occupied	占据
 f6ebeff0	Newly joined	新附
+516ebe2f	Recently changed hands	易主未久
 0f5daff6	Not our homeland	非故地
 e060b741	Pacifying the newly joined	安抚新附
+94d3366d	Too much ungoverned land	未治之地过多
 11e5f91e	{0} plots worked	耕作 {0} 块地
 8187d46b	Idle hands {0}	闲民 {0}
 50f624b3	Buildings	建筑

@@ -5,10 +5,11 @@ import { hz, men, q } from '../../engine/core/units';
 import { atWar, county, facName, govOf, junSites, size, wholeJun } from '../../engine/core/util';
 import { garrison } from '../../engine/world/field';
 import { armyVisible, visibleSet } from '../../engine/world/fog';
+import { whyNoWorks } from '../../engine/world/hold';
 import { enqueue, qName } from '../../engine/econ/build';
 import { queueDays, rankBuilds, WANT } from '../../engine/econ/tend';
 import { tierOf, TIERS } from '../../engine/econ/tier';
-import { countyOut } from '../../engine/econ/yields';
+import { netOut } from '../../engine/econ/yields';
 import { regionArt } from '../art/cityart';
 import { Seal, Y } from '../kit/common';
 import { I } from '../kit/icons';
@@ -16,6 +17,7 @@ import { tip } from '../kit/tip';
 import { junTitle, siteKind, spanOf } from '../kit/words';
 import { ActFn } from '../state/live';
 import { CityHead } from '../scene/City';
+import { HoldMark } from './Hold';
 import { Fore } from './Wary';
 import { YieldList } from './yields';
 
@@ -24,8 +26,8 @@ export function JunPanel({ st, id, act, onCounty, onFac, onChar, onClose }: { st
   const seat = county(st, id), sites = junSites(st, id), me = st.player, whole = wholeJun(st, seat);
   const vis = visibleSet(st, me), seen = sites.filter((c) => vis.has(c.id));
   const sum = (f: (c: County) => number) => sites.reduce((a, c) => a + f(c), 0);
-  const outs = sites.map((c) => countyOut(st, c)), add = (f: (o: (typeof outs)[number]) => number) => outs.reduce((a, o) => a + f(o), 0);
-  const y = { F: add((o) => o.surplus), P: add((o) => o.P), C: add((o) => o.C), S: add((o) => o.S), iron: add((o) => o.iron), horse: add((o) => o.horse), man: add((o) => o.man) };
+  const outs = sites.map((c) => netOut(st, c)), add = (f: (o: (typeof outs)[number]) => number) => outs.reduce((a, o) => a + f(o), 0);
+  const y = { F: add((o) => o.F), P: add((o) => o.P), C: add((o) => o.C), S: add((o) => o.S), iron: add((o) => o.iron), horse: add((o) => o.horse), man: add((o) => o.man) };
   const owners = [...new Set(sites.map((c) => c.owner))], gov = govOf(st, seat);
   const lack = sites.filter((c) => c.owner !== me);
   const todo = sites.filter((c) => c.owner === me && !c.queue.length).map((c) => ({ c, t: rankBuilds(st, c, c.tend)[0]?.t })).filter((x): x is { c: County; t: BuildTarget } => !!x.t);
@@ -49,7 +51,7 @@ export function JunPanel({ st, id, act, onCounty, onFac, onChar, onClose }: { st
             return (
               <button key={c.id} class="jun-row" onClick={() => onCounty(c.id)}>
                 <Seal st={st} f={c.owner} s={18} />
-                <span class="jun-n"><b>{c.name}<small class="tier2">{TIERS[tierOf(c)].name}</small></b><small>{c.owner !== me ? `${siteKind(c)} · ${facName(st, c.owner)}` : c.queue.length ? `修${qName(c.queue[0].target, c)}，${spanOf(queueDays(st, c)[0])}后成` : c.tend ? `已托付，${WANT[c.tend].name}` : '闲置，点击安排营建'}</small></span>
+                <span class="jun-n"><b>{c.name}<small class="tier2">{TIERS[tierOf(c)].name}</small><HoldMark st={st} c={c} /></b><small>{c.owner !== me ? `${siteKind(c)} · ${facName(st, c.owner)}` : c.queue.length ? `修${qName(c.queue[0].target, c)}，${spanOf(queueDays(st, c)[0])}后成` : c.tend ? `已托付，${WANT[c.tend].name}` : whyNoWorks(st, c) ? `原属${facName(st, c.held!.of)}，和约未定` : '闲置，点击安排营建'}</small></span>
                 <span class="jun-v"><span><I n="pop" s={11} />{q('pop', c.pop)}</span><span><I n="order" s={11} />{Math.round(c.order)}</span>{here.length > 0 && <span class={here.some((a) => atWar(st, me, a.fac)) ? 'bad' : ''}><I n="flag" s={11} />{men(here.reduce((a, x) => a + size(x), 0))}</span>}{c.siege && c.siege.p > 0 && <span class="bad"><I n="swords" s={11} />{Math.round(c.siege.p * 100)}%</span>}</span>
               </button>
             );
@@ -63,7 +65,7 @@ export function JunPanel({ st, id, act, onCounty, onFac, onChar, onClose }: { st
             <span class="bd-g"><small>{todo.map((x) => `${x.c.name}修${qName(x.t, x.c)}`).join('，')}</small></span>
           </button>
         )}
-        <p class="info" {...tip('whole_jun')}>{whole ? '全郡归一：产出 +10%，民心 +5。' : lack.length < sites.length ? `再取得${lack.map((c) => c.name).join('、')}即可全郡归一：产出 +10%，民心 +5。` : owners.length > 1 ? `此郡分属${owners.map((f) => facName(st, f)).join('、')}。` : ''}</p>
+        <p class="info" {...tip('whole_jun')}>{whole ? '全郡归一：产出 +10%，民心 +5。' : !lack.length ? '各处均已在本方手中，占据之地写入和约之后即为全郡归一。' : lack.length < sites.length ? `再取得${lack.map((c) => c.name).join('、')}即可全郡归一：产出 +10%，民心 +5。` : owners.length > 1 ? `此郡分属${owners.map((f) => facName(st, f)).join('、')}。` : ''}</p>
         {seen.length < sites.length && !sites.some((c) => c.owner === me) && <p class="info">城中驻军可能未全部探明。</p>}
       </div>
     </div>

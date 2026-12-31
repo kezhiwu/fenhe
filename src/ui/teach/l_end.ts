@@ -1,4 +1,5 @@
 // 第十一到十三课：家室与婚姻；事件与献策；后期与存档
+import { subsOf, taxOf } from '../../engine/world/liege';
 import { find, type Lesson, type Step } from './kit';
 
 const Y = 'guanyu';
@@ -26,6 +27,7 @@ const EVENT: Step[] = [
   { t: '采纳或驳回', in: 'counsel', keep: true, at: '.evw .ev-opt', done: (v) => !v.st.counsels?.length, op: '点击「采纳」。', b: '采纳，则献策者忠诚 +4；驳回，则忠诚 −4。季末仍未答复者作废，并无惩罚。采纳攻取之策，即立下[[decree|军令]]，六季内须攻下目标。' },
 ];
 
+const H = 'zhangyan';
 const card = (id: string) => `.dcard[data-dc="${id}"]`;
 const LATE: Step[] = [
   { t: '本课局面', b: '本课假定本方已据有幽、冀、并三州，共二十余郡，用以说明后期的各项功能。' },
@@ -37,8 +39,11 @@ const LATE: Step[] = [
   { t: '储君', in: 'sheet:decide', at: card('heir'), b: '主公去世，由[[heir|储君]]继位。可册立子弟或义子，未立则按长幼。无人可继，则由众将推举，大义 −250。主公年高时可[[regent|托孤]]于重臣，使其辅佐幼主。' },
   { t: '天子', in: 'sheet:decide', at: card('emperor'), b: '据有汉帝所在之郡，即挟[[emperor|天子]]：大义与名望每季略增，宣战可用「奉天子讨不臣」之名。' },
   { t: '内忧', in: 'sheet:decide', at: card('strain'), b: '直辖之地过广、新得之地过多、民心与大义偏低，均使国中积成[[strain|内忧]]，各项来由列于卡上。超过 45，边远郡县可能截留赋税；超过 60，外镇将领可能据地自立。' },
-  { t: '分封', in: 'sheet:decide', at: `${card('strain')} [data-fief]`, done: (v) => Object.values(v.st.facs).some((x) => x.alive && x.overlord === v.F.id), op: '点击标出的按钮。', b: '将远方数城[[feng|分封]]给宗亲或大将，立为附庸：直辖之地减少，内忧随之减轻。两次分封之间须隔六季。' },
-  { t: '附庸', in: 'sheet:decide', at: card('vassal'), b: '相邻的弱小势力标有「愿意」者，可劝其归附，成为[[vassal|附庸]]。附庸每季纳贡，随同参战，好感足够时可[[annex|吞并]]。' },
+  { t: '分封', in: 'sheet:decide', at: `${card('strain')} [data-fief]`, mark: (v) => subsOf(v.st, v.F.id).length, done: (v) => subsOf(v.st, v.F.id).length > (v.m as number), op: '点击标出的按钮。', b: '将远方数城[[feng|分封]]给宗亲或大将，立为附庸：直辖之地减少，内忧随之减轻。两次分封之间须隔六季。' },
+  { t: '附庸', in: 'sheet:decide', at: `${card('vassal')} [data-sub="${H}"]`, done: (v) => !v.ui.sheet && v.ui.sel?.kind === 'fac' && v.ui.sel.id === H, op: '点击「黑山军」。', b: '黑山军已奉本方为宗主。[[vassal|附庸]]每季纳贡，随同参战。相邻的弱小势力标有「愿意」者，亦可劝其归附。' },
+  { t: '离心', in: `fac:${H}`, at: '.side .lgb .wrow', b: '[[stray|离心]]表示附庸疏远宗主的程度，取值 0 至 100。附庸军力越强，离心越高；好感、宗主大义与归附日久使其降低。满 50 则不随本方出兵，并可能举兵自立。他国亦可暗许[[backer|外援]]，助其背离。' },
+  { t: '更定贡赋', in: `fac:${H}`, at: '.side .lgb [data-tax="light"]', done: (v) => taxOf(v.st, H) === 'light', op: '点击「减免」。', b: '[[dues|贡赋]]分四等。减免或立为藩屏，离心下降；加征则上升。更定之后须隔一年方可再改。' },
+  { t: '抚慰与归并', in: `fac:${H}`, at: '.side .lgb .acts2', b: '「抚慰」耗用名望，使离心暂降。归附满三年且好感足够者，可逐季[[annex|归并]]：每季耗用名望，办成之后疆土、兵马与人物尽归本方，其余附庸则因此生疑。' },
   { t: '迁都', in: 'sheet:decide', at: card('capital'), b: '[[move_capital|迁都]]花费名望 200，新[[capital|治所]]城墙 +1。治所宜设于腹地，以远离前线。' },
   { t: '胜负与收官', in: 'sheet:decide', at: '.dcard.wide', b: '据有天下多数郡县即[[unify|一统天下]]，所需比例依难度而定。形势已定时亦可提前[[closing|收官]]，由史官撰写评语。' },
   { t: '大变局', in: 'sheet:decide', b: '自公元 206 年起，每隔十余年发生一场[[era|大变局]]：正统之争、诸侯会盟、大国争立、边塞南下或小国归附。发生前两季先有消息，届时各方选边，疆界随之改变。' },
@@ -53,5 +58,5 @@ const LATE: Step[] = [
 export const L_END: Lesson[] = [
   { id: 'home', name: '家室与婚姻', min: 3, learn: ['home'], sub: ['正室、子女与储君', '议婚：人选、名分与聘礼', '为部下做媒'], steps: HOME },
   { id: 'event', name: '事件与献策', min: 2, learn: [], sub: ['事件窗与各项后果', '收起、重新打开与裁定', '采纳或驳回献策'], steps: EVENT },
-  { id: 'late', name: '后期与存档', min: 5, learn: ['decide', 'works'], sub: ['国之大役', '爵位、储君、天子与迁都', '内忧、分封与附庸', '胜负、收官与大变局', '存档与设置'], steps: LATE },
+  { id: 'late', name: '后期与存档', min: 6, learn: ['decide', 'works'], sub: ['国之大役', '爵位、储君、天子与迁都', '内忧、分封与附庸', '胜负、收官与大变局', '存档与设置'], steps: LATE },
 ];

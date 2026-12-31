@@ -7,12 +7,14 @@ import { SITE_SPHERE } from '../../data/sites';
 import { sphereOf, strange } from '../../data/tribes';
 import { levelOf } from '../core/level';
 import { memo, memoLand } from '../core/memo';
-import { WARY as W } from '../core/rules';
+import { HOLD, WARY as W } from '../core/rules';
 import type { County, FacId, GameState, Net } from '../core/types';
-import { atWar, county, rk } from '../core/util';
+import { atWar, claimed, county, rk, worth } from '../core/util';
 import { borders, isTribe } from './facts';
+import { glutOf } from './hold';
 import { neighbors } from './map';
 import { mod } from './mods';
+import { gloat } from './rival';
 import { realmy } from './spheres';
 
 export type How = keyof typeof W.how;
@@ -30,7 +32,6 @@ export function heeds(st: GameState, o: FacId, f: FacId): boolean {
 }
 
 // ———————— 家业多大 ————————
-const worth = (c: County) => (c.kind === 'seat' ? 3 : c.kind === 'tribe' ? 0.5 : 1);
 const roll = memoLand((st) => {
   const all = new Map<Sphere, number>(), n = new Map<Sphere, number>(), of = new Map<FacId, number>();
   for (const c of st.counties) {
@@ -96,7 +97,7 @@ function reach(st: GameState, id: string): Map<FacId, number> {
 /** 名分：收复故地、宣称之地、奉天子之命的，别人少计较；师出无名的，多计较 */
 export function right(st: GameState, f: FacId, { c, from }: Gain): { k: number; why?: string } {
   if (c.core === f) return { k: W.core, why: '收复故地' };
-  if (st.facs[f].claims.includes(c.jun)) return { k: W.claim, why: '宣称之地' };
+  if (claimed(st, f, c.jun)) return { k: W.claim, why: '宣称之地' };
   if (from !== 'none' && relOf(st, f, from)?.bare === f) return { k: W.bare, why: '师出无名' };
   return st.flags.emperor === f ? { k: W.edict, why: '奉天子之命' } : { k: 1 };
 }
@@ -120,7 +121,7 @@ export function dreadOf(st: GameState, f: FacId, gains: Gain[], how: How): Map<F
     if (g.from !== 'none') near.set(g.from, 1);
     for (const [o, h] of near) if (heeds(st, o, boss) && (h <= W.abroad || sphereOf(o) === sphereOf(boss))) { const v = base * (W.near[h - 1] ?? W.far) * victim(st, o, g.from); if (v) out.set(o, (out.get(o) ?? 0) + v); }
   }
-  const k = W.how[how] * (W.small + W.grown * extent(st, boss)) * (boss === st.player ? levelOf(st).wary : 1) * Math.max(0.3, 1 + mod(st, st.facs[boss], 'wary'));
+  const k = W.how[how] * (W.small + W.grown * extent(st, boss)) * (boss === st.player ? levelOf(st).wary : 1) * Math.max(0.3, 1 + mod(st, st.facs[boss], 'wary')) * (1 + HOLD.wary * Math.min(2, glutOf(st, boss).k));
   for (const [o, v] of out) {
     const r = relOf(st, boss, o);
     out.set(o, Math.min(W.once, v * k * (r?.ally ? W.ally : 1) * (r?.kin ? W.kin : 1) * ((r?.opinion ?? 0) >= 40 ? W.warm : (r?.opinion ?? 0) <= -30 ? W.cold : 1)));
@@ -134,8 +135,9 @@ export function sway(st: GameState, f: FacId, o: FacId, v: number) {
   const w = (F.wary ??= {}), x = Math.max(0, Math.min(100, (w[o] ?? 0) + v));
   if (x < 0.5) delete w[o]; else w[o] = x;
 }
-/** 得了城，叫一声。要赶在改“故土”之前叫 */
+/** 得了城，叫一声：四邻记戒心，宿敌之间算声势。要赶在改“故土”之前叫 */
 export function alarm(st: GameState, f: FacId, gains: Gain[], how: How) {
+  if (how !== 'annex') gloat(st, f, gains);
   const boss = st.facs[f]?.overlord ?? f;
   for (const [o, v] of dreadOf(st, f, gains, how)) sway(st, boss, o, v);
 }

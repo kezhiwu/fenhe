@@ -1,15 +1,20 @@
 // 人事：谁在哪家、身上担什么差事。换东家、下野、被擒都从这里走，旧差事随手卸干净，免得一人两职、人走了官印还挂着。
 // 派谁领兵、守郡在 people/posts.ts。一家亡了，最后的手续也在这里（strikeOff）。
 import type { Character, FacId, GameState } from '../core/types';
+import { enemiesOf, stopWar } from '../core/util';
 import { emptySeat, leaveOffice } from './office';
+import { rivalGone } from './rival';
+import { confirmAll } from './spoils';
 
-/** 卸下身上的一切差事：领兵、守郡、参谋、主簿、官职。人还在本家 */
+/** 卸下身上的一切差事：领兵、守郡、参谋、主簿、官职、细作。人还在本家 */
 export function relieve(st: GameState, id: string) {
   for (const a of st.armies) if (a.gen === id) a.gen = undefined;
   for (const c of st.counties) if (c.governor === id) c.governor = undefined;
   for (const F of Object.values(st.facs)) {
     if (F.advisor === id) F.advisor = undefined;
     if (F.steward === id) F.steward = undefined;
+    if (F.guard === id) F.guard = undefined;
+    for (const o in F.ring) if (F.ring[o].by === id) F.ring[o].by = undefined;
     leaveOffice(F, id);
   }
 }
@@ -37,7 +42,9 @@ export function seize(st: GameState, c: Character, by: FacId) {
  *  heir：由谁承接，不给就是无人承接；free：附庸不归承接的人，各自自立；loc：余下的人流落在哪里 */
 export function strikeOff(st: GameState, f: FacId, o: { heir?: FacId; free?: boolean; loc?: string } = {}) {
   const F = st.facs[f], heir = o.heir;
-  F.alive = false; F.overlord = F.guest = F.offices = undefined;
+  confirmAll(st, f, heir);
+  rivalGone(st, f, [...enemiesOf(st, f), ...(heir ? [heir] : [])]);
+  F.alive = false; F.overlord = F.guest = F.offices = F.ring = F.guard = F.forged = F.rivals = F.vigor = F.bond = F.broke = undefined;
   for (const c of st.chars) {
     if (c.fac === f && c.status === 'active') leave(st, c, o.loc);
     else if (c.status === 'captive' && c.captor === f) {
@@ -46,10 +53,11 @@ export function strikeOff(st: GameState, f: FacId, o: { heir?: FacId; free?: boo
       else leave(st, c);
     }
   }
-  for (const k of Object.keys(st.rels)) if (k.split('|').includes(f)) { st.rels[k].war = false; st.rels[k].ally = false; }
+  for (const k of Object.keys(st.rels)) if (k.split('|').includes(f)) { stopWar(st.rels[k]); st.rels[k].ally = false; }
   for (const x of Object.values(st.facs)) {
     if (x.overlord === f) x.overlord = o.free ? undefined : heir;
     if (x.guest?.host === f) x.guest = undefined;
+    if (x.ring) delete x.ring[f];
   }
   if (heir && st.flags.emperor === f) st.flags.emperor = heir;
 }

@@ -8,7 +8,7 @@ import { groupOf, SheetId } from '../sheet/list';
 /** 界面此刻停在哪里，由 Game.tsx 每次重画时交过来 */
 export interface TeachUI {
   sel: Sel; sheet: SheetId | null; res: string | null; who: string | null; wed: string | null;
-  menu: boolean; help: boolean; book: boolean; report: boolean; counsel: boolean; paper: boolean; war: boolean; scroll: boolean;
+  menu: boolean; help: boolean; book: boolean; report: boolean; counsel: boolean; paper: boolean; war: boolean; scroll: boolean; declare: string | null; parley: string | null;
   ev: string | null; fold: boolean; // 待决事件的编号；fold：收起来先看地图
   mode: MapMode; modeOpen: boolean; outline: boolean; far: string | null; run: boolean; v: number; skip: boolean;
 }
@@ -31,8 +31,8 @@ export interface View {
 /** 鼠标和触屏说法一样就写一句，不一样写［鼠标，触屏］两句 */
 export type Op = string | [string, string];
 export type Gesture = 'tap' | 'dbl' | 'hover' | 'pick' | 'drag' | 'zoom' | 'type';
-/** 在哪里做：地图、什么都没选中、事件窗、军议、战况、某城、某郡、某将的军团、某势力、某一页、某人的名帖…… */
-type Place = 'map' | 'bare' | 'help' | 'menu' | 'report' | 'event' | 'counsel' | 'war' | 'scroll' | 'any' | `city:${string}` | `jun:${string}` | `army:${string}` | `fac:${string}` | `sheet:${SheetId}` | `who:${string}` | `wed:${string}`;
+/** 在哪里做：地图、什么都没选中、事件窗、军议、战况、某城、某郡、某将的军团、某势力、向某势力宣战或议和的窗、某一页、某人的名帖…… */
+type Place = 'map' | 'bare' | 'help' | 'menu' | 'report' | 'event' | 'counsel' | 'war' | 'scroll' | 'any' | `city:${string}` | `jun:${string}` | `army:${string}` | `fac:${string}` | `declare:${string}` | `parley:${string}` | `sheet:${SheetId}` | `who:${string}` | `wed:${string}`;
 type At = string | string[] | ((v: View) => string | string[] | null);
 
 export interface Step {
@@ -51,6 +51,7 @@ export interface Step {
   clear?: string; // 除了指示框，卡片还要让开哪些字
   keep?: boolean; // 办成了不自动翻页，留给人看
   skip?: string; // 有的局面里用不着这一步：说明为什么，可以直接翻过去
+  lack?: (v: View) => boolean; // 前面该办的没办，这一步等不来结果
 }
 export interface Lesson { id: LessonId; name: string; sub: string[]; min: number; basic?: boolean; learn: string[]; steps: Step[] }
 
@@ -85,6 +86,8 @@ function topLayer(v: View): { k: string; hint: Hint } | null {
   if (u.help) return { k: 'help', hint: x('.codex .x') };
   if (u.scroll) return { k: 'scroll', hint: { at: ['.zk .btn', '.zk .x'], op: '合上战况，继续教程。' } };
   if (u.war) return { k: 'war', hint: { at: ['.jw-c .btn', '.jw .btn'], op: '先裁定战前军议。' } };
+  if (u.declare) return { k: 'declare:' + u.declare, hint: x('.dw .bn-tools button') };
+  if (u.parley) return { k: 'parley:' + u.parley, hint: x('.pl .bn-tools button') };
   if (u.report) return { k: 'report', hint: x('.report .x') };
   if (u.wed) return { k: 'wed:' + u.wed, hint: x('.match .x') };
   if (u.who) return { k: 'who:' + u.who, hint: x('.charcard .x') };
@@ -101,14 +104,19 @@ export function wayTo(to: Place | undefined, v: View): Hint | null {
   const u = v.ui, top = topLayer(v), [kind, id] = to.split(/:(.*)/) as [string, string | undefined];
   if (top && top.k === to) return null;
   if (kind === 'event' && u.ev && !top) return { at: '.ck-go', op: '点击右下角的「待决事件」，重新打开。' };
+  // 名帖从人物页点进去，做媒从家室页点进去
+  if (kind === 'who') return wayTo('sheet:chars', v) ?? { at: `.ccard[data-tut="char-${id}"]`, op: '点击标出的人物卡。' };
+  if (kind === 'wed') return wayTo('sheet:home', v) ?? { at: `[data-wed="${id}"]`, op: '点击标出的「做媒」。' };
+  if (kind === 'counsel' && !top && v.st.counsels?.length) return { at: '[data-alert="report"]', op: '点击左上角标出的图标。' };
   if (['help', 'report', 'menu', 'event', 'counsel', 'war', 'scroll'].includes(kind)) return top?.hint ?? null;
-  if (kind === 'who' || kind === 'wed') return top?.k.startsWith('sheet:') ? null : top?.hint ?? null; // 从人物页、家室页点进去，由那一步自己指
   if (kind === 'sheet') {
     if (top && !top.k.startsWith('sheet:')) return top.hint;
     const g = groupOf(id as SheetId).id;
     if (top && u.sheet && groupOf(u.sheet).id === g && u.sheet !== 'mission') return { at: `[data-tut="sheet-${id}"]`, op: '切换到标出的页签。' };
     return { at: `[data-tut="grp-${g}"]`, op: GRP[g] };
   }
+  // 宣战、议和的窗从势力面板上打开
+  if (kind === 'declare' || kind === 'parley') return wayTo(`fac:${id}`, v) ?? (kind === 'declare' ? { at: '.side [data-act="war"]', op: '点击「宣战」。' } : { at: '.side [data-act="peace"]', op: '点击「议和」。' });
   // 势力的面板从外交页点进去；其余都在地图上
   if (kind === 'fac' && !(u.sel?.kind === 'fac' && u.sel.id === id)) return top?.k === 'sheet:diplo' ? { at: `tr[data-fac="${id}"] .cname`, op: '在表中点击标出的势力。' } : wayTo('sheet:diplo', v);
   if (top) return top.hint;

@@ -2,6 +2,7 @@
 import { RULES as R } from '../core/rules';
 import type { County, FacId, GameState } from '../core/types';
 import { tally } from '../world/annals';
+import { whyNoWorks } from '../world/hold';
 import { housingOf } from './yields';
 
 export function canRelief(st: GameState, c: County): string | null {
@@ -22,6 +23,8 @@ export function relief(st: GameState, c: County) {
 export function canSettle(st: GameState, c: County): string | null {
   const f = st.facs[c.owner];
   if (!f) return '无主';
+  const no = whyNoWorks(st, c);
+  if (no) return no;
   if (c.settled !== undefined && st.turn - c.settled < R.settleCooldown) return `${R.settleCooldown - (st.turn - c.settled)} 季后可再次募民`;
   if (c.pop >= housingOf(st, c)) return '人口已达上限（修建粮仓可提高）';
   if (f.grain < R.settleGrain) return '粮不足';
