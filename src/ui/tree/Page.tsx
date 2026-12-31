@@ -9,8 +9,10 @@ import type { Deed, Node } from '../../engine/tree/model';
 import { closes, did, doDeed, keepsakes, keptOf, type Line, linesOf, meterOn, MONTH, monthsLeft, permSum, shown, slotted, startNode, type Status, stopNode, view, type View, waiting, whyDeed, whyOpt, whyStart } from '../../engine/tree/run';
 import { lordsIn } from '../../engine/tree/words';
 import { Seal } from '../kit/common';
+import { useEsc } from '../kit/esc';
 import { I } from '../kit/icons';
 import { useKept, useMore } from '../kit/more';
+import { onPhone, STAGE } from '../kit/stage';
 import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
 import { thumb } from './art';
@@ -53,7 +55,7 @@ function footLine(v: View, n: Node): string {
 export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onClose: () => void }) {
   const me = st.player, F = st.facs[me];
   const v = useMemo(() => view(st, me), [st]), { T, S } = v, box = layout(T);
-  const [sel, setSel] = useState<string | null>(null), [tab, setTab] = useState<Tab>('now'), [open, setOpen] = useState(true), [vol, setVol] = useState(0);
+  const [sel, setSel] = useState<string | null>(null), [tab, setTab] = useState<Tab>('now'), [open, setOpen] = useState(!onPhone()), [vol, setVol] = useState(0);
   const pane = useRef<HTMLDivElement>(null), world = useRef<HTMLDivElement>(null), cam = useRef<Cam>({ x: 0, y: 0, k: 1 });
   const go = waiting(v), foot = useMemo(() => Object.fromEntries(T.nodes.map((n) => [n.id, footLine(v, n)])), [v]);
   /** 开页先看哪一项：推行中的、可推行的、差一步的 */
@@ -82,17 +84,19 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
     const c = cam.current, r = size(), x = cx ?? r.w / 2, y = cy ?? r.h / 2, k = clamp(c.k * f, 0.16, TOP), g = k / c.k;
     cam.current = { k, x: x - (x - c.x) * g, y: y - (y - c.y) * g };
   };
-  /** 屏幕大的缩一点，看得见更多；手机上放到字能看清 */
-  const usual = () => { const s = pane.current!.getBoundingClientRect().width / pane.current!.offsetWidth || 1; return clamp(0.98 / s, 0.74, 1); };
+  /** 屏幕大的缩一点，看得见更多；手机上一比一，字才不小于 11 号 */
+  const usual = () => { const s = pane.current!.getBoundingClientRect().width / pane.current!.offsetWidth || 1; return onPhone() ? 1 : clamp(0.98 / s, 0.74, 1); }, least = () => (onPhone() ? 1 : usual() * 0.86);
+  /** 左边的卷名只露半截时，往右让一点，露全 */
+  const clear = (x0: number, k: number, x: number) => { const left = 12 - x0 * k; return x < left && left - x < 90 ? left : x; };
   const goNode = (id: string, smooth = true) => {
-    const a = box.at[id], r = size(), k = Math.max(cam.current.k, usual() * 0.86);
-    cam.current = { k, x: r.w / 2 - (a.x + W / 2) * k, y: r.h / 2 - (a.y + H / 2) * k };
+    const a = box.at[id], b = box.bands[T.by[id].vol], r = size(), k = Math.max(cam.current.k, least());
+    cam.current = { k, x: clear(b.x, k, r.w / 2 - (a.x + W / 2) * k), y: r.h / 2 - (a.y + H / 2) * k };
     place(smooth);
   };
   const goVol = (i: number, smooth = true) => {
-    const b = box.bands[i], r = size(), k = clamp((r.w - 24) / (b.x1 - b.x), usual() * 0.86, usual());
+    const b = box.bands[i], r = size(), k = clamp((r.w - 24) / (b.x1 - b.x), least(), usual());
     const first = T.nodes.filter((n) => n.vol === i).reduce((a, n) => (n.y < a.y || (n.y === a.y && n.x < a.x) ? n : a)), wide = (b.x1 - b.x) * k > r.w - 24;
-    cam.current = { k, x: wide ? Math.min(12 - b.x * k, r.w / 2 - (box.at[first.id].x + W / 2) * k) : 12 - b.x * k, y: 8 - b.top * k };
+    cam.current = { k, x: wide ? clear(b.x, k, Math.min(12 - b.x * k, r.w / 2 - (box.at[first.id].x + W / 2) * k)) : 12 - b.x * k, y: 8 - b.top * k };
     place(smooth);
   };
   /** 眼下这一卷整个收进画面 */
@@ -133,22 +137,25 @@ export function TreePage({ st, act, onClose }: { st: GameState; act: ActFn; onCl
   useEffect(() => {
     const el = pane.current!, on = (e: WheelEvent) => { e.preventDefault(); const [x, y] = pt(e); zoom(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0016)), x, y); place(); };
     el.addEventListener('wheel', on, { passive: false });
-    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', key);
-    return () => { el.removeEventListener('wheel', on); window.removeEventListener('keydown', key); };
+    return () => el.removeEventListener('wheel', on);
   }, []);
+  useEsc(onClose);
   const tap = (id: string | null) => { if (!hand.current.moved) pick(id, false); };
   const next = () => { if (!go.length) return; const i = go.findIndex((n) => n.id === sel); pick(go[(i + 1) % go.length].id); };
 
-  // 各卷的名字都放得下才全写，放不下只写正看着的那一卷；英文的名字长得多，按译文算
-  const wide = (x: string, zh: number) => (EN ? tr(x).length * 7 : [...x].length * zh);
-  const names = T.vols.reduce((s, x) => s + wide(x.name, 15) + 38, 0) + T.meters.reduce((s, m) => s + Math.max(82, wide(m.name, 12) + 34), 0) < 560;
+  // 各卷的名字都放得下才全写，放不下只写正看着的那一卷，再放不下只留卷号；排好之后当场量，不靠估
+  const nav = useRef<HTMLElement>(null), fold = useRef({ at: '', n: 0 }), [, again] = useState(0), spot = `${vol} ${STAGE.w}`;
+  if (fold.current.at !== spot) fold.current = { at: spot, n: 0 };
+  const names = fold.current.n;
+  useLayoutEffect(() => { const e = nav.current!; if (fold.current.n < 2 && e.scrollWidth > e.clientWidth + 1) { fold.current.n++; again((n) => n + 1); } });
+  // 字体第一次用到才装，装好了字会变宽，要再量一回
+  useEffect(() => { const o = new ResizeObserver(() => again((n) => n + 1)); o.observe(nav.current!); return () => o.disconnect(); }, []);
   const risks = Object.keys(S.risk).map((id) => T.by[id]).filter(Boolean);
   return (
     <div class="tp" role="dialog" aria-label="任务" data-lit>
       <header class="tp-h">
         <Seal st={st} f={me} s={27} />
-        <nav class="tp-v">{T.vols.map((x, i) => <button key={x.no} class={i === vol ? 'on' : ''} data-sfx="page" onClick={() => goVol(i)} {...tip({ h: `第${x.no}卷 ${x.name}`, s: x.years, b: x.line })}><i>{x.no}</i>{(names || i === vol) && <span>{x.name}</span>}</button>)}</nav>
+        <nav class="tp-v" ref={nav}>{T.vols.map((x, i) => <button key={x.no} class={i === vol ? 'on' : ''} data-sfx="page" onClick={() => goVol(i)} {...tip({ h: `第${x.no}卷 ${x.name}`, s: x.years, b: x.line })}><i>{x.no}</i>{(names === 0 || (names === 1 && i === vol)) && <span>{x.name}</span>}</button>)}</nav>
         <div class="tp-m">
           {T.meters.map((m) => { const on = meterOn(S, m), x = Math.round(S.m[m.id] ?? m.start); return <button key={m.id} class={'tp-meter' + (on ? '' : ' off')} onClick={() => { setSel(null); setTab('now'); setOpen(true); }} {...tip({ h: m.name, s: on ? `${x}` : '尚未启用', b: m.text })}><b>{m.name}</b><i>{on ? x : '—'}</i><span><em style={{ width: `${on ? x : 0}%` }} /></span></button>; })}
         </div>

@@ -46,10 +46,10 @@ export function CourtSheet({ st, act, onChar }: { st: GameState; act: ActFn; onC
                 </div>
               )}
               <div class="est-acts">
-                <button class="mini gift" data-sfx="coin" disabled={!!wG} onClick={() => act((s) => { gift(s, me, g); })} {...tip({ h: d.giftName, s: `好感 +${GIFT_APP}，四季一次`, why: wG ? [wG] : undefined, g: 'estate_app' })}><I n="gift" s={11} />{d.giftName}{gc.coin ? <><I n="coin" s={9} />{q('coin', gc.coin)}</> : <><I n="grain" s={9} />{q('grain', gc.grain)}</>}</button>
+                <button class="mini gift" data-sfx="coin" disabled={!!wG} onClick={() => act((s) => { gift(s, me, g); })} {...tip({ h: d.giftName, s: `好感 +${GIFT_APP}，四季一次`, why: wG ? [wG] : undefined, g: 'estate_app' })}><I n="gift" s={11} />{d.giftName}<span class="est-c">{gc.coin ? <><I n="coin" s={9} />{q('coin', gc.coin)}</> : <><I n="grain" s={9} />{q('grain', gc.grain)}</>}</span></button>
                 <div class="est-2">
                   <button class="mini" disabled={!!wA} onClick={() => act((s) => { ask(s, me, g); })} {...tip({ h: d.ask.name, b: `${d.ask.text}。好感 −${ASK_APP}，须好感 0 以上。`, why: wA ? [wA] : undefined })}><I n="plus" s={10} />{d.ask.name}</button>
-                  <button class="mini ghost" disabled={!!wC} onClick={() => act((s) => { curb(s, me, g); })} {...tip({ h: '抑制', b: `大义 −${q('legit', CURB_LEGIT)}，影响 −40%（${hz(CURB_TURNS)}季），好感 −25。`, why: wC ? [wC] : undefined })}><I n="minus" s={10} />抑制<I n="legit" s={9} />{q('legit', CURB_LEGIT)}</button>
+                  <button class="mini ghost" disabled={!!wC} onClick={() => act((s) => { curb(s, me, g); })} {...tip({ h: '抑制', b: `大义 −${q('legit', CURB_LEGIT)}，影响 −40%（${hz(CURB_TURNS)}季），好感 −25。`, why: wC ? [wC] : undefined })}><I n="minus" s={10} />抑制<span class="est-c"><I n="legit" s={9} />{q('legit', CURB_LEGIT)}</span></button>
                 </div>
               </div>
             </div>

@@ -10,12 +10,14 @@ import { ageOf, char, countiesOf, county, facName, size } from '../../engine/cor
 import { rankTitle, total } from '../../engine/world/facts';
 import { heirCandidates } from '../../engine/world/family';
 import { neighbors } from '../../engine/world/map';
+import { netOn, netWith, waryOf, warySet, whyNotJoin } from '../../engine/world/wary';
 import { slotsOpen } from '../../engine/econ/ideas';
 import { ledger } from '../../engine/econ/ledger';
 import { idleCities } from '../../engine/econ/tend';
 import { whyWork, workCost, WORKS } from '../../engine/econ/works';
 import { canRankUp } from '../../engine/people/life';
 import { closings } from '../../engine/realm/closing';
+import { STRAIN, strainOf } from '../../engine/realm/strain';
 import { whyWoo, wooOdds } from '../../engine/realm/woo';
 import { atRisk, monthsLeft, treeState, waitingNow } from '../../engine/tree/run';
 import { dueEvent, dueEvents } from '../../engine/tales/pace';
@@ -34,6 +36,20 @@ const RULES: Rule[] = [
   /* 待决事件 */ (st) => {
     const ev = dueEvent(st);
     return ev ? { icon: 'report', tone: 'bad', h: '待决事件', b: ev.title, n: dueEvents(st).length, to: { to: 'event' } } : null;
+  },
+  /* 包围网：防着本方的；没有网，就看有几家将满五十 */ (st, F) => {
+    const n = netOn(st, F.id), row = (o: string): [string, string] => [facName(st, o), `戒心 ${Math.round(waryOf(st, F.id, o))}`];
+    if (n) return { icon: 'eye', tone: 'bad', h: n.war !== undefined ? `${hz(n.by.length)}家共讨本方` : n.warn !== undefined ? '各方将于下季同时出兵' : `${hz(n.by.length)}家结网共防本方`, b: '攻击其中一方，其余各方一同应战。可逐一遣使解释、归还故土，使其退出。见[[net|包围网]]。', rows: n.by.slice(0, 8).map(row), n: n.by.length, to: { to: 'sheet', id: 'diplo' } };
+    const L = warySet(st, F.id, 35).filter((x) => !whyNotJoin(st, x.o, F.id, 35));
+    return L.length >= 2 ? { icon: 'eye', tone: 'warn', h: `${hz(L.length)}家对本方戒心已深`, b: '[[wary|戒心]]满 50 者达三家，即可能结成[[net|包围网]]。暂缓取地、遣使解释、归还故土均可使其消退。', rows: L.slice(0, 8).map((x) => row(x.o)), n: L.length, to: { to: 'sheet', id: 'diplo' } } : null;
+  },
+  /* 身在网中 */ (st, F) => {
+    const n = netWith(st, F.id);
+    return n && n.war !== undefined ? { icon: 'ally', tone: 'info', h: `各方共讨${facName(st, n.on)}`, b: '本方在[[net|包围网]]中。', rows: n.by.filter((o) => o !== F.id).map((o) => [facName(st, o), n.head === o ? '盟主' : '']), to: { to: 'fac', id: n.on } } : null;
+  },
+  /* 内忧 */ (st, F) => {
+    const v = F.strain ?? 0;
+    return v >= STRAIN.heed - 5 ? { icon: 'order', tone: v >= 65 ? 'bad' : 'warn', h: `内忧 ${Math.round(v)}`, b: '[[strain|内忧]]过深，边远郡县将截留赋税，外镇将领可能据地自立。可于决议中[[feng|分封]]一方。', rows: strainOf(st, F.id).parts.map((p) => [p.label, sgn(p.v)]), to: { to: 'sheet', id: 'decide' } } : null;
   },
   /* 献策 */ (st) => (st.counsels ?? []).flatMap((_, i): Alert[] => {
     const cs = counselText(st, i);

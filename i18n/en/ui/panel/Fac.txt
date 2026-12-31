@@ -30,7 +30,6 @@ d48318d3	Our military strength relative to theirs, weighing battalions, morale a
 dabc3369	as hostage (	为质（
 ee43c65f	 seasons)	季）
 ec0ba449	Just cause: {0}	名正：{0}
-601960f4	No just cause	师出无名
 2ba97dd4	Cause for war: {0}	出师之名：{0}
 07bcdb7e	Commits the reserves of Coin, Grain and Manpower: {0} battalions are raised at once and posted to key border cities, with Attack +12% and siege +30% for two years. The outcome is then decided: several cities taken raises Prestige and Legitimacy; too few lowers Prestige, Legitimacy and officers' Loyalty, and frontier commanders may break away.	投入储备的钱粮与兵源：立即征募{0}营，部署于边境要城，两年内进攻战力 +12%，围城 +30%。到期判定成败：攻取数城则名望与大义提高；攻取不足则名望、大义与部下忠诚下降，边将可能叛离。
 158b4385	The two realms are already at war	双方已在交战
@@ -50,9 +49,11 @@ bb8f6868	Their enemies: {0}	其敌：{0}
 f2641b3b	Treaty	和约
 e82d002e	The number beside each term is its weight in [[warscore|war score]]. When “Will to make peace” is positive, it shows how much more the other side can still concede.	各条款旁的数字为折算的[[warscore|战争分]]。“罢兵之意”为正时，表示对方仍可让步的数额。
 5b101959	Will to make peace {0}	罢兵之意 {0}
+666164a9	Pledged with others to make no separate peace: will to make peace −25	对方已与各方约定不单独议和，罢兵之意 −25
 db652360	Demand from {0}	要{0}让出
 6fcbf982	We cede	本方让出
 dd40f638	White peace: each keeps what it holds	白和：各守现有地盘
+832cc369	Wariness from ceded land	割地引起戒心
 8fb6324c	Draft at their limit	按对方底线拟定
 5574864d	Propose treaty	提出和约
 afb80736	Propose white peace	提出白和

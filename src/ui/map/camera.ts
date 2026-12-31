@@ -5,6 +5,7 @@
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { WORLD_H, WORLD_W } from '../../engine/world/map';
 import { f1 } from './geo';
+import { STAGE } from '../kit/stage';
 import { rzOf } from './realm';
 
 type Pt = [number, number];
@@ -25,7 +26,7 @@ export function useCamera(o: { home: () => Pt; inset: { l: number; r: number } }
   const R = useRef({
     v: { x: 0, y: 0, z: 1.6 } as View, // 此刻的视野
     baked: { x: 0, y: 0, z: 1.6 } as View, // 画面是按哪个视野画的
-    w: 844, h: 354,
+    w: STAGE.w + STAGE.pad.l + STAGE.pad.r, h: STAGE.h - 36 + STAGE.pad.b,
     segs: [] as SegEl[], wide: [] as Element[], wideAt: NaN,
     ptrs: new Map<number, Pt>(),
     moved: false, sx: 0, sy: 0, vx: 0, vy: 0, d0: 0, z0: 1, wx: 0, wy: 0,
@@ -169,7 +170,7 @@ export function useCamera(o: { home: () => Pt; inset: { l: number; r: number } }
     const [x, y] = R.o.home(), [cx, cy] = center();
     R.v = { x: cx - x * 1.6, y: cy - y * 1.6, z: 1.6 };
     clamp();
-    // 舞台的大小是定死的，先按定值来，不当场去量（一量，整页就得先排一遍）；真不一样时，这里在画出来以前改过来
+    // 先按舞台的大小来，不当场去量（一量，整页就得先排一遍）；真不一样时，这里在画出来以前改过来
     const ro = new ResizeObserver(() => { const { w, h } = R; R.w = el.offsetWidth || w; R.h = el.offsetHeight || h; if (w !== R.w || h !== R.h) { clamp(); bake(); } });
     ro.observe(el);
     const onWheel = (e: WheelEvent) => { e.preventDefault(); const [px, py] = local(e); zoomAt(px, py, Math.exp(-e.deltaY * 0.0016)); };

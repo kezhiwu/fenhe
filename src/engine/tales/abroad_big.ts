@@ -7,7 +7,7 @@ import { alive, type EventDef, moveChar, tellWorld } from '../world/evkit';
 import { addBuff } from '../world/mods';
 import { kill } from '../people/life';
 import { raise, spawnArmy } from '../realm/factions';
-import { type SplitAs, sunder } from '../realm/grand';
+import { type SplitAs, sunder } from '../realm/house';
 import { crown } from '../tree/reward';
 
 type Part = keyof typeof ROMAN_PARTS;

@@ -1,0 +1,96 @@
+792aa476	The Neighbors Form a Coalition	四邻结网
+20562cb3	{0} have met at the border and agreed that if one of them is attacked, all will go to war, with {1} as leader. Their pact states that our borders move outward every year and that no neighbor feels safe.	{0}会盟于边境，约定其中一方受到攻击，其余各方一同应战，并推{1}为盟主。盟书称，本方疆界连年外移，四邻均不自安。
+b61821f6	Send envoys to each of them to explain	遣使分赴各方解释
+ceaa4835	All members' Wariness −12	各方戒心 −12
+77b41a65	{0} leaves the coalition, Favor +25	{0}退出包围网，好感 +25
+2db97a0a	Win over {0} with rich gifts	以厚礼结交{0}
+c6a56b56	{0}: {1} leaves the coalition and stays out for two years	{0}把握：{1}退出包围网，两年内不再参与
+10cba76a	Strengthen the defenses and wait	增修城防，静观其变
+37ee3fe0	Defense +10% and garrisons +20% for two years	两年内守备战力 +10%，城中守备 +20%
+f6ad9f6a	Support −2 in every city	各城民心 −2
+32f734ec	{0} Leaves the Pact	{0}退出盟约
+7979c54b	Citing troubles at home, {0} has returned the pact to the coalition's leader and withdrawn its troops from the border.	{0}以国中多事为由，向盟主送还盟书，边境驻军随后撤回。
+ffb739e6	Gifts Taken, Pact Kept	受礼而不退盟
+037fb1f5	{0} accepted the gifts but replied that the pact is settled and that it cannot withdraw alone.	{0}收下礼物，答称盟约既定，不便单独退出。
+efb8f5b3	Strengthened Defenses	增修城防
+72a6de0d	A Proclamation of Joint War	各方传檄共讨
+b453c8b3	{0} has issued a proclamation listing the lands we have taken over the years and has arranged with {1} to march together next season. Border cities report that camps are being built and grain stored on the other side.	{0}传檄四方，列举本方历年所取之地，约{1}于下季同时出兵。边境各城报告，对方正在增筑营垒，囤积粮草。
+4ea4c2d4	March first, before they gather	乘其未集，先行出兵
+2a3dc63a	Their reinforcements cannot gather until next season	对方援兵须至下季方能集结
+cd46c15f	Morale of all armies +10; Attack +10% for a year and a half	全军士气 +10，一年半内进攻战力 +10%
+076ed58f	Give up border cities and ask for peace	让出边城，请求罢兵
+912a9484	All members' Wariness −25, and they do not march	各方戒心 −25，罢兵不出
+120ec773	Prestige −15	名望 −15
+30073840	There is no border city to give up	边境无可让之城
+ee2d0766	Turn {0}, the leader, against the others	离间盟主{0}
+8226699f	{0}: {1} leaves the pact, a new leader is chosen, and the attack is delayed a year	{0}把握：{1}退出盟约，各方改推盟主，出兵延后一年
+397c07c5	{0} marches first to meet {1}	{0}先行出兵，迎击{1}
+8a7c932b	A New Leader	盟主易人
+d927be57	{0} quarreled with the others over who should march first and how the land should be divided, and has led its troops home. {1} has been chosen to lead, and the attack is postponed.	{0}与其余各方因出兵先后、分地多寡相争，率部还境。各方另推{1}主盟，出兵之期延后。
+7c3f9ee3	The Attempt Fails	离间未成
+fd68fc53	{0} has shown our envoy's letter to the other members. The date of the attack is unchanged.	{0}将来使所携书信公示各方，出兵之期不改。
+2158d4fe	We have lost {0} cities since the war began.	开战以来，本方失去{0}城。
+be38b06e	We have taken {0} cities since the war began.	开战以来，本方反取{0}城。
+4ace2154	The Coalition Demands Land	各方要求割地
+c92b4180	{0} Envoys from {1} have come to discuss peace. They demand that we give up {2}, after which each side will keep to its own borders.	{0}{1}遣使议和，要求本方让出{2}，此后各守其境。
+b357a439	{0} Envoys from {1} have come to discuss peace. They demand that we recognize the present borders, after which each side will keep to its own.	{0}{1}遣使议和，要求本方承认现有疆界，此后各守其境。
+f17b3963	Cede the land as asked	依约割地
+6a01c498	Accept the present borders	承认现状
+5bf08ad3	The members stop fighting, and their Wariness falls by 60%	各方罢兵，戒心减去六成
+bce361ca	Prestige −20, Legitimacy −5	名望 −20，大义 −5
+37aea725	Pay in money and silk instead of land	以钱帛代割地
+658a3d73	Refuse the terms	拒绝和议
+24dd5ee3	The war goes on, and talks may resume in a year	战事继续，一年后再议
+6fb62039	War weariness +6, morale of all armies +8	厌战 +6，全军士气 +8
+1925b9ee	The Coalition Asks for Peace	各方请求罢兵
+1964f9a1	{0} {1} have attacked for a long time without success and are running out of supplies. Their envoys ask for peace. The members blame one another and no longer wish to fight.	{0}{1}久攻不克，粮草将尽，遣使请求罢兵。盟约各方互相指责，已无意再战。
+d5acba78	Make peace and ask for nothing	罢兵修好，不索一物
+174acf5a	Prestige +25, Legitimacy +10	名望 +25，大义 +10
+b4d345bb	All members' Wariness falls by 70%, Favor +20	各方戒心减去七成，好感 +20
+856b5a3e	Demand money and silk	索取钱帛
+830369bd	Prestige +25, Legitimacy +6	名望 +25，大义 +6
+777144d2	All members' Wariness falls by half	各方戒心减去一半
+eb76736a	Their treasuries are empty	对方府库已空
+eb7a1c1b	Demand border cities	索取边城
+49f2907c	Prestige +25, Legitimacy +2	名望 +25，大义 +2
+b5c86869	All members' Wariness falls by only 30%	各方戒心仅减去三成
+d42bde00	There is no border city to take	边境无可取之城
+652f7614	A Long Stalemate	双方相持日久
+f206b051	{0} The war has lasted {1} seasons, and neither side can advance. {2} has sent an envoy to propose that both stop fighting and keep the present borders.	{0}交战已历{1}季，双方均无力再进。{2}遣使提议各自罢兵，以现有疆界为准。
+43b51f63	Agree to stop fighting	同意罢兵
+26226a6c	The army is too weary of war	军中厌战已深
+838c7f76	An Invitation to the Coalition	邀入包围网
+410c23c9	{0} has sent an envoy, who states that {1} annexes land year after year and now holds {2} of the realm’s commanderies. {3} have agreed on a common defense and ask us to join.	{0}遣使求见，称{1}连年兼并，已据天下{2}。{3}已相约共防，请本方一同加入。
+caecdea4	Join the pact	加入盟约
+b745a83a	Join the coalition: if any member is attacked we must go to war, and if we are attacked the others come to our aid	加入包围网：各方受到攻击，须一同应战；本方受到攻击，各方亦来援
+ff973d8e	Defense +18%, Coin and Grain income +10%, for as long as the pact lasts	守备战力 +18%，钱粮收入 +10%，随盟约存续
+c28524a6	{0} Favor −25	{0}好感 −25
+f47c0579	Stay out, but secretly send money and grain	不入盟，暗中输送钱粮
+4179b681	Favor +12 with all members, and they raise more troops	网中各方好感 +12，得以增兵
+e02a9817	Favor −5 with all members	网中各方好感 −5
+5e0bf797	Tell {0} of it	将此事告知{0}
+19982854	Favor +25 with {0}, and a gift of Coin {1}	{0}好感 +25，赠钱 {1}
+7ad3822a	Favor −25 with all members	网中各方好感 −25
+a0a44d76	The Leader Calls for War	盟主传檄出兵
+28e5a07d	{0} has called for a joint war against {1}, and {2} have already marched. An envoy has presented the text of the pact and asks us to send troops as agreed.	{0}传檄共讨{1}，{2}已先后出兵。使者持盟书入见，请本方依约发兵，同攻其境。
+765903d2	March as agreed	依约出兵
+62d2f1f5	Attack and Defense +12% and Siege +25% while the joint war lasts	共讨期间进攻、守备战力 +12%，攻城 +25%
+0a4a3640	After the war the land taken is divided by merit	战后各方论功分地
+cb893e0f	Send grain but no troops	输送粮草，不出兵
+3d6f7932	Favor +5 with all members	网中各方好感 +5
+0f6227e0	Favor −15 with all members	网中各方好感 −15
+bab5dd07	Prestige −8, Legitimacy −3	名望 −8，大义 −3
+b47576ae	Leave the pact	退出盟约
+e463e647	Prestige −10; Favor −15 with all members	名望 −10，网中各方好感 −15
+e3519bd1	No further invitation for two years	两年内不再受邀
+50ce4551	A Small Realm Seeks Protection	小国请附
+6c0412a0	{0} holds only {1} cities among strong neighbors and knows that it can hardly stand alone. Its envoy has brought maps and registers and offers to accept us as overlord in return for protection.	{0}据地仅{1}城，四面皆为强邻，自知难以独立。其使者携图籍来见，愿奉本方为宗主，以求庇护。
+25e30510	Accept the submission	受其称臣
+ad07c308	{0} becomes our vassal	{0}成为本方附庸
+ff080253	Absorb the land and give its ruler an office	并其地，授其主以官职
+3040633d	Gain {0} cities, and its officers and troops join us	得{0}城，其部众归于本方
+42c6d70e	Legitimacy −6; neighbors' Wariness rises sharply	大义 −6，四邻戒心大增
+8e4950e6	Too far away to govern	相距过远，无法治理
+ee38a7a2	Send money and grain and let it defend itself	赠以钱粮，令其自守
+051a39d2	{0} Favor +30	{0}好感 +30
+2210f3bd	Prestige +6, Legitimacy +3	名望 +6，大义 +3

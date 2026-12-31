@@ -29,9 +29,12 @@ export function rel(st: GameState, a: FacId, b: FacId): Rel {
   return (st.rels[k] ??= { war: false, ally: false, truce: 0, opinion: 0, score: 0 });
 }
 export const atWar = (st: GameState, a: FacId, b: FacId) => a !== b && a !== 'none' && b !== 'none' && !!st.rels[rk(a, b)]?.war;
-/** 同盟或宗主与附庸：可以互相过境、协防 */
-export const allied = (st: GameState, a: FacId, b: FacId) =>
-  a === b || (a !== 'none' && b !== 'none' && (!!st.rels[rk(a, b)]?.ally || st.facs[a]?.overlord === b || st.facs[b]?.overlord === a));
+/** 有盟约，或是宗主与附庸 */
+const pact = (st: GameState, a: FacId, b: FacId) => !!st.rels[rk(a, b)]?.ally || st.facs[a]?.overlord === b || st.facs[b]?.overlord === a;
+/** 同在一张包围网里，正一起用兵 */
+const mates = (st: GameState, a: FacId, b: FacId) => !!st.nets?.some((n) => n.war !== undefined && n.by.includes(a) && n.by.includes(b));
+/** 可以互相过境、协防：同盟、宗主与附庸、共讨的友军 */
+export const allied = (st: GameState, a: FacId, b: FacId) => a === b || (a !== 'none' && b !== 'none' && (pact(st, a, b) || mates(st, a, b)));
 /** 无城可守、又不依附于人的一家：带着兵马漂泊 */
 export const wandering = (st: GameState, f: FacId) => { const F = st.facs[f]; return !!F?.alive && !F.overlord && !F.court && !byOwner(st).has(f); };
 /** 能不能走进这家的地界：自家、盟友；漂泊之军可向不交战的人家借道 */
@@ -47,7 +50,8 @@ export function addScore(st: GameState, a: FacId, b: FacId, v: number) {
   r.score = Math.max(-100, Math.min(100, r.score + (a < b ? v : -v)));
 }
 export const enemiesOf = (st: GameState, f: FacId) => Object.keys(st.facs).filter((o) => atWar(st, f, o) && st.facs[o].alive);
-export const alliesOf = (st: GameState, f: FacId) => Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && allied(st, f, o));
+/** 有盟约的、依附于它的、它所依附的（共讨的友军不算） */
+export const alliesOf = (st: GameState, f: FacId) => Object.keys(st.facs).filter((o) => o !== f && st.facs[o].alive && pact(st, f, o));
 
 // 索引缓存：按数组对象缓存，克隆状态后自动失效
 const cIdx = new WeakMap<County[], Map<string, County>>();

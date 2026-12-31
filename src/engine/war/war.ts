@@ -1,8 +1,9 @@
 // 军事：移动、征兵、战斗（沿用 v1 的阵地宽度、包抄、固守公式，改成按郡结算）
+import { CORPS_BY } from '../../data/corps';
 import { addArmy, armiesAt, armyById, dropArmy, moveArmy } from '../core/armies';
 import { HILLY, OPEN_TERRAIN, TERRAIN, UNITS } from '../core/content';
-import { PEACE, RULES as R } from '../core/rules';
-import type { Army, BattleReport, BattleTac, County, FacId, GameState, Side, UnitType } from '../core/types';
+import { RULES as R } from '../core/rules';
+import type { Army, BattleReport, BattleTac, County, FacId, GameState, Ranks, Side, UnitType } from '../core/types';
 import { addScore, allied, char, countiesOf, county, facName, hasTrait, log, rand, scaleArmy, size } from '../core/util';
 import { tally } from '../world/annals';
 import { destined } from '../world/facts';
@@ -11,6 +12,7 @@ import { setOwner } from '../world/land';
 import { crossing, neighbors } from '../world/map';
 import { mod, modsOf } from '../world/mods';
 import { seize, strikeOff } from '../world/staff';
+import { alarm } from '../world/wary';
 import { alienAt, supplyBattle } from '../econ/supply';
 import { homeFall } from '../people/home';
 import { kill } from '../people/life';
@@ -170,10 +172,20 @@ export function battleAt(st: GameState, c: County, attackers: Army[], rep: Battl
   if (im) {
     const T: BattleTac = { att: im.k.att, def: im.k.def, okA: im.k.okA, okD: im.k.okD, why: im.k.why, genA: im.x.A.gen?.id, genD: im.x.D.gen?.id, lossA, lossD: gLoss, duel: cut ?? undefined, story: [] };
     br.tac = T;
-    T.story = tell(st, im.x, br);
+    Object.assign(T, tell(st, im.x, br), { ranks: [ranksOf(A), ranksOf(D)], mark: { d, n: [A.n, D.n], captured } } satisfies Partial<BattleTac>);
     if (attFac === st.player ? T.okA : T.okD) tally(st, 'tac');
   }
   if (captured) capture(st, c, attFac, attackers);
+}
+/** 这一边是哪些兵、各几营：精兵单列，守备算作步卒和弓手 */
+function ranksOf(F: Force): Ranks {
+  const m = new Map<string, number>(), add = (k: string, n: number) => m.set(k, (m.get(k) ?? 0) + n);
+  for (const a of F.armies) {
+    for (const u of ['inf', 'arc', 'cav'] as const) add(u, a[u]);
+    for (const c of a.corps ?? []) { add(c.id, c.n); add(CORPS_BY[c.id].u, -c.n); }
+  }
+  add('inf', F.garrison * 0.6); add('arc', F.garrison * 0.4);
+  return [...m].filter(([, n]) => n > 0.05).map(([k, n]) => [k, Math.round(n * 10) / 10]);
 }
 function bonusFlank(st: GameState, f: FacId) {
   const F = st.facs[f];
@@ -235,12 +247,12 @@ function capture(st: GameState, c: County, by: FacId, attackers: Army[]) {
     if ((c.blds.walls ?? 0) > 0 || c.id === fo?.capital) { if (!fb.boosts.includes('gongcheng')) fb.boosts.push('gongcheng'); }
     const loot = mod(st, fb, 'loot');
     if (loot && c.kind === 'seat') { fb.grain += loot; fb.coin += loot; }
+    // 攻城略地招来四邻的戒心（讨伐叛军、朝廷行事不算）。要赶在改故土之前记
+    if (old !== by) alarm(st, by, [{ c, from: old }], 'take');
     // 宣称之地：攻下即视为故地
     if (fb.claims?.includes(c.jun)) c.core = by;
   }
   if (old !== 'none') addScore(st, by, old, R.warScoreCounty);
-  // 威胁：攻城略地让邻国戒惧（讨伐叛军、平定无主之地不算或减半）
-  if (fb && !fb.court && !fo?.rebel) fb.threat = (fb.threat ?? 0) + (c.kind === 'seat' ? PEACE.threatSeat : PEACE.threatSite) * (old === 'none' ? 0.5 : 1);
   log(st, `${facName(st, by)}攻下${c.name}${old !== 'none' ? `（原属${facName(st, old)}）` : ''}`);
   if (fo) {
     const rest = countiesOf(st, old);

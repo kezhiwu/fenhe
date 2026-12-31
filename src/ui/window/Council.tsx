@@ -1,15 +1,14 @@
-// 战前军议（大仗开打前定打法）和战况（打完一段写下来的经过）
+// 战前军议：大仗开打前定打法
 import { useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { EN } from '../../i18n/lang';
 import { initial } from '../../i18n/tr';
 import type { Council } from '../../engine/core/beat';
 import { TERRAIN } from '../../engine/core/content';
-import type { BattleReport, Character, GameState } from '../../engine/core/types';
+import type { Character, GameState } from '../../engine/core/types';
 import { cheng, hz, men, sgn, tx } from '../../engine/core/units';
-import { char, county, dateOf, facName, SEASONS } from '../../engine/core/util';
+import { county, dateOf, facName, SEASONS } from '../../engine/core/util';
 import { advise, councilCtx, foresee, leanings, odds, TAC, type TacId, tacsOf, TACTICS } from '../../engine/war/tactics';
-import { outcome } from '../../engine/war/tale';
 import { cityArt, cityUrl } from '../art/cityart';
 import { Portrait } from '../kit/Face';
 import { useFit, Win } from '../kit/Win';
@@ -90,27 +89,6 @@ export function CouncilModal({ st, k, n, of, l, r, onDone }: { st: GameState; l:
         <button class="mini" data-sfx="none" onClick={() => go('auto')}>主将自决</button>
         <button class="btn on" data-sfx="none" disabled={!able} onClick={() => go(id)}>{`采用${T.name}`}</button>
       </div>
-    </Win>
-  );
-}
-
-/** 战况：两边的打法、成败、经过、折损 */
-export function BattleScroll({ st, b, n, of, l, r: rr, top, onClose }: { st: GameState; l: number; r: number; top?: boolean; b: BattleReport; n: number; of: number; onClose: () => void }) {
-  const t = b.tac!, me = st.player, c = county(st, b.county), old = !!st.report?.battles.includes(b), d = dateOf(old ? st.report!.turn : st.turn, st.flags.emperor === 'gone');
-  const A = char(st, t.genA), D = char(st, t.genD), r = outcome(b, me);
-  const share = Math.round((1 + b.d) * 50);
-  const [box, fit] = useFit();
-  const mark = (ok: boolean | null) => (ok === null ? null : <em class={ok ? 'good' : 'bad'}>{ok ? '成功' : '失败'}</em>);
-  return (
-    <Win cls={'jw zk jw' + fit} label={`${c.name}之战`} l={l} r={rr} top={top} onClose={onClose}>
-      <Versus st={st} src={cityUrl(t.att === 'shui' && t.okA ? 'xiapi' : cityArt(st, c))} title={`${c.name}之战`} sub={<>{`${d.era} · ${old ? d.season : monthDay(st.turn, st.day)}`}{of > 1 ? ` · ${EN ? `${n} / ${of}` : `第 ${n} 仗，共 ${of} 仗`}` : ''}</>}
-        l={{ gen: A, fac: b.att.fac, n: b.att.n, own: b.att.fac === me, note: <>{TAC[t.att].name}{mark(t.okA)}</> }} r={{ gen: D, fac: b.def.fac, n: b.def.n, own: b.def.fac === me, note: <>{TAC[t.def].name}{mark(t.okD)}</> }}>
-        <i class={'zk-res ' + (r.good ? 'g' : 'b')}>{r.t}</i>
-      </Versus>
-      <div class="zk-bar"><i style={{ width: `${share}%` }} /></div>
-      <div class="zk-loss"><span>{`折 ${men(t.lossA)}`}</span><span>{`折 ${men(t.lossD)}`}</span></div>
-      <div class="zk-story" ref={box}>{t.story.map((s, i) => <p key={i} class={i === t.story.length - 1 ? 'zk-end' : ''}>{tx(s)}</p>)}</div>
-      <div class="jw-foot"><span class="sp" /><button class="btn on" onClick={onClose}>{n < of ? '下一场' : '关闭'}</button></div>
     </Win>
   );
 }

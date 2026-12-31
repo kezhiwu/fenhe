@@ -8,6 +8,7 @@ import { note, tally } from '../world/annals';
 import { alive, mergeInto } from '../world/evkit';
 import { borders, isTribe, power, rankTitle } from '../world/facts';
 import { grandHave, grandNeed, grandOf, hanSeat, realmy } from '../world/spheres';
+import { nettedBy, waryOf } from '../world/wary';
 import { popOf } from '../econ/works';
 import { makeVassal, PROUD } from '../people/life';
 
@@ -34,7 +35,7 @@ export function rivals(st: GameState, me: FacId): { f: FacId; n: number }[] {
 }
 
 // ———————— 招降 ————————
-const SUMMON = { ratio: 4, power: 2.5, cooldown: 6, bribe: 0.15 };
+const SUMMON = { ratio: 4, power: 2.5, cooldown: 6, bribe: 0.15, most: 10, broken: 40 };
 const income = (st: GameState, f: FacId) => st.facs[f].income?.coin ?? 60;
 export function summonCost(st: GameState, f: FacId, t: FacId, bribe = false) {
   return Math.round((popOf(st, t) * 10 + income(st, f) * 0.4 + 60) * (bribe ? 2 : 1) / 5) * 5;
@@ -50,6 +51,7 @@ export function whySummon(st: GameState, f: FacId, t: FacId, bribe = false): str
   if (B.overlord && alive(st, B.overlord)) return `有${facName(st, B.overlord)}为其宗主`;
   const mine = blocSeats(st, f), his = Math.max(1, blocSeats(st, t));
   if (mine < his * SUMMON.ratio) return `疆域须是对方的 ${SUMMON.ratio} 倍（现 ${mine} 对 ${his}）`;
+  if (his >= SUMMON.most && !(atWar(st, f, t) && scoreOf(st, f, t) >= SUMMON.broken)) return `对方据地尚有 ${his} 郡，非兵败势穷不肯举国来降`;
   if (power(st, f) < power(st, t) * SUMMON.power) return '兵力优势不足';
   if (!borders(st, f, t) && !atWar(st, f, t)) return '疆界不相接';
   const left = Number(st.flags[coolKey(f, t)] ?? 0) - st.turn;
@@ -69,6 +71,8 @@ export function summonOdds(st: GameState, f: FacId, t: FacId, bribe = false): { 
   add('双方关系', Math.max(-0.15, Math.min(0.15, rel(st, f, t).opinion / 400)));
   if (atWar(st, f, t)) add('兵临城下', Math.max(-0.05, Math.min(0.2, scoreOf(st, f, t) / 200)));
   add('大义', Math.max(-0.12, Math.min(0.12, (F.legit - 50) / 300)));
+  add('对本方的戒心', -waryOf(st, f, t) / 250);
+  if (nettedBy(st, t, f)) add('身在包围网中', -0.15);
   if (bribe) add('厚赠其左右', SUMMON.bribe);
   if (PROUD.has(B.ruler)) add('其主志在天下', -0.2);
   if (B.rank) add('已称公称王', -0.08 * B.rank);

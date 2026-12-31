@@ -6,6 +6,7 @@ import { hz } from '../../engine/core/units';
 import { absDay } from '../../engine/core/util';
 import type { LessonId } from '../../engine/game/teach';
 import { I } from '../kit/icons';
+import { STAGE } from '../kit/stage';
 import { dropTips, Rich } from '../kit/tip';
 import { sfx } from '../sound/audio';
 import { markGuide } from '../state/Prefs';
@@ -16,7 +17,7 @@ import { LESSON, LESSONS } from './lessons';
 import { markLesson } from './progress';
 import { useEffect, useRef, useState } from 'preact/hooks';
 
-const W = 844, H = 390, BEAT = 120; // 舞台大小；多久看一眼（毫秒）
+const BEAT = 120; // 多久看一眼（毫秒）
 interface Box { l: number; t: number; w: number; h: number }
 interface Look { ring: Box | null; hint: Hint | null; going: boolean; ok: boolean; idle: boolean; lost: boolean; x: number; y: number }
 const NONE: Look = { ring: null, hint: null, going: false, ok: false, idle: false, lost: false, x: 64, y: 44 };
@@ -36,14 +37,14 @@ const rectOf = (el: Element): DOMRect => { const rs = [...el.getClientRects()]; 
 /** 元素在舞台里的位置（换算成舞台自己的点数） */
 function boxOf(el: Element, pad = 0): Box | null {
   const s = stageOf()?.getBoundingClientRect(); if (!s) return null;
-  const k = s.width / W, r = rectOf(el);
+  const k = s.width / STAGE.w, r = rectOf(el);
   return { l: (r.left - s.left) / k - pad, t: (r.top - s.top) / k - pad, w: r.width / k + pad * 2, h: r.height / k + pad * 2 };
 }
 const cross = (a: Box, b: Box) => Math.max(0, Math.min(a.l + a.w, b.l + b.w) - Math.max(a.l, b.l)) * Math.max(0, Math.min(a.t + a.h, b.t + b.h) - Math.max(a.t, b.t));
 /** 卡片摆在哪里：九个位置里挑一个最不挡事的；原来的位置还行就不动 */
 function spot(w: number, h: number, avoid: [Box, number][], cur: [number, number]): [number, number] {
   const cost = (x: number, y: number) => avoid.reduce((s, [b, k]) => s + cross({ l: x, t: y, w, h }, b) * k, 0);
-  const xs = [64, (W - w) / 2, W - w - 8], ys = [44, (H - h) / 2, H - h - 8];
+  const { w: W, h: H } = STAGE, xs = [64, (W - w) / 2, W - w - 8], ys = [44, (H - h) / 2, H - h - 8];
   let best = cur, low = cost(...cur) - 900;
   for (const y of ys) for (const x of xs) { const c = cost(x, y) + (y === ys[1] ? 260 : 0); if (c < low - 1) { low = c; best = [x, y]; } }
   return best;
@@ -83,8 +84,8 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
     const far = hint?.look ?? s?.look, want = !!s?.op && !old && !R.ok && !R.held;
     let ring = el ? boxOf(el, 5) : null;
     if (want && far && sel.some((x) => /data-(town|gen)/.test(x)) && now - R.looked > 1600) {
-      const l = R.ui.outline ? 230 : 40, r = W - (R.ui.sel ? 320 : 40);
-      if (!ring || ring.l < l - 20 || ring.l + ring.w > r + 20 || ring.t < 46 || ring.t + ring.h > 342) { R.looked = now; R.go.look(far); }
+      const l = R.ui.outline ? 230 : 40, r = STAGE.w - (R.ui.sel ? 320 : 40);
+      if (!ring || ring.l < l - 20 || ring.l + ring.w > r + 20 || ring.t < 46 || ring.t + ring.h > STAGE.h - 48) { R.looked = now; R.go.look(far); }
     }
     if (want && el?.matches('.tn') && now - R.looked > 1200 && blocked(el)) { R.looked = now; document.dispatchEvent(new CustomEvent('fenhe-see', { detail: el.getAttribute('data-id') })); }
     if (el && now - R.brought > (R.brought ? 1500 : 0) && bring(el)) { R.brought = now; ring = boxOf(el, 5); }
@@ -109,7 +110,7 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
       if (ring) avoid.push([{ l: ring.l - 6, t: ring.t - 6, w: ring.w + 12, h: ring.h + 22 }, ring.w * ring.h < 9000 ? 4000 : 60]); // 小按钮、小城徽一点也不能挡
       if (s?.clear) add(s.clear, 8);
       add('.tip', 30); add('.side', 1); add('.clock', s?.run ? 40 : 1.2); add('.groups', 1.2); add('.win', 1.4); add('.farbar-in', 20); add('.top', 6); add('.alerts', 0.6); add('.toasts.up .toast', 2);
-      [x, y] = spot(w, h, avoid, [Math.min(x, W - w - 4), Math.min(y, H - h - 4)]);
+      [x, y] = spot(w, h, avoid, [Math.min(x, STAGE.w - w - 4), Math.min(y, STAGE.h - h - 4)]);
     }
     const nl: Look = { ring, hint, going, ok: !!R.ok, idle: want && now - R.t0 > 14000, lost: !!R.lostAt && now - R.lostAt > 2600, x, y }, o = R.look;
     const near = (a: Box | null, b: Box | null) => a === b || (!!a && !!b && Math.abs(a.l - b.l) + Math.abs(a.t - b.t) + Math.abs(a.w - b.w) + Math.abs(a.h - b.h) < 1);
@@ -142,12 +143,12 @@ export function Coach({ st, act, ui, go, hide, onList, onLesson, onQuit }: { st:
 
   const drag = useRef<{ px: number; py: number; x: number; y: number; k: number; on: boolean } | null>(null);
   const grip = {
-    onPointerDown: (e: PointerEvent) => { if ((e.target as Element).closest('button, .kw')) return; const k = (stageOf()?.getBoundingClientRect().width ?? W) / W; drag.current = { px: e.clientX, py: e.clientY, x: look.x, y: look.y, k, on: false }; (e.currentTarget as Element).setPointerCapture(e.pointerId); },
+    onPointerDown: (e: PointerEvent) => { if ((e.target as Element).closest('button, .kw')) return; drag.current = { px: e.clientX, py: e.clientY, x: look.x, y: look.y, k: STAGE.k, on: false }; (e.currentTarget as Element).setPointerCapture(e.pointerId); },
     onPointerMove: (e: PointerEvent) => {
       const d = drag.current, c = card.current; if (!d || !c) return;
       if (!d.on && Math.hypot(e.clientX - d.px, e.clientY - d.py) < 6 * d.k) return; // 碰了一下不算拖
       d.on = true;
-      const x = Math.max(0, Math.min(W - c.offsetWidth, d.x + (e.clientX - d.px) / d.k)), y = Math.max(38, Math.min(H - c.offsetHeight, d.y + (e.clientY - d.py) / d.k));
+      const x = Math.max(0, Math.min(STAGE.w - c.offsetWidth, d.x + (e.clientX - d.px) / d.k)), y = Math.max(38, Math.min(STAGE.h - c.offsetHeight, d.y + (e.clientY - d.py) / d.k));
       R.at = [x, y]; R.look = { ...R.look, x, y }; setLook(R.look);
     },
     // 讲缩放的那一步：指针停在说明卡上滚动，也算在地图上滚动

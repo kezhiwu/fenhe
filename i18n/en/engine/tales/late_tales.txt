@@ -330,7 +330,6 @@ c49d219f	{0} submits that	{0}上言：
 9ce87d28	Support +8 in the border commanderies	边郡民心 +8
 4c38b551	4 in 10 they rebel	四成会反
 7ad5e593	Register them on the same terms as the Han population	编入户籍，与汉民同等
-ec17269e	{0} Favor +20	{0}好感 +20
 e8163fa0	Manpower +8, Scholar-Gentry Favor −10	兵员 +8，士族好感 −10
 6ac3b2b9	A Chief for Each Division	分部置帅
 88395f1d	{0} will not move, and rises in revolt	{0}不肯徙，举众而反

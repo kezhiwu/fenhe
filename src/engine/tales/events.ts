@@ -24,6 +24,7 @@ import { answer } from '../tree/run';
 import { HOOK } from '../tree/verbs';
 import { ABROAD_TALES, forRealm } from './abroad';
 import { COMMON_EVENTS } from './common_tales';
+import { ERA_TALES } from './era_tales';
 import { FOREIGN_TALES } from './foreign_tales';
 import { GRAND_TALES } from './grand_tales';
 import { GUEST_EVENTS } from './guest_events';
@@ -33,9 +34,11 @@ import { HISTORY190 } from './history190';
 import { HISTORY191 } from './history191';
 import { HISTORY194 } from './history194';
 import { LATE_TALES } from './late_tales';
+import { NET_TALES } from './net_tales';
 import { PEOPLE_CHAINS } from './people_chains';
 import { PEOPLE_EVENTS } from './people_events';
 import { PEOPLE_TALES } from './people_tales';
+import { STRAIN_TALES } from './strain_tales';
 import { TRIBE_TALES } from './tribe_tales';
 
 const QING = ['pingyuan', 'jinan', 'lean', 'qiguo', 'beihai', 'donglai'];
@@ -491,7 +494,7 @@ const BASE: EventDef[] = [
     apply: (st, f, opt, ev) => { const o = String(ev.data!.o); if (opt === 'yes') makeAlliance(st, f, o); else rel(st, f, o).opinion -= 10; },
   },
 ];
-export const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...GUEST_EVENTS, ...TRIBE_TALES, ...FOREIGN_TALES, ...LATE_TALES, ...GRAND_TALES, ...PEOPLE_EVENTS, ...COMMON_EVENTS, ...PEOPLE_CHAINS, ...PEOPLE_TALES, ...PEOPLE_HOME, ...ESTATE_EVENTS, ...ABROAD_TALES];
+export const DEFS: EventDef[] = [...BASE, ...HISTORY184, ...HISTORY190, ...HISTORY191, ...HISTORY194, ...HISTORY, ...GUEST_EVENTS, ...TRIBE_TALES, ...FOREIGN_TALES, ...LATE_TALES, ...GRAND_TALES, ...NET_TALES, ...STRAIN_TALES, ...ERA_TALES, ...PEOPLE_EVENTS, ...COMMON_EVENTS, ...PEOPLE_CHAINS, ...PEOPLE_TALES, ...PEOPLE_HOME, ...ESTATE_EVENTS, ...ABROAD_TALES];
 const COMMON = new Set(COMMON_EVENTS);
 function scoreOfSafe(st: GameState, a: FacId, b: FacId) {
   const k = rk(a, b);

@@ -1,6 +1,7 @@
 // 下方整页的外框：页签、头一回打开时的说明，里面装哪一页。
 import type { GameState } from '../../engine/core/types';
 import { CODEX } from '../kit/codex';
+import { useEsc } from '../kit/esc';
 import { I } from '../kit/icons';
 import { Rich, tip } from '../kit/tip';
 import { markGuide, seenGuides } from '../state/Prefs';
@@ -20,10 +21,12 @@ import { WorksSheet } from './Works';
 import { groupOf, GUIDE, SheetId, SHEETS } from './list';
 import { useState } from 'preact/hooks';
 
+/** 头一回打开时的说明。手机上只露最末一句，点「详情」再展开（css/phone.css） */
 function Guide({ id, onHelp, onDone }: { id: SheetId; onHelp: (g: string) => void; onDone: () => void }) {
   const gd = GUIDE[id];
+  const [more, setMore] = useState(false);
   return (
-    <div class="guide">
+    <div class={'guide' + (more ? ' more' : '')}>
       <div class="guide-l"><span class="guide-tag">初见</span></div>
       <div class="guide-r">
         {gd.g.map((g) => CODEX[g] && <p key={g}><b>{CODEX[g].t}</b><Rich text={CODEX[g].b} onGo={onHelp} /></p>)}
@@ -31,6 +34,7 @@ function Guide({ id, onHelp, onDone }: { id: SheetId; onHelp: (g: string) => voi
       </div>
       <div class="guide-acts">
         <button class="mini on" onClick={onDone}>确认</button>
+        <button class="mini ghost guide-more" onClick={() => setMore(!more)}>{more ? '收起' : '详情'}</button>
         <button class="mini ghost" onClick={() => onHelp(gd.g[0])}>典籍</button>
       </div>
     </div>
@@ -40,6 +44,7 @@ function Guide({ id, onHelp, onDone }: { id: SheetId; onHelp: (g: string) => voi
 export function Sheet({ id, st, act, onClose, onCounty, onFac, onSheet, onChar, onArmy, onHelp, onMatch }: { onMatch: (id: string) => void; id: SheetId; st: GameState; act: ActFn; onClose: () => void; onCounty: (id: string) => void; onFac: (f: string) => void; onSheet: (s: SheetId) => void; onChar: (id: string) => void; onArmy: (id: string) => void; onHelp: (g: string) => void }) {
   const [, bump] = useState(0);
   const fresh = !st.tutorial && !seenGuides().has(id);
+  useEsc(onClose);
   return (
     <div class="sheet-back" onClick={onClose}>
       <div class="sheet" onClick={(e) => e.stopPropagation()}>

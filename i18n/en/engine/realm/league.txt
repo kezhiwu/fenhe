@@ -1,0 +1,45 @@
+ab9c4d49	{0} form a coalition against {1}, led by {2}	{0}结成包围网，共防{1}，以{2}为盟主
+b104274e	A Coalition Against {0}	各方结网防{0}
+8c543a03	{0} has expanded year after year, and {1} have agreed on a common defense: if one of them is attacked, all will go to war. {2} has been chosen to lead.	{0}连年扩张，{1}相约共防：其中一方受到攻击，其余各方一同应战。各方推{2}为盟主。
+41408a47	{0} joins the coalition against {1}	{0}加入防备{1}的包围网
+085c1c96	The coalition against {0} dissolves: {1}	防备{0}的包围网解散：{1}
+018949b4	The Coalition Dissolves	包围网解散
+2dffd68f	The members of the coalition against our realm have withdrawn one after another. Too few remain, and the pact has lapsed. Troops along the border are being recalled.	共防本国的各方相继退出盟约，余下者势孤，盟约作废。边境各处驻军陆续撤回。
+bb8d4411	Wariness remains, and expanding too fast will bring a new coalition	各方的戒心仍在，扩张过急仍会再度结网
+8bf0ef23	{0} march together against {1}, led by {2}	{0}共讨{1}，{2}为盟主
+f862a273	The Coalition Marches	各方同时出兵
+231935d5	{0} have marched together as agreed and are entering our lands by several roads. {1} leads them.	{0}依约同时出兵，分路攻入本国。{1}为盟主。
+176aea90	No member will make a separate peace	各方不肯单独议和
+b38c8d50	Hold off the attack or wear the members down, and they will ask for peace	挡住攻势，或使对方厌战，各方自会请求罢兵
+d411626e	The Realms March Against {0}	各方共讨{0}
+08a03a37	{0} has issued a proclamation listing every seizure made by {1}. {2} have marched at the same time and are entering its lands by several roads.	{0}传檄各方，历数{1}侵夺之事。{2}同时出兵，分路攻入其境。
+1b6d4354	{0} cannot withstand {1} and makes peace{2}.	{0}不敌{1}，罢兵议和{2}。
+74706d41	, giving up {0}	，让出{0}
+38cd03ce	{0} has held off {1}, and the coalition falls apart.	{0}挡住{1}，包围网就此瓦解。
+d1c00395	the coalition	各方
+139dc6f5	Neither {0} nor {1} could prevail, and all have stopped fighting.	{0}与{1}相持不下，各自罢兵。
+e051d7e6	{0} Sues for Peace	{0}向各方请和
+723e7b26	The Coalition Falls Apart	包围网瓦解
+15125bd8	The Fighting Stops	各方罢兵
+b2111055	The other side is not wary of us	对方并无戒心
+a4c36a08	An envoy has just returned; {0} seasons before the next	使者新返，{0} 季后可再遣
+0693dfad	{0} returns {1} to {2}	{0}将{1}归还{2}
+40aa6759	A coalition already exists	已有包围网
+799ff78f	We already belong to another coalition	本方已在他网之中
+fe297d7f	Bound to it by alliance	与对方有盟约
+45634151	Fewer than two realms would respond	响应者不足两家
+6a6854df	Already a member	已在网中
+c184c123	Only the leader can call for war	须由盟主传檄
+c31e498e	The joint war is under way	正在共讨
+95c54a42	The coalition is new; one more season is needed	新盟初立，尚需一季
+756fb394	Combined strength is below 70% of the other side's	各方兵力合计不足对方七成
+89d217b1	{0} leaves the coalition against {1}	{0}退出防备{1}的包围网
+501d4fc4	Mutual Defense	守望相助
+cfac923c	{0} fears the growing power of {1} and ends the alliance	{0}忌惮{1}兵势日盛，解除盟约
+c62d2221	{0} Ends the Alliance	{0}解除盟约
+50b31b35	{0} has sent back the treaty of alliance. Its envoy says that borders have shifted too often in recent years for an ally to feel safe.	{0}遣使送还盟书，称近年四邻疆界屡变，不敢再以盟友自安。
+b56d9ac6	OK	确认
+10f7c031	The alliance is ended	两方不再是盟友
+0d1d9ae6	{0} is deeply wary	{0}戒心已深
+76d7e96a	{0} has become another's vassal	{0}已依附于人
+b539eac4	its members have scattered	各方离散

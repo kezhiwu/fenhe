@@ -32,7 +32,7 @@ e29ed7b0	The City Panel	城池面板
 2a49ad06	Banners	军旗
 f50364e7	A banner stands for an [[army|army]]. The general's initial is on it, with the number of troops below. The armies of other realms are shown only within [[fog|sight]] of the player's own lands.	旗帜表示一支[[army|军团]]，旗上为主将之姓，旗下为兵数。其他势力的军队仅在本方[[fog|视野]]之内显示。
 b748f6fd	Click “Realms” at the upper right.	点击右上角的「势力」。
-9e5320cf	The map has seven [[modes|modes]]: Realms, Development, Population, Support, Diplomacy, Supply and Trade routes.	地图共有七种[[modes|显示模式]]：势力、开发、人口、民心、外交、补给、商路。
+a3a8ce80	The map has eight [[modes|modes]]: Realms, Development, Population, Support, Diplomacy, Wariness, Supply and Trade routes.	地图共有八种[[modes|显示模式]]：势力、开发、人口、民心、外交、戒心、补给、商路。
 f0aef2fe	The Diplomacy Map	外交图
 cde7a68b	Click the upper right to open the map modes.	点击右上角，展开地图模式。
 56b0ae42	Choose “Diplomacy.”	选择「外交」。

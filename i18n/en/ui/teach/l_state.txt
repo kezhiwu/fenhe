@@ -32,7 +32,7 @@ dc741ca8	Only people without a post can be sent, and greater Wit and Politics gi
 12df9676	Click “Advance” and wait for the end of the season.	点击「推进」，直至季末。
 445bf1c4	Overtures are resolved at the end of the season. The embassy and the borrowed troops are both shown on the map.	招抚于季末判定。使团与借来之兵均显示于地图。
 b897e99a	Dai Comes Over	代郡归附
-21821e01	Dai has come over. [[order|Support]] is low in a city won by overtures, so [[relief|relief]] and an Administrator are advisable. Overtures do not add to [[threat|Threat]].	代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不累积[[threat|威胁]]。
+609ded3f	Dai has come over. [[order|Support]] is low in a city won by overtures, so [[relief|relief]] and an Administrator are advisable. Overtures do not raise the neighbors' [[wary|Wariness]].	代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不引起四邻的[[wary|戒心]]。
 1239c67f	Click “{0}.”	点击「{0}」。
 3881407a	Click the arrow above the details to go back to the overview.	点击详情上方的箭头，返回总览。
 7acaec2f	Click “Overview.”	点击「总览」。

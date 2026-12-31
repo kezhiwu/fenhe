@@ -10,7 +10,8 @@ import { atWar, char, countiesOf, county, enemiesOf, size } from '../src/engine/
 import { borders } from '../src/engine/world/facts';
 import { grandOf, realmy } from '../src/engine/world/spheres';
 import { genChar } from '../src/engine/people/life';
-import { CAMPAIGN, campaignCost, claimant, grandTick, launch, rise, risings, sunder, usurp, whyCampaign } from '../src/engine/realm/grand';
+import { CAMPAIGN, campaignCost, grandTick, launch, rise, risings, whyCampaign } from '../src/engine/realm/grand';
+import { claimant, sunder, usurp } from '../src/engine/realm/house';
 import { chooseEvent } from '../src/engine/tales/events';
 import { GRAND_TALES } from '../src/engine/tales/grand_tales';
 import { widenWorld } from '../src/engine/game/upgrade';

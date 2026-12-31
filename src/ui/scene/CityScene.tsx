@@ -7,6 +7,7 @@ import type { County, GameState } from '../../engine/core/types';
 import { impMax } from '../../engine/econ/build';
 import { headway } from '../../engine/econ/tend';
 import { tierOf, TIERS } from '../../engine/econ/tier';
+import { useEsc } from '../kit/esc';
 import { addStep, wake } from '../kit/frame';
 import { I, IconPath } from '../kit/icons';
 import { BIG, POS, type Pt, smooth, styleOf, WORLD } from './layout';
@@ -153,7 +154,7 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
   } : {};
   const tap = (i: number) => { if (!big || G.current.moved <= 5) onSel(i); };
 
-  const u = big ? 1 / 190 : 1 / 100; // 标记不随地块大小变：换算成“地块宽”的单位
+  const u = big ? 1 / 190 : 1 / 100; // 标记不随地块大小变：换算成“地块宽”的单位。面板里的小图，靠上两块地的标记放低些，让开顶上那行收成；右下那块地的级数往左挪，让开“入城”
   return (
     <div class={'cs' + (big ? ' big' : '')} ref={box} {...drag}>
       <canvas ref={cv} />
@@ -164,8 +165,8 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
             <g key={i} data-tile={i} class={'fm-t' + (sel === i ? ' sel' : '') + (i && !worked.includes(i) ? ' off' : '')} transform={`translate(${x} ${y})`} onClick={() => tap(i)}>
               <polygon class="fm-hit" points={i ? DIAMOND : WALL} />
               {big && i > 0 && <text class="fm-nm" transform={`translate(0 ${ty}) scale(${u})`} text-anchor="middle">{t.imp && t.lvl > 0 ? IMPS[t.imp].name : TERRAIN[t.t].name}</text>}
-              {i > 0 && t.imp && t.lvl > 0 && <g transform={`translate(0 ${big ? ty + 0.033 : 0.21}) scale(${u})`}>{Array.from({ length: max }, (_, k) => <rect key={k} x={(k - (max - 1) / 2) * 8 - 2.4} y="-2.4" width="4.8" height="4.8" transform={`rotate(45 ${(k - (max - 1) / 2) * 8} 0)`} fill={k < t.lvl ? '#A8322A' : '#F4ECDA'} stroke="#2A231B" stroke-width=".8" />)}</g>}
-              {mk && <g class={'fm-mk ' + mk.k} transform={`translate(${i ? 0 : 0.02} ${i ? -0.19 : -0.36}) scale(${u * (mk.k === 'can' ? 1.15 : 1.25)})`}>
+              {i > 0 && t.imp && t.lvl > 0 && <g class="fm-lv" transform={`translate(${!big && i === 6 ? -0.36 : 0} ${big ? ty + 0.033 : 0.21}) scale(${u})`}>{Array.from({ length: max }, (_, k) => <rect key={k} x={(k - (max - 1) / 2) * 8 - 2.4} y="-2.4" width="4.8" height="4.8" transform={`rotate(45 ${(k - (max - 1) / 2) * 8} 0)`} fill={k < t.lvl ? '#A8322A' : '#F4ECDA'} stroke="#2A231B" stroke-width=".8" />)}</g>}
+              {mk && <g class={'fm-mk ' + mk.k} transform={`translate(${i ? 0 : 0.02} ${i ? (!big && y < -0.3 ? -0.1 : -0.19) : -0.36}) scale(${u * (mk.k === 'can' ? 1.15 : 1.25)})`}>
                 <circle r={mk.k === 'can' ? 5.6 : 7.6} />
                 {mk.k === 'busy' ? <><circle class="arc" r="6" pathLength={100} stroke-dasharray={`${Math.round((mk.p ?? 0) * 100)} 100`} transform="rotate(-90)" /><g class="gl" transform="translate(-4.4 -4.4) scale(.37)"><IconPath n="prod" /></g></> : mk.k === 'best' ? <text y="3.7" text-anchor="middle">宜</text> : <path d="M-2.8,0H2.8M0,-2.8V2.8" />}
               </g>}
@@ -180,11 +181,7 @@ export function CityScene({ st, c, sel, worked, marks, onSel, big, pause }: P) {
 
 /** 铺满一屏的城：顶栏留着，日子照走；点中一块地，右边出卡片 */
 export function CityStage({ children, head, onClose, ...p }: P & { head: ComponentChildren; children?: ComponentChildren; onClose: () => void }) {
-  useEffect(() => {
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.stopPropagation(); if (p.sel !== null) p.onSel(-1); else onClose(); } };
-    window.addEventListener('keydown', k, true);
-    return () => window.removeEventListener('keydown', k, true);
-  });
+  useEsc(() => (p.sel !== null ? p.onSel(-1) : onClose()));
   return createPortal(
     <div class="cstage" role="dialog" aria-label={p.c.name}>
       <CityScene {...p} big />

@@ -15,8 +15,6 @@ f486fcf1	No neighbor is within reach	四邻均距离过远
 77cb2e9d	Send rich gifts and ask for peace	遣使厚赠，请求罢兵
 7c5eb706	Coin −{0}, Prestige −8	钱 −{0}，名望 −8
 8b1b0a62	{0}: the enemy accepts the gifts and withdraws	{0}把握：对方受礼退兵
-3ba8a849	Scorched Earth	坚壁清野
-c8bf6618	The first blow	先发制人
 da60dfae	{0} Marches	{0}出兵了
 d2b1f226	{0} accepted the payment and, judging that a victory for {1} would endanger its own position, has sent troops across the rear border of {2}.	{0}收取财物，并认为{1}若得手，其后必危及自身，已出兵越过{2}后方边界。
 0a64cb08	Promised, Not Sent	来而不至
@@ -28,20 +26,18 @@ ab01a1ff	Gifts Accepted, War Unchanged	受礼而不退兵
 e97e7f3c	Rival Envoys	争立双方遣使
 8ea5557e	{0} is divided by a contested succession. Envoys from both sides reached the capital on the same day, bearing the seals of {1} and {2}, and each claims to be legitimate. Opinion is divided on which to recognize, and some propose taking the border cities while both are occupied.	{0}境内争立，两派使者同日抵达都城，分别持{1}与{2}的印信，均自称正统。群臣对承认何方意见不一，亦有人主张乘机夺取其边境城邑。
 ea584ec2	Recognize {0} and provide money and grain	承认{0}，助以钱粮平乱
-1a8ef807	{0}: Favor +40, able to rebuild its army	{0}好感 +40，得以重整兵马
+1a8ef807	Favor +40 with {0}, able to rebuild its army	{0}好感 +40，得以重整兵马
 2eaf07b3	Recognize {0} to prolong the conflict	承认{0}，使双方长期相持
 231a8a79	Recognize neither and take the border cities	均不承认，夺取边境城邑
 681323aa	Claim several border districts of {0} as grounds for war	宣称{0}边境数郡，出兵有名
 60419ae1	Attack +10% for a year and a half	一年半内进攻战力 +10%
 a107a981	Prestige −4	名望 −4
 eac90995	Receive both envoys separately	分别款待两方使者
-6e62e6ec	Prestige +3	名望 +3
 05d659d2	Foreign help	外援
 4c26fc95	Absent from the Funeral	拒赴国丧
 43ddbb56	{0} did not attend the late ruler's funeral, pleading illness, but was seen riding on the training ground and is said to have remarked that only {1} knows whether the testament is genuine. Weapon sales in the capital have risen noticeably.	{0}未参加先主葬礼，称病不至，但有人目睹其在校场骑马，并传其言，称遗命真伪仅有{1}一人知晓。都城近日购买兵器者明显增多。
 100d1313	Grant a territory of his own to satisfy him	先行分封一方，以安其心
 0b1e179e	{0} Loyalty +30	{0}忠诚 +30
-c58891e7	Summon him to the capital to explain himself	召其入都，当面对质
 40a2ccd1	{0}: he comes alone to apologize, Legitimacy +6	{0}把握：其人单骑入都谢罪，大义 +6
 0ded1913	On failure he declares himself ruler	若失败，其人在外自立为主
 bd8d9338	Send troops against him at once	立即发兵讨伐
@@ -117,7 +113,6 @@ dce199d6	War with {0}	与{0}开战
 2818e24f	Offer residence until the time is right	留居本国，以待时机
 e4f06e7a	A claim on one commandery of {0}	宣称{0}一郡
 5043dd78	Tie up the visitor and send the bundle back to {0}	绑了，送还{0}
-a4dd572c	{0} Favor +25	{0}好感 +25
 e27834a1	Legitimacy −8	大义 −8
 72c5fbc7	The Restoration Fails	复国未成
 8952d8f8	The claimant reached the city with the troops. There was some response inside, but the gates stayed closed.	其人率兵抵达城下，城中虽有响应，城门终未开启。

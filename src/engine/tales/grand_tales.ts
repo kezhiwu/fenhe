@@ -3,33 +3,23 @@
 import { armiesOf } from '../core/armies';
 import type { FacId, GameState } from '../core/types';
 import { cheng } from '../core/units';
-import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size, yearOf } from '../core/util';
+import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, size } from '../core/util';
 import { alive, claim, type EventDef, hurtPct, moveChar } from '../world/evkit';
-import { borders, isTribe, power } from '../world/facts';
+import { borders, power } from '../world/facts';
 import { neighbors } from '../world/map';
 import { addBuff } from '../world/mods';
 import { realmy } from '../world/spheres';
 import { vacate } from '../world/staff';
 import { kill } from '../people/life';
 import { canDeclare, declareWar } from '../realm/diplo';
-import { campaignCost, claimant, heading, overmighty, rise, risings, sunder, uneasy, usurp } from '../realm/grand';
+import { campaignCost, rise, risings } from '../realm/grand';
+import { claimant, heading, overmighty, sunder, uneasy, usurp } from '../realm/house';
+import { cd, cities, fame, free, GR, legit, like, loyal, M, mark, notice, yr } from './kit';
 import { clamp, poor } from './tribe_tales';
 
-const yr = (st: GameState) => yearOf(st.turn);
-const M = (st: GameState, f: FacId, k: number) => Math.max(20, Math.round((k * (st.facs[f].income?.coin ?? 60)) / 10) * 10);
-const GR = (st: GameState, f: FacId, k: number) => Math.max(20, Math.round((k * (st.facs[f].income?.grain ?? 60)) / 10) * 10);
-const legit = (st: GameState, f: FacId, v: number) => { const F = st.facs[f]; F.legit = Math.max(0, Math.min(100, F.legit + v)); };
-const fame = (st: GameState, f: FacId, v: number) => { const F = st.facs[f]; F.prestige = Math.max(0, F.prestige + v); };
-const loyal = (st: GameState, f: FacId, v: number) => { for (const c of st.chars) if (c.fac === f && c.status === 'active' && c.id !== st.facs[f].ruler) c.loyalty = Math.max(0, Math.min(100, c.loyalty + v)); };
-const like = (st: GameState, a: FacId, b: FacId, v: number) => { const r = rel(st, a, b); r.opinion = Math.max(-100, Math.min(100, r.opinion + v)); };
-const cd = (st: GameState, id: string, n: number) => st.turn - Number(st.flags[`${id}_t`] ?? -999) >= n;
-const mark = (st: GameState, id: string) => { st.flags[`${id}_t`] = st.turn; };
-const notice = (st: GameState, title: string, body: string, portrait?: string, effects: string[] = [], label = '确认') => st.pending.push({ id: 'n' + st.nextId++, def: 'notice', title, body, portrait, options: [{ id: 'ok', label, effects }] });
-const sway = (st: GameState, f: FacId) => !st.facs[f].overlord && !st.facs[f].guest && !st.facs[f].rebel && !st.facs[f].court && (!isTribe(f) || realmy(f));
-const n = (st: GameState, f: FacId) => countiesOf(st, f).length;
 const invader = (st: GameState) => { const [f, t, off] = String(st.flags.gd_invade ?? '').split('|'); return f && !off && st.turn - Number(t) <= 2 ? f : null; };
 /** 与来犯者接壤、又没有和它结盟的第三家 */
-const helper = (st: GameState, foe: FacId, me: FacId) => Object.keys(st.facs).filter((o) => o !== me && o !== foe && alive(st, o) && sway(st, o) && borders(st, o, foe) && !atWar(st, o, me) && !rel(st, o, foe).ally && !canDeclare(st, o, foe)).sort((a, b) => power(st, b) + rel(st, b, me).opinion - power(st, a) - rel(st, a, me).opinion)[0];
+const helper = (st: GameState, foe: FacId, me: FacId) => Object.keys(st.facs).filter((o) => o !== me && o !== foe && alive(st, o) && free(st, o) && borders(st, o, foe) && !atWar(st, o, me) && !rel(st, o, foe).ally && !canDeclare(st, o, foe)).sort((a, b) => power(st, b) + rel(st, b, me).opinion - power(st, a) - rel(st, a, me).opinion)[0];
 const splitOf = (st: GameState) => { const [a, b, t] = String(st.flags.gd_split ?? '').split('|'); return a && st.turn - Number(t) <= 1 && alive(st, a) && alive(st, b) ? [a, b] as const : null; };
 
 export const GRAND_TALES: EventDef[] = [
@@ -66,7 +56,7 @@ export const GRAND_TALES: EventDef[] = [
   {
     id: 'gd_split', repeat: true,
     who: (st) => (splitOf(st) ? st.player : null),
-    when: (st, f) => { const s = splitOf(st)!; return sway(st, f) && s[0] !== f && (borders(st, f, s[0]) || borders(st, f, s[1])); },
+    when: (st, f) => { const s = splitOf(st)!; return free(st, f) && s[0] !== f && (borders(st, f, s[0]) || borders(st, f, s[1])); },
     make: (st, f) => {
       const [a, b] = splitOf(st)!, A = st.facs[a], B = st.facs[b], ra = char(st, A.ruler)?.name ?? A.name, rb = char(st, B.ruler)?.name ?? B.name, c = M(st, f, 1);
       st.flags.gd_split = '';
@@ -93,7 +83,7 @@ export const GRAND_TALES: EventDef[] = [
   {
     id: 'gd_zheng', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => { const r = Number(st.flags[`reign_${f}`] ?? -99); return sway(st, f) && st.turn - r >= 1 && st.turn - r <= 3 && Number(st.flags.gd_zheng_r ?? -1) !== r && n(st, f) >= 9 && rand(st) < 0.5; },
+    when: (st, f) => { const r = Number(st.flags[`reign_${f}`] ?? -99); return free(st, f) && st.turn - r >= 1 && st.turn - r <= 3 && Number(st.flags.gd_zheng_r ?? -1) !== r && cities(st, f) >= 9 && rand(st) < 0.5; },
     make: (st, f) => {
       st.flags.gd_zheng_r = Number(st.flags[`reign_${f}`]); mark(st, 'gd_zheng');
       const c = claimant(st, f), R = char(st, st.facs[f].ruler)!, a = M(st, f, 1.2), p = clamp(0.45 + (R.wit + R.pol - 20) * 0.03 + (st.facs[f].legit - 50) / 180, 0.2, 0.85);
@@ -111,7 +101,7 @@ export const GRAND_TALES: EventDef[] = [
     apply: (st, f, opt, ev) => {
       const c = char(st, String(ev.data?.c));
       if (!c || c.fac !== f || c.status !== 'active') return;
-      const go = (k: number) => { const x = sunder(st, f, c.id, 'zheng', k); if (!x) { moveChar(st, c.id, 'free'); return; } const X = st.facs[x], at = county(st, X.capital).name; log(st, `${c.name}据${at}自立，与本国对抗`); notice(st, '一国二主', `${c.name}在${at}接受部众朝贺，使用君主仪仗，${n(st, x)}座城归附，并颁布诏书，否认本国君主的正统地位。`, c.name, [`失${n(st, x)}城`, `${X.name}与本国开战`], '发兵'); };
+      const go = (k: number) => { const x = sunder(st, f, c.id, 'zheng', k); if (!x) { moveChar(st, c.id, 'free'); return; } const X = st.facs[x], at = county(st, X.capital).name; log(st, `${c.name}据${at}自立，与本国对抗`); notice(st, '一国二主', `${c.name}在${at}接受部众朝贺，使用君主仪仗，${cities(st, x)}座城归附，并颁布诏书，否认本国君主的正统地位。`, c.name, [`失${cities(st, x)}城`, `${X.name}与本国开战`], '发兵'); };
       if (opt === 'feng') { st.facs[f].coin -= Number(ev.data?.a); c.loyalty = Math.min(100, c.loyalty + 30); legit(st, f, -3); return; }
       if (opt === 'zhao') { if (rand(st) < Number(ev.data?.p)) { c.loyalty = Math.min(100, c.loyalty + 12); legit(st, f, 6); vacate(st, c.id); log(st, `${c.name}单骑入都谢罪`); } else go(0.34); return; }
       if (opt === 'tao') { go(0.28); for (const a of armiesOf(st, f)) a.morale = Math.min(100, a.morale + 12); addBuff(st, st.facs[f], 'gd_tao', '讨逆', { att: 0.1 }, 8); return; }
@@ -126,7 +116,7 @@ export const GRAND_TALES: EventDef[] = [
     make: (st, f) => {
       const [id] = String(st.flags.gd_wait).split('|'), c = char(st, id)!, x = sunder(st, f, id, 'zheng', 0.34);
       st.flags.gd_wait = '';
-      const got = x ? n(st, x) : 0;
+      const got = x ? cities(st, x) : 0;
       return {
         title: '乘虚自立', portrait: c.name, data: { x: x ?? '' },
         body: x ? `大军在外，${c.name}乘虚起兵，占据${county(st, st.facs[x].capital).name}，${got}座城停止缴纳赋税。其檄文重申先主遗命之疑。` : `${c.name}谋划起兵，部众先行离散，其人连夜出逃。`,
@@ -139,7 +129,7 @@ export const GRAND_TALES: EventDef[] = [
     // 中原自有“边将拥兵”“权倾朝野”两件（late_tales），这里是海外的
     id: 'gd_bian', repeat: true,
     who: (st) => (realmy(st.player) ? st.player : null),
-    when: (st, f) => cd(st, 'gd_bian', 30) && sway(st, f) && n(st, f) >= 14 && !!uneasy(st, f) && uneasy(st, f)!.loyalty < 70 && rand(st) < 0.1,
+    when: (st, f) => cd(st, 'gd_bian', 30) && free(st, f) && cities(st, f) >= 14 && !!uneasy(st, f) && uneasy(st, f)!.loyalty < 70 && rand(st) < 0.1,
     make: (st, f) => {
       mark(st, 'gd_bian');
       const c = uneasy(st, f)!, arm = st.armies.find((a) => a.gen === c.id), at = arm ? county(st, arm.loc) : st.counties.find((x) => x.governor === c.id)!, a = M(st, f, 1), p = clamp(0.75 - c.loyalty / 120, 0.15, 0.7);
@@ -157,7 +147,7 @@ export const GRAND_TALES: EventDef[] = [
     apply: (st, f, opt, ev) => {
       const c = char(st, String(ev.data?.c));
       if (!c || c.fac !== f || c.status !== 'active') return;
-      const go = () => { const x = sunder(st, f, c.id, 'jiang', 0.26); if (x) { log(st, `${c.name}据${county(st, st.facs[x].capital).name}自立`); notice(st, '边将自立', `${c.name}受部众拥立为主，${n(st, x)}座城随之归附，并遣使通告，不再称臣。`, c.name, [`失${n(st, x)}城`, '两家开战'], '发兵'); } else moveChar(st, c.id, 'free'); };
+      const go = () => { const x = sunder(st, f, c.id, 'jiang', 0.26); if (x) { log(st, `${c.name}据${county(st, st.facs[x].capital).name}自立`); notice(st, '边将自立', `${c.name}受部众拥立为主，${cities(st, x)}座城随之归附，并遣使通告，不再称臣。`, c.name, [`失${cities(st, x)}城`, '两家开战'], '发兵'); } else moveChar(st, c.id, 'free'); };
       if (opt === 'zhao') { if (rand(st) < Number(ev.data?.p)) go(); else { vacate(st, c.id); c.loyalty = Math.min(100, c.loyalty + 5); } return; }
       if (opt === 'shang') { st.facs[f].coin -= Number(ev.data?.a); c.loyalty = Math.min(100, c.loyalty + 18); return; }
       if (opt === 'fen') { const a = st.armies.find((x) => x.gen === c.id); if (a) { st.facs[f].manpower += size(a) * 0.3; hurtPct(a, 0.3); } c.loyalty = Math.max(0, c.loyalty - 12); return; }
@@ -167,7 +157,7 @@ export const GRAND_TALES: EventDef[] = [
   {
     id: 'gd_quan', repeat: true,
     who: (st) => (realmy(st.player) ? st.player : null),
-    when: (st, f) => { const R = char(st, st.facs[f].ruler); return cd(st, 'gd_quan', 48) && sway(st, f) && n(st, f) >= 10 && !!R && !!overmighty(st, f) && rand(st) < (ageOf(st, R) < 20 || R.wit + R.pol + R.lead < 30 ? 0.12 : 0.03); },
+    when: (st, f) => { const R = char(st, st.facs[f].ruler); return cd(st, 'gd_quan', 48) && free(st, f) && cities(st, f) >= 10 && !!R && !!overmighty(st, f) && rand(st) < (ageOf(st, R) < 20 || R.wit + R.pol + R.lead < 30 ? 0.12 : 0.03); },
     make: (st, f) => {
       mark(st, 'gd_quan');
       const c = overmighty(st, f)!, R = char(st, st.facs[f].ruler)!, p = clamp(0.4 + (R.wit + R.pol - 20) * 0.03 + (st.facs[f].legit - 50) / 200 - (c.wit - 12) * 0.03, 0.2, 0.85);
@@ -185,7 +175,7 @@ export const GRAND_TALES: EventDef[] = [
     apply: (st, f, opt, ev) => {
       const c = char(st, String(ev.data?.c));
       if (!c || c.fac !== f || c.status !== 'active') return;
-      const lose = () => { const old = char(st, st.facs[f].ruler)?.name, x = usurp(st, f, c.id), rb = x ? char(st, st.facs[x].ruler) : null; log(st, `${c.name}取代${old}，自掌国政`); notice(st, `${c.name}夺取君位`, `${old}被迫迁出宫中，受到软禁。${rb ? `${rb.name}不服，据${county(st, st.facs[x!].capital).name}起兵，声称迎还旧主。` : '都城秩序如常，次日集市照开。'}`, c.name, [`此后由${c.name}主政`, '大义 −20，部下忠诚 −8', ...(x ? [`失${n(st, x)}城`] : [])], '从头收拾'); };
+      const lose = () => { const old = char(st, st.facs[f].ruler)?.name, x = usurp(st, f, c.id), rb = x ? char(st, st.facs[x].ruler) : null; log(st, `${c.name}取代${old}，自掌国政`); notice(st, `${c.name}夺取君位`, `${old}被迫迁出宫中，受到软禁。${rb ? `${rb.name}不服，据${county(st, st.facs[x!].capital).name}起兵，声称迎还旧主。` : '都城秩序如常，次日集市照开。'}`, c.name, [`此后由${c.name}主政`, '大义 −20，部下忠诚 −8', ...(x ? [`失${cities(st, x)}城`] : [])], '从头收拾'); };
       if (opt === 'zhu') { if (rand(st) < Number(ev.data?.p)) { kill(st, c, '伏诛', false, f); legit(st, f, -3); loyal(st, f, 4); } else lose(); return; }
       if (opt === 'jia') { c.loyalty = Math.min(100, c.loyalty + 20); legit(st, f, -6); fame(st, f, -8); return; }
       if (opt === 'fen') { vacate(st, c.id); c.loyalty = Math.max(0, c.loyalty - 15); loyal(st, f, -3); st.facs[f].sci += 10; return; }
@@ -195,7 +185,7 @@ export const GRAND_TALES: EventDef[] = [
   {
     id: 'gd_fuguo', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => cd(st, 'gd_fuguo', 24) && yr(st) >= 200 && sway(st, f) && n(st, f) >= 5 && !!plea(st, f) && rand(st) < 0.08,
+    when: (st, f) => cd(st, 'gd_fuguo', 24) && yr(st) >= 200 && free(st, f) && cities(st, f) >= 5 && !!plea(st, f) && rand(st) < 0.08,
     make: (st, f) => {
       mark(st, 'gd_fuguo');
       const x = plea(st, f)!, O = st.facs[x.f], name = O.name, host = facName(st, x.host), a = M(st, f, 1), who = char(st, O.ruler), alive0 = who && who.status !== 'dead' && who.fac !== f;
@@ -229,7 +219,7 @@ export const GRAND_TALES: EventDef[] = [
   {
     id: 'gd_yimin', repeat: true,
     who: (st) => st.player,
-    when: (st, f) => cd(st, 'gd_yimin', 28) && yr(st) >= 201 && n(st, f) >= 12 && !!unrest(st, f) && rand(st) < 0.1,
+    when: (st, f) => cd(st, 'gd_yimin', 28) && yr(st) >= 201 && cities(st, f) >= 12 && !!unrest(st, f) && rand(st) < 0.1,
     make: (st, f) => {
       mark(st, 'gd_yimin');
       const x = unrest(st, f)!, name = st.facs[x.f].name, a = M(st, f, 0.8), arm = armiesOf(st, f).filter((m) => m.loc === x.home.id).reduce((s, m) => s + size(m), 0), p = clamp(0.35 + arm * 0.06 + x.home.order / 250, 0.25, 0.9);
@@ -247,7 +237,7 @@ export const GRAND_TALES: EventDef[] = [
     apply: (st, f, opt, ev) => {
       const r = String(ev.data?.r), home = county(st, String(ev.data?.home)), F = st.facs[f];
       if (home.owner !== f || alive(st, r)) return;
-      const go = () => { if (!rise(st, r, home)) return; const N = st.facs[r]; log(st, `${N.name}在${home.name}复起`); notice(st, `${N.name}复起`, `城中旧民夜间开启城门，${char(st, N.ruler)?.name ?? '为首的人'}入城称主，${n(st, r)}座城随之归附。`, char(st, N.ruler)?.name, [`失${n(st, r)}城`, '两家开战'], '发兵'); };
+      const go = () => { if (!rise(st, r, home)) return; const N = st.facs[r]; log(st, `${N.name}在${home.name}复起`); notice(st, `${N.name}复起`, `城中旧民夜间开启城门，${char(st, N.ruler)?.name ?? '为首的人'}入城称主，${cities(st, r)}座城随之归附。`, char(st, N.ruler)?.name, [`失${cities(st, r)}城`, '两家开战'], '发兵'); };
       if (opt === 'jian') { F.coin -= Number(ev.data?.a); for (const c of [home, ...neighbors(home.id).map((x) => county(st, x))]) if (c.owner === f) c.order = Math.min(100, c.order + 18); st.flags[`rose_${r}`] = st.turn - 24; return; }
       if (opt === 'zhen') { if (rand(st) < Number(ev.data?.p)) { fame(st, f, 4); home.order = Math.max(0, home.order - 8); st.flags[`rose_${r}`] = st.turn; } else go(); return; }
       if (opt === 'feng') { if (rise(st, r, home, { overlord: f, war: false })) { legit(st, f, 8); like(st, f, r, 50); for (const o of Object.keys(st.facs)) if (o !== f && o !== r && alive(st, o) && borders(st, f, o)) like(st, f, o, 8); } return; }

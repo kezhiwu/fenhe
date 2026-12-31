@@ -21,6 +21,7 @@ import { pctRows } from '../kit/words';
 import { ActFn } from '../state/live';
 import { Fragment } from 'preact';
 import { useState } from 'preact/hooks';
+import { foreRows } from './Wary';
 
 /** 无主之城、塞外部落：遣使招抚 */
 export function WooBox({ st, c, act }: { st: GameState; c: County; act: ActFn }) {
@@ -128,7 +129,7 @@ export function SummonActs({ st, f, act }: { st: GameState; f: string; act: ActF
         return (
           <Act key={String(bribe)} brush icon="scheme" label={on ? '使者在途' : bribe ? '重赂招降' : '遣使招降'} on={on} why={on ? null : why}
             cost={<><I n="coin" s={10} />{q('coin', summonCost(st, me, f, bribe))}</>}
-            tip={{ h: bribe ? '重赂招降' : '遣使招降', s: `${odds(o.p)}，季末判定`, rows: o.parts.map((p) => [p.label, `${p.v > 0 ? '+' : '−'}${Math.abs(Math.round(p.v * 100))}%`, p.v < 0 ? 'bad' : 'good']), b: `成功则${facName(st, f)}举国归降，疆域、兵马与人物均归本方。` }}
+            tip={{ h: bribe ? '重赂招降' : '遣使招降', s: `${odds(o.p)}，季末判定`, rows: [...o.parts.map((p): [string, string, 'good' | 'bad' | ''] => [p.label, `${p.v > 0 ? '+' : '−'}${Math.abs(Math.round(p.v * 100))}%`, p.v < 0 ? 'bad' : 'good']), ...foreRows(st, f, 'yield')], b: `成功则${facName(st, f)}举国归降，疆域、兵马与人物均归本方。` }}
             onClick={() => act((s) => { const G = s.facs[me]; G.summon = on ? undefined : { to: f, bribe }; })} />
         );
       })}

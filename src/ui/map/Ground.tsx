@@ -5,6 +5,7 @@ import { armyById } from '../../engine/core/armies';
 import { GOODS } from '../../engine/core/tradedata';
 import type { County, GameState } from '../../engine/core/types';
 import { allied, atWar, county, junSites, rel } from '../../engine/core/util';
+import { bound, netOn, waryOf } from '../../engine/world/wary';
 import { demandAt, supplyMap } from '../../engine/econ/supply';
 import { type Geo, mix, steep, tint, wash } from './geo';
 import { facColor, type MapMode, Seg, type Sel } from './parts';
@@ -38,6 +39,16 @@ function painter(st: GameState, mode: MapMode): (c: County) => string {
       };
     }
     case 'trade': return (c) => (c.good ? tint(GOODS[c.good].color, c.owner === me ? 0.25 : 0.55) : c.owner === me ? '#D8CCAE' : '#E6DDC6');
+    case 'wary': {
+      const net = netOn(st, me);
+      return (c) => {
+        if (c.owner === me || bound(st, me, c.owner)) return tint(facColor(st, me), c.owner === me ? 0.35 : 0.6);
+        if (c.owner === 'none') return '#E0D6BE';
+        if (net?.by.includes(c.owner)) return '#7A241C';
+        const v = waryOf(st, me, c.owner);
+        return v < 25 ? mix('#E6DCC4', '#E3C98F', v / 25) : v < 50 ? mix('#E3C98F', '#D08A4A', (v - 25) / 25) : mix('#C4604A', '#B2392C', (v - 50) / 50);
+      };
+    }
     case 'diplo': return (c) => {
       if (c.owner === me) return tint(facColor(st, me), 0.35);
       if (c.owner === 'none') return '#E0D6BE';

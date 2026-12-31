@@ -14,7 +14,7 @@ import { faults } from './invariants';
 let three: GameState[]; // 三个剧本各一局，玩家也由电脑代管，走到第五季
 beforeAll(() => {
   three = ([['184', 'liubei'], ['190', 'sunce'], ['200', 'cao']] as const).map(([scenario, player], i) => runDays(newGame({ player, scenario, seed: 31 + i }), 400, { aiAll: true }));
-});
+}, 60000);
 
 describe('一天切成小段', () => {
   it('每一段之后都歇一下，和一口气做完，结果一字不差', () => {

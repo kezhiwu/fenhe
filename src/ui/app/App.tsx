@@ -12,6 +12,7 @@ import { PlayCtl, safeInsets } from '../state/Prefs';
 import { LIVE, settle } from '../state/live';
 import { listSaves, loadCurrent, loadTeach, saveCurrent, saveTeach } from '../state/saves';
 import { LessonList } from '../teach/List';
+import { fitStage } from '../kit/stage';
 import { lessonsDone } from '../teach/progress';
 import { Game } from './Game';
 import { CopyErrors, Guard } from './Guard';
@@ -20,15 +21,9 @@ import { Rescue, SaveBook } from './SaveBook';
 import { PickScreen, TitleScreen } from './Title';
 import { warmUp } from './warm';
 
-const W = 844, H = 390;
-
-/** 舞台按安全区缩放、居中在安全区里 */
-function useStageScale() {
-  const calc = () => {
-    const i = safeInsets();
-    const aw = window.innerWidth - i.l - i.r, ah = window.innerHeight - i.t - i.b;
-    return { scale: Math.min(aw / W, ah / H), x: i.l + aw / 2, y: i.t + ah / 2 };
-  };
+/** 舞台随窗口变 */
+function useStage() {
+  const calc = () => fitStage([window.innerWidth, window.innerHeight], safeInsets());
   const [box, setBox] = useState(calc);
   const [portrait, setPortrait] = useState(window.innerHeight > window.innerWidth);
   useEffect(() => {
@@ -46,7 +41,7 @@ export function App() {
   const [saved, setSaved] = useState<GameState | null>(loadCurrent);
   const [mode, setMode] = useState<'random' | 'expected'>('random');
   const [dismissRotate, setDismissRotate] = useState(false);
-  const { scale, x, y, portrait } = useStageScale();
+  const { w, h, k, x, y, pad, portrait } = useStage();
   useEffect(() => { installAudio(); warmUp(); }, []);
   useEffect(() => { if (!st) setMusic('menu'); }, [!!st]);
 
@@ -68,7 +63,7 @@ export function App() {
 
   return (
     <div class="viewport">
-      <div class="stage" style={{ width: `${W}px`, height: `${H}px`, left: `${x}px`, top: `${y}px`, transform: `translate(-50%, -50%) scale(${scale})` }}>
+      <div class="stage" style={{ width: `${w}px`, height: `${h}px`, left: `${x}px`, top: `${y}px`, transform: `translate(-50%, -50%) scale(${k})`, '--pt': `${-pad.t}px`, '--pr': `${-pad.r}px`, '--pb': `${-pad.b}px`, '--pl': `${-pad.l}px` }}>
         <Guard onLoad={(s) => update(s)} onHome={() => { setSaved(loadCurrent()); setSt(null); }}>{st ? (
           <Game key={st.tutorial ? 'teach' + round : st.seed + ':' + st.t0} st={st} onChange={update} onLoad={(s) => update(s)} onQuit={quit} onRestart={drop} onLesson={(id) => (id ? teach(id) : resume())} />
         ) : (

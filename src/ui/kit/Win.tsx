@@ -3,6 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import type { ComponentChildren, RefObject } from 'preact';
 import { EN } from '../../i18n/lang';
+import { useEsc } from './esc';
 import { I } from './icons';
 import { tip } from './tip';
 
@@ -19,7 +20,8 @@ export function useFit(what?: unknown): [RefObject<HTMLDivElement | null>, numbe
   }, []);
   // 英文是中文画上去以后才换的，换好了再量一次
   useEffect(() => { if (!EN) return; const id = requestAnimationFrame(() => setFonts((n) => n + 1)); return () => cancelAnimationFrame(id); }, [what, fit]);
-  useLayoutEffect(() => { const el = box.current; if (el && fit < 3 && el.scrollHeight > el.clientHeight + 1) setFit(fit + 1); }, [fit, fonts, what]);
+  // 正文，或紧跟在下面的选项，有一处要滚动才看得全，就升一级
+  useLayoutEffect(() => { const el = box.current; if (fit < 3 && [el, el?.nextElementSibling].some((x) => x && x.scrollHeight > x.clientHeight + 1)) setFit(fit + 1); }, [fit, fonts, what]);
   return [box, fit];
 }
 
@@ -44,12 +46,7 @@ export function Win({ cls = '', label, l = 0, r = 0, top, high, onClose, childre
     setAt({ x: d.x + dx / d.k, y: d.y + dy / d.k });
   };
   const up = () => { drag.current = null; };
-  useEffect(() => {
-    if (!onClose) return;
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, []);
+  useEsc(() => onClose?.(), !!onClose);
   return (
     <div class={'win-layer' + (top ? ' over' : '') + (high ? ' high' : '')} style={{ left: `${l}px`, right: `${r}px` }}>
       <div class={'win ' + cls} ref={el} role="dialog" aria-label={label} style={{ translate: `${at.x}px ${at.y}px` }}
@@ -79,11 +76,7 @@ export function Banner({ src, y = 36, title, sub, full, tools, children }: { src
 
 /** 点了“看全图”才铺满一屏，再点一下收起 */
 function FullPic({ src, title, onClose }: { src: string; title: string; onClose: () => void }) {
-  useEffect(() => {
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, []);
+  useEsc(onClose);
   return createPortal(
     <div class="city-full" onClick={onClose} role="dialog" aria-label={title}>
       <img src={src} alt={title} draggable={false} />

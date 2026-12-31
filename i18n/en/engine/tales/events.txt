@@ -21,7 +21,6 @@ b31fa82e	Spring, Chuping 1	初平元年春
 ecda5ca2	{0} holds {1} commanderies. {2} The immediate task is to consolidate before expanding.	{0}现据有 {1} 个郡。{2}当前须先巩固根基，再图发展。
 79cc871c	Begin	开始
 bdf54382	Tap a place for details, or double-tap for the whole commandery. Tap an army and then its destination to give an order. Press Advance at the lower right to move the date forward.	点按城池查看详情，双击查看全郡。点按军团，再点目的地，即可下达命令。点按右下角“推进”，日期开始前进。
-b56d9ac6	OK	确认
 fdf5392a	Sun Ce Assassinated	孙策遇刺
 b9e0d826	Sun Ce was attacked by former retainers of Xu Gong while hunting at Dantu and died of his wounds at the age of twenty-six. He gave his seal to his younger brother Sun Quan, asked Zhang Zhao and others to assist him, and told him: “In promoting the worthy and employing the able, so that each gives his best and the lands east of the river are kept safe, I am not your equal.”	孙策在丹徒出猎，遭许贡门客袭击，伤重身亡，年二十六。临终以印绶授其弟孙权，嘱张昭等人辅佐，并称：“举贤任能，各尽其心，以保江东，我不如卿。”
 4a7d2207	Sun Quan Succeeds	孙权继位
@@ -61,7 +60,6 @@ c4b5ae8e	{0}Guan Yu has sealed up every gift he received, left a letter of farew
 2a1853d0	Guan Yu departs to join Liu Bei	关羽离去，投奔刘备
 c0115fea	Legitimacy +8, Prestige +5	大义 +8，名望 +5
 e901b4bc	Shower him with favors and keep him	厚待强留
-05498db1	Prestige −5	名望 −5
 e8552f36	Guan Yu stays with his Loyalty reduced to 25 and may leave again	关羽留下，忠诚降至 25，此后可能再度出走
 d914d044	Guan Yu seals up his gifts and leaves Cao Cao's camp	关羽封存赏赐，离开曹营
 9afea088	Xu You's Family Breaks the Law	许攸家人犯法

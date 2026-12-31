@@ -1,4 +1,5 @@
 35ff991b	Vengeance	复仇
+b07a5994	Joint war of the lords	诸侯共讨
 f0c49849	Reclaiming lost lands	收复故地
 12d4a30f	Aiding an ally	援助盟友
 39866b31	Claim on their land	宣称其地
@@ -12,6 +13,7 @@ a5e9c671	Punishing rebels	讨伐逆贼
 877c0644	A vassal of {0} cannot declare war on its own (independence is declared under Decisions)	依附于{0}期间不能自行宣战（可在决议中自立）
 de697177	Both are vassals of the same overlord	双方为同一宗主的附庸
 a45ac529	An ally; the alliance must be dissolved first	对方为盟友，须先解除同盟
+0c322470	Both belong to the coalition against {0}	双方同在防备{0}的包围网中
 1e1efefb	{0} seasons left on the truce	停战协议尚余 {0} 季
 0cf8b199	{0} is a hostage with {1}; war is impossible	{0}在{1}为质，不能宣战
 387c02f0	the hostage	质子
@@ -20,7 +22,8 @@ a45ac529	An ally; the alliance must be dissolved first	对方为盟友，须先�
 a29da39f	{0} goes to war while holding a hostage and loses the trust of other lords: Legitimacy −10	{0}扣留质子而兴兵，失信于诸侯，大义 −10
 2121bb73	{0} declares war on {1}{2}	{0}向{1}宣战{2}
 d9f919e9	 (without just cause, Legitimacy −	（师出无名，大义 −
-bcf630ff	{0} honors its pact and joins the war against {1}	{0}应盟约，对{1}参战
+2be29b8a	{0} honors the coalition and joins the war against {1}	{0}依包围网之约，对{1}参战
+bcf630ff	{0} honors its alliance and joins the war against {1}	{0}应盟约，对{1}参战
 a099b4d5	The court does not deal with rebels	朝廷不与叛逆往来
 e9ce7ddb	Willing to lay down arms	愿意罢兵
 4550e7c4	Believes it has the advantage and refuses peace	自认占优，拒绝罢兵
@@ -28,6 +31,7 @@ ccad7394	Still wants to fight	还想再打
 23461621	{0} and {1} make peace	{0}与{1}议和
 b6bbef30	Too far apart to aid each other	相距过远，无法相互救援
 9b1552e4	A vassal cannot make alliances of its own	附庸不能另行结盟
+4fe3ae64	Too wary to form an alliance	戒心过深，不愿结盟
 ce77e683	Willing to ally	愿结盟好
 99cb6308	Not enough Favor (needs {0}, now {1})	好感不足（需 {0}，现 {1}）
 2f7892aa	{0} and {1} form an alliance	{0}与{1}结盟
@@ -58,8 +62,11 @@ ced22c6e	Rank and title	加官进爵
 61d55cb4	An enemy officer's Loyalty −25; below 20, the officer may defect to our side	敌方人物忠诚 −25，低于 20 时可能来投
 1a95bc6b	Incite Defection	招降
 b4ce1d0c	An enemy commandery with Support below 30 comes over to our side (its garrison withdraws)	民心低于 30 的敌郡改旗归附（守军撤走）
+8776a5db	Split the Coalition	间盟
+96d2a648	One member leaves the coalition against us and does not return for eight seasons. On failure every member's Wariness +4	使一方退出防备本方的包围网，八季之内不再加入；不成则各方戒心 +4
 c5649fe6	Too distant to attempt	相距过远，无法施行
 9391f823	Only against enemies at war with us	仅可用于交战的敌国
+e23090ba	Not in a coalition against us	对方不在防备本方的包围网中
 dc32819c	Invalid target	目标无效
 ebc7726b	Loyal and upright; sowing discord has no effect	其人忠义，离间无效
 18f8acb8	Only commanderies of enemies at war with us can be incited	仅可招降交战敌国的郡
@@ -75,3 +82,5 @@ be52aa2c	The rumors fail to spread	流言未能传开
 9aa39947	The attempt to turn {0} fails	离间{0}失败
 fe02b609	{0} changes banners and joins us	{0}易帜归附
 ea362567	The attempt to win over {0} fails	招降{0}失败
+5a58d07e	{0} leaves the coalition	{0}退出包围网
+98fdbbee	The attempt to turn {0} fails, and the envoy's words are passed to every member	离间{0}失败，使者之言传于各方

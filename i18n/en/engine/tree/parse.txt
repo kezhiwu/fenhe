@@ -1,7 +1,7 @@
 60a0c760	@skip	志政功事岔劫暗诗终
 0c05efd6	@skip	亿
-957a8678	@skip	任务树 {0}{1}：{2}
 72f3ec4c	@skip	没有这种修正：{0}
+957a8678	@skip	任务树 {0}{1}：{2}
 bcbdcb5f	@skip	走法
 3a4b8613	@skip	收场
 110b5068	@skip	开局

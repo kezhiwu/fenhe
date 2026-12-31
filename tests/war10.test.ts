@@ -1,4 +1,4 @@
-// v1.0 战争三件套：粮道补给、远行（v2.0 取代方面军）、议和条款与威胁
+// v1.0 战争三件套：粮道补给、远行（v2.0 取代方面军）、议和条款
 import { describe, expect, it } from 'vitest';
 import { season } from './help';
 import { moveArmy } from '../src/engine/core/armies';
@@ -7,6 +7,8 @@ import { drain } from '../src/engine/core/steps';
 import type { GameState } from '../src/engine/core/types';
 import { atWar, countiesOf, county, rel, size } from '../src/engine/core/util';
 import { neighbors } from '../src/engine/world/map';
+import { waryOf } from '../src/engine/world/wary';
+import { faults } from './invariants';
 import { demandAt, supplyMap, supplyWork } from '../src/engine/econ/supply';
 import { canDeclare, declareWar, peaceWill } from '../src/engine/realm/diplo';
 import { applyTerms, demandTerms, termCost, termsAcceptance, termsFrom } from '../src/engine/realm/peace';
@@ -92,7 +94,7 @@ describe('议和条款', () => {
     expect(cede.length).toBeGreaterThan(0);
     for (const t of cede) expect(termCost(st, t, 'cao')).toBeGreaterThan(0);
   });
-  it('战争分领先时对方肯割地，执行后地易主、停战、加威胁', () => {
+  it('战争分领先时对方肯割地，执行后地易主、停战，四邻生出戒心', () => {
     const st = warState();
     rel(st, 'cao', 'liubiao').score = 60; // 曹操大胜
     const will = peaceWill(st, 'liubiao', 'cao');
@@ -104,7 +106,7 @@ describe('议和条款', () => {
     applyTerms(st, 'cao', 'liubiao', terms);
     expect(atWar(st, 'cao', 'liubiao')).toBe(false);
     for (const c of ceded) expect(county(st, c).owner).toBe('cao');
-    if (ceded.length) expect(st.facs.cao.threat ?? 0).toBeGreaterThan(0);
+    if (ceded.length) expect(waryOf(st, 'cao', 'liubiao')).toBeGreaterThan(0);
   });
   it('要价超过对方底线会被拒；质子期间送质一方不能宣战', () => {
     const st = warState();
@@ -121,12 +123,13 @@ describe('议和条款', () => {
 });
 
 describe('整局不崩', () => {
-  it('184、190、200 各跑 40 季，补给、威胁数值合法', () => {
+  it('184、190、200 各跑 40 季，补给、戒心、内忧数值合法', () => {
     for (const sc of ['184', '190', '200']) {
       let st: GameState = newGame({ player: 'cao', scenario: sc, seed: 11, aiAll: true });
       for (let i = 0; i < 40 && !st.over; i++) st = season(st, { aiAll: true });
       for (const a of st.armies) { expect(Number.isFinite(a.supply ?? 1)).toBe(true); expect(size(a)).toBeGreaterThan(0); }
-      for (const F of Object.values(st.facs)) expect(Number.isFinite(F.threat ?? 0)).toBe(true);
+      for (const F of Object.values(st.facs)) for (const v of [F.strain ?? 0, ...Object.values(F.wary ?? {})]) expect(v >= 0 && v <= 100).toBe(true);
+      expect(faults(st)).toEqual([]);
       for (const a of st.armies) expect(demandAt(st, a.fac, a.loc)).toBeGreaterThan(0);
     }
   }, 300000);

@@ -3,8 +3,10 @@
 import { EN } from '../../i18n/lang';
 import { tr } from '../../i18n/tr';
 import { CODEX } from './codex';
+import { useEsc } from './esc';
+import { STAGE } from './stage';
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 
 /** 一条提示的内容。g 是词条编号，填了就把词条正文接在后面 */
 export interface TipData {
@@ -72,8 +74,8 @@ export const dropTips = (tapped = false) => document.dispatchEvent(new CustomEve
 /** 点一下就开释义的词：带虚线的词条；写在按钮里的、典籍里点了要跳转的不算 */
 const isTerm = (a: Element | null) => !!a && a.classList.contains('kw') && !a.hasAttribute('data-jump') && !a.closest('button, a, [role="button"]');
 
-interface Layer { el: Element; d: TipData; x: number; y: number; up: boolean; pin: boolean; sticky: boolean }
-const W = 844, H = 390, TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
+interface Layer { el: Element; d: TipData; l: number; t: number; r: number; b: number; pin: boolean; sticky: boolean }
+const TW = EN ? 270 : 250; // 框宽要和 style.css 的 .tip 一致
 const MAX = 3;
 
 /** 挂在舞台上的提示层 */
@@ -82,6 +84,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const S = useRef({ stack: [] as Layer[], openT: 0, closeT: 0, pressT: 0, pressAt: [0, 0], swallow: false, quiet: null as Element | null, tapAt: [-99, -99], wait: null as Element | null, finger: false });
   S.current.stack = stack;
+  useEsc(() => { for (const x of stack) onClose?.(x.el); setStack([]); }, stack.some((L) => L.pin || L.sticky));
 
   useEffect(() => {
     const s = S.current;
@@ -89,14 +92,12 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
     const boxes = () => Array.from(ref.current?.querySelectorAll('.tip') ?? []) as HTMLElement[];
     /** 元素在第几层：不在提示里是 0，在第 k 个提示框里是 k+1 */
     const depthOf = (el: Element) => { const bs = boxes(); for (let i = bs.length - 1; i >= 0; i--) if (bs[i].contains(el)) return i + 1; return 0; };
-    const place = (el: Element): { x: number; y: number; up: boolean } | null => {
+    /** 锚点在舞台上的四边 */
+    const place = (el: Element): { l: number; t: number; r: number; b: number } | null => {
       const st = stage(); if (!st) return null;
-      const sr = st.getBoundingClientRect(); const k = sr.width / W;
+      const sr = st.getBoundingClientRect(); const k = sr.width / STAGE.w;
       const r = el.getBoundingClientRect();
-      const l = (r.left - sr.left) / k, t = (r.top - sr.top) / k, b = (r.bottom - sr.top) / k, w = r.width / k;
-      const x = Math.max(4, Math.min(W - TW - 4, l + w / 2 - TW / 2));
-      const up = t + (b - t) / 2 > H * 0.55;
-      return { x, y: up ? H - t + 4 : b + 4, up };
+      return { l: (r.left - sr.left) / k, t: (r.top - sr.top) / k, r: (r.right - sr.left) / k, b: (r.bottom - sr.top) / k };
     };
     const open = (el: Element, sticky = false) => {
       const d = read(el); if (!d) return;
@@ -186,7 +187,7 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
       if ((e as CustomEvent<boolean>).detail) { const gone = s.stack.filter((L) => L.sticky && !L.pin); for (const x of gone) onClose?.(x.el); if (gone.length) setStack(s.stack.filter((L) => !gone.includes(L))); return; }
       clearTimeout(s.openT); closeFrom(0, true);
     };
-    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { for (const x of s.stack) onClose?.(x.el); setStack([]); } };
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape' && !s.stack.some((L) => L.pin || L.sticky)) setStack([]); };
     document.addEventListener('pointerover', over, true);
     document.addEventListener('pointerdown', down, true);
     document.addEventListener('pointermove', move, true);
@@ -213,12 +214,31 @@ export function TipLayer({ onClose }: { onClose?: (el: Element) => void }) {
 
   // 锚点不在了（面板关了）就收起；内容按锚点上最新的属性重读
   const live = stack.filter((L) => L.el.isConnected || L.pin);
+  // 摆位置要先量出多高：锚点偏下的往上弹，偏上的往下弹；这一边放不下换另一边，两边都放不下就靠在旁边
+  useLayoutEffect(() => {
+    const bs = ref.current?.querySelectorAll<HTMLElement>('.tip');
+    live.forEach((L, i) => {
+      const box = bs?.[i];
+      if (!box) return;
+      const { w: W, h: H } = STAGE, h = Math.min(box.offsetHeight, H - 8), above = L.t - 8, below = H - L.b - 8, mid = (L.t + L.b) / 2;
+      let x = Math.max(4, Math.min(W - TW - 4, (L.l + L.r) / 2 - TW / 2)), y = mid > H * 0.55 ? L.t - 4 - h : L.b + 4;
+      if (mid > H * 0.55 ? h > above : h > below) {
+        if (h <= above) y = L.t - 4 - h;
+        else if (h <= below) y = L.b + 4;
+        else {
+          if (L.r + 6 + TW <= W - 4) x = L.r + 6; else if (L.l - 6 - TW >= 4) x = L.l - 6 - TW;
+          y = Math.max(4, Math.min(H - h - 4, mid - h / 2));
+        }
+      }
+      box.style.left = `${Math.min(x + i * 6, W - TW - 4)}px`; box.style.top = `${y}px`;
+    });
+  });
   return (
     <div class="tips" ref={ref}>
       {live.map((L, i) => {
         const d = (L.el.isConnected && read(L.el)) || L.d;
         return (
-          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')} style={{ left: `${Math.min(L.x + i * 6, W - TW - 4)}px`, ...(L.up ? { bottom: `${L.y}px` } : { top: `${L.y}px` }) }}>
+          <div key={i} class={'tip' + (L.pin ? ' pinned' : '')}>
             <button class="tip-pin" aria-label="钉住" onClick={() => setStack(stack.map((x) => (x === L ? { ...x, pin: !x.pin } : x)))}>{L.pin ? '钉' : '钉'}</button>
             {(L.pin || L.sticky) && <button class="tip-x" aria-label="关闭" onClick={() => { onClose?.(L.el); setStack(stack.filter((x) => x !== L)); }}>×</button>}
             <TipBody d={d} />

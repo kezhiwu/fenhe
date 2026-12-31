@@ -59,7 +59,7 @@ describe('i18n 英文', () => {
     expect(() => trForce('河南尹矿冶\n又一行没有译文的字')).not.toThrow();
     expect(trForce('河南尹矿冶二级')).toBe('Henan mines and forges (level 2)');
     expect(trForce('✗ 230 年之后方可提出')).toMatch(/^✗ /);
-    expect(trForce('女王国、伊都国、投马国')).toBe("the Queen's Country, Ito, Toma");
+    expect(trForce('女王国、伊都国、投马国')).toBe("the Queen's Country, Ito and Toma");
   });
   it('某家某人、分家的国名、只有姓的女子、一季一月的通报', () => {
     learnNames();
@@ -72,6 +72,27 @@ describe('i18n 英文', () => {
       ['曹操军南征收兵：攻取三城。', "Cao Cao's Host ends the southern campaign. 3 cities were taken."],
       ['本月落成七处：迦湿弥罗粮仓、呾叉始罗军屯等', '7 works finished this month: Kashmir granary, Taxila military farm and others'],
       ['士族拥戴', 'Scholar-Gentry devoted'], ['司马懿前来任职', 'Sima Yi comes to serve'],
+    ];
+    for (const [zh, en] of say) expect(trForce(zh)).toBe(en);
+  });
+  it('史事里的整句：谁做的事归谁，不粘连，不把动词当名词', () => {
+    learnNames();
+    const say: [string, string][] = [
+      ['孔融病逝，年55', 'Kong Rong dies of illness, aged 55'], ['孙策病逝，孙权继位', 'Sun Ce dies of illness; Sun Quan succeeds'],
+      ['孙策去世，孙权由众人推举继位', 'Sun Ce dies; the officers choose Sun Quan as successor'], ['军师鲁肃', 'Strategist Lu Su'],
+      ['孙权军西讨', "Sun Quan's Host Marches West"], ['曹操军北伐收兵', "Cao Cao's Host Ends the Northern Campaign"],
+      ['刘璋军应盟约，对曹操军参战', "Liu Zhang's Host honors its alliance and joins the war against Cao Cao's Host"],
+      ['刘璋军依包围网之约，对曹操军参战', "Liu Zhang's Host honors the coalition and joins the war against Cao Cao's Host"],
+      ['孙权娶南阳阴氏阴兰为妻', 'Sun Quan marries Yin Lan of Nanyang'],
+      ['大宛王动用多年积蓄，发大军东征乌孙，分兵自疏勒进发。此次出征规模远超以往。', 'The King of Dayuan has drawn on years of savings to launch an eastern campaign against the Wusun, advancing from Kashgar. It is far larger than any earlier campaign.'],
+    ];
+    for (const [zh, en] of say) expect(trForce(zh)).toBe(en);
+  });
+  it('部落名在句子里带 the，单用不带；好感写成 with 某家', () => {
+    learnNames();
+    const say: [string, string][] = [
+      ['乌桓', 'Wuhuan'], ['魏向山越宣战（援助盟友）', 'Wei declares war on the Shanyue (Aiding an ally)'], ['曹操军攻下上谷（原属鲜卑）', "Cao Cao's Host took Shanggu (formerly of the Xianbei)"],
+      ['袁尚军好感 +5', "Favor +5 with Yuan Shang's Host"], ['南匈奴好感 −10', 'Favor −10 with the Southern Xiongnu'], ['外交好感 +15', 'Diplomatic favor +15'],
     ];
     for (const [zh, en] of say) expect(trForce(zh)).toBe(en);
   });

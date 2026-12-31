@@ -108,5 +108,5 @@ const INTRO: EventDef = {
 
 export const ABROAD_TALES: EventDef[] = [INTRO, ...BIG, ...buildTales(TALES)];
 /** 玩海外之国时，汉地的事不来打扰：只留这些谁家都会遇上的 */
-const COMMON = /^(ab_|cx_|gd_|locust|harvest|scholar|disloyal|peace_|ally_offer|buhe|qingfeng|tuogu|bing|qiuxue|gongshi|qiuqin|yi_|fm_|tg_|yq_|zs_|tz_|hm_|rq_|estate_crisis|kj_|tr_raid|tr_aux|fx_gui|fx_huxue)/;
+const COMMON = /^(ab_|cx_|gd_|net_|st_|era_|locust|harvest|scholar|disloyal|peace_|ally_offer|buhe|qingfeng|tuogu|bing|qiuxue|gongshi|qiuqin|yi_|fm_|tg_|yq_|zs_|tz_|hm_|rq_|estate_crisis|kj_|tr_raid|tr_aux|fx_gui|fx_huxue)/;
 export const forRealm = (id: string) => COMMON.test(id);

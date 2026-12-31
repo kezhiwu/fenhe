@@ -15,6 +15,7 @@ import { hash } from '../world/map';
 import { mod } from '../world/mods';
 import { grandHave, grandOf, outsider, realmy } from '../world/spheres';
 import { strikeOff, vacate } from '../world/staff';
+import { alarm } from '../world/wary';
 import { keepFaces } from './genface';
 import { birthsTick, comeOfAge, fatedWeds, schooling } from './home';
 import { birthEvent } from './people_home';
@@ -34,7 +35,7 @@ export function kill(st: GameState, ch: Character, how = '病逝', silent = fals
   ch.captor = undefined;
   vacate(st, ch.id);
   const age = ageOf(st, ch);
-  if (!silent && !wasRuler && (ch.lead + ch.war + ch.wit + ch.pol >= 52 || f === st.player)) log(st, `${ch.name}${how}${age > 0 ? `，年${age}` : ''}`);
+  if (!silent && !wasRuler && (ch.lead + ch.war + ch.wit + ch.pol >= 52 || f === st.player)) log(st, age > 0 ? `${ch.name}${how}，年${age}` : `${ch.name}${how}`);
   if (by) { bloodFeud(st, ch, by); mourn(st, ch, char(st, st.facs[by]?.ruler), `杀害${ch.name}`); }
   if (wasRuler) succession(st, f, ch.id, how);
 }
@@ -196,7 +197,7 @@ export function succession(st: GameState, f: FacId, oldId: string, how: string) 
   if (kind === 'minister') F.prestige = Math.max(0, F.prestige - 15);
   for (const c of st.chars) if (c.status === 'active' && c.fac === f && c.id !== next.id && c.regent !== next.id) c.loyalty = Math.max(0, c.loyalty - hearts);
   if (TRIBE[f] && next.name === old?.name) log(st, `${old.name}${how}，部众另立新主`);
-  else log(st, `${old?.name ?? '主公'}${how}，${next.name}${kind === 'minister' ? '由众人推举' : ''}继位`);
+  else log(st, kind === 'minister' ? `${old?.name ?? '主公'}${how}，${next.name}由众人推举继位` : `${old?.name ?? '主公'}${how}，${next.name}继位`);
   if (f === st.player) {
     const n = next.name, tail = child ? `年方${ageOf(st, next)}岁，由重臣辅政` : '主持大局';
     const how2 = { heir: `依遗命，${n}继位，${tail}。`, son: `${n}以${isF(next) ? '女儿' : '子嗣'}身份继位，${tail}。`, kin: `${n}以宗亲身份继位，${tail}。`, minister: `无嗣可立，众将推举${n}继位，${tail}。` }[kind];
@@ -457,6 +458,7 @@ export function vassalAcceptance(st: GameState, over: FacId, sub: FacId): { ok: 
 }
 export function makeVassal(st: GameState, over: FacId, sub: FacId) {
   const B = st.facs[sub];
+  alarm(st, over, countiesOf(st, sub).map((c) => ({ c, from: sub })), 'vassal');
   B.overlord = over;
   B.guest = undefined;
   B.vassalSince = st.turn;
@@ -484,6 +486,7 @@ export function annex(st: GameState, over: FacId, sub: FacId) {
   if (annexReqs(st, over, sub)) return;
   st.facs[over].prestige -= 30;
   const B = st.facs[sub];
+  alarm(st, over, countiesOf(st, sub).map((c) => ({ c, from: sub })), 'annex');
   for (const c of countiesOf(st, sub)) { setOwner(st, c, over); c.queue = []; }
   for (const a of st.armies) if (a.fac === sub) giveArmy(st, a, over);
   for (const ch of st.chars) if (ch.fac === sub && ch.status === 'active') { ch.fac = over; ch.loyalty = Math.min(ch.loyalty, 60); }

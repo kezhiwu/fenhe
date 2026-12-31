@@ -1,3 +1,4 @@
+b8e2ffaa	{0} (Wariness {1})	{0}（戒心 {1}）
 cea9cd63	{0} (stores {1})	{0}（存粮 {1}）
 c3941b11	{0} ({1}, Loyalty {2})	{0}（{1}，忠诚 {2}）
 1cfddd6c	{0} (Support {1})	{0}（民心 {1}）

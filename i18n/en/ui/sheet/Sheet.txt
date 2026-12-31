@@ -1,1 +1,2 @@
 2aa64bbe	Guide	初见
+4f55ee1e	Details	详情

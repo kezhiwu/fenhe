@@ -6,7 +6,9 @@ import { NEW_CHARS } from '../src/data/people';
 import { EARLY_CHARS } from '../src/data/people_early';
 import { CHARS, COUNTIES, EXTRA_RIVERS, MOUNTAINS, OLD_LAKES, WILDS, ZHOU_LABELS } from '../src/data/world';
 import { XIAN } from '../src/data/xian';
+import { F_NAMES, HOUSES } from '../src/data/ladies';
 import { DOUBLE_SURNAMES } from '../src/engine/core/estdata';
+import { BOY } from '../src/engine/people/home';
 
 // 多音字、约定俗成的读法
 const FIX: Record<string, string> = {
@@ -127,6 +129,7 @@ const SURN = '王李张刘陈杨赵黄周吴徐孙胡朱高林何郭马罗梁宋
 const GIVEN = '宏安平靖康和泰肃嘉昭彦纂綝翊震恪质谦隆奋规整颙充浚辅弼统基绪';
 for (const c of SURN) chars[c] = (SUR_FIX[c] ?? py(c)[0]).toLowerCase();
 for (const c of GIVEN) chars[c] = py(c)[0];
+for (const c of [...HOUSES.map((h) => h.s), ...F_NAMES, ...BOY].join('')) chars[c] ??= (SUR_FIX[c] ?? py(c)[0]).toLowerCase(); // 名门的姓、闺名、给孩子起名的字
 for (const s of DOUBLE_SURNAMES) for (const c of s) chars[c] ??= py(c)[0];
 for (const n of Object.keys(people)) for (const c of n) chars[c] ??= py(c)[0];
 chars['吕'] = 'lü';

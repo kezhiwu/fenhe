@@ -6,12 +6,12 @@ be3d1652	Commanderies marked “Idle” can be given work by tapping the name, o
 47d654a7	New trade routes can be opened while slots are free; relics can be restored and wonders built.	商路有空额时可开设新路；古迹可修缮，奇观可营造。
 1e7e8386	Check for discontented clans and reward them first; then issue edicts as needed.	先查看不满的集团并予以赏赐，再依需要推行政令。
 8cde7c68	Great Works become available at fifteen commanderies. One can be undertaken when the treasury allows, and its effect is permanent.	据有十五郡后可兴办大役。府库充裕时可择一项办理，效果永久。
-fde7b0b5	A higher title can be taken once its conditions are met; an aging ruler should name an heir early.	条件满足时可进位；主公年高时宜早立储君。
+0f4eb79d	A higher title can be taken once its conditions are met; an aging ruler should name an heir early; a fief can be granted when internal strain grows.	条件满足时可进位；主公年高时宜早立储君；内忧渐深时可分封一方。
 45fa91c0	A template raises a whole army at once. With an army selected, tap a distant city on the map and it marches there stage by stage.	可按编制一次征募成军；选中军团后点击地图远处城池，军团逐程行进。
 e50bc5a8	One scheme can be attempted each season; those with better odds are preferable.	每季可施行一项计策，宜选胜算较高者。
 2bf4ab12	Officers of low Loyalty can be rewarded or given titles; vacant posts of Administrator and strategist should be filled.	忠诚偏低者可赏赐或加官；太守、军师空缺时宜委任。
 2f3a8872	Without a principal wife, a marriage should be arranged first; children can be given a tutor from the age of six.	无正室时宜先议婚；子女满六岁后可择师。
-d1103104	Tap a realm's name for its details, where war, alliance and peace can be proposed.	点击势力名打开详情，可宣战、结盟或议和。
+865c50ea	Tap a realm's name for its details, where war, alliance and peace can be proposed. Before taking land, check how wary the others are.	点击势力名打开详情，可宣战、结盟或议和。取地之前，宜先查看各方戒心。
 51132bd8	Choose a statecraft to study so that Learning is not left unused.	可选择一项方略研究，以免学闲置。
 66b6df5e	A school of ideals can be placed in any empty slot.	有空槽时可放入一组理念。
 64097ad7	A green frame marks a mission that can begin. Locked missions show in red what is still required.	绿框为可推行的任务；未解锁的任务以红字标明尚缺的前置。

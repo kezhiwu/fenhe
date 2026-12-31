@@ -3,6 +3,7 @@
 import { realmOf } from '../../data/realms';
 import { isFar, strange, TRIBE } from '../../data/tribes';
 import type { Character, FacId, GameState, Trip } from '../core/types';
+import { hz } from '../core/units';
 import { allied, atWar, char, facName, idleOf, log, lucky, postOf, rand, rel, tale } from '../core/util';
 import { tellWorld } from '../world/evkit';
 import { FAR_IDS, fiefOf, isTribe, martsOf, metList } from '../world/facts';
@@ -78,7 +79,7 @@ export function contact(st: GameState, f: FacId, t: FacId, who?: string, warm = 
   like(st, f, t, warm + (ch ? Math.max(0, ch.pol - 10) : 0));
   if (first) {
     F.prestige += 4 + tripSeasons(st, f, t); F.legit = Math.min(100, F.legit + 1);
-    if (f !== st.player) tellWorld(st, `使通${facName(st, t)}`, ch ? `${F.name}遣${ch.name}出使${facName(st, t)}，历${tripSeasons(st, f, t)}季而还，两国自此通使。` : `${F.name}的使者抵达${facName(st, t)}，两国自此通使。`, facName(st, t), [], false);
+    if (f !== st.player) tellWorld(st, `使通${facName(st, t)}`, ch ? `${F.name}遣${ch.name}出使${facName(st, t)}，历${hz(tripSeasons(st, f, t))}季而还，两国自此通使。` : `${F.name}的使者抵达${facName(st, t)}，两国自此通使。`, facName(st, t), [], false);
   }
   if (ch) { ch.loyalty = Math.min(100, ch.loyalty + 5); tale(st, ch, `奉使${facName(st, t)}而还`); }
 }

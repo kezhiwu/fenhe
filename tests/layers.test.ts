@@ -71,3 +71,8 @@ it('每个模块都有人用（语言切换曾经写着却没放进设置）', (
 it('开始界面的设置和局内菜单都能换语言', () => {
   for (const f of ['ui/app/App.tsx', 'ui/app/Pause.tsx']) expect(readFileSync(join(ROOT, f), 'utf8'), f).toContain('<LangCtl />');
 });
+
+it('界面上写的版本号和 package.json 是同一个', () => {
+  const a = /VERSION = 'v(.+?)'/.exec(readFileSync(join(ROOT, 'version.ts'), 'utf8'))![1], b = JSON.parse(readFileSync(join(ROOT, '../package.json'), 'utf8')).version as string;
+  expect(b.startsWith(a + '.')).toBe(true);
+});

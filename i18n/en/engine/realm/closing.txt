@@ -3,6 +3,7 @@
 8339500b	Already our vassal	已为本方附庸
 a9aca282	Their overlord is {0}	有{0}为其宗主
 5d5860bc	Must hold {0} times their land (now {1} against {2})	疆域须是对方的 {0} 倍（现 {1} 对 {2}）
+2d7737f8	Still holds {0} commanderies and will not surrender the whole state until beaten and without recourse	对方据地尚有 {0} 郡，非兵败势穷不肯举国来降
 a90f6ac0	Our military advantage is insufficient	兵力优势不足
 56f38c41	No common border	疆界不相接
 b3616f99	The last envoy was refused; available again in {0} seasons	前次使者被拒，{0} 季后可再遣
@@ -12,6 +13,8 @@ b3616f99	The last envoy was refused; available again in {0} seasons	前次使者
 f74a45e4	The state of the realm	天下形势
 3d87ed00	Relations between the two	双方关系
 67e55499	Armies at their gates	兵临城下
+80df4c50	Wariness of our realm	对本方的戒心
+efccbb9f	Belongs to a coalition	身在包围网中
 7126b4cb	Gifts to the ruler's attendants	厚赠其左右
 24f0cd49	The ruler has imperial ambitions	其主志在天下
 7b34a2ca	Already styled duke or king	已称公称王

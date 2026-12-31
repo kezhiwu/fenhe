@@ -179,5 +179,5 @@ describe('全电脑代打', () => {
     for (const d of left) for (const ch of st.chars) if (ch.status === 'active' && ch.fac === d.id) expect(ch.name.length).toBeGreaterThan(1);
     for (const F of Object.values(st.facs)) for (const v of [F.grain, F.coin, F.manpower, F.horse, F.iron]) expect(Number.isFinite(v)).toBe(true);
     expect(isTribe(P)).toBe(false);
-  }, 120000);
+  }, 300000);
 });

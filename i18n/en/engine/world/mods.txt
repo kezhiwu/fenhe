@@ -1,7 +1,6 @@
 e4e6169d	Building speed	建设速度
 6c6facff	Population limit per commandery	各郡人口上限
 a9743091	Population growth	人口增长
-c87eaac8	Support	民心
 4d0055b1	Support outside our homeland	非故地民心
 f2f6b3e3	Grain per farmland level	农田每级粮
 c9824635	Grain per military farm level	军屯每级粮
@@ -32,6 +31,7 @@ e9bf7949	Prestige/season	名望/季
 d6bc3507	Officer loyalty	人物忠诚
 dd0b7909	Cost of summoning to office	征辟花费
 af7ab4ab	Diplomatic favor	外交好感
+48ad691f	Others' Wariness	他方戒心
 0494116e	Scheme odds	计策胜算
 ae9bf7bb	Scout range	斥候视野
 b8fb45bf	Ideal cost	理念花费

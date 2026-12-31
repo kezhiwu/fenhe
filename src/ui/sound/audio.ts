@@ -7,6 +7,9 @@ export type Sfx =
   | 'tap' | 'page' | 'turn' | 'event' | 'choose' | 'march' | 'charge' | 'muster' | 'war' | 'build' | 'learn'
   | 'battle' | 'victory' | 'defeat' | 'triumph' | 'lament' | 'coin' | 'none';
 
+/** 战斗画面里的声响 */
+export type Cue = 'march' | 'horn' | 'drums' | 'blades' | 'hooves' | 'roar' | 'volley' | 'burn' | 'flood' | 'gate' | 'ram' | 'fall' | 'gong' | 'qin' | 'seal';
+
 interface SoundSettings { music: number; sfx: number; mute: boolean }
 const KEY = 'shanhe-audio';
 const DEF: SoundSettings = { music: 0.55, sfx: 0.7, mute: false };
@@ -405,6 +408,59 @@ function playSfx(ctx: Ctx, b: Bus, name: Sfx, t: number) {
   }
 }
 
+// —— 战阵：战斗画面用 ——
+/** 同一种声响至少隔多久再响一回（秒），免得糊成一片 */
+const GAP: Record<Cue, number> = { march: 1.6, horn: 1.2, drums: 1.8, blades: 0.07, hooves: 0.9, roar: 0.7, volley: 0.25, burn: 1.2, flood: 2, gate: 0.6, ram: 0.2, fall: 0.1, gong: 0.6, qin: 2, seal: 1 };
+const rang: Partial<Record<Cue, number>> = {};
+export function din(c: Cue) {
+  if (!ac || ac.state !== 'running' || S.mute || S.sfx <= 0) return;
+  const t = ac.currentTime + 0.01;
+  if (t - (rang[c] ?? -9) < GAP[c]) return;
+  rang[c] = t; playDin(ac, fx, c, t);
+}
+/** 一阵持续的响动：人声、火、水。band 是几道带通，走一条起落线 */
+function surge(ctx: Ctx, b: Bus, t: number, dur: number, vel: number, bands: [from: number, to: number, q: number, amp: number][], rise = 0.15) {
+  const src = ctx.createBufferSource(); src.buffer = noiseBuf; src.loop = true;
+  const e = ctx.createGain(); e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(vel, t + dur * rise); e.gain.setValueAtTime(vel, t + dur * 0.5); e.gain.linearRampToValueAtTime(0, t + dur);
+  const out = voiceOut(ctx, b, 0.3), nodes: AudioNode[] = [src, e, out];
+  for (const [f0, f1, q, amp] of bands) {
+    const f = ctx.createBiquadFilter(), g = ctx.createGain(); f.type = 'bandpass'; f.Q.value = q; g.gain.value = amp;
+    f.frequency.setValueAtTime(f0, t); f.frequency.linearRampToValueAtTime(f1, t + dur * 0.5); f.frequency.linearRampToValueAtTime(f0, t + dur);
+    src.connect(f); f.connect(g); g.connect(e); nodes.push(f, g);
+  }
+  e.connect(out); src.start(t, Math.random()); src.stop(t + dur + 0.05); cleanup(src, ...nodes);
+}
+/** 一声闷响：脚步、马蹄、倒地 */
+function thud(ctx: Ctx, b: Bus, t: number, f: number, vel: number, wet = 0.1) {
+  const o = ctx.createOscillator(), e = ctx.createGain(), out = voiceOut(ctx, b, wet); o.type = 'sine';
+  o.frequency.setValueAtTime(f * 1.8, t); o.frequency.exponentialRampToValueAtTime(f, t + 0.03);
+  e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(vel, t + 0.004); e.gain.exponentialRampToValueAtTime(0.0006, t + 0.13);
+  o.connect(e); e.connect(out); o.start(t); o.stop(t + 0.15); cleanup(o, o, e, out);
+  noiseHit(ctx, b, t, 'lowpass', f * 6, 0.05, vel * 1.1, wet);
+}
+function playDin(ctx: Ctx, b: Bus, c: Cue, t: number) {
+  const R = Math.random;
+  switch (c) {
+    // 一队人的脚步：一声重一声轻，前后略有参差
+    case 'march': for (let i = 0; i < 6; i++) { const at = t + i * 0.36; thud(ctx, b, at, i % 2 ? 84 : 96, i % 2 ? 0.17 : 0.25, 0.12); for (let j = 0; j < 3; j++) noiseHit(ctx, b, at + R() * 0.07, 'bandpass', 700 + R() * 700, 0.05, 0.2, 0.1, 1.1); } return;
+    case 'horn': horn(ctx, b, t, 45, 1.5, 0.15); horn(ctx, b, t + 0.03, 52, 1.5, 0.08); return;
+    case 'drums': [0, 0.34, 0.5, 0.68, 1.02, 1.36, 1.52].forEach((d, i) => drum(ctx, b, t + d, i % 3 === 0 ? 0.5 : 0.33, i !== 2 && i !== 6, 0.3)); return;
+    case 'blades': struck(ctx, b, t, 1500 + R() * 1500, 0.17 + R() * 0.17, METAL, 0.25); if (R() < 0.5) noiseHit(ctx, b, t, 'highpass', 3000, 0.06, 0.14, 0.15); return;
+    // 马蹄三声一组，几匹马错开
+    case 'hooves': for (let i = 0; i < 4; i++) for (let h = 0; h < 2; h++) for (const [d, v] of [[0, 0.24], [0.085, 0.15], [0.165, 0.3]]) thud(ctx, b, t + i * 0.31 + h * 0.13 + d + R() * 0.025, 105 + R() * 45, v * (h ? 0.6 : 1), 0.12); return;
+    case 'roar': surge(ctx, b, t, 1.7, 0.85, [[420, 640, 2.4, 1], [980, 1250, 3, 0.55], [2300, 2600, 3, 0.16]], 0.1); return;
+    case 'volley': for (let i = 0; i < 7; i++) swish(ctx, b, t + i * 0.045 + R() * 0.03, 0.18 + R() * 0.14); return;
+    case 'burn': surge(ctx, b, t, 2.8, 0.4, [[180, 300, 0.8, 1], [700, 900, 1, 0.3]]); for (let i = 0; i < 26; i++) noiseHit(ctx, b, t + R() * 2.6, 'highpass', 1800 + R() * 2600, 0.015 + R() * 0.02, 0.1 + R() * 0.2, 0.05); return;
+    case 'flood': surge(ctx, b, t, 3.4, 0.5, [[160, 520, 0.7, 1], [600, 1500, 0.8, 0.45]], 0.35); return;
+    case 'gate': wood(ctx, b, t, 170, 0.5, 0.3); wood(ctx, b, t + 0.12, 140, 0.44, 0.3); surge(ctx, b, t, 0.7, 0.3, [[240, 330, 9, 1]]); return;
+    case 'ram': drum(ctx, b, t, 0.7, true, 0.35); wood(ctx, b, t, 120, 0.4, 0.3); noiseHit(ctx, b, t, 'lowpass', 900, 0.2, 0.3, 0.3); return;
+    case 'fall': thud(ctx, b, t, 74, 0.26, 0.12); return;
+    case 'gong': struck(ctx, b, t, 235, 0.2, GONG, 0.5, 0.02); return;
+    case 'qin': [50, 57, 62, 64, 59, 57].forEach((m, i) => guqin(ctx, b, t + [0, 0.5, 0.9, 1.5, 2, 2.7][i], m, 0.42, { vib: i % 2 ? 0.004 : 0, wet: 0.5 })); return;
+    case 'seal': drum(ctx, b, t, 0.7, true, 0.4); return;
+  }
+}
+
 // —— 配乐：按五声音阶即兴 ——
 // 太平：D 宫调，古琴为主，偶有箫和泛音；危局：同调转入羽音（B），远处有闷鼓；交战：A 羽调，战鼓和琵琶急弦；主菜单：更慢、更空，编钟点缀。
 const PENT = (root: number, lo: number, hi: number, steps: number[]) => {
@@ -529,8 +585,17 @@ function switchNow() {
   const g = music.mix.gain; g.cancelScheduledValues(ac.currentTime); g.setValueAtTime(0, ac.currentTime); g.linearRampToValueAtTime(1, ac.currentTime + 2.5);
 }
 
+let kept: MusicMode | null = null, holders = 0; // 战况窗开着时压在上面的那一首；有几处压着
+/** 战况窗开着时换成战曲；叫一下返回的函数就放回原来那首。换下一场、再看一遍时一放一接，稍等片刻再放回，曲子不断 */
+export function holdMusic(m: MusicMode) {
+  if (!holders++ && kept === null) { kept = want; play(m); }
+  let on = true;
+  return () => { if (on) { on = false; holders--; window.setTimeout(() => { if (!holders && kept !== null) { const back = kept; kept = null; play(back); } }, 400); } };
+}
+/** 按局势换配乐 */
+export function setMusic(m: MusicMode) { if (kept !== null) kept = m; else play(m); }
 /** 切换配乐，带淡出淡入 */
-export function setMusic(m: MusicMode) {
+function play(m: MusicMode) {
   if (m === want) return;
   want = m;
   if (!ac) return;
@@ -541,8 +606,8 @@ export function setMusic(m: MusicMode) {
   switching = window.setTimeout(() => { switching = 0; switchNow(); }, 1300);
 }
 
-/** 离线渲染一段，用于检查电平（测试脚本用） */
-export async function renderOffline(m: MusicMode | Sfx, secs: number, sr = 44100) {
+/** 离线渲染一段，用于检查电平（测试脚本用）；cues：几秒时叠上哪一声战阵声响 */
+export async function renderOffline(m: MusicMode | Sfx | Cue, secs: number, sr = 44100, cues: [at: number, c: Cue][] = []) {
   const ctx = new OfflineAudioContext(2, Math.floor(sr * secs), sr);
   const keep = { master, music, fx, noiseBuf };
   build(ctx, ctx.destination);
@@ -552,7 +617,8 @@ export async function renderOffline(m: MusicMode | Sfx, secs: number, sr = 44100
     resetComp();
     let t = 0.05, s = 0;
     while (t < secs - 0.5) { compose(ctx, music, m as MusicMode, t, s++); t += 60 / BPM[m as MusicMode] / 2; }
-  } else playSfx(ctx, fx, m as Sfx, 0.05);
+  } else if (m in GAP) playDin(ctx, fx, m as Cue, 0.05); else playSfx(ctx, fx, m as Sfx, 0.05);
+  for (const [at, c] of cues) playDin(ctx, fx, c, at);
   const buf = await ctx.startRendering();
   ({ master, music, fx, noiseBuf } = keep);
   return buf;

@@ -15,6 +15,11 @@ const COUNCIL_KEY = 'fenhe-council';
 export const councilOn = () => { try { return localStorage.getItem(COUNCIL_KEY) !== '0'; } catch { return true; } };
 export const setCouncil = (on: boolean) => { try { localStorage.setItem(COUNCIL_KEY, on ? '1' : '0'); } catch { /* */ } };
 
+// 战况里的画面：一段一段演，还是只摆出结果
+const PLAY_KEY = 'fenhe-battle';
+export const playOn = () => { try { return localStorage.getItem(PLAY_KEY) !== '0'; } catch { return true; } };
+const setPlay = (on: boolean) => { try { localStorage.setItem(PLAY_KEY, on ? '1' : '0'); } catch { /* */ } };
+
 // 难度：上回选的哪一档，下回开局先摆着
 const LEVEL_KEY = 'fenhe-level';
 export const lastLevel = (): Level => { try { const v = localStorage.getItem(LEVEL_KEY) as Level; return LEVELS.includes(v) ? v : 'mid'; } catch { return 'mid'; } };
@@ -53,11 +58,11 @@ function rawInsets() {
 }
 export const safeInsets = () => (fillOn() ? { t: 0, r: 0, b: 0, l: 0 } : rawInsets());
 
-/** 设置里的几行：自动停下、军议、重看引导 */
+/** 设置里的几行：自动停下、军议、战斗画面、重看引导 */
 export function PlayCtl() {
   const [on, setOn] = useState(haltOn);
   const [reset, setReset] = useState(false);
-  const [jy, setJy] = useState(councilOn);
+  const [jy, setJy] = useState(councilOn), [film, setFilm] = useState(playOn);
   return (
     <>
       <div class="cfg-row"><b>郡治、关隘被围</b>
@@ -71,6 +76,12 @@ export function PlayCtl() {
         <div class="seg">
           <button class={jy ? 'on' : ''} onClick={() => { setCouncil(true); setJy(true); }}>大战询问</button>
           <button class={!jy ? 'on' : ''} onClick={() => { setCouncil(false); setJy(false); }}>主将自决</button>
+        </div>
+      </div>
+      <div class="cfg-row"><b>战斗画面</b>
+        <div class="seg">
+          <button class={film ? 'on' : ''} onClick={() => { setPlay(true); setFilm(true); }}>逐段演示</button>
+          <button class={!film ? 'on' : ''} onClick={() => { setPlay(false); setFilm(false); }}>只看结果</button>
         </div>
       </div>
       <FillCtl />

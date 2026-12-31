@@ -62,6 +62,8 @@ Facts and decisions that had to outlive one session (my preferences, balance num
 | 24 Dec | v3.0.1 | "It may open in English, but Settings must be able to switch directly to Chinese, and then every page has to change" | The language switch is back in Settings and in the menu of a campaign |
 | 25 Dec | v3.1 | "Give the player a complete, detailed walk through every feature, step by step … and teach them to click the terms and use the pin" | A tutorial of thirteen lessons and 215 steps on the real pages |
 | 29–30 Dec | v3.2 | "Improve the architecture of the whole game, as a software architect would … so that later updates are easier" | Code in ordered layers, a calendar that no longer stalls, saves that upgrade themselves, a serious bug in the year 200 removed |
+| 30 Dec | v3.3 | "Think about which direction to take next to improve the game as a whole"; then "if a country conquers too fast, a coalition forms … bring in this idea and improve on it a little" | Wariness and coalitions, strain within large realms, fiefs, great upheavals: a late game that stays open |
+| 30 Dec | v3.4 | "First A, then C and D, side by side" (A: the late game; C: the phone; D: battles to see and hear) | Every page laid out at the real size of a phone, options next to each other, battles played as moving scenes with sound |
 
 ---
 
@@ -247,6 +249,28 @@ On 29 December I asked for a pass over the code itself: *"Improve the architectu
 - **Closing the page no longer changes the game.** Reopening a save used to lose the bonuses of offices granted by the mission tree until the next season, and it reshuffled the year's deaths and debuts. A saved game now plays on exactly as if the page had never been closed. A test loads a save into a fresh copy of the engine and compares every number.
 - **Checked again.** 867 automated tests, 40 games played by a script and searched for impossible data, about 10,000 random clicks and all thirteen lessons, in both languages, without an error.
 
+## Phase 18 — A late game that stays open (v3.3, 30 Dec)
+
+On the morning of 30 December I asked for a direction and not for a feature: *"Think about which direction to take next to improve the game as a whole."* The assistant measured before it answered. In 42 games played by the computer from 200 CE, 23 were decided within fifteen years and 28 within thirty-six, and only 4 still had three comparable powers at the end. When a script played in my place for five games of forty years, 57% of the years after the twentieth passed without a battle for the player's realm. The answer was a one-page note with four directions: the late game, play-tests with a few people, reading and pressing on a phone, and battles to see and hear. I chose the late game first, then the phone and the battles together.
+
+I also named the first idea: *"I remember that Europa Universalis IV has something called a coalition: if a country conquers too fast, a coalition forms and limits how much it can expand in a short time. You could bring in this idea and improve on it a little."*
+
+- **Wariness and coalitions.** Every realm keeps a measure of its wariness toward each of the others. Fast conquest adds to it and fades with time; great size and land taken from others do not fade. Three realms at 50 can form a coalition. An attack on one of them is then a war with all, and a coalition that feels strong enough attacks together after a season's notice.
+- **What was developed further.** The player is told beforehand who would pass 50. A coalition can be taken apart one member at a time, with an envoy sent to explain, a gift, the return of land or a separate peace. Standing up to an attack lowers everyone's wariness. The player can also join a coalition, lead it or propose one.
+- **Strain within.** A realm that has grown too large pays for it at home: border commanderies withhold taxes, and generals break away. Each case is put to the player first. Distant cities can be granted to relatives or generals as fiefs, and count as vassals from then on.
+- **Great upheavals.** From 206 on, every twelve to sixteen years, one of five kinds, such as *The Contested Mandate* or *The Lords Convene*. The news arrives half a year ahead; when the day comes, each realm chooses a side and borders move.
+- **The root of the quiet years.** Large realms were nearly always at war with some small neighbor. Their war weariness therefore never fell, and they did not dare to begin anything else. Skirmishes no longer add to it.
+- **Measured again.** Of 20 new computer-only games from 200 CE, 2 were decided within fifteen years and 3 within thirty-six; the old rules gave 7 and 15 of 20. Two comparable powers remained at the end of 17 games (5 before) and three at the end of 7 (none before), and the largest realm held 47% of China on average in place of 66%. When the script played in my place again, the quiet years after the twentieth fell from 57% to 14%.
+
+## Phase 19 — The phone, and battles to watch (v3.4, 30 Dec)
+
+- **Measured first.** Fourteen pages were measured at the size of a phone. Between 7% and 52% of the text on a page was smaller than 11 points, because the whole interface was drawn at one fixed size and then scaled down.
+- **The layout follows the screen.** The interface now takes the real size of the screen. On a phone every page and window was laid out again at full size, with content first and explanations folded. The map runs behind the camera cutout. Tablets and computers show more of the same page. No text is smaller than 11 points on any of the fourteen pages.
+- **Options that could not be pressed.** Measuring every window brought an older fault to light. In all 40 mission windows with three or more options, at least one was partly cut off, and in 22 of them the last one lay entirely outside the window, on every screen size. On a phone the options now stand next to each other. All 465 windows with a choice were measured again on three kinds of screen, and nothing is cut off.
+- **Battles as scenes.** The account of a battle already existed as text. Each sentence now carries a code for what it describes, and a moving scene plays it: the night raid in the dark, the fire with the wind, the flood at the walls, the open gates of an empty city. Drums, horns, hooves, blades, arrows and fire are synthesized like the rest of the sound. The figures are cut from the woodcut troop pictures. I asked for prompts so that I can make paintings and music for these scenes myself.
+- **English, once more.** Before this repository was updated, the English of more than 9,500 sentences from test games was translated again and compared. About a dozen kinds of sentence had been put together in the wrong order, so that "Sun Quan's army marches west" had become "marching west of Sun Quan's Host". They are now translated as whole sentences, and two new tests watch over them.
+- **Checked again.** 905 automated tests; eight reference games that match to the letter, since the rules did not change; about 4,700 random clicks; the text of 503 events measured on a phone; all thirteen lessons in both languages, without an error.
+
 ---
 
 ## Decisions that shaped the game
@@ -276,13 +300,15 @@ On 29 December I asked for a pass over the code itself: *"Improve the architectu
 | The tutorial comes last | Me | Everything it teaches should be in place first |
 | The tutorial covers every feature by doing, not by reading | Me | A new player should never be unsure what to do next |
 | Rework the architecture of the whole game | Me | Later updates should be easier, and the game smoother and more stable |
+| The late game first, then the phone and the battles | Me, from four directions the assistant proposed | The measurements showed games decided early and quiet years late |
+| Coalitions against fast conquest, with improvements | Me | To limit how much one realm can take in a short time |
 | Fantasy over simulation | Me | It is a PvE game; enjoyment comes before strict historical accuracy |
 
 ## Problems we found and how they were solved
 
 - **Stalemate in the paper prototype** → three fronts and Yuan Shao's succession crisis.
 - **Money and grain with nothing to buy** → buildings and policies (v0.2), then clans and edicts, a granary cap, trade, wonders, and rising army pay.
-- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change; in the latest check, Cao Cao's side ended as the largest power in China in 36 of 42 computer-only games from 200 CE and Yuan Shao's in 6, and Xu You defected to Cao Cao in 30.
+- **Yuan Shao too strong or too weak** depending on version → measured over 20–60 simulated games per change. In the latest check, 20 computer-only games from 200 CE, Cao Cao's side ended as the largest power in China in 10 and Yuan Shao's in 5, and Xu You defected to Cao Cao in 14.
 - **Missions completing after they became impossible** → explicit failure conditions.
 - **Faction names like "荀和"** (random names inherited by a dynasty) and anachronistic Warring States titles → historical naming rules.
 - **Map labels overlapping** in crowded periods → a label layout that rotates, shrinks, moves and finally hides labels.
@@ -292,7 +318,7 @@ On 29 December I asked for a pass over the code itself: *"Improve the architectu
 - **A long game with nothing at the end of it** → state works, late events, early endings and a verdict (v2.1).
 - **Distant lands squashed on the map** → one scale for the whole world (v2.0.1).
 - **Round portraits out of line for 52 people**, among them Zhao Yun and Zhuge Liang, in the public v1.5.1 → the last sprite sheet was shorter than the others and was being stretched; every sheet now has the same size.
-- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet, later nine; the game now has more than a thousand pictures in 506 files.
+- **Too many picture files for the host** (509 of 512 allowed) → portraits packed four to a sheet, later nine; the game now has more than a thousand pictures in 507 files.
 - **Everything happened on the first day of a season** → a calendar, with its own day for each siege, each decision of the computer players and each event (v3.0).
 - **Events in heaps early on and none later** → a pacing layer and everyday events (build 11).
 - **Missions that could be started too early** → prerequisites, years and conditions are all checked in one place, and the reason is shown (build 11).
@@ -305,6 +331,11 @@ On 29 December I asked for a pass over the code itself: *"Improve the architectu
 - **Lost days**: leaving through the menu or closing the page while the calendar was running returned to the last pause → the game is now saved whenever a page opens, every eight seconds while time runs, and at the moment the page closes (v3.0.1).
 - **Yuan Shao lost two fifths of his army on the first day** whenever the computer played Cao Cao, because the computer's missions could be completed at once → they now keep the same calendar as the player's, and a completed mission of a computer player no longer takes troops or grain from another realm (v3.2).
 - **Busy days stopped the screen** for up to 0.4 seconds in a long campaign → the day is cut into slices of a few milliseconds (v3.2).
+- **Games decided within fifteen years, then decades of quiet** → coalitions, strain within large realms and great upheavals; skirmishes with small neighbors no longer wear a large realm out (v3.3).
+- **Text too small on a phone** → the interface takes the size of the screen and is no longer scaled down to fit (v3.4).
+- **An option that could not be pressed**, because it lay outside the window → every window with a choice was opened and measured on three kinds of screen (v3.4).
+- **Two battles in one account**: when armies met twice at the same place in a season, the report mixed the two and could stamp a victory on a retreat → each account now keeps to a single battle (v3.4).
+- **English sentences put together in the wrong order** → whole sentences are translated as whole sentences, and 9,500 lines from test games were compared (v3.4).
 
 ## Numbers
 
@@ -312,13 +343,13 @@ On 29 December I asked for a pass over the code itself: *"Improve the architectu
 - 760 named characters; 3 scenarios (184, 190, 200 CE) that open with 73 to 93 powers on the map; play to 280 CE
 - 82 playable realms: 25 powers of Han China across the three scenarios, 57 beyond the border
 - 82 mission trees: 3,769 missions, 405 endings (243 that let the campaign go on, 162 that close it), 431 crises, 36 hidden missions, 3,213 permanent modifiers, 632 claims
-- 595 scripted events, 261 of them overseas
-- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
+- 610 scripted events, 261 of them overseas
+- 36 technologies in 12 tiers, 12 idea groups with 12 combinations, 5 great clans, 16 edicts, 5 goods, 13 wonders, 12 state works in 4 stages, 13 battle plans, 5 kinds of great upheaval, 70 offices and 43 elite troops of foreign realms, 3 difficulty levels
 - 657 painted portraits, 201 event scenes, 125 city pictures, 58 troop pictures, 30 landscapes
-- 14,641 interface and content strings, all available in English
-- About 67,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
-- 867 automated tests in 39 files; batch simulation of whole games; headless-browser checks in both languages
+- 14,434 interface and content strings, all available in English
+- About 70,000 lines of TypeScript, of which 27,000 are mission trees in their own notation
+- 905 automated tests in 42 files; batch simulation of whole games; headless-browser checks in both languages
 
 ## What's next
 
-The iPhone build. Under consideration: play-tests with people who have never seen the game.
+Paintings and music for the battle scenes, and the iPhone build. Under consideration: play-tests with people who have never seen the game.

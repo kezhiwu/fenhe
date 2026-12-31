@@ -5,6 +5,7 @@ e0464db0	{0} people in all	全郡 {0}人
 ca3b23de	Building {0}, done in {1}	修{0}，{1}后成
 db5efd97	Entrusted, {0}	已托付，{0}
 ac2ceb96	Idle; tap to assign work	闲置，点击安排营建
+d65b6188	If the whole commandery is taken	攻取全郡
 8b8e7aba	Build everywhere at once	合郡动工
 9cf19b35	Gives every idle city the work it needs most.	为各闲置城池安排当前最需要的一项营建。
 1681e1be	{0} cities idle	{0}城闲着

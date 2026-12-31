@@ -2,6 +2,7 @@
 import type { GameState, SchemeId } from '../../engine/core/types';
 import { odds, q } from '../../engine/core/units';
 import { atWar, char, county, facName } from '../../engine/core/util';
+import { netOn, waryOf } from '../../engine/world/wary';
 import { schemeChance, SCHEMES, schemeValid } from '../../engine/realm/diplo';
 import { I } from '../kit/icons';
 import { tip } from '../kit/tip';
@@ -11,7 +12,9 @@ export function Scheme({ st, act }: { st: GameState; act: ActFn }) {
   const me = st.player;
   const F = st.facs[me];
   const enemies = Object.keys(st.facs).filter((f) => atWar(st, me, f) && st.facs[f].alive);
+  const net = netOn(st, me);
   const targets = (id: SchemeId): { id: string; label: string }[] => {
+    if (id === 'jianmeng') return (net?.by ?? []).map((f) => ({ id: f, label: `${facName(st, f)}（戒心 ${Math.round(waryOf(st, me, f))}）` }));
     if (id === 'jieliang') return enemies.map((f) => ({ id: f, label: `${facName(st, f)}（存粮 ${q('grain', st.facs[f].grain)}）` }));
     if (id === 'lijian') return st.chars.filter((c) => c.status === 'active' && enemies.includes(c.fac) && st.facs[c.fac].ruler !== c.id).sort((a, b) => a.loyalty - b.loyalty).slice(0, 12).map((c) => ({ id: c.id, label: `${c.name}（${facName(st, c.fac)}，忠诚 ${Math.round(c.loyalty)}）` }));
     return st.counties.filter((c) => c.owner !== me && c.owner !== 'none' && enemies.includes(c.owner)).sort((a, b) => a.order - b.order).slice(0, 14).map((c) => ({ id: c.id, label: `${c.name}（民心 ${Math.round(c.order)}）` }));
@@ -20,7 +23,7 @@ export function Scheme({ st, act }: { st: GameState; act: ActFn }) {
   return (
     <div>
       <div class="cur"><I n="scheme" s={15} />{F.scheme ? <>本季施计：<b class="brush">{SCHEMES[F.scheme.id].name}</b> → {st.facs[F.scheme.target]?.name ?? char(st, F.scheme.target)?.name ?? county(st, F.scheme.target)?.name}，{odds(schemeChance(st, me, F.scheme.id, F.scheme.target))} <button class="mini ghost" onClick={() => act((s) => { s.facs[me].scheme = null; })}>作罢</button></> : '本季尚未施计'}<span class="info" {...tip('advisor')}>主谋 {adv?.name}（谋 {adv?.wit}）</span></div>
-      {!enemies.length && <div class="info">当前无可施计的对象。</div>}
+      {!enemies.length && !net && <div class="info">当前无可施计的对象。</div>}
       <div class="schemes">
         {(Object.keys(SCHEMES) as SchemeId[]).map((id) => {
           const d = SCHEMES[id];

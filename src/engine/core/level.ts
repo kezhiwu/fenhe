@@ -18,11 +18,13 @@ interface LevelDef {
   lure: number;
   /** 据有几成算一统 */
   share: number;
+  /** 各家对你的戒心涨得多快；结网防你的，肯不肯先动手（0 是只守不攻）；国中的内忧积得多快 */
+  wary: number; net: number; strain: number;
 }
 export const LEVEL: Record<Level, LevelDef> = {
-  easy: { name: '从容', say: '本方粮、钱、兵源 +20%，守城更强，他方较少来犯；据有天下七成即可获胜', me: { grain: 0.2, coin: 0.2, man: 0.2, def: 0.12, order: 3 }, foe: {}, calm: 3, spare: 0.5, lure: 0.8, share: 0.7 },
-  mid: { name: '寻常', say: '各方条件相同；据有天下八成半即可获胜', me: {}, foe: {}, calm: 1, spare: 0, lure: 1, share: 0.85 },
-  hard: { name: '艰难', say: '他方粮、钱、兵源 +15%，战力更强，且更常乘虚来犯；据有天下九成方可获胜', me: {}, foe: { grain: 0.15, coin: 0.15, man: 0.15, att: 0.08, def: 0.08 }, calm: 0.4, spare: 0, lure: 1.3, share: 0.9 },
+  easy: { name: '从容', say: '本方粮、钱、兵源 +20%，守城更强，他方较少来犯；戒心与内忧增长较慢，包围网只守不攻；据有天下七成即可获胜', me: { grain: 0.2, coin: 0.2, man: 0.2, def: 0.12, order: 3 }, foe: {}, calm: 3, spare: 0.5, lure: 0.8, share: 0.7, wary: 0.6, net: 0, strain: 0.6 },
+  mid: { name: '寻常', say: '各方条件相同；据有天下八成半即可获胜', me: {}, foe: {}, calm: 1, spare: 0, lure: 1, share: 0.85, wary: 1, net: 1, strain: 1 },
+  hard: { name: '艰难', say: '他方粮、钱、兵源 +15%，战力更强，且更常乘虚来犯；戒心与内忧增长较快，包围网更易先攻；据有天下九成方可获胜', me: {}, foe: { grain: 0.15, coin: 0.15, man: 0.15, att: 0.08, def: 0.08 }, calm: 0.4, spare: 0, lure: 1.3, share: 0.9, wary: 1.2, net: 1.5, strain: 1.15 },
 };
 export const levelOf = (st: GameState): LevelDef => LEVEL[st.level ?? 'mid'];
 

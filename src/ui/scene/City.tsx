@@ -1,9 +1,10 @@
 // 城市图的几处用法：右侧栏的横幅、点开看全图、终局页背景（事件、军议的横幅见 Win.tsx、Council.tsx）
-import { useEffect, useState } from 'preact/hooks';
+import { useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import type { ComponentChildren } from 'preact';
 import type { County, GameState } from '../../engine/core/types';
 import { cityArt, type CityId, cityUrl } from '../art/cityart';
+import { useEsc } from '../kit/esc';
 import { I } from '../kit/icons';
 
 /** 右侧栏题头：背后铺一张城市图，点图看全景；图载不到就是原来的素题头 */
@@ -26,11 +27,7 @@ export function CityHead({ st, c, wide, children }: { st: GameState; c?: County;
 
 /** 全景：铺满一屏，角上写地名和按语，点一下收起 */
 function CityView({ c, src, wide, onClose }: { c: County; src: string; wide: boolean; onClose: () => void }) {
-  useEffect(() => {
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, []);
+  useEsc(onClose);
   const seat = c.kind === 'seat' && c.seat !== c.name ? c.seat : '';
   // 挂到舞台最外层：侧栏自成一层，留在里面会被顶栏压住
   return createPortal(

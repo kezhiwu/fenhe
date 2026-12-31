@@ -4,6 +4,7 @@ import type { GameState } from '../../engine/core/types';
 import { county } from '../../engine/core/util';
 import { P, WORLD_H, WORLD_W } from '../../engine/world/map';
 import { I } from '../kit/icons';
+import { STAGE } from '../kit/stage';
 import type { Pop } from '../state/clock';
 import { Ground, Marks, Picked } from './Ground';
 import { Arrows, Badges, Envoys, Rings, Routes } from './Over';
@@ -33,7 +34,9 @@ export function MapView(p: {
   const { st } = p;
   const G = useMemo(geo, []), paper = useMemo(paperTexture, []);
   const home = (): [number, number] => { const c = county(st, st.facs[st.player].capital); return P(c.lon + 0.6, c.lat + 0.9); };
-  const cam = useCamera({ home, inset: p.inset });
+  // 地图铺到刘海后面去了：两边让出来的宽，连刘海一起算
+  const inset = { l: p.inset.l + STAGE.pad.l, r: p.inset.r + STAGE.pad.r };
+  const cam = useCamera({ home, inset });
   useEffect(() => {
     const c = p.focus && county(st, p.focus.id);
     if (c) cam.flyTo(...P(c.lon, c.lat), Math.max(cam.zoom(), 1.5));
@@ -78,7 +81,7 @@ export function MapView(p: {
         <Units st={st} sel={p.sel} pops={p.pops ?? []} cam={cam} />
       </div>
       <div class="map-vignette" />
-      <div class="map-ui zoom" style={{ right: `${p.inset.r + 8}px` }}>
+      <div class="map-ui zoom" style={{ right: `${inset.r + 8}px` }}>
         <button onClick={() => cam.zoomMid(1.3)} aria-label="放大"><I n="plus" /></button>
         <button onClick={() => cam.zoomMid(1 / 1.3)} aria-label="缩小"><I n="minus" /></button>
         <button onClick={() => cam.flyTo(...home(), 1.6)} aria-label="回到治所"><I n="home" /></button>

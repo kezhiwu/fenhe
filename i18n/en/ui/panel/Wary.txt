@@ -1,0 +1,54 @@
+1976f6a4	{0} toward {1}: {2}	{0}对{1}：{2}
+23373274	Holds {0} of its former cities	占其故土 {0} 处
+485e6066	Recent conquests	近来取地
+11d37236	Fades each year	每年消退
+3d420a2f	In the coalition	已加入包围网
+05e20ed9	Not joining a coalition: {0}	暂不加入包围网：{0}
+a7d8fb1a	Wariness of {0}	{0}戒心
+22b2ac04	Expected Wariness	戒心预估
+e8f04444	Taking land raises the [[wary|Wariness]] of other realms. At 50 they may join a [[net|coalition]].	取得土地会引起各家的[[wary|戒心]]，满 50 者可加入[[net|包围网]]。
+585aa6ba	{0} realms in all	等 {0} 家
+d7e97d9f	{0} will reach 50	{0}家将满五十
+6d11846e	Wariness of us	对本方戒心
+1d80c5ee	At war with us alongside the coalition	正与各方共讨本方
+06972a4e	In the coalition against us	已加入共防本方的包围网
+75476777	Leads the coalition against {0}	在共防{0}的包围网中，为盟主
+06f96a55	In the coalition against {0}	在共防{0}的包围网中
+88a581d8	A coalition of {0} realms against it: {1}	{0}家结网共防其国：{1}
+0cc50361	Send an Envoy	遣使解释
+2daff225	Wariness −{0}	戒心 −{0}
+a03a23d0	{0} carries gifts and explains that no harm is meant. The higher the envoy's Wit and Politics, the greater the effect. Six seasons must pass before another is sent to the same realm.	{0}携礼前往，说明本方并无他意。使者谋略、政事越高，效果越大。同一家须隔六季方可再遣。
+2580f1d1	{0}	由{0}
+94b4cdbb	An envoy	由使者
+5d581564	Fold	收起
+e3bce13c	Return Lands	归还故土
+16a85b61	Return cities that once belonged to them. Wariness and Favor improve at once, and Legitimacy rises slightly. A commandery town counts about twice as much as a county town.	归还原属对方的城池，戒心与好感立即改善，大义略增。郡城的效果约为县城的两倍。
+3d8e700a	Join the Coalition	加入包围网
+d65fc84a	If any member is attacked we must go to war, and if we are attacked the others come to our aid. While a member: Defense +18%, Coin and Grain income +10%.	各方受到攻击，须一同应战；本方受到攻击，各方亦来援。在网期间守备战力 +18%，钱粮收入 +10%。
+3c422285	Call for War	传檄共讨
+459715a6	Combined strength is {0}% of theirs	各方兵力合计为对方的 {0}%
+99f66c16	Every member goes to war with it at once. While the joint war lasts: Attack and Defense +12%, Siege +25%, and no member makes a separate peace.	本方与网中各方同时对其开战。共讨期间进攻、守备战力 +12%，攻城 +25%，各方不单独议和。
+f499a788	Leave the Coalition	退出包围网
+3b730aee	Favor −15 with all members. No return for two years.	网中各方好感 −15，两年内不得再入。
+3588334c	Propose a Coalition	倡议共防
+c562b5b8	Write to other realms and form a coalition against it, with us as leader. Those that are wary of it and bear us no grudge will respond.	传书各方，结成共防其国的包围网，由本方任盟主。对其戒心较深、且与本方无仇者响应。
+e34efa57	Return {0}	归还{0}
+719c91e3	Formed {0} seasons ago	结成 {0} 季
+a4e408c9	Formed this season	本季结成
+53897736	The outcome is decided; terms are pending	胜负已分，和约待定
+3a8f3086	Joint war, season {0}	共讨第 {0} 季
+8e5b196d	War proclaimed; they march next season	已传檄，下季出兵
+4b6a4a1b	{0}; mutual defense	{0}，互为援助
+f92dfad3	; our losses: {0} cities	，本方已失 {0} 城
+3a822a95	Our strength against the members' combined. Those that share no border with us count for 60%. When they exceed us by 10%, they may march first. If we are at war elsewhere, 90% of our strength is enough.	本方兵力与网中各方合计。不接壤者按六成计。各方超出本方一成时，可能先行出兵；本方正与他方交战时，达到本方九成即可。
+9d983582	Ours {0}	本方 {0}
+ff2fbbc9	Theirs {0}	各方 {0}
+52113151	Other Realms' Wariness of Us	各方对本方的戒心
+1b99c714	{0} ready to join a coalition	{0}家可加入包围网
+e886d23a	Too few for a coalition	尚不足以结网
+ab49d61c	Not marching	未出兵
+060b1161	{0} in a coalition against {1}	{0}共防{1}
+ef709ddc	Leader {0} · {1}{2}	盟主{0} · {1}{2}
+31612516	Joint war, season {0}{1}	共讨第 {0} 季{1}
+3fea44bb	, {0}% of its land lost	，其地已失 {0}%
+79c4ad18	 · we are a member	 · 本方在网中

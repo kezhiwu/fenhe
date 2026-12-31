@@ -1,6 +1,4 @@
 de546fd9	{0} breaks with {1}	{0}与{1}绝交
-e11dedb6	Wary of the strength of {1}, {0} has joined a league against it	{0}忌惮{1}强盛，加入联军共同讨伐
-e6f173fe	Wary of the continued expansion of {1}, {0} has taken up arms	{0}忌惮{1}持续扩张，起兵相抗
 d3ac9eca	Hero of a Riven Age	乱世之奸雄
 a3f7e166	Every man a soldier	兵民一体
 5da5d8f2	A realm unto itself	自成一国

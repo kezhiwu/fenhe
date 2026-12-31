@@ -14,7 +14,7 @@ export type ImpId = 'farm' | 'pasture' | 'mine' | 'lumber' | 'fishery' | 'town' 
 export type BldId = 'walls' | 'academy' | 'barracks' | 'market' | 'granary' | 'office';
 export type UnitType = 'inf' | 'cav' | 'arc';
 export type ResId = 'grain' | 'coin' | 'manpower' | 'iron' | 'horse' | 'sci' | 'prestige' | 'legit';
-export type SchemeId = 'jieliang' | 'lijian' | 'liuyan' | 'zhaoxiang';
+export type SchemeId = 'jieliang' | 'lijian' | 'liuyan' | 'zhaoxiang' | 'jianmeng';
 
 export interface Tile { t: Terrain; imp?: ImpId; lvl: number }
 export type BuildTarget = { kind: 'imp'; tile: number; imp: ImpId } | { kind: 'bld'; b: BldId } | { kind: 'wonder'; w: string };
@@ -111,6 +111,7 @@ export interface Faction {
   steward?: string; // 长史
   offices?: Record<string, string>; // 各国自己的官职：哪一职、谁在任
   startCounties: number;
+  birth?: number; // 立国时连同附庸就占着自己那片天下的几成；够大的才记（见 world/wary.ts）
   caps: number; // 累计攻下的郡
   wins: number; // 累计胜仗
   scheme?: { id: SchemeId; target: string } | null; // 本季要施行的计策
@@ -122,7 +123,8 @@ export interface Faction {
   vassalSince?: number;
   peace?: number; // 连续太平的季数（AI 用）
   idle?: number; // 有仗可打却按兵不动的季数（电脑用）
-  threat?: number; // 威胁：扩张太快，邻国戒惧
+  strain?: number; // 内忧，0–100：每季由 realm/strain.ts 往该有的数走
+  wary?: Record<FacId, number>; // 戒心：谁对我存了戒心、有多重（0–100）。只由 world/wary.ts 增减
   feast?: number; // 上次宴饮群臣的回合
   revenge?: FacId; // 誓报血仇的对象
   court?: boolean; // 汉室朝廷：只讨叛逆、不吞并附庸
@@ -184,7 +186,30 @@ export interface Rel {
   hostage?: { by: FacId; ch: string; until: number }; // 质子：by 手里扣着对方的人，对方不能向 by 宣战
   mart?: number; // 诸侯与部族互市：开市的季数
   envoy?: number; // 与远方外国通使：使者到达的回合
+  bare?: FacId; // 这一仗是谁师出无名挑起的
+  gift?: number; // 上次赠礼的回合
 }
+
+/** 包围网：几家共防一家 */
+export interface Net {
+  on: FacId; // 所防的一家
+  by: FacId[]; // 网里的各家
+  head: FacId; // 盟主
+  t: number; // 哪一季结成的
+  war?: number; // 联兵共讨是哪一季开始的
+  had?: number; // 共讨开始时对方有几城
+  call?: boolean; // 被打上门来，各家的兵还没点齐
+  warn?: number; // 对玩家：哪一季传了檄文，下一季发兵
+  told?: boolean; // 对玩家：结网的事已经报过
+  ask?: number; // 对玩家：上次邀其入网是哪一季
+  end?: 'win' | 'lose' | 'draw'; // 对玩家：胜负已见，和约待其答复
+  due?: number; // 对玩家：迟迟不答复的，到这一季按例收场
+}
+
+/** 大变局：每隔十几年一场，各家选边，疆界随之改变（realm/era.ts） */
+export type EraKind = 'zheng' | 'hui' | 'huan' | 'bian' | 'fu';
+export interface EraNow { k: EraKind; a: FacId; t: number; due: number; asked?: boolean; me?: string } // a 当事的一家；due 哪一季见分晓；me 玩家选了什么
+export interface Era { next: number; last?: EraKind; now?: EraNow }
 
 /** 议和条款：by 是让出的一方 */
 export type PeaceTerm =
@@ -301,8 +326,15 @@ export interface BattleReport {
   mods: { label: string; v: number }[];
   tac?: BattleTac; // 大仗：两边的打法和战况
 }
-/** 大仗的打法、成败和一段战况 */
-export interface BattleTac { att: TacId; def: TacId; okA: boolean | null; okD: boolean | null; why?: 'foil' | 'seen' | 'luck'; genA?: string; genD?: string; lossA: number; lossD: number; duel?: { win: string; lose: string }; story: string[] }
+/** 大仗的打法、成败和一段战况。acts、ranks 只给战斗画面用（旧档没有）：每句话演哪一段，两边各是哪些兵、几营（步弓骑或精兵的代号） */
+export interface BattleTac {
+  att: TacId; def: TacId; okA: boolean | null; okD: boolean | null; why?: 'foil' | 'seen' | 'luck';
+  genA?: string; genD?: string; lossA: number; lossD: number; duel?: { win: string; lose: string };
+  story: string[]; acts?: string[]; ranks?: [Ranks, Ranks];
+  /** 写下这段经过的那一仗：优劣、两边兵力、城破没有。季报把一处几天的仗并成一条，看战况要照这个 */
+  mark?: { d: number; n: [number, number]; captured: boolean };
+}
+export type Ranks = [kind: string, n: number][];
 
 export interface Ledger { label: string; v: number }
 export interface FacReport {
@@ -349,7 +381,7 @@ export interface Teach { id: string; i: number; top: number; open?: ('council' |
 /** 难度：从容、寻常、艰难（见 level.ts） */
 export type Level = 'easy' | 'mid' | 'hard';
 /** 存档格式的版本。改了 GameState 的结构就加一，并在 game/upgrade.ts 的 STEPS 里写明旧档怎么变过来 */
-export const SAVE = 7;
+export const SAVE = 8;
 export interface GameState {
   version: number; // 存档格式的版本，见 SAVE
   scenario: string; // 剧本 id
@@ -368,6 +400,8 @@ export interface GameState {
   readonly armies: readonly Army[]; // 增减只走 armies.ts 的 addArmy、dropArmy、keepArmies
   chars: Character[];
   rels: Record<string, Rel>;
+  nets?: Net[]; // 眼下的几张包围网
+  eras?: Record<string, Era>; // 每片天下下一场大变局的日子，和正在酝酿的那一场
   flags: Flags;
   fired: string[];
   pending: GameEvent[];

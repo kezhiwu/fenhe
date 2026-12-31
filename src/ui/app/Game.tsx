@@ -9,8 +9,10 @@ import { route } from '../../engine/war/march';
 import { councilCtx, decide, type TacId } from '../../engine/war/tactics';
 import { dueEvent, dueEvents } from '../../engine/tales/pace';
 import type { LessonId } from '../../engine/game/teach';
+import { useEsc } from '../kit/esc';
 import { Help } from '../kit/Help';
 import { tip, TipLayer } from '../kit/tip';
+import { warm } from '../scene/battle/stage';
 import { sfx, type Sfx } from '../sound/audio';
 import { councilOn } from '../state/Prefs';
 import { type Clock, type Toast, useClock } from '../state/clock';
@@ -54,6 +56,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
   const l = desk.outline ? LEFT : 0, r = sel ? RIGHT : 0;
 
   // —— 选中的军团：能去哪里，远行走哪条路 ——
+  useEsc(() => set({ sel: null }), !!sel);
   const army = sel?.kind === 'army' ? armyById(st, sel.id) : undefined, mine = army?.fac === me ? army : undefined;
   const targets = useMemo(() => armyTargets(st, army), [st, sel]);
   const path = useMemo(() => { const to = far ?? mine?.dest; return mine && to ? route(st, mine, to) : null; }, [st, sel, far]);
@@ -102,6 +105,7 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
     onTrouble((bad) => clock.say(bad ? { k: 'halt', stop: 2, text: '存档写入失败，可能因存储空间不足。清理空间之前请保持游戏开启。' } : { k: 'halt', stop: 1, text: '存档已恢复正常。' }));
     return () => onTrouble(null);
   }, []);
+  useEffect(() => { const id = window.setTimeout(warm, 3000); return () => clearTimeout(id); }, []); // 战况要用的小人图集，趁空先载好
   useKeys(clock, held || !!ev);
   useMood(st);
   useEffect(() => { if (ev) sfx('event', 1.1); }, [ev?.id]);
@@ -111,6 +115,8 @@ export function Game({ st, onChange, onQuit, onRestart, onLoad, onLesson }: Prop
   const load = (s: GameState) => { desk.clear(); clock.reset(); onLoad(s); };
   const goBack = async () => { const pv = prevSeason(st), s = pv && (await loadSave(pv)); if (s) load(s); };
 
+  // 照相、量尺寸的脚本直接开窗用（只在开发服务器上有，打包时去掉）
+  if (import.meta.env.DEV) Object.assign(window, { __desk: { desk, clock, st } });
   const live = clock.run && !held && !ev; // 日子正在走
   const shown = !!ev && fold !== ev.id; // 待决事件的窗开着
   return (

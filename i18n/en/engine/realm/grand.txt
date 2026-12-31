@@ -1,15 +1,27 @@
-520b46a5	East	东
-2f64b5a6	West	西
 e6ac67fb	South	南
+e961e347	marching south	南征
+55a3cf6a	A southern campaign is already under way	正在南征
+49455634	{0} Marches South	{0}南征
+aba101fe	{0} Ends Its Southern Campaign	{0}南征收兵
 48c14622	North	北
-37016fba	Already {0}	正在{0}
+e6b5dc19	The Northern Campaign	北伐
+4044f805	A northern campaign is already under way	正在北伐
+92d6b5ca	{0} Marches North	{0}北伐
+d246f84f	{0} Ends Its Northern Campaign	{0}北伐收兵
+520b46a5	East	东
+2e13f75f	An eastern campaign is already under way	正在东征
+206d4cbb	{0} Marches East	{0}东征
+8f1d3fd0	{0} Ends Its Eastern Campaign	{0}东征收兵
+2f64b5a6	West	西
+78761229	marching west	西讨
+89da700e	A western campaign is already under way	正在西讨
+59ca1580	{0} Marches West	{0}西讨
+03d66793	{0} Ends Its Western Campaign	{0}西讨收兵
+fef5f402	The army is already in the field	大军在外
 06b47497	The army must rest for {0} more seasons	大军尚需休整 {0} 季
 00288032	The realm is too small to raise a great army	疆域过小，兵力不足以大举出征
 e0b55f45	The two do not share a border	两方不接壤，无法出兵
 54881590	Not enough Manpower	兵源不足
-e961e347	marching south	南征
-e6b5dc19	The Northern Campaign	北伐
-78761229	marching west	西讨
 6b2e2a97	grand host {0}{1}	统大军{0}{1}
 266243eb	A Great Campaign	大举出征
 6bf65197	{0} has launched {1} battalions against {3} in {4} columns from {5} ({2})	{0}发兵{1}营{2}{3}，分{4}路出{5}
@@ -37,17 +49,15 @@ e287096a	a few seasons	数季
 235fcc8d	The treasury is empty and losses are heavy. The court has begun to look for those responsible, and neighboring states are watching.	府库空虚，伤亡甚众。朝中开始追究责任，邻国亦在观望。
 31d4e8ae	Rewards for Merit	论功行赏
 7bed9754	Rest for now	暂时休整
-f2f4333b	{0}{1} calls the army home	{0}{1}收兵
 85c1d760	{0}{1}{2}, and now the army goes home. {3}{4}	{0}{1}{2}，至此收兵。{3}{4}
 079b7abd	Complaints are growing at home, and several frontier commanders refuse to answer a summons.	国内怨言增多，数处边将拒不应召。
 e55f2dc4	{0} has taken the opportunity to attack in support of {1}	{0}乘势出兵，与{1}相呼应
-7baaf66e	was deposed by {0}	为{0}所废
-b39c8ff0	deposed {0} and took the realm	废{0}，自掌其国
-788ef888	the old ruler	旧主
+bb730008	{0} Grants {1} a Fief	{0}分封{1}
+72852f94	The lands of {0} are too wide for its orders to reach every part. The court has resolved to give {1} the keeping of {2} and nearby places, {3} cities in all, as a vassal.	{0}疆域辽阔，政令难以遍及。朝议以{1}镇守{2}等{3}城，立为藩属。
 64466d29	{0} has deposed {1} and taken power in {2}	{0}废黜{1}，自掌{2}
-3b34a0dd	its lord	其主
 19abb46f	{0} Seizes the Realm	{0}夺国
 f42f32ea	{0} reigned but could not control the ministers. {1} first secured the palace guard and the army and has now taken the seal. {2}	{0}在位而不能节制其臣。{1}先后控制宫禁与兵权，最终夺取印绶。{2}
+788ef888	the old ruler	旧主
 14f43e6a	{0} has raised troops at {1} against the usurper.	{0}据{1}起兵讨伐。
 fc60201f	No one at court has openly objected.	朝中无人公开反对。
 47807fba	{0} holds {1} and splits the realm with {2}	{0}据{1}，与{2}分国而治

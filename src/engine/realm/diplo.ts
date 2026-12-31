@@ -2,7 +2,7 @@
 import { strange, TRIBE } from '../../data/tribes';
 import { dropArmy, moveArmy } from '../core/armies';
 import { EST, TIER_NAME, tierOf } from '../core/estdata';
-import { PEACE as P, RULES as R } from '../core/rules';
+import { RULES as R, WARY } from '../core/rules';
 import type { Work } from '../core/steps';
 import type { County, FacId, GameState, SchemeId } from '../core/types';
 import { allied, alliesOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, lucky, rand, rel, scoreOf, size, turnOf } from '../core/util';
@@ -11,6 +11,7 @@ import { setOwner } from '../world/land';
 import { neighbors } from '../world/map';
 import { mod } from '../world/mods';
 import { join } from '../world/staff';
+import { alarm, netOn, nettedBy, netWith, sway, waryOf } from '../world/wary';
 import { defect, estateOf, isKin, rivalPenalty } from '../people/posts';
 import { deedsSum, feel } from '../people/ties';
 
@@ -20,6 +21,7 @@ const overSea = (st: GameState, a: FacId, b: FacId) => { const near = new Set(co
 /** 宣战理由：有就不耗大义 */
 export function casusBelli(st: GameState, a: FacId, b: FacId): string | null {
   if (st.facs[a]?.revenge === b) return '复仇';
+  if (nettedBy(st, a, b)) return '诸侯共讨';
   if (countiesOf(st, b).some((c) => c.core === a)) return '收复故地';
   if (alliesOf(st, a).some((x) => atWar(st, x, b))) return '援助盟友';
   const claims = st.facs[a]?.claims ?? [];
@@ -40,6 +42,7 @@ export function canDeclare(st: GameState, a: FacId, b: FacId): string | null {
   if (st.facs[b].overlord === a) return '对方为本方附庸';
   if (st.facs[b].overlord && st.facs[b].overlord === st.facs[a].overlord) return '双方为同一宗主的附庸';
   if (r.ally) return '对方为盟友，须先解除同盟';
+  if (netWith(st, a)?.by.includes(b)) return `双方同在防备${facName(st, netWith(st, a)!.on)}的包围网中`;
   if (r.truce > 0) return `停战协议尚余 ${r.truce} 季`;
   if (r.hostage && r.hostage.by === b && r.hostage.until > st.turn) return `${char(st, r.hostage.ch)?.name ?? '质子'}在${facName(st, b)}为质，不能宣战`;
   if (!casusBelli(st, a, b) && st.facs[a].legit < R.declareLegitCost) return '大义不足，不能无名兴兵';
@@ -52,16 +55,17 @@ export function declareWar(st: GameState, a: FacId, b: FacId) {
   const r = rel(st, a, b);
   if (r.kin) { r.kin = false; st.facs[a].legit = Math.max(0, st.facs[a].legit - 10); log(st, `${facName(st, a)}背弃姻亲，大义 −10`); }
   if (r.hostage && r.hostage.by === a) { st.facs[a].legit = Math.max(0, st.facs[a].legit - 10); log(st, `${facName(st, a)}扣留质子而兴兵，失信于诸侯，大义 −10`); r.hostage = undefined; }
-  r.war = true; r.score = 0; r.since = st.turn; r.opinion = Math.min(r.opinion, -40);
+  r.war = true; r.score = 0; r.since = st.turn; r.opinion = Math.min(r.opinion, -40); r.bare = cb ? undefined : a;
   log(st, `${facName(st, a)}向${facName(st, b)}宣战${cb ? `（${cb}）` : '（师出无名，大义 −' + R.declareLegitCost + '）'}`);
-  // 守方的盟友、宗主和附庸参战
-  const B = st.facs[b];
-  const joiners = new Set([...alliesOf(st, b), ...Object.values(st.facs).filter((o) => o.alive && o.overlord === b).map((o) => o.id)]);
+  // 守方的盟友、宗主和附庸参战；守方在防备攻方的包围网里，打它一家就是打全网
+  const B = st.facs[b], net = nettedBy(st, b, a) ? netOn(st, a) : undefined;
+  if (net && net.war === undefined) { net.war = st.turn; net.had = countiesOf(st, a).length; net.warn = undefined; net.call = true; }
+  const joiners = new Set([...(net?.by ?? []), ...alliesOf(st, b), ...Object.values(st.facs).filter((o) => o.alive && o.overlord === b).map((o) => o.id)]);
   if (B.overlord && st.facs[B.overlord]?.alive) joiners.add(B.overlord);
   for (const x of joiners) {
     if (x === a || allied(st, x, a)) continue;
     const rx = rel(st, x, a);
-    if (!rx.war && rx.truce <= 0) { rx.war = true; rx.score = 0; rx.since = st.turn; rx.opinion = Math.min(rx.opinion, -30); log(st, `${facName(st, x)}应盟约，对${facName(st, a)}参战`); }
+    if (!rx.war && rx.truce <= 0) { rx.war = true; rx.score = 0; rx.since = st.turn; rx.opinion = Math.min(rx.opinion, -30); log(st, net?.by.includes(x) ? `${facName(st, x)}依包围网之约，对${facName(st, a)}参战` : `${facName(st, x)}应盟约，对${facName(st, a)}参战`); }
   }
 }
 const courtSide = (st: GameState, f: FacId) => !!st.facs[f]?.court || !!(st.facs[f]?.overlord && st.facs[st.facs[f].overlord!]?.court);
@@ -72,6 +76,7 @@ export function peaceWill(st: GameState, ai: FacId, other: FacId): number {
   const F = st.facs[ai];
   const pr = power(st, ai) / Math.max(1, power(st, other));
   let v = -sc * 1.2 + F.exhaustion * 0.6 + (pr < 0.6 ? 20 : pr > 1.6 ? -25 : 0) + (st.turn - (rel(st, ai, other).since ?? 0)) * 0.6 - 10;
+  if (nettedBy(st, ai, other) && netOn(st, other)?.war !== undefined) v -= 25; // 与各家约好共讨，不肯单独罢兵
   if (ai === 'yuan' && other === 'cao' && st.turn < turnOf(200, 7)) v -= 30; // 官渡相持前不会言和
   if (ai === 'cao' && other === 'yuan' && st.turn < turnOf(200, 7)) v -= 30;
   return v;
@@ -109,12 +114,13 @@ export function allyAcceptance(st: GameState, ai: FacId, other: FacId): { ok: bo
   if (r.war) return { ok: false, why: '正在交战' };
   if (strange(ai, other) && !borders(st, ai, other)) return { ok: false, why: '相距过远，无法相互救援' };
   if (st.facs[ai].overlord || st.facs[other].overlord) return { ok: false, why: '附庸不能另行结盟' };
+  if (waryOf(st, other, ai) >= WARY.join) return { ok: false, why: '戒心过深，不愿结盟' };
   const common = enemiesOf(st, ai).some((e) => atWar(st, other, e));
   const h = hegemon(st);
   const fear = !!h && h !== ai && h !== other && borders(st, ai, h) && borders(st, other, h);
-  // 威胁：对方扩张太快不敢结好；双方都挨着一个扩张很快的邻居，则同仇敌忾
-  const thr = (st.facs[other].threat ?? 0) * P.allyThreat;
-  const dread = Object.values(st.facs).some((x) => x.alive && x.id !== ai && x.id !== other && (x.threat ?? 0) >= P.fearThreat && borders(st, ai, x.id) && borders(st, other, x.id));
+  // 对它存着戒心，就不敢结好；两家都忌着同一家，则同仇敌忾
+  const thr = waryOf(st, other, ai) * WARY.shy;
+  const dread = Object.values(st.facs).some((x) => x.alive && (x.wary?.[ai] ?? 0) >= WARY.fear && (x.wary?.[other] ?? 0) >= WARY.fear);
   const v = r.opinion + (common ? 25 : 0) + (fear || dread ? 20 : 0) + (r.kin ? 20 : 0) - (st.facs[other].legit < 30 ? 15 : 0) + mod(st, st.facs[other], 'opinion') - thr;
   return { ok: v >= R.allyOpinion, why: v >= R.allyOpinion ? '愿结盟好' : `好感不足（需 ${R.allyOpinion}，现 ${Math.round(v)}）` };
 }
@@ -136,6 +142,7 @@ export function gift(st: GameState, a: FacId, b: FacId): boolean {
   F.coin -= R.giftCoin;
   const r = rel(st, a, b);
   r.opinion = Math.min(100, r.opinion + R.giftOpinion * (r.opinion > 50 ? 0.5 : 1));
+  if (r.gift !== st.turn) { sway(st, a, b, -WARY.gift); r.gift = st.turn; } // 一季之内，礼多了也只算一回
   return true;
 }
 /** 请盟友出兵：让盟友对自己的敌人参战 */
@@ -271,6 +278,7 @@ export const SCHEMES: Record<SchemeId, { name: string; cost: { coin?: number; pr
   liuyan: { name: '流言', cost: { coin: 20 }, base: 0.5, target: 'county', desc: '敌郡民心 −25' },
   lijian: { name: '离间', cost: { coin: 30 }, base: 0.45, target: 'char', desc: '敌方人物忠诚 −25，低于 20 时可能来投' },
   zhaoxiang: { name: '招降', cost: { prestige: 15 }, base: 0.3, target: 'county', desc: '民心低于 30 的敌郡改旗归附（守军撤走）' },
+  jianmeng: { name: '间盟', cost: { coin: 60, prestige: 5 }, base: 0.35, target: 'fac', desc: '使一方退出防备本方的包围网，八季之内不再加入；不成则各方戒心 +4' },
 };
 export function schemeChance(st: GameState, f: FacId, id: SchemeId, target: string): number {
   const F = st.facs[f];
@@ -278,6 +286,7 @@ export function schemeChance(st: GameState, f: FacId, id: SchemeId, target: stri
   let p = SCHEMES[id].base + ((adv?.wit ?? 10) - 10) * 0.03 + (hasTrait(adv, '奇谋') ? 0.1 : 0) + mod(st, F, 'scheme');
   if (id === 'lijian') { const ch = char(st, target); if (ch) p += (60 - ch.loyalty) * 0.005; }
   if (id === 'zhaoxiang') { const c = county(st, target); p += (30 - c.order) * 0.01; }
+  if (id === 'jianmeng') p += (65 - waryOf(st, f, target)) * 0.008 + rel(st, f, target).opinion * 0.002; // 戒心越浅越好说动
   const foe = SCHEMES[id].target === 'fac' ? target : SCHEMES[id].target === 'char' ? char(st, target)?.fac : county(st, target)?.owner;
   p *= Math.max(0.2, 1 + mod(st, st.facs[foe ?? ''], 'foil'));
   return Math.max(0.05, Math.min(0.9, p));
@@ -285,11 +294,12 @@ export function schemeChance(st: GameState, f: FacId, id: SchemeId, target: stri
 export function schemeValid(st: GameState, f: FacId, id: SchemeId, target: string): string | null {
   const F = st.facs[f];
   const k = SCHEMES[id].cost;
-  const at = id === 'lijian' ? char(st, target)?.fac : id === 'jieliang' ? target : county(st, target)?.owner;
+  const at = id === 'lijian' ? char(st, target)?.fac : SCHEMES[id].target === 'fac' ? target : county(st, target)?.owner;
   if (at && strange(f, at) && !borders(st, f, at)) return '相距过远，无法施行';
   if ((k.coin ?? 0) > F.coin) return '钱不足';
   if ((k.prestige ?? 0) > F.prestige) return '名望不足';
   if (id === 'jieliang' && !atWar(st, f, target)) return '仅可用于交战的敌国';
+  if (id === 'jianmeng' && !nettedBy(st, target, f)) return '对方不在防备本方的包围网中';
   if (id === 'lijian') {
     const ch = char(st, target);
     if (!ch || ch.fac === f || ch.status !== 'active' || st.facs[ch.fac]?.ruler === ch.id) return '目标无效';
@@ -337,6 +347,7 @@ export function runScheme(st: GameState, f: FacId): string | null {
     const c = county(st, s.target);
     if (ok) {
       const old = c.owner;
+      alarm(st, f, [{ c, from: old }], 'yield');
       for (const a of st.armies.filter((x) => x.loc === c.id && x.fac === old)) {
         const back = neighbors(c.id).find((n) => county(st, n).owner === old);
         if (back) moveArmy(st, a, back); else dropArmy(st, a);
@@ -344,6 +355,10 @@ export function runScheme(st: GameState, f: FacId): string | null {
       setOwner(st, c, f); c.captured = st.turn; c.siege = undefined; c.governor = undefined; c.queue = [];
       msg = `${c.name}易帜归附`;
     } else msg = `招降${county(st, s.target).name}失败`;
+  } else if (s.id === 'jianmeng') {
+    const n = netOn(st, f)!, who = facName(st, s.target);
+    if (ok) { n.by = n.by.filter((x) => x !== s.target); if (n.head === s.target) n.head = n.by[0]; st.flags[`aloof_${s.target}_${f}`] = st.turn + 8; sway(st, f, s.target, -10); msg = `${who}退出包围网`; }
+    else { for (const x of n.by) sway(st, f, x, 4); msg = `离间${who}失败，使者之言传于各方`; }
   }
   if (f === st.player || st.facs[f]) log(st, `${F.name}·${d.name}：${msg}`);
   return msg;

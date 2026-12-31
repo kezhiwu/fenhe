@@ -54,6 +54,7 @@ dc9bcdb0	Masterless land · garrison of {0}	无主之地 · 守备{0}人
 3da00b28	Masterless land	无主之地
 caaa07b4	It can be taken by force without a declaration of war.	派兵攻取即可占领，无需宣战。
 b9d68bc2	Administrator {0} (POL {1})	太守 {0}（政 {1}）
+31e71b50	If this city is taken	攻取此城
 695b0b5c	Not yet scouted; garrison unknown	斥候未至，驻军不明
 d0e89cc9	Support and output in detail	民心与产出细目
 02d4dff8	Support · {0}	民心·{0}

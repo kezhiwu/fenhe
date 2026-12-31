@@ -2,8 +2,8 @@
 import { armiesOf } from '../core/armies';
 import { RULES as R } from '../core/rules';
 import type { County, FacId, FacReport, GameState, Ledger } from '../core/types';
-import { countiesOf, log, rk, scaleArmy } from '../core/util';
-import { incomeFrom, total } from '../world/facts';
+import { countiesOf, enemiesOf, log, scaleArmy } from '../core/util';
+import { incomeFrom, power, total } from '../world/facts';
 import { expireBuffs, mod } from '../world/mods';
 import { complete } from './build';
 import { ledger } from './ledger';
@@ -52,9 +52,9 @@ export function applyEconomy(st: GameState, fid: FacId, k = 1, last = true): Fac
   }
   if (last) for (const c of cs) c.rec = 0;
   if (!last) return part(rep, k);
-  // 厌战
-  const war = Object.keys(st.facs).some((o) => o !== fid && st.rels[rk(fid, o)]?.war);
-  f.exhaustion = Math.max(0, Math.min(100, f.exhaustion + (war ? 0.4 * Math.max(0.2, 1 + mod(st, f, 'exhaustion')) : -1.5)));
+  // 厌战：举国之战才添；敌方合起来不到本国两成的，是边上的小仗，照样慢慢消退
+  const foes = enemiesOf(st, fid), hard = foes.length > 0 && foes.reduce((s, o) => s + power(st, o), 0) >= power(st, fid) * R.skirmish;
+  f.exhaustion = Math.max(0, Math.min(100, f.exhaustion + (hard ? 0.4 * Math.max(0.2, 1 + mod(st, f, 'exhaustion')) : foes.length ? -0.5 : -1.5)));
   // 临时效果
   if (f.mods) { for (const m of f.mods) m.turns--; f.mods = f.mods.filter((m) => m.turns > 0); }
   expireBuffs(st, f);

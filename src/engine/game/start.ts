@@ -10,6 +10,7 @@ import { initName } from '../core/names';
 import { type Character, type County, type FacId, type Faction, type GameState, type ImpId, type Level, SAVE, type Terrain, type Tile } from '../core/types';
 import { rel, turnOf } from '../core/util';
 import { terrainAt, tilePos } from '../world/map';
+import { noteBirth } from '../world/wary';
 import { initTrade } from '../econ/trade';
 import { ensureEstates } from '../people/estates';
 import { seedHomes } from '../people/home';
@@ -185,6 +186,7 @@ export function newGame(opts: { player: FacId; scenario?: string; mode?: 'random
   if (native) for (const c of st.counties) c.name = LOCAL.get(c.id) ?? c.name;
   const specName = new Map(sc.facs.map((d) => [d.id, (native && TRIBE[d.id]?.native) || d.name]));
   for (const F of Object.values(st.facs)) initName(st, F, specName.get(F.id) ?? F.name);
+  noteBirth(st);
   if (opts.bare) return st;
   initTrade(st);
   for (const F of Object.values(st.facs)) ensureEstates(st, F);

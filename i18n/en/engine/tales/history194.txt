@@ -151,13 +151,13 @@ a6c2a87d	Lü Bu Seeks Shelter	吕布来投
 d768fe21	Defeated by Cao Cao, Lü Bu has fled east to Liu Bei in Xu Province. He is very respectful, saying “You and I are both men of the frontier.” He invited Liu Bei into his tent, had his wife bow to him and called him younger brother. Zhang Fei considers Lü Bu treacherous and advises against taking him in.	吕布为曹操所败，东奔徐州投刘备。吕布对刘备甚为恭敬，称“我与卿同边地人也”，请入帐中，令其妻拜见，呼刘备为弟。张飞认为吕布反复无常，不可收留。
 9d7214c1	Take him in and station him at Xiaopei	收留吕布，使屯小沛
 ce990d03	Lü Bu gives up his remaining land in Yan (now without a master) and moves to Xiaopei	吕布放弃兖州余地（归于无主），移屯小沛
-a82e3e34	Lü Bu Favor +20	与吕布好感 +20
+a82e3e34	Favor +20 with Lü Bu	与吕布好感 +20
 a1b935ce	May lead to trouble later	日后可能生变
 cf0830b8	Provide money and grain and ask him to go elsewhere	赠以钱粮，请其另投他处
 67c1746c	Grain −50, Coin −50	粮 −50，钱 −50
 d085ad3c	Favor with Lü Bu +10; he stays in Yan	吕布好感 +10，仍在兖州
 ce8a741d	Turn him away	拒而不纳
-aa5c5d58	Lü Bu Favor −30	吕布好感 −30
+aa5c5d58	Favor −30 with Lü Bu	吕布好感 −30
 4f62df23	Zhang Fei's Loyalty +8	张飞忠诚 +8
 41518f1a	Lü Bu flees east; Liu Bei stations him at Xiaopei	吕布东奔，刘备使屯小沛
 ebcb6728	Lü Bu Joins Liu Bei	吕布投刘备

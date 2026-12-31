@@ -1,0 +1,54 @@
+29f5d7c8	The Contested Mandate	正统之争
+5d9c64f3	The Lords Convene	诸侯会盟
+0f6c383a	A Realm Divided	大国争立
+7d902bfd	The Frontier Breaks	边塞南下
+64450910	Small Realms Submit	小国归附
+84bb94f1	Ministers of {0} Urge a Higher Title	{0}群臣劝进
+f27b9a43	{0} holds more land than any other realm, and its ministers have jointly petitioned {1} to take the title of {2}. Envoys have gone out in every direction to ask whether each realm will acknowledge it.	{0}据地最广，群臣联名上表，请{1}进称{2}。使者已分赴四方，询问各家是否奉诏。
+3b34a0dd	its lord	其主
+2aef5245	The Ruler of {0} Declines the Title	{0}之主辞让尊号
+853e3c7d	Great Upheaval: {0} takes the title of {1}, {2}{3}	天下变局：{0}进称{1}，{2}{3}
+81bc2c6a	acknowledged by {0}	{0}奉诏
+0e2e107a	acknowledged by none	无人奉诏
+e2b88aa4	, refused by {0}	，{0}不奉诏
+0c1b4f18	{0} Takes the Title of {1}	{0}进称{1}
+235695bd	{0} has raised an altar, announced the title of {1} to Heaven and proclaimed it to every quarter. {2} {3}	{0}筑坛告天，进称{1}，诏告四方。{2}{3}
+d82fe7a7	Envoys of congratulation have come from {0}.	{0}遣使称贺。
+7cbc7d7e	The edict was refused by {0}, and every frontier garrison there has been reinforced.	{0}拒受其诏，边境守军一律增兵。
+66fbe545	No realm has openly objected.	各家均未公开反对。
+1b8c900b	Envoys Pass Between the Realms	各方使者往来频繁
+ddc12eaa	The lands of {0} grow wider by the year. Envoys pass constantly between its neighbors, who are discussing a meeting and a joint war. The date is set for half a year from now.	{0}据地日广。与之相邻的各家近来使者往来不绝，商议会盟共讨。会期定在半年之后。
+d5a7d7ef	The realms meet to march against {0} but reach no agreement	各家会盟共讨{0}，未能成约
+37cff6b0	The Meeting Fails	会盟未成
+158e9e9c	The envoys of the realms met at the border on the appointed day. They could not settle who should lead, when to march or how to divide the land, and have gone home.	各家使者如期会于边境，然而主盟、出兵、分地三事均无定议，各自散去。
+111ddf90	Great Upheaval: {0} convene and march against {1}	天下变局：{0}会盟，共讨{1}
+11cdbcf0	{0} have sworn an oath in blood to defend one another against {1}. They lack the strength for a deep campaign, and for now each will guard its own borders.	{0}歃血为盟，约定共防{1}。因兵力尚不足以深入，先各守其境。
+55373957	A Rift at the Court of {0}	{0}朝中生隙
+f2f6182d	{0} holds wide lands, but {1} and the court is divided. Letters pass ever more often between the ruler's kinsmen and the frontier commanders, and the envoys of neighboring states bring requests of their own.	{0}疆域虽广，{1}，朝臣分为两派。宗亲与外镇将领往来书信日密，邻国使者亦各有所托。
+8e27bb75	the succession is unsettled	储位未安
+19ecc6a6	its orders contradict one another	政令不一
+bad48cb9	{0} supports {1}{2}	{0}支持{1}{2}
+d2a433bb	, gaining {0}	，得{0}
+18fad7ce	{0} supports {1} and is promised the border commanderies of {2}	{0}支持{1}，获许取{2}边郡
+2f27ef04	Seizing the Moment	乘隙取地
+83ded29c	Great Upheaval: {0} sets up a separate realm at {1}, and {2} splits in two{3}	天下变局：{0}据{1}自立，{2}分为两国{3}
+246dc0d6	{0} Splits	{0}分裂
+509d9f96	{0} has set up a separate realm at {1} with {2} cities, and neither it nor the old capital recognizes the other. {3}	{0}据{1}自立，{2}城归附，与旧都互不承认。{3}
+7d3a2c6e	The neighboring realms are still waiting on events.	四邻尚在观望。
+9a76d468	The Tribes of {0} Unite	{0}诸部合众
+2702894d	The tribes of {0} have met on the steppe and chosen {1} to lead them all. Frontier officials report that their herds have moved south year after year and now occupy all the pasture near the border.	{0}各部会于草原，推{1}总领其众。边吏报告，其牧群连年向南迁移，近塞水草已尽为所占。
+8c96d990	Tribes United	合众南下
+01a4dbe4	Great Upheaval: {0} unites its tribes and moves south{1}	天下变局：{0}合众南下{1}
+e1b25d51	, taking {0}	，据有{0}
+f14eede3	{0} Moves South	{0}南下
+b3e218ef	{0} has gathered its tribes and moved south, and {1}. {2}	{0}合诸部之众南下，{1}。{2}
+660fb5ac	it has taken {1} on the border of {0}	{0}边境的{1}相继为其所据
+4b74433a	its vanguard has reached the frontier of {0}	前锋已至{0}边塞
+72fd284e	The two sides have agreed on the frontier wall as the boundary.	双方约定以边墙为界。
+28096823	Every commandery along the border is on alert.	沿边各郡一律戒严。
+59f104f6	Small Realms in Fear	小国自危
+397caf12	After years of annexation, the realms that hold only a few cities know that they can hardly stand alone. Their envoys go from one great power to another to discuss terms of submission.	连年兼并之后，据地不过数城的几家自知难以独立，各遣使者往来于大国之间，商议归附的条件。
+e42d063f	{0} joins its lands to {1}	{0}举地并入{1}
+228cdcb0	{0} accepts {1} as overlord	{0}奉{1}为宗主
+be304517	Great Upheaval: {0}	天下变局：{0}
+cfe76497	{0}. The borders of several realms have changed.	{0}。数家疆界就此改易。

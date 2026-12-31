@@ -1,0 +1,125 @@
+7075b700	The outcome will be known in two seasons	两季后见分晓
+e54a2129	The Ministers Urge the Throne	群臣劝进
+25ac732a	Our realm holds more land than any other, and the ministers have jointly petitioned for the title of {0}. Envoys have sounded out the other realms: {1}. {2}.	本国据地最广，群臣联名上表，请进称{0}。使者探得四方之意：{1}。{2}。
+6ee1a2bd	{0} will probably refuse to acknowledge it	{0}恐不肯承认
+5a0fbcdc	most are willing to acknowledge it	各家大多愿意承认
+5b99982b	Accept and take the title of {0}	受命，进称{0}
+b2295edd	Rank rises one step, regardless of the usual requirements	位号进一级，不受平日条件所限
+ed85a696	Realms that acknowledge it: Favor +20, eight seasons of truce; small ones may ask to become vassals	承认的各家：好感 +20，停战八季，小国或请称臣
+e8a1b652	Realms that refuse: Wariness +22, and they may form a coalition	不承认的各家：戒心 +22，可能结网共防
+a045234e	Send rich gifts with the news first, then accept	先以厚礼遍告四方，再行受命
+5b1e7f2d	All realms' Favor +15; more will acknowledge it	各家好感 +15，承认者更多
+a03bef0e	Otherwise the same as accepting	其余与受命相同
+531af3e0	Decline the title	辞让不受
+7323a509	Legitimacy +8, Prestige +15	大义 +8，名望 +15
+8fa45f25	All realms' Wariness −12	各家戒心 −12
+ab71bf9f	{0} Asks for Recognition	{0}请承认尊号
+dbe6203d	{0} holds more land than any other realm, and its ruler {1} is about to take the title of {2}. An envoy has come to ask for our congratulations. To acknowledge the title is to accept its seniority, and to refuse is to risk being called to account. {3}.	{0}据地最广，其主{1}将进称{2}，使者已至，请本方遣使称贺。承认即奉其为尊，不承认则须防其问罪。{3}。
+959e669b	Send envoys with congratulations	遣使称贺
+1248624d	Favor +20 with {0}, eight seasons of truce	{0}好感 +20，停战八季
+2761d064	Legitimacy −4; Favor −15 with the realms that refuse	大义 −4，不肯承认的各家好感 −15
+ae40b2c3	Refuse to recognize the title	拒不承认此号
+c741f41f	{0} Favor −20	{0}好感 −20
+d5af2fe6	Legitimacy +5	大义 +5
+2be8b896	A coalition with the others who refuse becomes possible	可与其余不肯承认的各家结网
+ccb6862a	Take the title of {0} as well, in defiance	亦进称{0}，与之抗衡
+f62cb613	Our rank rises one step, regardless of the usual requirements	本方位号进一级，不受平日条件所限
+709b85e5	{0} Favor −35	{0}好感 −35
+82b96b9a	Legitimacy +8; all realms' Wariness of us +8	大义 +8，各家对本方戒心 +8
+19454137	Requires at least twelve commanderies	据有十二郡以上方可
+bfc32053	Our own rank is already settled	本方名分已定
+ba07533b	Make excuses and give no answer	托辞拖延，不置可否
+05498db1	Prestige −5	名望 −5
+e67e81dc	Relations stay as they are	两方关系不变
+5881bbde	The Lords Prepare to Convene	诸侯将会盟
+b89e0a63	Envoys pass constantly between {0}, who plan to meet and march against our realm. The meeting is set for half a year from now, when all will move at once. Two seasons remain to prepare.	近来{0}使者往来不绝，约期会盟，共讨本国。会期定在半年之后，届时各方将同时发兵。尚有两季可作准备。
+4c77af2b	the realms	各家
+500b4a73	Send envoys to win over several of them with rich gifts	分遣使者，厚结其中数家
+8d6562c1	The three most wary realms: Wariness −20, Favor +10	戒心最深的三家：戒心 −20，好感 +10
+d3d79eb0	Return the lands that belonged to {0}	归还{0}故土
+9943021a	Return lands that belonged to others	归还他方故土
+d9b7efa7	Give up {0}	让出{0}
+395a2720	{0}: Wariness falls sharply, and it will not attend	{0}戒心大减，不再赴会
+791afe5b	Legitimacy +4	大义 +4
+6697f152	We hold no lands that belonged to them	本方未占有各方故土
+03d68306	Strike {0} first, before they gather	乘其未集，先攻{0}
+c8bf6618	The first blow	先发制人
+f063a179	War with {0} at once	即刻与{0}开战
+9166b884	Morale of all armies +10; Attack +12% for a year and a half	全军士气 +10，一年半内进攻战力 +12%
+4e3224ec	Legitimacy −4	大义 −4
+598b545c	None of them borders our lands	会盟各家均不接壤
+44e6b602	Drill the army, store grain and wait behind the walls	整军积粮，据城以待
+c916a957	Defense +15% and garrisons +30% for three years	三年内守备战力 +15%，城中守备 +30%
+0167fda1	An Invitation to the Lords' Meeting	邀赴诸侯之会
+158f901a	{0} now holds {1} of the realm’s commanderies. {2} have agreed to meet in half a year and march against it. An envoy has brought a letter asking us to attend and promising a share of the land according to merit.	{0}已据天下{1}。{2}约定半年之后会盟共讨，使者持书来见，请本方赴会，战后论功分地。
+ee749a9a	Accept and attend	应约赴会
+1c11cf8b	On the day of the meeting we join the coalition and march with the others	会盟之日加入包围网，与各方一同出兵
+549ed12b	Favor +10 with all who attend	会盟各方好感 +10
+6c14ea28	Stay away but send grain	不赴会，以粮草相助
+8957f97a	Favor +12 with all who attend, and they raise more troops	会盟各方好感 +12，得以增兵
+7b1aa4f7	Help neither side	两不相助
+c07bc3a5	Favor −5 with all who attend	会盟各方好感 −5
+1063a851	Reveal the date to {0}	将会期告知{0}
+b7207221	Favor +30 with {0}, and a gift of Coin {1}	{0}好感 +30，赠钱 {1}
+c179ec50	Favor −30 with all who attend; the less wary will not dare to come	会盟各方好感 −30，戒心较浅者不敢赴会
+dbb58a77	Legitimacy −3	大义 −3
+60779a39	{0} strikes first, attacking {1}	{0}先行出兵，攻{1}
+3ba8a849	Scorched Earth	坚壁清野
+5b415c49	Kinsmen and Commanders Conspire	宗亲外镇相结
+daa189be	{0} is exchanging letters with the frontier commanders ever more often. The court is divided, and envoys of neighboring states have secretly promised troops. Unless something is done soon, the realm may split in two within half a year.	{0}与外镇将领书信往来日密，朝臣分为两派，邻国使者亦暗中许以援兵。若不早作处置，半年之内国中恐分为二。
+c58891e7	Summon him to the capital to explain himself	召其入都，当面对质
+d1b53e3a	{0}: an apology is made, Legitimacy +6, internal strain −15	{0}把握：其人谢罪，大义 +6，内忧 −15
+69c2da81	On failure the two factions break openly	若失败，两派公开分裂
+3f6600da	Grant a fief to settle the matter	划地分封，以安其心
+7ee2714c	{0} cities form a vassal realm with us as overlord	{0}城立为藩属，奉本国为宗主
+62ae1d2b	Internal strain −20	内忧 −20
+7aa78a5d	The land there is not enough for a fief	其地不足以立藩
+2c4baedd	Reward the ministers richly and reassure them one by one	厚赐群臣，逐一安抚
+da8dcaf1	Loyalty +8 for all officers, internal strain −12	部下忠诚 +8，内忧 −12
+9d321689	The chance of a split is halved	分裂的可能减半
+eaf90258	Let the matter rest	不予过问
+4f33094b	{0}, and the realm will probably split in two	{0}，很可能分为两国
+da7673c1	Strife Looms in {0}	{0}内争将起
+7c513988	The court of {0} is divided. One faction follows {1}, and the other has a candidate of its own. Both have sent secret envoys who offer border cities in return for our troops when the time comes. {2}.	{0}朝臣分为两派，一派奉{1}，一派另有所立。两派均遣密使来见，许以边境城邑，请本方届时出兵相助。{2}。
+9aabb737	Promise to support {0}	许诺扶助{0}
+43e5df04	If the realm splits: about three of its border cities, or claims on the other side's border commanderies if we share no border	若其国分裂：得其边境约三城；不接壤，则得对方边郡的宣称
+4319d59a	War with the other faction follows at once	随即与另一派开战
+a4dd572c	{0} Favor +25	{0}好感 +25
+468bb38a	Promise to support the other faction	许诺扶助另一派
+7a2ea1e5	War with the old ruler follows at once	随即与旧主开战
+79fb9e8b	Promise nothing, and ready the army for the disorder	均不许诺，整军待其自乱
+8d849458	If the realm splits: claims on several of its border commanderies, and Attack +10% for two years	若其国分裂：宣称其边境数郡，两年内进攻战力 +10%
+ea217e46	Stay out of another realm's affairs	不介入他国之事
+6e62e6ec	Prestige +3	名望 +3
+1f2939e3	{0} Comes to Apologize	{0}入都谢罪
+26266999	{0} rode into the capital alone and handed over the letters exchanged with the frontier commanders. The generals involved have each written to ask for pardon, and the neighbors' secret envoys left the country overnight.	{0}单骑入都，交出与外镇往来书信。涉事诸将各自上书请罪，邻国密使连夜离境。
+142e6b4e	{0} Unites and Moves South	{0}合众南下
+5e58a651	The tribes of {0} have chosen {1} as their leader. Their herds move farther south each year, and their vanguard is close to our frontier. Frontier officials report that {2} will be the first to be hit. {3}.	{0}诸部共推{1}为首，牧群逐年南移，前锋已近本方边塞。边吏报告，沿边{2}首当其冲。{3}。
+1d725798	Strengthen the frontier forts and hold the cities	增筑边塞，据守诸城
+bea3033b	No border city is lost; Defense +12% and garrisons +30% for three years	边城不失，三年内守备战力 +12%，城中守备 +30%
+c689e521	War with them when they come	届时与其开战
+80fc7aa5	Grant them yearly gifts and open markets	岁赐财物，许其互市
+1d03065a	Three years of truce; no border city is lost	停战三年，边城不失
+2297d77f	Legitimacy −5	大义 −5
+421a706b	Move the border people inland and give up the outer lands	内徙边民，弃守塞外
+9de491e7	Three years of truce, Manpower +6, Support +4 in all other cities	停战三年，兵源 +6，其余各城民心 +4
+ea938f8b	Prestige −10	名望 −10
+8064107c	There is no border city to give up	边境无城可弃
+5252d439	Arrange for {0} to attack them from the rear	约{0}夹击其后
+730ff258	Arrange for another people to attack them from the rear	约他部夹击其后
+7ca38de9	{0} goes to war with {1}; no border city is lost	{0}与{1}开战，边城不失
+a74adb09	No other people nearby to call on	附近没有可约之部
+1fd7eac0	Holding the Frontier	据塞而守
+44f717d8	{0} gives up {1} and moves the people inland	{0}弃守{1}，内徙其民
+17c599e7	A Small Realm Asks to Submit	小国请求归附
+ff3dc4c8	{0} holds only a few cities between great powers and knows that it can hardly stand alone. Its envoy has brought maps and registers and offers to join its {1} cities to our realm. {2}.	{0}据地不过数城，介于大国之间，自知难以独立。其使者携图籍来见，请举{1}城归附本国。{2}。
+07cdc01e	Accept the registers and absorb the land	受其图籍，并入本国
+21fb339c	Gain about {0} cities	得约{0}城
+7e240092	Neighbors' Wariness rises sharply	四邻戒心大增
+a049682a	Leave the ruler in place and accept vassalage	仍以其主治其地，受其称臣
+51561e7c	{0} becomes a vassal	{0}成为附庸
+4672b328	Neighbors' Wariness rises slightly	四邻戒心略增
+f07038b9	Decline, and urge it to defend itself	辞而不受，劝其自守
+5aff6de2	Legitimacy +3, Prestige +8	大义 +3，名望 +8
+ec17269e	{0} Favor +20	{0}好感 +20
+6e49195d	Neighbors' Wariness −6	四邻戒心 −6

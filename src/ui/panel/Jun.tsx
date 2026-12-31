@@ -16,6 +16,7 @@ import { tip } from '../kit/tip';
 import { junTitle, siteKind, spanOf } from '../kit/words';
 import { ActFn } from '../state/live';
 import { CityHead } from '../scene/City';
+import { Fore } from './Wary';
 import { YieldList } from './yields';
 
 /** 整个郡：郡下各城并列，合计人口、守备和产出。双击地图上任一城打开 */
@@ -54,6 +55,7 @@ export function JunPanel({ st, id, act, onCounty, onFac, onChar, onClose }: { st
             );
           })}
         </div>
+        <Fore st={st} gains={lack.filter((c) => st.facs[c.owner]?.overlord !== me).map((c) => ({ c, from: c.owner }))} how="take" label="攻取全郡" />
         {todo.length > 0 && (
           <button class="bd best jun-go" data-sfx="build" onClick={() => act((s) => { for (const x of todo) enqueue(s, county(s, x.c.id), x.t); })} {...tip({ h: '合郡动工', b: '为各闲置城池安排当前最需要的一项营建。', rows: todo.map((x) => [x.c.name, qName(x.t, x.c), '']) })}>
             <span class="bd-i"><I n="prod" s={18} /></span>

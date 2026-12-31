@@ -35,7 +35,7 @@ f645f11e	Settling the Plan	定计
 cbe62ca2	The council is over. This step can be skipped.	军议已结束，可跳过此步。
 cd6a3545	“Leave it to the general” lets the general choose. “Call off the attack” lifts the siege.	「主将自决」为交由主将选择，「暂且收兵」为解围而去。
 66bd4cb2	The Battle Report	战况
-51a7e45d	After the battle, both plans, their outcome, the course of the fighting and the losses are shown. They can be read again in the season report.	战后列出双方打法、成败、经过与折损。此后可在季报中再次查阅。
+d5f67e8c	After a battle its course is played stage by stage. The generals, their strength, their tactics and the outcome are shown above, and the account is written below. Click the picture to move on to the next stage, or “Skip” to go straight to the result. The battle can be viewed again in the season report.	战后逐段演示经过，上方列出双方主将、兵力、打法与成败，下方为记述。点击画面可进至下一段，「跳过」则直接显示结果。此后可在季报中再次查阅。
 22a2e1f1	Closing the Battle Report	合上战况
 3a952cfb	Click “Close.”	点击「关闭」。
 d704e765	One attack may not take the city. Siege progress builds up with each attack, and the city falls when it is full.	一次进攻未必攻克。围城进度随历次进攻累积，满值即告城破。
@@ -99,8 +99,13 @@ fda0ecaf	Other Measures	其余举措
 3f4f49b6	The figure beside each term is its cost in war score. Demands cannot exceed what has been won. A positive “Will to make peace” means that the other side can still concede. Terms can also be selected one by one.	各条款旁为折算的战争分。所要之数不得超过战果；「罢兵之意」为正，表示对方尚可让步。亦可逐条点选。
 8a04d8a8	Click “Propose treaty.”	点击「提出和约」。
 33d1abee	The line below the terms says whether the other side will agree. A treaty without terms is a white peace, and each side keeps what it holds.	条款之下注明对方是否应允。不附条款者为白和，双方各守现有之地。
-93a7cdcd	Truce and Threat	停战与威胁
-fba379d8	Peace brings a [[truce|truce]] of eight seasons. Taking land and forcing vassalage both add to [[threat|Threat]]. At 40, neighbors ally against the realm. At 60, they may attack while it is occupied elsewhere.	议和后[[truce|停战]]八季。攻取土地与迫人称臣均累积[[threat|威胁]]：达到 40，邻国结盟相抗；达到 60，邻国可能趁隙来攻。
+a00b57d8	Peace brings a [[truce|truce]] of eight seasons, during which neither side can declare war on the other.	议和后[[truce|停战]]八季，期间双方不得再次开战。
+3ea6f239	The Wariness of Others	各方的戒心
+2bcae9f4	Taking land makes the neighbors [[wary|wary]]. The nearer they are and the faster the land is taken, the more it rises. The vertical line marks 50, and those past it may form a coalition.	攻取土地会使四邻生出[[wary|戒心]]，相距越近、取地越急，增加越多。竖线标示五十之处，过线者可能结网。
+e1cf8eee	When three realms reach a Wariness of 50, they may form a [[net|coalition]]: an attack on one brings the others to war. Pausing conquest, sending envoys and returning land can all bring members to leave.	戒心满五十者达三家，即可能结成[[net|包围网]]：攻击其中一方，其余一同应战。暂缓取地、遣使解释、归还故土，均可使各方退出。
+cd9a6cac	Before Taking a City	动手之前
+e8d7cc78	Close the page and click the upper right to open the map modes.	关闭页面，点击右上角，展开地图模式。
+677f8ff8	The “Wariness” mode colors every realm by how wary it is of the player's realm. The panel of another realm's city also shows whose Wariness would rise if the city were taken.	「戒心」模式以颜色标示各方的戒心。点开他方城池，亦可看到攻取此城将使何方戒心增加。
 907df998	Armies and Battle	军队与作战
 88f65543	Troop types, Morale and generals	兵种、士气与主将
 776fd756	Formations, raising, famous corps, merging and refilling	编制、征召、精兵、合兵与补满
@@ -110,3 +115,4 @@ e9b71ae0	Schemes, War and Peace	计策、宣战与议和
 66dea9f4	Just cause, war and demands for surrender	出师之名、宣战与招降
 279af49c	Four schemes and their results	四种计策与季末判定
 5550beb9	War score, war weariness and peace terms	战争分、厌战与和约条款
+63b415c9	Truce, Wariness and coalitions	停战、戒心与包围网

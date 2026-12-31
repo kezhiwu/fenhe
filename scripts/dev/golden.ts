@@ -11,8 +11,10 @@ import { newGame } from '../../src/engine/game/start';
 
 const [scenario = '200', player = 'cao', seed = '7', seasons = '24', who = 'ai'] = process.argv.slice(2).filter((x) => !x.startsWith('--'));
 const aiAll = who === 'ai';
+/** 战报里只给画面看的几样，不算在棋局里 */
+const SHOW = new Set(['acts', 'ranks', 'mark']);
 /** 键的先后不算数，数目和内容才算 */
-const flat = (x: unknown): unknown => (Array.isArray(x) ? x.map(flat) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).filter(([, v]) => v !== undefined).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => [k, flat(v)])) : x);
+const flat = (x: unknown): unknown => (Array.isArray(x) ? x.map(flat) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).filter(([k, v]) => v !== undefined && !('story' in x && SHOW.has(k))).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => [k, flat(v)])) : x);
 /** 存档版本号不算数（写成 6，与旧基准对得上） */
 const mark = (st: GameState) => createHash('sha1').update(JSON.stringify(flat({ ...st, version: 6 }))).digest('hex').slice(0, 12);
 let salt = Number(seed);

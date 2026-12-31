@@ -48,7 +48,9 @@ function fixGroup(el: Element) {
     const zh = source(t);
     // 夹在两个链接之间的顿号、逗号：英文里后面要空一格
     if (!hasCJK(zh)) { if (orig.has(t) || FWP.test(zh)) { const e = punctOnly(zh); put(t, zh, /^[,;]$/.test(e.trim()) && kids[i + 1] ? e.trim() + ' ' : e); } return; }
-    const prev = kids[i - 1], next = kids[i + 1];
+    // 挨着的那一个（空的文字节点不算）
+    const near = (d: number) => { for (let j = i + d; kids[j]; j += d) if (kids[j].textContent) return kids[j]; return undefined; };
+    const prev = near(-1), next = near(1);
     // 数目后面跟着的“人”：麾下 5 人 → 5，可征 18,000 人 → 18,000 men
     const cnt = /^\s*人/.test(zh) && (prev?.textContent ?? '').trim().match(/([\d,]+)$/);
     let en = cnt ? ((cnt[1].length > 3 ? 'men' : '') + tr(zh.replace(/^\s*人/, ''))).trim() : tr(zh).trim();

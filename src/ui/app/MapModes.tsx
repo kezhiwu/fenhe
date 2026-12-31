@@ -12,6 +12,7 @@ const MODES: Record<MapMode, { icon: string; name: string; key: [color: string, 
   pop: { icon: 'pop', name: '人口', key: [['#F1E8D2', '人少'], ['#7E5A3A', '人多']] },
   order: { icon: 'order', name: '民心', key: [['#B8483A', '民心低'], ['#6F9A5A', '民心高']] },
   diplo: { icon: 'ally', name: '外交', key: [['#D88B7C', '交战'], ['#9DBB86', '同盟'], ['#C9C2B0', '停战']] },
+  wary: { icon: 'eye', name: '戒心', key: [['#E6DCC4', '无戒心'], ['#D08A4A', '戒心渐深'], ['#BC4C3C', '已满五十'], ['#7A241C', '已结网共防本方']] },
   supply: { icon: 'cart', name: '补给', key: [['#4F7A3E', '粮足（可养营数多）'], ['#B8483A', '驻军缺粮'], ['#9A7A52', '粮道被劫']] },
   trade: { icon: 'trade', name: '商路', key: [...GOOD_IDS.map((g): [string, string] => [GOODS[g].color, GOODS[g].name]), ['#C9A13B', '本方商路'], ['#A8322A', '奇观']] },
 };

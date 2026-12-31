@@ -3,11 +3,12 @@ import { TRAITS } from '../../data/abroad/traits';
 import { isFar, strange } from '../../data/tribes';
 import { SEMI } from '../../i18n/lang';
 import { armiesOf } from '../../engine/core/armies';
-import { PEACE, RULES } from '../../engine/core/rules';
+import { RULES } from '../../engine/core/rules';
 import type { Faction, GameState, PeaceTerm } from '../../engine/core/types';
 import { hz, men, q, sgn, tx } from '../../engine/core/units';
 import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, rel, scoreOf, size } from '../../engine/core/util';
 import { apart, borders, isTribe, power, rankTitle } from '../../engine/world/facts';
+import { strainTip } from './Strain';
 import { heirCandidates } from '../../engine/world/family';
 import { friendly, roughBatt } from '../../engine/world/fog';
 import { modsText } from '../../engine/world/mods';
@@ -16,6 +17,8 @@ import { COURT, kinAcceptance, marryHouses } from '../../engine/people/court';
 import { annex, annexReqs, breakFree, makeVassal, vassalAcceptance } from '../../engine/people/life';
 import { allyAcceptance, breakAlliance, callToArms, canDeclare, casusBelli, declareWar, gift, makeAlliance, peaceAcceptance, peaceWill } from '../../engine/realm/diplo';
 import { campaignCost, launch, whyCampaign } from '../../engine/realm/grand';
+import { jointWar } from '../../engine/world/wary';
+import { STRAIN } from '../../engine/realm/strain';
 import { applyTerms, demandTerms, hasTerm, TERM_NAME, termCost, termsAcceptance, termsFrom, termText } from '../../engine/realm/peace';
 import { capitalOf } from '../art/cityart';
 import { Face } from '../kit/Face';
@@ -25,6 +28,7 @@ import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
 import { CityHead } from '../scene/City';
 import { ForeignBox, GuestActs, SummonActs, TribeBox } from './FacActs';
+import { Fore, foreRows, WaryBox } from './Wary';
 import { useState } from 'preact/hooks';
 
 export function FacPanel({ st, f, act, onCounty, onLook, onChar, onClose }: { st: GameState; f: string; act: ActFn; onCounty: (id: string) => void; onLook: (id: string) => void; onChar: (id: string) => void; onClose: () => void }) {
@@ -64,7 +68,7 @@ export function FacPanel({ st, f, act, onCounty, onLook, onChar, onClose }: { st
           <Y n="county" v={cs.length} t="county" /><Y n="pop" v={q('pop', cs.reduce((s, c) => s + c.pop, 0))} t="pop" /><Y n="shield" v={known ? men(batt) : roughBatt(batt)} t={known ? { h: '兵力', s: `${men(batt)}人` } : { h: '兵力', s: `斥候估计${roughBatt(batt)}`, g: 'fog' }} />
           <Y n="prestige" v={q('prestige', F.prestige)} t="prestige" /><Y n="legit" v={q('legit', F.legit)} t="legit" /><Y n="sci" v={F.techs.length} t={{ h: '已得方略', s: `${F.techs.length} 项`, g: 'tech' }} />
         </div>
-        {!remote && <div class="statrow"><Y n="grain" v={q('grain', F.grain)} t="grain" /><Y n="coin" v={q('coin', F.coin)} t="coin" /><Y n="iron" v={q('iron', F.iron)} t="iron" /><Y n="horse" v={q('horse', F.horse)} t="horse" /><span class="y" {...tip('exhaustion')}>厌战 {Math.round(F.exhaustion)}</span>{(F.threat ?? 0) >= 1 && <span class={'y' + ((F.threat ?? 0) >= PEACE.coalitionThreat ? ' bad' : '')} {...tip('threat')}><I n="war" s={12} />威胁 {Math.round(F.threat ?? 0)}</span>}</div>}
+        {!remote && <div class="statrow"><Y n="grain" v={q('grain', F.grain)} t="grain" /><Y n="coin" v={q('coin', F.coin)} t="coin" /><Y n="iron" v={q('iron', F.iron)} t="iron" /><Y n="horse" v={q('horse', F.horse)} t="horse" /><span class="y" {...tip('exhaustion')}>厌战 {Math.round(F.exhaustion)}</span>{(F.strain ?? 0) >= 1 && <span class={'y' + (F.strain! >= STRAIN.heed ? ' bad' : '')} {...tip(strainTip(st, f))}>内忧 {Math.round(F.strain!)}</span>}</div>}
         <div class="statrow">
           {st.flags.emperor === f && <span class="y good" {...tip('emperor')}><I n="legit" s={12} />天子在此</span>}
           {F.guest && <span class="y" {...tip('guest')}>客居<a onClick={() => onCounty(st.facs[F.guest!.host].capital)}>{facName(st, F.guest.host)}</a> · 宾主之谊 {Math.round(F.guest.trust)}</span>}
@@ -85,6 +89,7 @@ export function FacPanel({ st, f, act, onCounty, onLook, onChar, onClose }: { st
           </div>
         )}
         {!self && r.war && deal && <PeaceDeal st={st} f={f} deal={deal} setDeal={setDeal} onDone={(terms) => { act((s) => applyTerms(s, me, f, terms)); setDeal(null); }} />}
+        {!self && F.alive && !remote && <WaryBox st={st} f={f} act={act} />}
         {!self && F.alive && strange(me, f) && !r.war && <ForeignBox st={st} f={f} act={act} onLook={onLook} />}
         {!self && F.alive && isTribe(f) && !isFar(f) && !r.war && <TribeBox st={st} f={f} act={act} />}
         {!self && F.alive && !remote && (
@@ -97,9 +102,9 @@ export function FacPanel({ st, f, act, onCounty, onLook, onChar, onClose }: { st
             {r.ally && <Act icon="close" label="断盟" cost={<><I n="prestige" s={10} />−{q('prestige', 10)}</>} tip={{ h: '断盟', b: '名望受损，对方好感 −40。' }} onClick={() => act((s) => breakAlliance(s, me, f))} />}
             <Act icon="gift" label="赠礼" cost={<><I n="coin" s={10} />{q('coin', RULES.giftCoin)}</>} why={st.facs[me].coin < RULES.giftCoin ? '钱不足' : null} tip="gift" onClick={() => act((s) => { gift(s, me, f); })} />
             {ka && <Act brush icon="order" label="联姻" cost={<><I n="coin" s={10} />{q('coin', COURT.kin.coin)}</>} why={st.facs[me].coin < COURT.kin.coin ? '钱不足' : ka.ok ? null : ka.why} tip="kin" onClick={() => act((s) => marryHouses(s, me, f))} />}
-            {va && !abroad && <Act icon="county" label="劝其归附" why={va.ok ? null : va.why} tip={{ g: 'vassal', ok: va.ok ? [va.why] : undefined }} onClick={() => act((s) => makeVassal(s, me, f))} />}
+            {va && !abroad && <Act icon="county" label="劝其归附" why={va.ok ? null : va.why} tip={{ g: 'vassal', ok: va.ok ? [va.why] : undefined, rows: foreRows(st, f, 'vassal') }} onClick={() => act((s) => makeVassal(s, me, f))} />}
             {!abroad && !isTribe(f) && !isTribe(me) && !F.court && F.overlord !== me && <SummonActs st={st} f={f} act={act} />}
-            {F.overlord === me && <Act brush icon="merge" label="吞并" cost={<><I n="prestige" s={10} />{q('prestige', 30)}</>} why={ar} tip="annex" onClick={() => act((s) => annex(s, me, f))} />}
+            {F.overlord === me && <Act brush icon="merge" label="吞并" cost={<><I n="prestige" s={10} />{q('prestige', 30)}</>} why={ar} tip={{ g: 'annex', rows: foreRows(st, f, 'annex') }} onClick={() => act((s) => annex(s, me, f))} />}
             {!abroad && <GuestActs st={st} f={f} act={act} />}
             {st.facs[me].overlord === f && !st.facs[me].guest && <Act icon="war" label="自立" tip={{ h: '举兵自立', b: '与宗主开战，摆脱附庸身份。' }} onClick={() => act((s) => breakFree(s, me))} />}
             {r.ally && enemiesOf(st, me).filter((e) => !atWar(st, f, e)).map((e) => (
@@ -142,12 +147,14 @@ function PeaceDeal({ st, f, deal, setDeal, onDone }: { st: GameState; f: string;
   return (
     <div class="pact">
       <div class="sub-h" {...tip({ h: '和约', b: '各条款旁的数字为折算的[[warscore|战争分]]。“罢兵之意”为正时，表示对方仍可让步的数额。', g: 'peace' })}><I n="peace" s={12} />和约 <small class="muted">罢兵之意 {sgn(will)}</small></div>
+      {jointWar(st, me, f) && <span class="info">对方已与各方约定不单独议和，罢兵之意 −25</span>}
       <div class="pact-col"><span class="lbl">要{facName(st, f)}让出</span>{take.length ? take.map((t) => chip(t, me)) : <span class="muted">无</span>}</div>
       <div class="pact-col"><span class="lbl">本方让出</span>{give.length ? give.map((t) => chip(t, f)) : <span class="muted">无</span>}</div>
       <div class="pact-sum">
         {deal.length ? deal.map((t) => tx(termText(st, t, t.by === me ? f : me))).join(SEMI) : '白和：各守现有地盘'}
         <b class={acc.ok ? 'good' : 'bad'}>{acc.why}</b>
       </div>
+      <Fore st={st} gains={deal.flatMap((t) => (t.k === 'cede' && t.by === f ? [{ c: county(st, t.c), from: f }] : []))} how="cede" label="割地引起戒心" />
       <div class="acts2">
         <button class="mini" onClick={suggest}>按对方底线拟定</button>
         <button class="mini" disabled={!acc.ok} data-sfx="choose" onClick={() => onDone(deal)}>{deal.length ? '提出和约' : '提出白和'}</button>

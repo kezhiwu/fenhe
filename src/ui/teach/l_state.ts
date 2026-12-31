@@ -27,7 +27,7 @@ const FRIEND: Step[] = [
   { t: '遣使通好', in: `fac:${O}`, at: '.side .tribe [data-act="flag"]', done: () => !!find('.envoys'), op: '点击「遣使通好」。', b: '[[envoy|使团]]逐站行进，往返需时数季。路程越远，渡海与途经敌境越多，归途风险越高。通使之后方可[[mart|通商]]与[[fief|册封]]。' },
   { t: '选定使者', in: `fac:${O}`, at: '.envoys .chip', way: () => (find('.envoys') ? null : { at: '.side .tribe [data-act="flag"]', op: '点击「遣使通好」。' }), done: (v) => !!tripTo(v.st, v.F.id, O), op: '点击列出的第一人。', b: '无职务的人物方可出使，谋略与政事较高者胜算较高；无人可派时，由译长前往。出使期间不得领兵或任官。' },
   { t: '推进至季末', in: 'map', run: true, at: '.ck-go', mark: (v) => v.st.turn, done: (v) => v.st.turn > (v.m as number), op: '点击「推进」，直至季末。', b: '招抚于季末判定。使团与借来之兵均显示于地图。' },
-  { t: '代郡归附', in: 'map', keep: true, at: `[data-town="${D}"]`, look: D, done: at(D), op: '点击地图上的代郡。', b: '代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不累积[[threat|威胁]]。' },
+  { t: '代郡归附', in: 'map', keep: true, at: `[data-town="${D}"]`, look: D, done: at(D), op: '点击地图上的代郡。', b: '代郡已归附本方。招抚所得之城[[order|民心]]较低，宜[[relief|赈济]]并委任太守。招抚不引起四邻的[[wary|戒心]]。' },
 ];
 
 const chosen = (id: string) => () => !!find(`.tn.sel[data-id="${id}"]`);

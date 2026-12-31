@@ -1,0 +1,49 @@
+/* 刘海、圆角、底部横条：地图、底图、遮罩铺到屏幕边，字和按钮留在 .stage（安全区）里。
+   --pt --pr --pb --pl 是舞台四边到屏幕边的距离，写成负数（app/App.tsx 给的）；没有刘海时都是 0。
+   新添一层铺满的东西，先看它属于下面哪一类。 */
+.viewport { overflow: hidden; }
+.stage { overflow: visible; }
+
+/* 画面：自己铺出去，里面的字往回收 */
+.mapwrap { left: var(--pl); right: var(--pr); bottom: var(--pb); }
+.city-full, .grand, .pause.end-first { inset: var(--pt) var(--pr) var(--pb) var(--pl); }
+.cstage { inset: 36px var(--pr) var(--pb) var(--pl); }
+.ts-bg, .ink-scene, .city-back { inset: var(--pt) auto auto var(--pl); width: calc(100% - var(--pl) - var(--pr)); height: calc(100% - var(--pt) - var(--pb)); }
+.cstage-h { left: calc(12px - var(--pl)); }
+.cstage > .x { right: calc(10px - var(--pr)); }
+.cstage-c { right: calc(10px - var(--pr)); bottom: calc(96px - var(--pb)); }
+.cstage-c.l { left: calc(12px - var(--pl)); bottom: calc(10px - var(--pb)); }
+.city-full .x { top: calc(10px - var(--pt)); right: calc(10px - var(--pr)); }
+.city-full .city-cap { left: calc(18px - var(--pl)); bottom: calc(16px - var(--pb)); }
+.city-full .scn-cap { right: calc(18px - var(--pr)); bottom: calc(10px - var(--pb)); }
+.grand .rim { inset: calc(9px - var(--pt)) calc(9px - var(--pr)) calc(9px - var(--pb)) calc(9px - var(--pl)); }
+.grand .big { left: calc(60px - var(--pl)); right: calc(60px - var(--pr)); bottom: calc(24px - var(--pb)); }
+.ef-t { padding: 90px calc(26px - var(--pr)) calc(22px - var(--pb)) calc(26px - var(--pl)); }
+
+/* 整页的纸：四周补上同一个颜色 */
+.menu, .pause, .lessons, .tp { box-shadow: 0 0 0 100vmax #EFE6D2; }
+
+/* 任务书：树铺到边，页眉和左下的钮收回来 */
+.tp-h { margin-inline: var(--pl) var(--pr); padding-left: calc(10px - var(--pl)); padding-right: calc(0px - var(--pr)); }
+.tp-b { margin: 0 var(--pr) var(--pb) var(--pl); }
+.tp-tools { left: calc(8px - var(--pl)); bottom: calc(8px - var(--pb)); }
+.tp-now { left: calc(8px - var(--pl)); bottom: calc(58px - var(--pb)); }
+.tp-p { width: calc(282px - var(--pr)); padding-right: calc(0px - var(--pr)); padding-bottom: calc(0px - var(--pb)); }
+
+/* 从上滚到下的单子：一直铺到屏幕底，末尾多留一截 */
+.lessons { bottom: var(--pb); }
+.les-body { padding-bottom: calc(12px - var(--pb)); }
+
+/* 遮罩：四周补上同一层暗；顶栏下面的那几张不往上补 */
+.modal-back { --veil: rgba(30,26,22,.45); background: var(--veil); box-shadow: 0 0 0 100vmax var(--veil); }
+.coach-back { box-shadow: 0 0 0 100vmax rgba(30,26,22,.34); }
+.sheet-back { box-shadow: 0 0 0 100vmax rgba(30,26,22,.26); clip-path: inset(0 -100vmax -100vmax); }
+.modal-back:has(> .report.season) { --veil: rgba(30,26,22,.12); background: var(--veil); clip-path: inset(0 -100vmax -100vmax); }
+
+/* 贴边的条和栏：往屏幕边再接一块同色的 */
+.top { background: #F5EEDD; }
+.top::before { content: ''; position: absolute; z-index: -1; inset: var(--pt) var(--pr) 0 var(--pl); background: #F5EEDD; box-shadow: inherit; }
+.side { bottom: var(--pb); box-shadow: calc(0px - var(--pr)) 0 #F6EFDF, -4px 0 14px rgba(30,26,22,.14); }
+.side-b { padding-bottom: calc(14px - var(--pb)); }
+.outline-drawer { bottom: var(--pb); padding-bottom: calc(60px - var(--pb)); box-shadow: var(--pl) 0 #F5EEDD, 3px 0 10px rgba(30,26,22,.12); }
+.outline-drawer.closed { transform: translateX(calc(-196px + var(--pl))); }

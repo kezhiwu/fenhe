@@ -276,7 +276,6 @@ ff67273d	The Eastern Coalition	关东会盟
 0fd40ca4	Favor +20 with the eastern lords	与关东诸侯好感 +20
 922d2ba6	Merit won against Dong Zhuo will be rewarded later	讨董有功者，日后论功受赏
 d9ba0704	Take no part and await developments	按兵不动，静观其变
-2297d77f	Legitimacy −5	大义 −5
 d52c0f50	Grain +60	粮 +60
 b45308f5	Secretly accept Dong Zhuo's seal and offend neither side	暗受董卓印绶，两不开罪
 2ced739b	Coin +150, Favor with Dong Zhuo +40	钱 +150，与董卓好感 +40

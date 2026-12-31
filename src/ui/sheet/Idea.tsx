@@ -34,10 +34,12 @@ export function IdeaSheet({ st, act }: { st: GameState; act: ActFn }) {
           return (
             <div key={i} class={'islot on ' + g.cat + (groupDone(F, gid) ? ' full' : '')}>
               <div class="is-h"><I n={g.icon} s={13} />{g.name}<Pips n={n} max={g.ideas.length} /></div>
-              {g.ideas.map((d, j) => <div key={j} class={'is-i' + (j < n ? ' got' : '')}>{j < n ? <I n="check" s={9} /> : <span class="dot" />}{d.name}<small>{modsText(d.mods)}</small></div>)}
+              {g.ideas.map((d, j) => <div key={j} class={'is-i' + (j < n ? ' got' : '')}>{j < n ? <I n="check" s={9} /> : <span class="dot" />}<span class="is-n">{d.name}</span><small>{modsText(d.mods)}</small></div>)}
               <div class={'is-d' + (groupDone(F, gid) ? ' got' : '')}>学成：{modsText(g.done)}</div>
-              {!groupDone(F, gid) && <button class="mini" disabled={!!why} onClick={() => act((s) => { buyIdea(s, s.facs[me], gid); })} {...tip({ h: g.ideas[n].name, s: modsText(g.ideas[n].mods), why: why ? [why] : undefined })}>学「{g.ideas[n].name}」<I n="sci" s={9} />{q('sci', k)}</button>}
-              <button class="mini ghost" onClick={() => { if (n === 0 || sure === gid) act((s) => dropGroup(s.facs[me], gid)); setSure(n === 0 || sure === gid ? null : gid); }} {...tip({ h: '撤下', b: '该组已学理念作废。' })}>{sure === gid ? '确认撤下' : '撤下'}</button>
+              <div class="is-acts">
+                {!groupDone(F, gid) && <button class="mini" disabled={!!why} onClick={() => act((s) => { buyIdea(s, s.facs[me], gid); })} {...tip({ h: g.ideas[n].name, s: modsText(g.ideas[n].mods), why: why ? [why] : undefined })}>学「{g.ideas[n].name}」<I n="sci" s={9} />{q('sci', k)}</button>}
+                <button class="mini ghost" onClick={() => { if (n === 0 || sure === gid) act((s) => dropGroup(s.facs[me], gid)); setSure(n === 0 || sure === gid ? null : gid); }} {...tip({ h: '撤下', b: '该组已学理念作废。' })}>{sure === gid ? '确认撤下' : '撤下'}</button>
+              </div>
             </div>
           );
         })}

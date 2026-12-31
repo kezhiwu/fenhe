@@ -1,0 +1,60 @@
+3708d1b4	{0} Breaks Away	{0}据地自立
+05698885	{0} {1} cities have followed and no longer take our orders.	{0}{1}城随之归附，不再接受本国号令。
+1548fe02	The Court Debates Granting Fiefs	群臣议分封
+8068b798	Our direct rule now covers {0} of the realm’s commanderies. Letters to distant cities take months each way, and orders often arrive too late. The ministers propose granting several of these cities to a kinsman or a senior general, who would hold them as a vassal, to lighten the burden of direct rule.	本国直辖之地已及天下{0}，边远各城文书往返动辄数月，政令常不能及时施行。朝臣建议划出远方数城，分封宗亲或大将镇守，奉本国为宗主，以减轻直辖之累。
+8f46c8aa	Grant {1} to {0}	封{0}于{1}
+972b3dce	{0} cities form a vassal realm that marches with us in war	{0}城立为藩属，战时随本国出兵
+72cc6b2c	Coin −{0}, Legitimacy +{1}	钱 −{0}，大义 +{1}
+5230da70	Less land under direct rule, and internal strain eases	直辖减少，内忧随之消退
+f441de51	Keep the cities under direct rule	仍由本国直辖
+926cefab	Internal strain does not ease	内忧不减
+2c663347	A Distant Commandery Withholds Taxes	远郡截留赋税
+3e4db2d8	{0} has written that the road is long and the people poor, and asks to be excused this year's taxes. An inquiry finds the local treasury full and two seasons' dues withheld. Neighboring cities are inclined to do the same.	{0}上书称道远民贫，请免本年赋税。据查，当地府库充实，应缴钱粮已截留两季，邻近各城亦有仿效之意。
+7544d09e	Grant the request and lower the taxes for a year	准其所请，减赋一年
+62804fb2	Support +10 there and in neighboring cities	当地及邻近各城民心 +10
+9af47623	Internal strain −10	内忧 −10
+64aae13b	Send troops to inspect the treasury	遣兵清查府库
+b90814d9	{0}: Coin +{1}, internal strain −12, local Support −8	{0}把握：钱 +{1}，内忧 −12，当地民心 −8
+40570d5c	On failure the place rises in revolt	若失败，当地起兵抗命
+03110c95	Recall {0} and appoint another administrator	召{0}还朝，另委守臣
+210b326a	Appoint an administrator to take over	另委守臣前往接管
+eb82484d	Internal strain −6	内忧 −6
+2f0a87dd	{0}: Loyalty −10, relieved of office	{0}忠诚 −10，解除职事
+e5527987	Local Support −4	当地民心 −4
+d206de23	Take no action for now	暂不追究
+faba333e	Internal strain +8	内忧 +8
+452c4c24	{0} holds {1} in defiance	{0}据{1}抗命
+3fa152d7	{0} Rises in Defiance	{0}起兵抗命
+35686fce	Before the inspectors' troops could enter, {0} shut the gates and wrote to the neighboring cities that the inspection was a pretext to take their posts. {1} cities have followed.	使者所带兵马尚未入城，{0}已闭城拒守，并传书邻近各城，称清查府库意在夺其守土。{1}城随之归附。
+b9f62c1f	A General Beyond Control	大将渐不可制
+89a0c36f	{0}, who commands at {1}, has lately been raising a private force, appointing officials and reporting matters only after acting. The ministers believe that if this goes on, about {2} cities in that quarter may be lost to the realm.	{0}镇守{1}，近来自募部曲，自署属吏，凡事先行后报。朝臣认为，若任其发展，该方约{2}城恐不复为本国所有。
+f9af4c3e	the frontier	边地
+faf2a5ff	Recall the general and take back the command	召其还朝，收回兵权
+6c06ae40	{0}: the command is surrendered, internal strain −16	{0}把握：其人交出兵权，内忧 −16
+791c8493	On failure the general breaks away with about {0} cities	若失败，其人据约{0}城自立
+21bf14a2	Reward the general richly and assign greater duties	厚加赏赐，委以重任
+c360b80a	Internal strain −8	内忧 −8
+96f8ba70	Grant the land as a fief	封以其地，立为藩属
+c9ed2371	Internal strain −18	内忧 −18
+5fd1ac57	March against the general first	先行发兵讨伐
+ed966b74	The realm splits: about {0} cities are lost, and war follows at once	国中分裂，失约{0}城，随即开战
+19ec8101	Internal strain −25	内忧 −25
+546ab612	{0} Returns to Court	{0}还朝
+ae943a32	{0} has handed back the seal of command and returned to the capital with the envoy. Another general will be appointed to lead the troops.	{0}交还印信，随使者返回都城。所部兵马由本国另行委派将领统辖。
+6724dc78	{0} refused to return, detained the envoy and has broken away with the army.	{0}拒不还朝，扣留使者，举兵自立。
+7c398f65	A Frontier Command Breaks Away	边镇据地自立
+b8b368ea	{0} has assembled an army and taken an oath at {1}. {2} cities have followed, cut off all correspondence and begun to collect their own taxes. The declaration states that the realm is too wide, that its orders no longer carry, and that each region must look to itself.	{0}在{1}聚众誓师，{2}城随之归附，断绝往来文书，自行征收赋税。其通告称，本国疆域过广，号令不行，各方只能自保。
+ff80aae8	{0} planned a rising at {1}, but the troops dispersed beforehand, and the plotter has abandoned the post and fled.	{0}在{1}谋划起兵，部众先行离散，其人弃职出逃。
+f977d142	Send an envoy and offer vassal status	遣使招抚，许以藩属
+50fd9c0e	{0}: the fighting stops, and we are accepted as overlord	{0}把握：罢兵，奉本国为宗主
+b213b468	On failure the war goes on, Prestige −5	若失败，战事照旧，名望 −5
+8b97223c	Recognize the new realm	承认其自立
+a0475db3	Both sides stop fighting; eight seasons of truce	双方罢兵，停战八季
+352eb76d	Legitimacy −8, Loyalty −3 for all officers	大义 −8，部下忠诚 −3
+49166c67	Take in the troops	收其部众
+81b2828d	Prestige +3, internal strain −10	名望 +3，内忧 −10
+207bb831	{0} Comes to Terms	{0}受抚
+94096939	{0} has accepted a title, resumed tribute and keeps the land.	{0}接受封号，恢复入贡，仍领其地。
+7862450e	{0} becomes our vassal	{0}成为本国附庸
+a70ecd19	The Offer Is Refused	招抚未成
+63b13eec	{0} received the envoy well but refused the title, and the garrisons on the border remain.	{0}款待使者，但拒绝接受封号，边境守军未撤。

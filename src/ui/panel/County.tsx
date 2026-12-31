@@ -28,6 +28,7 @@ import { ActFn } from '../state/live';
 import { CityHead } from '../scene/City';
 import { CityScene, CityStage, type Mark } from '../scene/CityScene';
 import { WooBox } from './FacActs';
+import { Fore } from './Wary';
 import { YieldList } from './yields';
 import { useState } from 'preact/hooks';
 
@@ -90,7 +91,7 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
         {c.owner === 'none' && <WooBox st={st} c={c} act={act} />}
         <div class="farm-box">
           <CityScene st={st} c={c} sel={tile} worked={o.worked} marks={marks} onSel={setTile} pause={big} />
-          <button class="mini into" onClick={() => { setBig(true); setIn(null); }} {...tip({ h: '入城', b: '全屏查看此城，点击地块即可动工。' })}><I n="eye" s={12} />入城</button>
+          <button class="mini into" aria-label="入城" onClick={() => { setBig(true); setIn(null); }} {...tip({ h: '入城', b: '全屏查看此城，点击地块即可动工。' })}><I n="eye" s={12} /><span>入城</span></button>
           <div class="farm-y" {...tip({ h: '每月净得', b: '已扣除人口食用，月底结算。' })}><small>每月</small><YieldList y={yNet} sign /></div>
         </div>
         {big && (
@@ -150,6 +151,7 @@ export function CountyPanel({ st, id, act, onFac, onArmy, onCounty, onJun, onClo
             {gov && <span class="info">太守 {gov.name}（政 {gov.pol}）</span>}
           </div>
         )}
+        {!mine && st.facs[c.owner]?.overlord !== me && <Fore st={st} gains={[{ c, from: c.owner }]} how="take" label="攻取此城" />}
         {fogged && <div class="info" {...tip('fog')}><I n="eye" s={11} /> 斥候未至，驻军不明</div>}
         {here.length > 0 && (
           <div class="herearmies">

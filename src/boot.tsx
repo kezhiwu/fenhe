@@ -8,6 +8,9 @@ import { App } from './ui/app/App';
 import './ui/css/style.css';
 import './ui/css/tree.css';
 import './ui/css/teach.css';
+import './ui/css/battle.css';
+import './ui/css/edge.css';
+import './ui/css/phone.css';
 import './ui/app/fonts';
 
 document.documentElement.lang = EN ? 'en' : 'zh-CN';

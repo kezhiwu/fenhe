@@ -8,9 +8,10 @@ import type { Character, FacId, GameState } from '../core/types';
 import { cheng } from '../core/units';
 import { atWar, char, countiesOf, county, enemiesOf, facName, log, rand, rel, tale, yearOf } from '../core/util';
 import { alive, type EventDef, hurtPct, largest, makeWar, ruledBy, tellWorld } from '../world/evkit';
-import { fiefOf, isTribe, metList } from '../world/facts';
+import { borders, fiefOf, isTribe, metList } from '../world/facts';
 import { addBuff } from '../world/mods';
 import { vacate } from '../world/staff';
+import { sway } from '../world/wary';
 import { genChar, kill } from '../people/life';
 import { makeFaction, spawnArmy, transfer } from '../realm/factions';
 import { contact, enfeoff, flagHas, flagTake, met, tripTo } from '../realm/foreign';
@@ -469,7 +470,7 @@ export const FOREIGN_TALES: EventDef[] = [
         title: '重译来朝', portrait: lordOf(st, f), data: { n: L.length },
         body: `正旦朝会，${L.slice(0, 5).map((t) => facName(st, t)).join('、')}的使者同日入朝，须经数重翻译方能相通。永元以后，未有诸国使节同至之例。`,
         options: [
-          { id: 'bing', label: '陈列仪仗，大会诸国', effects: ['钱 −100', '名望 +16，诸国好感 +8', '邻国戒惧，威胁 +6'], disabled: poor(st, f, 100) },
+          { id: 'bing', label: '陈列仪仗，大会诸国', effects: ['钱 −100', '名望 +16，诸国好感 +8', '四邻戒心 +6'], disabled: poor(st, f, 100) },
           { id: 'shi', label: '开市三日', effects: ['钱 −40', '诸国好感 +15，八季内钱 +5%'], disabled: poor(st, f, 40) },
           { id: 'jian', label: '从简接待，各赐束帛送还', effects: ['大义 +8', '诸国好感 +5'] },
         ],
@@ -478,7 +479,7 @@ export const FOREIGN_TALES: EventDef[] = [
     apply: (st, f, opt) => {
       const F = st.facs[f], up = opt === 'bing' ? 8 : opt === 'shi' ? 15 : 5;
       for (const t of metList(st, f)) like(st, f, t, up);
-      if (opt === 'bing') { F.coin -= 100; F.prestige += 16; F.threat = (F.threat ?? 0) + 6; }
+      if (opt === 'bing') { F.coin -= 100; F.prestige += 16; for (const o of Object.keys(st.facs)) if (o !== f && borders(st, f, o)) sway(st, f, o, 6); }
       else if (opt === 'shi') { F.coin -= 40; addBuff(st, F, 'fx_laichao', '诸国互市', { coin: 0.05 }, 8); }
       else F.legit = Math.min(100, F.legit + 8);
       if (f !== st.player) tellWorld(st, '重译来朝', `${F.name}正旦朝会，外国使者数国同至。`, lordOf(st, f), [], false);

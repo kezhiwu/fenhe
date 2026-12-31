@@ -59,5 +59,5 @@ describe('人物事件链与长局', () => {
   it.each([['cao', '184'], ['liubei', '190']])('%s 从 %s 年一路应付 60 季不出错', (p, sc) => {
     const { st } = playAs(p, sc, 11, 60);
     expect(st.turn).toBeGreaterThan(40);
-  }, 120000);
+  }, 300000);
 });

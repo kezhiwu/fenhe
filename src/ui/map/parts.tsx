@@ -5,7 +5,7 @@ import { county } from '../../engine/core/util';
 import { P } from '../../engine/world/map';
 import { f1 } from './geo';
 
-export type MapMode = 'owner' | 'dev' | 'order' | 'pop' | 'diplo' | 'supply' | 'trade';
+export type MapMode = 'owner' | 'dev' | 'order' | 'pop' | 'diplo' | 'wary' | 'supply' | 'trade';
 /** jun：选中整个郡，id 是郡治 */
 export type Sel = { kind: 'county' | 'jun' | 'army' | 'fac'; id: string } | null;
 

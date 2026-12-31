@@ -1,11 +1,12 @@
 // 议和条款（参考欧陆风云的战争分数换要求）：割郡、赔款、称臣、质子、断盟。
-// 条款按战争分计价；一方肯让多少，看它的罢兵意愿（peaceWill）。扩张会积累“威胁”，邻国戒惧、合纵。
+// 条款按战争分计价；一方肯让多少，看它的罢兵意愿（peaceWill）。割来的地、收来的附庸，同样招来四邻的戒心。
 import { PEACE as P } from '../core/rules';
 import type { County, FacId, GameState, PeaceTerm } from '../core/types';
 import { alliesOf, char, countiesOf, county, facName, log, rel, scoreOf } from '../core/util';
 import { power } from '../world/facts';
 import { heirCandidates } from '../world/family';
 import { neighbors } from '../world/map';
+import { alarm } from '../world/wary';
 import { makeVassal } from '../people/life';
 import { breakAlliance, makePeace, peaceWill } from './diplo';
 import { transfer } from './factions';
@@ -96,9 +97,9 @@ export function applyTerms(st: GameState, a: FacId, b: FacId, terms: PeaceTerm[]
       const c = county(st, t.c);
       if (c.owner !== t.by) continue;
       const core = c.core;
+      alarm(st, to, [{ c, from: t.by }], 'cede');
       transfer(st, c.id, to);
       if (core !== to) c.core = core; // 割来的地不是故土，原主记着
-      T.threat = (T.threat ?? 0) + (c.kind === 'seat' ? P.threatSeat : P.threatSite) * P.threatCede;
     } else if (t.k === 'pay') {
       const coin = Math.min(t.coin, Math.max(0, B.coin));
       B.coin -= coin; T.coin += coin;
@@ -110,7 +111,7 @@ export function applyTerms(st: GameState, a: FacId, b: FacId, terms: PeaceTerm[]
   }
   makePeace(st, a, b);
   // 称臣放在最后：makeVassal 会清掉战争状态
-  for (const t of terms) if (t.k === 'vassal') { const to = other(a, b, t.by); makeVassal(st, to, t.by); st.facs[to].threat = (st.facs[to].threat ?? 0) + P.threatVassal; }
+  for (const t of terms) if (t.k === 'vassal') makeVassal(st, other(a, b, t.by), t.by);
   if (lines.length) log(st, `和约：${lines.join('，')}`);
 }
 
@@ -147,14 +148,8 @@ export function offerTerms(st: GameState, loser: FacId, winner: FacId): PeaceTer
   return demandTerms(st, winner, loser, will, need);
 }
 
-/** 威胁每季消退；质子期满放还 */
-export function threatTick(st: GameState) {
-  const fighting = new Set(Object.entries(st.rels).flatMap(([k, r]) => (r.war ? k.split('|') : [])));
-  for (const F of Object.values(st.facs)) {
-    if (!F.threat) continue;
-    F.threat = Math.max(0, F.threat * P.threatKeep - (fighting.has(F.id) ? P.threatDecay : P.threatDecayPeace));
-    if (F.threat < 0.5) F.threat = 0;
-  }
+/** 质子期满放还 */
+export function hostageTick(st: GameState) {
   for (const [k, r] of Object.entries(st.rels)) {
     if (!r.hostage) continue;
     const ch = char(st, r.hostage.ch);

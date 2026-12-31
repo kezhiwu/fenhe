@@ -54,7 +54,6 @@ ed42503d	Give a hundred bronze mirrors and brocade, and send them home	赐铜镜
 0feebac4	Relations with Wa open; Favor +20, Prestige +4	与倭国通使，好感 +20，名望 +4
 1e4d0323	Have them escorted to the capital to see the Son of Heaven	派吏护送至京师，朝见天子
 530f8d88	Relations with Wa open; Favor +8	与倭国通使，好感 +8
-791afe5b	Legitimacy +4	大义 +4
 9b4f52e4	The Son of Heaven is already with us	天子已在本方
 d6409201	Send them back, citing the distance	以海路遥远为由遣还
 ce8b4241	Favor −20 with Wa	倭国好感 −20
@@ -97,7 +96,6 @@ dc11052d	Send troops against him	发兵征讨
 8d822d92	War with Linyi	与林邑开战
 a0a37f7f	Recognize him and grant a seal	予以承认，授予印绶
 9b197ab9	Relations with Linyi open; Favor +30	与林邑通使，好感 +30
-dbb58a77	Legitimacy −3	大义 −3
 8a059572	Support −10 in Rinan	日南民心 −10
 e854022c	Prestige −3	名望 −3
 95db1328	A Merchant from Daqin	大秦商人
@@ -200,7 +198,7 @@ c5efdcd7	On failure: the ministers object, Legitimacy −2	若失败，群臣非
 90749b57	Let him practice medicine but not hold gatherings	准其行医施药，禁止聚众
 3ad9032d	Support +3 in every commandery	各郡民心 +3
 c94c11a0	Expel him	驱逐出境
-6e99fbc6	Favor −10 with {0}	{0}好感 −10
+6e99fbc6	{0} Favor −10	{0}好感 −10
 5f077e03	Scriptures at the Retreat	精舍译经
 bdb3589a	The Conjurors	幻人
 cdfa7c2d	At the New Year assembly the envoy of {0} presented a troupe of conjurors who breathe fire, dismember themselves, exchange the heads of oxen and horses, and juggle balls. {1}	岁首朝会，{0}使者献幻人一队，能吐火、自支解、易牛马头，并善跳丸。{1}
@@ -230,7 +228,7 @@ bc0460dd	Keep it in the park for the people to see	置于苑中，供百姓观�
 7b6394da	Hold a grand reception with the guard on parade	陈列仪仗，大会诸国
 4a24eaff	Coin −100	钱 −100
 735b0bc4	Prestige +16, Favor +8 with them all	名望 +16，诸国好感 +8
-3cae80f1	The neighbors take alarm; Threat +6	邻国戒惧，威胁 +6
+98d49223	Neighbors' Wariness +6	四邻戒心 +6
 b385e381	Open the markets for three days	开市三日
 4a38e99d	Favor +15 with them all, Coin +5% for eight seasons	诸国好感 +15，八季内钱 +5%
 2dbd060a	Receive them simply and send them home with silk	从简接待，各赐束帛送还

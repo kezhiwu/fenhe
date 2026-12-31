@@ -10,6 +10,7 @@ import { techCost, techCostParts, techGap } from '../../engine/econ/tech';
 import { Bar, Ledger } from '../kit/common';
 import { I, RES_COLOR } from '../kit/icons';
 import { tip } from '../kit/tip';
+import { onPhone } from '../kit/stage';
 import { ActFn } from '../state/live';
 import { useEffect, useRef, useState } from 'preact/hooks';
 
@@ -23,17 +24,18 @@ export function TechSheet({ st, act }: { st: GameState; act: ActFn }) {
   const F = st.facs[me];
   const sIn = total(ledger(st, me).sci);
   const y = yearOf(st.turn);
+  const nowCol = TIER_YEAR.filter((t) => t <= y).length; // 当年已到的级数
   const [peek, setPeek] = useState<string | null>(F.research);
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const i = TIER_YEAR.findIndex((t) => t > y);
-    box.current?.scrollTo({ left: Math.max(0, (i < 0 ? 11 : i) - 3) * 100 });
+    // 当年那一级靠左放着：手机上前面留一级，宽屏留两级
+    const b = box.current, at = b && [...b.querySelectorAll<HTMLElement>('.tyear')][Math.max(0, nowCol - 1 - (onPhone() ? 1 : 2))];
+    if (b && at) b.scrollTo({ left: at.offsetLeft - b.querySelector<HTMLElement>('.tyear')!.offsetLeft });
   }, []);
   const cur = F.research ? TECH[F.research] : null;
   const pk = peek ? TECH[peek] : null;
-  const nowCol = TIER_YEAR.filter((t) => t <= y).length; // 当年已到的级数
   return (
-    <div>
+    <div class="tech">
       <div class="cur">
         <I n="sci" s={16} c={RES_COLOR.sci} />
         {cur ? <><span>研究「<b class="brush">{cur.name}</b>」</span> <Bar v={F.sci} max={techCost(st, F, cur.id)} tone="#3E5F7A" w={110} /> {q('sci', F.sci)}/{q('sci', techCost(st, F, cur.id))} · 每季 {dq('sci', sIn)} · 约{hz(Math.max(1, Math.ceil((techCost(st, F, cur.id) - F.sci) / Math.max(0.1, sIn) * 3)))}个月</> : <span class="bad" {...tip('tech')}>方略未定，学正在积累</span>}

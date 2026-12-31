@@ -1,0 +1,7 @@
+8d4f769e	ATT	攻
+8705923a	Lost {0}	折{0}
+51991a5d	Success	成功
+18305f4d	Battle of {0}	{0}之战
+70885560	Next battle	下一场
+5a04a5f5	Replay	再看一遍
+31a98593	Skip	跳过

@@ -1,10 +1,12 @@
-205aff99	Difficulty	难度
 4e37efac	A seat or a pass besieged	郡治、关隘被围
 75e42871	Notify only	仅提示
 a0cc65c2	Reset	已重置
 33ca020f	Show page guides again	重新显示各页引导
 42289d95	Ask first	大战询问
 66b91929	Leave it to the general	主将自决
+63dd4e73	Battle scenes	战斗画面
+f6a4ddc8	Play	逐段演示
+0485fb77	Result only	只看结果
 bfffd007	Screen	画面
 c58a458d	Clear of the notch	避开刘海
 151d3892	Edge to edge	铺满全屏

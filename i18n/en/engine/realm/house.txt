@@ -1,0 +1,7 @@
+7baaf66e	was deposed by {0}	为{0}所废
+b39c8ff0	deposed {0} and took the realm	废{0}，自掌其国
+f6dca2af	The realm is itself under another's protection	本方依附于人
+be44b03f	At least {0} cities are needed to grant a fief	据有 {0} 城以上方可分封
+fc305331	A fief was granted recently; {0} seasons remain	前次分封未久，{0} 季后再议
+3b9243d4	Received {0} and nearby places, {1} cities in all	受封{0}等{1}城
+2b9487ef	{0} grants {2} and nearby places, {3} cities in all, to {1} as a vassal	{0}以{1}镇守{2}等{3}城，立为藩属

@@ -56,9 +56,14 @@ const COMMON: [SceneId, string[]][] = [
   ['k_quanjin', ['群臣劝进', '称帝']], ['k_lungong', ['论功行赏', '讨董论功']], ['hun_yiqin', ['他国求婚', '女儿成年']], ['r_kaoshang', ['军团要求赏金']],
   ['hun_neizhu', ['夫人进言', '为家人求官']], ['hun_guining', ['姻亲得子']], ['hun_shoucheng', ['夫人登城']], ['k_youxue', ['青年求学', '择师']], ['k_zhizi', ['遣子入侍']], ['k_ximin', ['实京师']],
   ['w_qingguo', ['大军压境']], ['w_zhengwei', ['拒赴国丧', '争立双方遣使']], ['w_quanchen', ['权臣控制宫禁', '权倾朝野']], ['w_zili', ['乘虚自立', '边远驻军之将']], ['w_fuguo', ['故国之思', '亡国之人']], ['w_xiantu', ['伐国之议']],
+  // 包围网、内忧、大变局
+  ['w_hezong', ['四邻结网', '邀入包围网', '诸侯将会盟', '邀赴诸侯之会', '诸侯会盟']], ['w_qingguo', ['各方传檄共讨', '盟主传檄出兵', '各方同时出兵']],
+  ['envoy', ['各方要求割地', '各方请求罢兵', '双方相持日久', '小国请附', '小国请求归附', '受礼而不退盟', '招抚未成', '各方使者往来频繁']],
+  ['debate', ['群臣议分封']], ['gongshi', ['远郡截留赋税']], ['w_zili', ['大将渐不可制', '边镇据地自立']], ['secret', ['宗亲外镇相结', '离间未成']],
 ];
 /** 标题里带势力名、人名的 */
-const LIKE: [SceneId, RegExp][] = [['hun_yiqin', /遣使求亲$/], ['wedding', /^(亲迎|纳室)$/], ['sickbed', /^(抱病视事|悼亡)$/], ['debate', /^(嫡庶之争|两将争功|席上失言)$/], ['secret', /^夜半叩门$/], ['envoy', /^故人来书$/], ['envoy', /(遣使请和|遣使结好|索地求和)$/], ['envoy', /^使归/], ['kj_ben', /来投$/]];
+const LIKE: [SceneId, RegExp][] = [['hun_yiqin', /遣使求亲$/], ['wedding', /^(亲迎|纳室)$/], ['sickbed', /^(抱病视事|悼亡)$/], ['debate', /^(嫡庶之争|两将争功|席上失言)$/], ['secret', /^夜半叩门$/], ['envoy', /^故人来书$/], ['envoy', /(遣使请和|遣使结好|索地求和)$/], ['envoy', /^使归/], ['kj_ben', /来投$/],
+  ['w_hezong', /^各方结网防/], ['w_qingguo', /^各方共讨/], ['envoy', /退出盟约$/], ['w_zili', /(据地自立|起兵抗命)$/], ['w_zhengwei', /(内争将起|分裂)$/], ['debate', /朝中生隙$/], ['k_quanjin', /(请承认尊号|群臣劝进|进称.)$/], ['tr_raid', /(合众南下|诸部合众|南下)$/]];
 
 export const SCENE_OF: Record<string, { id: SceneId; bust: boolean }> = {};
 for (const [id, names] of STORY) for (const n of names) SCENE_OF[n] = { id, bust: false };
@@ -83,9 +88,9 @@ const FOCUS: Partial<Record<SceneId, number>> = {
 // —— 海外之国：汉家衣冠的图不能拿来画罗马宫廷，换成当地的；没有当地的就不用，退回自家都城的景 ——
 type Swap = Partial<Record<SceneId, SceneId>>;
 const WEST: Record<string, Swap> = {
-  rome: { debate: 'r_yuanlaoyuan', w_zhengwei: 'w_zhengwei_x', w_zili: 'w_zili_x', revolt: 'r_yongli', w_quanchen: 'x_junying', k_lungong: 'r_kaixuan', lt_dayi: 'r_wenyi', tr_raid: 'r_bianjing' },
+  rome: { debate: 'r_yuanlaoyuan', w_zhengwei: 'w_zhengwei_x', w_zili: 'w_zili_x', revolt: 'r_yongli', w_quanchen: 'x_junying', k_lungong: 'r_kaixuan', lt_dayi: 'r_wenyi', tr_raid: 'r_bianjing', w_hezong: 'x_linhui' },
   pers: { w_zhengwei: 'w_zhengwei_x', w_xiantu: 'w_xiantu_x', w_fuguo: 'w_fuguo_x', debate: 'p_jiamian', k_lungong: 'p_jiamian', envoy: 'p_chaojin', lt_youlie: 'x_shoulie' }, arab: { w_zhengwei: 'w_zhengwei_x', w_xiantu: 'w_xiantu_x', w_fuguo: 'w_fuguo_x' }, kush: { w_zhengwei: 'w_zhengwei_x', w_xiantu: 'w_xiantu_x', w_fuguo: 'w_fuguo_x' },
-  ind: { works: 'i_data' }, tam: { works: 'x_guanchi', debate: 'x_shiren' }, ger: { debate: 'x_linhui', w_quanchen: 'x_linhui' }, xi: { envoy: 'x_liangshi' }, nan: {}, nomad: {},
+  ind: { works: 'i_data', w_hezong: 'i_xiangzhen' }, tam: { works: 'x_guanchi', debate: 'x_shiren', w_hezong: 'i_xiangzhen' }, ger: { debate: 'x_linhui', w_quanchen: 'x_linhui', w_hezong: 'x_linhui' }, xi: { envoy: 'x_liangshi', w_hezong: 'x_liangshi' }, nan: {}, nomad: {},
 };
 /** 大军压境：看来的是谁家的兵 */
 const HOST: Record<string, SceneId | null> = { nomad: 'w_qingguo_q', rome: 'w_qingguo_x', ind: 'i_xiangzhen', tam: 'i_xiangzhen', kush: 'i_xiangzhen', pers: null, arab: null, ger: null, xi: null, nan: 'n_dachuan', kor: 'x_shancheng', wa: 'x_gounu' };

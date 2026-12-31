@@ -5,6 +5,7 @@ import { dropMods, stale } from '../core/memo';
 import type { Army, BuildTarget, FacId, GameState, Teach } from '../core/types';
 import { absDay, char, countiesOf, county, rel } from '../core/util';
 import { setOwner } from '../world/land';
+import { sway } from '../world/wary';
 import { enqueue } from '../econ/build';
 import { rankBuilds } from '../econ/tend';
 import { countyOut } from '../econ/yields';
@@ -176,9 +177,10 @@ const PREP: Partial<Record<LessonId, (st: GameState) => void>> = {
     troop(st, 'huangjin', 'chengyuanzhi', 'guangyang', 2, 0, 1, 45);
     purse(st, { coin: 900, grain: 500, manpower: 16, iron: 60, horse: 40 });
   },
-  // 本方宣称中山郡；中山城防残破，野战之军已撤走；黑山军久战疲敝，府库尚有余钱
+  // 本方宣称中山郡；中山城防残破，野战之军已撤走；黑山军久战疲敝，府库尚有余钱；公孙瓒军的戒心已过五十
   foe: (st) => {
     st.facs[ME].claims = ['zhongshan'];
+    sway(st, ME, 'gongsunzan', 54); sway(st, ME, 'han', 22);
     county(st, 'zhongshan').blds.walls = 0;
     keepArmies(st, (a) => a.loc !== 'zhongshan');
     Object.assign(st.facs.zhangyan, { coin: 260, exhaustion: 24 });
@@ -211,7 +213,7 @@ const PREP: Partial<Record<LessonId, (st: GameState) => void>> = {
     st.counsels = [{ by: 'chengyu', k: 'farm', t: '', cost: 80, turn: st.turn }];
     purse(st, { coin: 900, grain: 600, manpower: 16 });
   },
-  // 假定本方已尽有幽、冀、并三州的朝廷郡县，用来说明大役、爵位与收官
+  // 假定本方已尽有幽、冀、并三州的朝廷郡县，用来说明大役、爵位、内忧与收官
   late: (st) => {
     for (const c of st.counties) {
       if (!['幽州', '冀州', '并州'].includes(c.zhou) || (c.owner !== 'han' && c.owner !== 'none')) continue;
@@ -220,6 +222,7 @@ const PREP: Partial<Record<LessonId, (st: GameState) => void>> = {
     }
     keepArmies(st, (a) => a.fac === ME || county(st, a.loc).owner !== ME);
     tie(st, ME, 'han', 20);
+    st.facs[ME].strain = 46;
     purse(st, { coin: 4000, grain: 4000, manpower: 40, prestige: 320, legit: 85 });
   },
 };

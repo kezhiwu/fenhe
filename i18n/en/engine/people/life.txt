@@ -1,5 +1,5 @@
-94bdc0d8	died of illness	病逝
-bf95dd76	, aged {0}	，年{0}
+94bdc0d8	dies of illness	病逝
+26a2abd9	{0} {1}, aged {2}	{0}{1}，年{2}
 40b504ad	Killed {0}	杀害{0}
 cb5d1301	sworn brother	结义兄弟
 d73a31e0	beloved son	爱子
@@ -21,8 +21,8 @@ b9f26767	distant kinsman	宗族远支
 b7b25cb5	Raised by the court to guide the young lord {0}	受众臣推举，辅佐幼主{0}
 2dc5a736	{0} is chosen as regent	{0}受推辅政
 18e859aa	{0} {1}, and the tribe has chosen a new chief	{0}{1}，部众另立新主
-4863aa02	{0} {1}; {2} {3}has succeeded	{0}{1}，{2}{3}继位
-f904b847	was chosen by the officers and	由众人推举
+6ef10a35	{0} {1}; the officers choose {2} as successor	{0}{1}，{2}由众人推举继位
+c467d534	{0} {1}; {2} succeeds	{0}{1}，{2}继位
 213d13d4	is {0} years old and governs with a regent	年方{0}岁，由重臣辅政
 ee200ee7	has taken charge	主持大局
 b35d989d	{0} has succeeded under the late ruler's will and {1}.	依遗命，{0}继位，{1}。

@@ -1,0 +1,13 @@
+5060892e	{0}, rising to {1}	{0}，渐升至 {1}
+e93aac60	{0}, falling to {1}	{0}，渐降至 {1}
+fc921d4c	The provinces are calm, and orders are obeyed.	各地安定，政令通行。
+01ce5b46	Distant commanderies are growing restive, but there is no serious danger yet.	边远郡县渐有离心，尚无大患。
+31749b09	Distant commanderies may withhold taxes.	边远郡县可能截留赋税。
+7d91e852	Frontier generals may break away.	外镇将领可能据地自立。
+def833b3	It is rising to {0}.	内忧正上升至 {0}。
+7c925b0d	It is falling to {0}.	内忧正下降至 {0}。
+a4f2fef7	{0}% of the realm is under direct rule. Granting a fief reduces it.	直辖天下 {0}%。分封一方，可减少直辖之地。
+9547ee8e	{0}: {1} cities in all, held as a [[vassal|vassal]]. The fief pays tax every season and joins our wars.	{0}，共 {1} 城，立为[[vassal|附庸]]。每季缴纳赋税，并随本方出战。
+7ce96396	Granted to a kinsman: Legitimacy +3	宗亲受封，大义 +3
+f2c6c66f	Granted to a general: Legitimacy +1	将领受封，大义 +1
+9b3a2e3c	No one to receive a fief, or no land to grant	暂无可受封之人或可分之地

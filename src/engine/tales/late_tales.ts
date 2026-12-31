@@ -4,7 +4,7 @@ import { isFar } from '../../data/tribes';
 import { armiesOf } from '../core/armies';
 import type { Character, County, FacId, GameState } from '../core/types';
 import { cheng } from '../core/units';
-import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, rand, rel, size, tale, yearOf } from '../core/util';
+import { ageOf, atWar, char, countiesOf, county, enemiesOf, facName, hasTrait, log, rand, rel, size, tale } from '../core/util';
 import { tally, tallyOf } from '../world/annals';
 import { alive, claim, endWar, type EventDef, hurtPct, largest, makeWar, moveChar, plagueK, touches } from '../world/evkit';
 import { isTribe } from '../world/facts';
@@ -15,26 +15,20 @@ import { genChar, kill } from '../people/life';
 import { setGovernor } from '../people/posts';
 import { blocSeats, closeGame, closings, PROCLAIM, proclaim, rivals, totalSeats, whyProclaim } from '../realm/closing';
 import { revolt } from '../realm/factions';
+import { cd, fame, GR as G, legit, M, yr } from './kit';
 import { aide, best, clamp, lordOf, poor } from './tribe_tales';
 
-const yr = (st: GameState) => yearOf(st.turn);
 /** 到了年份，或者已经地广到该操心守成的时候 */
 const ripe = (st: GameState, f: FacId, y: number) => yr(st) >= y || countiesOf(st, f).filter((c) => c.kind === 'seat').length >= 45;
 const seatN = (st: GameState, f: FacId) => countiesOf(st, f).filter((c) => c.kind === 'seat').length;
 /** 正经诸侯：有城、不依附、不客居 */
 const lord = (st: GameState, f: FacId, n = 4) => alive(st, f) && !isTribe(f) && !st.facs[f].rebel && !st.facs[f].guest && !st.facs[f].overlord && seatN(st, f) >= n;
-/** 按本季进项算的一笔钱（或粮） */
-const M = (st: GameState, f: FacId, k: number) => Math.max(20, Math.round((k * (st.facs[f].income?.coin ?? 60)) / 10) * 10);
-const G = (st: GameState, f: FacId, k: number) => Math.max(20, Math.round((k * (st.facs[f].income?.grain ?? 60)) / 10) * 10);
-const legit = (st: GameState, f: FacId, v: number) => { const F = st.facs[f]; F.legit = Math.max(0, Math.min(100, F.legit + v)); };
-const fame = (st: GameState, f: FacId, v: number) => { const F = st.facs[f]; F.prestige = Math.max(0, F.prestige + v); };
 const order = (cs: County[], v: number) => { for (const c of cs) c.order = Math.max(0, Math.min(100, c.order + v)); };
 const all = (st: GameState, f: FacId, v: number) => order(countiesOf(st, f), v);
 const cheer = (st: GameState, f: FacId, v: number) => { for (const a of armiesOf(st, f)) a.morale = Math.max(0, Math.min(100, a.morale + v)); };
 const loyal = (st: GameState, f: FacId, v: number, ok: (c: Character) => boolean = () => true) => { for (const c of st.chars) if (c.fac === f && c.status === 'active' && c.id !== st.facs[f].ruler && ok(c)) c.loyalty = Math.max(0, Math.min(100, c.loyalty + v)); };
 const pay = (st: GameState, f: FacId, coin: number, grain = 0) => { st.facs[f].coin -= coin; st.facs[f].grain -= grain; };
 const est = (st: GameState, f: FacId, g: 'shizu' | 'haoqiang' | 'jiangmen' | 'waiqi' | 'daomen', v: number) => { const e = st.facs[f].estates?.[g]; if (e) e.app = Math.max(-100, Math.min(100, e.app + v)); };
-const cd = (st: GameState, id: string, n: number) => st.turn - Number(st.flags[`${id}_t`] ?? -999) >= n;
 const ruler = (st: GameState, f: FacId) => char(st, st.facs[f].ruler);
 const men = (st: GameState, f: FacId) => st.chars.filter((c) => c.fac === f && c.status === 'active' && c.id !== st.facs[f].ruler);
 

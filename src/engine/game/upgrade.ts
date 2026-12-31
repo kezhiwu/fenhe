@@ -5,9 +5,11 @@ import { TRIBE } from '../../data/tribes';
 import { addArmy, keepArmies, moveArmy } from '../core/armies';
 import { landMoved } from '../core/memo';
 import { initName } from '../core/names';
-import { type FacId, GameEvent, type GameState, SAVE } from '../core/types';
+import { type FacId, type Faction, GameEvent, type GameState, SAVE } from '../core/types';
 import { absDay, char, countiesOf, rel, yearOf } from '../core/util';
+import { borders } from '../world/facts';
 import { setOwner } from '../world/land';
+import { sway } from '../world/wary';
 import { initTrade } from '../econ/trade';
 import { ensureEstates } from '../people/estates';
 import { seedHomes } from '../people/home';
@@ -74,6 +76,14 @@ const STEPS: [to: number, fix: (st: GameState) => void][] = [
     if (typeof st.tutorial === 'number') delete st.tutorial; // 第十四版以前的教程只记一个步数，那是一局正式的棋
     if (st.day === undefined) startDay(st); // 刚开局还没走过一天的旧档
     else if (!st.pace) { paceOf(st); for (const e of st.pending as (GameEvent & { on?: number })[]) e.at ??= absDay(st) - st.day + (e.on ?? 0); } // 第十一版以前，事件只记本季第几天
+  }],
+  [8, (st) => {
+    // 第十五版以前，扩张太快只记一个“威胁”；现在分家记戒心：挨着的各家照旧数分一份
+    for (const F of Object.values(st.facs) as (Faction & { threat?: number })[]) {
+      const t = F.threat ?? 0;
+      delete F.threat;
+      if (F.alive && t > 5) for (const o of Object.keys(st.facs)) if (borders(st, F.id, o)) sway(st, F.id, o, Math.min(45, t * 0.7));
+    }
   }],
 ];
 /** 最旧读到哪一版：日历制一开始就是 6 */

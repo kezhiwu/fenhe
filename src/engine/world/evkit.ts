@@ -7,6 +7,7 @@ import { neighbors } from './map';
 import { mod } from './mods';
 import { realmy } from './spheres';
 import { join, leave, strikeOff } from './staff';
+import { alarm } from './wary';
 
 export interface EventDef {
   id: string;
@@ -93,6 +94,7 @@ export function endWar(st: GameState, a: FacId, b: FacId, truce = 8) {
 export function mergeInto(st: GameState, from: FacId, to: FacId) {
   const F = st.facs[from], T0 = st.facs[to];
   if (!F?.alive || !T0?.alive || from === to) return;
+  alarm(st, to, countiesOf(st, from).map((c) => ({ c, from })), 'yield');
   for (const c of countiesOf(st, from)) { setOwner(st, c, to); c.queue = []; c.siege = undefined; c.captured = st.turn; c.governor = undefined; }
   for (const a of st.armies) if (a.fac === from) { giveArmy(st, a, to); a.order = { k: 'hold' }; }
   for (const ch of st.chars) if (ch.fac === from && ch.status === 'active') { ch.fac = to; ch.loyalty = Math.min(ch.loyalty, 70); }

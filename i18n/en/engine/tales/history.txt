@@ -7,7 +7,7 @@ c270d143	Lend him Xinye as a barrier against Cao Cao	借予新野，使其北拒
 ea421a75	Cai Mao Loyalty −10	蔡瑁忠诚 −10
 f11b1c40	Provide money and grain and ask him to move on	赠以钱粮，请往他处
 c64d2abd	Grain −60, Favor with Liu Bei +10	粮 −60，刘备好感 +10
-1e9b42d4	Liu Bei Favor −30	刘备好感 −30
+1e9b42d4	Favor −30 with Liu Bei	刘备好感 −30
 45b463f4	South to Liu Biao	南依刘表
 e68d7359	Runan is hard to hold, and Cao Cao is about to march in person. Liu Biao has sent envoys offering Xinye as a base from which to guard the north against him.	汝南难守，曹操即将亲征。刘表遣使相迎，愿借新野一县供刘备屯兵，在北面抵御曹操。
 b11b20b2	Go south to Liu Biao and garrison Xinye	南投刘表，屯驻新野
@@ -161,7 +161,7 @@ a6de91c1	Favor +30 with the Cao	与曹氏好感 +30
 39e0c370	Gong'an passes to Liu Bei	公安归刘备
 82374c43	Favor with Liu Bei +10	刘备好感 +10
 ddfa8ec0	Refuse	不借
-ce2b54cf	Liu Bei Favor −25	刘备好感 −25
+ce2b54cf	Favor −25 with Liu Bei	刘备好感 −25
 372451a7	After Red Cliffs, most of Jing Province has gone to Wu. Liu Bei's territory is too small for his followers, and he plans to visit Sun Quan at Jingkou and ask for the loan of Nan Commandery.	赤壁战后，荆州诸郡多归东吴，刘备辖地狭小，不足以安置部众，拟往京口会见孙权，求借南郡。
 bf044c0a	Go to Jingkou in person	亲往京口商借
 2c75927b	About {0} in 10: approved, and Nan Commandery and Gong'an are gained	约{0}成可能获准：南郡、公安归属本方
@@ -185,7 +185,7 @@ b8de861f	Marriage alliance: Favor +30	两家联姻：好感 +30
 98353f72	Cross the river and marry	过江成亲
 33c3a852	Zhao Yun escorts him, and he returns safely	赵云护行，平安返回
 298b21fe	10% chance of being detained for several seasons (ruler absent, Prestige −10)	一成可能被扣留数季（主公不在，名望 −10）
-623e0a6e	Sun Quan Favor −10	孙权好感 −10
+623e0a6e	Favor −10 with Sun Quan	孙权好感 −10
 808141ee	The Old Meng of Wu	吴下阿蒙
 979e1cbe	Sun Quan tells Lü Meng: “You now hold a position of responsibility and must study.” Lü Meng pleads his military duties. Sun Quan replies: “I do not ask you to become an academic of the classics, only to read widely and learn from the past.”	孙权告诫吕蒙：“卿今当涂掌事，不可不学！”吕蒙以军务繁多推辞。孙权称：“孤岂欲卿治经为博士邪！但当涉猎，见往事耳。”
 d00376ae	Have Lü Meng study	令吕蒙读书
@@ -254,7 +254,6 @@ e5f799c5	Return Jiameng; Grain +150, Coin +100 as a parting gift	交还葭萌，
 a69709e0	50% chance: Pang Tong is killed by a stray arrow	五成可能：庞统中流矢身亡
 9974acef	The middle plan: kill the captains and take their men	中策：诱杀守将，并其兵
 2f47d2c3	Jiameng garrison +3 battalions	葭萌驻军 +3 营
-4e3224ec	Legitimacy −4	大义 −4
 823ceef2	The third plan: advance steadily and win over the districts on the way	下策：稳步推进，安抚沿途
 bcf0ae6c	Overtures in Yi Province are more likely to succeed for three years	三年内在益州招抚更易成
 e35812dc	is killed when his dealings with the enemy come to light	通敌事泄被杀
@@ -272,7 +271,6 @@ db2549c9	Dong Zhao and others hold that Cao Cao should be made a duke and grante
 6fc5cfb1	Xun Yu dies of grief	荀彧忧卒
 917b64b7	Prestige +5, officers' Loyalty −3, Legitimacy −5	名望 +5，部下忠诚 −3，大义 −5
 15cf83da	Xun Yu Loyalty +10	荀彧忠诚 +10
-ea938f8b	Prestige −10	名望 −10
 280f7ad7	takes poison and dies	饮药而卒
 efe82092	Bronze Sparrow	铜雀
 fb4ae29a	Cao Cao has built the Bronze Sparrow Terrace in the northwest of Ye, ten zhang high with more than a hundred rooms. {0}	曹操于邺城西北营建铜雀台，高十丈，有屋百余间。{0}
@@ -371,7 +369,6 @@ da9e010a	He also instructs {0}: “Work with the Chancellor and serve him as a f
 259c2b2f	Entrust the heir to Zhuge Liang	托孤于诸葛亮
 eb258428	Liu Bei dies, and the heir succeeds	刘备驾崩，储君继位
 a2d4684a	Zhuge Liang is entrusted with the heir: lasting Loyalty +30, appointed Chief Clerk	诸葛亮受托孤：忠诚长期 +30，任长史
-d5af2fe6	Legitimacy +5	大义 +5
 83eb9fde	Entrust the heir to Zhuge Liang and Li Yan	托孤于诸葛亮、李严
 023b8ef3	Zhuge Liang and Li Yan are both entrusted with the heir: lasting Loyalty +30 each	诸葛亮、李严同受托孤：忠诚长期各 +30
 36023005	Entrust the heir to {0}	托付于{0}
@@ -387,7 +384,6 @@ b92a1819	Accept the abdication and take the throne	受禅即皇帝位
 c6519d30	Legitimacy +10	大义 +10
 f11a3753	Decline three times and do not accept	三让而不受
 04ef2a89	Legitimacy +5, Prestige +10	大义 +5，名望 +10
-e54a2129	The Ministers Urge the Throne	群臣劝进
 9bb636a9	It is reported that the Han emperor has been killed. Liu Bei has declared mourning and given him the posthumous title Emperor Xiaomin. The ministers, citing Cao Pi's usurpation, petition Liu Bei to take the throne and continue the line of Gaozu and Guangwu.	传闻汉帝遇害，刘备为之发丧，追谥孝愍皇帝。群臣以曹丕篡位、汉统断绝为由，上书请刘备即帝位，承续高祖、光武之业。
 ca4afe5b	Take the throne and continue the line of Han	即皇帝位，以续汉统
 0870913d	Rise to emperor; the dynasty is named Han	进位为帝，国号汉

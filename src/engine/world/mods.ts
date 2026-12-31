@@ -55,6 +55,7 @@ export const MOD_INFO = {
   loyalty: { n: '人物忠诚', pct: false },
   charCost: { n: '征辟花费', pct: true, bad: true },
   opinion: { n: '外交好感', pct: false },
+  wary: { n: '他方戒心', pct: true, bad: true },
   scheme: { n: '计策胜算', pct: false, pp: true },
   vision: { n: '斥候视野', pct: false },
   idea: { n: '理念花费', pct: true, bad: true },
@@ -95,7 +96,7 @@ export const MOD_WORD: Record<string, { k: ModKey; per?: number }> = {
   攻城速度: { k: 'siege' }, 敌方城防: { k: 'wallPierce', per: -1 }, 士气恢复: { k: 'moraleRegen' }, 新兵士气: { k: 'fresh' }, 行军速度: { k: 'speed' },
   募兵费用: { k: 'recruit' }, 军费: { k: 'upkeep' }, 兵额上限: { k: 'forceLimit' }, 守备兵力: { k: 'garrison' }, 厌战增长: { k: 'exhaustion' }, 攻克郡城所得钱粮: { k: 'loot' },
   每季名望: { k: 'prestige', per: 0.1 }, 每季大义: { k: 'legit', per: 0.1 }, 每季铁: { k: 'iron', per: 0.1 }, 每季战马: { k: 'horse', per: 0.002 },
-  人物忠诚: { k: 'loyalty' }, 宗族人物忠诚: { k: 'kin' }, 征辟费用: { k: 'charCost' }, 外交好感: { k: 'opinion' }, 计策成功率: { k: 'scheme' }, 敌方计策成功率: { k: 'foil' },
+  人物忠诚: { k: 'loyalty' }, 宗族人物忠诚: { k: 'kin' }, 征辟费用: { k: 'charCost' }, 外交好感: { k: 'opinion' }, 他方戒心: { k: 'wary' }, 计策成功率: { k: 'scheme' }, 敌方计策成功率: { k: 'foil' },
   斥候视野: { k: 'vision' }, 理念费用: { k: 'idea' }, 方略费用: { k: 'tech' }, 商路数量: { k: 'route' }, 商路收益: { k: 'routeC' },
   政令费用: { k: 'edict' }, 叛乱概率: { k: 'unrest' }, 灾年损失: { k: 'calam' }, 疫病损失: { k: 'plague' }, 继承动荡: { k: 'turmoil' }, 每年来投人物: { k: 'talent' },
 };

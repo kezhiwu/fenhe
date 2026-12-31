@@ -76,6 +76,7 @@ const P: Record<string, JSX.Element> = {
   wonder: <g><path d="M12 2v2" /><path d="M7 7h10l-2-3H9z" /><path d="M8 7v4M16 7v4" /><path d="M5 11h14l-2 3H7z" /><path d="M7 14v6M17 14v6M10 20v-3a2 2 0 0 1 4 0v3" /><path d="M3 20h18" /></g>,
   hall: <g><path d="M2 9l10-5 10 5" /><path d="M4 9h16" /><path d="M6 9v10M10 9v10M14 9v10M18 9v10" /><path d="M3 20h18" /></g>,
   taiji: <g><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5a4.25 4.25 0 0 1 0 8.5 4.25 4.25 0 0 0 0 8.5" /><circle cx="12" cy="7.75" r="1" fill="currentColor" /><circle cx="12" cy="16.25" r="1" /></g>,
+  again: <g><path d="M5 11a7.2 7.2 0 1 1 1.6 5.6" /><path d="M4.5 5.5V11H10" /></g>,
   hourglass: <g><path d="M6 3h12M6 21h12" /><path d="M7 3c0 5 10 6 10 9s-10 4-10 9M17 3c0 5-10 6-10 9s10 4 10 9" /></g>,
 };
 

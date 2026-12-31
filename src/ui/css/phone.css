@@ -1,0 +1,263 @@
+/* 手机横屏的排法。舞台（.stage）高不过 480 就归这里管，电脑和平板照 style.css。
+   三条：内容先露面，说明和明细收起来等人点；字不小于 11；常按的按钮高 34 以上，角落里的小钮把可点范围往外放。
+   选择器前面都带 html .stage，才压得过 style.css 里 html[lang=en] 那些。 */
+
+@container stage (max-height: 480px) {
+  html .stage {
+    /* ---------- 顶栏：数在上，每月增减在下 ---------- */
+    & .top .res { display: grid; grid-template: 17px 12px / auto auto; column-gap: 4px; align-content: center; justify-items: start; padding: 0 6px; }
+    & .top .res .ic { grid-row: 1 / 3; }
+    & .top .res-v { font-size: 14px; line-height: 17px; }
+    & .top .res-d { font-size: 11px; line-height: 12px; margin: 0; align-self: auto; }
+    & .res-main { margin-left: 0; }
+    & .res-more { height: 36px; border-left: 0; background: linear-gradient(rgba(30,26,22,.2), rgba(30,26,22,.2)) 0 50% / 1px 22px no-repeat; }
+    & .res2 { padding: 0 5px; gap: 3px; }
+    & .top .menu-btn { width: 44px; }
+
+    /* ---------- 左边一列、右上、右下 ---------- */
+    & .groups { bottom: 5px; gap: 3px; }
+    & .grp { height: 41px; width: 48px; }
+    & .grp b { font-size: 21px; }
+    & .tab.left { top: 85px; width: auto; min-width: 42px; min-height: 0; height: 32px; padding: 0 7px; writing-mode: horizontal-tb; font-size: 13px; line-height: 1; }
+    & .alerts { gap: 6px; }
+    & .alert, & .modes2 .mode-cur, & .zoom button:last-child, & .tab.left { touch-action: manipulation; }
+    & .alert { width: 34px; height: 34px; }
+    & .alert-i { width: 34px; height: 34px; }
+    & .modes2 button { height: 36px; }
+    & .zoom button:last-child { width: 36px; height: 36px; }
+    & .ck-v { height: 36px; min-width: 38px; }
+
+    /* ---------- 整页 ---------- */
+    & .sheet { left: 62px; right: 4px; top: 4px; bottom: 4px; box-shadow: 2px 2px 0 rgba(30,26,22,.28); }
+    & .sheet-tabs { height: 42px; }
+    & .sheet-tabs > button:not(.x) { min-height: 42px; padding: 4px 11px 1px; }
+    & .sheet-tabs > .x { width: 46px; height: 42px; }
+    & .sheet-body { padding: 7px 10px 9px; }
+    & :is(.sheet-body, .side, .modal) .mini { min-height: 34px; padding: 2px 10px; font-size: 12px; }
+    & :is(.sheet-body, .side, .modal) select { height: 34px; font-size: 12px; }
+    & :is(.sheet-body, .side) .act { min-height: 38px; }
+
+    /* 初见说明：只露一句，点「详情」展开 */
+    & .guide { align-items: center; gap: 8px !important; padding: 3px 4px 3px 7px; }
+    & .guide-tag { writing-mode: horizontal-tb; font-size: 14px; padding: 3px 5px; letter-spacing: 0; }
+    & .guide-r p { margin: 0; }
+    & .guide-acts { flex-direction: row; }
+    & .guide-acts .guide-more { display: inline-flex; }
+    & .guide:not(.more) .guide-r p:not(.guide-do) { display: none; }
+    & .guide.more { align-items: flex-start; padding-block: 6px; }
+    & .guide.more .guide-r p { margin-bottom: 3px; }
+
+    /* 郡县：四本账一排，点一本在下面摊开 */
+    & .ledgers { gap: 0 5px; }
+    & .lg { display: contents; }
+    & .lg-h { grid-row: 1; border: 1px solid var(--ink); background: var(--paper); padding: 0 7px; min-height: 36px; cursor: pointer; }
+    & .lg-h { white-space: nowrap; }
+    & .lg-h b { font-size: 13px; }
+    & .lg-h .per { display: none; }
+    & .lg-b { display: none; }
+    & .lg.on .lg-h { background: #FBF4E2; border-bottom: 3px solid var(--zhu); }
+    & .lg.on .lg-b { display: block; grid-row: 2; grid-column: 1 / -1; columns: 3; column-gap: 18px; column-rule: 1px solid rgba(30,26,22,.15); border: 1px solid var(--ink); border-top: 0; background: #FBF4E2; padding: 5px 9px 6px; font-size: 12px; line-height: 1.5; }
+    & .lg.on .lg-r { break-inside: avoid; }
+    & .tbl2 { font-size: 12.5px; }
+    & .tbl2 tbody td { height: 36px; }
+    & .tbl2 .cname { font-size: 16px; }
+
+    /* 朝堂：五个集团一家一行：名目、两条、几个人、三个钮 */
+    & .estates { grid-template-columns: 1fr; gap: 4px; margin: 0; }
+    & .est { display: grid; grid-template-columns: 126px minmax(0, 1fr) minmax(0, 1.25fr) 50px auto; grid-template-rows: auto auto; align-items: center; gap: 0 8px; padding: 2px 3px 2px 8px; font-size: 12px; }
+    & .est-h { grid-row: 1 / 3; font-size: 15px; align-items: center; }
+    & .est-h b { font-size: 16px; }
+    & .est-r { grid-row: 1; }
+    & .est-fx { grid-row: 2; grid-column: 2 / 4; min-height: 0; font-size: 11.5px; line-height: 1.25; }
+    & .est-more { grid-row: 1 / 3; grid-column: 4; min-height: 38px; font-size: 12px; text-align: center; }
+    & .est-acts { grid-row: 1 / 3; grid-column: 5; flex-direction: row; margin: 0; gap: 4px; }
+    & .est-parts { grid-row: 4; grid-column: 1 / -1; margin-top: 3px; }
+    & .est-2 { display: flex !important; gap: 4px; }
+    & .est-acts .mini { flex-direction: column; justify-content: center; width: auto; min-width: 66px; min-height: 40px; padding: 1px 6px; font-size: 12px; line-height: 1.2; gap: 0; }
+    & .est-acts .mini > svg { display: none; }
+    & .pol { font-size: 11.5px; padding: 4px 6px 5px; gap: 2px; }
+
+    /* 方略：左边是树，右边是点中的那一项 */
+    & .tech { display: grid; grid-template-columns: minmax(0, 1fr) 176px; gap: 6px; align-items: stretch; }
+    & .tech:not(:has(> .tpeek)) { grid-template-columns: minmax(0, 1fr); }
+    & .tech > .cur { grid-column: 1 / -1; }
+    & .tgrid { grid-template-columns: 34px repeat(12, 108px); }
+    & .tgrid .tnode { min-height: 66px; }
+    & .tpeek { padding: 6px 8px; font-size: 12px; gap: 4px; }
+
+    & .tp-meter { min-height: 38px; align-content: center; }
+
+    /* 理念 */
+    & .is-acts { gap: 4px; }
+    & .is-acts .mini { flex: 1 1 auto; justify-content: center; padding: 2px 4px; white-space: nowrap; }
+    & .is-acts .mini.ghost { flex: none; }
+    & .is-i small { text-align: right; }
+
+    /* 军务：加减钮放大 */
+    & .mu-c { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 6px; }
+    & .mu-c .u-pic { grid-row: 1 / 3; width: 52px; height: 46px; justify-self: center; background-size: 780% !important; }
+    & .mu-c .stepper { display: contents; }
+    & .mu-c .stepper > b { grid-column: 2; align-self: center; font-size: 13px; }
+    & .stepper .mini { min-height: 34px; padding: 0; grid-row: 3; }
+
+    /* 计策：对象一行一个，好按 */
+    & .stgts { display: grid; grid-template-columns: 1fr; gap: 4px; max-height: none; overflow: visible; }
+    & .stgts .mini { justify-content: space-between; }
+    & .tpl-edit input { height: 34px; }
+
+    /* 工商：地名、商路两头放大 */
+    & .good-src a, & .w-site a { display: inline-block; min-width: 34px; padding: 9px 5px; margin: -5px 0 -5px -5px; }
+    & .good-src { gap: 0 4px; padding-bottom: 6px; }
+    & .good-r b { font-size: 11px; }
+    & .route { min-height: 38px; font-size: 12px; padding: 1px 3px 1px 6px; }
+    & .route .mini { min-height: 34px; min-width: 40px; justify-content: center; }
+    & .tr-c { min-height: 34px; padding: 0 3px; }
+
+    /* 大纲、势力页里的一行行 */
+    & .ol-row { min-height: 34px; font-size: 12px; padding: 1px 2px; }
+    & .ol-log { font-size: 11.5px; line-height: 1.5; }
+    & .side .clist a { padding: 7px 3px; font-size: 12px; }
+    & .side-b { padding: 6px 7px calc(10px - var(--pb)); }
+    & .side .junrow a { padding: 7px 2px; }
+    & .side .junrow .lbl { min-height: 34px; padding: 1px 10px; }
+    & .side-h .x { width: 44px; height: 40px; }
+    & .netb-x { min-height: 36px; }
+    & .modes2.open { z-index: 12; }
+
+    /* ---------- 小窗：不许高过、宽过屏幕 ---------- */
+    & .modal, & .help { max-width: calc(100% - 14px); max-height: calc(100% - 14px); }
+    & .modal-h { font-size: 18px; margin-bottom: 4px; }
+    & .modal .x, & .help .x { width: 44px; height: 38px; }
+    & .modal .seg button { min-height: 34px; padding: 4px 12px; }
+    & .modal.charcard, & .modal.match { width: calc(100% - 14px); height: calc(100% - 14px); }
+    & .modal.report.season { width: min(640px, calc(100% - 14px)); max-height: calc(100% - 12px); }
+    & .mt-l { width: 318px; }
+    & .rp-bt { min-height: 36px; }
+    & .help.codex { width: calc(100% - 14px); height: calc(100% - 14px); }
+    & .cx-l { width: 226px; padding: 8px 10px 12px; }
+    & .cx-q { height: 34px; font-size: 13px; margin-bottom: 8px; }
+    & .cx-cat { gap: 0 4px; }
+    & .cx-cat a { font-size: 13px; padding: 7px 4px; }
+    & .cx-see a { padding: 6px 2px; font-size: 12.5px; }
+    & .win { max-height: calc(100% - 8px); }
+    & .bn-tools button { width: 36px; height: 32px; }
+    & .evw .ev-opt { min-height: 38px; }
+    & .evw.fit3 { width: 624px; }
+    & .evw.fit3 .evw-f { padding: 3px 14px 8px; }
+    & .evw.fit3 .ev2-opts { gap: 4px; }
+
+    /* 任务弹窗：几个选项并排，题目在上、效果在下连着写；字太多时选项那一块自己能往下拉 */
+    & .tw:is(.fit1, .fit2, .fit3) { width: 640px; }
+    & .tw:is(.fit2, .fit3) .bn { height: 54px; }
+    & .tw:is(.fit2, .fit3) .bn-t small { margin-right: 42px; }
+    & .tw.fit3 .tw-opts { gap: 6px 8px; }
+    & .tw.fit3 .t-opt { padding: 4px 9px 5px; gap: 2px; }
+    & .tw:has(.tw-opts) .tw-b { flex-shrink: 0; padding-bottom: 2px; }
+    & .tw:has(.tw-opts) .tw-f { flex: 0 1 auto; min-height: 0; overflow-y: auto; padding: 5px 16px 9px; }
+    & .tw.fit3 .tw-b { gap: 5px; }
+    & .tw.fit3 :is(.tw-b p, .gain) { line-height: 1.4; }
+    & .tw.fit3 .tw-b .gains { grid-template-columns: 1fr 1fr; gap: 3px 14px; }
+    & .tw.fit3:not(:has(.tw-opts)) .tw-f { padding: 4px 16px 8px; }
+    & .tw.turn { max-height: calc(100% - 6px); }
+    & .tw.turn p { line-height: 1.45; }
+    & .tw-t { padding: 9px 16px 4px; gap: 5px; }
+    & .tw.turn .tw-f { padding: 5px 16px 9px; }
+    & .tw-opts { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+    & .tw-opts:has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+    & .tw-opts .t-opt { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 4px; padding: 6px 10px 7px; }
+    & .tw-opts .gains { gap: 2px; }
+    & .tw-opts .gain { display: block; }
+    & .tw-opts .gain > div, & .tw-opts .gain em { display: inline; }
+    & .tw-opts .gain em::after { content: '　'; }
+    & .tw-opts .ty { display: inline-block; height: 16px; line-height: 16px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
+    & .tw-opts .ty.thin { display: none; }
+    & .evw-f > .btn { min-height: 38px; }
+    & .jw-foot .mini, & .jw-foot .btn { min-height: 38px; }
+
+    /* 开始、择主 */
+    & .ps-top { left: 16px; right: 16px; }
+    & .ps-back { width: 38px; height: 38px; }
+    & .ps-h { font-size: 26px; margin: 0 6px 0 2px; white-space: nowrap; }
+    & .ps-tab { font-size: 15px; letter-spacing: .04em; padding: 2px 7px 3px; min-height: 40px; }
+    & .ps-row { left: 10px; right: 10px; }
+    & .ps-desc { left: 18px; right: 18px; }
+    & .ps-level, & .ps-detail { left: 18px; right: 18px; }
+    & .ps-level .seg button { min-height: 34px; padding: 2px 14px; }
+    & .scroll-card { width: 84px; }
+    /* 兵、粮、钱移到难度那一行的右边，底下整行留给介绍；有底部横条的，贴着横条放 */
+    & .ps-level { top: 250px; right: 244px; }
+    & .lv-say { line-height: 1.25; }
+    & .ps-stats { position: absolute; right: 0; bottom: calc(100% + 6px); width: 224px; white-space: normal; text-align: right; line-height: 1.4; }
+    & .ps-detail { bottom: max(3px, calc(12px + var(--pb))); padding-top: 6px; }
+    & .ps-note, & .ps-note.two { white-space: normal; line-height: 1.35; }
+    & .pause-info { width: 270px; letter-spacing: .04em; }
+    & .lessons header { padding: 5px 12px 5px 16px; }
+    & .lessons header img { width: 32px; height: 41px; }
+    & .les-body h4 { margin: 3px 0 4px; font-size: 16px; }
+    & .les-pic { aspect-ratio: 2 / 1; }
+    & .les b { font-size: 15px; padding: 3px 6px 0; }
+    & .pause .ts-seal { display: none; }
+    & .pause .ts-title { right: 26px; }
+  }
+}
+
+/* 横着只有七百来宽（刘海屏）：择主页的六片天下排紧 */
+@container stage (max-width: 830px) and (max-height: 480px) {
+  html:not([lang=en]) .stage {
+    & .ps-worlds { right: 16px; top: 11px; }
+    & .ps-worlds button { padding: 4px 7px; min-height: 34px; font-size: 13px; }
+  }
+}
+
+/* 英文手机：字母比汉字长，几处另排 */
+@container stage (max-height: 480px) {
+  html[lang=en] .stage {
+    /* 择主：三个剧本各占一行，六片天下的钮加高，下面几行顺着往下让 */
+    & .ps-h { font-size: 22px; }
+    & .ps-tab { font-size: 14px; letter-spacing: 0; padding: 2px 6px 3px; white-space: nowrap; }
+    & .ps-worlds { left: 60px; top: 51px; }
+    & .ps-worlds button { min-height: 28px; font-size: 13px; padding: 1px 11px 2px; }
+    & .ps-desc { top: 82px; }
+    & .ps-row { top: 107px; }
+    & .ps-level { top: 261px; }
+    & .ps-level .seg button { padding: 2px 9px; }
+    & .lv-say { font-size: 11px; }
+    & .sc-n { white-space: nowrap; margin-inline: -4px; }
+    & .ps-note, & .ps-note.two { line-height: 1.25; }
+
+    & .grp b { font-size: 14px; }
+    & .tab.left { writing-mode: horizontal-tb; padding: 0 6px; font-size: 12px; }
+
+    /* 朝堂：影响、好感上下叠，三个钮的字折两行 */
+    & .est { grid-template-columns: 140px minmax(0, 1fr) 42px auto; }
+    & .est-h, & .est-more, & .est-acts { grid-row: 1 / 4; }
+    & .est-r { grid-column: 2; }
+    & .est-r + .est-r { grid-row: 2; }
+    & .est-fx { grid-column: 2; grid-row: 3; }
+    & .est-fx:has(> .muted) { display: none; }
+    & .est-more { grid-column: 3; }
+    & .est-acts { grid-column: 4; }
+    & .est-acts .mini { width: 98px; min-height: 42px; }
+    & .est-acts .mini.ghost { width: 64px; }
+
+    /* 方略：门类名竖着写 */
+    & .tgrid .tree-b { writing-mode: vertical-rl; transform: rotate(180deg); border-right: 0; border-left: 2px solid var(--ink); font-size: 12px; hyphens: none; }
+    & .tgrid .tree-b svg { transform: rotate(180deg); }
+
+    /* 理念：名目和效果连着写 */
+    & .is-i { display: block; font-weight: 400; line-height: 1.3; }
+    & .is-i .is-n { font-weight: 600; margin-left: 3px; }
+    & .is-i small { margin-left: 5px; }
+    & .is-acts .mini { white-space: normal; line-height: 1.15; }
+    & .kin { width: 238px; }
+
+    /* “入城”的英文太长，会盖住东南那块地，只留眼睛 */
+    & .farm-box .into { width: 38px; padding: 0; justify-content: center; }
+    & .farm-box .into span { display: none; }
+  }
+}
+
+/* 英文、横着只有七百来宽：顶栏只留旗号，不写势力名，省得四样小数目叠在一起 */
+@container stage (max-width: 830px) and (max-height: 480px) {
+  html[lang=en] .stage { & .top .me-n { display: none; } & .res2 { flex: none; } }
+}

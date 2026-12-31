@@ -4,6 +4,7 @@ import { type Oops, type Step, walk, type Work } from '../core/steps';
 import type { BattleReport, GameState } from '../core/types';
 import { annalTick } from '../world/annals';
 import { officeTick } from '../world/office';
+import { waryTick } from '../world/wary';
 import { applyEconomy, joinReports } from '../econ/econ';
 import { tradeTick } from '../econ/trade';
 import { courtTick } from '../people/court';
@@ -16,7 +17,8 @@ import { fadeTies } from '../people/ties';
 import { charsWork, diploTick } from '../realm/diplo';
 import { foreignTick } from '../realm/foreign';
 import { guestTick } from '../realm/guest';
-import { threatTick } from '../realm/peace';
+import { hostageTick } from '../realm/peace';
+import { strainTick } from '../realm/strain';
 import { tribeWork } from '../realm/tribe';
 import { corpsTick } from '../war/corps';
 import { resolveWuchao } from '../tales/events';
@@ -24,7 +26,7 @@ import { counselWork } from '../ai/counsel';
 import { checkOver } from './over';
 
 interface Closing { st: GameState; battles: BattleReport[]; aiAll: boolean; facs: NonNullable<GameState['report']>['facs']; turn: number }
-/** 季末要办的事，按先后。life：生事的几样（合纵、越狱、龃龉、犯边、添丁），教学局里只算账、不生事 */
+/** 季末要办的事，按先后。life：生事的几样（戒心、越狱、龃龉、犯边、添丁），教学局里只算账、不生事 */
 const CLOSING: (Step<Closing> & { life?: true })[] = [
   { name: 'wuchao', run: ({ st }) => { resolveWuchao(st); stale(st); } },
   { name: 'money', *run({ st, facs }) {
@@ -33,7 +35,8 @@ const CLOSING: (Step<Closing> & { life?: true })[] = [
   } },
   { name: 'diplo', run: ({ st }) => diploTick(st) },
   { name: 'trade', run: ({ st }) => tradeTick(st) },
-  { name: 'threat', life: true, run: ({ st }) => threatTick(st) },
+  { name: 'wary', life: true, run: ({ st }) => { waryTick(st); hostageTick(st); } },
+  { name: 'strain', life: true, run: ({ st }) => strainTick(st) },
   { name: 'estates', run: ({ st }) => estateWork(st) },
   { name: 'chars', run: ({ st }) => charsWork(st) },
   { name: 'court', life: true, run: ({ st }) => courtTick(st) },

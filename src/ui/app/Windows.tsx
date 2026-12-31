@@ -13,7 +13,8 @@ import { JunPanel } from '../panel/Jun';
 import { MatchWin } from '../sheet/Match';
 import { Sheet } from '../sheet/Sheet';
 import { TreePage } from '../tree/Page';
-import { BattleScroll, CouncilModal } from '../window/Council';
+import { BattleScroll } from '../window/Battle';
+import { CouncilModal } from '../window/Council';
 import { CounselModal } from '../window/Counsel';
 import { Ending } from '../window/Ending';
 import { NewsCard, PendingCard } from '../window/EventCard';
@@ -50,7 +51,7 @@ export function Windows({ st, desk, act, ev, l, r, onCouncil, onBack, onRestart 
     {ev && !report && fold !== ev.id && (!sheet || (sheet === 'mission' && ev.def === 'tree')) && <PendingCard st={st} l={sheet ? 0 : L} r={sheet ? 0 : R} high={!!sheet} onPick={(id, opt) => act((x) => chooseEvent(x, id, opt))} onFold={sheet ? undefined : () => set({ fold: ev.id })} />}
     {paper && !ev && <NewsCard st={st} n={paper} onClose={() => set({ paper: null })} />}
     {war && councilCtx(st, war.q[war.i]) && <CouncilModal key={war.i} st={st} k={war.q[war.i]} n={war.i + 1} of={war.q.length} l={l} r={r} onDone={onCouncil} />}
-    {scroll && fight?.tac && <BattleScroll key={scroll.i} st={st} b={fight} n={scroll.i + 1} of={scroll.list.length} l={report ? 0 : l} r={report ? 0 : r} top={report} onClose={() => set({ scroll: scroll.i + 1 < scroll.list.length ? { ...scroll, i: scroll.i + 1 } : null })} />}
+    {scroll && fight?.tac && <BattleScroll key={scroll.i} st={st} b={fight} n={scroll.i + 1} of={scroll.list.length} r={tut ? R : 0} top={report} onClose={() => set({ scroll: scroll.i + 1 < scroll.list.length ? { ...scroll, i: scroll.i + 1 } : null })} />}
     {report && !scroll && st.report && <Report st={st} onBattle={(i) => desk.jump({ to: 'fight', b: st.report!.battles[i] })} onClose={() => set({ report: false })} go={{ county: (id) => { set({ report: false }); desk.city(id); }, char, fac: (f) => { set({ report: false }); desk.fac(f); } }} onBack={onBack} onCounsel={(i) => set({ report: false, counsel: i })} />}
     {counsel !== null && !report && !ev && <CounselModal key={counsel} st={st} i={counsel} l={L} r={R} act={act} onClose={() => set({ counsel: null })} onNext={(i) => set({ counsel: i })} />}
     {st.over && !report && !ev && !gaze && <Ending st={st} onMenu={onRestart} onLook={() => set({ gaze: true })} onGo={st.over.kind === 'tree' ? () => { set({ gaze: false }); act(goOn); } : undefined} />}

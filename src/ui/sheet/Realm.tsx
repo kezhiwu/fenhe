@@ -12,6 +12,7 @@ import { Act } from '../kit/common';
 import { I, RES_COLOR, RES_ICON, RES_NAME } from '../kit/icons';
 import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
+import { useState } from 'preact/hooks';
 
 const YQ = { grain: 'grain', coin: 'coin', manpower: 'manpower', sci: 'sci' } as const;
 
@@ -20,15 +21,16 @@ export function Realm({ st, act, onCounty }: { st: GameState; act: ActFn; onCoun
   const F = st.facs[me];
   const rep = ledger(st, me);
   const cs = countiesOf(st, me).sort((a, b) => b.pop - a.pop);
+  const [book, setBook] = useState<string | null>(null); // 手机上四本账只露总数，点一本展开一本
   return (
     <div>
       <div class="ledgers">
         {(['grain', 'coin', 'manpower', 'sci'] as const).map((k) => {
           const rows = rep[k].map((l) => ({ ...l, s: dqm(YQ[k], l.v) })).filter((l) => l.s !== '±0');
           return (
-            <div key={k} class="lg">
-              <div class="lg-h" style={{ color: RES_COLOR[k] }} {...tip(k)}><I n={RES_ICON[k]} s={14} />{RES_NAME[k]} <b>{q(YQ[k], F[k])}</b><span class={total(rep[k]) < 0 ? 'bad' : 'good'}>{dqm(YQ[k], total(rep[k]))}<i class="per">/月</i></span></div>
-              {rows.map((l, i) => <div key={i} class="lg-r"><span>{l.label}</span><span class={l.v < 0 ? 'bad' : ''}>{l.s}</span></div>)}
+            <div key={k} class={'lg' + (book === k ? ' on' : '')}>
+              <div class="lg-h" style={{ color: RES_COLOR[k] }} onClick={() => setBook(book === k ? null : k)} {...tip(k)}><I n={RES_ICON[k]} s={14} />{RES_NAME[k]} <b>{q(YQ[k], F[k])}</b><span class={total(rep[k]) < 0 ? 'bad' : 'good'}>{dqm(YQ[k], total(rep[k]))}<i class="per">/月</i></span></div>
+              <div class="lg-b">{rows.map((l, i) => <div key={i} class="lg-r"><span>{l.label}</span><span class={l.v < 0 ? 'bad' : ''}>{l.s}</span></div>)}</div>
             </div>
           );
         })}

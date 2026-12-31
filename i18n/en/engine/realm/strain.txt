@@ -1,0 +1,8 @@
+eeaee829	Overextended rule	直辖过广
+93ab21d3	Recent conquests	新附未安
+c87eaac8	Support	民心
+53c760d4	Young ruler	主少国疑
+2c6b66f0	New ruler	新主初立
+c87b2318	Ruler's ability	主上之才
+26013943	Edicts and ideals	政令与理念
+205aff99	Difficulty	难度

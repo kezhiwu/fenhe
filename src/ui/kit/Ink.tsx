@@ -24,7 +24,7 @@ const SCENE = (() => {
 
 export function InkScene({ dim = false }: { dim?: boolean }) {
   return (
-    <svg class="ink-scene" width={W} height={H} viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
+    <svg class="ink-scene" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <defs>
         <linearGradient id="isFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E8A8C" stop-opacity=".55" /><stop offset=".7" stop-color="#9BA3A0" stop-opacity=".05" /></linearGradient>
         <linearGradient id="isMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2B27" stop-opacity=".85" /><stop offset=".55" stop-color="#4A4640" stop-opacity=".25" /><stop offset="1" stop-color="#EFE6D2" stop-opacity="0" /></linearGradient>

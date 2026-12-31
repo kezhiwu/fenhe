@@ -1,4 +1,3 @@
-8d4f769e	ATT	攻
 3c44356b	Council at {0}	{0}军议
 7692fcfd	Morale {0}	士气 {0}
 d1a085bc	Walls {0}	城墙{0}级
@@ -19,7 +18,3 @@ bd15b2e1	Not available now	当前不可用
 79082955	Always leave it to the general	以后都由主将自决
 955c9ea4	Call off the attack	暂且收兵
 53b51df7	{0}	采用{0}
-51991a5d	Success	成功
-18305f4d	Battle of {0}	{0}之战
-7f1a850c	lost {0}	折 {0}
-70885560	Next battle	下一场

@@ -29,8 +29,16 @@ export function faults(st: GameState): string[] {
     if (c.governor && !on(c.governor, c.owner)) bad.push(`${c.name}太守不在本家`);
     if (c.pop < 0 || c.order < -0.01 || c.order > 100.01) bad.push(`${c.name}人口民心越界`);
   }
+  for (const n of st.nets ?? []) {
+    const all = [n.on, ...n.by];
+    if (all.some((f) => !st.facs[f]?.alive) || new Set(all).size !== all.length) bad.push(`防${n.on}的包围网人头不对 ${n.by}`);
+    if (!n.by.includes(n.head)) bad.push(`防${n.on}的包围网盟主不在网中 ${n.head}`);
+    if ((st.nets ?? []).some((m) => m !== n && (m.on === n.on || m.by.some((o) => n.by.includes(o))))) bad.push(`一家入了两张网 ${n.on}`);
+  }
   for (const F of Object.values(st.facs)) {
     if (!F.alive) continue;
+    for (const [o, v] of Object.entries(F.wary ?? {})) if (!st.facs[o] || o === F.id || v <= 0 || v > 100) bad.push(`${o}对${F.name}的戒心越界 ${v}`);
+    if (F.strain !== undefined && (F.strain < 0 || F.strain > 100)) bad.push(`${F.name}内忧越界 ${F.strain}`);
     const R = who.get(F.ruler); // 被俘的主公还算主公，赎得回来
     if (!R || R.fac !== F.id || (R.status !== 'active' && R.status !== 'captive')) bad.push(`${F.name}主公不对 ${R?.name} ${R?.status}`);
     if (!sites.has(F.capital)) bad.push(`${F.name}没有治所`);

@@ -1,3 +1,14 @@
+bf6988cf	Wariness {0}	戒心 {0}
+fd1a4aec	{0} realms at war with us together	{0}家共讨本方
+3546d1a8	The coalition will march next season	各方将于下季同时出兵
+16ff8d4f	A coalition of {0} realms against us	{0}家结网共防本方
+855a90d4	An attack on one member brings all of them to war. Sending envoys and returning land can bring members to leave one by one. See [[net|coalition]].	攻击其中一方，其余各方一同应战。可逐一遣使解释、归还故土，使其退出。见[[net|包围网]]。
+4863d2bc	{0} realms are deeply wary of us	{0}家对本方戒心已深
+d8d967c1	When three realms reach a [[wary|Wariness]] of 50, they may form a [[net|coalition]]. Pausing conquest, sending envoys and returning land all reduce it.	[[wary|戒心]]满 50 者达三家，即可能结成[[net|包围网]]。暂缓取地、遣使解释、归还故土均可使其消退。
+5d3e4f48	We belong to a [[net|coalition]].	本方在[[net|包围网]]中。
+c8a69b8b	Leader	盟主
+f13416f7	Internal strain {0}	内忧 {0}
+5a238b6c	[[strain|Internal strain]] is high. Distant commanderies will withhold taxes, and frontier generals may break away. A [[feng|fief]] can be granted under Decisions.	[[strain|内忧]]过深，边远郡县将截留赋税，外镇将领可能据地自立。可于决议中[[feng|分封]]一方。
 ed2a458a	{0} Advises	{0}献策
 cc863f91	{0} has submitted a proposal for decision.	{0}提出一项建议，待裁定。
 7783a070	Standing order: take {0}	军令：攻取{0}

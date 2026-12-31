@@ -12,6 +12,8 @@ import { Bar, Seal } from '../kit/common';
 import { I } from '../kit/icons';
 import { tip } from '../kit/tip';
 import { ActFn } from '../state/live';
+import { StrainCard } from '../panel/Strain';
+import { foreRows } from '../panel/Wary';
 import { Closings } from './Works';
 import { Fragment } from 'preact';
 
@@ -47,6 +49,7 @@ export function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; ac
           <button class="btn brush" data-sfx="triumph" disabled={!rq.reqs.every((r) => r.ok)} onClick={() => act((s) => rankUp(s, me))} {...tip({ g: 'rank', s: `名望 −${q('prestige', rq.cost)}` })}>进位</button>
         </> : <span class="muted">{F.overlord ? `依附于${facName(st, F.overlord)}，不得进位` : '已登大位'}</span>}
       </div>
+      <StrainCard st={st} act={act} />
       <div class="dcard" data-dc="heir">
         <b {...tip('heir')}><I n="person" s={14} />储君</b>
         <span>主公{ruler?.name}，年{ruler ? hz(ageOf(st, ruler)) : '?'}{ruler && ageOf(st, ruler) >= 55 ? '，春秋已高' : ''}</span>
@@ -69,8 +72,8 @@ export function Decide({ st, act, onFac, onCounty, onChar }: { st: GameState; ac
       <div class="dcard" data-dc="vassal">
         <b {...tip('vassal')}><I n="county" s={14} />附庸</b>
         {F.overlord && <><span>依附于{facName(st, F.overlord)}。</span><button class="mini" onClick={() => act((s) => breakFree(s, me))} {...tip({ h: '举兵自立', b: '与宗主开战，摆脱附庸身份。' })}>举兵自立</button></>}
-        {subs.map((o) => { const why = annexReqs(st, me, o.id); return <span key={o.id}><a onClick={() => onFac(o.id)}>{o.name}</a>（{seats(st, o.id)} 郡）<button class="mini brush" disabled={!!why} onClick={() => act((s) => annex(s, me, o.id))} {...tip({ g: 'annex', why: why ? [why] : undefined })}>吞并</button></span>; })}
-        {!F.overlord && <div class="chips">{cands.map(({ o, a }) => <button key={o.id} class="chip btnchip" disabled={!a.ok} onClick={() => act((s) => makeVassal(s, me, o.id))} {...tip({ h: `劝${o.name}归附`, why: a.ok ? undefined : [a.why], ok: a.ok ? [a.why] : undefined, g: 'vassal' })}><Seal st={st} f={o.id} s={11} />{`劝${o.name}归附`}<small>{a.ok ? '愿意' : '拒绝'}</small></button>)}</div>}
+        {subs.map((o) => { const why = annexReqs(st, me, o.id); return <span key={o.id}><a onClick={() => onFac(o.id)}>{o.name}</a>{`（${seats(st, o.id)} 郡）`}<button class="mini brush" disabled={!!why} onClick={() => act((s) => annex(s, me, o.id))} {...tip({ g: 'annex', why: why ? [why] : undefined, rows: foreRows(st, o.id, 'annex') })}>吞并</button></span>; })}
+        {!F.overlord && <div class="chips">{cands.map(({ o, a }) => <button key={o.id} class="chip btnchip" disabled={!a.ok} onClick={() => act((s) => makeVassal(s, me, o.id))} {...tip({ h: `劝${o.name}归附`, why: a.ok ? undefined : [a.why], ok: a.ok ? [a.why] : undefined, rows: foreRows(st, o.id, 'vassal'), g: 'vassal' })}><Seal st={st} f={o.id} s={11} />{`劝${o.name}归附`}<small>{a.ok ? '愿意' : '拒绝'}</small></button>)}</div>}
         {!F.overlord && !cands.length && <span class="muted">相邻地区无独立小势力。</span>}
       </div>
       <div class="dcard" data-dc="capital">

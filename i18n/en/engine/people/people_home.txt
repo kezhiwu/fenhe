@@ -202,7 +202,7 @@ daf2cd53	Send an envoy with gold and jade to ransom her	遣使以金璧赎回
 314a1e20	Ransom her together with her two sons	连同二子一并赎回
 bc090243	Coin −160	钱 −160
 cb28ee2f	As above, Friendship +40 with Cai Yan	同上，蔡琰交情 +40
-0707fb4d	Southern Xiongnu Favor −10	南匈奴好感 −10
+0707fb4d	Favor −10 with Southern Xiongnu	南匈奴好感 −10
 2c1f1ad9	Leave matters as they are	不予赎回，维持现状
 788b6f1e	Returned from the Southern Xiongnu; can write out from memory more than four hundred works from her father's library	自南匈奴归汉，能默写亡父藏书四百余篇
 9c47ba6e	Ransomed together with her sons	母子一同赎回

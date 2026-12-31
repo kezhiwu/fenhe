@@ -4,11 +4,11 @@
 .tp .x { border: 0; background: none; width: 44px; height: 38px; display: grid; place-items: center; padding: 0; flex: none; }
 .tp-h { flex: none; height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 0 0 10px; background: #F6EFDF; border-bottom: 1.5px solid var(--ink); box-shadow: 0 2px 0 var(--zhu); position: relative; z-index: 3; }
 .tp-v { display: flex; align-self: stretch; min-width: 0; }
-.tp-v button { border: 0; background: none; display: flex; align-items: center; gap: 5px; padding: 0 8px; min-width: 34px; justify-content: center; font: 16px/1 var(--brush); color: #7A6E5E; border-bottom: 3px solid transparent; white-space: nowrap; }
+.tp-v button { flex: none; border: 0; background: none; display: flex; align-items: center; gap: 5px; padding: 0 8px; min-width: 34px; justify-content: center; font: 16px/1 var(--brush); color: #7A6E5E; border-bottom: 3px solid transparent; white-space: nowrap; }
 .tp-v button i { font-style: normal; width: 21px; height: 21px; display: grid; place-items: center; background: #D9CBAA; color: var(--ink); font-size: 14px; border-radius: 2px; }
 .tp-v button.on { color: var(--ink); border-bottom-color: var(--ink); }
 .tp-v button.on i { background: var(--zhu); color: #FFF6E6; }
-.tp-m { margin-left: auto; display: flex; gap: 4px; }
+.tp-m { flex: none; margin-left: auto; display: flex; gap: 4px; }
 .tp-meter { border: 0; background: none; padding: 2px 5px; display: grid; grid-template-columns: auto auto; gap: 1px 8px; align-items: baseline; min-width: 74px; text-align: left; }
 .tp-meter b { font-weight: 400; font-size: 11.5px; color: var(--ink2); white-space: nowrap; }
 .tp-meter i { font-style: normal; font-size: 14px; line-height: 1; text-align: right; }
@@ -16,7 +16,7 @@
 .tp-meter span em { display: block; height: 100%; background: var(--zhu); transition: width .4s; }
 .tp-meter:nth-child(2) span em { background: #5B4A63; } .tp-meter:nth-child(3) span em { background: var(--good); }
 .tp-meter.off { opacity: .5; }
-.tp-r { display: inline-flex; align-items: center; gap: 3px; font-size: 13px; white-space: nowrap; }
+.tp-r { flex: none; display: inline-flex; align-items: center; gap: 3px; font-size: 13px; white-space: nowrap; }
 .tp-b { flex: 1; min-height: 0; display: flex; position: relative; }
 
 .tp-view { flex: 1; position: relative; overflow: hidden; touch-action: none; cursor: grab; }
@@ -73,7 +73,8 @@
 .tn.end::after { content: ''; position: absolute; inset: -6px; border: 1.5px solid #B5832A; pointer-events: none; } .tn.end.out::after { border-color: transparent; }
 .tn.sel { outline: 3px solid #B5832A; outline-offset: 2px; z-index: 2; }
 
-.tp-now { position: absolute; left: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; max-width: calc(100% - 16px); }
+/* 正在推行的和危机：叠在左下角那排钮上面，左上角留给卷名 */
+.tp-now { position: absolute; left: 8px; bottom: 58px; display: flex; flex-wrap: wrap-reverse; gap: 6px; pointer-events: none; max-width: calc(100% - 16px); }
 .tp-chip { pointer-events: auto; display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 2px 10px 2px 8px; border: 1.5px solid var(--ink); background: #FFFBEF; box-shadow: 2px 2px 0 rgba(30, 26, 22, .2); }
 .tp-chip b { font: 400 16px/1 var(--brush); } .tp-chip span { font-size: 12px; color: var(--ink2); }
 .tp-chip.risk { background: #5E1F1A; color: #FFF1E2; border-color: #2B120F; } .tp-chip.risk span { color: #F0C9BD; }
@@ -151,10 +152,10 @@
 .grand .t-kick { justify-self: center; align-self: auto; } .grand .acts { display: flex; gap: 12px; } .grand .acts button { min-height: 40px; padding: 2px 22px; font: 18px/1 var(--brush); background: #C9A24D; color: #1E1509; border: 1.5px solid #FBE7B0; } .grand .acts button.pale { background: rgba(20, 16, 12, .55); color: #F6E9CC; }
 .end-tree { display: grid; gap: 10px; } .end-tree .t-nums { justify-content: flex-start; gap: 34px; } .end-tree ul { margin: 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.6; } .end-tree li { padding-left: 12px; border-left: 3px solid var(--zhu); margin-bottom: 4px; }
 
-html[lang=en] .tn-nm { font: 700 12px/12.5px var(--brush); white-space: normal; height: 27px; display: grid; place-items: center; padding: 1px 3px 0; } html[lang=en] .tn-pic { height: 62px; } html[lang=en] .tn-st { font-size: 10.5px; }
+html[lang=en] .tn-nm { font: 700 12px/12.5px var(--brush); white-space: normal; height: 27px; display: grid; place-items: center; padding: 1px 3px 0; } html[lang=en] .tn-pic { height: 62px; } html[lang=en] .tn-st { font-size: 11px; }
 html[lang=en] :is(.tn-gets i, .t-seal) { font-family: var(--serif); font-size: 11px !important; }
 html[lang=en] .tp-v button { font: 700 13px/1 var(--brush); } html[lang=en] :is(.t-chip, .t-row b, .t-deed b, .t-opt > b, .t-vol span, .tp-chip b) { font: 700 13px/1.2 var(--serif); } html[lang=en] .tp-ht h2 { font: 700 19px/1.12 var(--serif); } html[lang=en] .tp-spine { writing-mode: horizontal-tb; width: 55px; } html[lang=en] .tp-spine h3 { font: 700 12px/1.12 var(--serif); overflow-wrap: break-word; letter-spacing: 0; }
-html[lang=en] .t-row b { white-space: normal; } html[lang=en] .gain { grid-template-columns: 66px 1fr; } html[lang=en] .ty { font-size: 10px; } html[lang=en] .t-go { font: 700 16px/1 var(--serif); } html[lang=en] .tp-tabs button:not(.x) { font: 700 14px/1 var(--serif); }
+html[lang=en] .t-row b { white-space: normal; } html[lang=en] .gain { grid-template-columns: 66px 1fr; } html[lang=en] .ty { font-size: 11px; } html[lang=en] .t-go { font: 700 16px/1 var(--serif); } html[lang=en] .tp-tabs button:not(.x) { font: 700 14px/1 var(--serif); }
 html[lang=en] .t-poem { flex-direction: column; min-height: 0; background: #FCF6E6; padding: 9px 12px; gap: 6px; } html[lang=en] .t-poem p { writing-mode: horizontal-tb; width: auto; white-space: normal; line-height: 1.5; font-size: 13px; } html[lang=en] .t-keys b::after { content: ':'; margin-right: 0; }
 html[lang=en] .grand h2 { font: 700 44px/1.1 var(--serif); letter-spacing: .02em; } html[lang=en] .tw.turn h2 { font: 700 26px/1.12 var(--serif); } html[lang=en] .grand .acts button { font: 700 14px/1 var(--serif); }
 @media (prefers-reduced-motion: reduce) { .tp, .tn.risk, .grand .t-pic { animation: none; } .tp-world { transition: none !important; } }

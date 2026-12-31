@@ -56,6 +56,7 @@ export const RULES = {
   warScoreCounty: 10,
   warScoreBattle: 2,
   declareLegitCost: 12,
+  skirmish: 0.2, // 敌方兵力不到本国两成的，是边上的小仗：不添厌战，也不耽误另谋大事
   allyOpinion: 40,
   giftCoin: 60,
   giftOpinion: 15,
@@ -99,7 +100,7 @@ export const SUPPLY = {
   soft: 30, softRate: 0.35, // 漕运运力：一处收到的外粮超过 30 营，多出的只算三成五
 };
 
-/** 议和与威胁（v1.0） */
+/** 议和（v1.0） */
 export const PEACE = {
   seatBase: 14, seatPerPop: 4, siteBase: 5, sitePerPop: 2, capitalX: 2, coreX: 0.7, // 割郡：郡治贵、县城关隘便宜，治所加倍，收复故地打七折
   maxCede: 3, // 一次议和最多割三处
@@ -107,8 +108,21 @@ export const PEACE = {
   coinPerScore: 12, // 每 1 战争分换 12 钱
   vassalBase: 30, vassalPerSeat: 2, vassalPower: 0.5, // 称臣：兵力不到对方一半才肯
   hostage: 12, unally: 8,
-  threatSeat: 3, threatSite: 1, threatVassal: 6, threatCede: 1.5, // 割地比攻占更招人忌
-  threatKeep: 0.98, threatDecay: 0.3, threatDecayPeace: 0.6,
   hostageTurns: 24, // 质子留六年
-  allyThreat: 0.4, fearThreat: 40, coalitionThreat: 60,
+};
+
+/** 戒心（world/wary.ts 记账）与包围网（realm/league.ts 结网） */
+export const WARY = {
+  seat: 7, site: 2.5, tribe: 1, // 取一郡治、一县城关隘、一部族之地，紧邻的各记多少
+  how: { take: 1, cede: 1.1, yield: 0.6, vassal: 0.4, annex: 0.35 }, // 攻取、割让、来降、称臣、吞并附庸；招抚无主之地不招忌
+  near: [1, 0.9, 0.75, 0.6, 0.45, 0.35, 0.3, 0.25], far: 0.2, farthest: 14, abroad: 2, // 离那座城隔几程；更远的；远到听不见；海外之国只管两程以内的
+  core: 0.25, claim: 0.55, edict: 0.8, bare: 1.3, // 收复故地、宣称之地、奉天子之命、师出无名
+  lost: 1.6, friend: 1.3, rival: 0.5, empty: 0.35, wild: 0.5, // 丢的是自己的城、盟友的城、对头的城、无主之城、部族之地
+  small: 0.6, grown: 1.6, // 家业越大越招忌：0.6 + 1.6 × 占天下几成
+  ally: 0.5, kin: 0.75, warm: 0.8, cold: 1.2, // 本是盟友、姻亲、交好、交恶
+  once: 40, // 一件事至多添这么多
+  fade: 1.2, fadeWar: 0.5, creep: 1.5, // 每季淡去多少：太平时、用兵时；低于底子时每季回升多少
+  big: 0.26, used: 0.03, bigK: 220, apart: 0.7, allyBig: 0.5, homeSeat: 4, homeSite: 1.5, homeMax: 30, floorMax: 80, friendly: 50, // 淡不掉的底子：家业过天下的二成六起（立国时就更大的，比那时多出 0.03 起）；不接壤的打七折，盟友对半；占着人家的故土；好感到五十的不计较
+  join: 50, follow: 40, stay: 30, // 到这里肯挑头结网；已有网的，到这里就肯来投；低于这里就退出
+  shy: 0.5, break: 60, breakK: 100, fear: 40, gift: 4, // 结盟意愿减去戒心的一半，到六十的连现有的盟约也要解除（对方家业过三成的，每多一成就早十分）；两家都忌着同一家（到四十）则愿结好；赠一回礼消去多少
 };

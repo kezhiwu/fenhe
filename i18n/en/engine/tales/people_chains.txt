@@ -86,7 +86,6 @@ cd712c49	{0} has recovered power, and {1} has been dismissed	{0}收回政权，{
 2eea403f	In-laws Ask for Help	姻亲求援
 663c3c8f	{0} is under attack from {1} and has sent an envoy to ask for military help on the strength of the marriage between the two houses.	{0}遭{1}围攻，派使者前来，以两家姻亲之谊请求出兵救援。
 3c7879ef	Send troops	出兵救援
-051a39d2	{0} Favor +30	{0}好感 +30
 cf62a759	Send only grain	仅提供粮草
 8d6cb4da	{0} Favor +10	{0}好感 +10
 8bf05a7b	Refuse help	不予援助

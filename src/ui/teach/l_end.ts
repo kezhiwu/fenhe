@@ -36,9 +36,12 @@ const LATE: Step[] = [
   { t: '进位', in: 'sheet:decide', at: `${card('rank')} .btn`, done: (v) => v.F.rank > 0, op: '点击「进位」。', b: '据有 18、26、32 郡，且名望与大义足够，可依次进位为[[rank|公、王、帝]]。每进一级，钱、兵源与民心皆有提高，势力亦改用[[names|国号]]。' },
   { t: '储君', in: 'sheet:decide', at: card('heir'), b: '主公去世，由[[heir|储君]]继位。可册立子弟或义子，未立则按长幼。无人可继，则由众将推举，大义 −250。主公年高时可[[regent|托孤]]于重臣，使其辅佐幼主。' },
   { t: '天子', in: 'sheet:decide', at: card('emperor'), b: '据有汉帝所在之郡，即挟[[emperor|天子]]：大义与名望每季略增，宣战可用「奉天子讨不臣」之名。' },
+  { t: '内忧', in: 'sheet:decide', at: card('strain'), b: '直辖之地过广、新得之地过多、民心与大义偏低，均使国中积成[[strain|内忧]]，各项来由列于卡上。超过 45，边远郡县可能截留赋税；超过 60，外镇将领可能据地自立。' },
+  { t: '分封', in: 'sheet:decide', at: `${card('strain')} [data-fief]`, done: (v) => Object.values(v.st.facs).some((x) => x.alive && x.overlord === v.F.id), op: '点击标出的按钮。', b: '将远方数城[[feng|分封]]给宗亲或大将，立为附庸：直辖之地减少，内忧随之减轻。两次分封之间须隔六季。' },
   { t: '附庸', in: 'sheet:decide', at: card('vassal'), b: '相邻的弱小势力标有「愿意」者，可劝其归附，成为[[vassal|附庸]]。附庸每季纳贡，随同参战，好感足够时可[[annex|吞并]]。' },
   { t: '迁都', in: 'sheet:decide', at: card('capital'), b: '[[move_capital|迁都]]花费名望 200，新[[capital|治所]]城墙 +1。治所宜设于腹地，以远离前线。' },
   { t: '胜负与收官', in: 'sheet:decide', at: '.dcard.wide', b: '据有天下多数郡县即[[unify|一统天下]]，所需比例依难度而定。形势已定时亦可提前[[closing|收官]]，由史官撰写评语。' },
+  { t: '大变局', in: 'sheet:decide', b: '自公元 206 年起，每隔十余年发生一场[[era|大变局]]：正统之争、诸侯会盟、大国争立、边塞南下或小国归附。发生前两季先有消息，届时各方选边，疆界随之改变。' },
   { t: '失去据点', in: 'sheet:decide', b: '城池尽失而兵马尚存时，战役并未结束：可投奔他方，充任[[guest|客军]]，承担差事；亦可自行夺取城邑。寄居日久，还可[[usurp|反客为主]]。' },
   { t: '返回地图', in: 'any', at: '.sheet-tabs .x', done: (v) => !v.ui.sheet, op: '点击「×」返回地图。', b: '各项功能均可随时在[[season|典籍]]中查阅。' },
   { t: '打开菜单', in: 'map', at: '.menu-btn', done: (v) => v.ui.menu, op: '点击右上角的菜单。', b: '菜单中有存档、典籍、语言、难度与声音等设置。' },
@@ -50,5 +53,5 @@ const LATE: Step[] = [
 export const L_END: Lesson[] = [
   { id: 'home', name: '家室与婚姻', min: 3, learn: ['home'], sub: ['正室、子女与储君', '议婚：人选、名分与聘礼', '为部下做媒'], steps: HOME },
   { id: 'event', name: '事件与献策', min: 2, learn: [], sub: ['事件窗与各项后果', '收起、重新打开与裁定', '采纳或驳回献策'], steps: EVENT },
-  { id: 'late', name: '后期与存档', min: 4, learn: ['decide', 'works'], sub: ['国之大役', '爵位、储君、天子、附庸与迁都', '胜负、收官与失去据点', '存档与设置'], steps: LATE },
+  { id: 'late', name: '后期与存档', min: 5, learn: ['decide', 'works'], sub: ['国之大役', '爵位、储君、天子与迁都', '内忧、分封与附庸', '胜负、收官与大变局', '存档与设置'], steps: LATE },
 ];

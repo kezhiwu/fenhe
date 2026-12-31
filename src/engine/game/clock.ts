@@ -18,7 +18,9 @@ import { lifeDay } from '../people/life';
 import { households } from '../people/people_home';
 import { summonTick } from '../realm/closing';
 import { runScheme } from '../realm/diplo';
+import { eraTick } from '../realm/era';
 import { grandTick } from '../realm/grand';
+import { leagueTick } from '../realm/league';
 import { wooTick } from '../realm/woo';
 import { arriveNotes, HALT, nextLegs } from '../war/march';
 import { march, turning } from '../war/road';
@@ -77,12 +79,14 @@ function hearth({ st, beat, aiAll }: Today) {
 }
 /** 教学局里没有生老病死、天下大势；任务只在讲任务的那一课走 */
 const lively = (st: GameState) => !st.tutorial;
-/** 天下大势在一季里的哪一天算 */
-const GRAND_DAY = 47;
+/** 天下大势、包围网、大变局在一季里的哪一天算 */
+const GRAND_DAY = 47, NET_DAY = 17, ERA_DAY = 68;
 function trends({ st, day }: Today) {
   if (!lively(st)) return;
   lifeDay(st);
   if (day === GRAND_DAY) { stale(st); grandTick(st); stale(st); }
+  if (day === NET_DAY) { stale(st); leagueTick(st); stale(st); }
+  if (day === ERA_DAY) { stale(st); eraTick(st); stale(st); }
 }
 function missions({ st, day, beat, aiAll }: Today) {
   if (st.tutorial && !st.tutorial.open?.includes('tree')) return;

@@ -17,17 +17,21 @@ const PLACE = new Set<string>();
 export function knowNames(who: string[], realms: string[], places: string[] = []) {
   const P = people();
   for (const n of who) if (n.length > 1) P.add(n);
-  for (const n of realms) REALM.add(n);
+  for (const n of realms) if (!P.has(n)) REALM.add(n); // 剧本里拿主公的名字当国名的（袁术、孔融），还是当人名认
   for (const n of places) PLACE.add(n);
 }
 const known = (zh: string) => (people().has(zh) ? cat.e[zh] : undefined) ?? foreignEn(zh);
+/** 名字清单：A, B and C。先记作 AND，译完整句再换成 and：后面紧接着又是 and 的（A, B and others）改用逗号 */
+const AND = '\uE001', andList = (l: string[]) => l.slice(0, -1).join(', ') + AND + l[l.length - 1];
+const ands = (s: string) => s.replaceAll(AND, ' and ');
+
 /** 开头是不是人名、地名、国名：接在“且、或”和标点后面时，译文不改小写 */
 function proper(zh: string): boolean {
   for (let k = Math.min(12, zh.length); k > 1; k--) { const s = zh.slice(0, k); if (known(s) || PLACE.has(s) || REALM.has(s)) return true; }
   return false;
 }
 /** 是不是一家势力的名字：各国各部、分家后的东某国、“某人军”；建了号的单字国名、拿地名当国号的，只在后面跟着认得的人名时才算 */
-const isRealm = (zh: string) => REALM.has(zh) || !!partName(zh) || (zh.endsWith('军') && !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)] ?? foreignEn(zh.slice(0, -1)) ?? pinyinName(zh.slice(0, -1))));
+const isRealm = (zh: string) => REALM.has(zh) || !!partName(zh) || (zh.length > 1 && zh.endsWith('军') && !!(cat.e[zh] ?? cat.e[zh.slice(0, -1)] ?? foreignEn(zh.slice(0, -1)) ?? pinyinName(zh.slice(0, -1))));
 const maybeRealm = (zh: string) => '魏汉吴蜀燕仲晋陈'.includes(zh) || PLACE.has(zh) || !!cat.e[zh + '郡'];
 let PATS: Pat[] | null = null;
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -62,7 +66,11 @@ function fill(parts: string[], t: string): string[] | null {
     const ends: number[] = [];
     if (last) { const j = t.length - lit.length; if (j >= pos) ends.push(j); }
     else if (lit) { for (let j = t.indexOf(lit, pos); j >= 0; j = t.indexOf(lit, j + 1)) ends.push(j); }
-    else for (let j = pos; j <= t.length; j++) ends.push(j);
+    else {
+      // 两个插值挨着写的：前一个正好是人名、国名、地名的先试（“孙策”+“由众人推举”），不然照旧从空的试起
+      for (let j = Math.min(t.length, pos + 12); j > pos + 1; j--) { const x = t.slice(pos, j); if (!/^[、，]/.test(t.slice(j)) && (known(x) || isRealm(x) || PLACE.has(x))) ends.push(j); }
+      for (let j = pos; j <= t.length; j++) ends.push(j);
+    }
     for (const j of ends) {
       if (j - pos >= t.length) continue; // 插值就是整句：没意义，还会绕圈
       const a = arg(t.slice(pos, j));
@@ -101,13 +109,15 @@ const SUR: Record<string, string> = { 乐: 'yue', 单: 'shan', 盖: 'ge' };
 /** 人名、地名兜底：每个字查拼音；复姓连写 */
 function pinyinName(s: string): string | null {
   if (!/^[㐀-鿿]{2,4}$/.test(s) || ![...s].every((c) => cat.c[c])) return null;
-  const sur = cat.s.find((x) => s.startsWith(x)) ?? s[0];
+  const two = cat.s.find((x) => s.startsWith(x)), sur = two ?? s[0];
+  if (s.length > 3 && !two) return null; // 四个字的名字只有复姓才有（“魏向刘表”不是人名）
   const py = (t: string) => [...t].map((c) => cat.c[c]).join('');
   const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   return `${cap(SUR[sur] ?? py(sur))} ${cap(py(s.slice(sur.length)))}`;
 }
 
 function arg(a: string): string {
+  if (/^\d{4,9}$/.test(a)) return Number(a).toLocaleString('en-US'); // 9388人 → 9,388 men
   if (!a || !CJK.test(a)) return a;
   const n = cnNum(a);
   if (n !== null) return String(n);
@@ -224,10 +234,13 @@ function partName(t: string): string | null {
   }
   return null;
 }
+/** 有现成整句的（{0}西讨），不当“某家的某人”拆 */
+let whole: Set<string> | null = null;
+const asSentence = (tail: string) => (whole ??= new Set(cat.p.map(([zh]) => zh))).has('{0}' + tail);
 /** 某家的某人：袁绍军文丑 → Wen Chou of Yuan Shao's Host */
 function manOf(t: string): string | null {
   for (let k = Math.min(12, t.length - 2); k > 0; k--) {
-    const of = t.slice(0, k), name = t.slice(k), who = isRealm(of) ? known(name) ?? pinyinName(name) ?? cat.e[name] : maybeRealm(of) ? known(name) : undefined, r = who ? trCore(of, false) : '';
+    const of = t.slice(0, k), name = t.slice(k), who = isRealm(of) ? known(name) ?? (asSentence(name) ? undefined : pinyinName(name) ?? cat.e[name]) : maybeRealm(of) ? known(name) : undefined, r = who ? trCore(of, false) : '';
     if (who && !CJK.test(r)) return `${who} of ${r.replace(/^The /, 'the ')}`;
   }
   return null;
@@ -240,8 +253,10 @@ function byPats(t: string, want: (spec: number) => boolean): string | null {
     if (!args || args.some((a, i) => !a && p.en.includes(`'s {${i}}`))) continue; // “某国王”后面没人名：不能译成 King's
     let out = '', at = 0;
     for (const m of p.en.matchAll(/\{(\d+)\}/g)) {
-      const x = headCase(midCase(args[+m[1]] ?? '', p.en.slice(0, m.index)), p.en, m.index);
+      let x = headCase(midCase(args[+m[1]] ?? '', p.en.slice(0, m.index)), p.en, m.index);
+      if (/^,? and\b/.test(p.en.slice(m.index + m[0].length))) x = x.replaceAll(AND, ', ');
       out += p.en.slice(at, m.index);
+      if (at === m.index && /^and\b/.test(x)) out = out.replaceAll(AND, ', ');
       if (at && at === m.index && /[a-z.!?,;:)”]$/i.test(out) && /^[a-z“(]/i.test(x)) out += ' '; // 中文里两个插值挨着写，英文中间要空一格
       out += x;
       at = m.index + m[0].length;
@@ -268,7 +283,7 @@ function trRaw(s: string): string | null {
   // 句末标点不同：“……索贿。”查不到就查“……索贿”
   const endP = t.match(/^([\s\S]+?)([。！？；，、：])$/);
   if (endP) {
-    const r = cat.e[endP[1]] ?? trCore(endP[1], false);
+    const r = cat.e[endP[1]] ?? byPats(t, (k) => k > 3) ?? trCore(endP[1], false); // 有整句模板的先用：去了句号就对不上了，会落到“某王某”这种宽的上
     if (!CJK.test(r)) return /[.!?;,:]$/.test(r) ? r : r + PUNCT_EN[endP[2]];
   }
   // 年号、季节
@@ -310,6 +325,10 @@ function trRaw(s: string): string | null {
   // 某郡、属某郡：用得着的郡名都在表里，海外的只差一个“郡”字
   m = t.match(/^(属)?([㐀-鿿·]{2,12})郡$/);
   if (m) { const r = cat.e[m[2]]; if (r && /^[A-Z]/.test(r)) return `${m[1] ? 'In ' : ''}${/ Commandery$/.test(r) ? r : `${r} Commandery`}`; }
+  // 某家好感 +5 → Favor +5 with Yuan Shang's Host；前面带着别的话的（设醮施粥：道门好感 +25）照旧
+  m = t.match(/^([㐀-鿿·]{1,14})好感 ([+−]\d+)$/);
+  if (m?.[1] === '外交') return `Diplomatic favor ${m[2]}`;
+  if (m && (isRealm(m[1]) || known(m[1]) || maybeRealm(m[1]))) { const r = trCore(m[1], false); if (!CJK.test(r)) return `Favor ${m[2]} with ${r.replace(/^The /, 'the ')}`; }
   const kin = kinPhrase(t);
   if (kin) return kin;
   // 前缀：✗ ✓ · 先摘下来，不然会被当成模板里的插值（“✗ 230 年之后方可提出”）
@@ -328,7 +347,7 @@ function trRaw(s: string): string | null {
   if (cm > 1 && cm < 14) { const who = known(t.slice(0, cm)); if (who) { const b = trCore(t.slice(cm + 1), false); if (!CJK.test(b)) return `${who}, ${WHO_IS.test(b) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; } }
   // 名字清单：女王国、伊都国、投马国
   const list = t.includes('、') && !/[，。；：\s]/.test(t) ? t.split('、').map((x) => cat.e[x] ?? known(x) ?? '') : [];
-  if (list.length > 1 && list.every((x) => x && !CJK.test(x))) return list.map((x) => x.replace(/^The /, 'the ')).join(', ');
+  if (list.length > 1 && list.every((x) => x && !CJK.test(x))) return andList(list.map((x) => x.replace(/^The /, 'the ')));
   const loose = byPats(t, (n) => n < 4);
   if (loose !== null) return loose;
   // 表里的那一条带着句号，这里没带
@@ -401,6 +420,8 @@ function trRaw(s: string): string | null {
       return (body ? trCore(body, false) : '') + p[2];
     });
     if (out.some((x) => CJK.test(x.replace(/[。！？；，、：]/g, '')))) return null;
+    // 只用顿号隔开的几样：甲、乙和丙
+    if (!/[，：]/.test(t) && !t.endsWith('、')) return andList(out.map((x) => x.replace(/、$/, '')));
     return out.join('');
   }
   return null;
@@ -408,7 +429,9 @@ function trRaw(s: string): string | null {
 
 /** 登记一批整句译文（各国任务树的文字，用到哪一国才登记哪一国）。人名已有定译的不动 */
 export function learn(zh: string[], en: string[]) {
-  zh.forEach((z, i) => { if (en[i] && !(z in cat.e && people().has(z))) cat.e[z.trim()] = en[i]; });
+  // 地名、国名在地图上早有译名：只差一个 The 的也不动
+  const same = (z: string, e: string) => z in cat.e && (people().has(z) || ((PLACE.has(z) || REALM.has(z)) && e.replace(/^The /, '') === cat.e[z]));
+  zh.forEach((z, i) => { if (en[i] && !same(z, en[i])) cat.e[z.trim()] = en[i]; });
   cache.clear(); fail.clear();
 }
 
@@ -418,7 +441,13 @@ export const punctOnly = (s: string) => (EN && FWP.test(s) ? tidy(s) : s);
 
 /** 1 matters waiting → 1 matter waiting */
 const NOT_PLURAL = /^(is|was|has|as|its|this|us|his|across|less|always|perhaps)$|(ss|us)$/;
-const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: string, w: string) => (!w.endsWith('s') || NOT_PLURAL.test(w) ? m : `${a}1 ${w === 'horses' ? 'horse' : w.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')}`)).replace(/\bthe 1 nearest places\b/g, 'the nearest place');
+const one = (s: string) => s.replace(/(^|[^\d.,−+-])1 ([a-z]{3,})\b/g, (m, a: string, w: string) => (!w.endsWith('s') || NOT_PLURAL.test(w) ? m : `${a}1 ${w === 'horses' ? 'horse' : w.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')}`)).replace(/\bthe 1 nearest places\b/g, 'the nearest place').replace(/(^|[^\d.,−+-])1 ([a-z]+) were\b/g, '$11 $2 was');
+
+/** 部落、王国这类名字，句子里要带 the，单用（地图、名单）不带：make peace with Wuhuan → with the Wuhuan */
+const FOLK = '(?:(?:Southern|Northern|Western|Eastern|Central) )?(?:Xiongnu|Xianbei|Qiang)|Wuhuan|Shanyue|(?:Southern|Wuxi) Man|Di of Wudu|(?:\\w+ Province )?Yellow Turbans|(?:White Wave|Black Mountain) Army|Marcomanni|Goths|Suebi|Iazyges|Shan Kingdom|Black Mountains|Han Court|Western Satraps|Wusun|Dingling';
+const FOLK_MID = new RegExp(`\\b(to|against|of|from|with|by|between|on|over|among|and|for|joins?|attacks?|towards?) (${FOLK})(?=$|[.,;:!?)]| \\(| (?:in|to|at|on|and|or|with|who|that|which|for|from|by|is|are|has|have|makes?|opens?|meets?|takes?|took|declares?|against)\\b)`, 'g');
+const FOLK_TOP = new RegExp(`(^|[.!?] )(${FOLK}|(?:King|Queen) of [A-Z][\\w’'-]+)(?= (?:is|are|was|were|has|have|had|will|commands?|sends?|sent|declares?|makes?|shares?|offers?|asks?|proposes?|accepts?|refuses?|takes?|took|ends?|launches|goes|cedes?|joins?|leaves?|holds?|raids?|withdraws?|marches|attacks?|honors?|breaks?|opens?)\\b)`, 'g');
+const folk = (s: string) => s.replace(FOLK_MID, '$1 the $2').replace(FOLK_TOP, '$1The $2');
 
 /** 英文排印：直的引号、撇号换成弯的 */
 const curl = (s: string) => s.replace(/(^|[\s(“‘/])"/g, '$1“').replace(/"/g, '”').replace(/([\p{L}\p{N}.)%])'/gu, '$1’');
@@ -426,11 +455,11 @@ const curl = (s: string) => s.replace(/(^|[\s(“‘/])"/g, '$1“').replace(/"/
 /** 译成当前语言：中文界面原样返回 */
 export function tr(s: string): string {
   if (!EN || !s || !CJK.test(s)) return s;
-  return curl(one(tidy(trCore(s))));
+  return curl(folk(one(ands(tidy(trCore(s))))));
 }
 /** 不论界面语言都译（调试、测试用） */
 export function trForce(s: string): string {
-  return !s || !CJK.test(s) ? s : tidy(trCore(s));
+  return !s || !CJK.test(s) ? s : folk(ands(tidy(trCore(s))));
 }
 
 /** 印章、军旗上的单字：中文取第一个字，英文取译名首字母 */

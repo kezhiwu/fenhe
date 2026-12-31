@@ -48,7 +48,7 @@ f9c298a5	The new policy has only begun and should not be changed for {0} seasons
 724c8dc4	{0}, with soothing words	{0}，好言抚慰
 8e3d28d4	{0} Favor +40	{0}好感 +40
 79cb71ee	Ignore the matter	不予处理
-6b453b9c	{0} Favor +20 (some of their anger vented)	{0}好感 +20（怨气稍泄）
+6b453b9c	Favor +20 with {0} (some of their anger vented)	{0}好感 +20（怨气稍泄）
 050a965a	Military Farms at Xu	屯田许下
 e8b32bf1	Years of war have left grain scarce and the armies undersupplied. Zao Zhi, Inspector of the Feathered Forest, and Han Hao, Commandant of Cavalry, propose settling refugees on state farms. The government would provide oxen and seed and take a share of the harvest for the army.	连年战乱，粮食匮乏，各军补给不足。羽林监枣祗、骑都尉韩浩建议招募流民屯田，由官府提供耕牛种子，按收成分租，以供军用。
 53ece383	Agree and appoint agricultural officers	采纳，设置典农官

@@ -191,8 +191,8 @@ describe('战况文字', () => {
       x.season = (turn - 1) % 4;
       const T: BattleTac = { att: p.id as AttId, def: q.id as DefId, okA: q.id === 'kong' && okD ? null : okA, okD, why: okA === false ? 'seen' : undefined, lossA: 1, lossD: 1, story: [] };
       const b = { county: id, att: { fac: 'cao', n: 12, loss: 1 }, def: { fac: 'yuan', n: 8, loss: 1 }, d, p: 0.3, captured: d > 0.4, mods: [], tac: T } as unknown as BattleReport;
-      const L = tell(st, x, b); n++;
-      expect(L.length).toBeGreaterThanOrEqual(4);
+      const { story: L, acts } = tell(st, x, b); n++;
+      expect(L.length).toBeGreaterThanOrEqual(4); expect(acts).toHaveLength(L.length);
       for (const s of L) { expect(s).toBeTruthy(); expect(s).not.toMatch(/undefined|NaN|null/); expect(s).toMatch(/[。”！？]$/); said.add(s); }
     }
     expect(n).toBeGreaterThan(400);

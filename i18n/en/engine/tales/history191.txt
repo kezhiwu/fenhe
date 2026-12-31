@@ -59,12 +59,12 @@ c9f82983	The Imperial Seal	传国玉玺
 5a0cb1a3	Hide the seal	密藏玉玺
 0661d983	Prestige +15, Legitimacy −3	名望 +15，大义 −3
 f7b1305e	The seal can later be pledged to Yuan Shu for troops	日后可以玉玺为质，向袁术借兵
-73346e48	Yuan Shu Favor −10	袁术好感 −10
+73346e48	Favor −10 with Yuan Shu	袁术好感 −10
 de6d80db	Return it to the emperor	遣使送还天子
 73aac6e6	Legitimacy +15, Prestige +8	大义 +15，名望 +8
 fb0c2327	The Sun family gains a name for loyalty	孙氏以忠义知名于天下
 fc9a5cb6	Present it to Yuan Shu	献于袁术
-1d9b3e26	Yuan Shu Favor +30	与袁术好感 +30
+1d9b3e26	Favor +30 with Yuan Shu	与袁术好感 +30
 12518b64	With the seal in hand, Yuan Shu begins to consider the throne	袁术得玉玺，渐有称帝之意
 6a9eb96d	Sun Jian returns the Imperial Seal to the Son of Heaven	孙坚遣使送传国玉玺归于天子
 b6377205	Sun Jian presents the Imperial Seal to Yuan Shu	孙坚以传国玉玺献袁术
@@ -97,7 +97,7 @@ c68b2b5f	Contact Liu Yu and attack from both sides	遣使刘虞，两面夹击
 a71f9310	Favor with Liu Yu +25; Favor between Gongsun Zan and Liu Yu −30	刘虞好感 +25，公孙瓒与刘虞好感 −30
 bebd253c	Defense +15% for a year	一年内守方战力 +15%
 42306b63	Fortify, clear the countryside and avoid battle	坚壁清野，避免决战
-99fd4b8d	Gongsun Zan Favor +10	与公孙瓒好感 +10
+99fd4b8d	Favor +10 with Gongsun Zan	与公孙瓒好感 +10
 ecd21f0f	A Firm Line, Waiting	坚阵以待
 cf002ffa	Qu Yi leads the charge and routs Gongsun Zan at Jieqiao	麴义先登，大破公孙瓒于界桥
 28efb9ec	The Battle of Jieqiao	界桥之战
